@@ -56,3 +56,13 @@
 
 ## Разрешённые домены для ссылок
 `ALLOWED_LINK_HOSTS` в `src/types/content.ts`: sonaveeb.ee, eki.ee (+ www, keeleabi, teatmik, arhiiv), ekilex.ee, harno.ee (+ www, eis), err.ee (+ www, jupiter, novaator, vikerraadio, etv). Ссылки на другие домены валидатор отклоняет.
+
+## v0.2 — grammar lessons (prototype)
+
+Review date 2026-12-05 refers to the content review, not successful source verification. All three lessons remain prototypes pending human review; the modal-verb rule is independently source-verified below, other source checks remain pending.
+
+| Lesson | Reference | Status |
+|---|---|---|
+| Commas | https://teatmik.eki.ee/teatmik/koma/ | Previously documented support for subordinate clauses and adversative conjunctions; full page not independently rechecked in this round. Removed particle aga claim. |
+| Impersonal voice | https://teatmik.eki.ee/teatmik/umbisikuline-tegumood-ja-poolt-tarind/ | Reference candidate; exact page and wording not independently verified. |
+| pidama / võima | [Eesti keele käsiraamat (2007), SÜ 12, Öeldis, ahelverbid, point 3](https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2) | Verified 2026-12-05: modal pidama takes the ma-form and võima the da-form; source uses ma-tegevusnimi and da-tegevusnimi. Human review of original examples pending. |
