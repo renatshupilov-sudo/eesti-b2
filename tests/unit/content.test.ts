@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { validateContent } from '../../src/services/content/validate';
 import { exercises } from '../../src/services/content';
@@ -13,6 +13,7 @@ const grammar = read('data/taxonomy/grammar.json');
 function loadAll(): Record<string, unknown> {
   const out: Record<string, unknown> = {};
   for (const dir of ['lugemine', 'kuulamine', 'kirjutamine', 'grammatika', 'sonavara']) {
+    if (!existsSync(join(root, 'data', dir))) continue; // empty folders are not stored in git
     for (const f of readdirSync(join(root, 'data', dir)).filter((n) => n.endsWith('.json'))) {
       out[`data/${dir}/${f}`] = read(`data/${dir}/${f}`);
     }

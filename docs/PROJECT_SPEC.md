@@ -55,6 +55,6 @@ data/*.json ──► services/content (zod + перекрёстные пров�
 - Добавлен `src/engine/` — логика проверки отдельно от UI (тестируемость, будущий сервер).
 - Добавлены `src/exercises/dropdown/` (выпадающие списки — отдельный тип в v0.1); `writing/` пока нет — письмо в v0.6.
 - `src/services/content/` и `src/services/links/` вместо `services/eki` и `services/err`: интеграций пока нет, пустые папки не создавались. Появятся в v0.4/v0.5.
-- `data/taxonomy/` — справочники тем и грамматических категорий; `data/dictionary/` и `data/kuulamine/` пустые до v0.2/v0.4 (в git пустые папки не хранятся).
+- `data/taxonomy/` — справочники тем и грамматических категорий; `data/dictionary/` и `data/kuulamine/` содержат только README до v0.2/v0.4.
 - `public/icons`, `public/images`, `public/audio` не созданы: файлов пока нет. Аудио ERR на наш сервер загружаться не будет без разрешения.
 - `scripts/` — CLI-валидация данных.
