@@ -1,6 +1,6 @@
 {
   "id": "sonajarg-v2",
-  "version": 3,
+  "version": 4,
   "type": "sentence-builder",
   "title": {
     "et": "Sõnajärg: verb teisel kohal",
@@ -37,8 +37,8 @@
         "ru": "Вчера я ходил в магазин."
       },
       "explanation": {
-        "et": "Eesti neutraalses väitlauses on pöördverb teisel kohal. Kui lause algab määrusega (eile, homme), tuleb alus verbi järele: Eile käisin ma poes. Kõnekeeles kuuleb ka „Eile ma käisin“, kuid kirjakeeles ja eksamil kasuta verbi teisel kohal.",
-        "ru": "В нейтральном эстонском повествовательном предложении спрягаемый глагол стоит на втором месте. Если предложение начинается с обстоятельства (eile, homme), подлежащее идёт после глагола: Eile käisin ma poes. В разговорной речи встречается «Eile ma käisin», но в письменном языке и на экзамене ставьте глагол на второе место — это частая ошибка русскоязычных."
+        "et": "See harjutus treenib neutraalset kirjakeelset sõnajärge: väitlauses on pöördverb teisel kohal. Kui lause algab määrusega (eile, homme), tuleb alus verbi järele: Eile käisin ma poes. Kõnekeeles esineb ka järjestus „Eile ma käisin“ – see ei ole igas kontekstis vale, kuid ei vasta selle harjutuse eesmärgile.",
+        "ru": "Это упражнение тренирует нейтральный порядок слов письменного языка: в повествовательном предложении спрягаемый глагол стоит на втором месте. Если предложение начинается с обстоятельства (eile, homme), подлежащее идёт после глагола: Eile käisin ma poes. В разговорной речи встречается и «Eile ma käisin» — это не во всех контекстах ошибка, но цели данного упражнения такой порядок не соответствует. Он часто появляется под влиянием русского языка."
       }
     },
     {
@@ -61,8 +61,8 @@
         "ru": "Завтра мы идём в кино."
       },
       "explanation": {
-        "et": "Eesti neutraalses väitlauses on pöördverb teisel kohal. Kui lause algab määrusega (eile, homme), tuleb alus verbi järele: Eile käisin ma poes. Kõnekeeles kuuleb ka „Eile ma käisin“, kuid kirjakeeles ja eksamil kasuta verbi teisel kohal.",
-        "ru": "В нейтральном эстонском повествовательном предложении спрягаемый глагол стоит на втором месте. Если предложение начинается с обстоятельства (eile, homme), подлежащее идёт после глагола: Eile käisin ma poes. В разговорной речи встречается «Eile ma käisin», но в письменном языке и на экзамене ставьте глагол на второе место — это частая ошибка русскоязычных."
+        "et": "See harjutus treenib neutraalset kirjakeelset sõnajärge: väitlauses on pöördverb teisel kohal. Kui lause algab määrusega (eile, homme), tuleb alus verbi järele: Eile käisin ma poes. Kõnekeeles esineb ka järjestus „Eile ma käisin“ – see ei ole igas kontekstis vale, kuid ei vasta selle harjutuse eesmärgile.",
+        "ru": "Это упражнение тренирует нейтральный порядок слов письменного языка: в повествовательном предложении спрягаемый глагол стоит на втором месте. Если предложение начинается с обстоятельства (eile, homme), подлежащее идёт после глагола: Eile käisin ma poes. В разговорной речи встречается и «Eile ma käisin» — это не во всех контекстах ошибка, но цели данного упражнения такой порядок не соответствует. Он часто появляется под влиянием русского языка."
       }
     },
     {

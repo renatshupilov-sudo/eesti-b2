@@ -74,6 +74,9 @@ export function MistakesPage() {
             {filtered.map((m) => {
               const ex = getExercise(m.exerciseId);
               const resolved = isResolved(m);
+              // The stored answer belongs to an older or removed exercise: never present it as current.
+              const outdated = isOutdated(m, ex?.version);
+              const historical = outdated || !ex;
               return (
                 <li key={m.id}>
                   <Card className={cx('space-y-2 border-l-4', resolved ? 'border-l-green-600' : 'border-l-red-600')}>
@@ -84,7 +87,12 @@ export function MistakesPage() {
                       <Badge>{t.skills[m.skill]}</Badge>
                       <span className="text-sm text-slate-600 dark:text-slate-400">{ex ? ex.title.et : m.exerciseId}</span>
                     </div>
-                    {isOutdated(m, ex?.version) && (
+                    {!ex && (
+                      <p className="rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="mistake-removed">
+                        {t.mistakes.removed}
+                      </p>
+                    )}
+                    {outdated && (
                       <p className="rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="mistake-outdated">
                         {t.mistakes.outdated}
                       </p>
@@ -93,8 +101,8 @@ export function MistakesPage() {
                     <dl className="grid gap-1 text-sm sm:grid-cols-[10rem_1fr]">
                       <dt>{t.exercise.yourAnswer}</dt>
                       <dd lang="et" className="text-red-800 line-through dark:text-red-300">{m.given}</dd>
-                      <dt>{t.exercise.correctAnswer}</dt>
-                      <dd lang="et" className="font-semibold">{m.expected.join(' / ')}</dd>
+                      <dt>{historical ? t.mistakes.expectedOld : t.exercise.correctAnswer}</dt>
+                      <dd lang="et" className={historical ? 'text-slate-600 dark:text-slate-400' : 'font-semibold'} data-testid="mistake-expected">{m.expected.join(' / ')}</dd>
                       <dt>{t.mistakes.lastWrong}</dt>
                       <dd>{formatDate(m.lastWrongAt, lang)} · {fmt(t.mistakes.wrongTimes, { count: m.wrongCount })}</dd>
                     </dl>

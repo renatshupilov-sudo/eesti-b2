@@ -1,6 +1,6 @@
 {
   "id": "sidesonad-keeleope",
-  "version": 3,
+  "version": 4,
   "type": "drag-drop",
   "title": {
     "et": "Sidesõnad: miks ma õpin eesti keelt",
@@ -55,12 +55,16 @@
             "kuid"
           ],
           "explanation": {
-            "et": "Aga ja kuid väljendavad vastandust. Vastandavate sidesõnade aga, kuid, ent, vaid ette pannakse koma, ka lihtlauses: väike, aga tark.",
-            "ru": "«Aga» и «kuid» (но) выражают противопоставление. Перед противительными союзами aga, kuid, ent, vaid ставится запятая, даже в простом предложении: väike, aga tark."
+            "et": "Aga ja kuid väljendavad vastandust. Vastandavate sidesõnade aga, kuid, ent, vaid ette pannakse koma, ka lihtlauses: Oled väike, aga tubli.",
+            "ru": "«Aga» и «kuid» (но) выражают противопоставление. Перед противительными союзами aga, kuid, ent, vaid ставится запятая, даже в простом предложении: Oled väike, aga tubli."
           },
           "references": [
             {
               "sonaveeb": "aga"
+            },
+            {
+              "label": "EKI teatmik: Koma",
+              "url": "https://teatmik.eki.ee/teatmik/koma/"
             }
           ]
         }

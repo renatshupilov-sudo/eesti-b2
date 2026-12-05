@@ -21,9 +21,46 @@ describe('storage', () => {
     expect(migrate({ schemaVersion: 1, settings: { lang: 'de', theme: 'pink' } }).settings).toEqual({ lang: 'et', theme: 'system' });
   });
 
+  const goodAttempt = {
+    exerciseId: 'dd-test', exerciseVersion: 1, exerciseType: 'drag-drop', skill: 'grammatika', grammar: ['osastav'],
+    topic: 'igapaevaelu', date: '2026-12-05T10:00:00.000Z', total: 3, correct: 1, incorrect: 1, unanswered: 1,
+  };
+
   it('bounds history size', () => {
-    const attempts = Array.from({ length: MAX_ATTEMPTS + 50 }, () => ({}));
+    const attempts = Array.from({ length: MAX_ATTEMPTS + 50 }, () => goodAttempt);
     expect(migrate({ schemaVersion: 1, attempts }).attempts).toHaveLength(MAX_ATTEMPTS);
+  });
+
+  it('drops malformed records one by one and keeps the valid ones', () => {
+    const s = recordAttempt(defaultState(), dragDrop, evaluateExercise(dragDrop, { 'i1:g1': 'vend' }));
+    const good = Object.values(s.mistakes)[0]!;
+    const migrated = migrate({
+      schemaVersion: 1,
+      attempts: [
+        goodAttempt,
+        {},
+        { ...goodAttempt, date: 'yesterday' },
+        { ...goodAttempt, total: 99 },
+        { ...goodAttempt, skill: 'rääkimine' },
+        { ...goodAttempt, correct: -1, unanswered: 3 },
+        'x',
+        null,
+      ],
+      mistakes: {
+        [good.id]: good,
+        broken: { ...good, id: 'broken', lastWrongAt: 'not a date' },
+        mismatched: { ...good },
+        bad: 42,
+      },
+    });
+    expect(migrated.attempts).toEqual([goodAttempt]);
+    expect(Object.keys(migrated.mistakes)).toEqual([good.id]);
+  });
+
+  it('accepts mistake records from v0.1.0 without exerciseVersion', () => {
+    const s = recordAttempt(defaultState(), dragDrop, evaluateExercise(dragDrop, { 'i1:g1': 'vend' }));
+    const { exerciseVersion: _drop, ...old } = Object.values(s.mistakes)[0]!;
+    expect(Object.keys(migrate({ schemaVersion: 1, mistakes: { [old.id]: old } }).mistakes)).toEqual([old.id]);
   });
 
   it('returns false instead of throwing when storage is full', () => {
