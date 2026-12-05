@@ -1,4 +1,5 @@
-import { defaultState, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type StoredState } from './schema';
+import { defaultState, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
+import { attemptRecordSchema, mistakeRecordSchema } from './records';
 import type { Lang } from '../../types/content';
 
 /** Keeps history bounded so LocalStorage (≈5 MB) never fills up. */
@@ -39,9 +40,31 @@ export function migrate(raw: unknown, fallbackLang: Lang = 'et'): StoredState {
   return {
     schemaVersion: STORAGE_SCHEMA_VERSION,
     settings: { lang, theme },
-    attempts: Array.isArray(data.attempts) ? (data.attempts as StoredState['attempts']).slice(-MAX_ATTEMPTS) : [],
-    mistakes: isObject(data.mistakes) ? (data.mistakes as StoredState['mistakes']) : {},
+    attempts: sanitizeAttempts(data.attempts),
+    mistakes: sanitizeMistakes(data.mistakes),
   };
+}
+
+/** Keeps only well-formed attempt records (bounded to MAX_ATTEMPTS, newest kept). */
+export function sanitizeAttempts(raw: unknown): AttemptRecord[] {
+  if (!Array.isArray(raw)) return [];
+  const valid: AttemptRecord[] = [];
+  for (const item of raw) {
+    const r = attemptRecordSchema.safeParse(item);
+    if (r.success) valid.push(r.data);
+  }
+  return valid.slice(-MAX_ATTEMPTS);
+}
+
+/** Keeps only well-formed mistake records whose key matches their id. */
+export function sanitizeMistakes(raw: unknown): Record<string, MistakeRecord> {
+  if (!isObject(raw)) return {};
+  const out: Record<string, MistakeRecord> = {};
+  for (const [key, value] of Object.entries(raw)) {
+    const r = mistakeRecordSchema.safeParse(value);
+    if (r.success && r.data.id === key) out[key] = r.data;
+  }
+  return out;
 }
 
 function browserLang(): Lang {

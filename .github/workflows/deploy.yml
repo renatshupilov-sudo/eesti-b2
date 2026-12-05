@@ -31,9 +31,9 @@ jobs:
         run: npm test
       - name: Build
         run: npm run build
-      - name: Install Playwright Chromium
-        run: npx playwright install --with-deps chromium
-      - name: Browser tests (desktop + mobile)
+      - name: Install Playwright browsers (Chromium, WebKit)
+        run: npx playwright install --with-deps chromium webkit
+      - name: Browser tests (Chromium + WebKit, desktop + mobile)
         run: npm run test:e2e
       - name: Upload Playwright report
         if: failure()

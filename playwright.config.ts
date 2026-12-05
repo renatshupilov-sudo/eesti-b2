@@ -15,11 +15,18 @@ export default defineConfig({
   use: {
     baseURL: 'http://localhost:4173/eesti-b2/',
     trace: 'retain-on-failure',
-    launchOptions: { executablePath },
   },
   projects: [
     { name: 'desktop-chromium', use: { ...devices['Desktop Chrome'], launchOptions: { executablePath } } },
     { name: 'mobile-chromium', use: { ...devices['Pixel 7'], launchOptions: { executablePath } } },
+    // WebKit is the engine closest to Safari / iOS. Environments without WebKit
+    // binaries can skip it with PW_SKIP_WEBKIT=1 (CI always runs it).
+    ...(process.env.PW_SKIP_WEBKIT
+      ? []
+      : [
+          { name: 'desktop-webkit', use: { ...devices['Desktop Safari'] } },
+          { name: 'mobile-webkit', use: { ...devices['iPhone 15'] } },
+        ]),
   ],
   webServer: {
     command: 'npx vite preview --port 4173 --strictPort',
