@@ -5,6 +5,7 @@ import { loc } from '../i18n';
 import { Badge, Card, PageTitle } from '../components/ui';
 import { ExerciseList } from '../components/ExerciseList';
 import { GrammarLessons } from '../components/GrammarLessons';
+import { VocabularyCards } from '../components/VocabularyCards';
 import { KuulaminePage } from './KuulaminePage';
 
 function Planned({ items }: { items: string[] }) {
@@ -34,6 +35,8 @@ export function SectionPage({ section }: { section: Skill }) {
       {section === 'kirjutamine' && <p className="rounded-lg bg-amber-50 p-3 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100">{t.section.kirjutamineNote}</p>}
 
       {section === 'grammatika' && <GrammarLessons />}
+
+      {section === 'sonavara' && <VocabularyCards />}
 
       <section>
         <h2 className="mb-3 text-xl font-semibold">{t.section.exercisesTitle}</h2>

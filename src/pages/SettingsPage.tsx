@@ -24,7 +24,7 @@ function Choice<T extends string>({ name, value, options, onChange }: { name: st
 }
 
 export function SettingsPage() {
-  const { t, state, setLang, setTheme, reset, persistence } = useAppState();
+  const { t, lang, state, setLang, setTheme, reset, persistence } = useAppState();
   const [confirming, setConfirming] = useState(false);
   const [done, setDone] = useState(false);
 
@@ -64,6 +64,7 @@ export function SettingsPage() {
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold">{t.settings.data}</h2>
         <p className="text-sm text-slate-700 dark:text-slate-300">{t.settings.dataNote}</p>
+        <p className="text-sm text-slate-700 dark:text-slate-300">{lang === 'et' ? 'Edusammude kustutamine ei kustuta isiklikku sõnastikku. Sõnastikku saab eraldi tühjendada sõnavara lehel.' : 'Удаление прогресса не удаляет личный словарь. Его можно очистить отдельно на странице словаря.'}</p>
         {!confirming ? (
           <Button variant="secondary" onClick={() => { setConfirming(true); setDone(false); }}>
             {t.settings.reset}
