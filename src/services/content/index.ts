@@ -28,7 +28,7 @@ const validIds = new Set(
     .map(([, data]) => (data as { id?: string }).id),
 );
 
-export const exercises: Exercise[] = result.exercises.filter((e) => validIds.has(e.id));
+export const exercises: Exercise[] = result.exercises.filter((e) => validIds.has(e.id) && e.review.status !== 'draft' && e.review.status !== 'rejected');
 export const topics: TaxonomyEntry[] = result.topics;
 export const grammarCategories: TaxonomyEntry[] = result.grammar;
 export const contentIssues = result.issues;

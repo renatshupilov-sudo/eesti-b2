@@ -1,6 +1,6 @@
 {
   "id": "osastav-arvsona-jarel",
-  "version": 1,
+  "version": 2,
   "type": "drag-drop",
   "title": {
     "et": "Osastav arvsõna ja hulgasõna järel",
@@ -34,8 +34,8 @@
             "venda"
           ],
           "explanation": {
-            "et": "Põhiarvsõna (v.a üks) järel on nimisõna ainsuse osastavas: kaks venda, kolm õuna.",
-            "ru": "После количественного числительного (кроме «üks») существительное стоит в партитиве ед. ч.: kaks venda, kolm õuna. Ошибка «kaks vend» — калька с русского «два брата» в именительном."
+            "et": "Kui ühest suurem põhiarvsõna on nimetavas käändes, on loendatav nimisõna tavaliselt ainsuse osastavas: kaks venda, kolm õuna. Teistes käänetes: kahe vennaga, kolmele õpilasele.",
+            "ru": "При количественном числительном больше единицы в именительном падеже исчисляемое существительное обычно стоит в партитиве единственного числа: kaks venda, kolm õuna. В других падежах: kahe vennaga, kolmele õpilasele."
           },
           "references": [
             {
@@ -55,8 +55,8 @@
             "õuna"
           ],
           "explanation": {
-            "et": "Põhiarvsõna (v.a üks) järel on nimisõna ainsuse osastavas: kaks venda, kolm õuna.",
-            "ru": "После количественного числительного (кроме «üks») существительное стоит в партитиве ед. ч.: kaks venda, kolm õuna. Ошибка «kaks vend» — калька с русского «два брата» в именительном."
+            "et": "Kui ühest suurem põhiarvsõna on nimetavas käändes, on loendatav nimisõna tavaliselt ainsuse osastavas: kaks venda, kolm õuna. Teistes käänetes: kahe vennaga, kolmele õpilasele.",
+            "ru": "При количественном числительном больше единицы в именительном падеже исчисляемое существительное обычно стоит в партитиве единственного числа: kaks venda, kolm õuna. В других падежах: kahe vennaga, kolmele õpilasele."
           },
           "references": [
             {
@@ -91,8 +91,8 @@
             "õpilast"
           ],
           "explanation": {
-            "et": "Põhiarvsõna (v.a üks) järel on nimisõna ainsuse osastavas: kaks venda, kolm õuna.",
-            "ru": "После количественного числительного (кроме «üks») существительное стоит в партитиве ед. ч.: kaks venda, kolm õuna. Ошибка «kaks vend» — калька с русского «два брата» в именительном."
+            "et": "Kui ühest suurem põhiarvsõna on nimetavas käändes, on loendatav nimisõna tavaliselt ainsuse osastavas: kaks venda, kolm õuna. Teistes käänetes: kahe vennaga, kolmele õpilasele.",
+            "ru": "При количественном числительном больше единицы в именительном падеже исчисляемое существительное обычно стоит в партитиве единственного числа: kaks venda, kolm õuna. В других падежах: kahe vennaga, kolmele õpilasele."
           },
           "references": [
             {

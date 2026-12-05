@@ -1,6 +1,6 @@
 {
   "id": "sonajarg-v2",
-  "version": 1,
+  "version": 2,
   "type": "sentence-builder",
   "title": {
     "et": "Sõnajärg: verb teisel kohal",
@@ -29,7 +29,8 @@
         "eile käisin ma poes",
         "ma käisin eile poes",
         "ma käisin poes eile",
-        "poes käisin ma eile"
+        "poes käisin ma eile",
+        "eile ma käisin poes"
       ],
       "punctuation": ".",
       "translation": {
@@ -37,8 +38,8 @@
         "ru": "Вчера я ходил в магазин."
       },
       "explanation": {
-        "et": "Eesti jutustavas lauses on pöördverb tavaliselt teisel kohal. Kui lause algab muu sõnaga (eile, homme), tuleb alus verbi järele: Eile käisin ma …",
-        "ru": "В эстонском повествовательном предложении спрягаемый глагол обычно стоит на втором месте. Если предложение начинается с другого слова (eile, homme), подлежащее идёт после глагола: Eile käisin ma … Ошибка «Eile ma käisin» — калька с русского."
+        "et": "Eesti keeles on neutraalses väitlauses pöördverb sageli teisel kohal, kuid sõnajärg sõltub ka kontekstist ja rõhuasetusest. Ülesandes on loetletud mitu võimalikku varianti.",
+        "ru": "В нейтральном эстонском повествовательном предложении глагол часто стоит на втором месте, но порядок слов зависит от контекста и смыслового акцента. В задании предусмотрено несколько вариантов."
       }
     },
     {
@@ -53,7 +54,8 @@
         "homme läheme me kinno",
         "me läheme homme kinno",
         "me läheme kinno homme",
-        "kinno läheme me homme"
+        "kinno läheme me homme",
+        "homme me läheme kinno"
       ],
       "punctuation": ".",
       "translation": {
@@ -61,8 +63,8 @@
         "ru": "Завтра мы идём в кино."
       },
       "explanation": {
-        "et": "Eesti jutustavas lauses on pöördverb tavaliselt teisel kohal. Kui lause algab muu sõnaga (eile, homme), tuleb alus verbi järele: Eile käisin ma …",
-        "ru": "В эстонском повествовательном предложении спрягаемый глагол обычно стоит на втором месте. Если предложение начинается с другого слова (eile, homme), подлежащее идёт после глагола: Eile käisin ma … Ошибка «Eile ma käisin» — калька с русского."
+        "et": "Eesti keeles on neutraalses väitlauses pöördverb sageli teisel kohal, kuid sõnajärg sõltub ka kontekstist ja rõhuasetusest. Ülesandes on loetletud mitu võimalikku varianti.",
+        "ru": "В нейтральном эстонском повествовательном предложении глагол часто стоит на втором месте, но порядок слов зависит от контекста и смыслового акцента. В задании предусмотрено несколько вариантов."
       }
     },
     {
@@ -76,7 +78,8 @@
       ],
       "accepted": [
         "mul on täna palju tööd",
-        "täna on mul palju tööd"
+        "täna on mul palju tööd",
+        "mul on palju tööd täna"
       ],
       "punctuation": ".",
       "translation": {
@@ -84,8 +87,8 @@
         "ru": "У меня сегодня много работы."
       },
       "explanation": {
-        "et": "Omajalause (mul on …) järgib sama reeglit: verb on teisel kohal. Täna on mul palju tööd.",
-        "ru": "Посессивная конструкция (mul on … — у меня есть) подчиняется тому же правилу: глагол на втором месте. Täna on mul palju tööd."
+        "et": "Eesti keeles on neutraalses väitlauses pöördverb sageli teisel kohal, kuid sõnajärg sõltub ka kontekstist ja rõhuasetusest. Ülesandes on loetletud mitu võimalikku varianti.",
+        "ru": "В нейтральном эстонском повествовательном предложении глагол часто стоит на втором месте, но порядок слов зависит от контекста и смыслового акцента. В задании предусмотрено несколько вариантов."
       }
     },
     {

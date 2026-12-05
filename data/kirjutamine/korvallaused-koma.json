@@ -1,6 +1,6 @@
 {
   "id": "korvallaused-koma",
-  "version": 1,
+  "version": 2,
   "type": "sentence-builder",
   "title": {
     "et": "Kõrvallaused ja koma",
@@ -32,7 +32,8 @@
         "haige"
       ],
       "accepted": [
-        "ma ei tulnud tööle , sest olin haige"
+        "ma ei tulnud tööle , sest olin haige",
+        "ma ei tulnud tööle , sest haige olin"
       ],
       "punctuation": ".",
       "explanation": {
@@ -73,7 +74,10 @@
         "homme"
       ],
       "accepted": [
-        "ta ütles , et ta tuleb homme"
+        "ta ütles , et ta tuleb homme",
+        "ta ütles , et homme ta tuleb",
+        "ta ütles , et ta homme tuleb",
+        "ta ütles , et homme tuleb ta"
       ],
       "punctuation": ".",
       "explanation": {

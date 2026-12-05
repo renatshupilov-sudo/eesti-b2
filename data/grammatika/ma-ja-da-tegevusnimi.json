@@ -1,6 +1,6 @@
 {
   "id": "ma-ja-da-tegevusnimi",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "ma- või da-tegevusnimi?",
@@ -59,7 +59,7 @@
         },
         {
           "id": "b",
-          "text": "jooksta"
+          "text": "joosta"
         },
         {
           "id": "c",

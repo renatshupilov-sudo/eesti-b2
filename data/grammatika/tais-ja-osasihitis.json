@@ -1,6 +1,6 @@
 {
   "id": "tais-ja-osasihitis",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Täissihitis või osasihitis?",
@@ -33,8 +33,8 @@
             "raamatut"
           ],
           "explanation": {
-            "et": "Kui tegevus on lõpetatud ja objekt on tervikuna haaratud (nt läbi, valmis), on täissihitis: ainsuses omastav (raamatu, essee).",
-            "ru": "Если действие завершено и охватывает объект целиком (часто со словами läbi, valmis), используется полное дополнение: в ед. ч. — генитив (raamatu, essee)."
+            "et": "Selles jaatavas isikulises lauses väljendab lõpetatud tegevust ainsuse omastavas täissihitis. Teistes konstruktsioonides võib täissihitis olla nimetavas: Loe raamat läbi!",
+            "ru": "В данном утвердительном личном предложении завершённое действие выражено полным дополнением в генитиве единственного числа. В других конструкциях возможен номинатив: Loe raamat läbi!"
           },
           "references": [
             {
@@ -80,8 +80,8 @@
             "seda filmi"
           ],
           "explanation": {
-            "et": "Eitavas lauses on sihitis alati osastavas: ma ei näinud seda filmi.",
-            "ru": "В отрицательном предложении дополнение всегда стоит в партитиве: ma ei näinud seda filmi. Это одно из самых надёжных правил."
+            "et": "Eitava öeldise sihitis on üldjuhul osastavas: ma ei näinud seda filmi.",
+            "ru": "Дополнение при отрицательном сказуемом обычно стоит в партитиве: ma ei näinud seda filmi."
           }
         }
       ]
@@ -101,8 +101,8 @@
             "esseest"
           ],
           "explanation": {
-            "et": "Kui tegevus on lõpetatud ja objekt on tervikuna haaratud (nt läbi, valmis), on täissihitis: ainsuses omastav (raamatu, essee). Sõna essee omastav on essee.",
-            "ru": "Если действие завершено и охватывает объект целиком (часто со словами läbi, valmis), используется полное дополнение: в ед. ч. — генитив (raamatu, essee). Генитив слова essee совпадает с номинативом: essee."
+            "et": "Selles jaatavas isikulises lauses väljendab lõpetatud tegevust ainsuse omastavas täissihitis. Teistes konstruktsioonides võib täissihitis olla nimetavas: Loe raamat läbi!",
+            "ru": "В данном утвердительном личном предложении завершённое действие выражено полным дополнением в генитиве единственного числа. В других конструкциях возможен номинатив: Loe raamat läbi!"
           },
           "references": [
             {
@@ -127,8 +127,8 @@
             "oma tööga"
           ],
           "explanation": {
-            "et": "Tundeid väljendavad tegusõnad (armastama, vihkama, kartma) nõuavad alati osastavat: armastan oma tööd.",
-            "ru": "Глаголы чувств (armastama, vihkama, kartma) всегда требуют партитива: armastan oma tööd."
+            "et": "Tegusõna armastama puhul kasutatakse siin osastavat sihitist: armastan oma tööd.",
+            "ru": "В данной конструкции с глаголом armastama используется партитив: armastan oma tööd."
           },
           "references": [
             {

@@ -1,6 +1,6 @@
 {
   "id": "sidesonad-keeleope",
-  "version": 1,
+  "version": 2,
   "type": "drag-drop",
   "title": {
     "et": "Sidesõnad: miks ma õpin eesti keelt",
@@ -33,8 +33,8 @@
             "sest"
           ],
           "explanation": {
-            "et": "Sest seob põhjuse: miks otsustasin? – sest tahan suhelda. Sest-lause ei saa olla lause alguses.",
-            "ru": "«Sest» (потому что) вводит причину. Придаточное с «sest» не ставится в начало предложения — для этого используют «kuna»."
+            "et": "Sest väljendab siin põhjust ja järgneb pealausele: otsustasin õppida, sest tahan suhelda.",
+            "ru": "Sest здесь вводит причину и следует за главной частью: решил учиться, потому что хочу общаться."
           },
           "references": [
             {
@@ -55,8 +55,8 @@
             "kuid"
           ],
           "explanation": {
-            "et": "Aga (kuid) väljendab vastandust: alguses raske – nüüd lihtsam. Enne aga ja kuid on koma.",
-            "ru": "«Aga / kuid» (но) выражает противопоставление. Перед ними всегда ставится запятая."
+            "et": "Aga ja kuid väljendavad vastandust. Selles lauses eraldab koma osalauseid.",
+            "ru": "Aga и kuid выражают противопоставление. В данном предложении запятая разделяет части сложного предложения."
           },
           "references": [
             {

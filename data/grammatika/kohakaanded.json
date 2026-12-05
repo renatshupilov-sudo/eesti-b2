@@ -1,6 +1,6 @@
 {
   "id": "kohakaanded",
-  "version": 1,
+  "version": 2,
   "type": "fill-gaps",
   "title": {
     "et": "Kohakäänded: kus? kuhu? kust?",
@@ -22,7 +22,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Ma elan juba viis aastat {{g1}}.",
+      "text": "Olen {{g1}} elanud juba viis aastat.",
       "gaps": [
         {
           "id": "g1",

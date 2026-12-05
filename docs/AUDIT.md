@@ -23,3 +23,8 @@
 - Сопоставление через выпадающие списки, а не перетаскивание.
 - zod в клиентском бандле (увеличивает размер; точный вклад не измерялся).
 - TypeScript 7.0 (нативный компилятор) — актуальная стабильная версия на дату разработки.
+
+
+## v0.1.1 — ChatGPT review candidate
+
+Corrected joosta, locative example, numeral and object explanations, conjunction explanations and expanded sentence-order alternatives. Updated exercise versions. Excluded draft and rejected exercises from UI registry. Materials remain validated, not teacher-reviewed. Pending: independent linguistic review against EKI, storage hardening, version-aware mistakes, statistics, lazy loading, mobile drag scrolling, regression tests and cross-browser checks. No independent test execution yet. Do not merge before Claude review and CI.
