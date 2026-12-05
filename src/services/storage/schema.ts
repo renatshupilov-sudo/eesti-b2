@@ -8,6 +8,9 @@ import type { ExerciseType, Lang, Skill } from '../../types/content';
 export const STORAGE_KEY = 'eesti-b2:state';
 export const STORAGE_SCHEMA_VERSION = 1;
 
+/** Canonical key of a mistake record. */
+export const mistakeId = (exerciseId: string, slotKey: string) => `${exerciseId}::${slotKey}`;
+
 export type ThemePreference = 'light' | 'dark' | 'system';
 
 export interface Settings {

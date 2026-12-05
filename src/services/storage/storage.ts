@@ -1,4 +1,4 @@
-import { defaultState, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
+import { defaultState, mistakeId, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
 import { attemptRecordSchema, mistakeRecordSchema } from './records';
 import type { Lang } from '../../types/content';
 
@@ -17,17 +17,39 @@ function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
 }
 
-/** Upgrades and sanitises unknown stored data. Never throws. */
-export function migrate(raw: unknown, fallbackLang: Lang = 'et'): StoredState {
+/**
+ * How stored data was read:
+ * - `empty`: nothing stored yet;
+ * - `ok`: read (and possibly upgraded) successfully;
+ * - `newer`: written by a newer app version (or no migration path) — the raw data
+ *   must not be overwritten until the user explicitly resets progress;
+ * - `corrupt`: unreadable; the raw text is copied to BACKUP_KEY before any write;
+ * - `unavailable`: the browser refuses access to LocalStorage.
+ */
+export type LoadStatus = 'empty' | 'ok' | 'newer' | 'corrupt' | 'unavailable';
+
+export interface LoadResult {
+  state: StoredState;
+  status: LoadStatus;
+}
+
+/** Where unreadable stored data is kept so it is never silently lost. */
+export const BACKUP_KEY = `${STORAGE_KEY}:backup`;
+
+/** Upgrades and sanitises unknown stored data and reports what happened. Never throws. */
+export function migrateWithStatus(raw: unknown, fallbackLang: Lang = 'et'): LoadResult {
   const fresh = defaultState(fallbackLang);
-  if (!isObject(raw) || typeof raw.schemaVersion !== 'number') return fresh;
+  if (!isObject(raw) || typeof raw.schemaVersion !== 'number' || !Number.isInteger(raw.schemaVersion) || raw.schemaVersion < 1) {
+    return { state: fresh, status: 'corrupt' };
+  }
 
   let data: Record<string, unknown> = raw;
   let version = raw.schemaVersion;
-  if (version > STORAGE_SCHEMA_VERSION) return fresh; // written by a newer app version; do not guess
+  // Written by a newer app version: do not guess, and do not overwrite (see LoadStatus).
+  if (version > STORAGE_SCHEMA_VERSION) return { state: fresh, status: 'newer' };
   while (version < STORAGE_SCHEMA_VERSION) {
     const step = migrations[version];
-    if (!step) return fresh;
+    if (!step) return { state: fresh, status: 'newer' };
     data = step(data);
     version++;
   }
@@ -38,11 +60,19 @@ export function migrate(raw: unknown, fallbackLang: Lang = 'et'): StoredState {
     settings.theme === 'light' || settings.theme === 'dark' || settings.theme === 'system' ? settings.theme : 'system';
 
   return {
-    schemaVersion: STORAGE_SCHEMA_VERSION,
-    settings: { lang, theme },
-    attempts: sanitizeAttempts(data.attempts),
-    mistakes: sanitizeMistakes(data.mistakes),
+    state: {
+      schemaVersion: STORAGE_SCHEMA_VERSION,
+      settings: { lang, theme },
+      attempts: sanitizeAttempts(data.attempts),
+      mistakes: sanitizeMistakes(data.mistakes),
+    },
+    status: 'ok',
   };
+}
+
+/** Upgrades and sanitises unknown stored data. Never throws. */
+export function migrate(raw: unknown, fallbackLang: Lang = 'et'): StoredState {
+  return migrateWithStatus(raw, fallbackLang).state;
 }
 
 /** Keeps only well-formed attempt records (bounded to MAX_ATTEMPTS, newest kept). */
@@ -56,13 +86,17 @@ export function sanitizeAttempts(raw: unknown): AttemptRecord[] {
   return valid.slice(-MAX_ATTEMPTS);
 }
 
-/** Keeps only well-formed mistake records whose key matches their id. */
+/**
+ * Keeps only well-formed mistake records stored under their canonical key
+ * `${exerciseId}::${slotKey}`. The result has no prototype, so keys such as
+ * "__proto__" from tampered data can never touch Object.prototype.
+ */
 export function sanitizeMistakes(raw: unknown): Record<string, MistakeRecord> {
-  if (!isObject(raw)) return {};
-  const out: Record<string, MistakeRecord> = {};
+  const out: Record<string, MistakeRecord> = Object.create(null);
+  if (!isObject(raw)) return out;
   for (const [key, value] of Object.entries(raw)) {
     const r = mistakeRecordSchema.safeParse(value);
-    if (r.success && r.data.id === key) out[key] = r.data;
+    if (r.success && r.data.id === key && key === mistakeId(r.data.exerciseId, r.data.slotKey)) out[key] = r.data;
   }
   return out;
 }
@@ -72,19 +106,67 @@ function browserLang(): Lang {
   return 'et';
 }
 
-export function loadState(storage: Storage | undefined = globalThis.localStorage): StoredState {
-  try {
-    const text = storage?.getItem(STORAGE_KEY);
-    if (!text) return defaultState(browserLang());
-    return migrate(JSON.parse(text), browserLang());
-  } catch {
-    return defaultState(browserLang());
-  }
+/** A Storage object, null/undefined for "no storage", or a function that returns one. */
+export type StorageSource = Storage | null | undefined | (() => Storage | null | undefined);
+
+/**
+ * Reading `globalThis.localStorage` itself throws a SecurityError when the
+ * browser blocks storage (e.g. Safari with all cookies blocked, sandboxed
+ * iframes), so it is resolved lazily, inside try/catch.
+ */
+const defaultStorage = (): Storage | undefined => globalThis.localStorage;
+
+function resolve(source: StorageSource): Storage | null | undefined {
+  return typeof source === 'function' ? source() : source;
 }
 
-export function saveState(state: StoredState, storage: Storage | undefined = globalThis.localStorage): boolean {
+export function loadStateWithStatus(source: StorageSource = defaultStorage): LoadResult {
+  const lang = browserLang();
+  let storage: Storage | null | undefined;
   try {
-    storage?.setItem(STORAGE_KEY, JSON.stringify(state));
+    storage = resolve(source);
+  } catch {
+    return { state: defaultState(lang), status: 'unavailable' };
+  }
+  if (!storage) return { state: defaultState(lang), status: 'unavailable' };
+
+  let text: string | null;
+  try {
+    text = storage.getItem(STORAGE_KEY);
+  } catch {
+    return { state: defaultState(lang), status: 'unavailable' };
+  }
+  if (!text) return { state: defaultState(lang), status: 'empty' };
+
+  let parsed: unknown;
+  try {
+    parsed = JSON.parse(text);
+  } catch {
+    parsed = undefined;
+  }
+  const result = migrateWithStatus(parsed, lang);
+  if (result.status === 'corrupt') {
+    // Keep the unreadable text so it can still be recovered by hand. If even the
+    // backup cannot be written, treat the data like `newer`: never overwrite it.
+    try {
+      storage.setItem(BACKUP_KEY, text);
+    } catch {
+      return { state: result.state, status: 'newer' };
+    }
+  }
+  return result;
+}
+
+export function loadState(source: StorageSource = defaultStorage): StoredState {
+  return loadStateWithStatus(source).state;
+}
+
+/** Returns false when nothing was saved (no storage, blocked storage, quota exceeded). */
+export function saveState(state: StoredState, source: StorageSource = defaultStorage): boolean {
+  try {
+    const storage = resolve(source);
+    if (!storage) return false;
+    storage.setItem(STORAGE_KEY, JSON.stringify(state));
     return true;
   } catch {
     // Private mode or quota exceeded: the app keeps working in memory.
