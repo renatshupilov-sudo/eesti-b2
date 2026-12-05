@@ -27,6 +27,13 @@ function renderPlayer(id: string) {
   return ex;
 }
 
+function firstGapExplanationEt(id: string): string {
+  const ex = getExercise(id);
+  if (!ex || !('items' in ex)) throw new Error(id);
+  const item = ex.items[0] as { gaps?: { explanation: { et: string } }[] };
+  return item.gaps?.[0]?.explanation.et ?? '';
+}
+
 const chip = (word: string) => within(screen.getByTestId('word-bank')).getByRole('button', { name: word });
 
 describe('drag and drop exercise', () => {
@@ -61,7 +68,8 @@ describe('drag and drop exercise', () => {
     expect(gap1).toHaveAccessibleName(/Vale/);
     const explanations = screen.getByTestId('explanations');
     expect(explanations).toHaveTextContent('venda');
-    expect(explanations).toHaveTextContent('Põhiarvsõna');
+    // compare with the data, not with a hard-coded wording that content editors may change
+    expect(explanations).toHaveTextContent(firstGapExplanationEt('osastav-arvsona-jarel'));
     // inputs locked after checking
     expect(gap1).toBeDisabled();
 

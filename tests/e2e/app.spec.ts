@@ -46,7 +46,9 @@ test('drag and drop with the mouse, check, explanation', async ({ page, isMobile
   await bank.getByRole('button', { name: 'vend', exact: true }).dragTo(gap);
   await page.getByRole('button', { name: 'Kontrolli' }).click();
   await expect(page.getByTestId('result-line')).toContainText('0 / 5');
-  await expect(page.getByTestId('explanations')).toContainText('Põhiarvsõna');
+  // wording comes from data/grammatika/osastav-arvsona-jarel.json; only check the explanation block exists
+  await expect(page.getByTestId('explanations')).toContainText('venda');
+  await expect(page.getByTestId('explanations').locator('li').first()).toContainText(/Selgitus/);
 });
 
 test('tap mode works on touch screens', async ({ page, isMobile }) => {
