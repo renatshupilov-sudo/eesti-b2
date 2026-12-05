@@ -1,6 +1,6 @@
 {
   "id": "umbisikuline-tegumood",
-  "version": 1,
+  "version": 2,
   "type": "fill-gaps",
   "title": {
     "et": "Umbisikuline tegumood",
@@ -28,8 +28,8 @@
           ],
           "base": "tähistama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Здесь настоящее время: tähistatakse (празднуют)."
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Siin on olevik: tähistatakse.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Здесь настоящее время: tähistatakse (празднуют)."
           }
         }
       ]
@@ -45,8 +45,8 @@
           ],
           "base": "ehitama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. «Eelmisel aastal» — прошедшее время: ehitati (построили)."
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Eelmisel aastal – lihtminevik: ehitati.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). «Eelmisel aastal» — прошедшее время: ehitati (построили)."
           }
         }
       ]
@@ -62,8 +62,8 @@
           ],
           "base": "suitsetama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Отрицание: ei suitsetata (здесь не курят)."
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Siin on eitus olevikus: ei suitsetata.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Отрицание: ei suitsetata (здесь не курят)."
           }
         }
       ]
@@ -79,8 +79,8 @@
           ],
           "base": "saatma",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da. Saatma: saadetakse – saadeti.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Saatma: saadetakse — saadeti (отправили)."
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Saatma: saadetakse – saadeti.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Saatma: saadetakse — saadeti (отправили)."
           },
           "references": [
             {
@@ -101,8 +101,8 @@
           ],
           "base": "küpsetama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Настоящее время: küpsetatakse (пекут)."
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Siin on olevik: küpsetatakse.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Настоящее время: küpsetatakse (пекут)."
           }
         }
       ]
@@ -118,8 +118,8 @@
           ],
           "base": "avaldama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da. Tulevikku väljendatakse eesti keeles tavaliselt olevikuga.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Будущее время в эстонском обычно выражается настоящим: avaldatakse (опубликуют)."
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Tulevikku väljendatakse eesti keeles tavaliselt olevikuga.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Будущее время в эстонском обычно выражается настоящим: avaldatakse (опубликуют)."
           }
         }
       ]

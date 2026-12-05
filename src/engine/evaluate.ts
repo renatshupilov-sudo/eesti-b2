@@ -1,5 +1,5 @@
 import type { Exercise, Localized, Reference } from '../types/content';
-import { isAccepted, sentenceKey, joinTokens } from './normalize';
+import { capitalizeFirst, formatSentence, isAccepted, sentenceKey } from './normalize';
 
 export type SlotStatus = 'correct' | 'incorrect' | 'unanswered';
 
@@ -93,8 +93,14 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           key: item.id,
           itemId: item.id,
           status: status(given, ok),
-          given,
-          expected: item.accepted.map((a) => joinTokens(a.split(' '))),
+          given: given ? capitalizeFirst(given) + item.punctuation : null,
+          // Display form: restore token case (proper nouns), capitalise, add final punctuation.
+          expected: item.accepted.map((a) =>
+            formatSentence(
+              a.split(' ').map((w) => item.tokens.find((t) => t.toLocaleLowerCase('et') === w.toLocaleLowerCase('et')) ?? w),
+              item.punctuation,
+            ),
+          ),
           context: item.tokens.join(' / '),
           explanation: item.explanation,
           hint: item.hint,

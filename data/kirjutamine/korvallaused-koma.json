@@ -1,6 +1,6 @@
 {
   "id": "korvallaused-koma",
-  "version": 2,
+  "version": 3,
   "type": "sentence-builder",
   "title": {
     "et": "Kõrvallaused ja koma",
@@ -32,13 +32,12 @@
         "haige"
       ],
       "accepted": [
-        "ma ei tulnud tööle , sest olin haige",
-        "ma ei tulnud tööle , sest haige olin"
+        "ma ei tulnud tööle , sest olin haige"
       ],
       "punctuation": ".",
       "explanation": {
-        "et": "Sest-kõrvallause tuleb pealause järele ja enne sest on koma.",
-        "ru": "Придаточное с «sest» идёт после главного, перед «sest» ставится запятая. Начать предложение с «sest» нельзя (вместо этого: Kuna olin haige, …)."
+        "et": "Sest-kõrvallause tuleb pealause järele ja enne sest on koma. Lauset ei alustata sõnaga sest; põhjuse võib ette tuua kuna-lausega: Kuna olin haige, ei tulnud ma tööle.",
+        "ru": "Придаточное с «sest» идёт после главного, перед «sest» ставится запятая. Начинать предложение с «sest» не принято; причину в начале выражают через «kuna»: Kuna olin haige, ei tulnud ma tööle."
       }
     },
     {
@@ -75,14 +74,12 @@
       ],
       "accepted": [
         "ta ütles , et ta tuleb homme",
-        "ta ütles , et homme ta tuleb",
-        "ta ütles , et ta homme tuleb",
-        "ta ütles , et homme tuleb ta"
+        "ta ütles , et ta homme tuleb"
       ],
       "punctuation": ".",
       "explanation": {
-        "et": "Et-lause edastab kaudset kõnet. Enne et on koma.",
-        "ru": "Придаточное с «et» (что) передаёт косвенную речь. Перед «et» всегда ставится запятая."
+        "et": "Siin edastab et-lause kaudset kõnet. Kõrvallause eraldatakse pealausest komaga, seega on enne et koma.",
+        "ru": "Здесь придаточное с «et» передаёт косвенную речь. Придаточное отделяется от главного запятой, поэтому перед «et» ставится запятая."
       }
     },
     {

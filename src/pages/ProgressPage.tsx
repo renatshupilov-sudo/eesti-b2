@@ -3,6 +3,7 @@ import { loc } from '../i18n';
 import { getExercise, grammarName, topicName } from '../services/content';
 import { overallStats, problemCategories, statsByGrammar, statsBySkill } from '../services/storage/stats';
 import { Card, PageTitle } from '../components/ui';
+import { formatDate } from '../utils/date';
 
 function Stat({ label, value, testId }: { label: string; value: string | number; testId?: string }) {
   return (
@@ -16,7 +17,6 @@ function Stat({ label, value, testId }: { label: string; value: string | number;
 export function ProgressPage() {
   const { t, lang, state } = useAppState();
   const overall = overallStats(state.attempts);
-  const dateFmt = new Intl.DateTimeFormat(lang === 'ru' ? 'ru-RU' : 'et-EE', { dateStyle: 'medium', timeStyle: 'short' });
 
   if (state.attempts.length === 0) {
     return (
@@ -80,7 +80,7 @@ export function ProgressPage() {
             <li key={`${a.date}-${i}`} className="flex flex-wrap justify-between gap-2 border-b border-slate-100 py-1 dark:border-slate-800">
               <span lang="et">{getExercise(a.exerciseId)?.title.et ?? a.exerciseId}</span>
               <span className="text-slate-600 dark:text-slate-400">
-                {a.correct}/{a.total} · {dateFmt.format(new Date(a.date))}
+                {a.correct}/{a.total} · {formatDate(a.date, lang)}
               </span>
             </li>
           ))}

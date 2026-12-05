@@ -1,6 +1,6 @@
 {
   "id": "tais-ja-osasihitis",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Täissihitis või osasihitis?",
@@ -33,8 +33,8 @@
             "raamatut"
           ],
           "explanation": {
-            "et": "Selles jaatavas isikulises lauses väljendab lõpetatud tegevust ainsuse omastavas täissihitis. Teistes konstruktsioonides võib täissihitis olla nimetavas: Loe raamat läbi!",
-            "ru": "В данном утвердительном личном предложении завершённое действие выражено полным дополнением в генитиве единственного числа. В других конструкциях возможен номинатив: Loe raamat läbi!"
+            "et": "Tegevus on lõpetatud (läbi), seepärast on täissihitis – ainsuses omastav: raamatu. Käskivas kõneviisis on täissihitis nimetavas: Loe raamat läbi!",
+            "ru": "Действие завершено (läbi), поэтому полное дополнение — в единственном числе генитив: raamatu. В повелительном наклонении полное дополнение стоит в номинативе: Loe raamat läbi!"
           },
           "references": [
             {
@@ -101,8 +101,8 @@
             "esseest"
           ],
           "explanation": {
-            "et": "Selles jaatavas isikulises lauses väljendab lõpetatud tegevust ainsuse omastavas täissihitis. Teistes konstruktsioonides võib täissihitis olla nimetavas: Loe raamat läbi!",
-            "ru": "В данном утвердительном личном предложении завершённое действие выражено полным дополнением в генитиве единственного числа. В других конструкциях возможен номинатив: Loe raamat läbi!"
+            "et": "Tegevus on lõpetatud (valmis), seepärast on täissihitis – ainsuses omastav. Sõna essee omastav on samuti essee, nii et vorm näeb välja nagu nimetav.",
+            "ru": "Действие завершено (valmis), поэтому полное дополнение — генитив единственного числа. У слова essee генитив совпадает с номинативом: essee, поэтому форма выглядит как именительный падеж."
           },
           "references": [
             {
@@ -127,8 +127,8 @@
             "oma tööga"
           ],
           "explanation": {
-            "et": "Tegusõna armastama puhul kasutatakse siin osastavat sihitist: armastan oma tööd.",
-            "ru": "В данной конструкции с глаголом armastama используется партитив: armastan oma tööd."
+            "et": "Tunnet väljendavad tegusõnad (armastama, vihkama, kartma, austama) nõuavad alati osasihitist, sest tegevusel pole lõpptulemust: armastan oma tööd.",
+            "ru": "Глаголы чувств (armastama, vihkama, kartma, austama) всегда требуют частичного дополнения (партитив), потому что у действия нет результата: armastan oma tööd."
           },
           "references": [
             {
@@ -140,7 +140,7 @@
     },
     {
       "id": "i6",
-      "text": "Ehitajad ehitavad praegu {{g6}}.",
+      "text": "Töölised ehitavad praegu {{g6}}.",
       "gaps": [
         {
           "id": "g6",

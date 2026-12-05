@@ -148,6 +148,7 @@ export const et = {
     lastWrong: 'Viimati valesti',
     practiceAgain: 'Harjuta uuesti',
     count: 'Vigu kokku: {total}, parandamata: {open}',
+    outdated: 'Harjutust on pärast seda muudetud. Õige vastus võib olla teine – tee harjutus uuesti.',
   },
   progress: {
     title: 'Minu edusammud',

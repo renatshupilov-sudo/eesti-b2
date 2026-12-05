@@ -37,6 +37,11 @@ export interface MistakeRecord {
   id: string;
   exerciseId: string;
   exerciseType: ExerciseType;
+  /**
+   * Version of the exercise when the mistake was last recorded. Optional because
+   * records written by v0.1.0 lack it (no schema bump needed: absent = unknown).
+   */
+  exerciseVersion?: number;
   skill: Skill;
   slotKey: string;
   context: string;

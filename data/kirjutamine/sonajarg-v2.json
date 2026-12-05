@@ -1,6 +1,6 @@
 {
   "id": "sonajarg-v2",
-  "version": 2,
+  "version": 3,
   "type": "sentence-builder",
   "title": {
     "et": "Sõnajärg: verb teisel kohal",
@@ -29,8 +29,7 @@
         "eile käisin ma poes",
         "ma käisin eile poes",
         "ma käisin poes eile",
-        "poes käisin ma eile",
-        "eile ma käisin poes"
+        "poes käisin ma eile"
       ],
       "punctuation": ".",
       "translation": {
@@ -38,8 +37,8 @@
         "ru": "Вчера я ходил в магазин."
       },
       "explanation": {
-        "et": "Eesti keeles on neutraalses väitlauses pöördverb sageli teisel kohal, kuid sõnajärg sõltub ka kontekstist ja rõhuasetusest. Ülesandes on loetletud mitu võimalikku varianti.",
-        "ru": "В нейтральном эстонском повествовательном предложении глагол часто стоит на втором месте, но порядок слов зависит от контекста и смыслового акцента. В задании предусмотрено несколько вариантов."
+        "et": "Eesti neutraalses väitlauses on pöördverb teisel kohal. Kui lause algab määrusega (eile, homme), tuleb alus verbi järele: Eile käisin ma poes. Kõnekeeles kuuleb ka „Eile ma käisin“, kuid kirjakeeles ja eksamil kasuta verbi teisel kohal.",
+        "ru": "В нейтральном эстонском повествовательном предложении спрягаемый глагол стоит на втором месте. Если предложение начинается с обстоятельства (eile, homme), подлежащее идёт после глагола: Eile käisin ma poes. В разговорной речи встречается «Eile ma käisin», но в письменном языке и на экзамене ставьте глагол на второе место — это частая ошибка русскоязычных."
       }
     },
     {
@@ -54,8 +53,7 @@
         "homme läheme me kinno",
         "me läheme homme kinno",
         "me läheme kinno homme",
-        "kinno läheme me homme",
-        "homme me läheme kinno"
+        "kinno läheme me homme"
       ],
       "punctuation": ".",
       "translation": {
@@ -63,8 +61,8 @@
         "ru": "Завтра мы идём в кино."
       },
       "explanation": {
-        "et": "Eesti keeles on neutraalses väitlauses pöördverb sageli teisel kohal, kuid sõnajärg sõltub ka kontekstist ja rõhuasetusest. Ülesandes on loetletud mitu võimalikku varianti.",
-        "ru": "В нейтральном эстонском повествовательном предложении глагол часто стоит на втором месте, но порядок слов зависит от контекста и смыслового акцента. В задании предусмотрено несколько вариантов."
+        "et": "Eesti neutraalses väitlauses on pöördverb teisel kohal. Kui lause algab määrusega (eile, homme), tuleb alus verbi järele: Eile käisin ma poes. Kõnekeeles kuuleb ka „Eile ma käisin“, kuid kirjakeeles ja eksamil kasuta verbi teisel kohal.",
+        "ru": "В нейтральном эстонском повествовательном предложении спрягаемый глагол стоит на втором месте. Если предложение начинается с обстоятельства (eile, homme), подлежащее идёт после глагола: Eile käisin ma poes. В разговорной речи встречается «Eile ma käisin», но в письменном языке и на экзамене ставьте глагол на второе место — это частая ошибка русскоязычных."
       }
     },
     {
@@ -78,8 +76,7 @@
       ],
       "accepted": [
         "mul on täna palju tööd",
-        "täna on mul palju tööd",
-        "mul on palju tööd täna"
+        "täna on mul palju tööd"
       ],
       "punctuation": ".",
       "translation": {
@@ -87,8 +84,8 @@
         "ru": "У меня сегодня много работы."
       },
       "explanation": {
-        "et": "Eesti keeles on neutraalses väitlauses pöördverb sageli teisel kohal, kuid sõnajärg sõltub ka kontekstist ja rõhuasetusest. Ülesandes on loetletud mitu võimalikku varianti.",
-        "ru": "В нейтральном эстонском повествовательном предложении глагол часто стоит на втором месте, но порядок слов зависит от контекста и смыслового акцента. В задании предусмотрено несколько вариантов."
+        "et": "Omajalause (mul on …) järgib sama reeglit: kui lause algab määrusega, on verb teisel kohal: Täna on mul palju tööd.",
+        "ru": "Посессивная конструкция (mul on … — у меня есть) подчиняется тому же правилу: если предложение начинается с обстоятельства, глагол на втором месте: Täna on mul palju tööd."
       }
     },
     {
@@ -101,8 +98,8 @@
         "käinud"
       ],
       "accepted": [
-        "kas sa oled saaremaal käinud",
-        "kas sa oled käinud saaremaal"
+        "kas sa oled Saaremaal käinud",
+        "kas sa oled käinud Saaremaal"
       ],
       "punctuation": "?",
       "translation": {

@@ -33,7 +33,10 @@ export function isPublished(e: Exercise): boolean {
   return e.review.status !== 'draft' && e.review.status !== 'rejected';
 }
 
-export const exercises: Exercise[] = result.exercises.filter((e) => validIds.has(e.id) && isPublished(e));
+/** In `npm run dev` authors see drafts too (marked in the UI), so they can try them before validating. */
+const SHOW_UNPUBLISHED = import.meta.env.DEV && import.meta.env.MODE !== 'test';
+
+export const exercises: Exercise[] = result.exercises.filter((e) => validIds.has(e.id) && (isPublished(e) || SHOW_UNPUBLISHED));
 export const topics: TaxonomyEntry[] = result.topics;
 export const grammarCategories: TaxonomyEntry[] = result.grammar;
 export const contentIssues = result.issues;

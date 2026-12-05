@@ -3,7 +3,8 @@ import { useAppState } from '../hooks/useAppState';
 import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt, loc } from '../i18n';
 import { getExercise, grammarName } from '../services/content';
-import { isResolved } from '../services/storage/progress';
+import { isOutdated, isResolved } from '../services/storage/progress';
+import { formatDate } from '../utils/date';
 import { Badge, Card, PageTitle, cx } from '../components/ui';
 import { SKILLS, type Skill } from '../types/content';
 
@@ -29,7 +30,6 @@ export function MistakesPage() {
       (status === 'all' || (status === 'resolved' ? isResolved(m) : !isResolved(m))),
   );
   const openCount = all.filter((m) => !isResolved(m)).length;
-  const dateFmt = new Intl.DateTimeFormat(lang === 'ru' ? 'ru-RU' : 'et-EE', { dateStyle: 'medium', timeStyle: 'short' });
 
   return (
     <div className="space-y-6">
@@ -84,6 +84,11 @@ export function MistakesPage() {
                       <Badge>{t.skills[m.skill]}</Badge>
                       <span className="text-sm text-slate-600 dark:text-slate-400">{ex ? ex.title.et : m.exerciseId}</span>
                     </div>
+                    {isOutdated(m, ex?.version) && (
+                      <p className="rounded-lg bg-amber-50 p-2 text-sm text-amber-900 dark:bg-amber-950 dark:text-amber-100" data-testid="mistake-outdated">
+                        {t.mistakes.outdated}
+                      </p>
+                    )}
                     <p className="font-medium" lang="et">{m.context}</p>
                     <dl className="grid gap-1 text-sm sm:grid-cols-[10rem_1fr]">
                       <dt>{t.exercise.yourAnswer}</dt>
@@ -91,7 +96,7 @@ export function MistakesPage() {
                       <dt>{t.exercise.correctAnswer}</dt>
                       <dd lang="et" className="font-semibold">{m.expected.join(' / ')}</dd>
                       <dt>{t.mistakes.lastWrong}</dt>
-                      <dd>{dateFmt.format(new Date(m.lastWrongAt))} · {fmt(t.mistakes.wrongTimes, { count: m.wrongCount })}</dd>
+                      <dd>{formatDate(m.lastWrongAt, lang)} · {fmt(t.mistakes.wrongTimes, { count: m.wrongCount })}</dd>
                     </dl>
                     {ex && (
                       <a href={href(ROUTES.exercise(ex.id))} className="inline-flex min-h-11 items-center rounded-lg border border-slate-300 px-4 text-sm font-semibold hover:bg-slate-100 dark:border-slate-600 dark:hover:bg-slate-800">

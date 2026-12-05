@@ -1,6 +1,6 @@
 {
   "id": "tegusonade-rektsioon",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Tegusõnade rektsioon",
@@ -112,7 +112,7 @@
           ],
           "explanation": {
             "et": "Kartma keda? mida? – osastav: kardavad pimedust.",
-            "ru": "Kartma keda? mida? — партитив: kardavad pimedust. Не калькируйте русское «боятся чего» (элатив pimedusest здесь неверен)."
+            "ru": "Kartma keda? mida? — партитив: kardavad pimedust. Не переносите русское «бояться чего»: элатив pimedusest здесь неверен."
           },
           "references": [
             {

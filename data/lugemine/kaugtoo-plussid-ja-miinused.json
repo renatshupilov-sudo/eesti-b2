@@ -1,6 +1,6 @@
 {
   "id": "kaugtoo-plussid-ja-miinused",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Kaugtöö plussid ja miinused",
@@ -46,7 +46,7 @@
       "correct": "a",
       "explanation": {
         "et": "Tekstis öeldakse: „Kaugtöö säästab aega, sest tööle ja koju sõitmine jääb ära.“",
-        "ru": "В тексте сказано: удалёнка экономит время, потому что не нужно ездить на работу и обратно («sõitmine jääb ära»)."
+        "ru": "В тексте сказано: удалённая работа экономит время, потому что не нужно ездить на работу и обратно («sõitmine jääb ära»)."
       }
     },
     {
@@ -144,7 +144,7 @@
         },
         {
           "id": "c",
-          "text": "Kõige parem on kodu- ja kontoritööd kombineerida."
+          "text": "Kõige parem on kombineerida kodus ja kontoris töötamist."
         },
         {
           "id": "d",

@@ -49,7 +49,33 @@ describe('content regressions', () => {
     expect(r.slice(0, 3).map((x) => x.status)).toEqual(['correct', 'correct', 'correct']);
   });
 
-  // Owner decision pending (audit of PR #1): the exercise is titled "verb teisel kohal",
-  // but PR #1 accepts V3 orders. Enable this test once the decision is applied.
-  it.todo('does not accept V3 orders "eile ma käisin poes" / "homme me läheme kinno" in the V2 exercise');
+  // Audit of PR #1: the exercise is titled "verb teisel kohal", so V3 orders must stay wrong.
+  it('does not accept V3 orders in the V2 exercise', () => {
+    const ex = getExercise('sonajarg-v2') as Exercise;
+    const r = evaluateExercise(ex, { s1: 'eile ma käisin poes', s2: 'homme me läheme kinno', s3: 'mul on palju tööd täna' });
+    expect(r.slice(0, 3).map((x) => x.status)).toEqual(['incorrect', 'incorrect', 'incorrect']);
+  });
+
+  it('shows correct sentences capitalised, with punctuation and proper-noun case', () => {
+    const ex = getExercise('sonajarg-v2') as Exercise;
+    const s4 = evaluateExercise(ex, { s4: 'kas sa oled käinud Saaremaal' })[3];
+    expect(s4?.status).toBe('correct');
+    expect(s4?.expected[0]).toBe('Kas sa oled Saaremaal käinud?');
+    expect(s4?.given).toBe('Kas sa oled käinud Saaremaal?');
+    const comma = evaluateExercise(getExercise('korvallaused-koma') as Exercise, {})[0];
+    expect(comma?.expected[0]).toBe('Ma ei tulnud tööle, sest olin haige.');
+  });
+
+  it('subordinate clause: et-clause accepts the natural verb-final order', () => {
+    const ex = getExercise('korvallaused-koma') as Exercise;
+    expect(evaluateExercise(ex, { s3: 'ta ütles, et ta homme tuleb' })[2]?.status).toBe('correct');
+    expect(evaluateExercise(ex, { s3: 'ta ütles, et homme ta tuleb' })[2]?.status).toBe('incorrect');
+  });
+
+  it('known content errors from the audit stay fixed', () => {
+    const json = JSON.stringify(exercises);
+    expect(json).not.toContain('hakkasin harjutama juba praegu');
+    expect(json).not.toContain('töövõtja ehk töötaja');
+    expect(json).not.toContain('kodu- ja kontoritööd');
+  });
 });

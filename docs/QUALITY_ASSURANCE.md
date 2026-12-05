@@ -28,7 +28,7 @@
 ## 5. Результаты тестирования v0.1 (2026-12-05, локально)
 - `validate:data`: 12 файлов, 0 замечаний.
 - `typecheck`: 0 ошибок (TypeScript 7.0.2).
-- `npm test`: **57 из 57** пройдено (6 файлов: engine, placement, content, storage, routing, ui).
+- `npm test`: **67 из 67** пройдено (7 файлов: engine, placement, content, storage, routing, ui, regression). v0.1.1.
 - `npm run test:e2e`: **11 пройдено, 3 пропущено** по замыслу (мышиный drag — только desktop, касания — только mobile). Chromium 1243 (headless), проекты `desktop-chromium` и `mobile-chromium` (эмуляция Pixel 7 с touch).
   - главная под `/eesti-b2/` без ошибок консоли и 4xx/5xx;
   - прямые ссылки и перезагрузка;

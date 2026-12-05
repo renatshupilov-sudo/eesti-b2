@@ -1,6 +1,6 @@
 {
   "id": "keskkond-sonad",
-  "version": 1,
+  "version": 2,
   "type": "matching",
   "title": {
     "et": "Keskkond: sõnad ja tõlked",
@@ -93,7 +93,7 @@
           "left": "pandipakend",
           "right": "тара с залогом (бутылки, банки)",
           "explanation": {
-            "et": "Pandipakendi eest makstakse poes pant ja selle saab tagasi, kui pakendi tagastad.",
+            "et": "Pandipakendi ostmisel makstakse pant, mille saab pakendi tagastamisel tagasi.",
             "ru": "Pandipakend — тара с залогом: при сдаче бутылки или банки залог возвращается."
           },
           "references": [

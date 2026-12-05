@@ -25,6 +25,26 @@
 - TypeScript 7.0 (нативный компилятор) — актуальная стабильная версия на дату разработки.
 
 
-## v0.1.1 — ChatGPT review candidate
+## v0.1.1 — аудит ChatGPT (PR #1) и встречный аудит Claude
 
-Corrected joosta, locative example, numeral and object explanations, conjunction explanations and expanded sentence-order alternatives. Updated exercise versions. Excluded draft and rejected exercises from UI registry. Materials remain validated, not teacher-reviewed. Pending: independent linguistic review against EKI, storage hardening, version-aware mistakes, statistics, lazy loading, mobile drag scrolling, regression tests and cross-browser checks. No independent test execution yet. Do not merge before Claude review and CI.
+PR #1 (ChatGPT, коммит `edf8130`): исправлены joosta, примеры и объяснения (числительные, дополнение, союзы), расширены варианты порядка слов, подняты версии, черновики скрыты из интерфейса. ChatGPT честно отметил: тесты не запускал, проверки преподавателем не было. Оставшиеся пункты ChatGPT: хранилище, ошибки с учётом версий, статистика, lazy loading, прокрутка при перетаскивании на телефоне, кроссбраузерность.
+
+Встречный аудит Claude — [docs/audits/2026-12-05-pr1-claude-review.md](audits/2026-12-05-pr1-claude-review.md). Решения:
+
+| № | Замечание / изменение ChatGPT | Решение | Обоснование |
+|---|---|---|---|
+| 1 | jooksta → joosta | принято | орфография |
+| 2 | Правило числительных | принято | точнее |
+| 3 | «üldjuhul» при отрицании | принято | есть исключения |
+| 4 | Скрывать draft/rejected | принято с доработкой | в dev-режиме видны с пометкой |
+| 5 | V3-порядки в V2-упражнении | отклонено | противоречит цели упражнения; разговорный вариант |
+| 6 | «sest haige olin», «et homme ta tuleb», «et homme tuleb ta» | отклонено | маргинальные/разговорные |
+| 7 | «et ta homme tuleb» | принято | естественный порядок в придаточном |
+| 8 | Размытые правила (armastama, aga-koma) | отклонено | восстановлены точные правила |
+| 9 | Ошибки с учётом версий | принято, сделано | поле exerciseVersion + предупреждение |
+| 10 | Защита хранилища | частично | безопасный формат дат; полная валидация записей — v0.2 |
+| 11 | Прокрутка при перетаскивании, кроссбраузерность | принято, отложено | docs/KNOWN_ISSUES.md |
+| 12 | Статистика | требует конкретизации | — |
+| 13 | Lazy loading | отложено | выигрыш мал при 12 упражнениях |
+
+Проверка лингвистом-человеком по-прежнему не проводилась. Спорные порядки слов (п. 5–7) должен подтвердить преподаватель.

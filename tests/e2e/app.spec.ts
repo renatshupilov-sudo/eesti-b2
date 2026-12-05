@@ -21,7 +21,7 @@ test('deep links survive a reload (GitHub Pages routing)', async ({ page }) => {
   await page.reload();
   await expect(page.getByRole('heading', { level: 1, name: 'Grammatika' })).toBeVisible();
   await page.goto('./#/harjutus/kohakaanded');
-  await expect(page.getByRole('heading', { level: 1 })).toContainText('Kohakäänded');
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Käänded: kus? kuhu? kust?');
 });
 
 test('no horizontal scrolling on the exercise page', async ({ page }) => {

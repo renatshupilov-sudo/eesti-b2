@@ -71,3 +71,29 @@ describe('progress and Minu vead', () => {
     expect(resetProgress(s)).toMatchObject({ attempts: [], mistakes: {} });
   });
 });
+
+describe('mistakes and exercise versions', () => {
+  it('stores the exercise version and flags mistakes from older versions', async () => {
+    const { isOutdated } = await import('../../src/services/storage/progress');
+    let s = defaultState();
+    s = recordAttempt(s, dragDrop, evaluateExercise(dragDrop, { 'i1:g1': 'vend' }));
+    const m = s.mistakes[mistakeId('dd-test', 'i1:g1')]!;
+    expect(m.exerciseVersion).toBe(1);
+    expect(isOutdated(m, 1)).toBe(false);
+    expect(isOutdated(m, 2)).toBe(true);
+    // a v0.1.0 record without a version counts as outdated once the exercise exists
+    expect(isOutdated({ ...m, exerciseVersion: undefined }, 1)).toBe(true);
+    // re-checking with a new version updates version and expected answer
+    const v2 = { ...dragDrop, version: 2 };
+    s = recordAttempt(s, v2, evaluateExercise(v2, { 'i1:g1': 'venda' }));
+    expect(s.mistakes[mistakeId('dd-test', 'i1:g1')]).toMatchObject({ exerciseVersion: 2, lastResult: 'correct' });
+  });
+});
+
+describe('dates', () => {
+  it('formats corrupted dates without throwing', async () => {
+    const { formatDate } = await import('../../src/utils/date');
+    expect(formatDate('not a date', 'et')).toBe('—');
+    expect(formatDate('2026-12-05T10:00:00Z', 'ru')).not.toBe('—');
+  });
+});

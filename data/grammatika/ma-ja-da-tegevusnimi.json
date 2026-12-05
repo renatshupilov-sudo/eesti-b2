@@ -1,6 +1,6 @@
 {
   "id": "ma-ja-da-tegevusnimi",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "ma- või da-tegevusnimi?",
@@ -115,7 +115,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Sul on vaja kindlasti arsti juurde ___.",
+      "prompt": "Sul on kindlasti vaja arsti juurde ___.",
       "options": [
         {
           "id": "a",

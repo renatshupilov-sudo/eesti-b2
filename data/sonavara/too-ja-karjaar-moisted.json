@@ -1,6 +1,6 @@
 {
   "id": "too-ja-karjaar-moisted",
-  "version": 1,
+  "version": 2,
   "type": "matching",
   "title": {
     "et": "Töö ja karjäär: mõisted",
@@ -37,7 +37,7 @@
           "left": "tööandja",
           "right": "ettevõte või inimene, kes võtab töötajaid tööle",
           "explanation": {
-            "et": "Tööandja annab tööd; töövõtja ehk töötaja teeb tööd.",
+            "et": "Tööandja annab tööd, töötaja teeb tööd.",
             "ru": "Tööandja — работодатель."
           },
           "references": [

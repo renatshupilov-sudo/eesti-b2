@@ -43,6 +43,7 @@ export function recordAttempt(
         id,
         exerciseId: exercise.id,
         exerciseType: exercise.type,
+        exerciseVersion: exercise.version,
         skill: exercise.skill,
         slotKey: r.key,
         context: r.context,
@@ -58,11 +59,25 @@ export function recordAttempt(
         lastCheckedAt: date,
       };
     } else if (existing) {
-      mistakes[id] = { ...existing, attempts: existing.attempts + 1, lastResult: r.status, lastCheckedAt: date };
+      mistakes[id] = {
+        ...existing,
+        exerciseVersion: exercise.version,
+        // The expected answer may have changed between versions; keep the current one.
+        expected: r.expected,
+        context: r.context,
+        attempts: existing.attempts + 1,
+        lastResult: r.status,
+        lastCheckedAt: date,
+      };
     }
   }
 
   return { ...state, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
+}
+
+/** True when the exercise was edited after this mistake was recorded (or the version is unknown). */
+export function isOutdated(m: MistakeRecord, currentVersion: number | undefined): boolean {
+  return currentVersion !== undefined && m.exerciseVersion !== currentVersion;
 }
 
 export function isResolved(m: MistakeRecord): boolean {

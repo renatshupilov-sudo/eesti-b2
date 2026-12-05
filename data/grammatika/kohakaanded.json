@@ -1,14 +1,14 @@
 {
   "id": "kohakaanded",
-  "version": 2,
+  "version": 3,
   "type": "fill-gaps",
   "title": {
-    "et": "Kohakäänded: kus? kuhu? kust?",
-    "ru": "Местные падежи: где? куда? откуда?"
+    "et": "Käänded: kus? kuhu? kust? kellele? kellega?",
+    "ru": "Падежи: где? куда? откуда? кому? с кем?"
   },
   "instruction": {
-    "et": "Kirjuta sulgudes oleva sõna õige vorm. Pärisnimed kirjuta suure algustähega.",
-    "ru": "Напишите правильную форму слова в скобках. Имена собственные пишите с большой буквы."
+    "et": "Kirjuta sulgudes oleva sõna õige vorm. Pärisnimed kirjuta suure algustähega. Kui sulgudes on „mitmus“, kasuta mitmust.",
+    "ru": "Напишите правильную форму слова в скобках. Имена собственные пишите с большой буквы. Если в скобках указано «mitmus», используйте множественное число."
   },
   "skill": "grammatika",
   "topic": "linn-ja-maa",
@@ -49,7 +49,7 @@
           ],
           "base": "Narva",
           "explanation": {
-            "et": "Kuhu? – sisseütlev. Sõnal Narva on kaks võrdset vormi: Narva ja Narvasse.",
+            "et": "Kuhu? – sisseütlev. Sõnal Narva on sisseütlevas kaks võrdset vormi: Narva ja Narvasse.",
             "ru": "Куда? — иллатив. У слова Narva две равноправные формы: Narva и Narvasse — обе засчитываются."
           }
         }
@@ -130,7 +130,7 @@
           "answers": [
             "sõpradega"
           ],
-          "base": "sõbrad",
+          "base": "sõber, mitmus",
           "explanation": {
             "et": "Kellega? – kaasaütlev (-ga), mitmuses: sõpradega.",
             "ru": "С кем? — комитатив (-ga), во множественном числе: sõpradega (с друзьями)."
