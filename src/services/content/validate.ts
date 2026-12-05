@@ -147,6 +147,7 @@ export function validateContent(
 
   const exercises: Exercise[] = [];
   const seenIds = new Map<string, string>();
+  const duplicateIds = new Set<string>();
   for (const [file, raw] of Object.entries(exerciseFiles).sort(([a], [b]) => a.localeCompare(b))) {
     const parsed = exerciseSchema.safeParse(raw);
     if (!parsed.success) {
@@ -156,7 +157,12 @@ export function validateContent(
     }
     const ex = parsed.data;
     const prev = seenIds.get(ex.id);
-    if (prev) issues.push({ file, message: `duplicate exercise id "${ex.id}" (also in ${prev})` });
+    if (prev) {
+      // Both copies are withdrawn: which one "wins" would otherwise depend on file order.
+      duplicateIds.add(ex.id);
+      issues.push({ file, message: `duplicate exercise id "${ex.id}" (also in ${prev})` });
+      issues.push({ file: prev, message: `duplicate exercise id "${ex.id}" (also in ${file})` });
+    }
     seenIds.set(ex.id, file);
 
     const parts = file.split('/');
@@ -168,5 +174,5 @@ export function validateContent(
     for (const message of crossCheckExercise(ex, tax)) issues.push({ file, message });
     exercises.push(ex);
   }
-  return { exercises, topics, grammar, issues };
+  return { exercises: exercises.filter((e) => !duplicateIds.has(e.id)), topics, grammar, issues };
 }
