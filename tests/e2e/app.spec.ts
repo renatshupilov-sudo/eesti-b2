@@ -87,9 +87,16 @@ test('finger drag works on touch screens', async ({ page, isMobile, browserName 
   await page.goto('./#/harjutus/osastav-arvsona-jarel');
   const word = page.getByTestId('word-bank').getByRole('button', { name: 'lund', exact: true });
   const gap = page.getByTestId('gap-i4:g5');
-  await gap.scrollIntoViewIfNeeded();
+  // Word order in the bank is random: bring the bank's bottom into view so both
+  // the last gap and every word are on screen before touching.
+  await page.getByTestId('word-bank').evaluate((el) => el.scrollIntoView({ block: 'end' }));
   const from = (await word.boundingBox())!;
   const to = (await gap.boundingBox())!;
+  const viewport = page.viewportSize()!;
+  for (const box of [from, to]) {
+    expect(box.y).toBeGreaterThanOrEqual(0);
+    expect(box.y + box.height).toBeLessThanOrEqual(viewport.height);
+  }
   const cdp = await page.context().newCDPSession(page);
   const point = (x: number, y: number) => [{ x, y, id: 1, radiusX: 1, radiusY: 1, force: 1 }];
   const sx = from.x + from.width / 2;
