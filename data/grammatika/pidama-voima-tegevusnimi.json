@@ -1,0 +1,192 @@
+{
+  "id": "pidama-voima-tegevusnimi",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Pidama või võima: tegevusnimi",
+    "ru": "Pidama или võima: инфинитив"
+  },
+  "instruction": {
+    "et": "Vali tegusõnale sobiv tegevusnimi.",
+    "ru": "Выбери инфинитив, подходящий к управляющему глаголу."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B1+",
+  "grammar": [
+    "ma-da-infinitiiv"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Pean täna aruande {{g1}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "kirjutama"
+          ],
+          "options": [
+            "kirjutada",
+            "kirjutama"
+          ],
+          "explanation": {
+            "et": "Kohustust väljendav pidama nõuab ma-tegevusnime.",
+            "ru": "Pidama в значении обязанности требует ma-инфинитива."
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Tekstisidusus",
+              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Võid siia {{g2}}.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "istuda"
+          ],
+          "options": [
+            "istuma",
+            "istuda"
+          ],
+          "explanation": {
+            "et": "Võimalust väljendav võima nõuab da-tegevusnime.",
+            "ru": "Võima в значении возможности требует da-инфинитива."
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Tekstisidusus",
+              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Me peame kell kaheksa {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "lahkuma"
+          ],
+          "options": [
+            "lahkuda",
+            "lahkuma"
+          ],
+          "explanation": {
+            "et": "Kohustust väljendav pidama nõuab ma-tegevusnime.",
+            "ru": "Pidama в значении обязанности требует ma-инфинитива."
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Tekstisidusus",
+              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Nad võivad homme {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "helistada"
+          ],
+          "options": [
+            "helistama",
+            "helistada"
+          ],
+          "explanation": {
+            "et": "Võimalust väljendav võima nõuab da-tegevusnime.",
+            "ru": "Võima в значении возможности требует da-инфинитива."
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Tekstisidusus",
+              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Sa pead enne eksamit {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "harjutama"
+          ],
+          "options": [
+            "harjutada",
+            "harjutama"
+          ],
+          "explanation": {
+            "et": "Kohustust väljendav pidama nõuab ma-tegevusnime.",
+            "ru": "Pidama в значении обязанности требует ma-инфинитива."
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Tekstisidusus",
+              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Kas ma võin akna {{g6}}?",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "avada"
+          ],
+          "options": [
+            "avama",
+            "avada"
+          ],
+          "explanation": {
+            "et": "Võimalust väljendav võima nõuab da-tegevusnime.",
+            "ru": "Võima в значении возможности требует da-инфинитива."
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Tekstisidusus",
+              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "UNLICENSED",
+    "note": "Original project material; no third-party exercise copied."
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored; human linguistic review pending."
+  }
+}

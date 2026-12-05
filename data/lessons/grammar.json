@@ -1,0 +1,103 @@
+[
+  {
+    "id": "kirjavahemargid",
+    "title": {
+      "et": "Koma liitlauses",
+      "ru": "Запятая в сложном предложении"
+    },
+    "rule": {
+      "et": "Kõrvallause eraldatakse pealausest komaga. Pealause keskel olev kõrvallause vajab üldjuhul koma mõlemal pool. Vastandava sidesõna aga või kuid ette pannakse koma; rõhumäärsõna aga ette koma ei panda.",
+      "ru": "Придаточное отделяется от главного запятой. Внутри главного предложения придаточное обычно выделяется с обеих сторон. Перед противительными союзами aga и kuid ставится запятая; перед усилительной частицей aga запятая не нужна."
+    },
+    "examples": [
+      {
+        "et": "Ma tean, et koosolek algab kell üheksa.",
+        "ru": "Я знаю, что собрание начинается в девять."
+      },
+      {
+        "et": "Kiri, mille eile saatsin, jõudis kohale.",
+        "ru": "Письмо, которое я отправил вчера, дошло."
+      },
+      {
+        "et": "Ta tahtis tulla, kuid jäi haigeks.",
+        "ru": "Он хотел прийти, но заболел."
+      },
+      {
+        "et": "Meie aga jätkasime tööd.",
+        "ru": "Мы же продолжили работу."
+      }
+    ],
+    "source": "https://teatmik.eki.ee/teatmik/koma/",
+    "practice": [
+      "korvallaused-koma",
+      "sidesonad-keeleope"
+    ]
+  },
+  {
+    "id": "umbisikuline",
+    "title": {
+      "et": "Umbisikuline tegumood",
+      "ru": "Безличный залог"
+    },
+    "rule": {
+      "et": "Umbisikulises tegumoes ei nimetata tegevuse tegijat alusena. Seda kasutatakse näiteks siis, kui tegija on teadmata või pole teksti seisukohalt oluline. Võrdle olevikku, minevikku ja eitust.",
+      "ru": "В безличном залоге деятель не выражен подлежащим. Такая конструкция подходит, например, когда деятель неизвестен или неважен для текста. Сравните настоящее, прошедшее время и отрицание."
+    },
+    "examples": [
+      {
+        "et": "Raamatukogus korraldatakse näitusi.",
+        "ru": "В библиотеке организуют выставки."
+      },
+      {
+        "et": "Eile korraldati koosolek.",
+        "ru": "Вчера провели собрание."
+      },
+      {
+        "et": "Siin ei suitsetata.",
+        "ru": "Здесь не курят."
+      },
+      {
+        "et": "Otsust ei tehtud.",
+        "ru": "Решение не приняли."
+      }
+    ],
+    "source": "https://teatmik.eki.ee/teatmik/umbisikuline-tegumood-ja-poolt-tarind/",
+    "practice": [
+      "umbisikuline-tegumood"
+    ]
+  },
+  {
+    "id": "ma-da-infinitiiv",
+    "title": {
+      "et": "ma- ja da-tegevusnimi: pidama ja võima",
+      "ru": "ma- и da-инфинитив: pidama и võima"
+    },
+    "rule": {
+      "et": "Kohustust väljendava verbi pidama järel kasutatakse ma-tegevusnime. Võimalust väljendava verbi võima järel kasutatakse da-tegevusnime. Õpi vorm koos seda nõudva tegusõnaga.",
+      "ru": "После глагола pidama в значении обязанности используется ma-инфинитив. После глагола võima в значении возможности используется da-инфинитив. Запоминайте форму вместе с управляющим глаголом."
+    },
+    "examples": [
+      {
+        "et": "Pean homme töötama.",
+        "ru": "Завтра я должен работать."
+      },
+      {
+        "et": "Võin homme töötada.",
+        "ru": "Завтра я могу работать."
+      },
+      {
+        "et": "Me peame varem lahkuma.",
+        "ru": "Мы должны уйти раньше."
+      },
+      {
+        "et": "Me võime varem lahkuda.",
+        "ru": "Мы можем уйти раньше."
+      }
+    ],
+    "source": "https://teatmik.eki.ee/teatmik/tekstisidusus/",
+    "practice": [
+      "ma-ja-da-tegevusnimi",
+      "pidama-voima-tegevusnimi"
+    ]
+  }
+]
