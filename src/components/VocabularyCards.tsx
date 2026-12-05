@@ -5,11 +5,11 @@ import { vocabularyCards } from '../services/content/vocabularyCards';
 import { topics } from '../services/content';
 import { loc } from '../i18n';
 import { sonaveebUrl } from '../services/links';
-import { loadDictionary, saveDictionary } from '../services/storage/dictionary';
+import { loadDictionary, saveDictionary, clearDictionary } from '../services/storage/dictionary';
 
 const labels = {
-  et: { title: 'Sõnavarakaardid', note: 'Esialgne õppematerjal. Tõlked ja näited vajavad keeletoimetaja kontrolli.', all: 'Kõik sõnad', mine: 'Minu sõnastik', topic: 'Teema', allTopics: 'Kõik teemad', reveal: 'Näita tõlget', hide: 'Peida tõlge', add: 'Lisa sõnastikku', remove: 'Eemalda sõnastikust', next: 'Järgmine', prev: 'Eelmine', empty: 'Selles valikus pole kaarte.', failed: 'Sõnastikku ei õnnestunud salvestada. Muudatused kehtivad ainult selle külastuse ajal.' },
-  ru: { title: 'Карточки слов', note: 'Предварительные материалы. Переводы и примеры ещё не проверены редактором.', all: 'Все слова', mine: 'Мой словарь', topic: 'Тема', allTopics: 'Все темы', reveal: 'Показать перевод', hide: 'Скрыть перевод', add: 'Добавить в словарь', remove: 'Удалить из словаря', next: 'Следующая', prev: 'Предыдущая', empty: 'В этой подборке нет карточек.', failed: 'Не удалось сохранить словарь. Изменения действуют только во время текущего посещения.' },
+  et: { title: 'Sõnavarakaardid', note: 'Esialgne õppematerjal. Tõlked ja näited vajavad keeletoimetaja kontrolli.', all: 'Kõik sõnad', mine: 'Minu sõnastik', topic: 'Teema', allTopics: 'Kõik teemad', reveal: 'Näita tõlget', hide: 'Peida tõlge', add: 'Lisa sõnastikku', remove: 'Eemalda sõnastikust', next: 'Järgmine', prev: 'Eelmine', empty: 'Selles valikus pole kaarte.', clear: 'Tühjenda isiklik sõnastik', confirm: 'Kinnita sõnastiku kustutamine', cancel: 'Loobu', warning: 'Kõik salvestatud sõnad kustutatakse jäädavalt.', failed: 'Sõnastikku ei õnnestunud salvestada. Muudatused kehtivad ainult selle külastuse ajal.' },
+  ru: { title: 'Карточки слов', note: 'Предварительные материалы. Переводы и примеры ещё не проверены редактором.', all: 'Все слова', mine: 'Мой словарь', topic: 'Тема', allTopics: 'Все темы', reveal: 'Показать перевод', hide: 'Скрыть перевод', add: 'Добавить в словарь', remove: 'Удалить из словаря', next: 'Следующая', prev: 'Предыдущая', empty: 'В этой подборке нет карточек.', clear: 'Очистить личный словарь', confirm: 'Подтвердить очистку словаря', cancel: 'Отмена', warning: 'Все сохранённые слова будут удалены безвозвратно.', failed: 'Не удалось сохранить словарь. Изменения действуют только во время текущего посещения.' },
 };
 export function VocabularyCards() {
   const { lang } = useAppState();
@@ -17,6 +17,7 @@ export function VocabularyCards() {
   const [initial] = useState(loadDictionary);
   const [saved, setSaved] = useState(initial.ids);
   const [storageOk, setStorageOk] = useState(initial.status === 'ok');
+  const [confirming, setConfirming] = useState(false);
   const [mine, setMine] = useState(false);
   const [topic, setTopic] = useState('all');
   const [index, setIndex] = useState(0);
@@ -27,14 +28,29 @@ export function VocabularyCards() {
   function toggle(id: string) {
     const next = saved.includes(id) ? saved.filter(x => x !== id) : [...saved, id];
     setSaved(next);
-    setStorageOk(initial.status !== 'protected' && saveDictionary(next));
+    setStorageOk(saveDictionary(next));
     if (mine) reset();
+  }
+  function clear() {
+    const ok = clearDictionary();
+    setStorageOk(ok);
+    if (ok) { setSaved([]); reset(); }
+    setConfirming(false);
   }
   return (
     <section aria-labelledby="vocab-heading" className="space-y-3">
       <h2 id="vocab-heading" className="text-xl font-semibold">{t.title}</h2>
       <p className="text-sm text-slate-600 dark:text-slate-300">{t.note}</p>
       {!storageOk && <p role="status">{t.failed}</p>}
+      {!confirming ? <Button variant="secondary" onClick={() => setConfirming(true)}>{t.clear}</Button> : (
+        <div className="space-y-2">
+          <p role="alert">{t.warning}</p>
+          <div className="flex flex-wrap gap-2">
+            <Button variant="danger" onClick={clear}>{t.confirm}</Button>
+            <Button variant="secondary" onClick={() => setConfirming(false)}>{t.cancel}</Button>
+          </div>
+        </div>
+      )}
       <div className="flex flex-wrap gap-2">
         <Button variant="secondary" aria-pressed={!mine} onClick={() => { setMine(false); reset(); }}>{t.all}</Button>
         <Button variant="secondary" aria-pressed={mine} onClick={() => { setMine(true); reset(); }}>{t.mine} ({vocabularyCards.filter(c => saved.includes(c.id)).length})</Button>

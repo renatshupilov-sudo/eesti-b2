@@ -25,3 +25,13 @@ export function saveDictionary(ids: readonly string[], source: StorageSource = d
     return true;
   } catch { return false; }
 }
+
+/** Explicit user-confirmed deletion, including unreadable data. */
+export function clearDictionary(source: StorageSource = defaultStorage): boolean {
+  try {
+    const storage = resolve(source);
+    if (!storage) return false;
+    storage.removeItem(DICTIONARY_KEY);
+    return storage.getItem(DICTIONARY_KEY) === null;
+  } catch { return false; }
+}
