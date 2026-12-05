@@ -1,0 +1,74 @@
+import type { Exercise } from '../../types/content';
+import type { SlotResult } from '../../engine/evaluate';
+import { summarize } from '../../engine/evaluate';
+import type { AttemptRecord, MistakeRecord, StoredState } from './schema';
+import { MAX_ATTEMPTS } from './storage';
+
+export const mistakeId = (exerciseId: string, slotKey: string) => `${exerciseId}::${slotKey}`;
+
+/**
+ * Records one checked attempt: appends to history and updates Minu vead.
+ * - an incorrect slot creates or updates a mistake record;
+ * - a later check of a known mistake updates its lastResult (so improvement is visible);
+ * - correct answers that were never wrong create nothing.
+ */
+export function recordAttempt(
+  state: StoredState,
+  exercise: Exercise,
+  results: readonly SlotResult[],
+  now: Date = new Date(),
+): StoredState {
+  const date = now.toISOString();
+  const s = summarize(results);
+  const attempt: AttemptRecord = {
+    exerciseId: exercise.id,
+    exerciseVersion: exercise.version,
+    exerciseType: exercise.type,
+    skill: exercise.skill,
+    grammar: exercise.grammar,
+    topic: exercise.topic,
+    date,
+    total: s.total,
+    correct: s.correct,
+    incorrect: s.incorrect,
+    unanswered: s.unanswered,
+  };
+
+  const mistakes = { ...state.mistakes };
+  for (const r of results) {
+    const id = mistakeId(exercise.id, r.key);
+    const existing = mistakes[id];
+    if (r.status === 'incorrect') {
+      mistakes[id] = {
+        id,
+        exerciseId: exercise.id,
+        exerciseType: exercise.type,
+        skill: exercise.skill,
+        slotKey: r.key,
+        context: r.context,
+        given: r.given ?? '',
+        expected: r.expected,
+        grammar: exercise.grammar,
+        topic: exercise.topic,
+        firstWrongAt: existing?.firstWrongAt ?? date,
+        lastWrongAt: date,
+        attempts: (existing?.attempts ?? 0) + 1,
+        wrongCount: (existing?.wrongCount ?? 0) + 1,
+        lastResult: 'incorrect',
+        lastCheckedAt: date,
+      };
+    } else if (existing) {
+      mistakes[id] = { ...existing, attempts: existing.attempts + 1, lastResult: r.status, lastCheckedAt: date };
+    }
+  }
+
+  return { ...state, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
+}
+
+export function isResolved(m: MistakeRecord): boolean {
+  return m.lastResult === 'correct';
+}
+
+export function resetProgress(state: StoredState): StoredState {
+  return { ...state, attempts: [], mistakes: {} };
+}

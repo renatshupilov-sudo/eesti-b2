@@ -1,0 +1,121 @@
+{
+  "id": "too-ja-karjaar-moisted",
+  "version": 1,
+  "type": "matching",
+  "title": {
+    "et": "Töö ja karjäär: mõisted",
+    "ru": "Работа и карьера: понятия"
+  },
+  "instruction": {
+    "et": "Vali igale sõnale sobiv seletus.",
+    "ru": "Выберите для каждого слова подходящее объяснение."
+  },
+  "skill": "sonavara",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "m1",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "palk",
+          "right": "raha, mida töötaja saab töö eest",
+          "explanation": {
+            "et": "Palk on töötasu.",
+            "ru": "Palk — зарплата."
+          },
+          "references": [
+            {
+              "sonaveeb": "palk"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "left": "tööandja",
+          "right": "ettevõte või inimene, kes võtab töötajaid tööle",
+          "explanation": {
+            "et": "Tööandja annab tööd; töövõtja ehk töötaja teeb tööd.",
+            "ru": "Tööandja — работодатель."
+          },
+          "references": [
+            {
+              "sonaveeb": "tööandja"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "left": "puhkus",
+          "right": "aeg, mil töötaja on töölt vaba ja puhkab",
+          "explanation": {
+            "et": "Puhkusel olles töötaja tööl ei käi.",
+            "ru": "Puhkus — отпуск."
+          },
+          "references": [
+            {
+              "sonaveeb": "puhkus"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "left": "koondamine",
+          "right": "töölepingu lõpetamine, sest töökohti vähendatakse",
+          "explanation": {
+            "et": "Koondamine ei sõltu töötajast, vaid töökohtade vähendamisest.",
+            "ru": "Koondamine — сокращение (увольнение по сокращению штата)."
+          },
+          "references": [
+            {
+              "sonaveeb": "koondamine"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "left": "tööintervjuu",
+          "right": "vestlus, kus tööandja tutvub tööle kandideerijaga",
+          "explanation": {
+            "et": "Tööintervjuu ehk töövestlus toimub enne tööle võtmist.",
+            "ru": "Tööintervjuu — собеседование при приёме на работу."
+          },
+          "references": [
+            {
+              "sonaveeb": "tööintervjuu"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "left": "ametikõrgendus",
+          "right": "üleminek kõrgemale ametikohale",
+          "explanation": {
+            "et": "Ametikõrgenduse saab töötaja, kes viiakse kõrgemale ametikohale.",
+            "ru": "Ametikõrgendus — повышение в должности."
+          },
+          "references": [
+            {
+              "sonaveeb": "ametikõrgendus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

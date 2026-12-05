@@ -1,0 +1,226 @@
+{
+  "id": "ma-ja-da-tegevusnimi",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "ma- või da-tegevusnimi?",
+    "ru": "ma- или da-инфинитив?"
+  },
+  "instruction": {
+    "et": "Vali lausesse sobiv tegusõna vorm.",
+    "ru": "Выберите подходящую форму глагола."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B1+",
+  "grammar": [
+    "ma-da-infinitiiv"
+  ],
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Ma hakkan homme eesti keelt ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "õppima"
+        },
+        {
+          "id": "b",
+          "text": "õppida"
+        },
+        {
+          "id": "c",
+          "text": "õppides"
+        },
+        {
+          "id": "d",
+          "text": "õpitud"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Tegusõnad hakkama, minema, tulema, jääma jt nõuavad ma-tegevusnime. Hakkama + ma: hakkan õppima.",
+        "ru": "Глаголы hakkama, minema, tulema, jääma и др. требуют ma-инфинитива. Hakkama + ma: hakkan õppima (начну учить)."
+      },
+      "references": [
+        {
+          "sonaveeb": "hakkama"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Mulle meeldib hommikuti ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jooksma"
+        },
+        {
+          "id": "b",
+          "text": "jooksta"
+        },
+        {
+          "id": "c",
+          "text": "jookseb"
+        },
+        {
+          "id": "d",
+          "text": "joostes"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tegusõnad ja väljendid meeldima, unustama, tahtma, vaja olema jt nõuavad da-tegevusnime. Meeldima + da: mulle meeldib joosta.",
+        "ru": "Глаголы и выражения meeldima, unustama, tahtma, vaja olema и др. требуют da-инфинитива. Meeldima + da: mulle meeldib joosta (мне нравится бегать)."
+      },
+      "references": [
+        {
+          "sonaveeb": "meeldima"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Õhtul läheme kinno uut filmi ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "vaatama"
+        },
+        {
+          "id": "b",
+          "text": "vaadata"
+        },
+        {
+          "id": "c",
+          "text": "vaatab"
+        },
+        {
+          "id": "d",
+          "text": "vaadates"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Tegusõnad hakkama, minema, tulema, jääma jt nõuavad ma-tegevusnime. Minema + ma: läheme vaatama.",
+        "ru": "Глаголы hakkama, minema, tulema, jääma и др. требуют ma-инфинитива. Minema + ma: läheme vaatama (идём смотреть)."
+      },
+      "references": [
+        {
+          "sonaveeb": "minema"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Sul on vaja kindlasti arsti juurde ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "minema"
+        },
+        {
+          "id": "b",
+          "text": "minna"
+        },
+        {
+          "id": "c",
+          "text": "läheb"
+        },
+        {
+          "id": "d",
+          "text": "minnes"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tegusõnad ja väljendid meeldima, unustama, tahtma, vaja olema jt nõuavad da-tegevusnime. Vaja olema + da: sul on vaja minna.",
+        "ru": "Глаголы и выражения meeldima, unustama, tahtma, vaja olema и др. требуют da-инфинитива. Vaja olema + da: sul on vaja minna (тебе нужно пойти)."
+      },
+      "references": [
+        {
+          "sonaveeb": "vaja"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Vabandust, ma unustasin sulle eile ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "helistama"
+        },
+        {
+          "id": "b",
+          "text": "helistada"
+        },
+        {
+          "id": "c",
+          "text": "helistan"
+        },
+        {
+          "id": "d",
+          "text": "helistades"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tegusõnad ja väljendid meeldima, unustama, tahtma, vaja olema jt nõuavad da-tegevusnime. Unustama + da: unustasin helistada.",
+        "ru": "Глаголы и выражения meeldima, unustama, tahtma, vaja olema и др. требуют da-инфинитива. Unustama + da: unustasin helistada (забыл позвонить)."
+      },
+      "references": [
+        {
+          "sonaveeb": "unustama"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Pärast kooli jäid lapsed õue ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mängima"
+        },
+        {
+          "id": "b",
+          "text": "mängida"
+        },
+        {
+          "id": "c",
+          "text": "mängivad"
+        },
+        {
+          "id": "d",
+          "text": "mängides"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Tegusõnad hakkama, minema, tulema, jääma jt nõuavad ma-tegevusnime. Jääma + ma: jäid mängima.",
+        "ru": "Глаголы hakkama, minema, tulema, jääma и др. требуют ma-инфинитива. Jääma + ma: jäid mängima (остались играть)."
+      },
+      "references": [
+        {
+          "sonaveeb": "jääma"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "id": "sidesonad-keeleope",
+  "version": 1,
+  "type": "drag-drop",
+  "title": {
+    "et": "Sidesõnad: miks ma õpin eesti keelt",
+    "ru": "Союзы: почему я учу эстонский язык"
+  },
+  "instruction": {
+    "et": "Lohista sobiv sidesõna igasse lünka. Mõned sõnad jäävad üle.",
+    "ru": "Перетащите подходящий союз в каждый пропуск. Некоторые слова лишние."
+  },
+  "skill": "grammatika",
+  "topic": "keeleope",
+  "level": "B2",
+  "grammar": [
+    "sidesonad",
+    "kirjavahemargid"
+  ],
+  "distractors": [
+    "kuigi",
+    "nagu",
+    "või"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Otsustasin eesti keelt õppida, {{g1}} tahan tööl kolleegidega vabalt suhelda.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "sest"
+          ],
+          "explanation": {
+            "et": "Sest seob põhjuse: miks otsustasin? – sest tahan suhelda. Sest-lause ei saa olla lause alguses.",
+            "ru": "«Sest» (потому что) вводит причину. Придаточное с «sest» не ставится в начало предложения — для этого используют «kuna»."
+          },
+          "references": [
+            {
+              "sonaveeb": "sest"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Alguses oli raske, {{g2}} nüüd saan juba igapäevastest vestlustest aru.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "aga",
+            "kuid"
+          ],
+          "explanation": {
+            "et": "Aga (kuid) väljendab vastandust: alguses raske – nüüd lihtsam. Enne aga ja kuid on koma.",
+            "ru": "«Aga / kuid» (но) выражает противопоставление. Перед ними всегда ставится запятая."
+          },
+          "references": [
+            {
+              "sonaveeb": "aga"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kuulan iga päev raadiot, {{g3}} harjuda loomuliku kõnega.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "et"
+          ],
+          "explanation": {
+            "et": "Et + da-tegevusnimi väljendab eesmärki: kuulan raadiot, et harjuda (mis eesmärgil?).",
+            "ru": "«Et» + da-инфинитив выражает цель: слушаю радио, чтобы привыкнуть. Это аналог русского «чтобы + инфинитив»."
+          },
+          "references": [
+            {
+              "sonaveeb": "et"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Õhtuti loen eestikeelseid uudiseid, {{g4}} mul on vaba aega.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kui"
+          ],
+          "explanation": {
+            "et": "Kui väljendab siin aega või tingimust: loen uudiseid siis, kui mul on vaba aega.",
+            "ru": "«Kui» здесь означает «когда / если»: читаю новости, когда есть свободное время."
+          },
+          "references": [
+            {
+              "sonaveeb": "kui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Eksam on raske, {{g5}} hakkasin harjutama juba praegu.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "seepärast",
+            "sellepärast",
+            "seetõttu"
+          ],
+          "explanation": {
+            "et": "Seepärast (sellepärast, seetõttu) väljendab tagajärge: eksam on raske → seepärast harjutan juba praegu.",
+            "ru": "«Seepärast» (поэтому) вводит следствие, а «sest» — причину. Не путайте направление: причина → seepärast → следствие."
+          },
+          "references": [
+            {
+              "sonaveeb": "seepärast"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

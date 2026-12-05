@@ -1,0 +1,122 @@
+{
+  "id": "korvallaused-koma",
+  "version": 1,
+  "type": "sentence-builder",
+  "title": {
+    "et": "Kõrvallaused ja koma",
+    "ru": "Придаточные предложения и запятая"
+  },
+  "instruction": {
+    "et": "Koosta liitlause. Koma on eraldi sõnakaart.",
+    "ru": "Составьте сложное предложение. Запятая — отдельная карточка."
+  },
+  "skill": "kirjutamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "korvallaused",
+    "kirjavahemargid",
+    "sidesonad"
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "tokens": [
+        "ma",
+        "ei",
+        "tulnud",
+        "tööle",
+        ",",
+        "sest",
+        "olin",
+        "haige"
+      ],
+      "accepted": [
+        "ma ei tulnud tööle , sest olin haige"
+      ],
+      "punctuation": ".",
+      "explanation": {
+        "et": "Sest-kõrvallause tuleb pealause järele ja enne sest on koma.",
+        "ru": "Придаточное с «sest» идёт после главного, перед «sest» ставится запятая. Начать предложение с «sest» нельзя (вместо этого: Kuna olin haige, …)."
+      }
+    },
+    {
+      "id": "s2",
+      "tokens": [
+        "kui",
+        "ilm",
+        "on",
+        "ilus",
+        ",",
+        "lähme",
+        "randa"
+      ],
+      "accepted": [
+        "kui ilm on ilus , lähme randa",
+        "lähme randa , kui ilm on ilus"
+      ],
+      "punctuation": ".",
+      "explanation": {
+        "et": "Kui-lause võib olla pealause ees või järel. Kõrvallause ja pealause vahel on alati koma.",
+        "ru": "Придаточное с «kui» может стоять до или после главного — оба варианта верны. Между ними всегда ставится запятая."
+      }
+    },
+    {
+      "id": "s3",
+      "tokens": [
+        "ta",
+        "ütles",
+        ",",
+        "et",
+        "ta",
+        "tuleb",
+        "homme"
+      ],
+      "accepted": [
+        "ta ütles , et ta tuleb homme"
+      ],
+      "punctuation": ".",
+      "explanation": {
+        "et": "Et-lause edastab kaudset kõnet. Enne et on koma.",
+        "ru": "Придаточное с «et» (что) передаёт косвенную речь. Перед «et» всегда ставится запятая."
+      }
+    },
+    {
+      "id": "s4",
+      "tokens": [
+        "raamat",
+        ",",
+        "mille",
+        "sa",
+        "mulle",
+        "andsid",
+        ",",
+        "on",
+        "väga",
+        "huvitav"
+      ],
+      "accepted": [
+        "raamat , mille sa mulle andsid , on väga huvitav",
+        "raamat , mille sa andsid mulle , on väga huvitav"
+      ],
+      "punctuation": ".",
+      "explanation": {
+        "et": "Pealause sisse paigutatud relatiivlause eraldatakse kahe komaga: Raamat, mille sa mulle andsid, on …",
+        "ru": "Относительное придаточное внутри главного выделяется запятыми с двух сторон: Raamat, mille sa mulle andsid, on … (как в русском «Книга, которую ты мне дал, …»)."
+      }
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

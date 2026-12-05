@@ -1,0 +1,191 @@
+{
+  "id": "tegusonade-rektsioon",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Tegusõnade rektsioon",
+    "ru": "Управление глаголов"
+  },
+  "instruction": {
+    "et": "Vali sõna õige käändevorm. Mõtle, mida tegusõna nõuab.",
+    "ru": "Выберите правильную падежную форму. Подумайте, чего требует глагол."
+  },
+  "skill": "grammatika",
+  "topic": "perekond-ja-suhted",
+  "level": "B2",
+  "grammar": [
+    "rektsioon",
+    "kaanded"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Ta huvitub {{g1}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "ajaloost"
+          ],
+          "options": [
+            "ajalugu",
+            "ajaloost",
+            "ajaloos"
+          ],
+          "explanation": {
+            "et": "Huvituma millest? – seestütlev (-st): huvitub ajaloost.",
+            "ru": "Huvituma millest? — элатив (-st): huvitub ajaloost. В русском «интересуется историей» (творительный), поэтому здесь часто ошибаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "huvituma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Homsel koosolekul räägime {{g2}}.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "uuest projektist"
+          ],
+          "options": [
+            "uut projekti",
+            "uuest projektist",
+            "uude projekti"
+          ],
+          "explanation": {
+            "et": "Rääkima millest? – seestütlev: räägime uuest projektist.",
+            "ru": "Rääkima millest? (говорить о чём?) — элатив: räägime uuest projektist."
+          },
+          "references": [
+            {
+              "sonaveeb": "rääkima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Ma olen {{g3}} täiesti nõus.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "sinuga"
+          ],
+          "options": [
+            "sind",
+            "sulle",
+            "sinuga"
+          ],
+          "explanation": {
+            "et": "Nõus olema kellega? – kaasaütlev (-ga): olen sinuga nõus.",
+            "ru": "Nõus olema kellega? (быть согласным с кем?) — комитатив (-ga): olen sinuga nõus."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Väikesed lapsed kardavad sageli {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "pimedust"
+          ],
+          "options": [
+            "pimedust",
+            "pimedusest",
+            "pimeduses"
+          ],
+          "explanation": {
+            "et": "Kartma keda? mida? – osastav: kardavad pimedust.",
+            "ru": "Kartma keda? mida? — партитив: kardavad pimedust. Не калькируйте русское «боятся чего» (элатив pimedusest здесь неверен)."
+          },
+          "references": [
+            {
+              "sonaveeb": "kartma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Eelmisel nädalal osales ta {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "konverentsil"
+          ],
+          "options": [
+            "konverentsi",
+            "konverentsil",
+            "konverentsist"
+          ],
+          "explanation": {
+            "et": "Osalema millel? – alalütlev (-l), kui tegu on üritusega: osales konverentsil.",
+            "ru": "Osalema millel? — адессив (-l), когда речь о мероприятии: osales konverentsil (участвовал в конференции)."
+          },
+          "references": [
+            {
+              "sonaveeb": "osalema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Ta abiellus {{g6}}.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "oma kolleegiga"
+          ],
+          "options": [
+            "oma kolleegi",
+            "oma kolleegil",
+            "oma kolleegiga"
+          ],
+          "explanation": {
+            "et": "Abielluma kellega? – kaasaütlev: abiellus oma kolleegiga.",
+            "ru": "Abielluma kellega? — комитатив: abiellus oma kolleegiga. В русском «женился на ком», поэтому возникает ошибочное «kolleegil»."
+          },
+          "references": [
+            {
+              "sonaveeb": "abielluma"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

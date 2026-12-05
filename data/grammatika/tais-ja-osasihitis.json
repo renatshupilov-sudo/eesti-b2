@@ -1,0 +1,176 @@
+{
+  "id": "tais-ja-osasihitis",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Täissihitis või osasihitis?",
+    "ru": "Полное или частичное дополнение?"
+  },
+  "instruction": {
+    "et": "Vali igasse lünka õige vorm.",
+    "ru": "Выберите правильную форму для каждого пропуска."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "tais-ja-osasihitis",
+    "sihitis"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Ma lugesin selle {{g1}} ühe õhtuga läbi.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "raamatu"
+          ],
+          "options": [
+            "raamat",
+            "raamatu",
+            "raamatut"
+          ],
+          "explanation": {
+            "et": "Kui tegevus on lõpetatud ja objekt on tervikuna haaratud (nt läbi, valmis), on täissihitis: ainsuses omastav (raamatu, essee).",
+            "ru": "Если действие завершено и охватывает объект целиком (часто со словами läbi, valmis), используется полное дополнение: в ед. ч. — генитив (raamatu, essee)."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbi lugema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Lugesin eile terve õhtu {{g2}}, aga ei jõudnud lõpuni.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "raamatut"
+          ],
+          "options": [
+            "raamat",
+            "raamatu",
+            "raamatut"
+          ],
+          "explanation": {
+            "et": "Tegevus jäi pooleli (ei jõudnud lõpuni), seepärast on osasihitis – osastav: raamatut.",
+            "ru": "Действие не завершено («не дошёл до конца»), поэтому частичное дополнение — партитив: raamatut."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Ma ei näinud {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "seda filmi"
+          ],
+          "options": [
+            "see film",
+            "selle filmi",
+            "seda filmi"
+          ],
+          "explanation": {
+            "et": "Eitavas lauses on sihitis alati osastavas: ma ei näinud seda filmi.",
+            "ru": "В отрицательном предложении дополнение всегда стоит в партитиве: ma ei näinud seda filmi. Это одно из самых надёжных правил."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kas sa kirjutasid {{g4}} juba valmis?",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "essee"
+          ],
+          "options": [
+            "essee",
+            "esseed",
+            "esseest"
+          ],
+          "explanation": {
+            "et": "Kui tegevus on lõpetatud ja objekt on tervikuna haaratud (nt läbi, valmis), on täissihitis: ainsuses omastav (raamatu, essee). Sõna essee omastav on essee.",
+            "ru": "Если действие завершено и охватывает объект целиком (часто со словами läbi, valmis), используется полное дополнение: в ед. ч. — генитив (raamatu, essee). Генитив слова essee совпадает с номинативом: essee."
+          },
+          "references": [
+            {
+              "sonaveeb": "essee"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Ma armastan {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "oma tööd"
+          ],
+          "options": [
+            "oma töö",
+            "oma tööd",
+            "oma tööga"
+          ],
+          "explanation": {
+            "et": "Tundeid väljendavad tegusõnad (armastama, vihkama, kartma) nõuavad alati osastavat: armastan oma tööd.",
+            "ru": "Глаголы чувств (armastama, vihkama, kartma) всегда требуют партитива: armastan oma tööd."
+          },
+          "references": [
+            {
+              "sonaveeb": "armastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Ehitajad ehitavad praegu {{g6}}.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "uut maja"
+          ],
+          "options": [
+            "uus maja",
+            "uue maja",
+            "uut maja"
+          ],
+          "explanation": {
+            "et": "Tegevus on alles pooleli (praegu), tulemust veel ei ole, seepärast on osastav: ehitavad uut maja.",
+            "ru": "Действие ещё в процессе («сейчас строят»), результата нет — поэтому партитив: ehitavad uut maja."
+          }
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

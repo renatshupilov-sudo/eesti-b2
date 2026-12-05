@@ -1,0 +1,38 @@
+import { AppLayout } from './layouts/AppLayout';
+import { matchRoute, useHashRoute } from './hooks/useHashRoute';
+import { HomePage } from './pages/HomePage';
+import { SectionPage } from './pages/SectionPage';
+import { ExercisePage } from './pages/ExercisePage';
+import { MistakesPage } from './pages/MistakesPage';
+import { ProgressPage } from './pages/ProgressPage';
+import { SettingsPage } from './pages/SettingsPage';
+import { NotFoundPage } from './pages/NotFoundPage';
+
+export function App() {
+  const path = useHashRoute();
+  const route = matchRoute(path);
+  let page;
+  switch (route.name) {
+    case 'home':
+      page = <HomePage />;
+      break;
+    case 'section':
+      page = <SectionPage section={route.section} />;
+      break;
+    case 'exercise':
+      page = <ExercisePage id={route.id} />;
+      break;
+    case 'mistakes':
+      page = <MistakesPage />;
+      break;
+    case 'progress':
+      page = <ProgressPage />;
+      break;
+    case 'settings':
+      page = <SettingsPage />;
+      break;
+    default:
+      page = <NotFoundPage />;
+  }
+  return <AppLayout path={path}>{page}</AppLayout>;
+}

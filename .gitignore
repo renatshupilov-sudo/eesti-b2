@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Eesti B2
+dist/
+test-results/
+playwright-report/
+blob-report/
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store

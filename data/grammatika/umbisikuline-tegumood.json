@@ -1,0 +1,141 @@
+{
+  "id": "umbisikuline-tegumood",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Umbisikuline tegumood",
+    "ru": "Безличный залог"
+  },
+  "instruction": {
+    "et": "Kirjuta tegusõna umbisikulises vormis. Jälgi aega ja eitust.",
+    "ru": "Напишите глагол в безличной форме. Следите за временем и отрицанием."
+  },
+  "skill": "grammatika",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "umbisikuline"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Eestis {{g1}} jaanipäeva 24. juunil.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "tähistatakse"
+          ],
+          "base": "tähistama",
+          "explanation": {
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Здесь настоящее время: tähistatakse (празднуют)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Uus koolimaja {{g2}} eelmisel aastal.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "ehitati"
+          ],
+          "base": "ehitama",
+          "explanation": {
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. «Eelmisel aastal» — прошедшее время: ehitati (построили)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Siin ei {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "suitsetata"
+          ],
+          "base": "suitsetama",
+          "explanation": {
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Отрицание: ei suitsetata (здесь не курят)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kiri {{g4}} juba eile.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "saadeti"
+          ],
+          "base": "saatma",
+          "explanation": {
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da. Saatma: saadetakse – saadeti.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Saatma: saadetakse — saadeti (отправили)."
+          },
+          "references": [
+            {
+              "sonaveeb": "saatma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Selles kohvikus {{g5}} väga head kooki.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "küpsetatakse"
+          ],
+          "base": "küpsetama",
+          "explanation": {
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Настоящее время: küpsetatakse (пекут)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Eksami tulemused {{g6}} kahe nädala pärast.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "avaldatakse"
+          ],
+          "base": "avaldama",
+          "explanation": {
+            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus: ei + -ta/-da. Tulevikku väljendatakse eesti keeles tavaliselt olevikuga.",
+            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание: ei + -ta/-da. Будущее время в эстонском обычно выражается настоящим: avaldatakse (опубликуют)."
+          }
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

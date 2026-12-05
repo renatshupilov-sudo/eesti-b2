@@ -1,0 +1,121 @@
+{
+  "id": "keskkond-sonad",
+  "version": 1,
+  "type": "matching",
+  "title": {
+    "et": "Keskkond: sõnad ja tõlked",
+    "ru": "Окружающая среда: слова и переводы"
+  },
+  "instruction": {
+    "et": "Vali igale eesti sõnale venekeelne vaste.",
+    "ru": "Выберите для каждого эстонского слова русский перевод."
+  },
+  "skill": "sonavara",
+  "topic": "keskkond",
+  "level": "B1+",
+  "grammar": [],
+  "items": [
+    {
+      "id": "m1",
+      "pairs": [
+        {
+          "id": "p1",
+          "left": "prügi",
+          "right": "мусор",
+          "explanation": {
+            "et": "Prügi = jäätmed, mis visatakse ära.",
+            "ru": "Prügi — мусор; prügikast — мусорный бак."
+          },
+          "references": [
+            {
+              "sonaveeb": "prügi"
+            }
+          ]
+        },
+        {
+          "id": "p2",
+          "left": "taaskasutus",
+          "right": "повторное использование, переработка",
+          "explanation": {
+            "et": "Taaskasutus = millegi uuesti kasutamine.",
+            "ru": "Taaskasutus — повторное использование, переработка отходов."
+          },
+          "references": [
+            {
+              "sonaveeb": "taaskasutus"
+            }
+          ]
+        },
+        {
+          "id": "p3",
+          "left": "kliimamuutus",
+          "right": "изменение климата",
+          "explanation": {
+            "et": "Kliimamuutus = kliima pikaajaline muutumine.",
+            "ru": "Kliimamuutus — изменение климата."
+          },
+          "references": [
+            {
+              "sonaveeb": "kliimamuutus"
+            }
+          ]
+        },
+        {
+          "id": "p4",
+          "left": "saaste",
+          "right": "загрязнение",
+          "explanation": {
+            "et": "Saaste = õhu, vee või pinnase reostus.",
+            "ru": "Saaste — загрязнение (õhusaaste — загрязнение воздуха)."
+          },
+          "references": [
+            {
+              "sonaveeb": "saaste"
+            }
+          ]
+        },
+        {
+          "id": "p5",
+          "left": "looduskaitse",
+          "right": "охрана природы",
+          "explanation": {
+            "et": "Looduskaitse = looduse kaitsmine.",
+            "ru": "Looduskaitse — охрана природы."
+          },
+          "references": [
+            {
+              "sonaveeb": "looduskaitse"
+            }
+          ]
+        },
+        {
+          "id": "p6",
+          "left": "pandipakend",
+          "right": "тара с залогом (бутылки, банки)",
+          "explanation": {
+            "et": "Pandipakendi eest makstakse poes pant ja selle saab tagasi, kui pakendi tagastad.",
+            "ru": "Pandipakend — тара с залогом: при сдаче бутылки или банки залог возвращается."
+          },
+          "references": [
+            {
+              "sonaveeb": "pandipakend"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

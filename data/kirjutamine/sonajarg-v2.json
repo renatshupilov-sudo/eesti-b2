@@ -1,0 +1,128 @@
+{
+  "id": "sonajarg-v2",
+  "version": 1,
+  "type": "sentence-builder",
+  "title": {
+    "et": "Sõnajärg: verb teisel kohal",
+    "ru": "Порядок слов: глагол на втором месте"
+  },
+  "instruction": {
+    "et": "Vajuta sõnadele õiges järjekorras ja koosta lause. Sõnale uuesti vajutades saad selle tagasi võtta.",
+    "ru": "Нажимайте на слова в правильном порядке, чтобы составить предложение. Повторное нажатие убирает слово."
+  },
+  "skill": "kirjutamine",
+  "topic": "igapaevaelu",
+  "level": "B1+",
+  "grammar": [
+    "sonajarg"
+  ],
+  "items": [
+    {
+      "id": "s1",
+      "tokens": [
+        "eile",
+        "käisin",
+        "ma",
+        "poes"
+      ],
+      "accepted": [
+        "eile käisin ma poes",
+        "ma käisin eile poes",
+        "ma käisin poes eile",
+        "poes käisin ma eile"
+      ],
+      "punctuation": ".",
+      "translation": {
+        "et": "Eile käisin ma poes.",
+        "ru": "Вчера я ходил в магазин."
+      },
+      "explanation": {
+        "et": "Eesti jutustavas lauses on pöördverb tavaliselt teisel kohal. Kui lause algab muu sõnaga (eile, homme), tuleb alus verbi järele: Eile käisin ma …",
+        "ru": "В эстонском повествовательном предложении спрягаемый глагол обычно стоит на втором месте. Если предложение начинается с другого слова (eile, homme), подлежащее идёт после глагола: Eile käisin ma … Ошибка «Eile ma käisin» — калька с русского."
+      }
+    },
+    {
+      "id": "s2",
+      "tokens": [
+        "homme",
+        "läheme",
+        "me",
+        "kinno"
+      ],
+      "accepted": [
+        "homme läheme me kinno",
+        "me läheme homme kinno",
+        "me läheme kinno homme",
+        "kinno läheme me homme"
+      ],
+      "punctuation": ".",
+      "translation": {
+        "et": "Homme läheme me kinno.",
+        "ru": "Завтра мы идём в кино."
+      },
+      "explanation": {
+        "et": "Eesti jutustavas lauses on pöördverb tavaliselt teisel kohal. Kui lause algab muu sõnaga (eile, homme), tuleb alus verbi järele: Eile käisin ma …",
+        "ru": "В эстонском повествовательном предложении спрягаемый глагол обычно стоит на втором месте. Если предложение начинается с другого слова (eile, homme), подлежащее идёт после глагола: Eile käisin ma … Ошибка «Eile ma käisin» — калька с русского."
+      }
+    },
+    {
+      "id": "s3",
+      "tokens": [
+        "mul",
+        "on",
+        "täna",
+        "palju",
+        "tööd"
+      ],
+      "accepted": [
+        "mul on täna palju tööd",
+        "täna on mul palju tööd"
+      ],
+      "punctuation": ".",
+      "translation": {
+        "et": "Mul on täna palju tööd.",
+        "ru": "У меня сегодня много работы."
+      },
+      "explanation": {
+        "et": "Omajalause (mul on …) järgib sama reeglit: verb on teisel kohal. Täna on mul palju tööd.",
+        "ru": "Посессивная конструкция (mul on … — у меня есть) подчиняется тому же правилу: глагол на втором месте. Täna on mul palju tööd."
+      }
+    },
+    {
+      "id": "s4",
+      "tokens": [
+        "kas",
+        "sa",
+        "oled",
+        "Saaremaal",
+        "käinud"
+      ],
+      "accepted": [
+        "kas sa oled saaremaal käinud",
+        "kas sa oled käinud saaremaal"
+      ],
+      "punctuation": "?",
+      "translation": {
+        "et": "Kas sa oled Saaremaal käinud?",
+        "ru": "Ты бывал на Сааремаа?"
+      },
+      "explanation": {
+        "et": "Kas-küsimuses on kas esimesel kohal, sellele järgneb alus ja verb: Kas sa oled …?",
+        "ru": "В вопросе с «kas» это слово стоит первым, затем подлежащее и глагол: Kas sa oled …? Порядок как в утвердительном предложении."
+      }
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

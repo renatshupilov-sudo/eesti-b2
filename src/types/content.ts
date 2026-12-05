@@ -1,0 +1,212 @@
+/**
+ * Content model for all learning materials.
+ *
+ * The zod schemas below are the single source of truth: TypeScript types are
+ * inferred from them, the app parses JSON with them at load time, and
+ * `npm run validate:data` (also run in CI and before every build) uses them
+ * together with the cross-field checks in `src/services/content/validate.ts`.
+ * See docs/CONTENT_SCHEMA.md for the human-readable description.
+ */
+import { z } from 'zod';
+
+export const LANGS = ['et', 'ru'] as const;
+export type Lang = (typeof LANGS)[number];
+
+export const localized = z.object({
+  et: z.string().min(1),
+  ru: z.string().min(1),
+});
+export type Localized = z.infer<typeof localized>;
+
+export const SKILLS = ['lugemine', 'kuulamine', 'kirjutamine', 'grammatika', 'sonavara'] as const;
+export const skillSchema = z.enum(SKILLS);
+export type Skill = z.infer<typeof skillSchema>;
+
+export const LEVELS = ['B1+', 'B2', 'B2+'] as const;
+export const levelSchema = z.enum(LEVELS);
+export type Level = z.infer<typeof levelSchema>;
+
+export const EXERCISE_TYPES = [
+  'drag-drop',
+  'dropdown',
+  'multiple-choice',
+  'fill-gaps',
+  'sentence-builder',
+  'matching',
+] as const;
+export type ExerciseType = (typeof EXERCISE_TYPES)[number];
+
+export const REVIEW_STATUSES = ['draft', 'validated', 'linguistic_review', 'approved', 'rejected'] as const;
+
+/** External links are only allowed to trusted, known hosts (see docs/SOURCES.md). */
+export const ALLOWED_LINK_HOSTS = [
+  'sonaveeb.ee',
+  'eki.ee',
+  'www.eki.ee',
+  'keeleabi.eki.ee',
+  'arhiiv.eki.ee',
+  'ekilex.ee',
+  'harno.ee',
+  'www.harno.ee',
+  'eis.harno.ee',
+  'err.ee',
+  'www.err.ee',
+  'jupiter.err.ee',
+  'novaator.err.ee',
+  'vikerraadio.err.ee',
+  'etv.err.ee',
+] as const;
+
+export const safeUrl = z
+  .string()
+  .url()
+  .refine((value) => {
+    try {
+      const url = new URL(value);
+      return url.protocol === 'https:' && (ALLOWED_LINK_HOSTS as readonly string[]).includes(url.hostname);
+    } catch {
+      return false;
+    }
+  }, 'URL must be https and point to an allowed host (ALLOWED_LINK_HOSTS)');
+
+const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Expected YYYY-MM-DD');
+
+export const sourceSchema = z.object({
+  kind: z.enum(['original', 'adapted', 'external']),
+  /** Human-readable name, e.g. "Eesti B2 originaalsisu" or a programme title. */
+  name: z.string().min(1),
+  url: safeUrl.optional(),
+  /** Required for adapted/external material: when the source was last checked. */
+  checkedAt: isoDate.optional(),
+});
+
+export const licenseSchema = z.object({
+  /** SPDX id where one exists, otherwise a project-local id. */
+  id: z.string().min(1),
+  note: z.string().optional(),
+});
+
+export const reviewSchema = z.object({
+  status: z.enum(REVIEW_STATUSES),
+  /** Who reviewed. Must be a real person for linguistic_review/approved. */
+  reviewedBy: z.string().optional(),
+  date: isoDate.optional(),
+  note: z.string().optional(),
+});
+
+/** A reference to an authoritative explanation. Sõnaveeb links are built from the lemma. */
+export const referenceSchema = z.union([
+  z.object({ sonaveeb: z.string().min(1) }),
+  z.object({ label: z.string().min(1), url: safeUrl }),
+]);
+export type Reference = z.infer<typeof referenceSchema>;
+
+/** Per-answer feedback, shown after "Kontrolli". */
+export const feedbackFields = {
+  explanation: localized,
+  hint: localized.optional(),
+  example: z.string().optional(),
+  references: z.array(referenceSchema).optional(),
+};
+
+const gapSchema = z.object({
+  id: z.string().min(1),
+  /** Accepted answers. The first one is the canonical answer shown to the learner. */
+  answers: z.array(z.string().min(1)).min(1),
+  /** Dictionary/base form shown next to a typed gap, e.g. "Tallinn". */
+  base: z.string().optional(),
+  /** Dropdown only: options for this gap (must include every accepted answer). */
+  options: z.array(z.string().min(1)).optional(),
+  ...feedbackFields,
+});
+export type Gap = z.infer<typeof gapSchema>;
+
+const gapItemSchema = z.object({
+  id: z.string().min(1),
+  /** Text with gap markers: "Mul on kaks {{g1}} ja üks õde." */
+  text: z.string().min(1),
+  gaps: z.array(gapSchema).min(1),
+});
+export type GapItem = z.infer<typeof gapItemSchema>;
+
+const mcItemSchema = z.object({
+  id: z.string().min(1),
+  prompt: z.string().min(1),
+  options: z.array(z.object({ id: z.string().min(1), text: z.string().min(1) })).min(2),
+  correct: z.string().min(1),
+  ...feedbackFields,
+});
+export type McItem = z.infer<typeof mcItemSchema>;
+
+const sentenceItemSchema = z.object({
+  id: z.string().min(1),
+  /** Words to arrange. Lower-case except proper nouns; "," is its own token. */
+  tokens: z.array(z.string().min(1)).min(2),
+  /** Every word order accepted as correct (lower-case, words separated by spaces). */
+  accepted: z.array(z.string().min(1)).min(1),
+  /** Sentence-final punctuation added automatically. */
+  punctuation: z.enum(['.', '?', '!']),
+  translation: localized.optional(),
+  ...feedbackFields,
+});
+export type SentenceItem = z.infer<typeof sentenceItemSchema>;
+
+const matchingItemSchema = z.object({
+  id: z.string().min(1),
+  pairs: z
+    .array(
+      z.object({
+        id: z.string().min(1),
+        left: z.string().min(1),
+        right: z.string().min(1),
+        ...feedbackFields,
+      }),
+    )
+    .min(2),
+});
+export type MatchingItem = z.infer<typeof matchingItemSchema>;
+
+const passageSchema = z.object({
+  title: z.string().min(1),
+  paragraphs: z.array(z.string().min(1)).min(1),
+});
+
+const baseExercise = {
+  id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id must be kebab-case'),
+  version: z.number().int().positive(),
+  title: localized,
+  instruction: localized,
+  skill: skillSchema,
+  /** Topic id from data/taxonomy/topics.json */
+  topic: z.string().min(1),
+  level: levelSchema,
+  /** Grammar category ids from data/taxonomy/grammar.json (may be empty). */
+  grammar: z.array(z.string().min(1)),
+  passage: passageSchema.optional(),
+  answerPolicy: z
+    .object({
+      /** Whether upper/lower case matters (e.g. proper nouns). Default false. */
+      caseSensitive: z.boolean().default(false),
+    })
+    .default({ caseSensitive: false }),
+  source: sourceSchema,
+  license: licenseSchema,
+  review: reviewSchema,
+};
+
+export const exerciseSchema = z.discriminatedUnion('type', [
+  z.object({ ...baseExercise, type: z.literal('drag-drop'), items: z.array(gapItemSchema).min(1), distractors: z.array(z.string().min(1)) }),
+  z.object({ ...baseExercise, type: z.literal('dropdown'), items: z.array(gapItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('fill-gaps'), items: z.array(gapItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('multiple-choice'), items: z.array(mcItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('sentence-builder'), items: z.array(sentenceItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('matching'), items: z.array(matchingItemSchema).min(1) }),
+]);
+
+export type Exercise = z.infer<typeof exerciseSchema>;
+export type ExerciseOf<T extends ExerciseType> = Extract<Exercise, { type: T }>;
+export type GapExercise = ExerciseOf<'drag-drop' | 'dropdown' | 'fill-gaps'>;
+
+export const taxonomyEntrySchema = z.object({ id: z.string().min(1), name: localized });
+export const taxonomySchema = z.array(taxonomyEntrySchema).min(1);
+export type TaxonomyEntry = z.infer<typeof taxonomyEntrySchema>;

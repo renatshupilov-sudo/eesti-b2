@@ -1,0 +1,73 @@
+import { describe, expect, it } from 'vitest';
+import { loadState, migrate, saveState, MAX_ATTEMPTS } from '../../src/services/storage/storage';
+import { defaultState, STORAGE_KEY, STORAGE_SCHEMA_VERSION } from '../../src/services/storage/schema';
+import { recordAttempt, resetProgress, isResolved, mistakeId } from '../../src/services/storage/progress';
+import { overallStats, problemCategories, statsBySkill } from '../../src/services/storage/stats';
+import { evaluateExercise } from '../../src/engine/evaluate';
+import { dragDrop } from './fixtures';
+
+describe('storage', () => {
+  it('round-trips through localStorage', () => {
+    const s = { ...defaultState('ru'), settings: { lang: 'ru' as const, theme: 'dark' as const } };
+    expect(saveState(s)).toBe(true);
+    expect(loadState()).toEqual(s);
+  });
+
+  it('recovers from corrupt, foreign or future data', () => {
+    localStorage.setItem(STORAGE_KEY, '{not json');
+    expect(loadState().attempts).toEqual([]);
+    expect(migrate({ schemaVersion: STORAGE_SCHEMA_VERSION + 1, attempts: [1] }).attempts).toEqual([]);
+    expect(migrate('x').schemaVersion).toBe(STORAGE_SCHEMA_VERSION);
+    expect(migrate({ schemaVersion: 1, settings: { lang: 'de', theme: 'pink' } }).settings).toEqual({ lang: 'et', theme: 'system' });
+  });
+
+  it('bounds history size', () => {
+    const attempts = Array.from({ length: MAX_ATTEMPTS + 50 }, () => ({}));
+    expect(migrate({ schemaVersion: 1, attempts }).attempts).toHaveLength(MAX_ATTEMPTS);
+  });
+
+  it('returns false instead of throwing when storage is full', () => {
+    const broken = { setItem: () => { throw new Error('QuotaExceeded'); } } as unknown as Storage;
+    expect(saveState(defaultState(), broken)).toBe(false);
+  });
+});
+
+describe('progress and Minu vead', () => {
+  const t0 = new Date('2026-12-01T10:00:00Z');
+  const t1 = new Date('2026-12-02T10:00:00Z');
+
+  it('records wrong answers with the required fields, then marks them resolved', () => {
+    let s = defaultState();
+    s = recordAttempt(s, dragDrop, evaluateExercise(dragDrop, { 'i1:g1': 'vend', 'i2:g2': 'õuna' }), t0);
+    expect(s.attempts).toHaveLength(1);
+    const id = mistakeId('dd-test', 'i1:g1');
+    expect(s.mistakes[id]).toMatchObject({
+      exerciseId: 'dd-test',
+      exerciseType: 'drag-drop',
+      given: 'vend',
+      expected: ['venda'],
+      grammar: ['osastav'],
+      topic: 'igapaevaelu',
+      firstWrongAt: t0.toISOString(),
+      attempts: 1,
+      wrongCount: 1,
+      lastResult: 'incorrect',
+    });
+    // unanswered and correct-from-the-start slots are not mistakes
+    expect(Object.keys(s.mistakes)).toEqual([id]);
+
+    s = recordAttempt(s, dragDrop, evaluateExercise(dragDrop, { 'i1:g1': 'venda' }), t1);
+    expect(s.mistakes[id]).toMatchObject({ attempts: 2, wrongCount: 1, lastResult: 'correct', firstWrongAt: t0.toISOString() });
+    expect(isResolved(s.mistakes[id]!)).toBe(true);
+  });
+
+  it('computes statistics from real attempts only', () => {
+    let s = defaultState();
+    expect(overallStats(s.attempts).percent).toBeNull();
+    s = recordAttempt(s, dragDrop, evaluateExercise(dragDrop, { 'i1:g1': 'venda', 'i2:g2': 'õuna', 'i2:g3': 'piim' }), t0);
+    expect(overallStats(s.attempts)).toMatchObject({ attempts: 1, answers: 3, correct: 2, percent: 67 });
+    expect(statsBySkill(s.attempts).get('grammatika')?.correct).toBe(2);
+    expect(problemCategories(Object.values(s.mistakes))).toEqual([{ id: 'osastav', open: 1 }]);
+    expect(resetProgress(s)).toMatchObject({ attempts: [], mistakes: {} });
+  });
+});

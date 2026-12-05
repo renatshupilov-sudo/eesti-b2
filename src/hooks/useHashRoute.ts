@@ -1,0 +1,61 @@
+import { useEffect, useState } from 'react';
+
+/**
+ * Minimal hash router. GitHub Pages has no SPA fallback, so routes live in the
+ * hash: https://renatshupilov-sudo.github.io/eesti-b2/#/grammatika
+ * Reloading or sharing any URL therefore always works. See docs/PROJECT_SPEC.md.
+ */
+export function currentPath(): string {
+  const raw = window.location.hash.replace(/^#/, '');
+  return raw.startsWith('/') ? raw : '/';
+}
+
+export function useHashRoute(): string {
+  const [path, setPath] = useState(currentPath);
+  useEffect(() => {
+    const onChange = () => setPath(currentPath());
+    window.addEventListener('hashchange', onChange);
+    return () => window.removeEventListener('hashchange', onChange);
+  }, []);
+  return path;
+}
+
+export function href(path: string): string {
+  return `#${path}`;
+}
+
+export type Route =
+  | { name: 'home' }
+  | { name: 'section'; section: 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' }
+  | { name: 'exercise'; id: string }
+  | { name: 'mistakes' }
+  | { name: 'progress' }
+  | { name: 'settings' }
+  | { name: 'not-found' };
+
+export const ROUTES = {
+  home: '/',
+  lugemine: '/lugemine',
+  kuulamine: '/kuulamine',
+  kirjutamine: '/kirjutamine',
+  grammatika: '/grammatika',
+  sonavara: '/sonavara',
+  mistakes: '/minu-vead',
+  progress: '/minu-edusammud',
+  settings: '/seaded',
+  exercise: (id: string) => `/harjutus/${encodeURIComponent(id)}`,
+} as const;
+
+export function matchRoute(path: string): Route {
+  const clean = path.split('?')[0]?.replace(/\/+$/, '') || '/';
+  if (clean === '/') return { name: 'home' };
+  for (const section of ['lugemine', 'kuulamine', 'kirjutamine', 'grammatika', 'sonavara'] as const) {
+    if (clean === `/${section}`) return { name: 'section', section };
+  }
+  if (clean === ROUTES.mistakes) return { name: 'mistakes' };
+  if (clean === ROUTES.progress) return { name: 'progress' };
+  if (clean === ROUTES.settings) return { name: 'settings' };
+  const ex = /^\/harjutus\/([^/]+)$/.exec(clean);
+  if (ex?.[1]) return { name: 'exercise', id: decodeURIComponent(ex[1]) };
+  return { name: 'not-found' };
+}

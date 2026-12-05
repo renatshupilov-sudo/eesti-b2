@@ -1,0 +1,184 @@
+[
+  {
+    "id": "perekond-ja-suhted",
+    "name": {
+      "et": "Perekond ja suhted",
+      "ru": "Семья и отношения"
+    }
+  },
+  {
+    "id": "too-ja-karjaar",
+    "name": {
+      "et": "Töö ja karjäär",
+      "ru": "Работа и карьера"
+    }
+  },
+  {
+    "id": "haridus",
+    "name": {
+      "et": "Haridus",
+      "ru": "Образование"
+    }
+  },
+  {
+    "id": "tervis",
+    "name": {
+      "et": "Tervis",
+      "ru": "Здоровье"
+    }
+  },
+  {
+    "id": "sport",
+    "name": {
+      "et": "Sport",
+      "ru": "Спорт"
+    }
+  },
+  {
+    "id": "elukoht",
+    "name": {
+      "et": "Elukoht",
+      "ru": "Место жительства"
+    }
+  },
+  {
+    "id": "keskkond",
+    "name": {
+      "et": "Keskkond",
+      "ru": "Окружающая среда"
+    }
+  },
+  {
+    "id": "transport",
+    "name": {
+      "et": "Transport",
+      "ru": "Транспорт"
+    }
+  },
+  {
+    "id": "reisimine",
+    "name": {
+      "et": "Reisimine",
+      "ru": "Путешествия"
+    }
+  },
+  {
+    "id": "riik-ja-uhiskond",
+    "name": {
+      "et": "Riik ja ühiskond",
+      "ru": "Государство и общество"
+    }
+  },
+  {
+    "id": "raha-ja-majandus",
+    "name": {
+      "et": "Raha ja majandus",
+      "ru": "Деньги и экономика"
+    }
+  },
+  {
+    "id": "kaubandus",
+    "name": {
+      "et": "Kaubandus",
+      "ru": "Торговля"
+    }
+  },
+  {
+    "id": "tehnoloogia",
+    "name": {
+      "et": "Tehnoloogia",
+      "ru": "Технологии"
+    }
+  },
+  {
+    "id": "tehisintellekt",
+    "name": {
+      "et": "Tehisintellekt",
+      "ru": "Искусственный интеллект"
+    }
+  },
+  {
+    "id": "meedia",
+    "name": {
+      "et": "Meedia",
+      "ru": "Медиа"
+    }
+  },
+  {
+    "id": "keeleope",
+    "name": {
+      "et": "Keeleõpe",
+      "ru": "Изучение языка"
+    }
+  },
+  {
+    "id": "toitumine",
+    "name": {
+      "et": "Toitumine",
+      "ru": "Питание"
+    }
+  },
+  {
+    "id": "kultuur",
+    "name": {
+      "et": "Kultuur",
+      "ru": "Культура"
+    }
+  },
+  {
+    "id": "vaba-aeg",
+    "name": {
+      "et": "Vaba aeg",
+      "ru": "Свободное время"
+    }
+  },
+  {
+    "id": "ilm-ja-kliima",
+    "name": {
+      "et": "Ilm ja kliima",
+      "ru": "Погода и климат"
+    }
+  },
+  {
+    "id": "turvalisus",
+    "name": {
+      "et": "Turvalisus",
+      "ru": "Безопасность"
+    }
+  },
+  {
+    "id": "oigused-ja-kohustused",
+    "name": {
+      "et": "Õigused ja kohustused",
+      "ru": "Права и обязанности"
+    }
+  },
+  {
+    "id": "linn-ja-maa",
+    "name": {
+      "et": "Linn ja maa",
+      "ru": "Город и деревня"
+    }
+  },
+  {
+    "id": "teenused",
+    "name": {
+      "et": "Teenused",
+      "ru": "Услуги"
+    }
+  },
+  {
+    "id": "eesti-ja-maailm",
+    "name": {
+      "et": "Eesti ja maailm",
+      "ru": "Эстония и мир"
+    }
+  },
+  {
+    "id": "igapaevaelu",
+    "name": {
+      "et": "Igapäevaelu",
+      "ru": "Повседневная жизнь"
+    }
+  }
+]

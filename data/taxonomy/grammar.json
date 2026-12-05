@@ -1,0 +1,121 @@
+[
+  {
+    "id": "kaanded",
+    "name": {
+      "et": "Käänded",
+      "ru": "Падежи"
+    }
+  },
+  {
+    "id": "rektsioon",
+    "name": {
+      "et": "Tegusõnade rektsioon",
+      "ru": "Управление глаголов"
+    }
+  },
+  {
+    "id": "mitmus",
+    "name": {
+      "et": "Nimisõnade mitmus",
+      "ru": "Множественное число существительных"
+    }
+  },
+  {
+    "id": "sihitis",
+    "name": {
+      "et": "Sihitis",
+      "ru": "Дополнение"
+    }
+  },
+  {
+    "id": "osastav",
+    "name": {
+      "et": "Osastav kääne",
+      "ru": "Частичный падеж (партитив)"
+    }
+  },
+  {
+    "id": "tais-ja-osasihitis",
+    "name": {
+      "et": "Täissihitis ja osasihitis",
+      "ru": "Полное и частичное дополнение"
+    }
+  },
+  {
+    "id": "ma-da-infinitiiv",
+    "name": {
+      "et": "ma- ja da-tegevusnimi",
+      "ru": "ma- и da-инфинитив"
+    }
+  },
+  {
+    "id": "ajavormid",
+    "name": {
+      "et": "Tegusõnade ajavormid",
+      "ru": "Времена глаголов"
+    }
+  },
+  {
+    "id": "tingiv-koneviis",
+    "name": {
+      "et": "Tingiv kõneviis",
+      "ru": "Условное наклонение"
+    }
+  },
+  {
+    "id": "umbisikuline",
+    "name": {
+      "et": "Umbisikuline tegumood",
+      "ru": "Безличный залог"
+    }
+  },
+  {
+    "id": "sonajarg",
+    "name": {
+      "et": "Sõnajärg",
+      "ru": "Порядок слов"
+    }
+  },
+  {
+    "id": "vordlusastmed",
+    "name": {
+      "et": "Omadussõnade võrdlusastmed",
+      "ru": "Степени сравнения прилагательных"
+    }
+  },
+  {
+    "id": "sidesonad",
+    "name": {
+      "et": "Sidesõnad",
+      "ru": "Союзы"
+    }
+  },
+  {
+    "id": "korvallaused",
+    "name": {
+      "et": "Kõrvallaused",
+      "ru": "Придаточные предложения"
+    }
+  },
+  {
+    "id": "kirjavahemargid",
+    "name": {
+      "et": "Kirjavahemärgid",
+      "ru": "Знаки препинания"
+    }
+  },
+  {
+    "id": "oigekiri",
+    "name": {
+      "et": "Õigekiri",
+      "ru": "Орфография"
+    }
+  },
+  {
+    "id": "pusiuhendid",
+    "name": {
+      "et": "Püsiühendid",
+      "ru": "Устойчивые выражения"
+    }
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "id": "kohakaanded",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Kohakäänded: kus? kuhu? kust?",
+    "ru": "Местные падежи: где? куда? откуда?"
+  },
+  "instruction": {
+    "et": "Kirjuta sulgudes oleva sõna õige vorm. Pärisnimed kirjuta suure algustähega.",
+    "ru": "Напишите правильную форму слова в скобках. Имена собственные пишите с большой буквы."
+  },
+  "skill": "grammatika",
+  "topic": "linn-ja-maa",
+  "level": "B1+",
+  "grammar": [
+    "kaanded"
+  ],
+  "answerPolicy": {
+    "caseSensitive": true
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Ma elan juba viis aastat {{g1}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "Tallinnas"
+          ],
+          "base": "Tallinn",
+          "explanation": {
+            "et": "Kus? – seesütlev (-s): Tallinnas.",
+            "ru": "Где? — инессив (-s): Tallinnas (в Таллинне)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Homme sõidan rongiga {{g2}}.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "Narva",
+            "Narvasse"
+          ],
+          "base": "Narva",
+          "explanation": {
+            "et": "Kuhu? – sisseütlev. Sõnal Narva on kaks võrdset vormi: Narva ja Narvasse.",
+            "ru": "Куда? — иллатив. У слова Narva две равноправные формы: Narva и Narvasse — обе засчитываются."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Ma tulen just {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "poest"
+          ],
+          "base": "pood",
+          "explanation": {
+            "et": "Kust? – seestütlev (-st): poest.",
+            "ru": "Откуда? — элатив (-st): poest (из магазина)."
+          },
+          "references": [
+            {
+              "sonaveeb": "pood"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Sinu raamat on {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "laual"
+          ],
+          "base": "laud",
+          "explanation": {
+            "et": "Kus? (pinnal) – alalütlev (-l): laual.",
+            "ru": "Где? (на поверхности) — адессив (-l): laual (на столе)."
+          },
+          "references": [
+            {
+              "sonaveeb": "laud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Ma andsin raamatu {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "sõbrale"
+          ],
+          "base": "sõber",
+          "explanation": {
+            "et": "Kellele? – alaleütlev (-le): sõbrale. Sõna sõber tüvi on sõbra-.",
+            "ru": "Кому? — аллатив (-le): sõbrale (другу). Основа слова sõber — sõbra-."
+          },
+          "references": [
+            {
+              "sonaveeb": "sõber"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Laupäeval käisin {{g6}} kinos.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "sõpradega"
+          ],
+          "base": "sõbrad",
+          "explanation": {
+            "et": "Kellega? – kaasaütlev (-ga), mitmuses: sõpradega.",
+            "ru": "С кем? — комитатив (-ga), во множественном числе: sõpradega (с друзьями)."
+          }
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

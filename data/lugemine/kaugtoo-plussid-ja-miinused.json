@@ -1,0 +1,174 @@
+{
+  "id": "kaugtoo-plussid-ja-miinused",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kaugtöö plussid ja miinused",
+    "ru": "Плюсы и минусы удалённой работы"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igale küsimusele üks õige vastus.",
+    "ru": "Прочитайте текст и выберите один правильный ответ на каждый вопрос."
+  },
+  "skill": "lugemine",
+  "topic": "too-ja-karjaar",
+  "level": "B1+",
+  "grammar": [],
+  "passage": {
+    "title": "Kaugtöö plussid ja miinused",
+    "paragraphs": [
+      "Viimastel aastatel töötavad paljud inimesed osaliselt kodus. Kaugtöö säästab aega, sest tööle ja koju sõitmine jääb ära. Mari, kes töötab raamatupidajana, ütleb, et jõuab nüüd hommikul rahulikult süüa ja lapsed kooli saata.",
+      "Kaugtööl on ka varjuküljed. Mõnel inimesel on kodus raske keskenduda, eriti kui korter on väike. Ka suhtlemine kolleegidega jääb vähemaks. Mari käib seepärast kaks korda nädalas kontoris. Tema arvates on selline kombinatsioon kõige parem: kodus saab teha rahulikku tööd, kontoris aga arutada probleeme ja kohtuda inimestega."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks säästab kaugtöö aega?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tööle ja koju ei pea sõitma."
+        },
+        {
+          "id": "b",
+          "text": "Tööpäev on lühem."
+        },
+        {
+          "id": "c",
+          "text": "Kolleegidega ei pea suhtlema."
+        },
+        {
+          "id": "d",
+          "text": "Kodus ei pea süüa tegema."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Tekstis öeldakse: „Kaugtöö säästab aega, sest tööle ja koju sõitmine jääb ära.“",
+        "ru": "В тексте сказано: удалёнка экономит время, потому что не нужно ездить на работу и обратно («sõitmine jääb ära»)."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis tööd teeb Mari?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta on õpetaja."
+        },
+        {
+          "id": "b",
+          "text": "Ta on raamatupidaja."
+        },
+        {
+          "id": "c",
+          "text": "Ta on arst."
+        },
+        {
+          "id": "d",
+          "text": "Ta on ajakirjanik."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tekstis: „Mari, kes töötab raamatupidajana …“",
+        "ru": "В тексте: «Mari, kes töötab raamatupidajana» — Мари работает бухгалтером. Обратите внимание на эссив (-na): töötab raamatupidajana."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida nimetatakse tekstis kaugtöö puuduseks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kodus on mõnikord raske keskenduda."
+        },
+        {
+          "id": "b",
+          "text": "Kaugtöö on kallis."
+        },
+        {
+          "id": "c",
+          "text": "Internet on aeglane."
+        },
+        {
+          "id": "d",
+          "text": "Palk on väiksem."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Teises lõigus: „Mõnel inimesel on kodus raske keskenduda, eriti kui korter on väike.“",
+        "ru": "Во втором абзаце говорится, что некоторым людям трудно сосредоточиться дома. «Varjuküljed» = обратная сторона, недостатки."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kui sageli käib Mari kontoris?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iga päev."
+        },
+        {
+          "id": "b",
+          "text": "Kaks korda nädalas."
+        },
+        {
+          "id": "c",
+          "text": "Kord kuus."
+        },
+        {
+          "id": "d",
+          "text": "Ta ei käi kontoris üldse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tekstis: „Mari käib seepärast kaks korda nädalas kontoris.“",
+        "ru": "В тексте: «kaks korda nädalas» — два раза в неделю."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Milline on Mari arvamus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõige parem on töötada ainult kodus."
+        },
+        {
+          "id": "b",
+          "text": "Kõige parem on töötada ainult kontoris."
+        },
+        {
+          "id": "c",
+          "text": "Kõige parem on kodu- ja kontoritööd kombineerida."
+        },
+        {
+          "id": "d",
+          "text": "Kaugtöö sobib ainult lapsevanematele."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Tekstis: „Tema arvates on selline kombinatsioon kõige parem.“ Väljend tema arvates näitab arvamust.",
+        "ru": "«Tema arvates» = по её мнению. Мари считает лучшим сочетание работы дома и в офисе."
+      }
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}

@@ -1,0 +1,107 @@
+import { useMemo, useState, type ComponentType } from 'react';
+import type { Exercise } from '../types/content';
+import { getExercise } from '../services/content';
+import { evaluateExercise, summarize, type Responses, type SlotResult } from '../engine/evaluate';
+import { exerciseViews } from '../exercises/registry';
+import type { ExerciseViewProps } from '../exercises/types';
+import { useAppState } from '../hooks/useAppState';
+import { href } from '../hooks/useHashRoute';
+import { loc } from '../i18n';
+import { newSeed } from '../utils/shuffle';
+import { Button, Card, PageTitle } from '../components/ui';
+import { ExerciseMeta } from '../components/ExerciseMeta';
+import { Explanations, ResultSummary } from '../components/ResultPanel';
+import { NotFoundPage } from './NotFoundPage';
+
+export function ExercisePage({ id, seed }: { id: string; seed?: number }) {
+  const exercise = getExercise(id);
+  if (!exercise) return <NotFoundPage message="exercise" />;
+  return <ExercisePlayer key={exercise.id} exercise={exercise} initialSeed={seed} />;
+}
+
+export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; initialSeed?: number }) {
+  const { t, lang, record } = useAppState();
+  const [attempt, setAttempt] = useState(0);
+  const [seed, setSeed] = useState(() => initialSeed ?? newSeed());
+  const [responses, setResponses] = useState<Responses>({});
+  const [results, setResults] = useState<SlotResult[] | null>(null);
+
+  const resultMap = useMemo(() => (results ? new Map(results.map((r) => [r.key, r])) : null), [results]);
+  const View = exerciseViews[exercise.type] as ComponentType<ExerciseViewProps<typeof exercise.type>>;
+
+  const onChange = (key: string, value: string | null) => setResponses((r) => ({ ...r, [key]: value }));
+
+  const check = () => {
+    const evaluated = evaluateExercise(exercise, responses);
+    setResults(evaluated);
+    record(exercise, evaluated);
+  };
+
+  const retry = () => {
+    setResponses({});
+    setResults(null);
+    setSeed((s) => s + 1);
+    setAttempt((a) => a + 1);
+  };
+
+  return (
+    <article className="space-y-6">
+      <div>
+        <a href={href(`/${exercise.skill}`)} className="text-sm text-brand-600 hover:underline dark:text-sky-400">
+          ← {t.exercise.backToList}
+        </a>
+      </div>
+      <PageTitle lead={loc(exercise.instruction, lang)}>
+        <span lang="et">{exercise.title.et}</span>
+        {lang === 'ru' && <span className="mt-1 block text-base font-normal text-slate-600 dark:text-slate-400">{exercise.title.ru}</span>}
+      </PageTitle>
+      <ExerciseMeta exercise={exercise} />
+
+      {exercise.passage && (
+        <Card>
+          <h2 className="mb-3 text-xl font-semibold" lang="et">{exercise.passage.title}</h2>
+          <div className="space-y-3 text-lg leading-relaxed" lang="et">
+            {exercise.passage.paragraphs.map((p, i) => (
+              <p key={i}>{p}</p>
+            ))}
+          </div>
+        </Card>
+      )}
+
+      <Card>
+        <div lang="et">
+          <View
+            key={attempt}
+            exercise={exercise as never}
+            responses={responses}
+            onChange={onChange}
+            checked={results !== null}
+            results={resultMap}
+            seed={seed}
+          />
+        </div>
+        <div className="mt-6 flex flex-wrap gap-3">
+          <Button onClick={check} disabled={results !== null}>
+            {t.exercise.check}
+          </Button>
+          <Button variant="secondary" onClick={retry} disabled={results === null}>
+            {t.exercise.retry}
+          </Button>
+        </div>
+      </Card>
+
+      {results && (
+        <section aria-label={t.exercise.result} className="space-y-4">
+          <ResultSummary summary={summarize(results)} />
+          <Explanations results={results} />
+          <p className="text-sm text-slate-600 dark:text-slate-400">{t.exercise.savedNote}</p>
+        </section>
+      )}
+
+      <p className="text-xs text-slate-500 dark:text-slate-400">
+        {t.exercise.reviewStatus}: {t.review[exercise.review.status]}. {exercise.review.status === 'validated' && t.exercise.reviewNote}{' '}
+        {t.exercise.source}: {exercise.source.name}.
+      </p>
+    </article>
+  );
+}

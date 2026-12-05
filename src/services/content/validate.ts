@@ -1,0 +1,172 @@
+import { exerciseSchema, taxonomySchema, type Exercise, type TaxonomyEntry } from '../../types/content';
+import { gapIdsInText } from '../../engine/gapText';
+import { normalizeAnswer, sentenceKey } from '../../engine/normalize';
+
+export interface ValidationIssue {
+  file: string;
+  message: string;
+}
+
+function dupes(values: readonly string[]): string[] {
+  const seen = new Set<string>();
+  const out = new Set<string>();
+  for (const v of values) (seen.has(v) ? out : seen).add(v);
+  return [...out];
+}
+
+/** Multiset of words (punctuation tokens included), order-independent. */
+function bag(words: readonly string[]): string {
+  return [...words].map((w) => w.toLocaleLowerCase('et')).sort().join('\u0001');
+}
+
+/**
+ * Checks that zod cannot express: answers exist among options, no duplicate
+ * options, gap markers match gap definitions, sentence orders use exactly the
+ * given tokens, taxonomy ids exist, honest review status, etc.
+ */
+export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>; grammar: Set<string> }): string[] {
+  const errors: string[] = [];
+  const err = (m: string) => errors.push(m);
+  const opts = { caseSensitive: ex.answerPolicy.caseSensitive };
+
+  if (!taxonomy.topics.has(ex.topic)) err(`unknown topic "${ex.topic}"`);
+  for (const g of ex.grammar) if (!taxonomy.grammar.has(g)) err(`unknown grammar category "${g}"`);
+
+  if ((ex.review.status === 'linguistic_review' || ex.review.status === 'approved') && !ex.review.reviewedBy) {
+    err(`review status "${ex.review.status}" requires review.reviewedBy (a real reviewer)`);
+  }
+  if (ex.source.kind !== 'original' && !ex.source.checkedAt) err('adapted/external source requires source.checkedAt');
+  if (ex.source.kind !== 'original' && !ex.source.url) err('adapted/external source requires source.url');
+
+  const itemIds = ex.items.map((i) => i.id);
+  for (const d of dupes(itemIds)) err(`duplicate item id "${d}"`);
+
+  switch (ex.type) {
+    case 'drag-drop':
+    case 'dropdown':
+    case 'fill-gaps': {
+      const bankWords: string[] = [];
+      for (const item of ex.items) {
+        const inText = gapIdsInText(item.text);
+        const defined = item.gaps.map((g) => g.id);
+        for (const d of dupes(inText)) err(`${item.id}: gap {{${d}}} appears twice in text`);
+        for (const d of dupes(defined)) err(`${item.id}: duplicate gap id "${d}"`);
+        if (inText.length !== defined.length || inText.some((id) => !defined.includes(id))) {
+          err(`${item.id}: gaps in text [${inText.join(', ')}] do not match defined gaps [${defined.join(', ')}]`);
+        }
+        for (const gap of item.gaps) {
+          const normAnswers = gap.answers.map((a) => normalizeAnswer(a, opts));
+          for (const d of dupes(normAnswers)) err(`${item.id}/${gap.id}: duplicate accepted answer "${d}"`);
+          if (ex.type === 'dropdown') {
+            if (!gap.options || gap.options.length < 2) err(`${item.id}/${gap.id}: dropdown gap needs ≥2 options`);
+            else {
+              const normOptions = gap.options.map((o) => normalizeAnswer(o, opts));
+              for (const d of dupes(normOptions)) err(`${item.id}/${gap.id}: duplicate option "${d}"`);
+              const correctOptions = normOptions.filter((o) => normAnswers.includes(o));
+              if (correctOptions.length === 0) err(`${item.id}/${gap.id}: no option is a correct answer`);
+            }
+          } else if (gap.options) {
+            err(`${item.id}/${gap.id}: "options" is only allowed for dropdown`);
+          }
+          bankWords.push(gap.answers[0] as string);
+        }
+      }
+      if (ex.type === 'drag-drop') {
+        const all = [...bankWords, ...ex.distractors].map((w) => normalizeAnswer(w, opts));
+        for (const d of dupes(all)) err(`word bank contains "${d}" more than once (answers + distractors)`);
+        if (ex.distractors.length === 0) err('drag-drop should have at least one distractor');
+        // A distractor must not be an accepted answer of any gap, or a "wrong" chip would be marked correct.
+        for (const item of ex.items)
+          for (const gap of item.gaps)
+            for (const dist of ex.distractors)
+              if (gap.answers.some((a) => normalizeAnswer(a, opts) === normalizeAnswer(dist, opts)))
+                err(`${item.id}/${gap.id}: distractor "${dist}" is an accepted answer`);
+      }
+      break;
+    }
+    case 'multiple-choice':
+      for (const item of ex.items) {
+        const ids = item.options.map((o) => o.id);
+        for (const d of dupes(ids)) err(`${item.id}: duplicate option id "${d}"`);
+        for (const d of dupes(item.options.map((o) => normalizeAnswer(o.text, { caseSensitive: false }))))
+          err(`${item.id}: duplicate option text "${d}"`);
+        if (!ids.includes(item.correct)) err(`${item.id}: correct option "${item.correct}" not among options`);
+      }
+      break;
+    case 'sentence-builder':
+      for (const item of ex.items) {
+        const tokenBag = bag(item.tokens);
+        const keys = item.accepted.map(sentenceKey);
+        for (const d of dupes(keys)) err(`${item.id}: duplicate accepted sentence "${d}"`);
+        for (const a of item.accepted) {
+          if (bag(a.split(' ')) !== tokenBag) err(`${item.id}: accepted "${a}" does not use exactly the given tokens`);
+          if (/[.?!]$/.test(a)) err(`${item.id}: accepted "${a}" must not contain final punctuation`);
+        }
+      }
+      break;
+    case 'matching':
+      for (const item of ex.items) {
+        for (const d of dupes(item.pairs.map((p) => p.id))) err(`${item.id}: duplicate pair id "${d}"`);
+        for (const d of dupes(item.pairs.map((p) => p.left.toLocaleLowerCase('et')))) err(`${item.id}: duplicate left "${d}"`);
+        for (const d of dupes(item.pairs.map((p) => p.right.toLocaleLowerCase('et')))) err(`${item.id}: duplicate right "${d}"`);
+      }
+      break;
+  }
+  return errors;
+}
+
+export interface ValidationResult {
+  exercises: Exercise[];
+  topics: TaxonomyEntry[];
+  grammar: TaxonomyEntry[];
+  issues: ValidationIssue[];
+}
+
+/**
+ * Validates all content. `exerciseFiles` maps a file path to its parsed JSON.
+ * Folder name must equal the exercise skill, file name must equal the id.
+ */
+export function validateContent(
+  exerciseFiles: Record<string, unknown>,
+  topicsRaw: unknown,
+  grammarRaw: unknown,
+): ValidationResult {
+  const issues: ValidationIssue[] = [];
+  const parseTax = (raw: unknown, file: string): TaxonomyEntry[] => {
+    const r = taxonomySchema.safeParse(raw);
+    if (!r.success) {
+      issues.push({ file, message: r.error.message });
+      return [];
+    }
+    for (const d of dupes(r.data.map((t) => t.id))) issues.push({ file, message: `duplicate id "${d}"` });
+    return r.data;
+  };
+  const topics = parseTax(topicsRaw, 'data/taxonomy/topics.json');
+  const grammar = parseTax(grammarRaw, 'data/taxonomy/grammar.json');
+  const tax = { topics: new Set(topics.map((t) => t.id)), grammar: new Set(grammar.map((g) => g.id)) };
+
+  const exercises: Exercise[] = [];
+  const seenIds = new Map<string, string>();
+  for (const [file, raw] of Object.entries(exerciseFiles).sort(([a], [b]) => a.localeCompare(b))) {
+    const parsed = exerciseSchema.safeParse(raw);
+    if (!parsed.success) {
+      for (const issue of parsed.error.issues)
+        issues.push({ file, message: `${issue.path.join('.') || '(root)'}: ${issue.message}` });
+      continue;
+    }
+    const ex = parsed.data;
+    const prev = seenIds.get(ex.id);
+    if (prev) issues.push({ file, message: `duplicate exercise id "${ex.id}" (also in ${prev})` });
+    seenIds.set(ex.id, file);
+
+    const parts = file.split('/');
+    const fileName = parts.at(-1)?.replace(/\.json$/, '');
+    const folder = parts.at(-2);
+    if (fileName !== ex.id) issues.push({ file, message: `file name must equal id "${ex.id}"` });
+    if (folder !== ex.skill) issues.push({ file, message: `folder "${folder}" must equal skill "${ex.skill}"` });
+
+    for (const message of crossCheckExercise(ex, tax)) issues.push({ file, message });
+    exercises.push(ex);
+  }
+  return { exercises, topics, grammar, issues };
+}

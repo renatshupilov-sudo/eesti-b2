@@ -1,0 +1,140 @@
+{
+  "id": "osastav-arvsona-jarel",
+  "version": 1,
+  "type": "drag-drop",
+  "title": {
+    "et": "Osastav arvsõna ja hulgasõna järel",
+    "ru": "Партитив после числительных и слов количества"
+  },
+  "instruction": {
+    "et": "Lohista sõnad õigetesse lünkadesse. Mõned sõnad jäävad üle.",
+    "ru": "Перетащите слова в правильные пропуски. Некоторые слова лишние."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B1+",
+  "grammar": [
+    "osastav"
+  ],
+  "distractors": [
+    "vend",
+    "õunad",
+    "piim",
+    "õpilased",
+    "lumi"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Mul on kaks {{g1}} ja üks õde.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "venda"
+          ],
+          "explanation": {
+            "et": "Põhiarvsõna (v.a üks) järel on nimisõna ainsuse osastavas: kaks venda, kolm õuna.",
+            "ru": "После количественного числительного (кроме «üks») существительное стоит в партитиве ед. ч.: kaks venda, kolm õuna. Ошибка «kaks vend» — калька с русского «два брата» в именительном."
+          },
+          "references": [
+            {
+              "sonaveeb": "vend"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Poest ostsin kolm {{g2}} ja natuke {{g3}}.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "õuna"
+          ],
+          "explanation": {
+            "et": "Põhiarvsõna (v.a üks) järel on nimisõna ainsuse osastavas: kaks venda, kolm õuna.",
+            "ru": "После количественного числительного (кроме «üks») существительное стоит в партитиве ед. ч.: kaks venda, kolm õuna. Ошибка «kaks vend» — калька с русского «два брата» в именительном."
+          },
+          "references": [
+            {
+              "sonaveeb": "õun"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "piima"
+          ],
+          "explanation": {
+            "et": "Hulka väljendavate sõnade palju, vähe, natuke järel on osastav: natuke piima, vähe lund.",
+            "ru": "После слов количества palju, vähe, natuke используется партитив: natuke piima (немного молока), vähe lund (мало снега)."
+          },
+          "references": [
+            {
+              "sonaveeb": "piim"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Meie kursusel õpib kakskümmend {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "õpilast"
+          ],
+          "explanation": {
+            "et": "Põhiarvsõna (v.a üks) järel on nimisõna ainsuse osastavas: kaks venda, kolm õuna.",
+            "ru": "После количественного числительного (кроме «üks») существительное стоит в партитиве ед. ч.: kaks venda, kolm õuna. Ошибка «kaks vend» — калька с русского «два брата» в именительном."
+          },
+          "references": [
+            {
+              "sonaveeb": "õpilane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Sel talvel sadas väga vähe {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "lund"
+          ],
+          "explanation": {
+            "et": "Hulka väljendavate sõnade palju, vähe, natuke järel on osastav: natuke piima, vähe lund.",
+            "ru": "После слов количества palju, vähe, natuke используется партитив: natuke piima (немного молока), vähe lund (мало снега)."
+          },
+          "references": [
+            {
+              "sonaveeb": "lumi"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalsisu"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original",
+    "note": "Projekti originaalsisu. Avalik litsents on veel valimata (vt docs/KNOWN_ISSUES.md)."
+  },
+  "review": {
+    "status": "validated",
+    "date": "2026-12-05",
+    "note": "Automaatne struktuurikontroll läbitud. Keeletoimetaja ega õpetaja ei ole sisu veel üle vaadanud."
+  }
+}
