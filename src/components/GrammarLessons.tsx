@@ -6,8 +6,8 @@ import { Card, ExternalLink } from './ui';
 import { grammarLessons } from '../services/content/grammarLessons';
 
 const labels = {
-  et: { title: 'Õpi grammatikareegleid', note: 'Õppematerjal on prototüüp. Keeletoimetaja kontroll on veel tegemata.', examples: 'Näited', source: 'EKI allikas', practice: 'Harjuta', noPractice: 'Harjutused lisanduvad.' },
-  ru: { title: 'Изучи правила грамматики', note: 'Материал предварительный. Проверка преподавателем ещё не проведена.', examples: 'Примеры', source: 'Источник EKI', practice: 'Практика', noPractice: 'Упражнения появятся позже.' },
+  et: { title: 'Õpi grammatikareegleid', note: 'Õppematerjal on prototüüp. Keeletoimetaja kontroll on veel tegemata.', examples: 'Näited', source: 'EKI allikas', practice: 'Harjuta', noPractice: 'Harjutus ei ole praegu saadaval.', preliminary: 'Esialgne reegel; allika täisteksti vastavus kontrollimata.' },
+  ru: { title: 'Изучи правила грамматики', note: 'Материал предварительный. Проверка преподавателем ещё не проведена.', examples: 'Примеры', source: 'Источник EKI', practice: 'Практика', noPractice: 'Упражнение сейчас недоступно.', preliminary: 'Предварительное правило; соответствие полному тексту источника не проверено.' },
 };
 
 export function GrammarLessons() {
@@ -23,6 +23,7 @@ export function GrammarLessons() {
           <Card key={lesson.id}>
             <details className="space-y-3">
               <summary className="min-h-11 cursor-pointer py-2 text-lg font-semibold">{loc(lesson.title, lang)}</summary>
+              {lesson.sourceStatus === 'unverified' && <p className="text-sm text-slate-600 dark:text-slate-300">{t.preliminary}</p>}
               <p lang={lang}>{loc(lesson.rule, lang)}</p>
               <h3 className="font-semibold">{t.examples}</h3>
               <ul className="space-y-2">
@@ -35,7 +36,8 @@ export function GrammarLessons() {
               </ul>
               <ExternalLink href={lesson.source}>{t.source}</ExternalLink>
               <h3 className="font-semibold">{t.practice}</h3>
-              {practice.length === 0 ? <p>{t.noPractice}</p> : (
+              {practice.length !== lesson.practice.length && <p role="status">{t.noPractice}</p>}
+              {practice.length > 0 && (
                 <ul className="space-y-1">
                   {practice.map((ex) => (
                     <li key={ex.id}>

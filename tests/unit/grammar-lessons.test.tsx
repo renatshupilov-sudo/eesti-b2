@@ -3,8 +3,8 @@ import { render, screen, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { GrammarLessons } from '../../src/components/GrammarLessons';
 import { AppStateProvider } from '../../src/hooks/useAppState';
-import { grammarLessons, grammarLessonSchema } from '../../src/services/content/grammarLessons';
-import { getExercise, grammarCategories } from '../../src/services/content';
+import { grammarLessons, grammarLessonSchema, validateGrammarLessons } from '../../src/services/content/grammarLessons';
+import { getExercise, grammarCategories, exercises } from '../../src/services/content';
 import { defaultState } from '../../src/services/storage/schema';
 
 describe('grammar lessons', () => {
@@ -14,6 +14,14 @@ describe('grammar lessons', () => {
       expect(grammarCategories.some(g => g.id === lesson.id)).toBe(true);
       for (const id of lesson.practice) expect(getExercise(id)).toBeDefined();
     }
+  });
+  it('rejects missing and duplicate practice links and unknown taxonomy', () => {
+    const first = grammarLessons[0]!;
+    expect(validateGrammarLessons(grammarLessons, grammarCategories, exercises)).toEqual([]);
+    expect(validateGrammarLessons([{ ...first, practice: ['missing'] }], grammarCategories, exercises)).not.toEqual([]);
+    expect(validateGrammarLessons([{ ...first, practice: [first.practice[0], first.practice[0]] }], grammarCategories, exercises)).not.toEqual([]);
+    expect(validateGrammarLessons([{ ...first, id: 'missing' }], grammarCategories, exercises)).not.toEqual([]);
+    expect(validateGrammarLessons([first, first], grammarCategories, exercises)).not.toEqual([]);
   });
   it('rejects unsafe sources', () => {
     expect(grammarLessonSchema.safeParse({ ...grammarLessons[0], source: 'https://example.com' }).success).toBe(false);

@@ -36,8 +36,7 @@
           },
           "references": [
             {
-              "label": "EKI teatmik: Tekstisidusus",
-              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+              "sonaveeb": "pidama"
             }
           ]
         }
@@ -62,8 +61,7 @@
           },
           "references": [
             {
-              "label": "EKI teatmik: Tekstisidusus",
-              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+              "sonaveeb": "võima"
             }
           ]
         }
@@ -88,8 +86,7 @@
           },
           "references": [
             {
-              "label": "EKI teatmik: Tekstisidusus",
-              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+              "sonaveeb": "pidama"
             }
           ]
         }
@@ -114,8 +111,7 @@
           },
           "references": [
             {
-              "label": "EKI teatmik: Tekstisidusus",
-              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+              "sonaveeb": "võima"
             }
           ]
         }
@@ -140,8 +136,7 @@
           },
           "references": [
             {
-              "label": "EKI teatmik: Tekstisidusus",
-              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+              "sonaveeb": "pidama"
             }
           ]
         }
@@ -166,8 +161,7 @@
           },
           "references": [
             {
-              "label": "EKI teatmik: Tekstisidusus",
-              "url": "https://teatmik.eki.ee/teatmik/tekstisidusus/"
+              "sonaveeb": "võima"
             }
           ]
         }
@@ -187,6 +181,6 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored; human linguistic review pending."
+    "note": "AI-authored prototype; structural validation previously passed; dictionary evidence and human linguistic review pending."
   }
 }

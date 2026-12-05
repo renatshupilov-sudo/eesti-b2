@@ -6,8 +6,8 @@
       "ru": "Запятая в сложном предложении"
     },
     "rule": {
-      "et": "Kõrvallause eraldatakse pealausest komaga. Pealause keskel olev kõrvallause vajab üldjuhul koma mõlemal pool. Vastandava sidesõna aga või kuid ette pannakse koma; rõhumäärsõna aga ette koma ei panda.",
-      "ru": "Придаточное отделяется от главного запятой. Внутри главного предложения придаточное обычно выделяется с обеих сторон. Перед противительными союзами aga и kuid ставится запятая; перед усилительной частицей aga запятая не нужна."
+      "et": "Kõrvallause eraldatakse pealausest komaga. Pealause keskel olev kõrvallause eraldatakse komaga mõlemalt poolt. Vastandava sidesõna aga või kuid ette pannakse koma.",
+      "ru": "Придаточное отделяется от главного запятой. Внутри главного предложения придаточное выделяется с обеих сторон. Перед противительными союзами aga и kuid ставится запятая."
     },
     "examples": [
       {
@@ -23,15 +23,18 @@
         "ru": "Он хотел прийти, но заболел."
       },
       {
-        "et": "Meie aga jätkasime tööd.",
-        "ru": "Мы же продолжили работу."
+        "et": "Õppisin kaua, aga eksam oli raske.",
+        "ru": "Я долго учился, но экзамен был трудным."
       }
     ],
     "source": "https://teatmik.eki.ee/teatmik/koma/",
     "practice": [
       "korvallaused-koma",
       "sidesonad-keeleope"
-    ]
+    ],
+    "status": "prototype",
+    "checkedAt": "2026-12-05",
+    "sourceStatus": "unverified"
   },
   {
     "id": "umbisikuline",
@@ -64,7 +67,10 @@
     "source": "https://teatmik.eki.ee/teatmik/umbisikuline-tegumood-ja-poolt-tarind/",
     "practice": [
       "umbisikuline-tegumood"
-    ]
+    ],
+    "status": "prototype",
+    "checkedAt": "2026-12-05",
+    "sourceStatus": "unverified"
   },
   {
     "id": "ma-da-infinitiiv",
@@ -94,10 +100,13 @@
         "ru": "Мы можем уйти раньше."
       }
     ],
-    "source": "https://teatmik.eki.ee/teatmik/tekstisidusus/",
+    "source": "https://sonaveeb.ee/search/unif/dlall/eki/pidama/1/est",
     "practice": [
       "ma-ja-da-tegevusnimi",
       "pidama-voima-tegevusnimi"
-    ]
+    ],
+    "status": "prototype",
+    "checkedAt": "2026-12-05",
+    "sourceStatus": "unverified"
   }
 ]

@@ -52,3 +52,13 @@
 
 ## Разрешённые домены для ссылок
 `ALLOWED_LINK_HOSTS` в `src/types/content.ts`: sonaveeb.ee, eki.ee (+ www, keeleabi, teatmik, arhiiv), ekilex.ee, harno.ee (+ www, eis), err.ee (+ www, jupiter, novaator, vikerraadio, etv). Ссылки на другие домены валидатор отклоняет.
+
+## v0.2 — grammar lessons (prototype)
+
+Review date 2026-12-05 refers to the content review, not successful source verification. All three lessons remain preliminary; full primary-source support and human review are pending.
+
+| Lesson | Reference | Status |
+|---|---|---|
+| Commas | https://teatmik.eki.ee/teatmik/koma/ | Previously documented support for subordinate clauses and adversative conjunctions; full page not independently rechecked in this round. Removed particle aga claim. |
+| Impersonal voice | https://teatmik.eki.ee/teatmik/umbisikuline-tegumood-ja-poolt-tarind/ | Reference candidate; exact page and wording not independently verified. |
+| pidama / võima | https://sonaveeb.ee/search/unif/dlall/eki/pidama/1/est and https://sonaveeb.ee/search/unif/dlall/eki/v%C3%B5ima/1/est | Dictionary reference candidates; government examples not independently verified. Replaces less specific Tekstisidusus link. |
