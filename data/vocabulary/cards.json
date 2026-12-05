@@ -1,0 +1,146 @@
+[
+  {
+    "id": "toovoimalus",
+    "lemma": "töövõimalus",
+    "topic": "too-ja-karjaar",
+    "level": "B2",
+    "translation": "возможность трудоустройства",
+    "example": {
+      "et": "Väikelinnas on uusi töövõimalusi vähem.",
+      "ru": "В маленьком городе меньше новых возможностей трудоустройства."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "tahtaeg",
+    "lemma": "tähtaeg",
+    "topic": "too-ja-karjaar",
+    "level": "B2",
+    "translation": "крайний срок",
+    "example": {
+      "et": "Palun saatke aruanne enne tähtaega.",
+      "ru": "Пожалуйста, отправьте отчёт до истечения срока."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "kogemus",
+    "lemma": "kogemus",
+    "topic": "too-ja-karjaar",
+    "level": "B2",
+    "translation": "опыт",
+    "example": {
+      "et": "Selle töö jaoks on vaja varasemat kogemust.",
+      "ru": "Для этой работы необходим предыдущий опыт."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "kandideerima",
+    "lemma": "kandideerima",
+    "topic": "too-ja-karjaar",
+    "level": "B2",
+    "translation": "претендовать на должность",
+    "example": {
+      "et": "Ta soovib kandideerida osakonnajuhi ametikohale.",
+      "ru": "Он хочет претендовать на должность руководителя отдела."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "taiendkoolitus",
+    "lemma": "täiendkoolitus",
+    "topic": "haridus",
+    "level": "B2",
+    "translation": "повышение квалификации",
+    "example": {
+      "et": "Ettevõte pakub töötajatele täiendkoolitust.",
+      "ru": "Предприятие предлагает сотрудникам повышение квалификации."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "omandama",
+    "lemma": "omandama",
+    "topic": "haridus",
+    "level": "B2",
+    "translation": "осваивать, приобретать",
+    "example": {
+      "et": "Kursusel omandame uusi oskusi.",
+      "ru": "На курсе мы приобретаем новые навыки."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "oppekorraldus",
+    "lemma": "õppekorraldus",
+    "topic": "haridus",
+    "level": "B2",
+    "translation": "организация учебного процесса",
+    "example": {
+      "et": "Üliõpilased said infot õppekorralduse kohta.",
+      "ru": "Студенты получили информацию об организации учебного процесса."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "tagasiside",
+    "lemma": "tagasiside",
+    "topic": "haridus",
+    "level": "B2",
+    "translation": "обратная связь",
+    "example": {
+      "et": "Õpetaja andis kirjaliku töö kohta tagasisidet.",
+      "ru": "Преподаватель дал обратную связь по письменной работе."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "saastma",
+    "lemma": "säästma",
+    "topic": "keskkond",
+    "level": "B2",
+    "translation": "экономить, беречь",
+    "example": {
+      "et": "Lühem dušš aitab vett säästa.",
+      "ru": "Более короткий душ помогает экономить воду."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "taaskasutus",
+    "lemma": "taaskasutus",
+    "topic": "keskkond",
+    "level": "B2",
+    "translation": "повторное использование, переработка",
+    "example": {
+      "et": "Taaskasutus aitab vähendada jäätmete hulka.",
+      "ru": "Повторное использование и переработка помогают уменьшить количество отходов."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "jaatmed",
+    "lemma": "jäätmed",
+    "topic": "keskkond",
+    "level": "B2",
+    "translation": "отходы",
+    "example": {
+      "et": "Ohtlikud jäätmed tuleb eraldi koguda.",
+      "ru": "Опасные отходы необходимо собирать отдельно."
+    },
+    "status": "prototype"
+  },
+  {
+    "id": "saastama",
+    "lemma": "saastama",
+    "topic": "keskkond",
+    "level": "B2",
+    "translation": "загрязнять",
+    "example": {
+      "et": "Heitvesi võib saastada jõge.",
+      "ru": "Сточные воды могут загрязнять реку."
+    },
+    "status": "prototype"
+  }
+]
