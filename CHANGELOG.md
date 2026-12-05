@@ -2,6 +2,13 @@
 
 Формат основан на [Keep a Changelog](https://keepachangelog.com/ru/1.1.0/), версии — [SemVer](https://semver.org/lang/ru/).
 
+## [Unreleased]
+
+### Добавлено (документация)
+- `docs/EXAM_FORMAT_B2.md`: структура экзамена B2 по демо-тестам HARNO (web.meis.ee) — время, типы и количество заданий по всем навыкам, соответствие типам упражнений платформы, непроверенные вопросы.
+- `docs/EXAM_FORMAT_LEVELS.md`: сравнение форматов A2, B1, B2, C1 по демо-тестам и выводы для внутренних уровней B1+/B2/B2+.
+- Источник web.meis.ee добавлен в `docs/SOURCES.md`.
+
 ## [0.1.1] — 2026-12-05
 
 Исправления по первому независимому аудиту ChatGPT (PR #1) и встречному аудиту Claude (docs/audits/2026-12-05-pr1-claude-review.md).
