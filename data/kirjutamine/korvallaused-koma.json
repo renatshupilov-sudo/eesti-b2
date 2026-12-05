@@ -1,6 +1,6 @@
 {
   "id": "korvallaused-koma",
-  "version": 3,
+  "version": 4,
   "type": "sentence-builder",
   "title": {
     "et": "Kõrvallaused ja koma",
@@ -38,7 +38,13 @@
       "explanation": {
         "et": "Sest-kõrvallause tuleb pealause järele ja enne sest on koma. Lauset ei alustata sõnaga sest; põhjuse võib ette tuua kuna-lausega: Kuna olin haige, ei tulnud ma tööle.",
         "ru": "Придаточное с «sest» идёт после главного, перед «sest» ставится запятая. Начинать предложение с «sest» не принято; причину в начале выражают через «kuna»: Kuna olin haige, ei tulnud ma tööle."
-      }
+      },
+      "references": [
+        {
+          "label": "EKI teatmik: Koma",
+          "url": "https://teatmik.eki.ee/teatmik/koma/"
+        }
+      ]
     },
     {
       "id": "s2",
@@ -59,7 +65,13 @@
       "explanation": {
         "et": "Kui-lause võib olla pealause ees või järel. Kõrvallause ja pealause vahel on alati koma.",
         "ru": "Придаточное с «kui» может стоять до или после главного — оба варианта верны. Между ними всегда ставится запятая."
-      }
+      },
+      "references": [
+        {
+          "label": "EKI teatmik: Koma",
+          "url": "https://teatmik.eki.ee/teatmik/koma/"
+        }
+      ]
     },
     {
       "id": "s3",
@@ -80,7 +92,13 @@
       "explanation": {
         "et": "Siin edastab et-lause kaudset kõnet. Kõrvallause eraldatakse pealausest komaga, seega on enne et koma.",
         "ru": "Здесь придаточное с «et» передаёт косвенную речь. Придаточное отделяется от главного запятой, поэтому перед «et» ставится запятая."
-      }
+      },
+      "references": [
+        {
+          "label": "EKI teatmik: Koma",
+          "url": "https://teatmik.eki.ee/teatmik/koma/"
+        }
+      ]
     },
     {
       "id": "s4",
@@ -104,7 +122,13 @@
       "explanation": {
         "et": "Pealause sisse paigutatud relatiivlause eraldatakse kahe komaga: Raamat, mille sa mulle andsid, on …",
         "ru": "Относительное придаточное внутри главного выделяется запятыми с двух сторон: Raamat, mille sa mulle andsid, on … (как в русском «Книга, которую ты мне дал, …»)."
-      }
+      },
+      "references": [
+        {
+          "label": "EKI teatmik: Koma",
+          "url": "https://teatmik.eki.ee/teatmik/koma/"
+        }
+      ]
     }
   ],
   "source": {

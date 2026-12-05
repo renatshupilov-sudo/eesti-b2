@@ -20,7 +20,7 @@ export function ExercisePage({ id, seed }: { id: string; seed?: number }) {
 }
 
 export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; initialSeed?: number }) {
-  const { t, lang, record } = useAppState();
+  const { t, lang, record, persistence } = useAppState();
   const [attempt, setAttempt] = useState(0);
   const [seed, setSeed] = useState(() => initialSeed ?? newSeed());
   const [responses, setResponses] = useState<Responses>({});
@@ -94,7 +94,13 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
         <section aria-label={t.exercise.result} className="space-y-4">
           <ResultSummary summary={summarize(results)} />
           <Explanations results={results} />
-          <p className="text-sm text-slate-600 dark:text-slate-400">{t.exercise.savedNote}</p>
+          {persistence === 'saved' ? (
+            <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="saved-note">{t.exercise.savedNote}</p>
+          ) : (
+            <p role="status" className="text-sm text-amber-900 dark:text-amber-200" data-testid="saved-note">
+              {persistence === 'protected' ? t.settings.storageProtected : t.exercise.notSavedNote}
+            </p>
+          )}
         </section>
       )}
 

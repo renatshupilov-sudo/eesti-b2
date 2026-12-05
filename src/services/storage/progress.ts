@@ -1,10 +1,10 @@
 import type { Exercise } from '../../types/content';
 import type { SlotResult } from '../../engine/evaluate';
 import { summarize } from '../../engine/evaluate';
-import type { AttemptRecord, MistakeRecord, StoredState } from './schema';
+import { mistakeId, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
 import { MAX_ATTEMPTS } from './storage';
 
-export const mistakeId = (exerciseId: string, slotKey: string) => `${exerciseId}::${slotKey}`;
+export { mistakeId };
 
 /**
  * Records one checked attempt: appends to history and updates Minu vead.
@@ -34,7 +34,7 @@ export function recordAttempt(
     unanswered: s.unanswered,
   };
 
-  const mistakes = { ...state.mistakes };
+  const mistakes: Record<string, MistakeRecord> = Object.assign(Object.create(null), state.mistakes);
   for (const r of results) {
     const id = mistakeId(exercise.id, r.key);
     const existing = mistakes[id];
@@ -58,15 +58,25 @@ export function recordAttempt(
         lastResult: 'incorrect',
         lastCheckedAt: date,
       };
-    } else if (existing) {
+    } else if (existing && r.status === 'correct') {
+      // Answered correctly: the slot was reassessed against the current version,
+      // so the record now reflects that version.
       mistakes[id] = {
         ...existing,
         exerciseVersion: exercise.version,
-        // The expected answer may have changed between versions; keep the current one.
         expected: r.expected,
         context: r.context,
         attempts: existing.attempts + 1,
-        lastResult: r.status,
+        lastResult: 'correct',
+        lastCheckedAt: date,
+      };
+    } else if (existing) {
+      // Left blank: nothing was reassessed. Keep the version, expected answer and
+      // context of the recorded mistake, so an outdated record stays visibly outdated.
+      mistakes[id] = {
+        ...existing,
+        attempts: existing.attempts + 1,
+        lastResult: 'unanswered',
         lastCheckedAt: date,
       };
     }

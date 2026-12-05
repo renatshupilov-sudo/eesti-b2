@@ -24,14 +24,18 @@ function Choice<T extends string>({ name, value, options, onChange }: { name: st
 }
 
 export function SettingsPage() {
-  const { t, state, setLang, setTheme, reset, storageOk } = useAppState();
+  const { t, state, setLang, setTheme, reset, persistence } = useAppState();
   const [confirming, setConfirming] = useState(false);
   const [done, setDone] = useState(false);
 
   return (
     <div className="space-y-6">
       <PageTitle>{t.settings.title}</PageTitle>
-      {!storageOk && <p role="alert" className="rounded-lg bg-red-50 p-3 text-red-900 dark:bg-red-950 dark:text-red-100">{t.settings.storageFailed}</p>}
+      {persistence !== 'saved' && (
+        <p role="alert" className="rounded-lg bg-red-50 p-3 text-red-900 dark:bg-red-950 dark:text-red-100" data-testid="storage-alert">
+          {persistence === 'protected' ? t.settings.storageProtected : t.settings.storageFailed}
+        </p>
+      )}
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold">{t.settings.language}</h2>
         <Choice<Lang>

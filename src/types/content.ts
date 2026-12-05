@@ -44,6 +44,7 @@ export const ALLOWED_LINK_HOSTS = [
   'eki.ee',
   'www.eki.ee',
   'keeleabi.eki.ee',
+  'teatmik.eki.ee',
   'arhiiv.eki.ee',
   'ekilex.ee',
   'harno.ee',

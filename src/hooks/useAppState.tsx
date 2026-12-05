@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useState, t
 import type { Exercise, Lang } from '../types/content';
 import type { SlotResult } from '../engine/evaluate';
 import { dictionaries, type Messages } from '../i18n';
-import { loadState, saveState } from '../services/storage/storage';
+import { loadStateWithStatus, saveState, type LoadResult } from '../services/storage/storage';
 import { recordAttempt, resetProgress } from '../services/storage/progress';
 import type { StoredState, ThemePreference } from '../services/storage/schema';
 
@@ -10,12 +10,22 @@ interface AppState {
   state: StoredState;
   lang: Lang;
   t: Messages;
+  /** True only when the latest state was actually written to LocalStorage. */
   storageOk: boolean;
+  /**
+   * - `saved`: progress is persisted;
+   * - `failed`: the browser refused the write (blocked storage, quota);
+   * - `protected`: stored data comes from a newer app version (or could not be
+   *   backed up) and is left untouched until the user resets progress.
+   */
+  persistence: Persistence;
   setLang: (lang: Lang) => void;
   setTheme: (theme: ThemePreference) => void;
   record: (exercise: Exercise, results: readonly SlotResult[]) => void;
   reset: () => void;
 }
+
+export type Persistence = 'saved' | 'failed' | 'protected';
 
 const Ctx = createContext<AppState | null>(null);
 
@@ -36,12 +46,19 @@ export function applyTheme(theme: ThemePreference): void {
 }
 
 export function AppStateProvider({ children, initial }: { children: ReactNode; initial?: StoredState }) {
-  const [state, setState] = useState<StoredState>(() => initial ?? loadState());
-  const [storageOk, setStorageOk] = useState(true);
+  const [loaded] = useState<LoadResult>(() => (initial ? { state: initial, status: 'ok' } : loadStateWithStatus()));
+  const [state, setState] = useState<StoredState>(loaded.state);
+  // Newer-version data must never be overwritten implicitly; only reset() unlocks writes.
+  const [writable, setWritable] = useState(loaded.status !== 'newer');
+  const [persistence, setPersistence] = useState<Persistence>(writable ? 'saved' : 'protected');
 
   useEffect(() => {
-    setStorageOk(saveState(state));
-  }, [state]);
+    if (!writable) {
+      setPersistence('protected');
+      return;
+    }
+    setPersistence(saveState(state) ? 'saved' : 'failed');
+  }, [state, writable]);
 
   useEffect(() => {
     document.documentElement.lang = state.settings.lang;
@@ -65,20 +82,24 @@ export function AppStateProvider({ children, initial }: { children: ReactNode; i
     (exercise: Exercise, results: readonly SlotResult[]) => setState((s) => recordAttempt(s, exercise, results)),
     [],
   );
-  const reset = useCallback(() => setState((s) => resetProgress(s)), []);
+  const reset = useCallback(() => {
+    setWritable(true);
+    setState((s) => resetProgress(s));
+  }, []);
 
   const value = useMemo<AppState>(
     () => ({
       state,
       lang: state.settings.lang,
       t: dictionaries[state.settings.lang],
-      storageOk,
+      storageOk: persistence === 'saved',
+      persistence,
       setLang,
       setTheme,
       record,
       reset,
     }),
-    [state, storageOk, setLang, setTheme, record, reset],
+    [state, persistence, setLang, setTheme, record, reset],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

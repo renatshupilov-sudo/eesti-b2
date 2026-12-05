@@ -1,6 +1,6 @@
 {
   "id": "tais-ja-osasihitis",
-  "version": 3,
+  "version": 4,
   "type": "dropdown",
   "title": {
     "et": "Täissihitis või osasihitis?",
@@ -39,6 +39,10 @@
           "references": [
             {
               "sonaveeb": "läbi lugema"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
             }
           ]
         }
@@ -61,7 +65,13 @@
           "explanation": {
             "et": "Tegevus jäi pooleli (ei jõudnud lõpuni), seepärast on osasihitis – osastav: raamatut.",
             "ru": "Действие не завершено («не дошёл до конца»), поэтому частичное дополнение — партитив: raamatut."
-          }
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
         }
       ]
     },
@@ -80,9 +90,15 @@
             "seda filmi"
           ],
           "explanation": {
-            "et": "Eitava öeldise sihitis on üldjuhul osastavas: ma ei näinud seda filmi.",
-            "ru": "Дополнение при отрицательном сказуемом обычно стоит в партитиве: ma ei näinud seda filmi."
-          }
+            "et": "Eitava öeldise sihitis on üldjuhul osastavas: ma ei näinud seda filmi. (Erand on vastandus „mitte … vaid“: ta ei leidnud mitte võtit ~ võtme, vaid rahakoti.)",
+            "ru": "Дополнение при отрицательном сказуемом обычно стоит в партитиве: ma ei näinud seda filmi. (Исключение — противопоставление «mitte … vaid»: ta ei leidnud mitte võtit ~ võtme, vaid rahakoti.)"
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
         }
       ]
     },
@@ -107,6 +123,10 @@
           "references": [
             {
               "sonaveeb": "essee"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
             }
           ]
         }
@@ -127,12 +147,16 @@
             "oma tööga"
           ],
           "explanation": {
-            "et": "Tunnet väljendavad tegusõnad (armastama, vihkama, kartma, austama) nõuavad alati osasihitist, sest tegevusel pole lõpptulemust: armastan oma tööd.",
-            "ru": "Глаголы чувств (armastama, vihkama, kartma, austama) всегда требуют частичного дополнения (партитив), потому что у действия нет результата: armastan oma tööd."
+            "et": "Tunnet väljendavad tegusõnad (nt armastama, kartma) on partitiivverbid: nende sihitis on osastavas, sest tegevusel pole lõpptulemust: armastan oma tööd.",
+            "ru": "Глаголы чувств (например, armastama, kartma) — партитивные глаголы: их дополнение стоит в партитиве, потому что у действия нет результата: armastan oma tööd."
           },
           "references": [
             {
               "sonaveeb": "armastama"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
             }
           ]
         }
@@ -155,7 +179,13 @@
           "explanation": {
             "et": "Tegevus on alles pooleli (praegu), tulemust veel ei ole, seepärast on osastav: ehitavad uut maja.",
             "ru": "Действие ещё в процессе («сейчас строят»), результата нет — поэтому партитив: ehitavad uut maja."
-          }
+          },
+          "references": [
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
         }
       ]
     }

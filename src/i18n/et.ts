@@ -111,6 +111,7 @@ export const et = {
     showHint: 'Näita vihjet',
     references: 'Allikad',
     savedNote: 'Tulemus on salvestatud selles brauseris.',
+    notSavedNote: 'Tulemust ei õnnestunud salvestada: brauser ei luba andmeid salvestada.',
     reviewNote: 'Sisu on automaatselt kontrollitud, keeletoimetaja pole seda veel üle vaadanud.',
   },
   dnd: {
@@ -149,6 +150,8 @@ export const et = {
     practiceAgain: 'Harjuta uuesti',
     count: 'Vigu kokku: {total}, parandamata: {open}',
     outdated: 'Harjutust on pärast seda muudetud. Õige vastus võib olla teine – tee harjutus uuesti.',
+    removed: 'Seda harjutust enam ei ole.',
+    expectedOld: 'Õige vastus harjutuse vanas versioonis',
   },
   progress: {
     title: 'Minu edusammud',
@@ -185,6 +188,8 @@ export const et = {
     resetWarning: 'Kõik tulemused ja vead kustutatakse jäädavalt.',
     resetDone: 'Edusammud on kustutatud.',
     storageFailed: 'Brauser ei luba andmeid salvestada. Tulemused kaovad lehe sulgemisel.',
+    storageProtected:
+      'Selles brauseris on andmed rakenduse uuemast versioonist. Neid ei muudeta ja selle seansi tulemusi ei salvestata. Kui soovid alustada uuesti, kustuta ajalugu seadetes.',
   },
   types: {
     'drag-drop': 'Lohista sõnad',

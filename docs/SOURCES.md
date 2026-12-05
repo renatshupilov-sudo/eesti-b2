@@ -29,5 +29,27 @@
 ## ERR — Eesti Rahvusringhääling
 В v0.1 не используется. Раздел Kuulamine помечен как «в разработке», плеера и вопросов нет. Перед v0.4 нужно выяснить: условия использования материалов ERR, наличие официального встраиваемого плеера Jupiter, ссылки с временными отметками, RSS/открытые метаданные. Поиск 2026-12-05 условий встраивания на err.ee не дал однозначного ответа — **не проверено**. Каждое задание будет создаваться только после прослушивания передачи.
 
+## Источники для правил, исправленных в v0.1.1 (проверено 2026-12-05)
+
+Статус: **проверено** — правило найдено в источнике EKI и совпадает с формулировкой в упражнении; **частично** — источник подтверждает только часть утверждения; **не проверено** — первоисточник не открылся или не содержит этого правила.
+
+| Правило (где используется) | Источник EKI | Статус |
+|---|---|---|
+| Запятая перед aga, kuid, ent, vaid, в том числе в простом предложении («Oled väike, aga tubli.») — `sidesonad-keeleope` g2 | [EKI teatmik: Koma](https://teatmik.eki.ee/teatmik/koma/), раздел «Rind- ja koondlause» (сост. M. Raadik, A. Mund); [Eesti keele õigekirja põhireeglid](https://eki.ee/wp-content/uploads/2025/08/Eesti-keele-oigekirja-pohireeglid.pdf) (EKI 2025), с. 25: «Tüdruk on väike, aga tunneb juba tähti.» | проверено |
+| Придаточное отделяется запятой; в середине главного — с обеих сторон (et, sest, kui, mille) — `korvallaused-koma` | EKI teatmik: Koma, раздел «Kõrvallause»: «eraldatakse komaga mõlemalt poolt» | проверено |
+| Полное дополнение возможно только в утвердительном предложении; при отрицании партитив; исключение «mitte … vaid» — `tais-ja-osasihitis` g3 | [EKI teatmik: Osasihitis ja täissihitis](https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/) (сост. T. Leemets, 2021) | проверено |
+| Глаголы чувств (armastama, kartma) — партитивные глаголы — g5 | там же: «Tüüpilised sellised tegusõnad on tundeverbid» | проверено (формулировка «нет результата» опирается на условие результативности из того же источника) |
+| Полное дополнение = генитив или номинатив; условия результативности и целостности — g1, g4 | там же | частично: номинатив в повелительном наклонении («Loe raamat läbi!») на странице не описан |
+| Безличный залог: -takse/-dakse, -ti/-di, ei + -ta/-da, ei + -tud/-dud — `umbisikuline-tegumood` | [EKI: Eesti keele grammatika tabelid](https://arhiiv.eki.ee/dict/psv/grammatikatabelid.pdf), с. 13 | проверено |
+| hakkama + ma-инфинитив — `ma-ja-da-tegevusnimi` q1 | там же, с. 11 («hakkan õppima») | проверено; управление minema, jääma, meeldima, unustama, vaja — **не проверено** |
+| Глагол на втором месте (V2), инверсия после обстоятельства — `sonajarg-v2` | [Eesti keele käsiraamat](https://eki.ee/wp-content/uploads/2024/05/eestikeelekasiraamat_2020.pdf) (Erelt, Erelt, Ross; EKI 2020), раздел «Verb teisel kohal (V2-järg)», с. 472 | **не проверено**: раздел найден по оглавлению, текст PDF дальше с. 60 не прочитан. Утверждение о разговорном «Eile ma käisin» — тоже **не проверено** |
+| Числительное в номинативе + существительное в партитиве ед. ч.; согласование в других падежах — `osastav-arvsona-jarel` | EKK 2020, с. 126–127 (по оглавлению); [EKI teatmik: Arvsõnade käänamine](https://teatmik.eki.ee/teatmik/arvsonade-kaanamine/) описывает только склонение самих числительных | **не проверено** |
+| sest не начинает предложение; kuna в начале — `korvallaused-koma` s1, `sidesonad-keeleope` g1 | — | **не проверено** (в «Koma» и «Lause» не найдено) |
+| Narva: в иллативе Narva ~ Narvasse — `kohakaanded` g2 | Sõnaveeb | **не проверено** (статья не открылась) |
+| Управление: huvituma, rääkima, nõus olema, kartma, osalema, abielluma — `tegusonade-rektsioon` | Sõnaveeb (ссылки в упражнении) | **не проверено** вручную по каждой статье |
+| essee: генитив = номинатив | Sõnaveeb | **не проверено** |
+
+Вывод: опора на EKI подтверждена для запятой, дополнения и безличного залога. Порядок слов, числительные, sest/kuna, управление и Narva нужно сверить с первоисточниками до статуса `linguistic_review`.
+
 ## Разрешённые домены для ссылок
-`ALLOWED_LINK_HOSTS` в `src/types/content.ts`: sonaveeb.ee, eki.ee (+ www, keeleabi, arhiiv), ekilex.ee, harno.ee (+ www, eis), err.ee (+ www, jupiter, novaator, vikerraadio, etv). Ссылки на другие домены валидатор отклоняет.
+`ALLOWED_LINK_HOSTS` в `src/types/content.ts`: sonaveeb.ee, eki.ee (+ www, keeleabi, teatmik, arhiiv), ekilex.ee, harno.ee (+ www, eis), err.ee (+ www, jupiter, novaator, vikerraadio, etv). Ссылки на другие домены валидатор отклоняет.
