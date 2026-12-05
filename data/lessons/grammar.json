@@ -100,13 +100,13 @@
         "ru": "Мы можем уйти раньше."
       }
     ],
-    "source": "https://sonaveeb.ee/search/unif/dlall/eki/pidama/1/est",
+    "source": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2",
     "practice": [
       "ma-ja-da-tegevusnimi",
       "pidama-voima-tegevusnimi"
     ],
     "status": "prototype",
     "checkedAt": "2026-12-05",
-    "sourceStatus": "unverified"
+    "sourceStatus": "verified"
   }
 ]

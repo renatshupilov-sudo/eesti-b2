@@ -36,6 +36,10 @@
           },
           "references": [
             {
+              "label": "Eesti keele käsiraamat (2007), SÜ 12",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2"
+            },
+            {
               "sonaveeb": "pidama"
             }
           ]
@@ -60,6 +64,10 @@
             "ru": "Võima в значении возможности требует da-инфинитива."
           },
           "references": [
+            {
+              "label": "Eesti keele käsiraamat (2007), SÜ 12",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2"
+            },
             {
               "sonaveeb": "võima"
             }
@@ -86,6 +94,10 @@
           },
           "references": [
             {
+              "label": "Eesti keele käsiraamat (2007), SÜ 12",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2"
+            },
+            {
               "sonaveeb": "pidama"
             }
           ]
@@ -110,6 +122,10 @@
             "ru": "Võima в значении возможности требует da-инфинитива."
           },
           "references": [
+            {
+              "label": "Eesti keele käsiraamat (2007), SÜ 12",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2"
+            },
             {
               "sonaveeb": "võima"
             }
@@ -136,6 +152,10 @@
           },
           "references": [
             {
+              "label": "Eesti keele käsiraamat (2007), SÜ 12",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2"
+            },
+            {
               "sonaveeb": "pidama"
             }
           ]
@@ -161,6 +181,10 @@
           },
           "references": [
             {
+              "label": "Eesti keele käsiraamat (2007), SÜ 12",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2"
+            },
+            {
               "sonaveeb": "võima"
             }
           ]
@@ -181,6 +205,6 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored prototype; structural validation previously passed; dictionary evidence and human linguistic review pending."
+    "note": "AI-authored prototype; modal verb construction verified against Eesti keele käsiraamat (2007), SÜ 12, 2026-12-05; human linguistic review pending."
   }
 }

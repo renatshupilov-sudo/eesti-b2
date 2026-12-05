@@ -55,10 +55,10 @@
 
 ## v0.2 — grammar lessons (prototype)
 
-Review date 2026-12-05 refers to the content review, not successful source verification. All three lessons remain preliminary; full primary-source support and human review are pending.
+Review date 2026-12-05 refers to the content review, not successful source verification. All three lessons remain prototypes pending human review; the modal-verb rule is independently source-verified below, other source checks remain pending.
 
 | Lesson | Reference | Status |
 |---|---|---|
 | Commas | https://teatmik.eki.ee/teatmik/koma/ | Previously documented support for subordinate clauses and adversative conjunctions; full page not independently rechecked in this round. Removed particle aga claim. |
 | Impersonal voice | https://teatmik.eki.ee/teatmik/umbisikuline-tegumood-ja-poolt-tarind/ | Reference candidate; exact page and wording not independently verified. |
-| pidama / võima | https://sonaveeb.ee/search/unif/dlall/eki/pidama/1/est and https://sonaveeb.ee/search/unif/dlall/eki/v%C3%B5ima/1/est | Dictionary reference candidates; government examples not independently verified. Replaces less specific Tekstisidusus link. |
+| pidama / võima | [Eesti keele käsiraamat (2007), SÜ 12, Öeldis, ahelverbid, point 3](https://arhiiv.eki.ee/books/ekk09/index.php?id=364&p=5&p1=2) | Verified 2026-12-05: modal pidama takes the ma-form and võima the da-form; source uses ma-tegevusnimi and da-tegevusnimi. Human review of original examples pending. |
