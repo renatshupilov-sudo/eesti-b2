@@ -4,6 +4,7 @@
  */
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
+import { validateGrammarLessons } from '../src/services/content/grammarLessons';
 import { validateVocabulary } from '../src/services/content/vocabularyCards';
 import { validateContent } from '../src/services/content/validate';
 
@@ -31,6 +32,8 @@ for (const dir of SKILL_DIRS) {
 const read = (p: string) => JSON.parse(readFileSync(join(dataDir, p), 'utf8'));
 const result = validateContent(files, read('taxonomy/topics.json'), read('taxonomy/grammar.json'));
 
+const lessonErrors = validateGrammarLessons(read('lessons/grammar.json'), result.grammar, result.exercises);
+for (const message of lessonErrors) console.error(`✗ data/lessons/grammar.json: ${message}`);
 const vocabularyErrors = validateVocabulary(read('vocabulary/cards.json'), result.topics.map(t => t.id));
 for (const message of vocabularyErrors) console.error(`✗ data/vocabulary/cards.json: ${message}`);
 for (const issue of result.issues) console.error(`✗ ${issue.file}: ${issue.message}`);
@@ -38,8 +41,8 @@ const byType = new Map<string, number>();
 for (const ex of result.exercises) byType.set(ex.type, (byType.get(ex.type) ?? 0) + 1);
 console.log(`Checked ${Object.keys(files).length} exercise files: ${[...byType].map(([t, n]) => `${t}=${n}`).join(', ')}`);
 
-if (result.issues.length > 0 || parseErrors > 0 || vocabularyErrors.length > 0) {
-  console.error(`Content validation FAILED with ${result.issues.length + parseErrors + vocabularyErrors.length} issue(s).`);
+if (result.issues.length > 0 || parseErrors > 0 || lessonErrors.length > 0 || vocabularyErrors.length > 0) {
+  console.error(`Content validation FAILED with ${result.issues.length + parseErrors + lessonErrors.length + vocabularyErrors.length} issue(s).`);
   process.exit(1);
 }
 console.log('Content validation passed.');
