@@ -1,6 +1,6 @@
 {
   "id": "kaudne-koneviis-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kaudne kõneviis: vahendatud teave",
@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Kolleeg ütles: „Olen aruande lõpetanud.“ Edasta tema väide kaudse kõneviisi minevikus: Kolleeg {{g4}} aruande.",
+      "text": "Kolleeg ütles: „Olen aruande lõpetanud.“ Edasta tema väide kaudse kõneviisi minevikus: Kolleeg {{g4}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -117,13 +117,13 @@
         {
           "id": "g4",
           "answers": [
-            "olevat lõpetanud"
+            "olevat aruande lõpetanud"
           ],
           "options": [
-            "lõpetavat",
-            "on lõpetanud",
-            "oleks lõpetanud",
-            "olevat lõpetanud"
+            "lõpetavat aruande",
+            "on aruande lõpetanud",
+            "oleks aruande lõpetanud",
+            "olevat aruande lõpetanud"
           ],
           "explanation": {
             "et": "Olevat lõpetanud väljendab vahendatud väidet lõpetatud tegevuse kohta: kolleeg ütles, et on aruande lõpetanud.",
@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "Üliõpilane kinnitas: „Olen taotluse esitanud.“ Edasta väide kaudse kõneviisi minevikus: Üliõpilane {{g5}} taotluse.",
+      "text": "Üliõpilane kinnitas: „Olen taotluse esitanud.“ Edasta väide kaudse kõneviisi minevikus: Üliõpilane {{g5}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -147,13 +147,13 @@
         {
           "id": "g5",
           "answers": [
-            "olevat esitanud"
+            "olevat taotluse esitanud"
           ],
           "options": [
-            "olevat esitanud",
-            "esitavat",
-            "on esitanud",
-            "oleks esitanud"
+            "olevat taotluse esitanud",
+            "esitavat taotluse",
+            "on taotluse esitanud",
+            "oleks taotluse esitanud"
           ],
           "explanation": {
             "et": "Olevat esitanud = üliõpilase sõnul on ta taotluse esitanud. Olevat + -nud väljendab siin vahendatud minevikku.",
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Ühendus teatas: „Oleme saavutanud kokkuleppe.“ Edasta teade kaudse kõneviisi minevikus: Ühendus {{g6}} kokkuleppe.",
+      "text": "Ühendus teatas: „Oleme saavutanud kokkuleppe.“ Edasta teade kaudse kõneviisi minevikus: Ühendus {{g6}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -177,13 +177,13 @@
         {
           "id": "g6",
           "answers": [
-            "olevat saavutanud"
+            "olevat kokkuleppe saavutanud"
           ],
           "options": [
-            "saavutavat",
-            "olevat saavutanud",
-            "on saavutanud",
-            "oleks saavutanud"
+            "saavutavat kokkuleppe",
+            "olevat kokkuleppe saavutanud",
+            "on kokkuleppe saavutanud",
+            "oleks kokkuleppe saavutanud"
           ],
           "explanation": {
             "et": "Olevat saavutanud vahendab teadet saavutatud tulemuse kohta. -nud näitab, et tegevus on juba toimunud.",
@@ -319,7 +319,7 @@
     },
     {
       "id": "i11",
-      "text": "Sa ei ole kontori kolimise kohta kinnitust saanud. Tuttav väidab: „Ettevõte kolib teise linna.“ Anna tema väide edasi kaudses kõneviisis: Ettevõte {{g11}} teise linna.",
+      "text": "Sa ei ole ettevõtte kolimise kohta kinnitust saanud. Tuttav väidab: „Ettevõte kolib teise linna.“ Anna tema väide edasi kaudses kõneviisis: Ettevõte {{g11}} teise linna.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Näed ise allkirjastatud lepingut ja kontrollid allkirju. Esita kinnitatud tulemus kindlas kõneviisis: Pooled {{g12}} lepingu.",
+      "text": "Näed ise allkirjastatud lepingut ja kontrollid allkirju. Esita kinnitatud tulemus kindlas kõneviisis: Pooled {{g12}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -357,13 +357,13 @@
         {
           "id": "g12",
           "answers": [
-            "on allkirjastanud"
+            "on lepingu allkirjastanud"
           ],
           "options": [
-            "olevat allkirjastanud",
-            "allkirjastavat",
-            "oleks allkirjastanud",
-            "on allkirjastanud"
+            "olevat lepingu allkirjastanud",
+            "allkirjastavat lepingu",
+            "oleks lepingu allkirjastanud",
+            "on lepingu allkirjastanud"
           ],
           "explanation": {
             "et": "On allkirjastanud on kindla kõneviisi täisminevik. Esitad enda kontrollitud tulemuse; olevat allkirjastanud sobiks vahendatud väite vormiks.",
@@ -372,6 +372,66 @@
           "references": [
             {
               "sonaveeb": "allkirjastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i13",
+      "text": "Koolitaja ütles: „Mul ei ole vabu kohti.“ Edasta väide kaudse kõneviisi olevikus: Koolitajal {{g13}} vabu kohti.",
+      "grammar": [
+        "kaudne-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g13",
+          "answers": [
+            "ei olevat"
+          ],
+          "options": [
+            "ei ole",
+            "ei olevat",
+            "ei olnud",
+            "ei oleks"
+          ],
+          "explanation": {
+            "et": "Ei olevat on kaudse kõneviisi oleviku eitav vorm. Eitus ei muuda tunnust -vat.",
+            "ru": "Ei olevat — отрицательная форма настоящего времени косвенного наклонения. При отрицании показатель -vat сохраняется."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i14",
+      "text": "Kolleeg teatas: „Ma ei ole jõudnud aruannet üle vaadata.“ Edasta väide kaudse kõneviisi minevikus: Kolleeg {{g14}} aruannet üle vaadata.",
+      "grammar": [
+        "kaudne-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g14",
+          "answers": [
+            "ei olevat jõudnud"
+          ],
+          "options": [
+            "ei ole jõudnud",
+            "ei jõudvat",
+            "ei olevat jõudnud",
+            "ei oleks jõudnud"
+          ],
+          "explanation": {
+            "et": "Ei olevat jõudnud on kaudse kõneviisi mineviku eitav vorm: ei + olevat + -nud kesksõna.",
+            "ru": "Ei olevat jõudnud — отрицательная форма прошедшего времени косвенного наклонения: ei + olevat + причастие на -nud."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõudma"
             }
           ]
         }
