@@ -1,14 +1,14 @@
 {
   "id": "telefonid-kapis-oige-vale",
-  "version": 3,
+  "version": 4,
   "type": "true-false",
   "title": {
     "et": "Telefonid kapis",
     "ru": "Телефоны в шкафчике"
   },
   "instruction": {
-    "et": "Loe teksti. Otsusta iga väite kohta, kas see on teksti põhjal õige või vale. Tekst on väljamõeldud õppetekst: nimed, tsitaadid ja arvud ei pärine päris intervjuudest.",
-    "ru": "Прочитайте текст. Для каждого утверждения решите, верно оно или неверно по тексту. Текст — вымышленная учебная ситуация: имена, цитаты и цифры не взяты из реальных интервью."
+    "et": "Loe teksti. Otsusta iga väite kohta, kas see on teksti põhjal õige või vale. Harjutusvorm: B2-eksami lugemisosas seda ülesandetüüpi praegu ei ole, eksamil on õige/vale-väited kuulamisosas. Tekst on väljamõeldud õppetekst: nimed, tsitaadid ja arvud ei pärine päris intervjuudest.",
+    "ru": "Прочитайте текст. Для каждого утверждения решите, верно оно или неверно по тексту. Тренировочный формат: в части «чтение» экзамена B2 такого типа сейчас нет, утверждения «верно/неверно» встречаются в аудировании. Текст — вымышленная учебная ситуация: имена, цитаты и цифры не взяты из реальных интервью."
   },
   "skill": "lugemine",
   "topic": "haridus",
@@ -43,7 +43,7 @@
           "answer": false,
           "explanation": {
             "et": "Vale. Lõik 1: telefonid saab kätte „alles pärast viimast tundi“; erandid tehakse terviseseisundi korral.",
-            "ru": "Неверно. Абзац 1: телефоны возвращают «только после последнего урока»; исключения — только по состоянию здоровья."
+            "ru": "Неверно. Абзац 1: телефоны возвращают «только после последнего урока»; исключения делаются по состоянию здоровья."
           }
         },
         {
