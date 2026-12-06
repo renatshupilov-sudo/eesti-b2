@@ -1,4 +1,5 @@
 import { AudioSource } from '../components/AudioSource';
+import { NarrationPlayer } from '../components/NarrationPlayer';
 import { useMemo, useState, type ComponentType } from 'react';
 import type { Exercise } from '../types/content';
 import { getExercise } from '../services/content';
@@ -59,6 +60,7 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
       <ExerciseMeta exercise={exercise} />
 
       {exercise.audio && <AudioSource audio={exercise.audio} />}
+      {exercise.narration && exercise.passage && <NarrationPlayer narration={exercise.narration} />}
 
       {exercise.passage && (
         <Card>

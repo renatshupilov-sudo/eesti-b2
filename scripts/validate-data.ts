@@ -2,10 +2,12 @@
  * Validates every JSON file in /data. Run with `npm run validate:data`.
  * Exits with code 1 on any problem so CI and `npm run build` fail.
  */
-import { readFileSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { validateGrammarLessons } from '../src/services/content/grammarLessons';
 import { validateVocabulary } from '../src/services/content/vocabularyCards';
+import { narrationText } from '../src/services/content/narration';
 import { validateContent } from '../src/services/content/validate';
 import { validateWritingTasks } from '../src/services/content/writingTasks';
 
@@ -39,13 +41,23 @@ const vocabularyErrors = validateVocabulary(read('vocabulary/cards.json'), resul
 for (const message of vocabularyErrors) console.error(`✗ data/vocabulary/cards.json: ${message}`);
 const writingErrors = validateWritingTasks(read('writing/tasks.json'), result.topics.map(t => t.id));
 for (const message of writingErrors) console.error(`✗ data/writing/tasks.json: ${message}`);
+// Synthetic narration: the audio file exists and was generated from the current text.
+const narrationErrors: string[] = [];
+for (const ex of result.exercises) {
+  const n = ex.narration;
+  if (!n) continue;
+  if (!existsSync(join(root, 'public', n.file))) narrationErrors.push(`${ex.id}: narration file public/${n.file} is missing`);
+  const sha = createHash('sha256').update(narrationText(ex), 'utf8').digest('hex');
+  if (sha !== n.textSha256) narrationErrors.push(`${ex.id}: passage changed after the narration was generated (regenerate audio, see tools/tts/README.md)`);
+}
+for (const message of narrationErrors) console.error(`✗ narration: ${message}`);
 for (const issue of result.issues) console.error(`✗ ${issue.file}: ${issue.message}`);
 const byType = new Map<string, number>();
 for (const ex of result.exercises) byType.set(ex.type, (byType.get(ex.type) ?? 0) + 1);
 console.log(`Checked ${Object.keys(files).length} exercise files: ${[...byType].map(([t, n]) => `${t}=${n}`).join(', ')}`);
 
-if (result.issues.length > 0 || parseErrors > 0 || lessonErrors.length > 0 || vocabularyErrors.length > 0 || writingErrors.length > 0) {
-  console.error(`Content validation FAILED with ${result.issues.length + parseErrors + lessonErrors.length + vocabularyErrors.length + writingErrors.length} issue(s).`);
+if (result.issues.length > 0 || parseErrors > 0 || narrationErrors.length > 0 || lessonErrors.length > 0 || vocabularyErrors.length > 0 || writingErrors.length > 0) {
+  console.error(`Content validation FAILED with ${result.issues.length + parseErrors + narrationErrors.length + lessonErrors.length + vocabularyErrors.length + writingErrors.length} issue(s).`);
   process.exit(1);
 }
 console.log('Content validation passed.');

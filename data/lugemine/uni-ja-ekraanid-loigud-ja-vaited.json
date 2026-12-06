@@ -25,6 +25,16 @@
       "Eraldi riskirühma moodustavad noorukid, kelle sisemine kell on loomupäraselt hilisemaks nihkunud. Kui sellele lisandub õhtune ekraanikasutus ja varajane koolipäeva algus, kujuneb kergesti krooniline unevõlg, mis mõjutab keskendumisvõimet, meeleolu ja õppetulemusi. Mõned koolid on seetõttu katsetanud tundide hilisemat algust. Esialgsete tulemuste põhjal on õpilased olnud hommikustes tundides ärksamad, ehkki koolipäev lõpeb seetõttu hiljem."
     ]
   },
+  "narration": {
+    "file": "audio/lugemine/uni-ja-ekraanid-loigud-ja-vaited.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voice": "Vesta",
+    "textSha256": "58a1b7e140d79747b2e7af323956c0d09d616832786d6fd6713726c692deb84c",
+    "generatedAt": "2026-12-06",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-06"
+  },
   "items": [
     {
       "id": "i1",

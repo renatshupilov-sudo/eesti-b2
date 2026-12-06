@@ -235,6 +235,28 @@ export const audioSchema = z.object({
 });
 export type Audio = z.infer<typeof audioSchema>;
 
+/** Exercise types whose passage may be read aloud without giving answers away. */
+export const NARRATION_TYPES = ['multiple-choice', 'true-false', 'paragraph-match'] as const;
+
+/**
+ * Synthetic (TTS) narration of a reading passage. A machine voice, not exam
+ * audio: the player says so. `textSha256` is the SHA-256 of narrationText()
+ * so a later text edit fails validation until the audio is regenerated.
+ */
+export const narrationSchema = z.object({
+  /** Path under public/, e.g. audio/lugemine/<exercise-id>.mp3 */
+  file: z.string().regex(/^audio\/lugemine\/[a-z0-9]+(-[a-z0-9]+)*\.mp3$/, 'Expected audio/lugemine/<id>.mp3'),
+  engine: z.literal('piper'),
+  model: z.string().min(1),
+  voice: z.string().min(1),
+  textSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest'),
+  generatedAt: isoDate,
+  /** A person who listened to the whole recording and checked it against the text. */
+  listenedBy: z.string().optional(),
+  listenedAt: isoDate.optional(),
+});
+export type Narration = z.infer<typeof narrationSchema>;
+
 /** Seconds from a timecode ("1:02:03" → 3723). */
 export function timecodeSeconds(tc: string): number {
   return tc.split(':').reduce((acc, part) => acc * 60 + Number(part), 0);
@@ -259,6 +281,8 @@ const baseExercise = {
   passage: passageSchema.optional(),
   /** Listening tasks (skill kuulamine) only. */
   audio: audioSchema.optional(),
+  /** Reading tasks only: synthetic narration of the passage. */
+  narration: narrationSchema.optional(),
   answerPolicy: z
     .object({
       /** Whether upper/lower case matters (e.g. proper nouns). Default false. */
