@@ -7,7 +7,7 @@ import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { validateGrammarLessons } from '../src/services/content/grammarLessons';
 import { validateVocabulary } from '../src/services/content/vocabularyCards';
-import { narrationText } from '../src/services/content/narration';
+import { dialogueText, narrationText } from '../src/services/content/narration';
 import { validateContent } from '../src/services/content/validate';
 import { validateWritingTasks } from '../src/services/content/writingTasks';
 
@@ -49,6 +49,14 @@ for (const ex of result.exercises) {
   if (!existsSync(join(root, 'public', n.file))) narrationErrors.push(`${ex.id}: narration file public/${n.file} is missing`);
   const sha = createHash('sha256').update(narrationText(ex), 'utf8').digest('hex');
   if (sha !== n.textSha256) narrationErrors.push(`${ex.id}: passage changed after the narration was generated (regenerate audio, see tools/tts/README.md)`);
+}
+for (const ex of result.exercises) {
+  const sa = ex.synthAudio;
+  if (!sa) continue;
+  const published = ex.review.status !== 'draft' && ex.review.status !== 'rejected';
+  if (published && !existsSync(join(root, 'public', sa.file))) narrationErrors.push(`${ex.id}: synthAudio file public/${sa.file} is missing`);
+  const sha = createHash('sha256').update(dialogueText(sa), 'utf8').digest('hex');
+  if (sha !== sa.scriptSha256) narrationErrors.push(`${ex.id}: script changed — set scriptSha256 to ${sha} and regenerate the audio (tools/tts/README.md)`);
 }
 for (const message of narrationErrors) console.error(`✗ narration: ${message}`);
 for (const issue of result.issues) console.error(`✗ ${issue.file}: ${issue.message}`);

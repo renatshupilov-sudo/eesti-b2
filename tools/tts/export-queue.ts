@@ -6,7 +6,7 @@
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { narrationText } from '../../src/services/content/narration';
+import { dialogueText, narrationText } from '../../src/services/content/narration';
 import { NARRATION_TYPES, exerciseSchema } from '../../src/types/content';
 
 const root = join(import.meta.dirname, '..', '..');
@@ -28,3 +28,23 @@ const queue = readdirSync(dir)
   });
 writeFileSync(join(import.meta.dirname, 'narration-queue.json'), JSON.stringify(queue, null, 2) + '\n');
 console.log(`narration-queue.json: ${queue.length} passages, ${queue.reduce((a, q) => a + q.words, 0)} words`);
+
+const kDir = join(root, 'data', 'kuulamine');
+const dialogues = readdirSync(kDir)
+  .filter((n) => n.endsWith('.json'))
+  .sort()
+  .map((n) => exerciseSchema.parse(JSON.parse(readFileSync(join(kDir, n), 'utf8'))))
+  .filter((ex) => ex.synthAudio && ex.review.status !== 'rejected')
+  .map((ex) => {
+    const sa = ex.synthAudio!;
+    return {
+      id: ex.id,
+      file: sa.file,
+      speed: sa.speed,
+      voices: sa.voices,
+      script: sa.script,
+      scriptSha256: createHash('sha256').update(dialogueText(sa), 'utf8').digest('hex'),
+    };
+  });
+writeFileSync(join(import.meta.dirname, 'dialogue-queue.json'), JSON.stringify(dialogues, null, 2) + '\n');
+console.log(`dialogue-queue.json: ${dialogues.length} scripts`);

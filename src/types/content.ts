@@ -257,6 +257,35 @@ export const narrationSchema = z.object({
 });
 export type Narration = z.infer<typeof narrationSchema>;
 
+/** Piper et_EE-news-medium speakers. */
+export const TTS_VOICES = ['Albert', 'Kalev', 'Mari', 'Vesta'] as const;
+
+/**
+ * Synthetic listening (practice only): an original script read by machine
+ * voices, one voice per speaker. The transcript is shown only after checking.
+ * `scriptSha256` = SHA-256 of dialogueText(); a script edit fails validation
+ * until the audio is regenerated.
+ */
+export const synthAudioSchema = z.object({
+  /** Path under public/, e.g. audio/kuulamine/<exercise-id>.mp3 */
+  file: z.string().regex(/^audio\/kuulamine\/[a-z0-9]+(-[a-z0-9]+)*\.mp3$/, 'Expected audio/kuulamine/<id>.mp3'),
+  engine: z.literal('piper'),
+  model: z.string().min(1),
+  /** Speaker id → voice. */
+  voices: z.record(z.string().regex(/^[A-Z]$/, 'speaker id is one capital letter'), z.enum(TTS_VOICES)),
+  /** Optional display names for speakers in the transcript (e.g. "Saatejuht"). */
+  speakerNames: z.record(z.string(), z.string().min(1)).optional(),
+  script: z.array(z.object({ speaker: z.string().min(1), text: z.string().min(1) })).min(1),
+  /** Playback speed used when generating (1 = normal). */
+  speed: z.number().min(0.5).max(1.5).default(1),
+  scriptSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest'),
+  generatedAt: isoDate.optional(),
+  /** A person who listened to the whole recording and checked it against the script and the questions. */
+  listenedBy: z.string().optional(),
+  listenedAt: isoDate.optional(),
+});
+export type SynthAudio = z.infer<typeof synthAudioSchema>;
+
 /** Seconds from a timecode ("1:02:03" → 3723). */
 export function timecodeSeconds(tc: string): number {
   return tc.split(':').reduce((acc, part) => acc * 60 + Number(part), 0);
@@ -281,6 +310,8 @@ const baseExercise = {
   passage: passageSchema.optional(),
   /** Listening tasks (skill kuulamine) only. */
   audio: audioSchema.optional(),
+  /** Listening practice with machine voices (instead of an ERR recording). */
+  synthAudio: synthAudioSchema.optional(),
   /** Reading tasks only: synthetic narration of the passage. */
   narration: narrationSchema.optional(),
   answerPolicy: z

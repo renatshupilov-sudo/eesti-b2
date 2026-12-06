@@ -35,3 +35,31 @@ Rules (enforced by `npm run validate:data`):
 - Generated audio: no extra licence terms found; we credit model and both
   corpora in the footer anyway (checked 2026-12-06).
 Attribution is shown in the site footer. The model itself is not in the repo.
+
+# Listening practice with machine voices (`synthAudio`)
+
+For `skill: kuulamine`, instead of an ERR recording. Practice only: the player
+says so, and the transcript opens only after checking.
+
+```json
+"synthAudio": {
+  "file": "audio/kuulamine/<id>.mp3",
+  "engine": "piper",
+  "model": "et_EE-news-medium",
+  "voices": { "A": "Vesta", "B": "Albert" },
+  "speakerNames": { "A": "Saatejuht", "B": "Külaline" },
+  "script": [ { "speaker": "A", "text": "…" }, { "speaker": "B", "text": "…" } ],
+  "speed": 0.95,
+  "scriptSha256": "<from npm run validate:data / narration:queue>"
+}
+```
+
+- Voices: Albert, Kalev (male), Mari, Vesta (female). Speaker ids are one capital letter.
+- Write numbers, dates and times as usual ("14. jaanuaril kell 9.15"): the local normaliser reads them out.
+- Script authors (ChatGPT) leave `generatedAt`/`listenedBy` out and keep `review.status: "draft"`;
+  Claude generates the MP3 on the owner's PC (`npm run narration:queue` → `dialogue-queue.json`),
+  a person listens, then `generatedAt`, `listenedBy`, `listenedAt` are set and the status can rise.
+- Script source: original, or adapted from a text whose licence allows it (e.g. CC BY-SA with
+  attribution in `source`/`license`). Never Harno sample tests, ERR or textbook texts.
+- Harno B2 listening formats to practise: short clips MC3, radio interview MC3, gaps of 1–2 words,
+  õige/vale.

@@ -38,20 +38,37 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
   if (ex.source.kind !== 'original' && !ex.source.checkedAt) err('adapted/external source requires source.checkedAt');
   if (ex.source.kind !== 'original' && !ex.source.url) err('adapted/external source requires source.url');
 
-  // Listening: only real, listened ERR segments (no invented audio content).
+  // Listening: a real, listened ERR segment, or an original script read by machine voices (practice only).
   if (ex.skill === 'kuulamine') {
     const a = ex.audio;
-    if (!a) err('kuulamine needs audio (ERR recording, segment, listenedBy)');
-    else {
+    const sa = ex.synthAudio;
+    if (!a && !sa) err('kuulamine needs audio (ERR recording) or synthAudio (machine-voiced script)');
+    if (a && sa) err('kuulamine has either audio or synthAudio, not both');
+    if (a) {
       if (!(ERR_HOSTS as readonly string[]).includes(new URL(a.url).hostname)) err(`audio.url must point to ERR (${ERR_HOSTS.join(', ')})`);
       if (timecodeSeconds(a.end) <= timecodeSeconds(a.start)) err('audio.end must be after audio.start');
       if (ex.review.status !== 'draft' && ex.review.status !== 'rejected' && !a.listenedBy)
         err(`review status "${ex.review.status}" requires audio.listenedBy (a person who listened to the segment)`);
       if (a.listenedBy && !a.listenedAt) err('audio.listenedBy requires audio.listenedAt');
+      if (ex.source.kind !== 'external') err('kuulamine source.kind must be "external" (the ERR programme)');
     }
-    if (ex.source.kind !== 'external') err('kuulamine source.kind must be "external" (the ERR programme)');
+    if (sa) {
+      if (!sa.file.endsWith(`/${ex.id}.mp3`)) err('synthAudio.file must be named after the exercise id');
+      const speakers = new Set(Object.keys(sa.voices));
+      for (const line of sa.script) if (!speakers.has(line.speaker)) err(`synthAudio.script: speaker "${line.speaker}" has no voice`);
+      for (const id of Object.keys(sa.speakerNames ?? {})) if (!speakers.has(id)) err(`synthAudio.speakerNames: unknown speaker "${id}"`);
+      if (ex.review.status !== 'draft' && ex.review.status !== 'rejected') {
+        if (!sa.listenedBy) err(`review status "${ex.review.status}" requires synthAudio.listenedBy (a person who listened to the recording)`);
+        if (!sa.generatedAt) err('synthAudio.generatedAt is required once the audio exists');
+      }
+      if (sa.listenedBy && !sa.listenedAt) err('synthAudio.listenedBy requires synthAudio.listenedAt');
+      if (ex.source.kind === 'external') err('synthAudio scripts are original or adapted (with licence), not external recordings');
+    }
     if (ex.passage) err('kuulamine must not have a passage (a transcript would give the answers away)');
-  } else if (ex.audio) err('audio is only allowed for skill kuulamine');
+  } else {
+    if (ex.audio) err('audio is only allowed for skill kuulamine');
+    if (ex.synthAudio) err('synthAudio is only allowed for skill kuulamine');
+  }
 
   // Synthetic narration: reading passages only, and only where hearing the text gives no answer away.
   if (ex.narration) {

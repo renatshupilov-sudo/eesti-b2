@@ -87,14 +87,20 @@ export const et = {
     listened: 'Salvestust kuulas ja tekstiga võrdles {who} ({date}).',
     notListened: 'Salvestust ei ole inimene veel läbi kuulanud.',
   },
+  synthListening: {
+    title: 'Kuula',
+    practice: 'Harjutus masinhäältega ({voices}), mitte eksami helisalvestis: tekst on platvormi enda koostatud, kõne on sünteesitud.',
+    transcript: 'Näita teksti',
+    transcriptAfter: 'Tekst avaneb pärast vastuste kontrollimist.',
+  },
   kuulamine: {
     title: 'Kuidas kuulamisharjutused on tehtud',
     body:
-      'Kuulamisharjutused põhinevad päris ERR-i saadetel. Iga harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule.',
+      'Kuulamisharjutusi on kahte liiki. Osa põhineb päris ERR-i saadetel: iga selline harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule. Teised on platvormi enda tekstid, mida loevad ette masinhääled: need on mõeldud harjutamiseks, mitte eksami helisalvestisteks, ja inimene kuulab iga salvestuse enne avaldamist läbi.',
     why:
       'Saade avaneb ERR-i lehel uues aknas: mängijat me oma lehele ei manusta, sest ERR-i manustamistingimused ei ole veel kontrollitud. Harjutuse juures on kirjas, millist lõiku kuulata.',
     plan: 'B2 eksamil kuuleb esimese ülesande lühikesi lõike üks kord, ülejäänud 3–4-minutilisi tekste kaks korda. Harjutades võid kuulata nii mitu korda, kui vaja.',
-    empty: 'Kuulamisharjutusi veel ei ole: ükski saade ei ole veel läbi kuulatud ja kontrollitud.',
+    empty: 'Kuulamisharjutusi veel ei ole: ükski salvestus ei ole veel läbi kuulatud ja kontrollitud.',
     listenTitle: 'Kuula ERR-is',
     aired: 'Eetris',
     segment: 'Lõik {start}–{end}',
