@@ -1,0 +1,212 @@
+{
+  "id": "b2-dialoog-autovaba-tanav",
+  "version": 1,
+  "type": "true-false",
+  "title": {
+    "et": "Vestlus autovaba tänava katsest",
+    "ru": "Беседа об эксперименте с улицей без машин"
+  },
+  "instruction": {
+    "et": "Kuula vestlust ja otsusta, kas väited on teksti põhjal õiged või valed. Eksami formaadi harjutamiseks kuula kaks korda.",
+    "ru": "Прослушайте беседу и определите, верны ли утверждения по содержанию записи. Для тренировки экзаменационного формата слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-autovaba-tanav.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Albert",
+      "B": "Mari"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Meie tänaval kavandatakse liikluskatset. Kas esialgu oli tõesti plaan sulgeda tänav autodele kogu suveks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, selline ettepanek oli laual. Avalikul arutelul selgus aga, et elanikud ei olnud sugugi ühel meelel. Mõned tervitasid vaiksemat elukeskkonda, teised kartsid, et nende kodudele pääseb senisest raskemini ligi. Seetõttu valisime lühema katseperioodi."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui kaua katse siis kestab?"
+      },
+      {
+        "speaker": "B",
+        "text": "Neljal järjestikusel nädalavahetusel. Tööpäevadel jääb liikluskorraldus endiseks. Kaubaautod saavad nädalavahetusel tänavale sõita hommikul kella seitsmest üheksani, hiljem tuleb kaup kohale tuua muul viisil. Selline kokkulepe sündis pärast vestlusi kohalike ettevõtjatega."
+      },
+      {
+        "speaker": "A",
+        "text": "Mis saab ühistranspordist ja inimestest, kellel on raske pikemaid vahemaid jalgsi läbida?"
+      },
+      {
+        "speaker": "B",
+        "text": "Bussipeatus viiakse ajutiselt kõrvaltänavale. Enne katseplaani kinnitamist kohtusime liikumisraskustega inimeste esindajatega. Nende ettepanekul jäetakse vajalikud juurdepääsud avatuks. Samuti paigaldame puhkamiseks istekohti. Katse ei tohiks tähendada, et osa inimesi jääb avalikust ruumist kõrvale."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas ettevõtjatele on ette nähtud ka mingeid uusi kohustusi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, näiteks väliterrassi avamine on kohvikute enda otsustada. Pakume selleks võimalust, kuid ei eelda, et kõik ettevõtted seda kasutavad. Mõnele sobib senine töökorraldus paremini. Meie eesmärk on katsetada ruumi kasutamist, mitte sundida ettevõtjaid oma ärimudelit muutma."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas saate teada, kas uus korraldus tegelikult toimib?"
+      },
+      {
+        "speaker": "B",
+        "text": "Loendame jalakäijaid ja rattureid ning võrdleme tulemusi varasemate nädalavahetustega. Lisaks küsime elanikelt ja ettevõtjatelt tagasisidet. Küsimustikule saab vastata internetis, kuid paberankeet on saadaval ka raamatukogus. Nii saavad arvamust avaldada inimesed, kes veebiteenuseid ei kasuta."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas on võimalik, et probleem lihtsalt liigub ühest tänavast teise?"
+      },
+      {
+        "speaker": "B",
+        "text": "Just sellepärast jälgime liiklust ka kõrvaltänavatel. Kui seal tekivad ummikud või suureneb müra, tuleb seda otsustamisel arvesse võtta. Üksnes katsetänava meeldivamaks muutumine ei tähenda veel, et kogu piirkonna olukord paraneb."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui tagasiside on hea, kas tänav jääbki autodele suletuks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mitte automaatselt. Kõigepealt avaldame katse tulemuste kokkuvõtte, et igaüks saaks sellega tutvuda. Seejärel arutame võimalikke lahendusi uuesti. Püsiv liikluskorraldus vajab eraldi otsust, mille tegemisel arvestatakse nii mõõtmistulemusi kui ka elanike vajadusi."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "7e7d668f6cf5ad5462c20c59ca58579a82be417e1f53398be43aeeb251d67efd"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Esialgne ettepanek oli sulgeda tänav kogu suveks.",
+          "answer": true,
+          "explanation": {
+            "et": "Esialgu kavandati sulgemist terveks suveks.",
+            "ru": "Первоначально планировали закрытие на всё лето."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Elanikud toetasid esialgset plaani üksmeelselt.",
+          "answer": false,
+          "explanation": {
+            "et": "Osa elanikke kartis ligipääsu halvenemist.",
+            "ru": "Часть жителей опасалась ухудшения доступа."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Katseperiood kestab neli nädalavahetust.",
+          "answer": true,
+          "explanation": {
+            "et": "Katse toimub neljal nädalavahetusel.",
+            "ru": "Эксперимент длится четыре выходных."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Kaubaautod võivad katse ajal igal kellaajal tänavale sõita.",
+          "answer": false,
+          "explanation": {
+            "et": "Kaubavedu lubatakse hommikul kindlal ajal.",
+            "ru": "Доставка разрешена утром в определённое время."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Bussipeatus viiakse ajutiselt teise kohta.",
+          "answer": true,
+          "explanation": {
+            "et": "Peatus viiakse kõrvaltänavale.",
+            "ru": "Остановку перенесут на соседнюю улицу."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Liikumisraskustega inimeste vajadusi arutati enne katset.",
+          "answer": true,
+          "explanation": {
+            "et": "Ligipääsetavuse küsimusi arutati esindajatega.",
+            "ru": "Вопросы доступности обсуждали с представителями."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Kõik kohvikud peavad katse ajal väliterrassi avama.",
+          "answer": false,
+          "explanation": {
+            "et": "Terrassi avamine on vabatahtlik.",
+            "ru": "Открытие террасы добровольное."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Korraldajad koguvad andmeid ka jalakäijate arvu kohta.",
+          "answer": true,
+          "explanation": {
+            "et": "Loendatakse jalakäijaid ja rattureid.",
+            "ru": "Подсчитывают пешеходов и велосипедистов."
+          }
+        },
+        {
+          "id": "s9",
+          "text": "Tagasisidet saab anda ainult internetis.",
+          "answer": false,
+          "explanation": {
+            "et": "Vastata saab ka paberil.",
+            "ru": "Ответить можно и на бумаге."
+          }
+        },
+        {
+          "id": "s10",
+          "text": "Otsuse tegemisel arvestatakse kõrvaltänavate liiklusega.",
+          "answer": true,
+          "explanation": {
+            "et": "Jälgitakse liikluse muutust ka kõrvaltänavatel.",
+            "ru": "Отслеживают движение и на соседних улицах."
+          }
+        },
+        {
+          "id": "s11",
+          "text": "Katse edukus tähendab automaatselt püsivat sulgemist.",
+          "answer": false,
+          "explanation": {
+            "et": "Püsiva lahenduse üle otsustatakse eraldi.",
+            "ru": "Постоянное решение принимается отдельно."
+          }
+        },
+        {
+          "id": "s12",
+          "text": "Katse tulemused avaldatakse enne lõplikku otsust.",
+          "answer": true,
+          "explanation": {
+            "et": "Kõigepealt avaldatakse kokkuvõte.",
+            "ru": "Сначала публикуют итоги."
+          }
+        }
+      ]
+    }
+  ]
+}
