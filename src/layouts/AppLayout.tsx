@@ -158,6 +158,8 @@ export function AppLayout({ path, children }: { path: string; children: ReactNod
             <a className="underline" href="https://huggingface.co/rhasspy/piper-voices/tree/main/et/et_EE/news/medium" target="_blank" rel="noopener noreferrer">Piper</a>
             {" · "}
             <a className="underline" href="https://metashare.ut.ee/repository/browse/speech-corpus-of-estonian-news-sentences/37b7c5d6a0d411eebb4773db10791bcfb0c0cf788d2d4030bfaf2f2e6e55dd8d/" target="_blank" rel="noopener noreferrer">META-SHARE</a>
+            {" · "}
+            <a className="underline" href="https://www.openslr.org/109/" target="_blank" rel="noopener noreferrer">Hi-Fi TTS</a>
           </p>
           <p>{fmt(t.app.version, { version: APP_VERSION })}</p>
         </div>

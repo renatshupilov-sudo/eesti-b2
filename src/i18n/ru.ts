@@ -13,7 +13,7 @@ export const ru: Messages = {
     footerNote:
       'Eesti B2 — независимый учебный проект. Упражнения не являются официальными экзаменационными заданиями HARNO, а результат на платформе не равен результату экзамена.',
     voiceCredits:
-      'Озвучка текстов: Piper, голос et_EE-news-medium (Rhasspy); обучен на корпусе Speech Corpus of Estonian News Sentences (Тартуский университет) и Hi-Fi TTS (чтец 92), CC BY 4.0.',
+      'Озвучивание текстов: голос Piper et_EE-news-medium (Rhasspy, MIT). Модель обучена на корпусах Speech Corpus of Estonian News Sentences (Тартуский университет, CC BY) и Hi-Fi TTS (чтец 92, CC BY 4.0).',
   },
   nav: {
     home: 'Главная',
@@ -82,7 +82,7 @@ export const ru: Messages = {
     title: 'Прослушать текст',
     download: 'Скачать запись (MP3)',
     synthetic: 'Машинный голос (синтез речи, Piper, голос {voice}), а не экзаменационная запись: интонация и ударения могут отличаться от живой речи.',
-    listened: 'Запись прослушал(а) и сверил(а) с текстом: {who}, {date}.',
+    listened: 'Запись прослушал(а) и сверил(а) с текстом: {who} ({date}).',
     notListened: 'Запись ещё не проверена на слух человеком.',
   },
   kuulamine: {

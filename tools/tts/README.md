@@ -26,7 +26,12 @@ Rules (enforced by `npm run validate:data`):
 
 ## Licence / attribution
 
-Piper voice `et_EE-news-medium` (rhasspy/piper-voices, rev 0e65c26a), trained
-on the Speech Corpus of Estonian News Sentences (University of Tartu,
-META-SHARE, CC BY) and fine-tuned from Hi-Fi TTS reader 92 (CC BY 4.0).
+- Model: Piper voice `et_EE-news-medium` (rhasspy/piper-voices, rev 0e65c26a);
+  the Hugging Face repository is tagged **MIT**.
+- Training data (model card): Speech Corpus of Estonian News Sentences
+  (University of Tartu, META-SHARE, "CC-BY", Available – Unrestricted Use);
+  fine-tuned from the English hifi_tts_92 base model = Hi-Fi TTS dataset
+  (OpenSLR 109, reader 92, CC BY 4.0, https://www.openslr.org/109/).
+- Generated audio: no extra licence terms found; we credit model and both
+  corpora in the footer anyway (checked 2026-12-06).
 Attribution is shown in the site footer. The model itself is not in the repo.
