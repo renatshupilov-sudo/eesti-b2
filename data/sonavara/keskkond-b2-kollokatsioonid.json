@@ -1,6 +1,6 @@
 {
   "id": "keskkond-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Keskkonnaalased sõnaühendid",
@@ -28,29 +28,29 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Linnavalitsus kavatseb võtta kasutusele meetmed, et vähendada liikluse mõju keskkonnale. Milline väljend tähendab sama mis «meetmeid rakendama»?",
+      "prompt": "Linnavalitsus kavatseb ___ meetmeid, et vähendada liikluse mõju keskkonnale.",
       "options": [
         {
           "id": "a",
-          "text": "meetmeid võtma"
+          "text": "rakendada"
         },
         {
           "id": "b",
-          "text": "meetmeid kandma"
+          "text": "kanda"
         },
         {
           "id": "c",
-          "text": "meetmeid pidama"
+          "text": "sooritada"
         },
         {
           "id": "d",
-          "text": "meetmeid jõudma"
+          "text": "pidada"
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Meetmeid võtma tähendab eesmärgi saavutamiseks tegutsema.",
-        "ru": "Принимать меры — meetmeid võtma."
+        "et": "Meetmeid rakendama tähendab neid ellu viima.",
+        "ru": "Применять меры — meetmeid rakendama."
       },
       "references": [
         {
@@ -177,8 +177,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Alust arvata tähendab, et arvamuse kujundamiseks on põhjendus olemas.",
-        "ru": "Давать основания полагать — alust arvata."
+        "et": "Väljend „alust andma arvata“ tähendab, et olemasolev teave lubab midagi oletada.",
+        "ru": "Давать основания полагать — alust andma arvata."
       },
       "references": [
         {
@@ -188,7 +188,7 @@
     },
     {
       "id": "q6",
-      "prompt": "Keskkonnaeesmärkide saavutamiseks peavad ettevõtted oma tegevuse eest vastutust ___.",
+      "prompt": "Ettevõtted peavad oma tegevuse keskkonnamõju eest vastutust ___.",
       "options": [
         {
           "id": "a",
