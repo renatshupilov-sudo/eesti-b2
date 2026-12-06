@@ -1,6 +1,6 @@
 {
   "id": "rektsioon-b2-3",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Tegusõnade rektsioon III: verbid ja käänded",
@@ -126,8 +126,8 @@
             "kontrollitud dokumentidele"
           ],
           "explanation": {
-            "et": "Tuginema millele? Alaleütlev: dokumentidele. Dokumendid on hinnangu alus.",
-            "ru": "Tuginema millele? — опираться на что-либо. Аллатив dokumentidele: документы служат основанием оценки."
+            "et": "Tuginema millele? Alaleütlev: kontrollitud dokumentidele. Dokumendid on hinnangu alus.",
+            "ru": "Tuginema millele? — опираться на что-либо. Аллатив kontrollitud dokumentidele: документы служат основанием оценки."
           },
           "references": [
             {
@@ -186,8 +186,8 @@
             "töötajate väljaõppega"
           ],
           "explanation": {
-            "et": "Panustama millesse? Sisseütlev: väljaõppesse. Siin suunatakse ressursse töötajate väljaõppesse.",
-            "ru": "Panustama millesse? — вкладываться во что-либо. Иллатив väljaõppesse: ресурсы направляются на обучение сотрудников."
+            "et": "Panustama millesse? Sisseütlev: töötajate väljaõppesse. Siin suunatakse ressursse töötajate väljaõppesse.",
+            "ru": "Panustama millesse? — вкладываться во что-либо. Иллатив töötajate väljaõppesse: ресурсы направляются на обучение сотрудников."
           },
           "references": [
             {
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "Pärast kutsetunnistuse saamist otsustas Mari kandideerida {{g8}}, kus nõutakse varasemat juhtimiskogemust.",
+      "text": "Pärast kutsetunnistuse saamist otsustas Mari kandideerida {{g8}}, mille puhul nõutakse varasemat juhtimiskogemust.",
       "grammar": [
         "rektsioon"
       ],
@@ -246,8 +246,8 @@
             "osakonnajuhataja ametikohale"
           ],
           "explanation": {
-            "et": "Kandideerima millele? Alaleütlev: ametikohale. Mari soovib saada osakonnajuhataja ametikohta.",
-            "ru": "Kandideerima millele? — претендовать на должность. Аллатив ametikohale."
+            "et": "Kandideerima millele? Alaleütlev: osakonnajuhataja ametikohale. Mari soovib saada osakonnajuhataja ametikohta.",
+            "ru": "Kandideerima millele? — претендовать на должность. Аллатив osakonnajuhataja ametikohale."
           },
           "references": [
             {
@@ -276,8 +276,8 @@
             "liikmete tegelikes vajadustes"
           ],
           "explanation": {
-            "et": "Lähtuma millest? Seestütlev: vajadustest. Vajadused on otsuse lähtepunkt.",
-            "ru": "Lähtuma millest? — исходить из чего-либо. Элатив vajadustest: потребности служат исходной точкой решения."
+            "et": "Lähtuma millest? Seestütlev: liikmete tegelikest vajadustest. Vajadused on otsuse lähtepunkt.",
+            "ru": "Lähtuma millest? — исходить из чего-либо. Элатив liikmete tegelikest vajadustest: потребности служат исходной точкой решения."
           },
           "references": [
             {
@@ -336,8 +336,8 @@
             "ekspertide hinnangutes"
           ],
           "explanation": {
-            "et": "Tutvuma millega? Kaasaütlev: hinnangutega. Nõukogu luges ekspertide hinnanguid.",
-            "ru": "Tutvuma millega? — знакомиться с чем-либо. Комитатив hinnangutega: с оценками экспертов."
+            "et": "Tutvuma millega? Kaasaütlev: ekspertide hinnangutega. Nõukogu luges ekspertide hinnanguid.",
+            "ru": "Tutvuma millega? — знакомиться с чем-либо. Комитатив ekspertide hinnangutega: с оценками экспертов."
           },
           "references": [
             {
