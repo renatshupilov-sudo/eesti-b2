@@ -1,14 +1,14 @@
 {
   "id": "sorteeriv-korteriuhistu-oige-vale",
-  "version": 1,
+  "version": 2,
   "type": "true-false",
   "title": {
     "et": "Ühistu, mis hakkas prügi sortima",
     "ru": "Товарищество, которое начало сортировать мусор"
   },
   "instruction": {
-    "et": "Loe teksti. Otsusta iga väite kohta, kas see on teksti põhjal õige või vale.",
-    "ru": "Прочитайте текст. Для каждого утверждения решите, верно оно или неверно по тексту."
+    "et": "Loe teksti. Otsusta iga väite kohta, kas see on teksti põhjal õige või vale. Tekst on väljamõeldud õppetekst: nimed, tsitaadid ja arvud ei pärine päris intervjuudest.",
+    "ru": "Прочитайте текст. Для каждого утверждения решите, верно оно или неверно по тексту. Текст — вымышленная учебная ситуация: имена, цитаты и цифры не взяты из реальных интервью."
   },
   "skill": "lugemine",
   "topic": "keskkond",
@@ -19,9 +19,9 @@
     "paragraphs": [
       "Kui Tartu Annelinna ühe üheksakorruselise maja korteriühistu otsustas kaks aastat tagasi jäätmeid liigiti koguma hakata, ei uskunud juhatuse esimees Maret Kask, et elanikud sellega kaasa tulevad. Varem visati kõik ühte konteinerisse ning prügiveo arve kasvas aasta-aastalt.",
       "Esimese sammuna paigaldati hoovi eraldi konteinerid pakendite, paberi ja biolagunevate jäätmete jaoks. Ühtlasi saadeti igasse korterisse lühike juhend, kus oli piltidega selgitatud, mis millisesse konteinerisse kuulub. Juhend koostati eesti ja vene keeles, sest umbes kolmandik elanikest eelistab lugeda vene keeles.",
-      "Esimestel kuudel tuli ette palju eksimusi. Pakendikonteinerisse jõudis toidujäätmeid ja biojäätmete hulka kilekotte, mistõttu jäätmevedaja hoiatas, et valesti sorditud konteinerite sisu ei saa enam taaskasutusse suunata. Maret Kase sõnul ei aidanud olukorda trahvidega ähvardamine, küll aga see, et kaks pensionärist vabatahtlikku hakkasid naabritele konteinerite juures nõu andma.",
+      "Esimestel kuudel tuli ette palju eksimusi. Pakendikonteinerisse jõudis toidujäätmeid ja biojäätmete hulka kilekotte, mistõttu jäätmevedaja hoiatas, et valesti sorditud jäätmeid ei saa enam taaskasutusse suunata. Maret Kase sõnul ei aidanud olukorda trahvidega ähvardamine, küll aga see, et kaks pensionärist vabatahtlikku hakkasid naabritele konteinerite juures nõu andma.",
       "Aasta pärast oli segaolmejäätmete hulk vähenenud ligi poole võrra. Kuna segaolmejäätmete vedu on teistest kallim, langes ka ühistu prügiarve, kuigi mitte nii palju, kui loodeti: uute konteinerite rent ja sagedasem tühjendamine söövad osa säästust ära.",
-      "Kõige keerulisemaks on osutunud suuremõõtmelised jäätmed. Vanu mööblitükke ja elektroonikat jäetakse endiselt aeg-ajalt konteinerite kõrvale, ehkki linnas on olemas jäätmejaam, kuhu neid saab viia tasuta või väikese tasu eest. Ühistu kaalub nüüd, kas korraldada kaks korda aastas suurjäätmete kogumispäev."
+      "Kõige keerulisemaks on osutunud suuremõõtmelised jäätmed. Suurjäätmeid, näiteks vana mööblit, ja elektroonikajäätmeid jäetakse endiselt aeg-ajalt konteinerite kõrvale, ehkki linnas on olemas jäätmejaam, kuhu neid saab viia tasuta või väikese tasu eest. Ühistu kaalub nüüd, kas korraldada kaks korda aastas suurjäätmete kogumispäev."
     ]
   },
   "items": [
@@ -66,25 +66,25 @@
         },
         {
           "id": "s5",
-          "text": "Jäätmevedaja keeldus algusaegadel konteinereid tühjendamast.",
+          "text": "Jäätmevedaja hinnangul sai ka valesti sorditud jäätmeid taaskasutusse suunata.",
           "answer": false,
           "explanation": {
-            "et": "Vale. Lõik 3: vedaja ainult hoiatas, et valesti sorditud jäätmeid ei saa taaskasutada; tühjendamisest ei keeldutud.",
-            "ru": "Неверно. Абзац 3: перевозчик лишь предупредил, что неправильно отсортированное нельзя переработать; от вывоза он не отказывался."
+            "et": "Vale. Lõik 3: vedaja hoiatas, et valesti sorditud jäätmeid „ei saa enam taaskasutusse suunata“.",
+            "ru": "Неверно. Абзац 3: перевозчик предупредил, что неправильно отсортированные отходы «больше нельзя направить на переработку»."
           }
         },
         {
           "id": "s6",
-          "text": "Elanike käitumist muutsid eelkõige rahatrahvid.",
+          "text": "Trahvidega ähvardamine osutus naabrite nõustamisest tõhusamaks.",
           "answer": false,
           "explanation": {
-            "et": "Vale. Lõik 3: trahvidega ähvardamine „ei aidanud“, aitasid vabatahtlikud nõuandjad.",
-            "ru": "Неверно. Абзац 3: угрозы штрафами «не помогли», помогли добровольцы-консультанты."
+            "et": "Vale. Lõik 3: trahvidega ähvardamine „ei aidanud“, aitas vabatahtlike nõustamine.",
+            "ru": "Неверно. Абзац 3: угрозы штрафами «не помогли», помогли советы добровольцев."
           }
         },
         {
           "id": "s7",
-          "text": "Naabreid nõustasid vanemaealised inimesed.",
+          "text": "Naabrite juhendamisel lõid kaasa pensionärid.",
           "answer": true,
           "explanation": {
             "et": "Õige. Lõik 3: nõu andsid „kaks pensionärist vabatahtlikku“.",
@@ -102,7 +102,7 @@
         },
         {
           "id": "s9",
-          "text": "Ühistu kokkuhoid prügiarvelt jäi oodatust väiksemaks.",
+          "text": "Prügiveokulude kokkuhoid jäi oodatust väiksemaks.",
           "answer": true,
           "explanation": {
             "et": "Õige. Lõik 4: arve langes, „kuigi mitte nii palju, kui loodeti“.",
@@ -123,8 +123,8 @@
           "text": "Linnas puudub koht, kuhu vana mööblit ära viia.",
           "answer": false,
           "explanation": {
-            "et": "Vale. Lõik 5: linnas „on olemas jäätmejaam“.",
-            "ru": "Неверно. Абзац 5: в городе «есть пункт приёма отходов»."
+            "et": "Vale. Lõik 5: linnas „on olemas jäätmejaam“, kuhu suurjäätmeid saab viia.",
+            "ru": "Неверно. Абзац 5: в городе «есть пункт приёма отходов», куда можно сдать крупногабаритный мусор."
           }
         },
         {
@@ -132,8 +132,8 @@
           "text": "Kõik elanikud ei käitle jäätmeid siiani nõuetekohaselt.",
           "answer": true,
           "explanation": {
-            "et": "Õige. Lõik 5: vana mööblit ja elektroonikat jäetakse endiselt konteinerite kõrvale.",
-            "ru": "Верно. Абзац 5: старую мебель и электронику до сих пор оставляют возле контейнеров."
+            "et": "Õige. Lõik 5: suurjäätmeid ja elektroonikajäätmeid jäetakse endiselt konteinerite kõrvale.",
+            "ru": "Верно. Абзац 5: крупногабаритный мусор и электронные отходы до сих пор оставляют возле контейнеров."
           }
         }
       ]

@@ -1,6 +1,6 @@
 {
   "id": "vabatahtlik-too-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Miks inimesed teevad tasuta tööd?",
@@ -18,7 +18,7 @@
     {
       "id": "t1",
       "paragraphs": [
-        "Eestis tegeleb vabatahtliku tööga märkimisväärne osa täiskasvanutest, kuigi paljud neist ei nimeta seda nii. {{g1}} Vabatahtlikkuse alla kuulub aga iga tegevus, mida tehakse omal vabal tahtel ja tasu saamata teiste inimeste, looduse või ühiskonna heaks. Nii võib vabatahtlik olla nii loomade varjupaigas abiline kui ka spordivõistlusel kohtunik.",
+        "Eestis tegeleb vabatahtliku tööga märkimisväärne osa täiskasvanutest, kuigi paljud neist ei nimeta seda nii. {{g1}} Vabatahtlikuks tööks peetakse aga üldjuhul tegevust, mida tehakse omal vabal tahtel ja tasu saamata teiste inimeste, looduse või ühiskonna heaks. Nii võib vabatahtlik olla nii loomade varjupaigas abiline kui ka spordivõistlusel kohtunik.",
         "Uurijad on vabatahtlike motiive aastaid kaardistanud. {{g2}} Noorte puhul lisandub sageli veel üks põhjus: soov saada töökogemust, mida saab hiljem CV-sse kirjutada. Tööandjad hindavad sellist kogemust üha enam, sest see näitab algatusvõimet ja oskust meeskonnas töötada. Mõni tuleb vabatahtlikuks ka selleks, et leida uusi tuttavaid või proovida midagi, millega igapäevatöös kokku ei puutu.",
         "Vabatahtlik töö ei ole siiski ainult ühepoolne andmine. {{g3}} Mitmed uuringud on näidanud, et regulaarselt vabatahtlikuna tegutsevad inimesed tunnevad end vähem üksikuna ja hindavad oma elukvaliteeti kõrgemaks. {{g4}} Vabatahtlik töö annab neile põhjuse kodust välja minna ja tunda end taas vajalikuna.",
         "Organisatsioonide jaoks ei ole vabatahtlike kaasamine aga sugugi tasuta. {{g5}} Kui uus abiline jäetakse esimestel nädalatel omapäi, kaob tal kiiresti motivatsioon ning ta ei tule enam tagasi. Seetõttu on paljud ühingud määranud vabatahtlike koordinaatori, kelle ülesanne on uusi inimesi juhendada ja nendega ühendust hoida. Hea koordinaator teab, milliseid ülesandeid keegi teha tahab, ja oskab õigel ajal tänada.",
@@ -48,7 +48,7 @@
         },
         {
           "id": "x6",
-          "text": "Seepärast maksavad paljud ühingud vabatahtlikele nende töö eest väikest töötasu."
+          "text": "Sellise kohustusliku praktika läbimist nõutakse kõigilt sama eriala üliõpilastelt."
         },
         {
           "id": "x7",
@@ -85,7 +85,7 @@
           "answer": "x1",
           "explanation": {
             "et": "Lause A jätkab mõtet, et vabatahtlik töö ei ole ühepoolne andmine.",
-            "ru": "Предложение A продолжает мысль, что волонтёрство не одностороннее отдавание."
+            "ru": "Предложение A продолжает мысль, что волонтёрство — это не помощь другим без какой-либо отдачи для себя."
           }
         },
         {
@@ -117,15 +117,15 @@
           "answer": "x4",
           "explanation": {
             "et": "Lause D vastandab: inimestele sobib, organisatsioonidele tähendab „aga“ lisatööd.",
-            "ru": "Предложение D противопоставляет: людям удобно, а организациям «же» это дополнительная работа."
+            "ru": "Предложение D противопоставляет: людям удобно, а для организаций это дополнительная работа."
           }
         },
         {
           "id": "g8",
           "answer": "x2",
           "explanation": {
-            "et": "Lause B „Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Lause F (töötasu) jääb üle: see on vastuolus vabatahtliku töö määratlusega lõigus 1.",
-            "ru": "«По их словам» в B отсылает к представителям организаций и продолжает тему признания. Предложение F (зарплата) лишнее: оно противоречит определению волонтёрства в абзаце 1."
+            "et": "Lause B „Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Lause F jääb üle: „kohustuslik praktika“ ei sobi vabatahtliku töö kirjeldusega ja „sellise“ ei viita ühelegi tekstis nimetatud praktikale.",
+            "ru": "«По их словам» в B отсылает к представителям организаций и продолжает тему признания. Предложение F лишнее: «обязательная практика» не сочетается с добровольностью, а «такой» не отсылает ни к какой практике в тексте."
           }
         }
       ]
