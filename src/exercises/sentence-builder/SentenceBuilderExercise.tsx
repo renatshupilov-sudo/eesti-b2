@@ -24,16 +24,21 @@ export function SentenceBuilderExercise({ exercise, responses, onChange, checked
     for (const item of exercise.items) {
       const answer = responses[item.id];
       if (!answer) continue;
-      // joinTokens removes spaces before punctuation; split those punctuation tokens
-      // back out and match each occurrence to an unused original token index.
-      const words = answer.replace(/([,.;:!?])/g, ' $1 ').trim().split(/\s+/);
+      const remaining = new Set(item.tokens.map((_, i) => i));
       const indices: number[] = [];
-      for (const word of words) {
-        const index = item.tokens.findIndex((token, i) => token === word && !indices.includes(i));
-        if (index < 0) break;
-        indices.push(index);
+      let rest = answer;
+      while (rest.length) {
+        const index = [...remaining].find(i => {
+          const token = item.tokens[i]!;
+          const prefix = indices.length && !/^[,.;:!?]/.test(token) ? ' ' + token : token;
+          return rest.startsWith(prefix) && (rest.length === prefix.length || /^[ ,.;:!?]/.test(rest.slice(prefix.length)));
+        });
+        if (index === undefined) break;
+        const token = item.tokens[index]!;
+        rest = rest.slice(token.length + (indices.length && !/^[,.;:!?]/.test(token) ? 1 : 0));
+        indices.push(index); remaining.delete(index);
       }
-      if (indices.length === words.length && joinTokens(indices.map(i => item.tokens[i]!)) === answer) restored[item.id] = indices;
+      if (!rest && joinTokens(indices.map(i => item.tokens[i]!)) === answer) restored[item.id] = indices;
     }
     return restored;
   });

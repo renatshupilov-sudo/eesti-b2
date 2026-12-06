@@ -4,7 +4,7 @@ import { exercises } from '../services/content';
 import { AudioSource } from '../components/AudioSource';
 import { NarrationPlayer } from '../components/NarrationPlayer';
 import { SynthListening } from '../components/SynthListening';
-import { useMemo, useState, useRef, type ComponentType } from 'react';
+import { useMemo, useState, useRef, useEffect, type ComponentType } from 'react';
 import type { Exercise } from '../types/content';
 import { getExercise } from '../services/content';
 import { evaluateExercise, paragraphLabel, summarize, type Responses, type SlotResult } from '../engine/evaluate';
@@ -42,6 +42,11 @@ export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise
   const resultMap = useMemo(() => (results ? new Map(results.map((r) => [r.key, r])) : null), [results]);
   const View = exerciseViews[exercise.type] as ComponentType<ExerciseViewProps<typeof exercise.type>>;
 
+  useEffect(() => {
+    if (ordinary && loaded.status === 'empty') setDraftFailed(!saveExerciseDraft(exercise, seed, {}));
+    // Initial mount only; subsequent edits and retries write synchronously.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const responseRef = useRef(responses);
   const onChange = (key: string, value: string | null) => {
     const next = { ...responseRef.current, [key]: value };
