@@ -1,6 +1,6 @@
 {
   "id": "uni-ja-ekraanid-loigud-ja-vaited",
-  "version": 2,
+  "version": 3,
   "type": "paragraph-match",
   "title": {
     "et": "Uni ja ekraanid",
@@ -17,12 +17,12 @@
   "passage": {
     "title": "Uni ja ekraanid",
     "paragraphs": [
-      "Paljud täiskasvanud magavad tööpäevadel vähem kui seitse tundi, ehkki unespetsialistid peavad tervise hoidmiseks vajalikuks vähemalt seitset kuni üheksat tundi. Unepuuduse põhjusi on mitu – pidev stress, ebaregulaarne töögraafik, hilisõhtune kohvijoomine –, kuid viimastel aastatel on teadlaste tähelepanu keskmes olnud eelkõige nutiseadmete õhtune kasutamine. Unepuudus ei väljendu üksnes päevases väsimuses: pikemas plaanis nõrgestab see ka immuunsüsteemi ja suurendab õnnetuste riski.",
+      "Paljud täiskasvanud magavad tööpäevadel vähem kui seitse tundi, ehkki unespetsialistid peavad tervise hoidmiseks vajalikuks seitset kuni üheksat tundi und. Unepuuduse põhjusi on mitu – pidev stress, ebaregulaarne töögraafik, hilisõhtune kohvijoomine –, kuid viimastel aastatel on teadlaste tähelepanu keskmes olnud eelkõige nutiseadmete õhtune kasutamine. Unepuudus ei väljendu üksnes päevases väsimuses: pikemas plaanis nõrgestab see ka immuunsüsteemi ja suurendab õnnetuste riski.",
       "Ekraanid kiirgavad sinakat valgust, mis annab ajule märku, et väljas on veel päev. Selle mõjul hakkab organism unehormooni melatoniini tootma hiljem ning uinumine lükkub edasi. Mõju ei sõltu siiski üksnes valgusest: põnev arvutimäng või ärevust tekitav uudis hoiab närvisüsteemi erksana ka siis, kui ekraani heledus on viidud miinimumini.",
       "Teine probleem seisneb selles, kuidas me ekraani ees aega tajume. Kavatsus vaadata enne magamaminekut „ainult üks video“ lõpeb sageli tunniajase sirvimisega, sest rakendused on loodud kasutaja tähelepanu võimalikult kaua kinni hoidma. Uut sisu ilmub lakkamatult ning loomulikku peatumiskohta, nagu raamatu peatüki lõpp, lihtsalt ei ole. Paljud tunnistavad hiljem, et ei mäleta poolt vaadatust, ent kaotatud uneaega enam tagasi ei saa.",
       "Unespetsialistid soovitavad lõpetada ekraanide kasutamise vähemalt tund enne magamaminekut ning valida telefoni laadimiseks mõni teine ruum peale magamistoa. Ärkamiseks tasub kasutada tavalist äratuskella. Kui õhtul on raske telefoni kasutamisest täielikult loobuda, soovitatakse vähemalt teavitused välja lülitada ja ekraan öörežiimile seada. Mõnel on aidanud ka see, kui telefoni asemel võtta õhtuti kätte paberraamat.",
       "Kõik teadlased ei pea ekraane siiski peamiseks süüdlaseks. Mõne uuringu järgi on seos une ja nutiseadmete vahel nõrgem, kui sageli arvatakse, ning osa inimesi haarab telefoni järele just seetõttu, et uni ei tule: telefoni kasutatakse lihtsalt aja sisustamiseks. Sel juhul ei lahenda telefoni kõrvalepanek probleemi, vaid tuleb otsida unetuse tegelikku põhjust.",
-      "Eraldi riskirühma moodustavad noorukid, kelle sisemine kell on loomu poolest nihkunud hilisemaks. Kui sellele lisandub õhtune ekraanikasutus ja varajane koolipäeva algus, kujuneb kergesti krooniline unevõlg, mis mõjutab keskendumisvõimet, meeleolu ja õppetulemusi. Mõned koolid on seetõttu katsetanud tundide hilisemat algust. Esialgsete tulemuste põhjal on õpilased olnud hommikustes tundides ärksamad, ehkki koolipäev lõpeb seetõttu hiljem."
+      "Eraldi riskirühma moodustavad noorukid, kelle sisemine kell on loomupäraselt hilisemaks nihkunud. Kui sellele lisandub õhtune ekraanikasutus ja varajane koolipäeva algus, kujuneb kergesti krooniline unevõlg, mis mõjutab keskendumisvõimet, meeleolu ja õppetulemusi. Mõned koolid on seetõttu katsetanud tundide hilisemat algust. Esialgsete tulemuste põhjal on õpilased olnud hommikustes tundides ärksamad, ehkki koolipäev lõpeb seetõttu hiljem."
     ]
   },
   "items": [
@@ -40,10 +40,10 @@
         },
         {
           "id": "s2",
-          "text": "Ka tumedaks keeratud ekraan ei pruugi uinumist hõlbustada, kui vaadatav sisu on erutav.",
+          "text": "Ka vähendatud heledusega ekraan ei pruugi uinumist hõlbustada, kui vaadatav sisu on erutav.",
           "paragraph": 2,
           "explanation": {
-            "et": "Lõik B: põnev mäng või ärev uudis hoiab närvisüsteemi erksana ka siis, kui heledus on miinimumis. Lõiku B saab kasutada kaks korda.",
+            "et": "Lõik B: põnev mäng või ärevust tekitav uudis hoiab närvisüsteemi erksana ka siis, kui heledus on miinimumis. Lõiku B saab kasutada kaks korda.",
             "ru": "Абзац B: увлекательная игра или тревожная новость держат нервную систему в напряжении, даже если яркость на минимуме. Абзац B используется дважды."
           }
         },
@@ -58,7 +58,7 @@
         },
         {
           "id": "s4",
-          "text": "Seade tuleks ööseks magamistoast välja viia.",
+          "text": "Telefoni laadimiskoht võiks olla magamistoast eemal.",
           "paragraph": 4,
           "explanation": {
             "et": "Lõik D: telefoni laadimiseks soovitatakse valida mõni teine ruum peale magamistoa.",
@@ -67,11 +67,11 @@
         },
         {
           "id": "s5",
-          "text": "Seadmete kasutamine on vaid üks võimalik unepuuduse põhjus.",
+          "text": "Unepuudust võivad peale ekraanikasutuse põhjustada ka töökorraldus ja igapäevased harjumused.",
           "paragraph": 1,
           "explanation": {
-            "et": "Lõik A: põhjusi on mitu – stress, töögraafik, kohv –, nutiseadmed on üks neist. Lõik E kahtleb ekraanide rollis, kuid ei loetle teisi põhjusi.",
-            "ru": "Абзац A: причин несколько (стресс, график, кофе), гаджеты лишь одна из них. Абзац E сомневается в роли экранов, но не перечисляет другие причины."
+            "et": "Lõik A: põhjusi on mitu – stress, ebaregulaarne töögraafik, hilisõhtune kohvijoomine. Lõik E kahtleb ekraanide rollis, kuid teisi põhjusi ei nimeta.",
+            "ru": "Абзац A: причин несколько – стресс, нерегулярный график, поздний кофе. Абзац E сомневается в роли экранов, но других причин не называет."
           }
         },
         {
@@ -97,7 +97,7 @@
           "text": "Teismeliste unerütm erineb täiskasvanute omast juba bioloogiliselt.",
           "paragraph": 6,
           "explanation": {
-            "et": "Lõik F: noorukite sisemine kell on „loomu poolest nihkunud hilisemaks“.",
+            "et": "Lõik F: noorukite sisemine kell on „loomupäraselt hilisemaks nihkunud“.",
             "ru": "Абзац F: внутренние часы подростков «по природе сдвинуты на более позднее время»."
           }
         }
