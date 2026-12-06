@@ -1,0 +1,392 @@
+{
+  "id": "haridus-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: haridus ja ühiskond",
+    "ru": "Словосочетания B2: образование и общество"
+  },
+  "instruction": {
+    "et": "Vali lausesse sobiv tegusõna, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите глагол, образующий естественное словосочетание в данном предложении."
+  },
+  "skill": "sonavara",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Täiskasvanute gümnaasium võimaldab ka töötavatel inimestel keskharidust {{g1}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "omandada"
+          ],
+          "options": [
+            "omandada",
+            "koostada",
+            "kehtestada",
+            "korraldada"
+          ],
+          "explanation": {
+            "et": "Haridust omandama tähendab õppides haridust saama.",
+            "ru": "Получать образование — haridust omandama."
+          },
+          "references": [
+            {
+              "sonaveeb": "haridus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Pärast kutsekooli lõpetamist otsustas Liis {{g2}} ülikooli, et jätkata õpinguid samal erialal.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "astuda"
+          ],
+          "options": [
+            "esitada",
+            "astuda",
+            "läbida",
+            "sooritada"
+          ],
+          "explanation": {
+            "et": "Ülikooli astuma tähendab asuma sinna õppima.",
+            "ru": "Поступать в университет — ülikooli astuma."
+          },
+          "references": [
+            {
+              "sonaveeb": "astuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Diplomi saamiseks peab üliõpilane edukalt {{g3}} lõpueksami.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "sooritama"
+          ],
+          "options": [
+            "omandama",
+            "kehtestama",
+            "sooritama",
+            "sõlmima"
+          ],
+          "explanation": {
+            "et": "Eksamit sooritama tähendab eksamiülesandeid täitma; edukalt sooritama tähendab eksamit läbima.",
+            "ru": "Сдавать экзамен — eksamit sooritama; edukalt означает успешно."
+          },
+          "references": [
+            {
+              "sonaveeb": "sooritama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Õpetajad saavad täienduskoolitustel oma kvalifikatsiooni {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "tõsta"
+          ],
+          "options": [
+            "sõlmida",
+            "esitada",
+            "kehtestada",
+            "tõsta"
+          ],
+          "explanation": {
+            "et": "Kvalifikatsiooni tõstma tähendab oma erialast ettevalmistust parandama.",
+            "ru": "Повышать квалификацию — kvalifikatsiooni tõstma."
+          },
+          "references": [
+            {
+              "sonaveeb": "kvalifikatsioon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Ülikool otsustas {{g5}} stipendiumi üliõpilasele, kelle uurimistöö sai kõrge hinnangu.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "määrata"
+          ],
+          "options": [
+            "määrata",
+            "sooritada",
+            "sõlmida",
+            "omandada"
+          ],
+          "explanation": {
+            "et": "Stipendiumi määrama tähendab otsustama, kellele stipendium antakse.",
+            "ru": "Назначать стипендию — stipendiumi määrama."
+          },
+          "references": [
+            {
+              "sonaveeb": "stipendium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Kui terviseprobleemid takistavad töö lõpetamist, võib üliõpilane paluda esitamise tähtaega {{g6}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "pikendada"
+          ],
+          "options": [
+            "suurendada",
+            "pikendada",
+            "laiendada",
+            "kasvatada"
+          ],
+          "explanation": {
+            "et": "Tähtaega pikendama tähendab andma ülesande täitmiseks rohkem aega.",
+            "ru": "Продлевать срок — tähtaega pikendama."
+          },
+          "references": [
+            {
+              "sonaveeb": "tähtaeg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Pärast elanike ettepanekute arutamist peab volikogu {{g7}} lõpliku otsuse.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "tegema"
+          ],
+          "options": [
+            "sõlmima",
+            "sooritama",
+            "tegema",
+            "omandama"
+          ],
+          "explanation": {
+            "et": "Otsust tegema tähendab valikut langetama; siin on lõpliku otsuse täissihitis.",
+            "ru": "Принимать решение — otsust tegema; здесь форма otsuse обозначает полное дополнение."
+          },
+          "references": [
+            {
+              "sonaveeb": "otsus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Avalikul arutelul võivad kõik elanikud oma arvamust {{g8}}, ka siis, kui see erineb enamuse seisukohast.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "avaldada"
+          ],
+          "options": [
+            "sõlmida",
+            "kehtestada",
+            "sooritada",
+            "avaldada"
+          ],
+          "explanation": {
+            "et": "Arvamust avaldama tähendab oma seisukohta teistele teatavaks tegema.",
+            "ru": "Высказывать мнение — arvamust avaldama."
+          },
+          "references": [
+            {
+              "sonaveeb": "arvamus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Uue määruse rakendamiseks on vaja kõigepealt kindlaks teha, millal see jõusse {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "astub"
+          ],
+          "options": [
+            "astub",
+            "tõuseb",
+            "kukub",
+            "püsib"
+          ],
+          "explanation": {
+            "et": "Jõusse astuma tähendab kehtima hakkama.",
+            "ru": "Вступать в силу — jõusse astuma."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Pärast pikki läbirääkimisi õnnestus koolil ja linnavalitsusel {{g10}} kokkulepe ruumide kasutamise kohta.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "sõlmida"
+          ],
+          "options": [
+            "sooritada",
+            "sõlmida",
+            "omandada",
+            "kehtestada"
+          ],
+          "explanation": {
+            "et": "Kokkulepet sõlmima tähendab poolte vahel kokkuleppele jõudmist ja selle kinnitamist.",
+            "ru": "Заключать соглашение — kokkulepet sõlmima."
+          },
+          "references": [
+            {
+              "sonaveeb": "kokkulepe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Raamatukogu soovib {{g11}} kõigile elanikele võrdseid võimalusi iseseisvaks õppimiseks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "pakkuda"
+          ],
+          "options": [
+            "sooritada",
+            "sõlmida",
+            "pakkuda",
+            "kehtestada"
+          ],
+          "explanation": {
+            "et": "Võimalusi pakkuma tähendab looma tingimused, milles saab midagi teha.",
+            "ru": "Предоставлять возможности — võimalusi pakkuma."
+          },
+          "references": [
+            {
+              "sonaveeb": "võimalus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Avaliku teenuse osutaja peab {{g12}} seadusest tulenevaid kohustusi ka siis, kui töökoormus kasvab.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "täitma"
+          ],
+          "options": [
+            "sõlmima",
+            "avaldama",
+            "omandama",
+            "täitma"
+          ],
+          "explanation": {
+            "et": "Kohustusi täitma tähendab tegema seda, mida kohustused ette näevad.",
+            "ru": "Выполнять обязанности — kohustusi täitma."
+          },
+          "references": [
+            {
+              "sonaveeb": "kohustus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}
