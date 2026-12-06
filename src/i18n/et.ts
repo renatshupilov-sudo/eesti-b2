@@ -241,7 +241,7 @@ export const et = {
     translation: 'Tõlge',
   },
   matching: { choose: '— vali —', instructionsSr: 'Vali igale sõnale vaste rippmenüüst.' },
-  paragraphMatch: { choose: '— lõik —', paragraph: 'Lõik', instructionsSr: 'Vali iga väite juurde lõik, kus see on öeldud. Ühte lõiku võib valida mitu korda.' },
+  paragraphMatch: { unused: '— Ei sobi ühegi lõiguga —', instructionsUnusedSr: 'Vali iga väite juurde sobiv lõik või märgi, et ükski lõik ei sobi.', choose: '— lõik —', paragraph: 'Lõik', instructionsSr: 'Vali iga väite juurde lõik, kus see on öeldud. Ühte lõiku võib valida mitu korda.' },
   paragraphOrder: { choose: '— koht —', position: 'Koht tekstis', fixed: 'Teksti algus', instructionsSr: 'Vali igale lõigule tema koht tekstis. Esimene lõik on juba paigas.' },
   trueFalse: { true: 'Õige', false: 'Vale', instructionsSr: 'Otsusta iga väite kohta, kas see on teksti põhjal õige või vale.' },
   sentenceBank: { bank: 'Laused', choose: '— lause —', gapLabel: 'Lünk {n}', sentence: 'Lause', instructionsSr: 'Vali igasse lünka sobiv lause. Üks lause jääb üle.' },
