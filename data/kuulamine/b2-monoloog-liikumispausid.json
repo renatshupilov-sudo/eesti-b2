@@ -1,0 +1,243 @@
+{
+  "id": "b2-monoloog-liikumispausid",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Liikumispauside katse töökohal",
+    "ru": "Эксперимент с перерывами для движения"
+  },
+  "instruction": {
+    "et": "Kuula ettekannet ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте выступление и заполните десять пропусков одним или двумя словами. Впишите ответ, подходящий по смыслу и грамматической форме. Для тренировки слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "tervis",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-liikumispausid.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta"
+    },
+    "speakerNames": {
+      "A": "Ettekandja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere kõigile! Tutvustan täna ühe väljamõeldud ettevõtte kogemust, kus katsetati tööpäeva sisse sobivaid liikumispause. Kõik sai alguse töötajate tähelepanekutest: paljud tundsid, et pärast pikka arvutitööd oli raske keskenduda. Korraldajad ei kavatsenud kedagi sportima sundida. Kõigepealt sooviti teada saada, millised muutused sobiksid eri ülesannetega inimestele ning mida nad ise kasulikuks peaksid."
+      },
+      {
+        "speaker": "A",
+        "text": "Esmalt korraldati lühike küsitlus. Selle tulemusel selgus, et peamiseks probleemiks osutus pikk istumisaeg, mitte tingimata soovimatus liikuda. Mõnes osakonnas toimusid koosolekud järjest ja pausiks ei jäänudki aega. Teistes meeskondades oli töö liikuvam, kuid inimestel puudus võimalus vahel rahulikult puhata. Nii otsustati mitte kehtestada kõigile ühesugust ranget ajakava."
+      },
+      {
+        "speaker": "A",
+        "text": "Järgmise kuu jooksul prooviti mitut lahendust. Pauside ajal soovitati teha lihtsaid liigutusi, näiteks tõusta püsti ja end sirutada. Soovitused olid vabatahtlikud ning keegi ei pidanud oma tegevusest juhile aru andma. Pauside korraldus erines meeskonniti: klienditeenindajad leppisid ajad kolleegidega kokku, kontoritöötajad said aga ise sobiva hetke valida. Tähtis oli, et teenindus ei katkeks."
+      },
+      {
+        "speaker": "A",
+        "text": "Alguses pakkus juhtkond välja, et juhised koostab väljastpoolt kutsutud nõustaja. Töötajad soovisid siiski kaasa rääkida, sest nemad tundsid oma tööpäeva kõige paremini. Lõpuks koostasid juhendi töötajad ise ning nõustaja aitas teksti arusaadavaks muuta. Juhendisse lisati näiteid erinevatest ametitest, kuid sellest jäeti välja kindlad terviselubadused. Iga inimene võis valida endale sobiva võimaluse."
+      },
+      {
+        "speaker": "A",
+        "text": "Katse ajal täitsid osalejad lühikest päevikut. Sinna ei kirjutatud terviseandmeid ega täpset liikumise hulka, vaid märgiti, kas paus oli tööpäeva jooksul võimalik ning mis seda takistas. Üks töötaja kirjutas, et ühise koosoleku järel oli lihtne püsti tõusta. Teine märkis, et kiirel päeval ununes paus sootuks. Korraldajad kasutasid märkmeid ainult koondatud kujul."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuu lõpus arutati tulemusi ühisel kohtumisel. Kõige olulisemaks peeti järjepidevust, mitte ühe päeva jooksul tehtud pauside arvu. Töötajad leidsid, et liigne kontroll oleks muutnud hea mõtte uueks kohustuseks. Seepärast soovitati lisada võimalus teha lühike paus, kuid mitte siduda seda töötajate hindamisega. Need, kellel katse ei sobinud, said selgitada oma põhjuseid."
+      },
+      {
+        "speaker": "A",
+        "text": "Üllatuslikult ei soovinud kõik inimesed teha samu harjutusi. Osa eelistas jalutuskäiku hoone ümber, teised tahtsid lihtsalt mõneks hetkeks ekraanist eemale vaadata. Mõnes töörühmas mõeldi välja ühine jalutuskäik lõunapausi ajal, kuid osalemine jäi vabatahtlikuks. Sellest õpiti, et üks lahendus ei pruugi sobida kõigile ja valikuvõimalus on oluline."
+      },
+      {
+        "speaker": "A",
+        "text": "Nüüd koostatakse kokkuvõtet, mida tutvustatakse ka neile, kes katses ei osalenud. Projekti jätkamine sõltub juhtkonna otsusest, kuid enne soovitakse kuulda kõigi osakondade arvamusi. Eriti tähelepanelikult vaadatakse, kas pauside tegemine on võimalik ka vahetustega töötajatele. Korraldajate sõnul ei tähenda hea tulemus veel seda, et kõik üksikasjad olid õiged: järgmine katse võib olla praegusest üsna erinev."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "92b1abf598a1dcaa2a9e5a61d5a1106470c171551c9243991670f23daaea06e2"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "text": "Algatus sai alguse töötajate {{g1}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "tähelepanekutest"
+          ],
+          "explanation": {
+            "et": "Tekstis öeldakse, et algatus sai alguse töötajate tähelepanekutest.",
+            "ru": "В записи сказано, что инициатива возникла благодаря наблюдениям сотрудников."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Alguses korraldati {{g2}}.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "lühike küsitlus",
+            "küsitlus"
+          ],
+          "explanation": {
+            "et": "Kõneleja nimetab lühikest küsitlust; ka üksnes „küsitlus“ sobib lausesse.",
+            "ru": "Упоминается короткий опрос; слово «küsitlus» без определения также подходит."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Peamiseks probleemiks osutus {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "pikk istumisaeg",
+            "istumisaeg"
+          ],
+          "explanation": {
+            "et": "Probleem oli pikk istumisaeg. Mõlemad vastused sobivad lausesse.",
+            "ru": "Проблемой было длительное сидение; допустимы оба варианта."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Pauside ajal soovitati teha {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "lihtsaid liigutusi",
+            "liigutusi"
+          ],
+          "explanation": {
+            "et": "Tekstis soovitati lihtsaid liigutusi, näiteks püsti tõusmist.",
+            "ru": "Рекомендовали простые движения, например вставать из-за стола."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Pauside korraldus erines {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "meeskonniti"
+          ],
+          "explanation": {
+            "et": "Pauside tegemise viis sõltus meeskonnast.",
+            "ru": "Порядок перерывов различался по командам."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Juhendi koostasid {{g6}}.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "töötajad ise",
+            "töötajad"
+          ],
+          "explanation": {
+            "et": "Juhendi kirjutasid töötajad ise, nõustaja aitas teksti selgemaks teha.",
+            "ru": "Инструкцию написали сами сотрудники; консультант помог с формулировками."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Osalejad täitsid {{g7}}.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "lühikest päevikut",
+            "päevikut"
+          ],
+          "explanation": {
+            "et": "Päevikusse märgiti pauside võimalikkus, mitte terviseandmeid.",
+            "ru": "В дневнике отмечали возможность сделать перерыв, а не сведения о здоровье."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Kõige olulisemaks peeti {{g8}}.",
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "järjepidevust"
+          ],
+          "explanation": {
+            "et": "Kohtumisel rõhutati järjepidevust, mitte pauside arvu.",
+            "ru": "Главным считали регулярность, а не количество перерывов."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Osa inimestest eelistas {{g9}}.",
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "jalutuskäiku"
+          ],
+          "explanation": {
+            "et": "Kõneleja ütleb, et osa eelistas jalutuskäiku.",
+            "ru": "Некоторые предпочитали прогулку."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Projekti jätkamine sõltub {{g10}}.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "juhtkonna otsusest",
+            "otsusest"
+          ],
+          "explanation": {
+            "et": "Enne juhtkonna otsust kogutakse osakondade arvamusi.",
+            "ru": "Перед решением руководства собирают мнения отделов."
+          }
+        }
+      ]
+    }
+  ]
+}
