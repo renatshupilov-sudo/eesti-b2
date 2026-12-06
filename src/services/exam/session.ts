@@ -31,7 +31,7 @@ export function eligibleReading(e: Exercise, index: number): boolean {
     }
     case 'dropdown': {
       const gaps = e.items.flatMap(i => i.gaps);
-      return gaps.length === 12 && gaps.every(g => g.options.length === 4 && g.answers.length === 1);
+      return gaps.length === 12 && gaps.every(g => (g.options?.length ?? 0) === 4 && g.answers.length === 1);
     }
     case 'sentence-bank': return e.items.length === 1 && e.items.every(i => i.gaps.length === 8 && i.sentences.length === 9 && new Set(i.gaps.map(g => g.answer)).size === 8);
     default: return false;

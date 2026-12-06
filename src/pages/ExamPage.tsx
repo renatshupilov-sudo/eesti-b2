@@ -46,8 +46,19 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
       document.removeEventListener('visibilitychange', tick);
     };
   }, []);
-  const begin = () => { try { const history = mode === 'lugemine' ? examHistory(mode).flatMap(r => r.taskIds ? [{ startedAt: r.startedAt, taskIds: r.taskIds }] : []) : [];
-    const s = start(exercises, Date.now(), current.current?.tasks.map(e => e.id) ?? [], mode, history); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
+  const begin = () => {
+    try {
+      const history = mode === 'lugemine'
+        ? examHistory(mode).flatMap(r => r.taskIds ? [{ startedAt: r.startedAt, taskIds: r.taskIds }] : [])
+        : [];
+      const previous = current.current?.tasks.map(e => e.id) ?? [];
+      const s = start(exercises, Date.now(), previous, mode, history);
+      setNow(s.startedAt);
+      persist(s);
+    } catch {
+      setFailed(true);
+    }
+  };
   const done = session !== null && session.submittedAt !== null;
   const seconds = session ? Math.ceil(remainingMs(session, now) / 1000) : duration(mode) / 1000;
   const results = done && session ? examResults(session) : null;
