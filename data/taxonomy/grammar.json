@@ -131,5 +131,12 @@
       "et": "Kesksõnad",
       "ru": "Причастия"
     }
+  },
+  {
+    "id": "des-mata-maks",
+    "name": {
+      "et": "des-, mata- ja maks-vorm",
+      "ru": "Формы des, mata и maks"
+    }
   }
 ]
