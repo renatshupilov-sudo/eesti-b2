@@ -1,0 +1,192 @@
+{
+  "id": "b2-luhitekstid-toopaev",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Lühiteated tööelust",
+    "ru": "Короткие сообщения о работе"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз."
+  },
+  "skill": "kuulamine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev",
+      "E": "Albert"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Personaliosakonna helistaja",
+      "C": "Töötaja",
+      "D": "Kolleeg",
+      "E": "Mentorprogrammi teadustaja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head kolleegid! Reedene ohutuskoolitus algab tavapärasest pool tundi hiljem, kell kümme kolmkümmend. Kogunemiskoht jääb samaks. Palun võtke kaasa töötõend, sest koolitaja peab osalejate nimed registreerima. Need, kes on juba eelmises rühmas osalenud, ei pea uuesti tulema."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere! Helistan personaliosakonnast. Teie kandideerimisavaldus jõudis kohale, kuid üks lisadokument puudub. Palun laadige tõend värbamisportaali esmaspäeva õhtuks. E-kirjaga saadetud dokumente süsteem ei salvesta. Kui tekib tehniline probleem, andke meile enne tähtaega teada."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas saaksid järgmisel nädalal minu laupäevase vahetuse üle võtta?"
+      },
+      {
+        "speaker": "D",
+        "text": "Laupäeval ei saa, sest olen juba mujal tööl. Neljapäeva õhtul oleks mul aga aega. Kui juhataja on nõus vahetusi vahetama, võin siis sinu asemel töötada. Kirjuta talle palun enne, kui graafikut muudetakse."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Lähetusse sõitvatele töötajatele hüvitatakse rongipileti maksumus kuludokumendi alusel. Taksosõitu hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja eelnev kokkulepe juhiga on olemas. Oma autoga sõitmise tingimused leiate siseveebist."
+      },
+      {
+        "speaker": "E",
+        "text": "Viies tekst. Meie ettevõttes alustab järgmisel kuul mentorprogramm. Osaleda saavad nii uued kui ka kogenud töötajad, kuid kohtade arv on piiratud. Avaldusi vaadatakse saabumise järjekorras, mitte tööstaaži järgi. Huvilistel palume täita lühikese ankeedi hiljemalt kolmapäeval."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "d415662dfe3352415bd216711416e1072c97e0c23e435cf1749413008c59a80b"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis muutub reedesel koolitusel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kogunemiskoht."
+        },
+        {
+          "id": "b",
+          "text": "Algusaeg."
+        },
+        {
+          "id": "c",
+          "text": "Osalejate nimekiri."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Koolitus algab pool tundi hiljem, koht jääb samaks.",
+        "ru": "Обучение начнётся на полчаса позже, место не меняется."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas tuleb puuduv dokument esitada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laadida see värbamisportaali."
+        },
+        {
+          "id": "b",
+          "text": "Saata see personalitöötaja e-postile."
+        },
+        {
+          "id": "c",
+          "text": "Tuua paberil kohale."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Personaliosakond palub dokumendi portaali laadida.",
+        "ru": "Отдел кадров просит загрузить документ на портал."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida pakub kolleeg?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Võtta üle laupäevane vahetus."
+        },
+        {
+          "id": "b",
+          "text": "Muuta graafikut ilma juhatajaga rääkimata."
+        },
+        {
+          "id": "c",
+          "text": "Töötada neljapäeval, kui juhataja nõustub."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kolleeg ei saa laupäeval tulla, kuid pakub neljapäeva, kui juhataja vahetusega nõustub.",
+        "ru": "Коллега не может работать в субботу, но предлагает четверг при согласии руководителя."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Millal võib taksosõidu kulud hüvitada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iga lähetuse korral."
+        },
+        {
+          "id": "b",
+          "text": "Kui ühistransport ei sobi ja juhiga on varem kokku lepitud."
+        },
+        {
+          "id": "c",
+          "text": "Ainult juhul, kui rongipilet on kadunud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vaja on nii sobiva ühistranspordi puudumist kui ka eelnevat kokkulepet.",
+        "ru": "Нужны отсутствие подходящего общественного транспорта и предварительное согласование."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mille põhjal valitakse mentorprogrammi osalejad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avalduste saabumise järjekorra põhjal."
+        },
+        {
+          "id": "b",
+          "text": "Tööstaaži pikkuse põhjal."
+        },
+        {
+          "id": "c",
+          "text": "Ainult juhi soovituse põhjal."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kohtade jagamisel loeb avalduse saabumise aeg.",
+        "ru": "Места распределяют по очередности поступления заявок."
+      }
+    }
+  ]
+}
