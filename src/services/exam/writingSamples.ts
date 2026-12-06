@@ -80,5 +80,5 @@ Teisalt võib pikk paus muuta õpingute jätkamise keeruliseks. Kui noor harjub 
 
 Õppimisharjumuste kadumist saaks minu arvates vältida selge plaaniga. Noor võiks enne vaheaasta algust määrata kindlaks ülikooli kandideerimise tähtajad ning läbida aasta jooksul mõne kursuse. Nii säiliks seos õppimisega ja oleks lihtsam hiljem õpingute juurde naasta.
 
-Mina toetaksin vaheaasta võtmist juhul, kui noorel on läbimõeldud eesmärk ja realistlik eelarve. Kui sobiv eriala on juba leitud ja õppimiseks on motivatsiooni, pole pausi tingimata vaja. Kokkuvõttes peaks otsus lähtuma noore vajadustest, mitte sõprade valikutest või ühiskondlikust survest.`,
+Mina toetaksin vaheaasta pidamist juhul, kui noorel on läbimõeldud eesmärk ja realistlik eelarve. Kui sobiv eriala on juba leitud ja õppimiseks on motivatsiooni, pole pausi tingimata vaja. Kokkuvõttes peaks otsus lähtuma noore vajadustest, mitte sõprade valikutest või ühiskondlikust survest.`,
 };

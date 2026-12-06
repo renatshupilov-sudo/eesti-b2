@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Audio revised; regenerate and verify the recording before publication."
+    "note": "Original fictional practice. Audio revised; regenerate and verify the recording before publication."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-reisimine.mp3",
@@ -119,7 +119,7 @@
     },
     {
       "id": "q3",
-      "prompt": "Millal saab reisija pileti eest raha tagasi?",
+      "prompt": "Mis juhul pakub vedaja raha tagasi või võimalust valida uus väljumine?",
       "options": [
         {
           "id": "a",
