@@ -89,14 +89,16 @@ export const et = {
   },
   synthListening: {
     title: 'Kuula',
-    practice: 'Harjutus masinhäältega ({voices}), mitte eksami helisalvestis: tekst on platvormi enda koostatud, kõne on sünteesitud.',
+    practice: 'Harjutus masinhäältega ({voices}): kõne on sünteesitud ja see ei ole eksami helisalvestis.',
+    originOriginal: 'Tekst on platvormi enda koostatud.',
+    originAdapted: 'Tekst on kohandatud avatud litsentsiga allikast: {source}.',
     transcript: 'Näita teksti',
     transcriptAfter: 'Tekst avaneb pärast vastuste kontrollimist.',
   },
   kuulamine: {
     title: 'Kuidas kuulamisharjutused on tehtud',
     body:
-      'Kuulamisharjutusi on kahte liiki. Osa põhineb päris ERR-i saadetel: iga selline harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule. Teised on platvormi enda tekstid, mida loevad ette masinhääled: need on mõeldud harjutamiseks, mitte eksami helisalvestisteks, ja inimene kuulab iga salvestuse enne avaldamist läbi.',
+      'Kuulamisharjutusi on kahte liiki. Osa põhineb päris ERR-i saadetel: iga selline harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule. Teised on platvormi enda või avatud litsentsiga allikatest kohandatud tekstid, mida loevad ette masinhääled: need on mõeldud harjutamiseks ega ole eksami helisalvestised, ja inimene kuulab iga salvestuse enne avaldamist läbi.',
     why:
       'Saade avaneb ERR-i lehel uues aknas: mängijat me oma lehele ei manusta, sest ERR-i manustamistingimused ei ole veel kontrollitud. Harjutuse juures on kirjas, millist lõiku kuulata.',
     plan: 'B2 eksamil kuuleb esimese ülesande lühikesi lõike üks kord, ülejäänud 3–4-minutilisi tekste kaks korda. Harjutades võid kuulata nii mitu korda, kui vaja.',

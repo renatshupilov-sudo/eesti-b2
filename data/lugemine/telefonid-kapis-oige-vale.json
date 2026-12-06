@@ -32,7 +32,11 @@
     "textSha256": "f8e45a346f37cabf7d5ca18d143c45ab940e2759c9df4c2da27a1c5f6d1e2f08",
     "generatedAt": "2026-12-06",
     "listenedBy": "Renat",
-    "listenedAt": "2026-12-06"
+    "listenedAt": "2026-12-06",
+    "speed": 0.95,
+    "audioSha256": "b955b1ab5049090bdddcb52dfd50a79250af1e4c3fc3f7e01642578196f795ec",
+    "configSha256": "5cd5148a1aae2f35e23230c472ad01e1bef46b4dc255ab8be889ad6305995b1d",
+    "listenedAudioSha256": "b955b1ab5049090bdddcb52dfd50a79250af1e4c3fc3f7e01642578196f795ec"
   },
   "items": [
     {

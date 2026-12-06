@@ -1,6 +1,7 @@
 import { ERR_HOSTS, NARRATION_TYPES, exerciseSchema, taxonomySchema, timecodeSeconds, type Exercise, type TaxonomyEntry } from '../../types/content';
 import { gapIdsInText } from '../../engine/gapText';
 import { normalizeAnswer, sentenceKey } from '../../engine/normalize';
+import { recordingBindingErrors } from './narration';
 
 export interface ValidationIssue {
   file: string;
@@ -61,7 +62,7 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
         if (!sa.listenedBy) err(`review status "${ex.review.status}" requires synthAudio.listenedBy (a person who listened to the recording)`);
         if (!sa.generatedAt) err('synthAudio.generatedAt is required once the audio exists');
       }
-      if (sa.listenedBy && !sa.listenedAt) err('synthAudio.listenedBy requires synthAudio.listenedAt');
+      for (const e of recordingBindingErrors(sa, 'synthAudio')) err(e);
       if (ex.source.kind === 'external') err('synthAudio scripts are original or adapted (with licence), not external recordings');
     }
     if (ex.passage) err('kuulamine must not have a passage (a transcript would give the answers away)');
@@ -76,7 +77,7 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
     if (!(NARRATION_TYPES as readonly string[]).includes(ex.type)) err(`narration is not allowed for type ${ex.type} (it would give answers away)`);
     if (!ex.passage) err('narration needs a passage');
     if (!ex.narration.file.endsWith(`/${ex.id}.mp3`)) err('narration.file must be named after the exercise id');
-    if (ex.narration.listenedBy && !ex.narration.listenedAt) err('narration.listenedBy requires narration.listenedAt');
+    for (const e of recordingBindingErrors(ex.narration, 'narration')) err(e);
   }
 
   const itemIds = ex.items.map((i) => i.id);

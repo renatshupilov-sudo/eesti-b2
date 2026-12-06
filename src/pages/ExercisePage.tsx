@@ -61,7 +61,7 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
       <ExerciseMeta exercise={exercise} />
 
       {exercise.audio && <AudioSource audio={exercise.audio} />}
-      {exercise.synthAudio && <SynthListening audio={exercise.synthAudio} checked={results !== null} />}
+      {exercise.synthAudio && <SynthListening audio={exercise.synthAudio} checked={results !== null} source={exercise.source} />}
       {exercise.narration && exercise.passage && <NarrationPlayer narration={exercise.narration} />}
 
       {exercise.passage && (
