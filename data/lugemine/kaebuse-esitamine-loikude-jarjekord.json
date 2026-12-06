@@ -1,14 +1,14 @@
 {
   "id": "kaebuse-esitamine-loikude-jarjekord",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-order",
   "title": {
     "et": "Kuidas esitada kaebust katkise toote kohta",
     "ru": "Как подать жалобу на неисправный товар"
   },
   "instruction": {
-    "et": "Lõigud on segamini. Esimene lõik on paigas. Vali igale ülejäänud lõigule tema koht tekstis (2–5).",
-    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Выберите для каждого остального абзаца его место в тексте (2–5)."
+    "et": "Lõigud on segamini. Esimene lõik on paigas. Määra iga ülejäänud lõigu õige koht tekstis (2–6).",
+    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Определите правильное место каждого остального абзаца в тексте (2–6). Ищите смысловые связи между абзацами."
   },
   "skill": "lugemine",
   "topic": "teenused",
@@ -21,42 +21,50 @@
       "paragraphs": [
         {
           "id": "p1",
-          "text": "Kui ostetud toode läheb kiiresti katki, on ostjal õigus nõuda selle parandamist, asendamist või raha tagastamist. Kaebuse esitamisel tasub aga tegutseda läbimõeldult.",
+          "text": "Kui äsja ostetud toode läheb rikki või ei vasta kirjeldusele, tekib paljudel ostjatel küsimus, kas ja kuidas saab kauplejalt hüvitist nõuda. Tarbijal on õigus esitada kaebus toote puuduse kohta kahe aasta jooksul alates ostu tegemisest. Kaebuse esitamisel tasub siiski tegutseda läbimõeldult, sest hooletult koostatud pöördumine võib asja lahendamist tarbetult venitada.",
           "explanation": {
-            "et": "Sissejuhatus: olukord ja ostja õigused.",
-            "ru": "Вступление: ситуация и права покупателя."
+            "et": "Sissejuhatus: olukord, kaebuse esitamise tähtaeg ja vajadus tegutseda läbimõeldult.",
+            "ru": "Вступление: ситуация, срок подачи жалобы и необходимость действовать продуманно."
           }
         },
         {
           "id": "p2",
-          "text": "Esmalt otsi üles ostu tõendav dokument. Selleks sobib kassatšekk, pangakonto väljavõte või e-poe tellimuse kinnitus.",
+          "text": "Läbimõeldud tegutsemine algab tõenditest. Kõige olulisem on näidata, et toode on ostetud just sellelt kauplejalt: selleks sobib kassatšekk, e-poe tellimuse kinnitus või pangakonto väljavõte, millelt on näha ostu eest tasumine. Originaalpakendit ei pea alles hoidma, ehkki see võib toote tagastamisel kasuks tulla.",
           "explanation": {
-            "et": "„Esmalt“ näitab esimest sammu.",
-            "ru": "«Esmalt» (сначала) указывает на первый шаг."
+            "et": "„Läbimõeldud tegutsemine“ jätkab sissejuhatuse viimast lauset; esimene samm on ostu tõendamine.",
+            "ru": "«Продуманные действия» продолжают последнее предложение вступления; первый шаг: доказать покупку."
           }
         },
         {
           "id": "p3",
-          "text": "Kui tõend on olemas, pöördu kaupleja poole kirjalikult. Kirjelda lühidalt, mis tootega juhtus ja millal sa puuduse avastasid, ning lisa fotod.",
+          "text": "Kui ost on tõendatud, pöördu kaupleja poole kirjalikult, näiteks e-kirjaga, et suhtlusest jääks jälg. Kirjelda, millal ja kuidas puudus ilmnes, lisa fotod ning nimeta, mida sa kauplejalt ootad. Puudusest tuleks teada anda esimesel võimalusel, kuid mitte hiljem kui kahe kuu jooksul pärast selle avastamist.",
           "explanation": {
-            "et": "„Kui tõend on olemas“ viitab eelmise lõigu dokumendile.",
-            "ru": "«Когда доказательство есть» отсылает к документу из предыдущего абзаца."
+            "et": "„Kui ost on tõendatud“ eeldab eelmist lõiku tõenditest.",
+            "ru": "«Если покупка подтверждена» предполагает предыдущий абзац о доказательствах."
           }
         },
         {
           "id": "p4",
-          "text": "Pärast kirja saatmist anna kauplejale vastamiseks aega. Kui ta ei vasta või keeldub põhjendamatult, ära jäta asja sinnapaika.",
+          "text": "Mida kauplejalt oodata, ei ole aga täiesti vaba valik. Esmakordselt ilmnenud puuduse korral on kauplejal üldjuhul õigus toode parandada või asendada. Raha tagasi saab nõuda eelkõige siis, kui kaupleja on lepingut oluliselt rikkunud, näiteks kui parandamine ebaõnnestub või venib põhjendamatult.",
           "explanation": {
-            "et": "„Pärast kirja saatmist“ jätkab eelmist sammu.",
-            "ru": "«После отправки письма» продолжает предыдущий шаг."
+            "et": "„Mida kauplejalt oodata“ jätkab eelmise lõigu lauset „nimeta, mida sa kauplejalt ootad“.",
+            "ru": "«Чего ожидать от продавца» продолжает фразу предыдущего абзаца «укажи, чего ты ждёшь от продавца»."
           }
         },
         {
           "id": "p5",
-          "text": "Sel juhul võid pöörduda tarbijavaidluste komisjoni poole. Avalduse esitamine komisjonile on tarbijale tasuta.",
+          "text": "Pärast kaebuse saatmist jääb üle oodata. Kaupleja peab tarbija kaebusele vastama 15 päeva jooksul. Kui ta palub toote kontrollimiseks enda kätte, tasub üleandmise kohta küsida kirjalikku kinnitust, kuhu on märgitud ka toote seisukord.",
           "explanation": {
-            "et": "„Sel juhul“ viitab eelmise lõigu olukorrale: kaupleja keeldub või ei vasta.",
-            "ru": "«Sel juhul» (в этом случае) отсылает к ситуации из предыдущего абзаца: продавец отказывает или не отвечает."
+            "et": "„Pärast kaebuse saatmist“: kaebus on juba esitatud ja nõue sõnastatud (3. ja 4. lõik).",
+            "ru": "«После отправки жалобы»: жалоба уже подана, требование сформулировано (абзацы 3 и 4)."
+          }
+        },
+        {
+          "id": "p6",
+          "text": "Kui see tähtaeg möödub vastuseta või kaupleja keeldub kaebust põhjendamatult rahuldamast, ei pea ostja sellega leppima. Eesti kaupleja puhul võib pöörduda tarbijavaidluste komisjoni poole, välismaise e-poega tekkinud vaidluses aga Euroopa Liidu Tarbija Nõustamiskeskuse poole. Kohus jääb viimaseks võimaluseks.",
+          "explanation": {
+            "et": "„See tähtaeg“ viitab eelmise lõigu 15 päevale; lõik kirjeldab viimast sammu.",
+            "ru": "«Этот срок» отсылает к 15 дням из предыдущего абзаца; абзац описывает последний шаг."
           }
         }
       ]
@@ -74,6 +82,6 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original text; human linguistic review pending."
+    "note": "AI-authored original text, revised to B2 after ChatGPT's linguistic audit (PR #11); human linguistic review pending."
   }
 }

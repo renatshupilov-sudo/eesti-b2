@@ -1,14 +1,14 @@
 {
   "id": "toovestluseks-valmistumine-loikude-jarjekord",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-order",
   "title": {
-    "et": "Kuidas valmistuda töövestluseks",
+    "et": "Kuidas töövestluseks valmistuda",
     "ru": "Как подготовиться к собеседованию"
   },
   "instruction": {
-    "et": "Lõigud on segamini. Esimene lõik on paigas. Vali igale ülejäänud lõigule tema koht tekstis (2–6).",
-    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Выберите для каждого остального абзаца его место в тексте (2–6)."
+    "et": "Lõigud on segamini. Esimene lõik on paigas. Määra iga ülejäänud lõigu õige koht tekstis (2–6).",
+    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Определите правильное место каждого остального абзаца в тексте (2–6). Ищите смысловые связи: на что ссылаются местоимения и слова вроде «такие», «полученный»."
   },
   "skill": "lugemine",
   "topic": "too-ja-karjaar",
@@ -21,50 +21,50 @@
       "paragraphs": [
         {
           "id": "p1",
-          "text": "Töövestlus on paljudele pingeline kogemus. Hea ettevalmistus aitab aga närvilisust vähendada ja jätta tööandjale usaldusväärse mulje.",
+          "text": "Töövestlus on paljude jaoks pingeline kogemus, sest lühikese aja jooksul tuleb võõrastele inimestele veenvalt selgeks teha, miks just sina sobid ametikohale paremini kui teised kandidaadid. Personalijuhtide sõnul ei sõltu tulemus sageli mitte niivõrd kandidaadi kogemusest, kuivõrd sellest, kui põhjalikult on ta vestluseks valmistunud.",
           "explanation": {
-            "et": "Sissejuhatus: nimetab teema ja eesmärgi.",
-            "ru": "Вступление: называет тему и цель."
+            "et": "Sissejuhatus: teema ja põhimõte, et otsustab ettevalmistus.",
+            "ru": "Вступление: тема и мысль, что решает подготовка."
           }
         },
         {
           "id": "p2",
-          "text": "Kõigepealt tasub põhjalikult tutvuda ettevõttega. Uuri, millega firma tegeleb, kes on tema kliendid ja millised uudised on temast viimasel ajal ilmunud. Nii saad vestluse ajal näidata, et oled huvitatud just sellest töökohast.",
+          "text": "Ettevalmistus algab tööandja tundmaõppimisest. Tutvu ettevõtte kodulehe ja aastaaruandega ning uuri, mida on ettevõtte kohta viimasel ajal kirjutatud. Nii saad aimu organisatsiooni väärtustest ja käimasolevatest muudatustest ega satu segadusse, kui vestlejad küsivad, mida sa nende tegevusest tead.",
           "explanation": {
-            "et": "„Kõigepealt“ näitab esimest sammu.",
-            "ru": "«Kõigepealt» (прежде всего) указывает на первый шаг."
+            "et": "Jätkab lõpust: lõik A lõpeb sõnaga „valmistunud“, siin algab „Ettevalmistus“. Esimene samm on ettevõtte uurimine.",
+            "ru": "Продолжает конец первого абзаца («valmistunud» → «Ettevalmistus»). Первый шаг: изучить компанию."
           }
         },
         {
           "id": "p3",
-          "text": "Seejärel loe veel kord läbi töökuulutus. Märgi üles nõuded, mida tööandja kandidaadilt ootab, ning mõtle iga nõude juurde konkreetne näide oma varasemast kogemusest.",
+          "text": "Ettevõttest saadud ülevaade aitab ka tööpakkumist teise pilguga lugeda. Märgi üles nõuded, millele kandidaat peab vastama, ning leia iga nõude kohta konkreetne näide oma varasemast tööst või õpingutest. Üldsõnaline väide „olen hea meeskonnamängija“ ei veena kedagi, küll aga lugu projektist, mille sa koos kolleegidega napist ajast hoolimata tähtajaks valmis said.",
           "explanation": {
-            "et": "„Seejärel“ jätkab eelmist sammu.",
-            "ru": "«Seejärel» (затем) продолжает предыдущий шаг."
+            "et": "„Ettevõttest saadud ülevaade“ viitab eelmisele lõigule, kus ettevõtet uuriti.",
+            "ru": "«Полученный обзор о компании» отсылает к предыдущему абзацу, где компанию изучали."
           }
         },
         {
           "id": "p4",
-          "text": "Kui näited on valmis, harjuta vastamist valjusti. Palu sõbral või pereliikmel esitada sulle tavapäraseid küsimusi, näiteks miks soovid töökohta vahetada või millised on sinu nõrgad küljed.",
+          "text": "Selliste lugude puhul tasub meeles pidada lihtsat ülesehitust: milline oli olukord, mis oli sinu ülesanne, mida sa ette võtsid ja milline oli tulemus. Harjuta vastuseid valjusti, soovitatavalt kellegi teise ees, sest paberil loogiline mõttekäik võib suuliselt esitatuna venida või segaseks muutuda.",
           "explanation": {
-            "et": "„Kui näited on valmis“ viitab eelmise lõigu näidetele.",
-            "ru": "«Когда примеры готовы» отсылает к примерам из предыдущего абзаца."
+            "et": "„Selliste lugude“ viitab eelmise lõigu loole projektist.",
+            "ru": "«Таких историй» отсылает к истории о проекте в предыдущем абзаце."
           }
         },
         {
           "id": "p5",
-          "text": "Vestluse päeval jõua kohale mõni minut varem. Hilinemine jätab halva mulje isegi siis, kui põhjus on mõistetav, näiteks ummik või hilinenud buss.",
+          "text": "Lisaks oma vastustele tasub läbi mõelda ka küsimused, mida ise esitada. Vestluse lõpus antakse kandidaadile tavaliselt selleks võimalus ja seda ei maksa kasutamata jätta: läbimõeldud küsimus meeskonna, sisseelamisperioodi või arenguvõimaluste kohta näitab, et oled ametikoha vastu tõsiselt huvitatud.",
           "explanation": {
-            "et": "„Vestluse päeval“: ettevalmistus on lõppenud, algab vestluse päev.",
-            "ru": "«Vestluse päeval» (в день собеседования): подготовка закончена."
+            "et": "„Lisaks oma vastustele“ eeldab, et vastuste harjutamisest on juba räägitud (eelmine lõik).",
+            "ru": "«Помимо своих ответов» предполагает, что о подготовке ответов уже говорилось (предыдущий абзац)."
           }
         },
         {
           "id": "p6",
-          "text": "Pärast vestlust saada lühike tänukiri. Selles võid veel kord rõhutada, miks sobid sellele ametikohale. Paljud kandidaadid jätavad selle sammu vahele, seega aitab see sul teistest eristuda.",
+          "text": "Ka kõige põhjalikum sisuline ettevalmistus võib aga nurjuda praktiliste üksikasjade tõttu. Selgita eelmisel päeval välja, kus vestlus toimub ja kui kaua sinna sõit aega võtab, ning arvesta võimalike viivitustega, näiteks liiklusummiku või bussi hilinemisega. Videovestluse korral kontrolli varem kaamerat, mikrofoni ja internetiühendust. Pärast vestlust saada lühike tänukiri – see jätab hoolsa mulje ka siis, kui otsus alles ootab.",
           "explanation": {
-            "et": "„Pärast vestlust“: viimane samm.",
-            "ru": "«Pärast vestlust» (после собеседования): последний шаг."
+            "et": "„Ka kõige põhjalikum sisuline ettevalmistus“ võtab kokku kõik eelnevad sammud; lõik lõpeb vestlusejärgse tegevusega.",
+            "ru": "«Даже самая тщательная подготовка по содержанию» подводит итог предыдущим шагам; абзац заканчивается действиями после собеседования."
           }
         }
       ]
@@ -82,6 +82,6 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original text; human linguistic review pending."
+    "note": "AI-authored original text, revised to B2 after ChatGPT's linguistic audit (PR #11); human linguistic review pending."
   }
 }
