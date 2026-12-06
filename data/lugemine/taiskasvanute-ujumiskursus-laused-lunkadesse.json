@@ -1,0 +1,150 @@
+{
+  "id": "taiskasvanute-ujumiskursus-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Ujumise õppimine täiskasvanuna",
+    "ru": "Обучение плаванию во взрослом возрасте"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed ja kursus on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди и курс вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "sport",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Ühe Eesti väikelinna spordikeskuses märgati, et täiskasvanutele mõeldud ujumiskursustele registreerub küll palju inimesi, kuid osa neist loobub juba enne esimest tundi. Treener Laura Kask otsustas uurida, miks see nii on. {{g1}} Vastustest selgus, et paljud kartsid sattuda sellisesse rühma, kus teised osalejad oskavad juba hästi ujuda. Nad ei soovinud oma väheste oskuste tõttu tähelepanu äratada.",
+        "Laura muutis seetõttu kursuse korraldust. Varem oli esimene kohtumine alanud basseinis, nüüd aga kutsuti uued õppijad esmalt rahulikule vestlusele. {{g2}} Nende küsimuste põhjal sai treener selgitada, mida esimestes tundides harjutatakse. Samuti lepiti kokku, et keegi ei pea kohe sügavasse vette minema.",
+        "Õppetöö alguses keskenduti veega harjumisele. Mõnel osalejal oli raske isegi nägu vette panna, samal ajal kui teised tahtsid juba basseini ühest otsast teise ujuda. {{g3}} Nii said eri tasemega õppijad samas tunnis tegeleda endale sobivate harjutustega. Treener ei pidanud vajalikuks, et kõik jõuaksid järgmise ülesandeni ühel ja samal ajal.",
+        "Esialgu mõõdeti õppijate edusamme selle järgi, mitu meetrit nad suutsid järjest läbida. Peagi märkas Laura, et selline näitaja ei kajasta kõiki olulisi muutusi. {{g4}} Seepärast hakati arvestama ka seda, kas inimene suudab vees rahulikult hingata ja vajaduse korral iseseisvalt puhata. Need oskused on olulised ka siis, kui läbitud vahemaa pole veel pikenenud.",
+        "Kursusel osales ka inimesi, kellel oli keeruline töö tõttu kindlal nädalapäeval kohale tulla. Puudutud tunni järel tundsid nad sageli, et on teistest maha jäänud. {{g5}} Selle võimaluse kasutamiseks tuli üksnes eelnevalt teada anda, millal osaleja saab trenni tulla. Nii ei pidanud õppija ühe puudumise tõttu kogu kursusest loobuma.",
+        "Mõned õppijad soovisid harjutada ka väljaspool tunde. Treener pidas iseseisvat harjutamist kasulikuks, kuid rõhutas, et algajate puhul tuleb arvestada ohutusega. {{g6}} Sellises keskkonnas sai õppija korrata juba tuttavaid võtteid, ilma et ta oleks pidanud üksi oma võimeid proovile panema. Uusi ja keerukamaid harjutusi jätkati treeneri juhendamisel.",
+        "Kursuse lõpus paluti õppijatel kirjeldada oma kogemust. Osa neist tõi esile parema enesetunde ja väiksema hirmu vee ees, teised nimetasid võimalust koos perega ujulas käia. {{g7}} See näitas, et kursuse mõju ei piirdu tingimata sporditulemusega. Keskus otsustas edaspidi küsida tagasisidet ka õppijate igapäevaelus toimunud muutuste kohta.",
+        "Laura sõnul ei saa ühe kursuse põhjal lubada, et sama õppemeetod sobib kõigile. Järgmiseks hooajaks plaanitakse kaasata rohkem erineva taustaga inimesi. {{g8}} Selle teabe abil loodetakse välja selgitada, millised takistused jäävad kursuse korralduse muutmisest hoolimata püsima. Eesmärk on muuta ujumise õppimine täiskasvanutele kättesaadavamaks, mitte seada kõigile ühesugust tulemusnõuet."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Näiteks võis õppija tunda end vees juba märksa kindlamalt, kuigi ujutud vahemaa jäi endiseks."
+        },
+        {
+          "id": "x2",
+          "text": "Vestlusel said osalejad esitada küsimusi riietuse, basseini sügavuse ja harjutuste kohta."
+        },
+        {
+          "id": "x3",
+          "text": "Ta saatis kursusele registreerunud, kuid kohale ilmumata jäänud inimestele lühikese küsimustiku."
+        },
+        {
+          "id": "x4",
+          "text": "Selle probleemi lahendamiseks lubati puudutud tund läbida mõne teise algajate rühmaga."
+        },
+        {
+          "id": "x5",
+          "text": "Kursuse läbimise tingimuseks seati kõigile osalejatele sama ujumisdistantsi saavutamine."
+        },
+        {
+          "id": "x6",
+          "text": "Seetõttu soovitas ta algajatel kasutada harjutamiseks madalat basseiniosa ajal, mil vetelpäästja on kohal."
+        },
+        {
+          "id": "x7",
+          "text": "Üks osaleja märkis isegi, et julgeb nüüd suvel koos sõpradega rannas vette minna."
+        },
+        {
+          "id": "x8",
+          "text": "Seetõttu jagati harjutusala kaheks ning kummaski osas anti erineva raskusega ülesandeid."
+        },
+        {
+          "id": "x9",
+          "text": "Ühtlasi soovitakse koguda tagasisidet nendelt, kes registreeruvad, kuid jätavad õpingud pooleli."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x3",
+          "explanation": {
+            "et": "Lause C kirjeldab küsimustiku saatmist just neile, kelle loobumise põhjuseid Laura uurib. Järgmine „Vastustest“ viitab küsimustiku vastustele.",
+            "ru": "Предложение C описывает рассылку анкеты тем, причины отказа которых изучает Лаура. Следующее «из ответов» отсылает к ответам на анкету."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x2",
+          "explanation": {
+            "et": "Lause B nimetab vestlusel esitatud küsimuste teemad. Järgmine „Nende küsimuste põhjal“ viitab riietuse, sügavuse ja harjutuste kohta esitatud küsimustele.",
+            "ru": "Предложение B называет темы вопросов на беседе. Следующее «на основании этих вопросов» отсылает к вопросам об одежде, глубине и упражнениях."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x8",
+          "explanation": {
+            "et": "Lause H lahendab erineva tasemega õppijate probleemi harjutusala jagamisega. Järgmine „Nii“ selgitab, miks saavad nad teha erinevaid harjutusi samas tunnis.",
+            "ru": "Предложение H решает проблему разных уровней разделением зоны занятий. Следующее «таким образом» объясняет, почему учащиеся выполняют разные упражнения на одном уроке."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x1",
+          "explanation": {
+            "et": "Lause A toob näite edusammust, mida meetrites mõõtmine ei näita: kindlustunne suureneb, vahemaa ei muutu. Järgnev „Seepärast“ põhjendab täiendavate oskuste hindamist.",
+            "ru": "Предложение A приводит пример прогресса, который не отражается в метрах: уверенность растёт, расстояние не меняется. Следующее «поэтому» обосновывает оценку дополнительных навыков."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x4",
+          "explanation": {
+            "et": "Lause D pakub puudutud tunni asendamise võimalust. Järgmine „Selle võimaluse kasutamiseks“ viitab teise rühmaga tunnis osalemisele.",
+            "ru": "Предложение D предлагает отработать пропущенное занятие с другой группой. Следующее «для использования этой возможности» отсылает к посещению другой группы."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x6",
+          "explanation": {
+            "et": "Lause F täpsustab iseseisva harjutamise ohutuid tingimusi: madal vesi ja vetelpäästja kohalolek. „Sellises keskkonnas“ viitab nendele tingimustele.",
+            "ru": "Предложение F уточняет безопасные условия самостоятельной практики: мелкая вода и присутствие спасателя. «В такой обстановке» отсылает к этим условиям."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x7",
+          "explanation": {
+            "et": "Lause G lisab tagasisidele konkreetse näite muutusest väljaspool ujulat. Järgnev „See näitas“ üldistab kursuse mõju igapäevaelule.",
+            "ru": "Предложение G добавляет конкретный пример изменения вне бассейна. Следующее «это показало» обобщает влияние курса на повседневную жизнь."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x9",
+          "explanation": {
+            "et": "Lause I nimetab uue tagasiside allika: kursuse katkestajad. „Selle teabe abil“ viitab nende tagasisidele, mille põhjal uuritakse püsivaid takistusi. Lause E jääb üle: viimases lauses välistatakse kõigile ühesugune tulemusnõue ning kolmandas lõigus kirjeldatakse individuaalset tempot.",
+            "ru": "Предложение I называет новый источник обратной связи: прекративших обучение. «С помощью этих сведений» отсылает к их отзывам, по которым изучат сохраняющиеся препятствия. Предложение E лишнее: последнее предложение исключает единое требование к результату, а третий абзац описывает индивидуальный темп."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people and course invented. Independent linguistic and human review pending."
+  }
+}

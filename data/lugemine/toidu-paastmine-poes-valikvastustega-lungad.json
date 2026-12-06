@@ -1,6 +1,6 @@
 {
   "id": "toidu-paastmine-poes-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Toidu säästmine kaupluses",
@@ -87,14 +87,14 @@
             "tühistada",
             "edastada",
             "kehtestada",
-            "kirjeldada"
+            "loobuda"
           ],
           "grammar": [
             "pusiuhendid"
           ],
           "explanation": {
-            "et": "Uut korda kehtestama tähendab seda kasutusele võtma. Uut korda ei saa veel tühistada; edastamine ja kirjeldamine ei tähenda rakendamist.",
-            "ru": "Kehtestada kord — ввести порядок. Новый порядок ещё нельзя отменять; передача и описание не означают введения."
+            "et": "Uut korda kehtestama tähendab seda kasutusele võtma. Uut korda ei saa veel tühistada; edastamine ei tähenda rakendamist. Loobuma nõuab seestütlevat (tellimiskorrast), mitte täissihitist.",
+            "ru": "Kehtestada kord — ввести порядок. Новый порядок ещё нельзя отменять; передача не означает введения. Loobuma требует элатива (tellimiskorrast), а не полного объекта."
           }
         }
       ]
@@ -165,7 +165,7 @@
     },
     {
       "id": "p3",
-      "text": "Järgmisena katsetati hinnasoodustusi. Varasema korra järgi märgiti odavam hind pakendile alles vahetult enne poe sulgemist. Selleks ajaks oli suurem osa klientidest juba ostud teinud. {{g7}} otsustati alustada allahindlust senisest varem. Just hilise soodustuse tõttu oli pakkumine seni paljudele märkamatuks jäänud. Mõni ostja hakkas aga tulema poodi ainult soodushinnaga toodete pärast. See ei olnud juhataja arvates iseenesest probleem, kuid kampaania mõju hindamisel tuli võtta {{g8}} ka tavahinnaga müüdavate toodete kogus. Anneli ei tahtnud teha järeldusi ainult ühe näitaja põhjal. Töötajatel paluti jälgida, kas varasem allahindlus aitab müümata kauba hulka vähendada, ilma et kauplus peaks selle tõttu rohkem toitu {{g9}}. Tulemusi võrreldi samade nädalapäevade varasemate näitajatega.",
+      "text": "Järgmisena katsetati hinnasoodustusi. Varasema korra järgi märgiti odavam hind pakendile alles vahetult enne poe sulgemist. Selleks ajaks oli suurem osa klientidest juba ostud teinud. Just hilise soodustuse tõttu oli pakkumine seni paljudele märkamatuks jäänud. {{g7}} otsustati alustada allahindlust senisest varem. Mõni ostja hakkas aga tulema poodi ainult soodushinnaga toodete pärast. See ei olnud juhataja arvates iseenesest probleem, kuid kampaania mõju hindamisel tuli võtta {{g8}} ka tavahinnaga müüdavate toodete kogus. Anneli ei tahtnud teha järeldusi ainult ühe näitaja põhjal. Töötajatel paluti jälgida, kas varasem allahindlus aitab müümata kauba hulka vähendada, ilma et kauplus peaks selle tõttu rohkem toitu {{g9}}. Tulemusi võrreldi samade nädalapäevade varasemate näitajatega.",
       "gaps": [
         {
           "id": "g7",
@@ -194,7 +194,7 @@
           "options": [
             "tagasi",
             "vastu",
-            "kätte",
+            "kasutusse",
             "arvesse"
           ],
           "grammar": [
@@ -239,14 +239,14 @@
             "Seetõttu",
             "Siiski",
             "Järelikult",
-            "Niisiis"
+            "Näiteks"
           ],
           "grammar": [
             "sidesonad"
           ],
           "explanation": {
-            "et": "Siiski väljendab vastandust: tulemus oli hea, kuid katset ei loetud lõpetatuks. Järgmine lause põhjendab ettevaatust.",
-            "ru": "Siiski — всё же: результат был хорошим, но эксперимент не сочли завершённым. Далее объясняется осторожность."
+            "et": "Siiski väljendab vastandust: tulemus oli hea, kuid katset ei loetud lõpetatuks. Järgmine lause põhjendab ettevaatust. Näiteks juhataks sisse näite, mitte möönduse.",
+            "ru": "Siiski — всё же: результат был хорошим, но эксперимент не сочли завершённым. Далее объясняется осторожность. Näiteks вводило бы пример, а не уступительное противопоставление."
           }
         },
         {
