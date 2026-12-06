@@ -1,0 +1,202 @@
+{
+  "id": "b2-intervjuu-paranduskohvik",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Intervjuu paranduskohvikust",
+    "ru": "Интервью о ремонтном кафе"
+  },
+  "instruction": {
+    "et": "Kuula teksti ja vali iga küsimuse puhul üks õige vastus.",
+    "ru": "Прослушайте запись и выберите один правильный ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-paranduskohvik.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast saatesse. Täna räägime paranduskohvikust, kus inimesed saavad katkistele esemetele uue elu anda. Meil on külas korraldaja. Kuidas see algatus sündis?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alguses kavatsesime korraldada lihtsalt kasutatud asjade vahetuse. Vestlustest kohalike elanikega selgus aga, et paljudel on kodus esemeid, mida nad tahaksid edasi kasutada, kuid ei oska ise parandada. Seetõttu otsustasime vahetuslaada asemel kokku tuua inimesed, kellel on praktilised oskused, ja need, kes soovivad õppida."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas külastaja võib katkise eseme teie juurde jätta ja sellele hiljem järele tulla?"
+      },
+      {
+        "speaker": "B",
+        "text": "Meie põhimõte on teistsugune. Külastaja osaleb võimaluse korral parandamises ise. Juhendaja aitab tal vea põhjust mõista ja näitab, kuidas tööriistu kasutada. Kui töö on ohtlik või nõuab erivarustust, soovitame pöörduda professionaalse töökoja poole. Me ei taha tekitada muljet, et iga asja saab koduste vahenditega korda teha."
+      },
+      {
+        "speaker": "A",
+        "text": "Milliseid kulusid peab külastaja arvestama?"
+      },
+      {
+        "speaker": "B",
+        "text": "Juhendamine on tasuta, sest meie abilised tegutsevad vabatahtlikult. Kui parandamiseks on vaja uut varuosa, peab külastaja selle ise hankima. Mõnikord leidub sobiv detail meie annetatud materjalide hulgas, kuid me ei saa seda ette lubada. Ruumi kasutamise eest tasub kohalik ühendus."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas hindate, kas ettevõtmine on edukas? Kas loete kokku kõik parandatud esemed?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alguses tegime tõesti nii. Hiljem mõistsime, et see näitaja ei kajasta kogu tulemust. Ka parandamata jäänud eseme omanik võib õppida midagi kasulikku, näiteks seda, kuidas edaspidi seadme eest hoolitseda. Nüüd küsime külastajatelt ka seda, mida nad õppisid ja kas nad julgeksid järgmine kord mõne lihtsama töö ise ette võtta."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas plaanite järgmisel aastal tegevust laiendada?"
+      },
+      {
+        "speaker": "B",
+        "text": "Huvi on suur, kuid me ei taha kohe rohkem kohtumisi korraldada. Praegu sõltub ettevõtmine liiga vähestest juhendajatest. Esmalt tahame leida ja välja õpetada uusi vabatahtlikke, et senised abilised ei peaks igal kohtumisel kohal olema. Alles siis otsustame, kas saame avada kohviku sagedamini."
+      },
+      {
+        "speaker": "A",
+        "text": "Aitäh vestluse eest. Niisiis pole eesmärk üksnes katkiseid asju parandada, vaid ka oskusi jagada."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "40260e76fabc48389d386180148436b35ba5175c47b4ed06312d978da216d63e"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks muudeti esialgset plaani?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vahetuslaadale ei leitud ruumi."
+        },
+        {
+          "id": "b",
+          "text": "Elanikud vajasid abi esemete parandamisel."
+        },
+        {
+          "id": "c",
+          "text": "Kasutatud asju oli liiga vähe."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vestlustes ilmnes vajadus parandamisoskuste järele.",
+        "ru": "В беседах выяснилась потребность в навыках ремонта."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis eristab kohvikut tavalisest töökojast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Külastaja õpib ise parandamises osalema."
+        },
+        {
+          "id": "b",
+          "text": "Kõik esemed parandatakse kohapeal."
+        },
+        {
+          "id": "c",
+          "text": "Külastaja jätab eseme sinna hoiule."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Juhendaja kaasab külastaja töösse.",
+        "ru": "Наставник вовлекает посетителя в ремонт."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mille eest võib külastajal tekkida kulu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ruumi kasutamise eest."
+        },
+        {
+          "id": "b",
+          "text": "Juhendaja tööaja eest."
+        },
+        {
+          "id": "c",
+          "text": "Vajaliku varuosa eest."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Juhendamine on tasuta, varuosa hangib külastaja.",
+        "ru": "Консультация бесплатна, запчасть приобретает посетитель."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida hinnatakse nüüd lisaks parandatud esemete arvule?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Külastajate omandatud oskusi."
+        },
+        {
+          "id": "b",
+          "text": "Annetatud tööriistade hinda."
+        },
+        {
+          "id": "c",
+          "text": "Professionaalsete töökodade käivet."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Küsitakse, mida külastajad õppisid.",
+        "ru": "Спрашивают, чему научились посетители."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mis on laiendamise eeltingimus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Suurema ruumi rentimine."
+        },
+        {
+          "id": "b",
+          "text": "Uute juhendajate ettevalmistamine."
+        },
+        {
+          "id": "c",
+          "text": "Tasulise teenuse käivitamine."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Enne kohtumiste lisamist tuleb leida ja õpetada vabatahtlikke.",
+        "ru": "Перед расширением нужно найти и обучить волонтёров."
+      }
+    }
+  ]
+}
