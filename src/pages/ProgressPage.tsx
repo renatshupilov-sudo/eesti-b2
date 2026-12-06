@@ -1,6 +1,7 @@
+import { writingHistory } from '../services/exam/writingSession';
 import { examHistory } from '../services/exam/history';
 import { useAppState } from '../hooks/useAppState';
-import { loc } from '../i18n';
+import { fmt, loc } from '../i18n';
 import { getExercise, grammarName, topicName } from '../services/content';
 import { overallStats, problemCategories, statsByGrammar, statsBySkill } from '../services/storage/stats';
 import { Card, LinkButton, PageTitle } from '../components/ui';
@@ -23,7 +24,8 @@ export function ProgressPage() {
   const overall = overallStats(state.attempts);
   const exams = examHistory();
   const listening = examHistory('kuulamine');
-  const examCard = <Card><h2>{t.exam.history}</h2><p>{t.exam.note}</p><ul>{exams.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul><h2>{t.exam.listeningHistory}</h2><ul>{listening.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul></Card>;
+  const writing = writingHistory();
+  const examCard = <Card><h2>{t.exam.history}</h2><p>{t.exam.note}</p><ul>{exams.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul><h2>{t.exam.listeningHistory}</h2><ul>{listening.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul><h2>{t.exam.writingHistory}</h2><p>{t.exam.writingNoScore}</p><ul>{writing.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.tasks.map(task => fmt(t.writing.words, { count: task.words })).join(' / ')}</li>)}</ul></Card>;
 
   if (state.attempts.length === 0) {
     return (

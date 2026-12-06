@@ -1,5 +1,6 @@
+import { ExamWritingPage } from './pages/ExamWritingPage';
 import { ExamMenuPage } from './pages/ExamMenuPage';
-import { ExamReadingPage } from './pages/ExamReadingPage';
+import { ExamPage } from './pages/ExamPage';
 import { AppLayout } from './layouts/AppLayout';
 import { matchRoute, useHashRoute } from './hooks/useHashRoute';
 import { HomePage } from './pages/HomePage';
@@ -20,11 +21,14 @@ export function App() {
     case 'exam':
       page = <ExamMenuPage />;
       break;
+    case 'exam-writing':
+      page = <ExamWritingPage />;
+      break;
     case 'exam-listening':
-      page = <ExamReadingPage key="listening" mode="kuulamine" />;
+      page = <ExamPage key="listening" mode="kuulamine" />;
       break;
     case 'exam-reading':
-      page = <ExamReadingPage key="reading" />;
+      page = <ExamPage key="reading" />;
       break;
     case 'home':
       page = <HomePage />;
