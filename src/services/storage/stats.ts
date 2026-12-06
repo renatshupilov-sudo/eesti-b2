@@ -10,7 +10,7 @@ export interface Totals {
 }
 
 function totals(attempts: readonly AttemptRecord[]): Totals {
-  const answers = attempts.reduce((n, a) => n + a.total, 0);
+  const answers = attempts.reduce((n, a) => n + a.total - (a.unverified ?? 0), 0);
   const correct = attempts.reduce((n, a) => n + a.correct, 0);
   return {
     attempts: attempts.length,
