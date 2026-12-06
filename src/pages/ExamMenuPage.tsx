@@ -7,5 +7,6 @@ export function ExamMenuPage() {
   return <div className="space-y-4">
     <PageTitle lead={t.exam.note}>{t.nav.exam}</PageTitle>
     <Card><LinkButton href={href(ROUTES.examReading)}>{t.exam.title}</LinkButton></Card>
+    <Card><LinkButton href={href(ROUTES.examListening)}>{t.exam.listeningTitle}</LinkButton></Card>
   </div>;
 }

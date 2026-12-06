@@ -20,8 +20,11 @@ export function App() {
     case 'exam':
       page = <ExamMenuPage />;
       break;
+    case 'exam-listening':
+      page = <ExamReadingPage key="listening" mode="kuulamine" />;
+      break;
     case 'exam-reading':
-      page = <ExamReadingPage />;
+      page = <ExamReadingPage key="reading" />;
       break;
     case 'home':
       page = <HomePage />;

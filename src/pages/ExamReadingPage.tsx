@@ -1,3 +1,5 @@
+import { SynthListening } from '../components/SynthListening';
+import { duration, type ExamMode } from '../services/exam/session';
 import { useEffect, useRef, useState, type ComponentType } from 'react';
 import { useAppState } from '../hooks/useAppState';
 import { assemble } from '../services/exam/session';
@@ -11,9 +13,9 @@ import { Explanations, ResultSummary } from '../components/ResultPanel';
 import { fmt, loc } from '../i18n';
 import { recordExam, examResults } from '../services/exam/history';
 
-export function ExamReadingPage() {
+export function ExamReadingPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
   const { t, lang } = useAppState();
-  const [session, setSession] = useState<ExamSession | null>(() => { try { return load(); } catch { return null; } });
+  const [session, setSession] = useState<ExamSession | null>(() => { try { return load(localStorage, Date.now(), mode); } catch { return null; } });
   const current = useRef(session);
   const [now, setNow] = useState(Date.now);
   const [failed, setFailed] = useState(false);
@@ -44,14 +46,14 @@ export function ExamReadingPage() {
       document.removeEventListener('visibilitychange', tick);
     };
   }, []);
-  const begin = () => { try { const s = start(exercises, Date.now(), current.current?.tasks.map(e => e.id) ?? []); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
+  const begin = () => { try { const s = start(exercises, Date.now(), current.current?.tasks.map(e => e.id) ?? [], mode); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
   const done = session !== null && session.submittedAt !== null;
-  const seconds = session ? Math.ceil(remainingMs(session, now) / 1000) : 4200;
+  const seconds = session ? Math.ceil(remainingMs(session, now) / 1000) : duration(mode) / 1000;
   const results = done && session ? examResults(session) : null;
   let count = 0;
-  try { count = (session?.tasks ?? assemble(exercises)).reduce((n,e) => n + evaluateExercise(e, {}).length, 0); } catch { /* unavailable */ }
+  try { count = (session?.tasks ?? assemble(exercises, [], mode)).reduce((n,e) => n + evaluateExercise(e, {}).length, 0); } catch { /* unavailable */ }
   return <article className="space-y-6">
-    <PageTitle lead={fmt(t.exam.intro, { count })}>{t.exam.title}</PageTitle>
+    <PageTitle lead={fmt(mode === 'kuulamine' ? t.exam.listeningIntro : t.exam.intro, { count })}>{mode === 'kuulamine' ? t.exam.listeningTitle : t.exam.title}</PageTitle>
     <p>{t.exam.note}</p>
     {failed && <p role="alert">{t.exam.error}</p>}
     {!session ? <Button onClick={begin}>{t.exam.start}</Button> : <>
@@ -66,7 +68,8 @@ export function ExamReadingPage() {
         return <Card key={exercise.id} className="space-y-4">
           <h2 className="text-xl font-semibold">{index + 1}. {loc(exercise.title, lang)}</h2>
           <p>{loc(exercise.instruction, lang)}</p>
-          {exercise.passage && <div lang="et" className="space-y-3"><h3>{exercise.passage.title}</h3>{exercise.passage.paragraphs.map((p,i) => <p key={i}>{exercise.type === 'paragraph-match' && <strong>{paragraphLabel(i+1)} </strong>}{p}</p>)}</div>}
+          {mode === 'kuulamine' && exercise.synthAudio && <SynthListening audio={exercise.synthAudio} checked={done} source={exercise.source} />}
+          {exercise.passage && (mode === 'lugemine' || done) && <div lang="et" className="space-y-3"><h3>{exercise.passage.title}</h3>{exercise.passage.paragraphs.map((p,i) => <p key={i}>{exercise.type === 'paragraph-match' && <strong>{paragraphLabel(i+1)} </strong>}{p}</p>)}</div>}
           <View exercise={exercise as never} responses={responses} onChange={(key,value) => {
             const s = current.current;
             if (s) persist(answer(s, exercise.id + '/' + key, value ?? ''));
