@@ -1,3 +1,4 @@
+import { loadDiagnostics, diagnosticWeak, type DiagnosticTopic } from '../services/storage/diagnostic';
 import { attemptAccuracy } from '../services/storage/stats';
 import { useAppState } from '../hooks/useAppState';
 import { href, ROUTES } from '../hooks/useHashRoute';
@@ -12,14 +13,16 @@ export function TrainingPage() {
   const { t, lang, state } = useAppState();
   const accuracy = attemptAccuracy(state.attempts, state.firstAttempts);
   const mistakes = Object.values(state.mistakes);
-  const plan = trainingPlan(state.attempts, mistakes, exercises, 6, state.firstAttempts);
+  let diagnosticTopics: DiagnosticTopic[] = [];
+  try { diagnosticTopics = diagnosticWeak(loadDiagnostics(), state.firstAttempts ?? state.attempts); } catch { /* unavailable */ }
+  const plan = trainingPlan(state.attempts, mistakes, exercises, 6, state.firstAttempts, diagnosticTopics);
   const weak = weakCategories(state.firstAttempts ?? state.attempts, mistakes);
   const nameOf = (id: string) => {
     const n = grammarName(id);
     return n ? loc(n, lang) : id;
   };
   const reason = (p: PlanItem) =>
-    p.reason === 'open-mistakes'
+    p.reason === 'diagnostic' ? fmt(t.diagnostic.reason, { topic: t.diagnostic.topics[p.grammar as DiagnosticTopic] }) : p.reason === 'open-mistakes'
       ? fmt(t.training.reasonOpen, { count: p.open })
       : fmt(p.reason === 'new-in-grammar' ? t.training.reasonNew : t.training.reasonWeak, { grammar: nameOf(p.grammar ?? '') });
 
@@ -28,9 +31,10 @@ export function TrainingPage() {
       <PageTitle lead={t.training.intro}>{t.training.title}</PageTitle>
       <Card><p className="text-sm text-slate-600 dark:text-slate-400">{t.progress.firstNote}</p><p>{t.progress.firstAccuracy}: <strong data-testid="first-accuracy">{accuracy.first.percent === null ? '—' : `${accuracy.first.percent}%`}</strong></p><p>{t.progress.repeatAccuracy}: <strong data-testid="repeat-accuracy">{accuracy.repeats.percent === null ? '—' : `${accuracy.repeats.percent}%`}</strong></p></Card>
 
+      <Card><p>{t.diagnostic.note}</p><LinkButton href={href(ROUTES.diagnostic)}>{t.diagnostic.title}</LinkButton></Card>
       <section aria-labelledby="training-plan-title">
         <h2 id="training-plan-title" className="mb-3 text-xl font-semibold">{t.training.planTitle}</h2>
-        {state.attempts.length === 0 ? (
+        {state.attempts.length === 0 && plan.length === 0 ? (
           <Card><p data-testid="training-empty">{t.training.empty}</p></Card>
         ) : plan.length === 0 ? (
           <Card><p data-testid="training-all-done">{t.training.allDone}</p></Card>

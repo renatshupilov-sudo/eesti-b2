@@ -86,7 +86,7 @@ export function weakCategories(attempts: readonly AttemptRecord[], mistakes: rea
   return weak;
 }
 
-export type PlanReason = 'open-mistakes' | 'weak-grammar' | 'new-in-grammar';
+export type PlanReason = 'open-mistakes' | 'weak-grammar' | 'new-in-grammar' | 'diagnostic';
 
 export interface PlanItem {
   exerciseId: string;
@@ -113,6 +113,7 @@ export function trainingPlan(
   available: readonly Exercise[],
   limit = 6,
   firstAttempts?: readonly AttemptRecord[],
+  diagnosticTopics: readonly string[] = [],
 ): PlanItem[] {
   const ids = new Set(available.map((e) => e.id));
   const plan: PlanItem[] = [];
@@ -142,6 +143,11 @@ export function trainingPlan(
     if (!prev || a.date > prev) lastTried.set(a.exerciseId, a.date);
   }
 
+  for (const g of diagnosticTopics) {
+    const candidates = available.filter(e => !used.has(e.id) && (g === 'lugemine' || g === 'sonavara' ? e.skill === g : e.grammar.includes(g)));
+    const candidate = candidates.find(e => !lastTried.has(e.id)) ?? candidates[0];
+    if (candidate && plan.length < limit) { plan.push({ exerciseId: candidate.id, reason: 'diagnostic', open: 0, grammar: g }); used.add(candidate.id); }
+  }
   for (const g of weak) {
     const candidates = available.filter((e) => e.grammar.includes(g) && !used.has(e.id));
     const fresh = candidates.filter((e) => !lastTried.has(e.id));

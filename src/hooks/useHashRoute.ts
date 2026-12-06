@@ -29,6 +29,7 @@ export type Route =
   | { name: 'exam-reading' }
   | { name: 'exam-listening' }
   | { name: 'exam-writing' }
+  | { name: 'diagnostic' }
   | { name: 'home' }
   | { name: 'section'; section: 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' }
   | { name: 'exercise'; id: string }
@@ -41,6 +42,7 @@ export type Route =
 
 export const ROUTES = {
   home: '/',
+  diagnostic: '/diagnostika',
   exam: '/eksam',
   examWriting: '/eksam/kirjutamine',
   examListening: '/eksam/kuulamine',
@@ -64,6 +66,7 @@ export function matchRoute(path: string): Route {
   if (clean === ROUTES.examWriting) return { name: 'exam-writing' };
   if (clean === ROUTES.examListening) return { name: 'exam-listening' };
   if (clean === ROUTES.examReading) return { name: 'exam-reading' };
+  if (clean === ROUTES.diagnostic) return { name: 'diagnostic' };
   if (clean === '/') return { name: 'home' };
   for (const section of ['lugemine', 'kuulamine', 'kirjutamine', 'grammatika', 'sonavara'] as const) {
     if (clean === `/${section}`) return { name: 'section', section };
