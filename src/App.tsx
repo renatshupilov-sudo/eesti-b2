@@ -3,6 +3,7 @@ import { matchRoute, useHashRoute } from './hooks/useHashRoute';
 import { HomePage } from './pages/HomePage';
 import { SectionPage } from './pages/SectionPage';
 import { ExercisePage } from './pages/ExercisePage';
+import { WritingPage } from './pages/WritingPage';
 import { MistakesPage } from './pages/MistakesPage';
 import { ProgressPage } from './pages/ProgressPage';
 import { SettingsPage } from './pages/SettingsPage';
@@ -21,6 +22,9 @@ export function App() {
       break;
     case 'exercise':
       page = <ExercisePage id={route.id} />;
+      break;
+    case 'writing':
+      page = <WritingPage id={route.id} />;
       break;
     case 'mistakes':
       page = <MistakesPage />;
