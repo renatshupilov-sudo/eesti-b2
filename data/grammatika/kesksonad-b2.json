@@ -1,6 +1,6 @@
 {
   "id": "kesksonad-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kesksõnad: -v, -tav, -nud ja -tud",
@@ -271,8 +271,8 @@
           ],
           "options": [
             "saavutanud",
-            "saavutav",
-            "saavutatav",
+            "saavutavad",
+            "saavutatavad",
             "saavutatud"
           ],
           "explanation": {
@@ -360,8 +360,8 @@
             "avaldatud"
           ],
           "options": [
-            "avaldav",
-            "avaldatav",
+            "avaldavad",
+            "avaldatavad",
             "avaldanud",
             "avaldatud"
           ],
