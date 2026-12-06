@@ -1,14 +1,14 @@
 {
   "id": "taiskasvanuope-keskeas-loigud-ja-vaited",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-match",
   "title": {
     "et": "Täiskasvanuõpe ja ümberõpe keskeas",
     "ru": "Обучение и переобучение в зрелом возрасте"
   },
   "instruction": {
-    "et": "Loe kuut tekstilõiku (A–F) ja kaheksat väidet. Sobita iga lõiguga üks väide. Kahe ülejäänud väite puhul vali „Ei sobi ühegi lõiguga“. Tekst on tehisintellekti loodud väljamõeldud õppetekst; inimesed ja arvud on fiktiivsed.",
-    "ru": "Прочитайте шесть абзацев (A–F) и восемь утверждений. Сопоставьте каждый абзац с одним утверждением. Для двух лишних выберите «Не подходит ни к одному абзацу». Это вымышленный учебный текст, созданный ИИ; люди и цифры вымышлены."
+    "et": "Loe kuut tekstilõiku (A–F) ja kaheksat väidet. Sobita iga lõiguga üks väide. Kahe ülejäänud väite puhul vali „Ei sobi ühegi lõiguga“. Tekst on tehisintellekti loodud väljamõeldud õppetekst; inimesed ja arvud on fiktiivsed. (harjutusvariant; eksamil sobib iga väide mõne lõiguga)",
+    "ru": "Прочитайте шесть абзацев (A–F) и восемь утверждений. Сопоставьте каждый абзац с одним утверждением. Для двух лишних выберите «Не подходит ни к одному абзацу». Это вымышленный учебный текст, созданный ИИ; люди и цифры вымышлены. (тренировочный вариант; на экзамене каждое утверждение подходит к какому-то абзацу)"
   },
   "skill": "lugemine",
   "topic": "haridus",
