@@ -1,0 +1,30 @@
+import { expect, test } from '@playwright/test';
+
+test('reading exam preserves answers and deadline and automatically submits', async ({ page }) => {
+  const initial = new Date('2026-12-06T10:00:00Z');
+  await page.clock.install({ time: initial });
+  await page.goto('./#/eksam/lugemine');
+  await page.getByRole('button', { name: 'Alusta eksamit' }).click();
+  await expect(page.getByTestId('exam-timer')).toHaveText('70:00');
+  await expect(page.getByTestId('exam-results')).toHaveCount(0);
+  const select = page.locator('main select').first();
+  await select.selectOption({ index: 1 });
+  const selected = await select.inputValue();
+  const key = 'eesti-b2:exam-reading:v1';
+  const deadline = await page.evaluate(k => JSON.parse(localStorage.getItem(k)!).deadline, key);
+  await page.clock.fastForward(60_000);
+  await page.reload();
+  await expect(page.getByTestId('exam-timer')).toHaveText(/68:5[0-9]|69:00/);
+  await expect(select).toHaveValue(selected);
+  expect(await page.evaluate(k => JSON.parse(localStorage.getItem(k)!).deadline, key)).toBe(deadline);
+  await expect(page.getByTestId('exam-results')).toHaveCount(0);
+  await page.clock.fastForward(70 * 60_000);
+  await expect(page.getByTestId('exam-results')).toBeVisible();
+  await expect(select).toBeDisabled();
+  await expect(page.getByTestId('exam-timer')).toHaveText('0:00');
+  await page.reload();
+  await expect(page.getByTestId('exam-results')).toBeVisible();
+  const history = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-b2:exam-reading-history:v1')!));
+  expect(history).toHaveLength(1);
+  expect(history[0].submittedAt).toBe(deadline);
+});
