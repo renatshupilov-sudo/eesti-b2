@@ -124,5 +124,12 @@
       "et": "Sõnamoodustus",
       "ru": "Словообразование"
     }
+  },
+  {
+    "id": "kesksonad",
+    "name": {
+      "et": "Kesksõnad",
+      "ru": "Причастия"
+    }
   }
 ]

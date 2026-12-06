@@ -1,6 +1,6 @@
 {
   "id": "uhiskond-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: ühiskond ja vastutus",
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Pärast eelnõu lõpphääletust sai volikogu otsuse vastu {{g2}}.",
+      "text": "Volikogu saab otsuse vastu {{g2}} üksnes juhul, kui selle poolt hääletab nõutav arv liikmeid.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -126,7 +126,7 @@
             "teha"
           ],
           "explanation": {
-            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal tulemusteni jõudma.",
+            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal järeldusele jõudma.",
             "ru": "Делать выводы — järeldusi tegema."
           },
           "references": [
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Koostöö aitab ühendusel {{g7}} eesmärki vähendada noorte tõrjutust.",
+      "text": "Koostöö aitab ühendusel {{g7}} eesmärgi vähendada noorte tõrjutust.",
       "grammar": [
         "pusiuhendid"
       ],
