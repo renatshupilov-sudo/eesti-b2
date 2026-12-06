@@ -28,7 +28,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Kuigi läbirääkimiste alguses olid pooled eri meelt, suudeti lõpuks uues töökorralduses ___, nii et vaidlus lõppes.",
+      "prompt": "Kuigi pooled alustasid läbirääkimisi eri seisukohtadelt, suudeti lõpuks uue töökorralduse suhtes ___, nii et mõlemad pooled olid lahendusega nõus.",
       "options": [
         {
           "id": "a",
@@ -92,7 +92,7 @@
     },
     {
       "id": "q3",
-      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___, mitte lepingust loobuda.",
+      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___, et kogu kokkulepitud töömaht jõutaks siiski lõpule viia.",
       "options": [
         {
           "id": "a",
@@ -113,8 +113,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Tähtaega pikendama tähendab andma ülesande täitmiseks rohkem aega. Seadmete hilinemine on ajapikenduse põhjus.",
-        "ru": "Продлить срок — tähtaega pikendama. Задержка оборудования обосновывает дополнительное время."
+        "et": "Tähtaega pikendama tähendab andma tööde lõpetamiseks rohkem aega. Kontekstis jääb kokkulepitud töömaht samaks, muutub üksnes valmimise aeg.",
+        "ru": "Продлить срок — tähtaega pikendama. Объём работ остаётся прежним, изменяется только срок их завершения."
       },
       "references": [
         {
