@@ -81,7 +81,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Eelarvest kinni pidama tähendab tegutsema eelarves ettenähtud piirides ega kulutama rohkem, kui planeeritud.",
+        "et": "Eelarvest kinni pidama tähendab tegutsemist eelarves ettenähtud piirides ja kavandatud kulude mitteületamist.",
         "ru": "Придерживаться утверждённого бюджета — eelarvest kinni pidama, то есть соблюдать предусмотренные расходы."
       },
       "references": [
@@ -168,7 +168,7 @@
         },
         {
           "id": "c",
-          "text": "üles märkida"
+          "text": "maha müüa"
         },
         {
           "id": "d",
@@ -192,7 +192,7 @@
       "options": [
         {
           "id": "a",
-          "text": "panna"
+          "text": "jagada"
         },
         {
           "id": "b",
@@ -209,7 +209,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Enda kanda võtma tähendab kohustuma ise millegi eest tasuma või vastutama. Siin jäävad lisakulud tellija maksta.",
+        "et": "Enda kanda võtma tähendab kohustuda ise millegi eest tasuma või vastutama. Siin jäävad lisakulud tellija maksta.",
         "ru": "Взять на себя дополнительные расходы — lisakulud enda kanda võtma. Их должен оплатить заказчик."
       },
       "references": [
