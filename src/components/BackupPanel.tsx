@@ -23,7 +23,7 @@ export function BackupPanel(){
       if(!file)return;
       try{if(file.size>32*1024*1024)throw new Error('size');inspect(await file.text());}catch{setError(true);}
     }}/></label>
-    {rollback&&<div className="flex flex-wrap gap-2"><Button variant="secondary" onClick={()=>action(()=>downloadText(localStorage.getItem(ROLLBACK_KEY)??'','eesti-b2-rollback.json'))}>{t.backup.downloadRollback}</Button><Button variant="secondary" onClick={()=>{setPreview(null);inspect(localStorage.getItem(ROLLBACK_KEY)??'');}}>{t.backup.restore}</Button></div>}
+    {rollback&&<div className="flex flex-wrap gap-2"><Button variant="secondary" onClick={()=>action(()=>downloadText(localStorage.getItem(ROLLBACK_KEY)??'','eesti-b2-rollback.json'))}>{t.backup.downloadRollback}</Button><Button variant="secondary" onClick={()=>action(()=>{setPreview(null);setConfirming(false);setPreview(prepareImport(localStorage.getItem(ROLLBACK_KEY)??''));})}>{t.backup.restore}</Button></div>}
     {keys.length>0&&<div className="space-y-2"><p role="alert">{t.backup.recovered}</p>{keys.map((key,i)=><Button key={key} variant="secondary" onClick={()=>action(()=>downloadText(localStorage.getItem(key)??'','eesti-b2-recovery-'+(i+1)+'.txt'))}>{t.backup.downloadRaw} {i+1}</Button>)}</div>}
     {error&&<p role="alert" data-testid="backup-error">{t.backup.error}</p>}
     {preview&&<div className="space-y-2" data-testid="backup-preview">

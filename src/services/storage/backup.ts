@@ -49,7 +49,7 @@ export function prepareImport(text:string):ImportPreview {
   const backup=envelope.parse(JSON.parse(text));
   const entries:Record<string,string>=Object.create(null);
   const skipped:ImportPreview['skipped']=[];
-  const report=(key:string,count:number)=>{if(count>0)skipped.push({key,count});};
+  const report=(key:string,count:number)=>{if(count>0){const previous=skipped.find(r=>r.key===key);if(previous)previous.count+=count;else skipped.push({key,count});}};
   let attempts=0,mistakes=0,firstAttempts=0,from:string|null=null,to:string|null=null;
   function rows<T>(key:string,v:unknown,schema:z.ZodType<T>):T[]{
     if(!Array.isArray(v)){report(key,1);return [];}
@@ -64,7 +64,8 @@ export function prepareImport(text:string):ImportPreview {
     try{v=JSON.parse(raw);}catch{report(key,1);continue;}
     if(key===STORAGE_KEY){
       const loaded=migrateWithStatus(v);
-      if(loaded.status!=='ok')throw new Error('Unsupported or invalid state version');
+      if(loaded.status==='newer')throw new Error('Unsupported state version');
+      if(loaded.status!=='ok'){report(key,1);continue;}
       const s=loaded.state;
       if(object(v)){
         for(const field of ['attempts','firstAttempts'] as const){
@@ -104,11 +105,6 @@ export function prepareImport(text:string):ImportPreview {
     report(key,1);
   }
   return {backup,entries,skipped,attempts,mistakes,firstAttempts,from,to};
-}
-function replaceEntries(storage:Storage, entries:Record<string,string>){
-  const keys=Object.keys(snapshot(storage).entries);
-  for(const key of keys)storage.removeItem(key);
-  for(const [key,value] of Object.entries(entries))storage.setItem(key,value);
 }
 /** Preserve a raw rollback snapshot before changing any live key. Abort if quota prevents backup.
  * On a failed write, restore original keys; retain rollback even if restoration itself fails. */
