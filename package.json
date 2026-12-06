@@ -14,6 +14,7 @@
     "preview": "vite preview",
     "typecheck": "tsc -p tsconfig.json",
     "validate:data": "vite-node scripts/validate-data.ts",
+    "narration:queue": "vite-node tools/tts/export-queue.ts",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test"

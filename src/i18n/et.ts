@@ -14,6 +14,8 @@ export const et = {
     version: 'Versioon {version}',
     footerNote:
       'Eesti B2 on iseseisev õppeprojekt. Harjutused ei ole HARNO ametlikud eksamiülesanded ja platvormi tulemus ei võrdu eksami tulemusega.',
+    voiceCredits:
+      'Tekstide ettelugemine: Piper, hääl et_EE-news-medium (Rhasspy); treenitud korpustel Speech Corpus of Estonian News Sentences (Tartu Ülikool) ja Hi-Fi TTS (lugeja 92), CC BY 4.0.',
   },
   nav: {
     home: 'Avaleht',
@@ -77,6 +79,13 @@ export const et = {
     grammarTopicsTitle: 'Grammatikateemad',
     topicsTitle: 'Sõnavarateemad',
     comingSoon: 'tulekul',
+  },
+  narration: {
+    title: 'Kuula teksti',
+    download: 'Laadi salvestus alla (MP3)',
+    synthetic: 'Masinhääl (kõnesüntees, Piper, hääl {voice}), mitte eksami helisalvestis: intonatsioon ja rõhud võivad elavast kõnest erineda.',
+    listened: 'Salvestuse kuulas läbi ja võrdles tekstiga: {who}, {date}.',
+    notListened: 'Salvestust ei ole inimene veel läbi kuulanud.',
   },
   kuulamine: {
     title: 'Kuidas kuulamisharjutused on tehtud',

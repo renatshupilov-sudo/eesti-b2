@@ -153,6 +153,12 @@ export function AppLayout({ path, children }: { path: string; children: ReactNod
       <footer className="border-t border-slate-200 py-6 text-sm text-slate-600 dark:border-slate-800 dark:text-slate-400">
         <div className="mx-auto max-w-6xl space-y-1 px-4">
           <p>{t.app.footerNote}</p>
+          <p data-testid="voice-credits">
+            {t.app.voiceCredits}{" "}
+            <a className="underline" href="https://huggingface.co/rhasspy/piper-voices/tree/main/et/et_EE/news/medium" target="_blank" rel="noopener noreferrer">Piper</a>
+            {" · "}
+            <a className="underline" href="https://metashare.ut.ee/repository/browse/speech-corpus-of-estonian-news-sentences/37b7c5d6a0d411eebb4773db10791bcfb0c0cf788d2d4030bfaf2f2e6e55dd8d/" target="_blank" rel="noopener noreferrer">META-SHARE</a>
+          </p>
           <p>{fmt(t.app.version, { version: APP_VERSION })}</p>
         </div>
       </footer>
