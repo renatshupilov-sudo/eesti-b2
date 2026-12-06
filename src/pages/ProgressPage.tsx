@@ -2,8 +2,11 @@ import { useAppState } from '../hooks/useAppState';
 import { loc } from '../i18n';
 import { getExercise, grammarName, topicName } from '../services/content';
 import { overallStats, problemCategories, statsByGrammar, statsBySkill } from '../services/storage/stats';
-import { Card, PageTitle } from '../components/ui';
-import { formatDate } from '../utils/date';
+import { Card, LinkButton, PageTitle } from '../components/ui';
+import { formatDate, formatDay } from '../utils/date';
+import { href, ROUTES } from '../hooks/useHashRoute';
+import { loadDictionary } from '../services/storage/dictionary';
+import { grammarTrend, weeklyTrend, type Trend } from '../services/storage/training';
 
 function Stat({ label, value, testId }: { label: string; value: string | number; testId?: string }) {
   return (
@@ -30,6 +33,10 @@ export function ProgressPage() {
   const bySkill = [...statsBySkill(state.attempts)];
   const byGrammar = [...statsByGrammar(state.attempts)];
   const problems = problemCategories(Object.values(state.mistakes));
+  const weeks = weeklyTrend(state.attempts);
+  const words = loadDictionary().ids.length;
+  const trendLabel = (tr: Trend) =>
+    tr === 'up' ? `↑ ${t.progress.trendUp}` : tr === 'down' ? `↓ ${t.progress.trendDown}` : tr === 'same' ? `= ${t.progress.trendSame}` : t.progress.trendNone;
   const nameOf = (id: string) => {
     const n = id.startsWith('topic:') ? topicName(id.slice(6)) : grammarName(id);
     return n ? loc(n, lang) : id;
@@ -44,7 +51,38 @@ export function ProgressPage() {
         <Stat label={t.progress.correct} value={`${overall.correct} / ${overall.answers}`} testId="stat-correct" />
         <Stat label={t.progress.successRate} value={overall.percent === null ? '—' : `${overall.percent}%`} />
       </div>
-      <p className="text-sm text-slate-600 dark:text-slate-400">{t.progress.wordsLearned}: — ({t.progress.wordsLearnedNote})</p>
+      <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="stat-words">{t.progress.wordsSaved}: {words}</p>
+      <LinkButton href={href(ROUTES.training)}>{t.progress.toTraining}</LinkButton>
+
+      <Card>
+        <h2 className="mb-1 text-lg font-semibold">{t.progress.weekly}</h2>
+        <p className="mb-3 text-sm text-slate-600 dark:text-slate-400">{t.progress.weeklyNote}</p>
+        <table className="w-full text-sm" data-testid="weekly-table">
+          <thead className="sr-only">
+            <tr><th scope="col">{t.progress.weekOf}</th><th scope="col">{t.progress.correct}</th><th scope="col">{t.progress.successRate}</th></tr>
+          </thead>
+          <tbody>
+            {weeks.map((w) => (
+              <tr key={w.week} className="border-b border-slate-100 dark:border-slate-800">
+                <th scope="row" className="w-28 py-2 text-left font-medium">{formatDay(w.week, lang)}</th>
+                <td className="py-2">
+                  {w.answers === 0 ? (
+                    <span className="text-slate-500 dark:text-slate-400">{t.progress.noAnswers}</span>
+                  ) : (
+                    <span className="flex items-center gap-2">
+                      <span className="h-2 flex-1 rounded bg-slate-100 dark:bg-slate-800" aria-hidden="true">
+                        <span className="block h-2 rounded bg-brand-600" style={{ width: `${w.percent ?? 0}%` }} />
+                      </span>
+                      <span className="w-14 text-right">{w.correct}/{w.answers}</span>
+                    </span>
+                  )}
+                </td>
+                <td className="w-16 py-2 text-right font-semibold">{w.percent === null ? '—' : `${w.percent}%`}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </Card>
 
       <div className="grid gap-6 lg:grid-cols-2">
         <Card>
@@ -53,7 +91,8 @@ export function ProgressPage() {
         </Card>
         <Card>
           <h2 className="mb-3 text-lg font-semibold">{t.progress.byGrammar}</h2>
-          <Table rows={byGrammar.map(([k, v]) => [nameOf(k), v.correct, v.answers, v.percent])} />
+          <Table rows={byGrammar.map(([k, v]) => [nameOf(k), v.correct, v.answers, v.percent])} trends={byGrammar.map(([k]) => trendLabel(grammarTrend(state.attempts, k).trend))} />
+          <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t.progress.trendNote}</p>
         </Card>
       </div>
 
@@ -92,15 +131,16 @@ export function ProgressPage() {
   );
 }
 
-function Table({ rows }: { rows: [string, number, number, number | null][] }) {
+function Table({ rows, trends }: { rows: [string, number, number, number | null][]; trends?: string[] }) {
   return (
     <table className="w-full text-sm">
       <tbody>
-        {rows.map(([name, correct, total, percent]) => (
+        {rows.map(([name, correct, total, percent], i) => (
           <tr key={name} className="border-b border-slate-100 dark:border-slate-800">
             <th scope="row" className="py-2 text-left font-medium">{name}</th>
             <td className="py-2 text-right">{correct}/{total}</td>
-            <td className="w-16 py-2 text-right font-semibold">{percent ?? '—'}%</td>
+            <td className="w-16 py-2 text-right font-semibold">{percent === null ? '—' : `${percent}%`}</td>
+            {trends && <td className="w-32 py-2 pl-2 text-right text-xs text-slate-600 dark:text-slate-400">{trends[i]}</td>}
           </tr>
         ))}
       </tbody>

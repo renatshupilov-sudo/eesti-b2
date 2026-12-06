@@ -54,7 +54,7 @@ export function HomePage() {
               </li>
             );
           })}
-          {(['mistakes', 'progress'] as const).map((key) => (
+          {(['training', 'mistakes', 'progress'] as const).map((key) => (
             <li key={key}>
               <a href={href(ROUTES[key])} className="block h-full rounded-xl">
                 <Card className="h-full space-y-2 hover:border-brand-500">
