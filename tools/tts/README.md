@@ -71,6 +71,11 @@ says so, and the transcript opens only after checking.
   voice(s), speed, text/script hash). Changing any of them without regenerating fails validation.
 - `listenedAudioSha256`: the file the listener heard; must equal `audioSha256`, so a regenerated
   recording loses its "listened" status until someone listens again.
-- Apply new recordings with `npm run narration:apply -- <dir>` (fills generatedAt, hashes, speed;
-  clears the listened fields of changed files). After a person has listened to exactly those files:
+- Apply new recordings with `npm run narration:apply -- <dir>`. `<dir>` holds the MP3s and the
+  generation record `manifest.json`:
+  `{ "<id>": { "engine": "piper", "model": "…", "speed": 0.95, "voice": "Vesta", "textSha256": "…", "audioSha256": "…" } }`
+  (listening: `"voices": {"A": "…"}` and `"scriptSha256"` instead of voice/textSha256).
+  Nothing is copied if an MP3 differs from its `audioSha256` or the manifest settings differ from
+  the exercise's current settings. A recording whose bytes or settings changed loses its listened
+  fields. After a person has listened to exactly those files:
   `npm run narration:apply -- <dir> --listened-by "Name" --listened-at YYYY-MM-DD`.

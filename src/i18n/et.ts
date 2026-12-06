@@ -98,7 +98,7 @@ export const et = {
   kuulamine: {
     title: 'Kuidas kuulamisharjutused on tehtud',
     body:
-      'Kuulamisharjutusi on kahte liiki. Osa põhineb päris ERR-i saadetel: iga selline harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule. Teised on platvormi enda tekstid, mida loevad ette masinhääled: need on mõeldud harjutamiseks ega ole eksami helisalvestised, ja inimene kuulab iga salvestuse enne avaldamist läbi.',
+      'Kuulamisharjutusi on kahte liiki. Osa põhineb päris ERR-i saadetel: iga selline harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule. Teised on platvormi enda või avatud litsentsiga allikatest kohandatud tekstid, mida loevad ette masinhääled: need on mõeldud harjutamiseks ega ole eksami helisalvestised, ja inimene kuulab iga salvestuse enne avaldamist läbi.',
     why:
       'Saade avaneb ERR-i lehel uues aknas: mängijat me oma lehele ei manusta, sest ERR-i manustamistingimused ei ole veel kontrollitud. Harjutuse juures on kirjas, millist lõiku kuulata.',
     plan: 'B2 eksamil kuuleb esimese ülesande lühikesi lõike üks kord, ülejäänud 3–4-minutilisi tekste kaks korda. Harjutades võid kuulata nii mitu korda, kui vaja.',
