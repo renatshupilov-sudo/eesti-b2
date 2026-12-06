@@ -81,7 +81,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Survet avaldama tähendab püüdma kedagi mõjutada, et ta oma käitumist või otsust muudaks. Siin valiti esialgu rahulikum läbirääkimiste tee.",
+        "et": "Survet avaldama tähendab püüda kedagi mõjutada, et ta oma käitumist või otsust muudaks. Siin valiti esialgu rahulikum läbirääkimiste tee.",
         "ru": "Оказывать давление — survet avaldama. В ситуации сначала выбрали переговоры вместо давления."
       },
       "references": [
@@ -113,7 +113,7 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Tähtaega pikendama tähendab andma tööde lõpetamiseks rohkem aega. Kontekstis jääb kokkulepitud töömaht samaks, muutub üksnes valmimise aeg.",
+        "et": "Tähtaega pikendama tähendab anda tööde lõpetamiseks rohkem aega. Kontekstis jääb kokkulepitud töömaht samaks, muutub üksnes valmimise aeg.",
         "ru": "Продлить срок — tähtaega pikendama. Объём работ остаётся прежним, изменяется только срок их завершения."
       },
       "references": [
@@ -145,7 +145,7 @@
       ],
       "correct": "d",
       "explanation": {
-        "et": "Eeskuju näitama tähendab oma käitumisega teistele head tegutsemisviisi demonstreerima.",
+        "et": "Eeskuju näitama tähendab oma käitumisega teistele head tegutsemisviisi demonstreerida.",
         "ru": "Показывать пример — eeskuju näitama. Наставник сам соблюдает правила, которым учит."
       },
       "references": [
@@ -156,7 +156,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Juht lubas enne otsustamist töötajate vastuväiteid ___, hinnates nende poolt- ja vastuargumente, ilma et ta võtaks kohe seisukoha.",
+      "prompt": "Juht lubas töötajate vastuväiteid enne otsustamist ___ ega soovinud kohe seisukohta võtta.",
       "options": [
         {
           "id": "a",
@@ -209,7 +209,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vastutusala kindlaks määrama tähendab selgelt otsustama, mille eest iga osakond vastutab.",
+        "et": "Vastutusala kindlaks määrama tähendab selgelt otsustada, mille eest iga osakond vastutab.",
         "ru": "Чётко определить зоны ответственности — vastutusala kindlaks määrama, чтобы избежать дублирования работы."
       },
       "references": [
@@ -241,7 +241,7 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lahti seletama tähendab midagi üksikasjalikult ja arusaadavalt selgitama. Eesmärgi mõistmine aitab vältida segadust.",
+        "et": "Lahti seletama tähendab midagi üksikasjalikult ja arusaadavalt selgitada. Eesmärgi mõistmine aitab vältida segadust.",
         "ru": "Разъяснить — lahti seletama. Здесь важно понятным образом объяснить цель изменений."
       },
       "references": [
