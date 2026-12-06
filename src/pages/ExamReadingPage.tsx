@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState, type ComponentType } from 'react';
 import { useAppState } from '../hooks/useAppState';
+import { assemble } from '../services/exam/session';
 import { exercises } from '../services/content';
 import { answer, isExpired, load, remainingMs, save, start, submit, type ExamSession } from '../services/exam/session';
 import { evaluateExercise, paragraphLabel, summarize } from '../engine/evaluate';
@@ -7,7 +8,7 @@ import { exerciseViews } from '../exercises/registry';
 import type { ExerciseViewProps } from '../exercises/types';
 import { Card, Button, PageTitle } from '../components/ui';
 import { Explanations, ResultSummary } from '../components/ResultPanel';
-import { loc } from '../i18n';
+import { fmt, loc } from '../i18n';
 import { recordExam, examResults } from '../services/exam/history';
 
 export function ExamReadingPage() {
@@ -43,12 +44,14 @@ export function ExamReadingPage() {
       document.removeEventListener('visibilitychange', tick);
     };
   }, []);
-  const begin = () => { try { const s = start(exercises); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
+  const begin = () => { try { const s = start(exercises, Date.now(), current.current?.tasks.map(e => e.id) ?? []); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
   const done = session !== null && session.submittedAt !== null;
   const seconds = session ? Math.ceil(remainingMs(session, now) / 1000) : 4200;
   const results = done && session ? examResults(session) : null;
+  let count = 0;
+  try { count = (session?.tasks ?? assemble(exercises)).reduce((n,e) => n + evaluateExercise(e, {}).length, 0); } catch { /* unavailable */ }
   return <article className="space-y-6">
-    <PageTitle lead={t.exam.intro}>{t.exam.title}</PageTitle>
+    <PageTitle lead={fmt(t.exam.intro, { count })}>{t.exam.title}</PageTitle>
     <p>{t.exam.note}</p>
     {failed && <p role="alert">{t.exam.error}</p>}
     {!session ? <Button onClick={begin}>{t.exam.start}</Button> : <>
