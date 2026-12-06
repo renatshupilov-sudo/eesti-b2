@@ -117,5 +117,12 @@
       "et": "Püsiühendid",
       "ru": "Устойчивые выражения"
     }
+  },
+  {
+    "id": "sonamoodustus",
+    "name": {
+      "et": "Sõnamoodustus",
+      "ru": "Словообразование"
+    }
   }
 ]

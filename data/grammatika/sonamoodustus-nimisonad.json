@@ -1,0 +1,392 @@
+{
+  "id": "sonamoodustus-nimisonad",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Nimisõnade tuletamine",
+    "ru": "Образование существительных"
+  },
+  "instruction": {
+    "et": "Moodusta sulgudes antud alussõnast näidatud liitega sobiv sõna. Kasuta lauses vajalikku käändevormi.",
+    "ru": "Образуйте слово от основы в скобках с указанным суффиксом. Используйте падежную форму, необходимую в предложении."
+  },
+  "skill": "grammatika",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "sonamoodustus"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Uue tegevusloa {{g1}} võtab tavaliselt mitu nädalat.",
+      "gaps": [
+        {
+          "id": "g1",
+          "base": "taotlema; -mine",
+          "answers": [
+            "taotlemine"
+          ],
+          "explanation": {
+            "et": "Taotlema → taotlemine: taotle- + -mine. Siin on tegevuse nimetus lause alus.",
+            "ru": "Taotlema → taotlemine (подача заявления): taotle- + -mine. Название действия здесь является подлежащим."
+          },
+          "references": [
+            {
+              "sonaveeb": "taotlemine"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Eelarve {{g2}} jätkub järgmisel koosolekul.",
+      "gaps": [
+        {
+          "id": "g2",
+          "base": "arutama; -mine",
+          "answers": [
+            "arutamine"
+          ],
+          "explanation": {
+            "et": "Arutama → arutamine: aruta- + -mine. Alus on eelarve arutamine, mitte arutelu tulemus.",
+            "ru": "Arutama → arutamine (обсуждение): aruta- + -mine. Подлежащее обозначает процесс обсуждения бюджета."
+          },
+          "references": [
+            {
+              "sonaveeb": "arutamine"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kandidaatide oskuste {{g3}} toimub kahes etapis.",
+      "gaps": [
+        {
+          "id": "g3",
+          "base": "hindama; -mine",
+          "answers": [
+            "hindamine"
+          ],
+          "explanation": {
+            "et": "Hindama → hindamine: hinda- + -mine. Nimetavas käändes tuletis tähistab hindamise protsessi.",
+            "ru": "Hindama → hindamine (оценивание): hinda- + -mine. Производное в именительном падеже обозначает процесс оценки."
+          },
+          "references": [
+            {
+              "sonaveeb": "hindamine"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Töötajate {{g4}} seaduse ees on üks õigusriigi põhimõtteid.",
+      "gaps": [
+        {
+          "id": "g4",
+          "base": "võrdne; -us",
+          "answers": [
+            "võrdsus"
+          ],
+          "explanation": {
+            "et": "Võrdne : võrdse → võrdsus. Liitega -us moodustatud nimisõna tähistab siin võrdset seisundit; tüves toimub muutus võrdse- → võrds-.",
+            "ru": "Võrdne : võrdse → võrdsus (равенство). Суффикс -us образует существительное; основа меняется с võrdse- на võrds-."
+          },
+          "references": [
+            {
+              "sonaveeb": "võrdsus"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Noorte majanduslik {{g5}} suureneb, kui neil on püsiv sissetulek.",
+      "gaps": [
+        {
+          "id": "g5",
+          "base": "iseseisev; -us",
+          "answers": [
+            "iseseisvus"
+          ],
+          "explanation": {
+            "et": "Iseseisev → iseseisvus: tüvi iseseisv- ja liide -us. Nimisõna nimetab siin sõltumatuse seisundit.",
+            "ru": "Iseseisev → iseseisvus (самостоятельность): основа iseseisv- и суффикс -us. Здесь названо состояние независимости."
+          },
+          "references": [
+            {
+              "sonaveeb": "iseseisvus"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Andmete {{g6}} on uuringu tulemuste usaldusväärsuse seisukohalt oluline.",
+      "gaps": [
+        {
+          "id": "g6",
+          "base": "täpne; -us",
+          "answers": [
+            "täpsus"
+          ],
+          "explanation": {
+            "et": "Täpne : täpse → täpsus. Tüvi täps- koos liitega -us nimetab andmete täpsuse omadust.",
+            "ru": "Täpne : täpse → täpsus (точность). Основа täps- с суффиксом -us обозначает свойство данных."
+          },
+          "references": [
+            {
+              "sonaveeb": "täpsus"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Iga {{g7}} peab esitama motivatsioonikirja enne tähtaja lõppu.",
+      "gaps": [
+        {
+          "id": "g7",
+          "base": "kandideerima; -ja",
+          "answers": [
+            "kandideerija"
+          ],
+          "explanation": {
+            "et": "Kandideerima → kandideerija: kandideeri- + -ja. Sõna tähistab inimest, kes kandideerib; iga järel on siin ainsuse nimetav.",
+            "ru": "Kandideerima → kandideerija (кандидат): kandideeri- + -ja. Назван человек, подающий заявку; после iga здесь именительный падеж единственного числа."
+          },
+          "references": [
+            {
+              "sonaveeb": "kandideerija"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Praktika {{g8}} aitab üliõpilasel seostada õpitud teooriat tegeliku tööga.",
+      "gaps": [
+        {
+          "id": "g8",
+          "base": "juhendama; -ja",
+          "answers": [
+            "juhendaja"
+          ],
+          "explanation": {
+            "et": "Juhendama → juhendaja: juhenda- + -ja. Tegijanimi tähistab praktikat juhendavat inimest.",
+            "ru": "Juhendama → juhendaja (наставник): juhenda- + -ja. Назван человек, руководящий практикой."
+          },
+          "references": [
+            {
+              "sonaveeb": "juhendaja"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Heategevuslik {{g9}} tõi kohaliku noortekeskuse remondiks kokku üle tuhande euro.",
+      "gaps": [
+        {
+          "id": "g9",
+          "base": "korjama; -ndus",
+          "answers": [
+            "korjandus"
+          ],
+          "explanation": {
+            "et": "Korjama → korjandus: korja- + -ndus. Siin tähendab see korraldatud raha kogumist.",
+            "ru": "Korjama → korjandus (сбор пожертвований): korja- + -ndus. Здесь имеется в виду организованный сбор денег."
+          },
+          "references": [
+            {
+              "sonaveeb": "korjandus"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Piiriülene {{g10}} sõltub nii transpordikuludest kui ka tollireeglitest.",
+      "gaps": [
+        {
+          "id": "g10",
+          "base": "kaup; -ndus",
+          "answers": [
+            "kaubandus"
+          ],
+          "explanation": {
+            "et": "Kaup : kauba → kaubandus. Liide -ndus liitub siin nimisõna omastava tüvele kauba- ja tähistab tegevusala.",
+            "ru": "Kaup : kauba → kaubandus (торговля). Здесь -ndus присоединяется к основе родительного падежа kauba- и обозначает сферу деятельности."
+          },
+          "references": [
+            {
+              "sonaveeb": "kaubandus"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kursuse uus {{g11}} sisaldab lisaks teooriale ka praktilisi ülesandeid.",
+      "gaps": [
+        {
+          "id": "g11",
+          "base": "õppima; -ik",
+          "answers": [
+            "õpik"
+          ],
+          "explanation": {
+            "et": "Õppima → õpik. Tuletises kasutatakse tüve õp- ja liidet -ik; sõna nimetab õppimiseks mõeldud raamatut.",
+            "ru": "Õppima → õpik (учебник). Используются основа õp- и суффикс -ik; слово обозначает книгу для обучения."
+          },
+          "references": [
+            {
+              "sonaveeb": "õpik"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Eesti {{g12}} esindas riigi seisukohti rahvusvahelisel kohtumisel.",
+      "gaps": [
+        {
+          "id": "g12",
+          "base": "saatma; -ik",
+          "answers": [
+            "saadik"
+          ],
+          "explanation": {
+            "et": "Saatma → saadik: tüvekuju saad- ja liide -ik. Siin tähendab saadik riigi esindajat.",
+            "ru": "Saatma → saadik (посланник, представитель): основа saad- и суффикс -ik. Здесь назван представитель государства."
+          },
+          "references": [
+            {
+              "sonaveeb": "saadik"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?paring=nimis%C3%B5na"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}
