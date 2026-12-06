@@ -1,3 +1,4 @@
+import { exerciseHasTopic } from './topicScores';
 import { z } from 'zod';
 import type { Exercise } from '../../types/content';
 import type { SlotResult } from '../../engine/evaluate';
@@ -42,7 +43,7 @@ export function seedDelayedChecks(mistakes: readonly MistakeRecord[]): DelayedCh
   return out;
 }
 export function selectCheck(row: DelayedCheck, pool: readonly Exercise[], tried: readonly string[] = []) {
-  const candidates = pool.filter(e => e.grammar.includes(row.topic) && e.review.status !== 'draft' && e.review.status !== 'rejected')
+  const candidates = pool.filter(e => exerciseHasTopic(e, row.topic) && e.review.status !== 'draft' && e.review.status !== 'rejected')
     .sort((a,b) => a.id.localeCompare(b.id));
   const alternatives = candidates.filter(e => e.id !== row.lastExerciseId);
   const exercise = alternatives.find(e => !tried.includes(e.id)) ?? alternatives[0] ?? candidates[0];
@@ -53,8 +54,9 @@ export function updateDelayedChecks(
   checkTopic?: string, pool: readonly Exercise[] = [], tried: readonly string[] = [],
 ): DelayedChecks {
   const next: DelayedChecks = Object.assign(Object.create(null), current);
-  const wrong = results.some(r => r.status === 'incorrect');
-  const success = results.length > 0 && results.every(r => r.status === 'correct');
+  const wrongTopics = new Set(results.filter(r => r.status === 'incorrect').flatMap(r => r.grammar ?? exercise.grammar));
+  const target = results.filter(r => checkTopic && (r.grammar ?? exercise.grammar).includes(checkTopic));
+  const success = target.length > 0 && target.every(r => r.status === 'correct');
   const row = checkTopic ? current[checkTopic] : undefined;
   const selection = row ? selectCheck(row, pool, tried) : null;
   const valid = row && !row.completed && row.dueAt <= now && selection?.exercise.id === exercise.id;
@@ -66,6 +68,6 @@ export function updateDelayedChecks(
     next[row.topic] = { ...row, stage, completed, lastExerciseId: exercise.id, updatedAt: now,
       dueAt: completed ? now : now + INTERVALS[stage]! * DAY };
   }
-  if (wrong) for (const topic of exercise.grammar) next[topic] = initial(topic, exercise.id, now);
+  for (const topic of wrongTopics) next[topic] = initial(topic, exercise.id, now);
   return next;
 }

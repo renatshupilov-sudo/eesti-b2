@@ -1,3 +1,4 @@
+import { topicScore, exerciseHasTopic } from './topicScores';
 import { splitAttempts } from './firstAttempts';
 import type { Exercise } from '../../types/content';
 import type { AttemptRecord, MistakeRecord } from './schema';
@@ -56,9 +57,10 @@ export function grammarTrend(
   const cutoff = now.getTime() - recentDays * 86_400_000;
   let eA = 0, eC = 0, rA = 0, rC = 0;
   for (const a of attempts) {
-    if (!a.grammar.includes(grammarId)) continue;
-    if (new Date(a.date).getTime() >= cutoff) { rA += a.total - (a.unverified ?? 0); rC += a.correct; }
-    else { eA += a.total - (a.unverified ?? 0); eC += a.correct; }
+    const score = topicScore(a, grammarId);
+    if (!score) continue;
+    if (new Date(a.date).getTime() >= cutoff) { rA += score.total - score.unverified; rC += score.correct; }
+    else { eA += score.total - score.unverified; eC += score.correct; }
   }
   const earlier = eA === 0 ? null : Math.round((eC / eA) * 100);
   const recent = rA === 0 ? null : Math.round((rC / rA) * 100);
@@ -144,12 +146,12 @@ export function trainingPlan(
   }
 
   for (const g of diagnosticTopics) {
-    const candidates = available.filter(e => !used.has(e.id) && (g === 'lugemine' || g === 'sonavara' ? e.skill === g : e.grammar.includes(g)));
+    const candidates = available.filter(e => !used.has(e.id) && (g === 'lugemine' || g === 'sonavara' ? e.skill === g : exerciseHasTopic(e, g)));
     const candidate = candidates.find(e => !lastTried.has(e.id)) ?? candidates[0];
     if (candidate && plan.length < limit) { plan.push({ exerciseId: candidate.id, reason: 'diagnostic', open: 0, grammar: g }); used.add(candidate.id); }
   }
   for (const g of weak) {
-    const candidates = available.filter((e) => e.grammar.includes(g) && !used.has(e.id));
+    const candidates = available.filter((e) => exerciseHasTopic(e, g) && !used.has(e.id));
     const fresh = candidates.filter((e) => !lastTried.has(e.id));
     const old = candidates
       .filter((e) => lastTried.has(e.id))

@@ -1,3 +1,4 @@
+import { topicScores } from './topicScores';
 import { updateDelayedChecks } from './delayedChecks';
 import { exercises } from '../content';
 import { splitAttempts } from './firstAttempts';
@@ -33,6 +34,7 @@ export function recordAttempt(
     exerciseType: exercise.type,
     skill: exercise.skill,
     grammar: exercise.grammar,
+    topicScores: topicScores(exercise, results),
     topic: exercise.topic,
     date,
     total: s.total,
@@ -57,7 +59,7 @@ export function recordAttempt(
         context: r.context,
         given: r.given ?? '',
         expected: r.expected,
-        grammar: exercise.grammar,
+        grammar: r.grammar ?? exercise.grammar,
         topic: exercise.topic,
         firstWrongAt: existing?.firstWrongAt ?? date,
         lastWrongAt: date,
@@ -73,6 +75,7 @@ export function recordAttempt(
         ...existing,
         exerciseVersion: exercise.version,
         expected: r.expected,
+        grammar: r.grammar ?? exercise.grammar,
         context: r.context,
         attempts: existing.attempts + 1,
         lastResult: 'correct',

@@ -106,6 +106,7 @@ export function ProgressPage() {
           <h2 className="mb-3 text-lg font-semibold">{t.progress.byGrammar}</h2>
           <Table rows={byGrammar.map(([k, v]) => [nameOf(k), v.correct, v.answers, v.percent])} trends={byGrammar.map(([k]) => trendLabel(grammarTrend(first, k).trend))} />
           <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t.progress.trendNote}</p>
+          <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t.progress.topicHistoryNote}</p>
         </Card>
       </div>
 
