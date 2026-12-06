@@ -2,7 +2,7 @@ import { useAppState } from '../hooks/useAppState';
 import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt } from '../i18n';
 import { exercisesBySkill } from '../services/content';
-import { Badge, Card } from '../components/ui';
+import { Badge, Card, LinkButton } from '../components/ui';
 import { skillAccent } from '../utils/skillStyle';
 import { APP_VERSION } from '../utils/version';
 import type { Skill } from '../types/content';
@@ -22,6 +22,7 @@ export function HomePage() {
         </p>
       </section>
 
+      <Card><p>{t.diagnostic.intro}</p><LinkButton href={href(ROUTES.diagnostic)}>{t.diagnostic.title}</LinkButton></Card>
       <section>
         <h2 className="mb-3 text-xl font-semibold">{t.home.pathTitle}</h2>
         <ol className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">

@@ -1,3 +1,4 @@
+import { DiagnosticPage } from './pages/DiagnosticPage';
 import { ExamWritingPage } from './pages/ExamWritingPage';
 import { ExamMenuPage } from './pages/ExamMenuPage';
 import { ExamPage } from './pages/ExamPage';
@@ -29,6 +30,9 @@ export function App() {
       break;
     case 'exam-reading':
       page = <ExamPage key="reading" />;
+      break;
+    case 'diagnostic':
+      page = <DiagnosticPage />;
       break;
     case 'home':
       page = <HomePage />;

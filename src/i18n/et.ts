@@ -263,6 +263,27 @@ export const et = {
     removed: 'Seda harjutust enam ei ole.',
     expectedOld: 'Õige vastus harjutuse vanas versioonis',
   },
+  diagnostic: {
+    "title": "Algdiagnostika",
+    "intro": "Umbes 15–20 minutit: seitse olemasolevat harjutust.",
+    "note": "Diagnostika on õppeplaani orientiir, mitte HARNO eksamihinne. Kordustulemused ei muuda esimese katse näitajat.",
+    "coverage": "Arvsõnade teemat kontrollitakse arvsõna järel kasutatava osastava kaudu. Sõnamoodustuse eraldi harjutust veel ei ole; selle asemel hinnatakse sõnavara.",
+    "start": "Alusta diagnostikat",
+    "result": "Esimeste katsete tulemused",
+    "history": "Diagnostika ajalugu",
+    "weak": "— vajab harjutamist",
+    "run": "{count}/{total} õiget vastust",
+    "reason": "Diagnostika põhjal: {topic}",
+    "topics": {
+      "rektsioon": "Rektsioon",
+      "kaanded": "Käänded",
+      "osastav": "Arvsõnad ja osastav",
+      "ma-da-infinitiiv": "ma- ja da-tegevusnimi",
+      "umbisikuline": "Umbisikuline tegumood",
+      "sonavara": "Sõnavara",
+      "lugemine": "Lugemine"
+    }
+  },
   progress: {
     firstAttempt: 'Esimene katse',
     repeatAttempt: 'Kordus',
