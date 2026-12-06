@@ -6,7 +6,7 @@ import { fmt } from '../i18n';
 import { APP_VERSION } from '../utils/version';
 import type { Lang } from '../types/content';
 
-type NavKey = 'home' | 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' | 'training' | 'mistakes' | 'progress' | 'settings';
+type NavKey = 'exam' | 'home' | 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' | 'training' | 'mistakes' | 'progress' | 'settings';
 
 const NAV: { key: NavKey; path: string; dot?: string }[] = [
   { key: 'home', path: ROUTES.home },
@@ -15,6 +15,7 @@ const NAV: { key: NavKey; path: string; dot?: string }[] = [
   { key: 'kirjutamine', path: ROUTES.kirjutamine, dot: 'bg-orange-500' },
   { key: 'grammatika', path: ROUTES.grammatika, dot: 'bg-violet-600' },
   { key: 'sonavara', path: ROUTES.sonavara, dot: 'bg-violet-600' },
+  { key: 'exam', path: ROUTES.exam },
   { key: 'training', path: ROUTES.training },
   { key: 'mistakes', path: ROUTES.mistakes },
   { key: 'progress', path: ROUTES.progress },
