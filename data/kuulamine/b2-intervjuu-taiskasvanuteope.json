@@ -1,0 +1,222 @@
+{
+  "id": "b2-intervjuu-taiskasvanuteope",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Raadiointervjuu täiskasvanute õppevõimalustest",
+    "ru": "Интервью об обучении взрослых"
+  },
+  "instruction": {
+    "et": "Kuula intervjuud ja vali iga küsimuse puhul üks õige vastus. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте интервью и выберите по одному правильному ответу. Для тренировки слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-taiskasvanuteope.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Täiskasvanuhariduse programmi koordinaator"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere kuulama haridussaadet. Täna räägime lühikestest täienduskursustest ja sellest, kuidas tõendada töö käigus omandatud oskusi. Stuudios on ühe täiskasvanuhariduse programmi koordinaator. Miks teie programm üldse loodi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Meie poole pöördusid inimesed, kellel olid head praktilised oskused, kuid puudus võimalus neid tööandjale arusaadavalt näidata. Mõnel oli küll koolitustunnistus, kuid sellest ei selgunud, mida ta päriselt teha oskab. Tahtsime luua lühikesed õpiteekonnad, mille lõpus valmib konkreetne töö või näidisülesanne. See ei asenda kutsetunnistust ega kõrgkooli diplomit."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas valisite teemad? Võiks arvata, et alustasite kõige populaarsematest internetikursustest."
+      },
+      {
+        "speaker": "B",
+        "text": "Tegelikult mitte. Kõigepealt vestlesime eri valdkondade töötajate ja tööandjatega. Selgus näiteks, et paljudel on vaja paremini korraldada digitaalset dokumentatsiooni või anda kolleegidele sisukat tagasisidet. Alles nende vestluste järel vaatasime olemasolevaid kursusi ja otsustasime, mida saame pakkuda. Populaarne pealkiri ei tähenda veel tegelikku vajadust."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas piisab sellest, et inimene käib loengutes kohal?"
+      },
+      {
+        "speaker": "B",
+        "text": "Osalemine on muidugi tähtis, kuid üksnes kohaloleku põhjal tunnistust ei anta. Õppija peab lahendama praktilise ülesande ja selgitama, miks ta valis just sellise tööviisi. Juhendaja hindab tulemust koos õppijaga. Mõni teeb ülesande kohe ära, teine vajab täiendavat harjutamist. Eesmärk ei ole inimesi omavahel järjestada, vaid veenduda, et õpitut saab kasutada."
+      },
+      {
+        "speaker": "A",
+        "text": "Täiskasvanul on sageli keeruline töö ja pere kõrvalt õppida. Kuidas te seda arvestate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kohtume tavaliselt kord nädalas õhtul. Osa materjalidest on kättesaadav veebis, kuid kõik ülesanded ei ole iseseisvad: vahel tuleb arutada olukorda kaasõppijatega. Kui inimene mõne kohtumise vahele jätab, pakume talle võimalust puuduv osa järele teha. Samas ei saa lubada, et kogu kursuse läbimiseks piisab ainult salvestuste vaatamisest."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja kes selle eest maksab?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kohalik omavalitsus katab poole kursuse maksumusest. Ülejäänud osa eest maksab enamasti tööandja või õppija ise. Mõne tööandjaga oleme sõlminud eraldi kokkuleppe, kuid tasuta kursust kõigile lubada ei saa. Püüame siiski anda hinnast teada enne registreerimist, et kellelgi ei tekiks ootamatut kohustust."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas osalejad saavad pärast kursust kindlasti parema töö?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sellist lubadust me ei anna. Küsime kolm kuud hiljem, kas inimene on uusi oskusi töös kasutanud ja mis teda takistas. Palk või ametinimetus ei muutu alati kohe. Meie jaoks on oluline ka see, kas õppija tunneb ennast keerulise ülesandega kindlamalt. Järgmisel aastal soovime programmi laiendada, kuid enne peame analüüsima esimesi tulemusi ja koolitama uusi juhendajaid."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida soovitaksite inimesele, kes pole ammu õppinud ja tunneb end ebakindlalt?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alustada tasub ühest konkreetsest vajadusest, mitte püüda korraga kõike omandada. Meie nõustaja aitab valida sobiva taseme, kuid lõpliku otsuse teeb õppija ise. Esimesel kohtumisel ei pea kellelgi olema valmis vastuseid. Oluline on julgeda küsida ja oma varasemaid kogemusi teistega jagada. Nii võib inimene avastada, et ta oskab juba päris palju."
+      },
+      {
+        "speaker": "A",
+        "text": "Aitäh! Niisiis mõõdate pigem oskuste rakendamist kui lihtsalt välja antud tunnistuste arvu."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "89849d2cef09d903e28bbde0ae019e8917470ad976d080a3e55ead5d53656b7b"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks programm käivitati?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et asendada kõrgkooliõpingud lühema kursusega."
+        },
+        {
+          "id": "b",
+          "text": "Et muuta praktilised oskused tööandjale nähtavaks."
+        },
+        {
+          "id": "c",
+          "text": "Et suurendada tasuta loengute arvu."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Oskusi taheti tõendada konkreetse töö või näidisülesandega.",
+        "ru": "Цель — подтвердить практические навыки конкретной работой или заданием."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis määras kursuste esialgsed teemad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vestlused töötajate ja tööandjatega."
+        },
+        {
+          "id": "b",
+          "text": "Internetikursuste populaarsuse edetabel."
+        },
+        {
+          "id": "c",
+          "text": "Koolitajate isiklikud hobid."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Teemad valiti pärast vajaduste väljaselgitamist vestlustes.",
+        "ru": "Темы выбрали после выяснения потребностей в беседах."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mille alusel antakse kursuse läbimise kohta tunnistus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõigi loengute kuulamise eest."
+        },
+        {
+          "id": "b",
+          "text": "Teistest parema tulemuse eest."
+        },
+        {
+          "id": "c",
+          "text": "Praktilise ülesande ja valitud tööviisi põhjenduse põhjal."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kohalolekust üksi ei piisa, vaja on näidata oskuse kasutamist.",
+        "ru": "Одного посещения недостаточно, нужно показать применение навыка."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mis on veebimaterjalide roll?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Need võimaldavad kõigil kursuse ilma kohtumisteta läbida."
+        },
+        {
+          "id": "b",
+          "text": "Need toetavad õppimist, kuid ei asenda kõiki ühistegevusi."
+        },
+        {
+          "id": "c",
+          "text": "Need on mõeldud ainult puudujatele."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Osa ülesandeid nõuab arutelu kaasõppijatega.",
+        "ru": "Часть заданий требует обсуждения с другими учащимися."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuidas hinnatakse programmi mõju?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uuritakse, kas omandatud oskusi hiljem töös kasutatakse."
+        },
+        {
+          "id": "b",
+          "text": "Võrreldakse ainult lõpetajate palku."
+        },
+        {
+          "id": "c",
+          "text": "Loetakse ainult välja antud tunnistusi."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kolme kuu pärast küsitakse oskuste tegeliku kasutamise kohta.",
+        "ru": "Через три месяца выясняют, используются ли навыки на работе."
+      }
+    }
+  ]
+}
