@@ -1,3 +1,4 @@
+import { examHistory } from '../services/exam/history';
 import { useAppState } from '../hooks/useAppState';
 import { loc } from '../i18n';
 import { getExercise, grammarName, topicName } from '../services/content';
@@ -20,12 +21,15 @@ function Stat({ label, value, testId }: { label: string; value: string | number;
 export function ProgressPage() {
   const { t, lang, state } = useAppState();
   const overall = overallStats(state.attempts);
+  const exams = examHistory();
+  const examCard = <Card><h2>{t.exam.history}</h2><p>{t.exam.note}</p><ul>{exams.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul></Card>;
 
   if (state.attempts.length === 0) {
     return (
       <div className="space-y-6">
         <PageTitle lead={t.progress.intro}>{t.progress.title}</PageTitle>
         <Card><p data-testid="progress-empty">{t.progress.empty}</p></Card>
+        {examCard}
       </div>
     );
   }
@@ -127,6 +131,7 @@ export function ProgressPage() {
         </ul>
       </Card>
 
+      {examCard}
       <p className="rounded-lg bg-slate-100 p-3 text-sm dark:bg-slate-800">{t.progress.readinessNote}</p>
     </div>
   );
