@@ -42,7 +42,11 @@ describe('real content in /data', () => {
   });
 
   it('is exposed by the app registry', () => {
-    expect(exercises.length).toBe(Object.keys(files).length);
+    const published = Object.values(files).filter((file) => {
+      const status = (file as { review: { status: string } }).review.status;
+      return status !== 'draft' && status !== 'rejected';
+    });
+    expect(exercises.length).toBe(published.length);
   });
 });
 
