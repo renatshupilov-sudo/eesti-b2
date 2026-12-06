@@ -157,7 +157,7 @@ export function loadStateWithStatus(source: StorageSource = defaultStorage): Loa
   } catch {
     return { state: defaultState(lang), status: 'unavailable' };
   }
-  if (!text) return { state: defaultState(lang), status: 'empty' };
+  if (text === null) return { state: defaultState(lang), status: 'empty' };
 
   let parsed: unknown;
   try {
@@ -166,16 +166,28 @@ export function loadStateWithStatus(source: StorageSource = defaultStorage): Loa
     parsed = undefined;
   }
   const result = migrateWithStatus(parsed, lang);
-  if (result.status === 'corrupt') {
+  const partial = result.status === 'ok' && isObject(parsed) && (
+    (parsed.attempts !== undefined && (!Array.isArray(parsed.attempts) || sanitizeAttempts(parsed.attempts,false).length !== parsed.attempts.length)) ||
+    (parsed.firstAttempts !== undefined && (!Array.isArray(parsed.firstAttempts) || sanitizeAttempts(parsed.firstAttempts,false).length !== parsed.firstAttempts.length)) ||
+    (parsed.mistakes !== undefined && (!isObject(parsed.mistakes) || Object.keys(sanitizeMistakes(parsed.mistakes)).length !== Object.keys(parsed.mistakes).length)) ||
+    (parsed.delayedChecks !== undefined && (!isObject(parsed.delayedChecks) || Object.keys(sanitizeDelayedChecks(parsed.delayedChecks)).length !== Object.keys(parsed.delayedChecks).length))
+  );
+  if (result.status === 'corrupt' || partial) {
     // Keep the unreadable text so it can still be recovered by hand. If even the
     // backup cannot be written, treat the data like `newer`: never overwrite it.
     try {
-      storage.setItem(BACKUP_KEY, text);
+      const existing = storage.getItem(BACKUP_KEY);
+      if (existing === null || existing === text) storage.setItem(BACKUP_KEY, text);
+      else {
+        let n = 1;
+        while (storage.getItem(BACKUP_KEY + ':' + n) !== null && storage.getItem(BACKUP_KEY + ':' + n) !== text) n++;
+        storage.setItem(BACKUP_KEY + ':' + n, text);
+      }
     } catch {
       return { state: result.state, status: 'newer' };
     }
   }
-  return result;
+  return partial ? { ...result, status: 'corrupt' } : result;
 }
 
 export function loadState(source: StorageSource = defaultStorage): StoredState {

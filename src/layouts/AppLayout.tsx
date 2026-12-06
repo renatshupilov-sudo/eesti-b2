@@ -68,7 +68,7 @@ function ThemeToggle() {
 }
 
 export function AppLayout({ path, children }: { path: string; children: ReactNode }) {
-  const { t } = useAppState();
+  const { t, recovered } = useAppState();
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -147,6 +147,7 @@ export function AppLayout({ path, children }: { path: string; children: ReactNod
           <div className="sticky top-20">{navLinks}</div>
         </nav>
         <main id="main" tabIndex={-1} className="min-w-0 flex-1 outline-none">
+          {recovered && <p role="alert" className="mb-4 rounded-lg bg-amber-100 p-3 text-amber-900 dark:bg-amber-950 dark:text-amber-100">{t.backup.recovered} <a className="underline" href={href(ROUTES.settings)}>{t.settings.title}</a></p>}
           {children}
         </main>
       </div>
