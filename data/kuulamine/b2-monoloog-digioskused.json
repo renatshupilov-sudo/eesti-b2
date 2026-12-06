@@ -1,0 +1,238 @@
+{
+  "id": "b2-monoloog-digioskused",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Digioskuste õpituba",
+    "ru": "Занятия по цифровым навыкам"
+  },
+  "instruction": {
+    "et": "Kuula ettekannet ja täida lüngad ühe või kahe sõnaga. Kasuta lausesse sobivat vormi. Eksami formaadi harjutamiseks kuula kaks korda.",
+    "ru": "Прослушайте выступление и заполните пропуски одним или двумя словами в подходящей грамматической форме. Для тренировки экзаменационного формата слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "tehnoloogia",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-digioskused.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Täna tutvustan teile üht väikest kogukonnaprojekti, mille algatas kohalik raamatukogu. Mõte tekkis sellest, et töötajad pidid külastajatele üha sagedamini selgitama, kuidas internetis igapäevaseid toiminguid teha. Üksikute küsimuste lahendamise asemel otsustati pakkuda regulaarseid õpitube."
+      },
+      {
+        "speaker": "A",
+        "text": "Enne programmi koostamist uuriti elanike vajadusi lühikese küsimustiku abil. Korraldajad eeldasid, et inimesed tahavad eelkõige õppida arvutis tekste vormistama. Vastustest selgus aga, et kõige rohkem sooviti harjutada digiteenuste kasutamist. Näiteks tekitas raskusi ametliku teabe leidmine või veebis aja broneerimine."
+      },
+      {
+        "speaker": "A",
+        "text": "Esimesel kohtumisel selgus, et osalejate varasem kogemus on väga erinev. Seepärast jagati nad väikestesse rühmadesse vastavalt nende oskustele. Ühed alustasid kõige lihtsamatest toimingutest, teised said lahendada keerukamaid ülesandeid. Nii ei pidanud keegi tundma, et ta teiste õppimist aeglustab."
+      },
+      {
+        "speaker": "A",
+        "text": "Oluline on ka turvalisus. Harjutamiseks kasutatakse väljamõeldud andmeid. Juhendaja ei palu osalejal kunagi oma pangakontole sisse logida ega paroole näidata. Kui inimene vajab abi päris teenuse kasutamisel, selgitatakse talle toiminguid, kuid otsused teeb ta ise."
+      },
+      {
+        "speaker": "A",
+        "text": "Et õpitu meelest ei läheks, saab iga osaleja pärast kohtumist kaasa lühikese juhendi. Seda võib kodus rahulikult lugeda ja järgmisele kohtumisele kaasa võtta. Juhendajad julgustavad inimesi küsimusi esitama ka siis, kui sama teemat on varem käsitletud."
+      },
+      {
+        "speaker": "A",
+        "text": "Vabatahtlikele korraldati eraldi koolitus, kus käsitleti muu hulgas andmekaitset. Samuti arutati, kuidas keerulisi mõisteid lihtsas keeles selgitada. Juhendaja ülesanne ei ole inimese eest klaviatuuril tegutseda, vaid aidata tal ise lahenduseni jõuda."
+      },
+      {
+        "speaker": "A",
+        "text": "Projekti edu ei hinnata ainult osalejate arvu järgi. Palju olulisem on teada, kas inimene tuleb mõne varem raske ülesandega toime iseseisvalt. Selleks palutakse osalejatel kursuse lõpus lahendada praktiline ülesanne ilma juhendaja abita."
+      },
+      {
+        "speaker": "A",
+        "text": "Edaspidi soovitakse pakkuda kohtumisi ka õhtuti, et tööl käivad inimesed saaksid osaleda. Selleks otsitakse praegu sobivat ruumi. Kui uus korraldus ennast õigustab, soovitakse saadud kogemusi jagada teiste raamatukogudega. Nii ei peaks iga asutus sarnast programmi päris algusest üles ehitama."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "e8e7baea986cc6474c5d8a5529ad9180f29c243d20f93f921ce335846830ce34"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "text": "Projekti algatas kohalik {{g1}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "raamatukogu"
+          ],
+          "explanation": {
+            "et": "Algatajaks oli raamatukogu.",
+            "ru": "Инициатором была библиотека."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Esialgu uuriti elanike vajadusi {{g2}} abil.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "küsimustiku",
+            "lühikese küsimustiku"
+          ],
+          "explanation": {
+            "et": "Tekstis öeldakse „lühikese küsimustiku abil“; sobib ka üksnes „küsimustiku“, sest lause on mõlema variandiga korrektne.",
+            "ru": "В записи сказано «lühikese küsimustiku abil»; допустимо также «küsimustiku»: оба варианта грамматически подходят."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Õppijad soovisid harjutada eelkõige {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "digiteenuste kasutamist"
+          ],
+          "explanation": {
+            "et": "Peamine soov oli harjutada digiteenuste kasutamist.",
+            "ru": "Главной потребностью было освоение цифровых услуг."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Osalejad jagati väikestesse rühmadesse vastavalt nende {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "oskustele"
+          ],
+          "explanation": {
+            "et": "Rühmad moodustati oskuste põhjal.",
+            "ru": "Группы сформировали по навыкам."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Õppimisel kasutatakse väljamõeldud {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "andmeid"
+          ],
+          "explanation": {
+            "et": "Päris isikuandmete asemel kasutatakse väljamõeldud andmeid.",
+            "ru": "Вместо настоящих персональных данных используют вымышленные."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Pärast kohtumist saab osaleja kaasa {{g6}}.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "juhendi",
+            "lühikese juhendi"
+          ],
+          "explanation": {
+            "et": "Tekstis öeldakse „lühikese juhendi“. Vastuses sobib nii „juhendi“ kui ka „lühikese juhendi“.",
+            "ru": "В записи сказано «lühikese juhendi». Принимаются «juhendi» и «lühikese juhendi»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Juhendajate koolitus käsitles muu hulgas {{g7}}.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "andmekaitset"
+          ],
+          "explanation": {
+            "et": "Koolitusel käsitleti andmekaitset.",
+            "ru": "На обучении рассматривали защиту данных."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Edu hinnatakse selle järgi, kas inimene tuleb ülesandega toime {{g8}}.",
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "iseseisvalt",
+            "ise",
+            "ilma abita"
+          ],
+          "explanation": {
+            "et": "Tekstis kasutatakse väljendeid „iseseisvalt“, „ise lahenduseni jõuda“ ja „ilma juhendaja abita“. Siin sobivad sama tähendusega „iseseisvalt“, „ise“ või „ilma abita“.",
+            "ru": "В тексте встречаются «iseseisvalt», «ise lahenduseni jõuda» и «ilma juhendaja abita». В этом пропуске допустимы «iseseisvalt», «ise» и «ilma abita»."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Õhtuste kohtumiste korraldamiseks otsitakse sobivat {{g9}}.",
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "ruumi"
+          ],
+          "explanation": {
+            "et": "Õhtuks otsitakse sobivat ruumi.",
+            "ru": "Для вечерних занятий ищут помещение."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Kogemusi soovitakse jagada teiste {{g10}}.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "raamatukogudega"
+          ],
+          "explanation": {
+            "et": "Kogemusi jagatakse teiste raamatukogudega.",
+            "ru": "Опытом хотят поделиться с другими библиотеками."
+          }
+        }
+      ]
+    }
+  ]
+}

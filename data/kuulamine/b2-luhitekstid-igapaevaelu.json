@@ -1,0 +1,184 @@
+{
+  "id": "b2-luhitekstid-igapaevaelu",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Lühikesed teated ja vestlused",
+    "ru": "Короткие объявления и разговоры"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus. Eksami formaadi harjutamiseks kuula üks kord.",
+    "ru": "Прослушайте пять коротких фрагментов. Выберите один ответ на каждый. Для тренировки экзаменационного формата слушайте один раз."
+  },
+  "skill": "kuulamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-igapaevaelu.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head külastajad! Raamatukogu lugemissaal on homme remondi tõttu suletud. Raamatuid saab endiselt tagastada peaukse kõrval asuvasse kasti. Kui soovite tellitud raamatule järele tulla, pöörduge ajutise teeninduslaua poole teisel korrusel."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere, helistan rattatöökojast. Teie ratta pidurid on korras, kuid tellitud tagarehv ei ole veel kohale jõudnud. Võite ratta täna ära viia, kui vana rehv teile esialgu sobib. Uue paigaldamise eest me hiljem lisatasu ei küsi."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas sa jõuad reedel koosolekule?"
+      },
+      {
+        "speaker": "D",
+        "text": "Jõuan küll, aga mul on vaja varem lahkuda. Saatsin oma ettepanekud juba eile kirjalikult, nii et minu osa võiks arutada ka pärast lahkumist."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Korteriühistu tuletab meelde, et veekatkestus puudutab ainult maja parempoolset trepikoda. Vasakpoolses trepikojas võib veesurve ajutiselt langeda, kuid vett ei suleta. Palume mitte jätta kraane lahti."
+      },
+      {
+        "speaker": "B",
+        "text": "Viies tekst. Tänase matka alguskoht on muutunud, sest metsatee on üle ujutatud. Koguneme bussipeatuse juures, kust juhendaja viib meid mööda teist rada samasse sihtkohta. Matka pikkus jääb endiseks."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "0688659255dc6e5f1dba0d3c76890211b5a2f4f4311ab192aeef18d3eda835e6"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas saab homme tellitud raamatu kätte?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tagastuskastist."
+        },
+        {
+          "id": "b",
+          "text": "Ajutisest teeninduspunktist."
+        },
+        {
+          "id": "c",
+          "text": "Pärast remondi lõppu."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tellitud raamatuid väljastatakse teisel korrusel.",
+        "ru": "Заказанные книги выдают на втором этаже."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida pakub rattatöökoda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Võimalust kasutada ratast enne uue rehvi saabumist."
+        },
+        {
+          "id": "b",
+          "text": "Võimalust saada uus rehv kohe."
+        },
+        {
+          "id": "c",
+          "text": "Pidurite hilisemat tasuta remonti."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Vana rehviga võib ratta kohe ära viia.",
+        "ru": "Велосипед можно забрать со старой шиной."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida soovib teine vestleja?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Koosoleku edasi lükata."
+        },
+        {
+          "id": "b",
+          "text": "Et tema ettepanekuid ei arutataks."
+        },
+        {
+          "id": "c",
+          "text": "Et ettepanekuid saaks arutada ka tema puudumisel."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Ettepanekud on juba kirjalikult saadetud.",
+        "ru": "Предложения уже отправлены письменно."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mis võib juhtuda vasakpoolses trepikojas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vesi suletakse täielikult."
+        },
+        {
+          "id": "b",
+          "text": "Veesurve väheneb."
+        },
+        {
+          "id": "c",
+          "text": "Remont lükatakse edasi."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vett ei suleta, kuid surve võib langeda.",
+        "ru": "Воду не отключат, но давление может снизиться."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mis jääb matka puhul samaks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Matka pikkus."
+        },
+        {
+          "id": "b",
+          "text": "Alguskoht."
+        },
+        {
+          "id": "c",
+          "text": "Kasutatav rada."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Muutuvad alguskoht ja rada, mitte pikkus.",
+        "ru": "Меняются место сбора и маршрут, но не длина."
+      }
+    }
+  ]
+}
