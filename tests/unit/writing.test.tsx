@@ -82,7 +82,7 @@ describe('v0.6 writing: UI', () => {
     expect(matchRoute('/kirjutamine/kiri-sobrale-uus-too')).toEqual({ name: 'writing', id: 'kiri-sobrale-uus-too' });
     expect(matchRoute('/kirjutamine')).toEqual({ name: 'section', section: 'kirjutamine' });
     renderApp('/kirjutamine');
-    expect(screen.getByText('Kirjutamisülesanded B2 eksami vormis')).toBeInTheDocument();
+    expect(screen.getByText('B2-taseme kirjutamisülesanded')).toBeInTheDocument();
     expect(screen.getAllByRole('link', { name: /^Kirjuta:/ })).toHaveLength(writingTasks.length);
   });
 
@@ -91,7 +91,7 @@ describe('v0.6 writing: UI', () => {
     const box = screen.getByTestId('writing-text');
     fireEvent.change(box, { target: { value: 'Lugupeetud juhatus! Kirjutan teile parkimise pärast.' } });
     expect(screen.getByTestId('writing-count').textContent).toContain('Sõnu: 6');
-    expect(screen.getByTestId('writing-count').textContent).toContain('Tekst on veel lühike.');
+    expect(screen.getByTestId('writing-count').textContent).toContain('Tekst on soovitatust lühem.');
     fireEvent.click(screen.getByTestId('check-vastavus'));
     expect(screen.getByTestId('writing-save-status').textContent).toContain('salvestatud');
     cleanup();

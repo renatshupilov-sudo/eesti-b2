@@ -1,6 +1,6 @@
 {
   "id": "telefonid-kapis-oige-vale",
-  "version": 2,
+  "version": 3,
   "type": "true-false",
   "title": {
     "et": "Telefonid kapis",
@@ -18,7 +18,7 @@
     "title": "Telefonid kapis",
     "paragraphs": [
       "Möödunud sügisel otsustas ühe Pärnu põhikooli juhtkond, et õpilased peavad hommikul koolimajja jõudes oma telefonid klassiruumi juures olevasse lukustatud kappi panema. Telefonid saab kätte alles pärast viimast tundi. Otsus tehti pärast seda, kui õpetajad olid korduvalt kurtnud, et vahetundides ei suhelda enam omavahel ning õpilastel on tunnis raske keskenduda.",
-      "Lapsevanemate seas tekitas keeld vastakaid arvamusi. Osa vanemaid muretses, et hädaolukorras ei saa nad lapsega ühendust. Kool lubas, et vajaduse korral saab helistada kantseleisse, kust sõnum edastatakse kohe. Erandeid tehakse õpilastele, kes vajavad telefoni terviseseisundi jälgimiseks, näiteks diabeedi korral.",
+      "Lapsevanemate seas tekitas keeld vastakaid arvamusi. Osa vanemaid muretses, et hädaolukorras ei saa nad lapsega ühendust. Kool lubas, et vajaduse korral saab helistada kantseleisse ja sealt edastatakse sõnum kohe. Erandeid tehakse õpilastele, kes vajavad telefoni terviseseisundi jälgimiseks, näiteks diabeedi korral.",
       "Õpilaste esimene reaktsioon oli valdavalt negatiivne. Kaheksanda klassi õpilane Kertu tunnistab, et esimestel nädalatel tundusid vahetunnid igavad ja pikad. „Nüüd mängime koridoris lauamänge või lihtsalt räägime. Tegelikult on isegi lõbusam, kuigi ma ei oleks seda alguses uskunud,“ ütleb ta.",
       "Õpetajate hinnangul on tundides keskendumine paranenud, kuid otsest mõju hinnetele veel näha ei ole. Direktori sõnul oleks ühe õppeaasta põhjal järelduste tegemine ennatlik. Kool kavatseb kevadel korraldada küsitluse nii õpilaste, õpetajate kui ka lapsevanemate seas ning otsustada selle põhjal, kas keeldu jätkata.",
       "Sarnaseid piiranguid on viimastel aastatel kehtestanud mitmed Euroopa koolid. Haridusteadlased rõhutavad aga, et keeld üksi ei õpeta lapsi nutiseadmeid mõistlikult kasutama. Nende sõnul peaks kool samal ajal õpetama ka seda, kuidas digimaailmas oma aega ja tähelepanu juhtida."
@@ -42,7 +42,7 @@
           "text": "Üldreegli järgi saavad õpilased telefoni lõunavahetunniks tagasi.",
           "answer": false,
           "explanation": {
-            "et": "Vale. Lõik 1: telefonid saab kätte „alles pärast viimast tundi“; erandid kehtivad ainult terviseseisundi korral.",
+            "et": "Vale. Lõik 1: telefonid saab kätte „alles pärast viimast tundi“; erandid tehakse terviseseisundi korral.",
             "ru": "Неверно. Абзац 1: телефоны возвращают «только после последнего урока»; исключения — только по состоянию здоровья."
           }
         },
@@ -69,7 +69,7 @@
           "text": "Hädaolukorras saab vanem kooli kantselei kaudu lapsele sõnumi edastada.",
           "answer": true,
           "explanation": {
-            "et": "Õige. Lõik 2: kantseleisse saab helistada, kust sõnum edastatakse kohe.",
+            "et": "Õige. Lõik 2: kantseleisse saab helistada ja sealt edastatakse sõnum kohe.",
             "ru": "Верно. Абзац 2: можно позвонить в канцелярию, оттуда сообщение сразу передадут."
           }
         },

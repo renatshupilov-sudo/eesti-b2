@@ -10,7 +10,7 @@
     "level": "B2",
     "situation": "Elad kortermajas. Viimastel kuudel on hoovis parkimiskohti nappinud, sest maja ees parkivad ka naabermaja elanikud ja lähedal asuva kaupluse kliendid. Kirjuta korteriühistu juhatusele kiri.",
     "points": [
-      "Tutvusta ennast lühidalt ja selgita, miks kirjutad.",
+      "Tutvusta end lühidalt ja selgita, miks kirjutad.",
       "Kirjelda probleemi ja seda, kuidas see sind mõjutab.",
       "Tee kaks ettepanekut olukorra parandamiseks.",
       "Palu juhatusel vastata ja nimeta, millal ootad vastust."
@@ -29,10 +29,10 @@
     },
     "topic": "too-ja-karjaar",
     "level": "B2",
-    "situation": "Alustasid kuu aega tagasi uues töökohas teises linnas. Sinu sõber, kellega te pole ammu suhelnud, küsis sotsiaalmeedias, kuidas sul läheb. Kirjuta talle kiri.",
+    "situation": "Asusid kuu aega tagasi teises linnas uuele tööle. Sinu sõber, kellega te pole ammu suhelnud, küsis sotsiaalmeedias, kuidas sul läheb. Kirjuta talle kiri.",
     "points": [
       "Räägi, miks otsustasid töökohta vahetada.",
-      "Kirjelda, mis sulle uues töös meeldib ja mis on olnud raske.",
+      "Kirjelda, mis sulle uue töö juures meeldib ja mis on olnud raske.",
       "Kirjelda, kuidas oled uues linnas sisse elanud.",
       "Kutsu sõber endale külla ja paku sobivat aega."
     ],
@@ -50,15 +50,15 @@
     },
     "topic": "transport",
     "level": "B2",
-    "situation": "Tabelis on ühe Eesti linna elanike küsitluse tulemused: kuidas nad tavaliselt tööle liiguvad. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
+    "situation": "Tabelis on ühe Eesti linna töötavate elanike küsitluse tulemused. Vastajad märkisid, kuidas nad tavaliselt tööle jõuavad või kas nad töötavad kodus. Iga vastaja valis ühe vastuse, seega on mõlema aasta kogusumma 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
     "points": [
       "Too välja kõige olulisemad muutused aastatel 2016–2026.",
       "Võrdle vähemalt kahte liikumisviisi.",
-      "Paku välja, mis võib muutusi põhjustada.",
+      "Paku välja, mis võis neid muutusi põhjustada.",
       "Avalda oma arvamust: kas muutused on linna jaoks head? Põhjenda."
     ],
     "data": {
-      "title": "Kuidas tullakse tööle (% vastanutest)",
+      "title": "Tööle liikumise viisid ja kodus töötamine (% vastanutest)",
       "unit": "%",
       "series": [
         "2016",
@@ -94,7 +94,7 @@
           ]
         },
         {
-          "label": "Töötab kodus",
+          "label": "Kodus töötamine",
           "values": [
             3,
             7
@@ -121,7 +121,7 @@
     "points": [
       "Too välja vähemalt kaks argumenti neljapäevase töönädala poolt.",
       "Too välja vähemalt kaks argumenti selle vastu.",
-      "Kaalu, millistes ametites see sobiks ja millistes mitte.",
+      "Arutle, milliste ametite puhul võiks neljapäevane töönädal sobida ja milliste puhul mitte.",
       "Esita oma seisukoht ja tee kokkuvõte."
     ],
     "targetWords": 180,

@@ -86,8 +86,8 @@ export const CRITERIA = {
     common: ['vastavus', 'ulesehitus', 'pikkus'],
     'poolametlik-kiri': ['kiri-vorm', 'toon-viisakas'],
     'mitteametlik-kiri': ['kiri-vorm', 'toon-isiklik'],
-    'kokkuvote-arvamus': ['andmed-tapselt', 'arvamus-eraldi', 'sidusus'],
-    'arutlev-tekst': ['argumendid', 'seisukoht', 'sidusus'],
+    'kokkuvote-arvamus': ['andmed-tapselt', 'protsendid', 'arvamus-eraldi', 'sidusus'],
+    'arutlev-tekst': ['arutlus-osad', 'argumendid', 'seisukoht', 'sidusus'],
   },
   language: ['sonavara', 'grammatika', 'oigekiri'],
 } as const;
