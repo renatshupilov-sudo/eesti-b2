@@ -1,4 +1,5 @@
-// Original illustrative answers, not official keys or scored model answers.
+// Original AI-authored illustrative answers; human linguistic review pending.
+// Not official keys or scored model answers.
 export const writingSamples: Record<string, string> = {
   'kiri-korteriuhistule-parkimine': `Lugupeetud korteriühistu juhatus!
 
