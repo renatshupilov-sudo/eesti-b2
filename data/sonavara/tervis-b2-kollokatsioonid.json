@@ -1,6 +1,6 @@
 {
   "id": "tervis-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: tervis ja tervishoid",
@@ -96,8 +96,8 @@
             "vahetama"
           ],
           "explanation": {
-            "et": "Retsepti välja kirjutama tähendab ravimi väljastamiseks retsepti koostama. Retsepti on siin omastavas, sest jutt käib ühe retsepti valmimisest.",
-            "ru": "Retsepti välja kirjutama — выписывать рецепт. Здесь retsepti в генитиве: имеется в виду оформление одного рецепта."
+            "et": "Retsepti välja kirjutama tähendab ravimi väljastamiseks retsepti koostama. Siin on retsepti täissihitis (omastav), sest jutt käib ühe retsepti valmimisest. Selle sõna omastava ja osastava vorm langevad kokku.",
+            "ru": "Retsepti välja kirjutama — выписывать рецепт. Здесь retsepti — полный объект в генитиве: имеется в виду оформление одного рецепта. Формы генитива и партитива этого слова совпадают."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Vaktsineerimisest rääkides rõhutas koolitaja, et ennetustöö eesmärk on {{g6}} haigusi, mitte ravida juba tekkinud haigusi.",
+      "text": "Koolitaja rõhutas, et vaktsineerimise eesmärk on {{g6}} haigusi, mitte ravida juba tekkinud haigusi.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -240,9 +240,9 @@
             "arvestama"
           ],
           "options": [
-            "võrdlema",
-            "harjuma",
-            "leppima",
+            "mäletama",
+            "jälgima",
+            "tuvastama",
             "arvestama"
           ],
           "explanation": {
