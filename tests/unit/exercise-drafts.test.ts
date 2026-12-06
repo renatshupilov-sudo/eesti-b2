@@ -20,13 +20,14 @@ describe('UX-001',()=>{
     saveExerciseDraft(newer,456,{'i1:g1':'venda'});
     expect(loadExerciseDraft(newer).draft?.seed).toBe(456);
   });
-  it('preserves unreadable raw drafts and reports failures',()=>{
+  it('reports unreadable drafts until a new valid answer replaces them',()=>{
     const key=exerciseDraftKey(dragDrop.id);
     localStorage.setItem(key,'broken');
     expect(loadExerciseDraft(dragDrop).status).toBe('failed');
-    expect(saveExerciseDraft(dragDrop,123,{})).toBe(false);
     expect(deleteExerciseDraft(dragDrop)).toBe(false);
     expect(localStorage.getItem(key)).toBe('broken');
+    expect(saveExerciseDraft(dragDrop,123,{'i1:g1':'venda'})).toBe(true);
+    expect(loadExerciseDraft(dragDrop)).toMatchObject({status:'restored',draft:{seed:123,responses:{'i1:g1':'venda'}}});
   });
   it('includes drafts in validated backup imports',()=>{
     saveExerciseDraft(dragDrop,123,{'i1:g1':'venda'});

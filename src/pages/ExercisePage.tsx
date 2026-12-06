@@ -84,7 +84,7 @@ export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise
       </PageTitle>
       <ExerciseMeta exercise={exercise} />
       {loaded.status === 'outdated' && <p role="status" data-testid="draft-outdated" className="text-sm text-amber-800 dark:text-amber-200">{t.exerciseDraft.outdated}</p>}
-      {loaded.status === 'restored' && <p role="status" data-testid="draft-restored" className="text-sm text-slate-600 dark:text-slate-400">{t.exerciseDraft.restored}</p>}
+      {loaded.status === 'restored' && Object.values(loaded.draft?.responses ?? {}).some(value => value !== null && value.trim() !== '') && <p role="status" data-testid="draft-restored" className="text-sm text-slate-600 dark:text-slate-400">{t.exerciseDraft.restored}</p>}
       {draftFailed && <p role="alert" className="text-sm text-red-800 dark:text-red-200">{t.exerciseDraft.failed}</p>}
       {activeCheck && <p className="text-sm text-slate-600 dark:text-slate-400">{selected?.fallback ? t.delayed.fallback : t.delayed.transfer}</p>}
 

@@ -230,3 +230,32 @@ describe('app shell', () => {
     expect(screen.getByRole('heading', { name: 'Lehte ei leitud' })).toBeInTheDocument();
   });
 });
+
+describe('ordinary exercise draft notices', () => {
+  const id = 'tegusonade-rektsioon';
+  const key = 'eesti-b2:exercise-draft:v1:' + id;
+  function mount() {
+    return render(<AppStateProvider><ExercisePlayer exercise={getExercise(id)!} /></AppStateProvider>);
+  }
+  it.each([{}, {'i1:g1': null}, {'i1:g1': ''}])('does not announce a seed-only draft (%j)', responses => {
+    localStorage.setItem(key, JSON.stringify({version:1,exerciseId:id,exerciseVersion:getExercise(id)!.version,seed:123,responses}));
+    mount();
+    expect(screen.queryByTestId('draft-restored')).toBeNull();
+    expect(screen.getByTestId('select-i1:g1')).toHaveValue('');
+  });
+  it('announces an actual restored answer', () => {
+    localStorage.setItem(key, JSON.stringify({version:1,exerciseId:id,exerciseVersion:getExercise(id)!.version,seed:123,responses:{'i1:g1':'ajaloost'}}));
+    mount();
+    expect(screen.getByTestId('draft-restored')).toBeVisible();
+    expect(screen.getByTestId('select-i1:g1')).toHaveValue('ajaloost');
+  });
+  it('replaces a broken draft on change and clears the error', async () => {
+    const user = userEvent.setup();
+    localStorage.setItem(key, '{broken');
+    mount();
+    expect(screen.getByRole('alert')).toHaveTextContent('Mustandit ei õnnestunud');
+    await user.selectOptions(screen.getByTestId('select-i1:g1'), 'ajaloost');
+    expect(screen.queryByRole('alert')).toBeNull();
+    expect(JSON.parse(localStorage.getItem(key)!)).toMatchObject({version:1,exerciseId:id,exerciseVersion:getExercise(id)!.version,responses:{'i1:g1':'ajaloost'}});
+  });
+});

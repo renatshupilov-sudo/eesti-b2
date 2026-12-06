@@ -32,8 +32,7 @@ export function saveExerciseDraft(exercise:Exercise,seed:number,responses:Respon
   try{
     const store=storage??localStorage;
     const key=exerciseDraftKey(exercise.id);
-    const old=store.getItem(key);
-    if(old!==null&&!parseExerciseDraft(key,JSON.parse(old)))return false;
+    // A new validated answer replaces an unreadable draft rather than blocking practice.
     const draft=exerciseDraftSchema.parse({version:1,exerciseId:exercise.id,exerciseVersion:exercise.version,seed,responses:Object.fromEntries(Object.entries(responses).filter(([,v])=>v!==undefined))});
     store.setItem(key,JSON.stringify(draft));return true;
   }catch{return false;}
