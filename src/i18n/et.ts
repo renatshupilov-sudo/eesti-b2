@@ -18,6 +18,11 @@ export const et = {
       'Tekstide ettelugemine: Piperi hääl et_EE-news-medium (Rhasspy, MIT). Mudel on treenitud korpustel Speech Corpus of Estonian News Sentences (Tartu Ülikool, CC BY) ja Hi-Fi TTS (lugeja 92, CC BY 4.0).',
   },
   exam: {
+    writingTitle: 'Kirjutamise proovieksam',
+    writingIntro: '80 minutit, kaks ülesannet: kiri (umbes 140 sõna) ja andmete kokkuvõte koos arvamusega (umbes 180 sõna).',
+    writingNoScore: 'Automaatset hinnet ei anta. Pärast esitamist saad oma teksti ise kontrollida.',
+    writingSample: 'Näidistekst (mitte ametlik vastus)',
+    writingHistory: 'Kirjutamise proovieksami katsed',
     listeningPlayback: 'B2-eksamil kõlavad lühitekstid üks kord ning ülesanded 2–4 kaks korda. Harjutamisel saad heli ise juhtida.',
     listeningTitle: 'Kuulamise proovieksam',
     listeningIntro: '40 minutit, neli ülesannet, {count} küsimust (HARNO näidises 31). Aeg jätkub ka lehe sulgemisel.',

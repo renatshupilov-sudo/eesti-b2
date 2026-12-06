@@ -1,3 +1,4 @@
+import { ExamWritingPage } from './pages/ExamWritingPage';
 import { ExamMenuPage } from './pages/ExamMenuPage';
 import { ExamPage } from './pages/ExamPage';
 import { AppLayout } from './layouts/AppLayout';
@@ -19,6 +20,9 @@ export function App() {
   switch (route.name) {
     case 'exam':
       page = <ExamMenuPage />;
+      break;
+    case 'exam-writing':
+      page = <ExamWritingPage />;
       break;
     case 'exam-listening':
       page = <ExamPage key="listening" mode="kuulamine" />;
