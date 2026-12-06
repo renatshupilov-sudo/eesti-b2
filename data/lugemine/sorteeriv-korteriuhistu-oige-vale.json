@@ -1,6 +1,6 @@
 {
   "id": "sorteeriv-korteriuhistu-oige-vale",
-  "version": 2,
+  "version": 3,
   "type": "true-false",
   "title": {
     "et": "Ühistu, mis hakkas prügi sortima",
@@ -21,7 +21,7 @@
       "Esimese sammuna paigaldati hoovi eraldi konteinerid pakendite, paberi ja biolagunevate jäätmete jaoks. Ühtlasi saadeti igasse korterisse lühike juhend, kus oli piltidega selgitatud, mis millisesse konteinerisse kuulub. Juhend koostati eesti ja vene keeles, sest umbes kolmandik elanikest eelistab lugeda vene keeles.",
       "Esimestel kuudel tuli ette palju eksimusi. Pakendikonteinerisse jõudis toidujäätmeid ja biojäätmete hulka kilekotte, mistõttu jäätmevedaja hoiatas, et valesti sorditud jäätmeid ei saa enam taaskasutusse suunata. Maret Kase sõnul ei aidanud olukorda trahvidega ähvardamine, küll aga see, et kaks pensionärist vabatahtlikku hakkasid naabritele konteinerite juures nõu andma.",
       "Aasta pärast oli segaolmejäätmete hulk vähenenud ligi poole võrra. Kuna segaolmejäätmete vedu on teistest kallim, langes ka ühistu prügiarve, kuigi mitte nii palju, kui loodeti: uute konteinerite rent ja sagedasem tühjendamine söövad osa säästust ära.",
-      "Kõige keerulisemaks on osutunud suuremõõtmelised jäätmed. Suurjäätmeid, näiteks vana mööblit, ja elektroonikajäätmeid jäetakse endiselt aeg-ajalt konteinerite kõrvale, ehkki linnas on olemas jäätmejaam, kuhu neid saab viia tasuta või väikese tasu eest. Ühistu kaalub nüüd, kas korraldada kaks korda aastas suurjäätmete kogumispäev."
+      "Kõige keerulisemaks on osutunud suurjäätmete ja elektroonikajäätmete kogumine. Suurjäätmeid, näiteks vana mööblit, ja elektroonikajäätmeid jäetakse endiselt aeg-ajalt konteinerite kõrvale, ehkki linnas on olemas jäätmejaam, kuhu neid saab viia tasuta või väikese tasu eest. Ühistu kaalub nüüd, kas korraldada kaks korda aastas suurjäätmete kogumispäev."
     ]
   },
   "items": [
