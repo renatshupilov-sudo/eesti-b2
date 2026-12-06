@@ -177,6 +177,9 @@ export const et = {
     result: 'Tulemus',
     resultLine: '{correct} / {total} õiget ({percent}%)',
     unansweredLine: 'Vastamata: {count}',
+    unverifiedLine: 'Automaatse hindamiseta vastuseid: {count} (ei kuulu protsendi arvestusse).',
+    unverifiedNote: 'Seda vastust ei ole võimalik automaatselt kindlalt hinnata. Seda ei loeta õigeks ega veaks; võrdle näidisega ja küsi vajaduse korral õpetajalt.',
+    unverified: 'Vajab kontrollimist',
     allCorrect: 'Kõik vastused on õiged. Tubli!',
     correct: 'Õige',
     incorrect: 'Vale',
@@ -251,6 +254,7 @@ export const et = {
     problems: 'Kõige rohkem parandamata vigu',
     history: 'Viimased tulemused',
     noProblems: 'Parandamata vigu ei ole.',
+    unverifiedNote: 'Automaatselt hindamata vastused ei kuulu tulemuse protsendi arvestusse.',
     readinessNote:
       'Harjutuste arv ega protsent ei näita veel valmisolekut eksamiks. Eksamivalmiduse hindamine vajab eraldi metoodilist kontrolli.',
     wordsSaved: 'Sõnu isiklikus sõnastikus',
