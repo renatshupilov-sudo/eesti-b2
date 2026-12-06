@@ -31,16 +31,18 @@
     "model": "et_EE-news-medium",
     "voices": {
       "A": "Albert",
-      "B": "Mari"
+      "B": "Mari",
+      "C": "Kalev"
     },
     "speakerNames": {
       "A": "Saatejuht",
-      "B": "Muuseumi kuraator"
+      "B": "Muuseumi kuraator",
+      "C": "Muuseumi haridusprogrammide juht"
     },
     "script": [
       {
         "speaker": "A",
-        "text": "Tere tulemast kultuurisaatesse. Räägime uuest näitusest, mis jutustab ühe linna argipäevast. Stuudios on muuseumi kuraator. Kas see näitus jääb muuseumi püsiekspositsiooni osaks?"
+        "text": "Tere tulemast kultuurisaatesse. Räägime uuest näitusest, mis jutustab ühe linna argipäevast. Stuudios on muuseumi kuraator ja haridusprogrammide juht. Kas see näitus jääb muuseumi püsiekspositsiooni osaks?"
       },
       {
         "speaker": "B",
@@ -75,7 +77,7 @@
         "text": "Kas külastajad saavad vanu esemeid ise kätte võtta?"
       },
       {
-        "speaker": "B",
+        "speaker": "C",
         "text": "Originaale ei tohi puudutada, sest osa neist on väga õrnad. Valmistasime siiski mõned koopiad, mida võib käes hoida ja lähemalt uurida. Lisaks saab kuulata mälestuste helisalvestisi kõrvaklappidega. Nii ei sega üks külastaja teist. Mõne salvestise juurde on lisatud ka kirjalik kokkuvõte kuulmisraskustega inimeste jaoks."
       },
       {
@@ -83,7 +85,7 @@
         "text": "Kuidas saavad näitust külastada koolirühmad? Ja kas publikult küsitakse tagasisidet?"
       },
       {
-        "speaker": "B",
+        "speaker": "C",
         "text": "Koolirühmad peavad külastuse eelnevalt broneerima, sest giid ei saa korraga kõiki vastu võtta. Tavakülastaja võib tulla ka ilma registreerimata. Tagasisidet saab anda nii pabervormil kui ka ruumis oleva QR-koodi kaudu. Küsimused puudutavad muu hulgas seda, millised lood jäid meelde ja millest oleks soov rohkem kuulda."
       },
       {
@@ -91,7 +93,7 @@
         "text": "Kas sama näitus on hiljem internetis täielikult vaadatav?"
       },
       {
-        "speaker": "B",
+        "speaker": "C",
         "text": "Veebiversioonis avaldame vaid valitud fotod ja lühitekstid; kõiki esemeid ega helisalvestisi sinna ei lisata. Pärast näituse lõppu arutame, kas teha uus väljapanek mõnest teisest linnaosast. Selle otsuse juures võtame arvesse külastajate tagasisidet ning ka seda, kas inimesed soovivad meile edaspidi oma mälestusi usaldada."
       },
       {
@@ -100,7 +102,7 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "b8fc1c86dfe60a1b50dd1af0142e94b8456da92cef9300bdb833e969c5c98707"
+    "scriptSha256": "79a6b849885797b8de68a325291e936901974c811d7f73b26dfc9a93e78a10d9"
   },
   "items": [
     {
