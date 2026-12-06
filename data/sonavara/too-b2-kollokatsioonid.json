@@ -1,0 +1,286 @@
+{
+  "id": "too-b2-kollokatsioonid",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Tööelu sõnaühendid",
+    "ru": "Словосочетания в рабочей сфере"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või väljend.",
+    "ru": "Выберите слово или выражение, подходящее по контексту."
+  },
+  "skill": "sonavara",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored practice; independent Claude review and human review pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Enne lepingu allkirjastamist tuleb hoolikalt kaaluda, kas oled valmis sellist vastutust enda peale ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "võtma"
+        },
+        {
+          "id": "b",
+          "text": "panema"
+        },
+        {
+          "id": "c",
+          "text": "pidama"
+        },
+        {
+          "id": "d",
+          "text": "andma"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Vastutust enda peale võtma tähendab kohustuma millegi eest vastutama.",
+        "ru": "Взять на себя ответственность — vastutust enda peale võtma."
+      },
+      "references": [
+        {
+          "sonaveeb": "vastutus"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuigi osapoolte seisukohad erinesid, õnnestus neil lõpuks kompromissile ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "viia"
+        },
+        {
+          "id": "b",
+          "text": "jõuda"
+        },
+        {
+          "id": "c",
+          "text": "tuua"
+        },
+        {
+          "id": "d",
+          "text": "käia"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kompromissile jõudma tähendab leidma mõlemale poolele vastuvõetava lahenduse.",
+        "ru": "Достичь компромисса — kompromissile jõudma."
+      },
+      "references": [
+        {
+          "sonaveeb": "kompromiss"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Juht palus töötajatel uue töökorralduse kohta tagasisidet ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "teha"
+        },
+        {
+          "id": "b",
+          "text": "pidada"
+        },
+        {
+          "id": "c",
+          "text": "anda"
+        },
+        {
+          "id": "d",
+          "text": "seada"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Tagasisidet andma tähendab oma hinnangut või tähelepanekuid edastama.",
+        "ru": "Дать обратную связь — tagasisidet andma."
+      },
+      "references": [
+        {
+          "sonaveeb": "tagasiside"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Kandidaat peab olema valmis oma oskusi pidevalt ___, et muutuvate nõuetega toime tulla.",
+      "options": [
+        {
+          "id": "a",
+          "text": "täitma"
+        },
+        {
+          "id": "b",
+          "text": "kehtestama"
+        },
+        {
+          "id": "c",
+          "text": "sätestama"
+        },
+        {
+          "id": "d",
+          "text": "täiendama"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Oskusi täiendama tähendab olemasolevaid oskusi edasi arendama.",
+        "ru": "Совершенствовать навыки — oskusi täiendama."
+      },
+      "references": [
+        {
+          "sonaveeb": "täiendama"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Töötajate ettepanekuid tuleks otsuse tegemisel arvesse ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "võtta"
+        },
+        {
+          "id": "b",
+          "text": "anda"
+        },
+        {
+          "id": "c",
+          "text": "panna"
+        },
+        {
+          "id": "d",
+          "text": "hoida"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Arvesse võtma tähendab otsustamisel millegagi arvestama.",
+        "ru": "Принять во внимание — arvesse võtma."
+      },
+      "references": [
+        {
+          "sonaveeb": "arvesse võtma"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Ettevõte peab tööohutuse nõudeid ___ ka kiiretel perioodidel.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jälitama"
+        },
+        {
+          "id": "b",
+          "text": "järgima"
+        },
+        {
+          "id": "c",
+          "text": "järeldama"
+        },
+        {
+          "id": "d",
+          "text": "järgnema"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Nõudeid järgima tähendab tegutsema nõuete kohaselt.",
+        "ru": "Соблюдать требования — nõudeid järgima."
+      },
+      "references": [
+        {
+          "sonaveeb": "järgima"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Uue töökoha valikul tasub tähelepanu ___ ka arenguvõimalustele.",
+      "options": [
+        {
+          "id": "a",
+          "text": "esitada"
+        },
+        {
+          "id": "b",
+          "text": "avaldada"
+        },
+        {
+          "id": "c",
+          "text": "pöörata"
+        },
+        {
+          "id": "d",
+          "text": "rakendada"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Tähelepanu pöörama millelegi tähendab seda oluliseks pidama ja märkama.",
+        "ru": "Обратить внимание на что-либо — tähelepanu pöörama millelegi."
+      },
+      "references": [
+        {
+          "sonaveeb": "tähelepanu"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Kui töökoormus kasvab, tuleb ülesanded tähtsuse järjekorda ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pidada"
+        },
+        {
+          "id": "b",
+          "text": "jätta"
+        },
+        {
+          "id": "c",
+          "text": "viia"
+        },
+        {
+          "id": "d",
+          "text": "seada"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Tähtsuse järjekorda seadma tähendab otsustama, mida teha esimesena.",
+        "ru": "Расставить задачи по важности — tähtsuse järjekorda seadma."
+      },
+      "references": [
+        {
+          "sonaveeb": "seadma"
+        }
+      ]
+    }
+  ]
+}
