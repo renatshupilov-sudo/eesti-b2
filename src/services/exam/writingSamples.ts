@@ -1,18 +1,19 @@
-// Original illustrative answers, not official keys or scored model answers.
+// Original AI-authored illustrative answers; human linguistic review pending.
+// Not official keys or scored model answers.
 export const writingSamples: Record<string, string> = {
   'kiri-korteriuhistule-parkimine': `Lugupeetud korteriühistu juhatus!
 
-Olen meie maja elanik ja pöördun teie poole seoses parkimisprobleemiga. Viimastel kuudel on hoovis järjest raskem vaba kohta leida. Eriti keeruline on olukord õhtuti, kui tulen töölt koju. Sageli pean auto jätma majast kaugele, kuigi maksan regulaarselt ühistu arveid.
+Olen meie maja elanik ja pöördun teie poole parkimisprobleemi pärast. Viimastel kuudel on hoovis järjest raskem vaba kohta leida. Eriti keeruline on olukord õhtuti, kui tulen töölt koju. Sageli pean auto jätma majast kaugele, kuigi maksan regulaarselt ühistu arveid.
 
 Minu arvates võiks kõigepealt kaardistada elanike tegeliku parkimiskohtade vajaduse. Seejärel võiks kehtestada elanikele parkimisload ning tähistada külastajatele mõeldud kohad eraldi. Nii oleks võimalik vähendada võõraste autode arvu, ilma et meie külalised peaksid parkimisvõimalusest täielikult loobuma. Samuti soovitan enne muudatuste tegemist arutada lahendusi üldkoosolekul, sest kõigil elanikel peaks olema võimalus oma arvamust avaldada. Vajaduse korral võiks ühistu küsida nõu ka kohalikult omavalitsuselt.
 
-Palun andke kahe nädala jooksul teada, kas juhatus kavatseb seda küsimust järgmisel koosolekul käsitleda. Olen valmis arutelus osalema ja aitama elanike ettepanekuid koguda. Tänan teid ette tähelepanu eest.
+Palun andke kahe nädala jooksul teada, kas juhatus kavatseb seda küsimust järgmisel koosolekul käsitleda. Olen valmis arutelus osalema ja aitama elanike ettepanekuid koguda. Tänan teid tähelepanu eest.
 
 Lugupidamisega
 Mati Tamm`,
   'kiri-koolitusfirmale-kursuse-aeg': `Lugupeetud koolitusfirma esindaja!
 
-Kirjutan seoses eesti keele kursuse ajakava muutmisega. Registreerusin kolmapäeviti toimuvale kursusele, tasusin õppemaksu ning korraldasin oma tööaja vastavalt algsele ajakavale. Laupäeviti töötan aga sageli, mistõttu ei saa ma uue rühma tundides regulaarselt osaleda.
+Kirjutan teile eesti keele kursuse ajakava muudatuse asjus. Registreerusin kolmapäeviti toimuvale kursusele, tasusin õppemaksu ning korraldasin oma tööaja vastavalt algsele ajakavale. Laupäeviti töötan aga sageli, mistõttu ei saa ma uue rühma tundides regulaarselt osaleda.
 
 Mõistan, et väikese rühma tõttu võib muudatus olla vajalik ja leping lubab ajakava muuta. Siiski pean nii hilist teavitamist ebaõiglaseks, sest mul ei ole enam võimalik oma töökorraldust ühe nädalaga ümber teha.
 
@@ -36,4 +37,48 @@ Televisiooni osakaal vähenes samal ajal 24 protsendilt kümnele ja raadio oma s
 Üheks võimalikuks põhjuseks on nutitelefonide laialdasem kasutamine. Teiseks võivad noored eelistada lühikesi videoid ja kiiresti kättesaadavat teavet. Tabelist endast ei saa aga järeldada, miks vastajate harjumused muutusid.
 
 Minu arvates pakub sotsiaalmeedia ühiskonnale nii võimalusi kui ka riske. Selle kaudu jõuab oluline teave kiiresti paljude noorteni ning ka väiksemad organisatsioonid saavad oma sõnumit levitada. Samas ei pruugi kõik jagatud uudised olla usaldusväärsed. Kui inimene loeb ainult ühesuguseid seisukohti, võib tema arusaam ühiskonnast muutuda ühekülgseks. Seetõttu pean oluliseks meediapädevuse õpetamist koolis. Noored peaksid oskama kontrollida allikaid ja võrrelda erinevaid käsitlusi. Samuti võiksid professionaalsed uudisteväljaanded teha oma sisu noortele kättesaadavamaks, säilitades seejuures ajakirjandusliku kvaliteedi.`,
+  'kiri-sobrale-uus-too': `Tere, Kristjan!
+
+Tore, et kirjutasid! Mul läheb üldiselt hästi, kuigi viimane kuu on olnud päris kiire. Otsustasin töökohta vahetada, sest vanas firmas olid mu ülesanded aastaid samad ja ma tahtsin midagi uut õppida. Praeguses töökohas saan rohkem iseseisvalt otsustada ning osalen ka huvitavates projektides.
+
+Kõige rohkem meeldivad mulle kolleegid, kes on olnud algusest peale abivalmid. Raske on aga harjuda uue töökorraldusega, sest korraga tuleb meelde jätta palju infot. Õnneks saan iga nädalaga enesekindlamaks.
+
+Leidsin endale väikese korteri kesklinna lähedal. Nädalavahetustel olen käinud ümbruskonnas jalutamas ja avastanud mõnusa kohviku. Eelmisel nädalal liitusin ka kohaliku võrkpallitrenniga, kus olen juba paar uut tuttavat leidnud. Alguses tundsin vanadest sõpradest puudust, kuid nüüd hakkab linn kodusemaks muutuma.
+
+Tule mulle järgmisel kuul külla! Mulle sobiks teine nädalavahetus. Saaksime koos linna vaadata ja õhtul midagi head süüa. Kui tahad, võid minu juurde ööseks jääda. Anna teada, kas sulle sobib!
+
+Parimat
+Martin`,
+  'kiri-sobrale-eestisse-kolimine': `Tere, Anna!
+
+Mul on hea meel, et kaalute Eestisse kolimist. Minu kogemuse järgi on siin asjaajamine üsna lihtne, sest paljusid teenuseid saab kasutada internetis. Samas võttis mul uute sõprade leidmine oodatust kauem aega.
+
+Sinu abikaasa mure töö leidmise pärast on põhjendatud. Eesti keele oskus on paljudes ametites oluline, kuid mõnes rahvusvahelises ettevõttes saab alguses hakkama ka inglise keelega. Ma ei usu siiski, et keeleoskuseta inimene tingimata üksi jääb. Palju sõltub sellest, kui aktiivselt ta ise suhtlemisvõimalusi otsib.
+
+Soovitan tal juba enne kolimist alustada eesti keele õppimist. Kohale jõudes võiks ta liituda keelekursuse või vestlusklubiga ning käia mõnes huviringis. Samuti tasuks uurida tööpakkumisi ja rääkida võimalike tööandjatega enne lõpliku otsuse tegemist.
+
+Mina soovitaksin teil esmalt paariks nädalaks siia tulla. Nii saaksite koos tutvuda elukoha ja töövõimalustega ning otsustada, kas muutus sobib teile mõlemale. Kiirustada pole vaja.
+
+Kirjuta kindlasti, kui teil tekib küsimusi!
+
+Kallistan
+Liis`,
+  'arutlus-neljapaevane-toonadal': `Neljapäevase töönädala üle arutatakse üha rohkem. Kuigi lühem töönädal tundub töötajatele ahvatlev, tuleb enne selle kasutuselevõttu hinnata ka ettevõtete võimalusi.
+
+Üks oluline eelis on parem tasakaal töö ja eraelu vahel. Täiendav vaba päev võimaldaks inimestel rohkem puhata, perega aega veeta või õppida. Teiseks võib puhanud töötaja olla keskendunum ja teha sama töö ära lühema ajaga. Ettevõtted võiksid seeläbi vähendada töötajate lahkumist.
+
+Samas ei ole kõiki ülesandeid võimalik kiiremini täita. Kui tööaeg väheneb, kuid teenuse maht jääb samaks, võib ettevõttel tekkida vajadus palgata lisatöötajaid. See suurendab kulusid. Teiseks võib nelja päeva sisse surutud töökoormus põhjustada hoopis rohkem stressi, kui töökorraldust ei muudeta.
+
+Neljapäevane töönädal võiks sobida näiteks tarkvaraarendajatele ja teistele spetsialistidele, kelle tööd saab hinnata tulemuste järgi. Haiglates, kauplustes ja ühistranspordis tuleb aga tagada teenuse kättesaadavus ka viiendal päeval. Seal oleks vaja hoolikalt kavandatud vahetusi ja piisavalt töötajaid.
+
+Minu arvates võiksid Eesti ettevõtted alustada vabatahtlikest katseprojektidest. Katse ajal tuleks mõõta nii töö tulemusi kui ka töötajate heaolu ja kulusid. Kui tulemused on head, saab muudatust laiendada. Kokkuvõttes ei peaks neljapäevane töönädal olema kõigile kohustuslik, vaid sõltuma töö iseloomust ja tegelikest võimalustest.`,
+  'arutlus-vaheaasta-enne-ulikooli': `Pärast gümnaasiumi seisavad noored sageli keerulise erialavaliku ees. Mõne jaoks võib vaheaasta olla mõistlik võimalus oma tulevikuplaanides selgusele jõuda, kuid see ei sobi tingimata kõigile.
+
+Vaheaasta üks eelis on võimalus saada töökogemust. Noor saab paremini aru, millised ülesanded talle meeldivad ja milliseid oskusi tööturul vajatakse. Teiseks võib vabatahtlik töö või välismaal elamine arendada iseseisvust ning aidata õppida võõrkeeli. Sellised kogemused võivad toetada teadlikumat erialavalikut.
+
+Teisalt võib pikk paus muuta õpingute jätkamise keeruliseks. Kui noor harjub regulaarse sissetulekuga, ei pruugi ta enam soovida üliõpilasena väiksema eelarvega hakkama saada. Lisaks pole kõigil peredel võimalik rahastada reisimist või tasustamata vabatahtlikku tööd. Seetõttu võivad vaheaasta võimalused sõltuda majanduslikust olukorrast.
+
+Õppimisharjumuste kadumist saaks minu arvates vältida selge plaaniga. Noor võiks enne vaheaasta algust määrata kindlaks ülikooli kandideerimise tähtajad ning läbida aasta jooksul mõne kursuse. Nii säiliks seos õppimisega ja oleks lihtsam hiljem õpingute juurde naasta.
+
+Mina toetaksin vaheaasta pidamist juhul, kui noorel on läbimõeldud eesmärk ja realistlik eelarve. Kui sobiv eriala on juba leitud ja õppimiseks on motivatsiooni, pole pausi tingimata vaja. Kokkuvõttes peaks otsus lähtuma noore vajadustest, mitte sõprade valikutest või ühiskondlikust survest.`,
 };

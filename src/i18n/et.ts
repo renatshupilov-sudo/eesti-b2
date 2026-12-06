@@ -21,7 +21,7 @@ export const et = {
     writingTitle: 'Kirjutamise proovieksam',
     writingIntro: '80 minutit, kaks ülesannet: kiri (umbes 140 sõna) ja andmete kokkuvõte koos arvamusega (umbes 180 sõna).',
     writingNoScore: 'Automaatset hinnet ei anta. Pärast esitamist saad oma teksti ise kontrollida.',
-    writingSample: 'Näidistekst (mitte ametlik vastus)',
+    writingSample: 'Autori näidistekst (mitte ametlik vastus)',
     writingHistory: 'Kirjutamise proovieksami katsed',
     listeningPlayback: 'B2-eksamil kõlavad lühitekstid üks kord ning ülesanded 2–4 kaks korda. Harjutamisel saad heli ise juhtida.',
     listeningTitle: 'Kuulamise proovieksam',
