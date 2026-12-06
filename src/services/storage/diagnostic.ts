@@ -28,14 +28,14 @@ export function diagnosticTasks(pool: readonly Exercise[] = exercises): Exercise
     return task;
   });
 }
-const runSchema = z.object({
+export const diagnosticRunSchema = z.object({
   version: z.literal(DIAGNOSTIC_VERSION),
   startedAt: z.number().finite(),
   completedAt: z.number().finite(),
   records: z.array(attemptRecordSchema).length(BLUEPRINT.length),
 }).refine(r => r.completedAt >= r.startedAt && r.records.every((a,i) => a.exerciseId === BLUEPRINT[i]?.id));
-export type DiagnosticRun = z.infer<typeof runSchema>;
-const storeSchema = z.object({ version: z.literal(DIAGNOSTIC_VERSION), history: z.array(runSchema) });
+export type DiagnosticRun = z.infer<typeof diagnosticRunSchema>;
+const storeSchema = z.object({ version: z.literal(DIAGNOSTIC_VERSION), history: z.array(diagnosticRunSchema) });
 export function loadDiagnostics(storage: Storage = localStorage): DiagnosticRun[] {
   const raw = storage.getItem(DIAGNOSTIC_KEY);
   if (!raw) return [];
@@ -44,7 +44,7 @@ export function loadDiagnostics(storage: Storage = localStorage): DiagnosticRun[
 export function saveDiagnostic(run: DiagnosticRun, storage: Storage = localStorage) {
   const history = loadDiagnostics(storage);
   if (history.some(r => r.startedAt === run.startedAt)) return;
-  storage.setItem(DIAGNOSTIC_KEY, JSON.stringify({ version: DIAGNOSTIC_VERSION, history: [...history, runSchema.parse(run)] }));
+  storage.setItem(DIAGNOSTIC_KEY, JSON.stringify({ version: DIAGNOSTIC_VERSION, history: [...history, diagnosticRunSchema.parse(run)] }));
 }
 export function finishDiagnostic(tasks: readonly Exercise[], answers: Record<string, Responses>, startedAt: number, completedAt = Date.now()): DiagnosticRun {
   const date = new Date(completedAt).toISOString();
@@ -53,7 +53,7 @@ export function finishDiagnostic(tasks: readonly Exercise[], answers: Record<str
     return { exerciseId: e.id, exerciseVersion: e.version, exerciseType: e.type, skill: e.skill, grammar: e.grammar,
       topic: e.topic, date, total: s.total, correct: s.correct, incorrect: s.incorrect, unanswered: s.unanswered, unverified: s.unverified };
   });
-  return runSchema.parse({ version: DIAGNOSTIC_VERSION, startedAt, completedAt, records });
+  return diagnosticRunSchema.parse({ version: DIAGNOSTIC_VERSION, startedAt, completedAt, records });
 }
 export function diagnosticScores(history: readonly DiagnosticRun[], practice: readonly AttemptRecord[] = []) {
   // Retakes are history, not fresh evidence. Earlier ordinary practice takes precedence.

@@ -295,6 +295,25 @@ export const et = {
     "start": "Alusta kontrolli",
     "unavailable": "Avaldatud harjutust ei ole."
   },
+  backup: {
+    "title": "Varukoopia",
+    "note": "Ekspordi kõik selle rakenduse kohalikud andmed JSON-failina. Fail võib sisaldada sinu kirjutatud tekste; hoia seda turvaliselt.",
+    "export": "Ekspordi",
+    "import": "Impordi JSON-fail",
+    "downloadRollback": "Laadi eelnev varukoopia alla",
+    "restore": "Taasta eelnev varukoopia",
+    "recovered": "Kohalikud andmed olid osaliselt või täielikult vigased. Algandmed on säilitatud taastamiseks.",
+    "downloadRaw": "Laadi algandmed alla",
+    "error": "Andmete lugemine või salvestamine ebaõnnestus. Kontrolli faili ja vaba salvestusruumi.",
+    "preview": "Impordi eelvaade",
+    "created": "Faili kuupäev",
+    "summary": "Katseid: {attempts}; vigu: {mistakes}; esimesi katseid: {first}.",
+    "skipped": "Vahele jäetud kirjeid: {count}",
+    "replaceWarning": "Import asendab kohalikud andmed. Enne asendamist salvestatakse praeguste andmete varukoopia.",
+    "continue": "Jätka importimist",
+    "confirm": "Kas asendada praegused andmed?",
+    "replace": "Asenda andmed"
+  },
   progress: {
     topicHistoryNote: 'Vanad mitme grammatikateemaga katsed jäävad üldstatistikasse, kuid neid ei jagata teemade vahel, sest üksikvastuste tulemused puuduvad.',
     firstAttempt: 'Esimene katse',
