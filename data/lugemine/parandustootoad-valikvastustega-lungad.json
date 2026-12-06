@@ -35,7 +35,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} vana triikraud või rebenenud jope prügikasti visata, proovitakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus ja osalemine on tasuta, {{g2}} annetusi võetakse hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
+      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} vana triikraud või rebenenud jope prügikasti visata, proovitakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus. Osalemise eest ei pea maksma, {{g2}} annetusi võetakse siiski hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
       "gaps": [
         {
           "id": "g1",
@@ -59,14 +59,14 @@
             "kuigi"
           ],
           "options": [
-            "sest",
-            "nii et",
-            "kuna",
+            "ilma et",
+            "selle asemel et",
+            "nagu",
             "kuigi"
           ],
           "explanation": {
-            "et": "Laused on vastanduses: osalemine on tasuta, aga raha võib soovi korral anda. Vastandust väljendab „kuigi“. „Sest“ ja „kuna“ näitavad põhjust, „nii et“ tagajärge – annetused ei ole tasuta osalemise põhjus ega tagajärg.",
-            "ru": "Части противопоставлены: участие бесплатное, но деньги можно дать по желанию. Противопоставление выражает «kuigi» (хотя). «Sest», «kuna» — причина, «nii et» — следствие; они здесь не подходят по смыслу."
+            "et": "Laused on vastanduses (seda toetab ka „siiski“): maksma ei pea, aga annetusi võetakse vastu. „Kuigi“ + kindla kõneviisi vorm (võetakse) on õige. „Ilma et“ nõuaks tingivat kõneviisi (võetaks), „selle asemel et“ da-tegevusnime, „nagu“ väljendab võrdlust.",
+            "ru": "Части противопоставлены (это подчёркивает и «siiski»): платить не нужно, но пожертвования принимают. «Kuigi» + изъявительное наклонение (võetakse) — верно. «Ilma et» требует условного наклонения (võetaks), «selle asemel et» — da-инфинитива, «nagu» выражает сравнение."
           }
         }
       ]

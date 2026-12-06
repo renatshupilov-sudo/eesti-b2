@@ -74,7 +74,7 @@
     },
     {
       "id": "p2",
-      "text": "Kõik ei võtnud uudist vastu {{g3}}. Mõned lapsevanemad kartsid, et taimetoidust ei saa kasvav laps piisavalt valku ja rauda. Osa vanemaid aga leidis, et muutus on ammu oodatud. Kooli toitlustusjuht {{g4}} need mured tõsiselt ja koostas menüü koos toitumisnõustajaga. Valguallikana kasutatakse näiteks läätsi, ube ja kikerherneid, mida varem {{g5}} koolimenüüs harva.",
+      "text": "Kõik ei võtnud uudist vastu {{g3}}. Mõned lapsevanemad kartsid, et taimetoidust ei saa kasvav laps piisavalt valku ja rauda. Osa vanemaid aga leidis, et muutus on ammu oodatud. Kooli toitlustusjuht {{g4}} need mured tõsiselt ja koostas menüü koos toitumisnõustajaga. Valguallikana kasutatakse näiteks läätsi, ube ja kikerherneid, mida enne muudatust {{g5}} koolimenüüs harva.",
       "gaps": [
         {
           "id": "g3",
@@ -120,8 +120,8 @@
             "nähes"
           ],
           "explanation": {
-            "et": "Tegijat ei ole nimetatud ja „varem“ näitab minevikku, seega umbisikuline lihtminevik: nähti. „Nähakse“ on olevik, „nähtud“ vajaks abiverbi (oli nähtud), „nähes“ ei saa olla kõrvallause öeldis.",
-            "ru": "Деятель не назван, «varem» указывает на прошлое, поэтому безличное прошедшее: nähti. «Nähakse» — настоящее время, «nähtud» требует вспомогательного глагола, «nähes» не может быть сказуемым."
+            "et": "Tegijat ei ole nimetatud ja „enne muudatust“ näitab minevikku, seega umbisikuline lihtminevik: nähti. „Nähakse“ on olevik, „nähtud“ vajaks abiverbi (oli nähtud), „nähes“ ei saa olla kõrvallause öeldis.",
+            "ru": "Деятель не назван, «enne muudatust» указывает на прошлое, поэтому безличное прошедшее: nähti. «Nähakse» — настоящее время, «nähtud» требует вспомогательного глагола, «nähes» не может быть сказуемым."
           }
         }
       ]
