@@ -1,3 +1,4 @@
+import { classifyAttempts, splitAttempts } from './firstAttempts';
 import { defaultState, mistakeId, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
 import { attemptRecordSchema, mistakeRecordSchema } from './records';
 import type { Lang } from '../../types/content';
@@ -59,11 +60,18 @@ export function migrateWithStatus(raw: unknown, fallbackLang: Lang = 'et'): Load
   const theme =
     settings.theme === 'light' || settings.theme === 'dark' || settings.theme === 'system' ? settings.theme : 'system';
 
+  const all = sanitizeAttempts(data.attempts, false);
+  const archived = sanitizeAttempts(data.firstAttempts, false);
+  const firstAttempts = splitAttempts([...archived, ...all]).first.map(a => ({ ...a, firstAttempt: true }));
+  const classified = classifyAttempts(all);
+  const firstById = new Map(firstAttempts.map(a => [a.exerciseId, a]));
+  const attempts = classified.map(a => ({ ...a, firstAttempt: a.firstAttempt === true && firstById.get(a.exerciseId)?.date === a.date }));
   return {
     state: {
       schemaVersion: STORAGE_SCHEMA_VERSION,
       settings: { lang, theme },
-      attempts: sanitizeAttempts(data.attempts),
+      attempts: attempts.slice(-MAX_ATTEMPTS),
+      ...(firstAttempts.length ? { firstAttempts } : {}),
       mistakes: sanitizeMistakes(data.mistakes),
     },
     status: 'ok',
@@ -76,14 +84,14 @@ export function migrate(raw: unknown, fallbackLang: Lang = 'et'): StoredState {
 }
 
 /** Keeps only well-formed attempt records (bounded to MAX_ATTEMPTS, newest kept). */
-export function sanitizeAttempts(raw: unknown): AttemptRecord[] {
+export function sanitizeAttempts(raw: unknown, bounded = true): AttemptRecord[] {
   if (!Array.isArray(raw)) return [];
   const valid: AttemptRecord[] = [];
   for (const item of raw) {
     const r = attemptRecordSchema.safeParse(item);
     if (r.success) valid.push(r.data);
   }
-  return valid.slice(-MAX_ATTEMPTS);
+  return bounded ? valid.slice(-MAX_ATTEMPTS) : valid;
 }
 
 /**

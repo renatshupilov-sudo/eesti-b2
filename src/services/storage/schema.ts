@@ -34,6 +34,8 @@ export interface AttemptRecord {
   unanswered: number;
   /** Optional for backward compatibility with older LocalStorage attempts. */
   unverified?: number;
+  /** False persists even after the first record rolls out of bounded history. */
+  firstAttempt?: boolean;
 }
 
 /** A wrong answer, aggregated per exercise slot. */
@@ -70,6 +72,8 @@ export interface StoredState {
   settings: Settings;
   attempts: AttemptRecord[];
   mistakes: Record<string, MistakeRecord>;
+  /** First checks retained independently of the bounded recent history. */
+  firstAttempts?: AttemptRecord[];
 }
 
 export function defaultState(lang: Lang = 'et'): StoredState {

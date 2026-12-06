@@ -1,3 +1,4 @@
+import { attemptAccuracy } from '../services/storage/stats';
 import { useAppState } from '../hooks/useAppState';
 import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt, loc } from '../i18n';
@@ -9,9 +10,10 @@ import { Card, LinkButton, PageTitle } from '../components/ui';
 /** Personal training: a plan built from the learner's own open mistakes and weak grammar topics. */
 export function TrainingPage() {
   const { t, lang, state } = useAppState();
+  const accuracy = attemptAccuracy(state.attempts, state.firstAttempts);
   const mistakes = Object.values(state.mistakes);
-  const plan = trainingPlan(state.attempts, mistakes, exercises);
-  const weak = weakCategories(state.attempts, mistakes);
+  const plan = trainingPlan(state.attempts, mistakes, exercises, 6, state.firstAttempts);
+  const weak = weakCategories(state.firstAttempts ?? state.attempts, mistakes);
   const nameOf = (id: string) => {
     const n = grammarName(id);
     return n ? loc(n, lang) : id;
@@ -24,6 +26,7 @@ export function TrainingPage() {
   return (
     <div className="space-y-8">
       <PageTitle lead={t.training.intro}>{t.training.title}</PageTitle>
+      <Card><p>{t.progress.firstNote}</p><p>{t.progress.firstAccuracy}: <strong data-testid="first-accuracy">{accuracy.first.percent === null ? '—' : `${accuracy.first.percent}%`}</strong></p><p>{t.progress.repeatAccuracy}: <strong data-testid="repeat-accuracy">{accuracy.repeats.percent === null ? '—' : `${accuracy.repeats.percent}%`}</strong></p></Card>
 
       <section aria-labelledby="training-plan-title">
         <h2 id="training-plan-title" className="mb-3 text-xl font-semibold">{t.training.planTitle}</h2>

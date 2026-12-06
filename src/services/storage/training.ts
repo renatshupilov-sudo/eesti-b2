@@ -1,3 +1,4 @@
+import { splitAttempts } from './firstAttempts';
 import type { Exercise } from '../../types/content';
 import type { AttemptRecord, MistakeRecord } from './schema';
 import { isResolved } from './progress';
@@ -77,7 +78,7 @@ export function weakCategories(attempts: readonly AttemptRecord[], mistakes: rea
   const weak: string[] = problemCategories(mistakes, 10)
     .map((p) => p.id)
     .filter((id) => !id.startsWith('topic:'));
-  const lowPercent = [...statsByGrammar(attempts)]
+  const lowPercent = [...statsByGrammar(splitAttempts(attempts).first)]
     .filter(([, v]) => v.percent !== null && v.percent < WEAK_PERCENT)
     .sort((a, b) => (a[1].percent ?? 0) - (b[1].percent ?? 0))
     .map(([id]) => id);
@@ -111,6 +112,7 @@ export function trainingPlan(
   mistakes: readonly MistakeRecord[],
   available: readonly Exercise[],
   limit = 6,
+  firstAttempts?: readonly AttemptRecord[],
 ): PlanItem[] {
   const ids = new Set(available.map((e) => e.id));
   const plan: PlanItem[] = [];
@@ -132,10 +134,10 @@ export function trainingPlan(
     used.add(exerciseId);
   }
 
-  const weak = weakCategories(attempts, mistakes);
+  const weak = weakCategories(firstAttempts ?? attempts, mistakes);
 
   const lastTried = new Map<string, string>();
-  for (const a of attempts) {
+  for (const a of [...(firstAttempts ?? []), ...attempts]) {
     const prev = lastTried.get(a.exerciseId);
     if (!prev || a.date > prev) lastTried.set(a.exerciseId, a.date);
   }

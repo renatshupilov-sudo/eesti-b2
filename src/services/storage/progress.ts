@@ -1,3 +1,4 @@
+import { splitAttempts } from './firstAttempts';
 import type { Exercise } from '../../types/content';
 import type { SlotResult } from '../../engine/evaluate';
 import { summarize } from '../../engine/evaluate';
@@ -20,7 +21,10 @@ export function recordAttempt(
 ): StoredState {
   const date = now.toISOString();
   const s = summarize(results);
+  const firstAttempts = state.firstAttempts ?? splitAttempts(state.attempts).first;
+  const firstAttempt = !firstAttempts.some(a => a.exerciseId === exercise.id) && !state.attempts.some(a => a.exerciseId === exercise.id);
   const attempt: AttemptRecord = {
+    firstAttempt,
     exerciseId: exercise.id,
     exerciseVersion: exercise.version,
     exerciseType: exercise.type,
@@ -84,7 +88,7 @@ export function recordAttempt(
     // Unverified answers do not create or resolve mistakes and do not alter existing records.
   }
 
-  return { ...state, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
+  return { ...state, firstAttempts: firstAttempt ? [...firstAttempts, attempt] : firstAttempts, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
 }
 
 /** True when the exercise was edited after this mistake was recorded (or the version is unknown). */
@@ -97,5 +101,5 @@ export function isResolved(m: MistakeRecord): boolean {
 }
 
 export function resetProgress(state: StoredState): StoredState {
-  return { ...state, attempts: [], mistakes: {} };
+  return { ...state, attempts: [], firstAttempts: [], mistakes: {} };
 }

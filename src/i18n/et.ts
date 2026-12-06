@@ -264,6 +264,9 @@ export const et = {
     expectedOld: 'Õige vastus harjutuse vanas versioonis',
   },
   progress: {
+    firstAccuracy: 'Esimese katse täpsus',
+    repeatAccuracy: 'Korduskatsete täpsus',
+    firstNote: 'Oskuste, grammatika ja nädalate näitajad põhinevad esimestel säilinud katsetel. Kordused on eraldi; varem kustunud ajalugu ei saa taastada.',
     title: 'Minu edusammud',
     intro: 'Statistika põhineb ainult sinu tegelikel vastustel selles brauseris.',
     empty: 'Sul ei ole veel ühtegi tulemust. Edusammud ilmuvad siia pärast esimest kontrollitud harjutust.',

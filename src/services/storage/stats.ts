@@ -1,3 +1,4 @@
+import { splitAttempts } from './firstAttempts';
 import type { Skill } from '../../types/content';
 import type { AttemptRecord, MistakeRecord } from './schema';
 
@@ -9,7 +10,7 @@ export interface Totals {
   percent: number | null;
 }
 
-function totals(attempts: readonly AttemptRecord[]): Totals {
+export function totals(attempts: readonly AttemptRecord[]): Totals {
   const answers = attempts.reduce((n, a) => n + a.total - (a.unverified ?? 0), 0);
   const correct = attempts.reduce((n, a) => n + a.correct, 0);
   return {
@@ -19,6 +20,11 @@ function totals(attempts: readonly AttemptRecord[]): Totals {
     correct,
     percent: answers === 0 ? null : Math.round((correct / answers) * 100),
   };
+}
+
+export function attemptAccuracy(attempts: readonly AttemptRecord[], archive?: readonly AttemptRecord[]) {
+  const split = splitAttempts(attempts);
+  return { first: totals(archive ?? split.first), repeats: totals(split.repeats) };
 }
 
 export function overallStats(attempts: readonly AttemptRecord[]): Totals {
