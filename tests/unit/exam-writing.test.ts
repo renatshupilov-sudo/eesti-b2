@@ -1,9 +1,18 @@
 import { describe, expect, it } from 'vitest';
-import { getWritingTask } from '../../src/services/content/writingTasks';
+import { getWritingTask, writingTasks, countWords, wordBand } from '../../src/services/content/writingTasks';
 import { writingSamples } from '../../src/services/exam/writingSamples';
 import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, submit, remainingMs, WRITING_DURATION_MS, WRITING_SESSION_KEY } from '../../src/services/exam/writingSession';
 
 describe('writing exam', () => {
+  it('provides a sample in the advisory word band for every writing task', () => {
+    expect(Object.keys(writingSamples).sort()).toEqual(writingTasks.map(task => task.id).sort());
+    for (const task of writingTasks) {
+      const band = wordBand(task.targetWords);
+      const words = countWords(writingSamples[task.id]!);
+      expect(words, task.id).toBeGreaterThanOrEqual(band.min);
+      expect(words, task.id).toBeLessThanOrEqual(band.max);
+    }
+  });
   it('selects two required tasks and rotates on retry', () => {
     const s = startWriting(1000);
     expect(s.taskIds.map(id => getWritingTask(id)?.kind)).toEqual(['poolametlik-kiri', 'kokkuvote-arvamus']);
