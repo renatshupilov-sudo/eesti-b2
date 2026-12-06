@@ -35,7 +35,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} vana triikraud või rebenenud jope prügikasti visata, proovitakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus ja osalemine on {{g2}}, kuigi annetusi võetakse hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
+      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} vana triikraud või rebenenud jope prügikasti visata, proovitakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus ja osalemine on tasuta, {{g2}} annetusi võetakse hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
       "gaps": [
         {
           "id": "g1",
@@ -43,9 +43,9 @@
             "selle asemel et"
           ],
           "options": [
-            "selle asemel et",
             "selle tõttu et",
             "seepärast et",
+            "selle asemel et",
             "kuna"
           ],
           "explanation": {
@@ -56,17 +56,17 @@
         {
           "id": "g2",
           "answers": [
-            "tasuta"
+            "kuigi"
           ],
           "options": [
-            "tasuta",
-            "tasuline",
-            "kohustuslik",
-            "piiratud"
+            "sest",
+            "nii et",
+            "kuna",
+            "kuigi"
           ],
           "explanation": {
-            "et": "„Kuigi annetusi võetakse vastu“ on vastandus: osalemise eest ei pea maksma, aga raha võib soovi korral anda. Seega tasuta.",
-            "ru": "«Хотя пожертвования принимают» — противопоставление: платить не нужно, но деньги можно дать по желанию. Значит, tasuta (бесплатно)."
+            "et": "Laused on vastanduses: osalemine on tasuta, aga raha võib soovi korral anda. Vastandust väljendab „kuigi“. „Sest“ ja „kuna“ näitavad põhjust, „nii et“ tagajärge – annetused ei ole tasuta osalemise põhjus ega tagajärg.",
+            "ru": "Части противопоставлены: участие бесплатное, но деньги можно дать по желанию. Противопоставление выражает «kuigi» (хотя). «Sest», «kuna» — причина, «nii et» — следствие; они здесь не подходят по смыслу."
           }
         }
       ]
@@ -81,8 +81,8 @@
             "soovivad"
           ],
           "options": [
-            "soovivad",
             "soovides",
+            "soovivad",
             "soovinud",
             "soovima"
           ],
@@ -97,13 +97,13 @@
             "mitte"
           ],
           "options": [
-            "mitte",
             "ei",
+            "mitte",
             "ega",
             "pole"
           ],
           "explanation": {
-            "et": "Püsiv konstruktsioon „mitte ainult …, vaid ka …“. „Ei“ ja „pole“ vajaksid öeldist, „ega“ ühendab eitavaid lauseosi.",
+            "et": "Püsiv konstruktsioon „mitte ainult …, vaid ka …“. „Ei“ on eitav abisõna pöördelise verbi juures, „pole“ on verbi olema eitav vorm, „ega“ ühendab eitavaid lauseosi – ükski neist ei sobi siia.",
             "ru": "Устойчивая конструкция «mitte ainult …, vaid ka …» = «не только …, но и …»."
           }
         },
@@ -113,9 +113,9 @@
             "enesekindlamalt"
           ],
           "options": [
-            "enesekindlamalt",
             "enesekindlam",
             "enesekindlamaid",
+            "enesekindlamalt",
             "enesekindlaim"
           ],
           "explanation": {
@@ -127,22 +127,22 @@
     },
     {
       "id": "p3",
-      "text": "Korraldajate jaoks ei ole töötubade eesmärk {{g6}} raha säästmine. Olulisem on vähendada jäätmete hulka ja muuta inimeste suhtumist asjadesse. Kui seade on {{g7}} parandatud, kasutatakse seda sageli veel mitu aastat. Samas tunnistavad vabatahtlikud, et kõike ei õnnestu päästa: paljud tänapäevased seadmed on ehitatud nii, et neid on peaaegu võimatu lahti {{g8}}, ning varuosi eraldi ei müüda. Kõige sagedamini tuuakse parandada riideid, laualampe ja väikeseid köögiseadmeid.",
+      "text": "Raha säästmine on küll üks põhjus, kuid korraldajate jaoks ei ole see töötubade {{g6}} eesmärk. Olulisem on vähendada jäätmete hulka ja muuta inimeste suhtumist asjadesse. Kui seade on {{g7}} parandatud, kasutatakse seda sageli veel mitu aastat. Samas tunnistavad vabatahtlikud, et kõike ei õnnestu päästa: paljud tänapäevased seadmed on ehitatud nii, et neid on peaaegu võimatu lahti {{g8}}, ning varuosi eraldi ei müüda. Kõige sagedamini tuuakse parandada riideid, laualampe ja väikeseid köögiseadmeid.",
       "gaps": [
         {
           "id": "g6",
           "answers": [
-            "ainult"
+            "ainus"
           ],
           "options": [
             "ainult",
-            "isegi",
-            "juba",
-            "alles"
+            "üksi",
+            "üksnes",
+            "ainus"
           ],
           "explanation": {
-            "et": "Järgmine lause „Olulisem on …“ näitab, et raha säästmine on üks eesmärk, kuid mitte ainus: ei ole ainult raha säästmine.",
-            "ru": "Следующее предложение «Важнее …» показывает: экономия денег — не единственная цель. Ei ole ainult = не только."
+            "et": "Nimisõna „eesmärk“ ees on vaja omadussõna: ainus eesmärk (= ainuke). „Ainult“ ja „üksnes“ on määrsõnad ega saa olla nimisõna täiendina selles kohas, „üksi“ tähendab „ilma teisteta“.",
+            "ru": "Перед существительным «eesmärk» нужно прилагательное: ainus eesmärk (единственная цель). «Ainult», «üksnes» — наречия («только»), «üksi» — «в одиночку»."
           }
         },
         {
@@ -167,8 +167,8 @@
             "võtta"
           ],
           "options": [
-            "võtta",
             "võtma",
+            "võtta",
             "võttes",
             "võtnud"
           ],
@@ -189,10 +189,10 @@
             "toetavad"
           ],
           "options": [
-            "toetavad",
             "toetuvad",
             "toetama",
-            "toetades"
+            "toetades",
+            "toetavad"
           ],
           "explanation": {
             "et": "Lause vajab öeldist ja sihitist: korraldajad toetavad muudatusi. „Toetuma“ nõuab alaleütlevat (millele), teised vormid ei ole öeldised.",
@@ -205,10 +205,10 @@
             "jõustunud"
           ],
           "options": [
-            "jõustunud",
             "jõustuma",
             "jõustuvad",
-            "jõustumine"
+            "jõustumine",
+            "jõustunud"
           ],
           "explanation": {
             "et": "Täisminevik: on jõustunud (= on hakanud kehtima). Teised vormid ei sobi „on“ järele.",
@@ -221,14 +221,14 @@
             "säästlikumat"
           ],
           "options": [
-            "säästlikumat",
             "säästlikum",
+            "säästlikumat",
             "säästlikuma",
             "säästlikumalt"
           ],
           "explanation": {
-            "et": "„Tähendab“ järel on osasihitis: tähendab säästlikumat tarbimist. Omadussõna ühildub nimisõnaga osastavas.",
-            "ru": "После «tähendab» — частичный объект в партитиве: säästlikumat tarbimist; прилагательное согласуется."
+            "et": "Selles lauses on sihitis „tarbimist“ osastavas (nagu ka „vähem prügi“ on hulga väljendus). Omadussõna ühildub: säästlikumat tarbimist.",
+            "ru": "Здесь дополнение «tarbimist» стоит в партитиве; прилагательное согласуется: säästlikumat tarbimist."
           }
         },
         {
@@ -237,9 +237,9 @@
             "toimub"
           ],
           "options": [
-            "toimub",
             "toimib",
             "tekib",
+            "toimub",
             "juhtub"
           ],
           "explanation": {

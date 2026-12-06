@@ -44,8 +44,8 @@
             "valida"
           ],
           "options": [
-            "valida",
             "valima",
+            "valida",
             "valides",
             "valinud"
           ],
@@ -66,7 +66,7 @@
             "selgitama"
           ],
           "explanation": {
-            "et": "„Välja selgitama“ = teada saama. Lauses on täisminevik („oli korraldanud ja selgitanud“). „Seletama“ ei moodusta „välja“-ühendit selles tähenduses, „selguma“ on sihitu.",
+            "et": "„Välja selgitama“ = teada saama. Lauses on enneminevik („oli korraldanud ja selgitanud“). „Seletama“ ei moodusta „välja“-ühendit selles tähenduses, „selguma“ on sihitu.",
             "ru": "«Välja selgitama» = выяснить. Плюсквамперфект: oli korraldanud ja selgitanud. «Seletama» = объяснять, «selguma» — непереходный."
           }
         }
@@ -98,9 +98,9 @@
             "võttis"
           ],
           "options": [
-            "võttis",
             "pidas",
             "tegi",
+            "võttis",
             "andis"
           ],
           "explanation": {
@@ -115,13 +115,13 @@
           ],
           "options": [
             "nähti",
-            "nägi",
+            "nähakse",
             "nähtud",
-            "näeb"
+            "nähes"
           ],
           "explanation": {
-            "et": "Tegijat ei ole nimetatud, seega umbisikuline minevik: nähti. „Nägi“ vajaks alust, „näeb“ on olevik, kuid tegevus oli varem.",
-            "ru": "Деятель не назван, поэтому безличное прошедшее: nähti. «Nägi» требует подлежащего, «näeb» — настоящее время."
+            "et": "Tegijat ei ole nimetatud ja „varem“ näitab minevikku, seega umbisikuline lihtminevik: nähti. „Nähakse“ on olevik, „nähtud“ vajaks abiverbi (oli nähtud), „nähes“ ei saa olla kõrvallause öeldis.",
+            "ru": "Деятель не назван, «varem» указывает на прошлое, поэтому безличное прошедшее: nähti. «Nähakse» — настоящее время, «nähtud» требует вспомогательного глагола, «nähes» не может быть сказуемым."
           }
         }
       ]
@@ -142,7 +142,7 @@
             "kõige"
           ],
           "explanation": {
-            "et": "Võrdlus „… kui varem“ vajab keskvõrret: rohkem. „Rohkesti“ ja „palju“ ei moodusta võrdlust „kui“-ga, „kõige“ on ülivõrre.",
+            "et": "Võrdlus „… kui varem“ vajab keskvõrret: rohkem. „Rohkesti“ ja „palju“ ei moodusta võrdlust „kui“-ga, „kõige“ on analüütilise ülivõrde osa (kõige rohkem) ega sobi „kui“-võrdlusesse.",
             "ru": "Сравнение «… kui varem» требует сравнительной степени: rohkem (больше)."
           }
         },
@@ -152,8 +152,8 @@
             "teha"
           ],
           "options": [
-            "teha",
             "tegema",
+            "teha",
             "tehes",
             "tehtud"
           ],
@@ -168,8 +168,8 @@
             "sooja"
           ],
           "options": [
-            "sooja",
             "soe",
+            "sooja",
             "soojast",
             "soojaks"
           ],
@@ -182,7 +182,7 @@
     },
     {
       "id": "p4",
-      "text": "Õpilasesinduse esimees on tulemusega rahul, kuid {{g9}}, et katse ei ole veel lõppenud. Tema sõnul on oluline, et otsuseid ei tehtaks õpilaste {{g10}}. Kevadel korraldatakse uus küsitlus ja selle põhjal otsustatakse, kas taimetoidupäevi jääb kaks või {{g11}} neid veelgi. Tema hinnangul on kõige suurem saavutus see, et õpilased on hakanud toidu teemal julgemalt kaasa rääkima. Igal juhul arutatakse koolisööklas toidu üle sagedamini {{g12}} kunagi varem.",
+      "text": "Õpilasesinduse esimees on tulemusega rahul, kuid ta {{g9}}, et katse ei ole veel lõppenud. Tema sõnul on oluline, et otsuseid ei tehtaks õpilaste {{g10}}. Kevadel korraldatakse uus küsitlus ja selle põhjal otsustatakse, kas taimetoidupäevi jääb kaks või {{g11}} neid veelgi. Tema hinnangul on kõige suurem saavutus see, et õpilased on hakanud toidu teemal julgemalt kaasa rääkima. Igal juhul arutatakse koolisööklas toidu üle sagedamini {{g12}} kunagi varem.",
       "gaps": [
         {
           "id": "g9",
@@ -190,14 +190,14 @@
             "rõhutab"
           ],
           "options": [
-            "rõhutab",
             "rõhub",
             "rõhutatakse",
-            "rõhuks"
+            "rõhutab",
+            "rõhutav"
           ],
           "explanation": {
-            "et": "„Rõhutama, et …“ = eriti esile tooma. „Rõhuma“ = suruma; „rõhutatakse“ ei sobi, sest alus on „esimees“.",
-            "ru": "«Rõhutama, et …» = подчёркивать. «Rõhuma» = давить; безличная форма не подходит к подлежащему «esimees»."
+            "et": "Alus on „ta“, seega isikuline vorm: ta rõhutab, et … (= toob eriti esile). „Rõhuma“ = suruma; umbisikuline „rõhutatakse“ ei sobi alusega „ta“; „rõhutav“ on kesksõna.",
+            "ru": "Подлежащее «ta», нужна личная форма: ta rõhutab, et … (подчёркивает). «Rõhuma» = давить; безличное «rõhutatakse» не сочетается с «ta»; «rõhutav» — причастие."
           }
         },
         {
@@ -206,14 +206,14 @@
             "peade üle"
           ],
           "options": [
-            "peade üle",
             "pea peal",
             "peast läbi",
-            "peaga koos"
+            "peaga koos",
+            "peade üle"
           ],
           "explanation": {
             "et": "Püsiühend „kellegi peade üle otsustama“ = otsustama ilma neid kaasamata.",
-            "ru": "Устойчивое выражение «решать через головы» (peade üle) = без участия тех, кого это касается."
+            "ru": "Устойчивое выражение «otsustama kellegi peade üle» = принимать решения через голову учащихся, не привлекая их."
           }
         },
         {
@@ -222,9 +222,9 @@
             "lisatakse"
           ],
           "options": [
-            "lisatakse",
             "lisab",
             "lisavad",
+            "lisatakse",
             "lisada"
           ],
           "explanation": {
@@ -238,10 +238,10 @@
             "kui"
           ],
           "options": [
-            "kui",
             "nagu",
             "kuna",
-            "sest"
+            "sest",
+            "kui"
           ],
           "explanation": {
             "et": "Keskvõrde („sagedamini“) järel võrdlussõna „kui“.",
