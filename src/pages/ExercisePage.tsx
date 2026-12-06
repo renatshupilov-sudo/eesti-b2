@@ -1,5 +1,6 @@
 import { AudioSource } from '../components/AudioSource';
 import { NarrationPlayer } from '../components/NarrationPlayer';
+import { SynthListening } from '../components/SynthListening';
 import { useMemo, useState, type ComponentType } from 'react';
 import type { Exercise } from '../types/content';
 import { getExercise } from '../services/content';
@@ -60,6 +61,7 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
       <ExerciseMeta exercise={exercise} />
 
       {exercise.audio && <AudioSource audio={exercise.audio} />}
+      {exercise.synthAudio && <SynthListening audio={exercise.synthAudio} checked={results !== null} />}
       {exercise.narration && exercise.passage && <NarrationPlayer narration={exercise.narration} />}
 
       {exercise.passage && (
