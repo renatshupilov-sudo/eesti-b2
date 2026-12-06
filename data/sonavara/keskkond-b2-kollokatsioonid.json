@@ -1,0 +1,286 @@
+{
+  "id": "keskkond-b2-kollokatsioonid",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Keskkonnaalased sõnaühendid",
+    "ru": "Словосочетания на тему экологии"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või väljend.",
+    "ru": "Выберите слово или выражение, подходящее по контексту."
+  },
+  "skill": "sonavara",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored practice; independent Claude review and human review pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Linnavalitsus kavatseb võtta kasutusele meetmed, et vähendada liikluse mõju keskkonnale. Milline väljend tähendab sama mis «meetmeid rakendama»?",
+      "options": [
+        {
+          "id": "a",
+          "text": "meetmeid võtma"
+        },
+        {
+          "id": "b",
+          "text": "meetmeid kandma"
+        },
+        {
+          "id": "c",
+          "text": "meetmeid pidama"
+        },
+        {
+          "id": "d",
+          "text": "meetmeid jõudma"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Meetmeid võtma tähendab eesmärgi saavutamiseks tegutsema.",
+        "ru": "Принимать меры — meetmeid võtma."
+      },
+      "references": [
+        {
+          "sonaveeb": "meede"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Uue tehase rajamise eel tuleb hinnata, millist mõju see kohalikule loodusele ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "esitab"
+        },
+        {
+          "id": "b",
+          "text": "avaldab"
+        },
+        {
+          "id": "c",
+          "text": "kehtestab"
+        },
+        {
+          "id": "d",
+          "text": "sooritab"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Mõju avaldama tähendab kedagi või midagi mõjutama.",
+        "ru": "Оказывать влияние — mõju avaldama."
+      },
+      "references": [
+        {
+          "sonaveeb": "mõju"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Korduskasutus aitab loodusvarasid ___ ja jäätmete hulka vähendada.",
+      "options": [
+        {
+          "id": "a",
+          "text": "sätestada"
+        },
+        {
+          "id": "b",
+          "text": "sooritada"
+        },
+        {
+          "id": "c",
+          "text": "säästa"
+        },
+        {
+          "id": "d",
+          "text": "sõlmida"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Loodusvarasid säästma tähendab neid kokkuhoidlikult kasutama.",
+        "ru": "Беречь природные ресурсы — loodusvarasid säästma."
+      },
+      "references": [
+        {
+          "sonaveeb": "säästma"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Keskkonnaprobleemide lahendamiseks tuleb tõsta elanike ___ jäätmete sortimise vajalikkusest.",
+      "options": [
+        {
+          "id": "a",
+          "text": "teadaannet"
+        },
+        {
+          "id": "b",
+          "text": "teatist"
+        },
+        {
+          "id": "c",
+          "text": "tõendit"
+        },
+        {
+          "id": "d",
+          "text": "teadlikkust"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Teadlikkust tõstma tähendab inimeste teadmisi ja arusaamist parandama.",
+        "ru": "Повышать осведомлённость — teadlikkust tõstma."
+      },
+      "references": [
+        {
+          "sonaveeb": "teadlikkus"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Uuringu tulemused annavad alust ___, et ühistranspordi kasutamine on sagenenud.",
+      "options": [
+        {
+          "id": "a",
+          "text": "arvata"
+        },
+        {
+          "id": "b",
+          "text": "arutada"
+        },
+        {
+          "id": "c",
+          "text": "arendada"
+        },
+        {
+          "id": "d",
+          "text": "arvutada"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Alust arvata tähendab, et arvamuse kujundamiseks on põhjendus olemas.",
+        "ru": "Давать основания полагать — alust arvata."
+      },
+      "references": [
+        {
+          "sonaveeb": "alus"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Keskkonnaeesmärkide saavutamiseks peavad ettevõtted oma tegevuse eest vastutust ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "täitma"
+        },
+        {
+          "id": "b",
+          "text": "kandma"
+        },
+        {
+          "id": "c",
+          "text": "järgima"
+        },
+        {
+          "id": "d",
+          "text": "rakendama"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vastutust kandma tähendab vastutama oma tegevuse eest.",
+        "ru": "Нести ответственность — vastutust kandma."
+      },
+      "references": [
+        {
+          "sonaveeb": "vastutus"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Linn soovib luua tingimused, mis aitaksid elanikel keskkonnasõbralikke valikuid ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "pidada"
+        },
+        {
+          "id": "b",
+          "text": "esitada"
+        },
+        {
+          "id": "c",
+          "text": "teha"
+        },
+        {
+          "id": "d",
+          "text": "täita"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Valikuid tegema tähendab võimaluste vahel otsustama.",
+        "ru": "Делать выбор — valikuid tegema."
+      },
+      "references": [
+        {
+          "sonaveeb": "valik"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Pikaajaline põud võib kaasa ___ saagi vähenemise.",
+      "options": [
+        {
+          "id": "a",
+          "text": "võtta"
+        },
+        {
+          "id": "b",
+          "text": "anda"
+        },
+        {
+          "id": "c",
+          "text": "hoida"
+        },
+        {
+          "id": "d",
+          "text": "tuua"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Kaasa tooma tähendab põhjustama mingit tagajärge.",
+        "ru": "Повлечь за собой — kaasa tooma."
+      },
+      "references": [
+        {
+          "sonaveeb": "kaasa tooma"
+        }
+      ]
+    }
+  ]
+}
