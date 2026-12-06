@@ -11,7 +11,7 @@ import type { ExerciseViewProps } from '../exercises/types';
 import { Card, Button, PageTitle } from '../components/ui';
 import { Explanations, ResultSummary } from '../components/ResultPanel';
 import { fmt, loc } from '../i18n';
-import { recordExam, examResults } from '../services/exam/history';
+import { recordExam, examResults, examHistory } from '../services/exam/history';
 
 export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
   const { t, lang } = useAppState();
@@ -46,7 +46,8 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
       document.removeEventListener('visibilitychange', tick);
     };
   }, []);
-  const begin = () => { try { const s = start(exercises, Date.now(), current.current?.tasks.map(e => e.id) ?? [], mode); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
+  const begin = () => { try { const history = mode === 'lugemine' ? examHistory(mode).flatMap(r => r.taskIds ? [{ startedAt: r.startedAt, taskIds: r.taskIds }] : []) : [];
+    const s = start(exercises, Date.now(), current.current?.tasks.map(e => e.id) ?? [], mode, history); setNow(s.startedAt); persist(s); } catch { setFailed(true); } };
   const done = session !== null && session.submittedAt !== null;
   const seconds = session ? Math.ceil(remainingMs(session, now) / 1000) : duration(mode) / 1000;
   const results = done && session ? examResults(session) : null;
@@ -61,7 +62,7 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
       <div className="sticky top-14 z-20 rounded-lg bg-white p-3 shadow dark:bg-slate-900">
         <span>{t.exam.time}: </span><span data-testid="exam-timer">{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</span>
       </div>
-      {results && <section data-testid="exam-results"><h2>{t.exam.done}</h2><ResultSummary summary={summarize(results)} /></section>}
+      {results && <section data-testid="exam-results"><h2>{t.exam.done}</h2><ResultSummary summary={summarize(results)} /><h3 className="mt-3 font-semibold">{t.exam.selectedTasks}</h3><ol data-testid="exam-selected-tasks" className="list-decimal pl-6">{session.tasks.map(e => <li key={e.id} className="break-words">{loc(e.title, lang)} <span className="text-xs break-all">({e.id})</span></li>)}</ol></section>}
       {session.tasks.map((exercise, index) => {
         const responses = Object.fromEntries(Object.entries(session.answers).filter(([k]) => k.startsWith(exercise.id + '/')).map(([k,v]) => [k.slice(exercise.id.length + 1),v]));
         const evaluated = done ? evaluateExercise(exercise, responses) : null;

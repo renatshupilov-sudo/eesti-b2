@@ -27,4 +27,6 @@ test('reading exam preserves answers and deadline and automatically submits', as
   const history = await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-b2:exam-reading-history:v1')!));
   expect(history).toHaveLength(1);
   expect(history[0].submittedAt).toBe(deadline);
+  expect(history[0].taskIds).toHaveLength(4);
+  await expect(page.getByTestId('exam-selected-tasks').locator('li')).toHaveCount(4);
 });

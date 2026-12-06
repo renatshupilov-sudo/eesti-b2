@@ -4,7 +4,7 @@ import { fmt, loc } from '../i18n';
 import { Card, Button, PageTitle } from '../components/ui';
 import { getWritingTask, countWords, criteriaFor } from '../services/content/writingTasks';
 import { writingSamples } from '../services/exam/writingSamples';
-import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, isExpired, remainingMs, submit, type WritingSession } from '../services/exam/writingSession';
+import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, isExpired, remainingMs, submit, type WritingSession } from '../services/exam/writingSession';
 
 export function ExamWritingPage() {
   const { t, lang } = useAppState();
@@ -41,7 +41,7 @@ export function ExamWritingPage() {
   }, []);
   const begin = () => {
     try {
-      const s = startWriting(Date.now(), current.current?.taskIds);
+      const s = startWriting(Date.now(), current.current?.taskIds, writingHistory().map(r => ({ startedAt: r.startedAt, taskIds: r.tasks.map(task => task.id) })));
       setNow(s.startedAt);
       persist(s);
     } catch { setFailed(true); }
@@ -56,7 +56,7 @@ export function ExamWritingPage() {
       <div className="sticky top-14 z-20 rounded-lg bg-white p-3 shadow dark:bg-slate-900">
         {t.exam.time}: <span data-testid="exam-timer">{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</span>
       </div>
-      {done && <section data-testid="writing-exam-complete"><h2>{t.writing.selfCheck}</h2><p>{t.exam.writingNoScore}</p></section>}
+      {done && <section data-testid="writing-exam-complete"><h2>{t.writing.selfCheck}</h2><p>{t.exam.writingNoScore}</p><h3 className="mt-3 font-semibold">{t.exam.selectedTasks}</h3><ol data-testid="exam-selected-tasks" className="list-decimal pl-6">{session.taskIds.map(id => <li key={id} className="break-words">{getWritingTask(id) ? loc(getWritingTask(id)!.title, lang) : id} <span className="text-xs break-all">({id})</span></li>)}</ol></section>}
       {session.taskIds.map((id, index) => {
         const task = getWritingTask(id);
         if (!task) return null;
