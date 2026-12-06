@@ -51,7 +51,7 @@ describe('reading narration (synthetic TTS)', () => {
 
   it('only reading, only types that give no answers away, file named after id, listener needs a date', () => {
     expect(check({ skill: 'grammatika' }).join()).toContain('only allowed for skill lugemine');
-    expect(check({ type: 'paragraph-order' } as Partial<Exercise>).join()).toContain('give answers away');
+    expect(check({ type: 'paragraph-order', items: [{ id: 'o1', paragraphs: [{ id: 'p1', text: 'A.' }, { id: 'p2', text: 'B.' }], order: ['p1', 'p2'] }] } as unknown as Partial<Exercise>).join()).toContain('give answers away');
     expect(check({ passage: undefined }).join()).toContain('needs a passage');
     expect(check({ narration: { ...base.narration!, file: 'audio/lugemine/other.mp3' } }).join()).toContain('named after the exercise id');
     expect(check({ narration: { ...base.narration!, listenedBy: 'X' } }).join()).toContain('requires narration.listenedAt');
