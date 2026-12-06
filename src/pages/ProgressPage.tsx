@@ -52,6 +52,7 @@ export function ProgressPage() {
         <Stat label={t.progress.successRate} value={overall.percent === null ? '—' : `${overall.percent}%`} />
       </div>
       <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="stat-words">{t.progress.wordsSaved}: {words}</p>
+      {state.attempts.some((a) => (a.unverified ?? 0) > 0) && <p className="text-sm text-sky-800 dark:text-sky-300">{t.progress.unverifiedNote}</p>}
       <LinkButton href={href(ROUTES.training)}>{t.progress.toTraining}</LinkButton>
 
       <Card>
@@ -119,7 +120,7 @@ export function ProgressPage() {
             <li key={`${a.date}-${i}`} className="flex flex-wrap justify-between gap-2 border-b border-slate-100 py-1 dark:border-slate-800">
               <span lang="et">{getExercise(a.exerciseId)?.title.et ?? a.exerciseId}</span>
               <span className="text-slate-600 dark:text-slate-400">
-                {a.correct}/{a.total} · {formatDate(a.date, lang)}
+                {a.correct}/{a.total - (a.unverified ?? 0)} · {formatDate(a.date, lang)}
               </span>
             </li>
           ))}

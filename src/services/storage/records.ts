@@ -27,9 +27,10 @@ export const attemptRecordSchema = z
     correct: count,
     incorrect: count,
     unanswered: count,
+    unverified: count.optional(),
   })
   .refine((a) => a.total >= 1, 'empty attempt')
-  .refine((a) => a.correct + a.incorrect + a.unanswered === a.total, 'counts do not add up');
+  .refine((a) => a.correct + a.incorrect + a.unanswered + (a.unverified ?? 0) === a.total, 'counts do not add up');
 
 export const mistakeRecordSchema = z
   .object({

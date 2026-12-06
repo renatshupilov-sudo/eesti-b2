@@ -32,6 +32,7 @@ export function recordAttempt(
     correct: s.correct,
     incorrect: s.incorrect,
     unanswered: s.unanswered,
+    ...(s.unverified ? { unverified: s.unverified } : {}),
   };
 
   const mistakes: Record<string, MistakeRecord> = Object.assign(Object.create(null), state.mistakes);
@@ -70,7 +71,7 @@ export function recordAttempt(
         lastResult: 'correct',
         lastCheckedAt: date,
       };
-    } else if (existing) {
+    } else if (existing && r.status === 'unanswered') {
       // Left blank: nothing was reassessed. Keep the version, expected answer and
       // context of the recorded mistake, so an outdated record stays visibly outdated.
       mistakes[id] = {
@@ -80,6 +81,7 @@ export function recordAttempt(
         lastCheckedAt: date,
       };
     }
+    // Unverified answers do not create or resolve mistakes and do not alter existing records.
   }
 
   return { ...state, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };

@@ -2,7 +2,7 @@ import type { Exercise, Localized, Reference } from '../types/content';
 import { parseGapText } from './gapText';
 import { capitalizeFirst, formatSentence, isAccepted, sentenceKey } from './normalize';
 
-export type SlotStatus = 'correct' | 'incorrect' | 'unanswered';
+export type SlotStatus = 'correct' | 'incorrect' | 'unanswered' | 'unverified';
 
 /** Answers keyed by slot key (see slotKeys). null/"" = not answered. */
 export type Responses = Record<string, string | null | undefined>;
@@ -29,13 +29,30 @@ export interface Summary {
   correct: number;
   incorrect: number;
   unanswered: number;
-  /** 0–100, rounded. */
+  /** Non-empty answer not classified by author; excluded from assessed score. */
+  unverified: number;
+  /** Slots with known outcomes (includes unanswered). */
+  assessed: number;
+  /** 0–100 of assessed slots, rounded. */
   percent: number;
 }
 
 function status(given: string | null | undefined, ok: boolean): SlotStatus {
   if (given == null || given.trim() === '') return 'unanswered';
   return ok ? 'correct' : 'incorrect';
+}
+
+/** For opt-in free-text questions, unlisted responses are not assumed grammatically wrong. */
+function classifyTyped(
+  given: string | null | undefined,
+  accepted: boolean,
+  knownIncorrect: readonly string[] | undefined,
+  matchesKnownIncorrect: (given: string, variants: readonly string[]) => boolean,
+): SlotStatus {
+  if (given == null || given.trim() === '') return 'unanswered';
+  if (accepted) return 'correct';
+  if (!knownIncorrect) return 'incorrect'; // legacy behaviour for unannotated materials
+  return matchesKnownIncorrect(given, knownIncorrect) ? 'incorrect' : 'unverified';
 }
 
 export const slotKey = (itemId: string, subId?: string) => (subId ? `${itemId}:${subId}` : itemId);
@@ -55,7 +72,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           return {
             key,
             itemId: item.id,
-            status: status(given, given != null && isAccepted(given, gap.answers, options)),
+            status: exGapStatus(exercise.type, given, gap.answers, gap.classification?.knownIncorrect, options),
             given,
             expected: gap.answers,
             context: item.text.replace(`{{${gap.id}}}`, '___').replace(/\{\{[^}]+\}\}/g, '…'),
@@ -93,7 +110,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
         return {
           key: item.id,
           itemId: item.id,
-          status: status(given, ok),
+          status: classifyTyped(given, ok, item.classification?.knownIncorrect, (v, variants) => variants.some((a) => sentenceKey(a) === sentenceKey(v))),
           given: given ? capitalizeFirst(given) + item.punctuation : null,
           // Display form: restore token case (proper nouns), capitalise, add final punctuation.
           expected: item.accepted.map((a) =>
@@ -247,15 +264,24 @@ export function excerpt(text: string, max = 80): string {
   return text.length <= max ? text : text.slice(0, text.lastIndexOf(' ', max) > 0 ? text.lastIndexOf(' ', max) : max) + ' …';
 }
 
+/** Only free-form fill-gaps opt into classification. Choice tasks remain binary. */
+function exGapStatus(type: Exercise['type'], given: string | null | undefined, accepted: readonly string[], knownIncorrect: readonly string[] | undefined, options: { caseSensitive: boolean }): SlotStatus {
+  return classifyTyped(given, given != null && isAccepted(given, accepted, options), type === 'fill-gaps' ? knownIncorrect : undefined, (v, variants) => isAccepted(v, variants, options));
+}
+
 export function summarize(results: readonly SlotResult[]): Summary {
   const total = results.length;
   const correct = results.filter((r) => r.status === 'correct').length;
   const unanswered = results.filter((r) => r.status === 'unanswered').length;
+  const unverified = results.filter((r) => r.status === 'unverified').length;
+  const assessed = total - unverified;
   return {
     total,
     correct,
     unanswered,
-    incorrect: total - correct - unanswered,
-    percent: total === 0 ? 0 : Math.round((correct / total) * 100),
+    incorrect: assessed - correct - unanswered,
+    unverified,
+    assessed,
+    percent: assessed === 0 ? 0 : Math.round((correct / assessed) * 100),
   };
 }

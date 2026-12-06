@@ -116,12 +116,20 @@ export const feedbackFields = {
   references: z.array(referenceSchema).optional(),
 };
 
+/** Opt-in classification: unknown free-text responses are unverified, never auto-accepted. */
+const answerClassificationSchema = z.object({
+  /** Explicitly authored incorrect forms; all other unmatched forms need review. */
+  knownIncorrect: z.array(z.string().min(1)).min(1),
+});
+
 const gapSchema = z.object({
   id: z.string().min(1),
   /** Accepted answers. The first one is the canonical answer shown to the learner. */
   answers: z.array(z.string().min(1)).min(1),
   /** Dictionary/base form shown next to a typed gap, e.g. "Tallinn". */
   base: z.string().optional(),
+  /** Only fill-gaps may opt into distinguishing known errors from unverified answers. */
+  classification: answerClassificationSchema.optional(),
   /** Dropdown only: options for this gap (must include every accepted answer). */
   options: z.array(z.string().min(1)).optional(),
   ...feedbackFields,
@@ -151,6 +159,8 @@ const sentenceItemSchema = z.object({
   tokens: z.array(z.string().min(1)).min(2),
   /** Every word order accepted as correct (lower-case, words separated by spaces). */
   accepted: z.array(z.string().min(1)).min(1),
+  /** Explicit known incorrect word orders; unknown orders are unverified. */
+  classification: answerClassificationSchema.optional(),
   /** Sentence-final punctuation added automatically. */
   punctuation: z.enum(['.', '?', '!']),
   translation: localized.optional(),

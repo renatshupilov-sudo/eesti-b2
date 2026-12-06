@@ -32,6 +32,8 @@ export interface AttemptRecord {
   correct: number;
   incorrect: number;
   unanswered: number;
+  /** Optional for backward compatibility with older LocalStorage attempts. */
+  unverified?: number;
 }
 
 /** A wrong answer, aggregated per exercise slot. */

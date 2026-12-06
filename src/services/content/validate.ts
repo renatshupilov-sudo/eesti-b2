@@ -99,6 +99,12 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
         for (const gap of item.gaps) {
           const normAnswers = gap.answers.map((a) => normalizeAnswer(a, opts));
           for (const d of dupes(normAnswers)) err(`${item.id}/${gap.id}: duplicate accepted answer "${d}"`);
+          if (gap.classification) {
+            if (ex.type !== 'fill-gaps') err(`${item.id}/${gap.id}: classification only allowed for fill-gaps`);
+            const wrong = gap.classification.knownIncorrect.map((a) => normalizeAnswer(a, opts));
+            for (const d of dupes(wrong)) err(`${item.id}/${gap.id}: duplicate known incorrect answer "${d}"`);
+            for (const a of wrong) if (normAnswers.includes(a)) err(`${item.id}/${gap.id}: known incorrect answer overlaps accepted answer "${a}"`);
+          }
           if (ex.type === 'dropdown') {
             if (!gap.options || gap.options.length < 2) err(`${item.id}/${gap.id}: dropdown gap needs ≥2 options`);
             else {
@@ -140,6 +146,15 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
         const tokenBag = bag(item.tokens);
         const keys = item.accepted.map(sentenceKey);
         for (const d of dupes(keys)) err(`${item.id}: duplicate accepted sentence "${d}"`);
+        if (item.classification) {
+          const wrong = item.classification.knownIncorrect.map(sentenceKey);
+          for (const w of dupes(wrong)) err(`${item.id}: duplicate known incorrect sentence "${w}"`);
+          for (const w of wrong) if (keys.includes(w)) err(`${item.id}: known incorrect sentence overlaps accepted "${w}"`);
+          for (const a of item.classification.knownIncorrect) {
+            if (bag(a.split(' ')) !== tokenBag) err(`${item.id}: known incorrect "${a}" does not use exactly the given tokens`);
+            if (/[.?!]$/.test(a)) err(`${item.id}: known incorrect "${a}" must not contain final punctuation`);
+          }
+        }
         for (const a of item.accepted) {
           if (bag(a.split(' ')) !== tokenBag) err(`${item.id}: accepted "${a}" does not use exactly the given tokens`);
           if (/[.?!]$/.test(a)) err(`${item.id}: accepted "${a}" must not contain final punctuation`);

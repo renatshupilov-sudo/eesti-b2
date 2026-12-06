@@ -33,7 +33,7 @@ export function weeklyTrend(attempts: readonly AttemptRecord[], now: Date = new 
     const row = byWeek.get(weekStart(d));
     if (!row) continue;
     row.attempts += 1;
-    row.answers += a.total;
+    row.answers += a.total - (a.unverified ?? 0);
     row.correct += a.correct;
   }
   for (const r of rows) r.percent = r.answers === 0 ? null : Math.round((r.correct / r.answers) * 100);
@@ -56,8 +56,8 @@ export function grammarTrend(
   let eA = 0, eC = 0, rA = 0, rC = 0;
   for (const a of attempts) {
     if (!a.grammar.includes(grammarId)) continue;
-    if (new Date(a.date).getTime() >= cutoff) { rA += a.total; rC += a.correct; }
-    else { eA += a.total; eC += a.correct; }
+    if (new Date(a.date).getTime() >= cutoff) { rA += a.total - (a.unverified ?? 0); rC += a.correct; }
+    else { eA += a.total - (a.unverified ?? 0); eC += a.correct; }
   }
   const earlier = eA === 0 ? null : Math.round((eC / eA) * 100);
   const recent = rA === 0 ? null : Math.round((rC / rA) * 100);

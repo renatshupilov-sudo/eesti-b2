@@ -41,7 +41,7 @@ describe('evaluateExercise', () => {
   it('drag-drop: counts correct, incorrect and unanswered', () => {
     const r = evaluateExercise(dragDrop, { 'i1:g1': 'venda', 'i2:g2': 'vend' });
     expect(r.map((x) => x.status)).toEqual(['correct', 'incorrect', 'unanswered']);
-    expect(summarize(r)).toEqual({ total: 3, correct: 1, incorrect: 1, unanswered: 1, percent: 33 });
+    expect(summarize(r)).toEqual({ total: 3, correct: 1, incorrect: 1, unanswered: 1, unverified: 0, assessed: 3, percent: 33 });
   });
 
   it('fill-gaps: accepts listed alternatives and respects case policy', () => {
