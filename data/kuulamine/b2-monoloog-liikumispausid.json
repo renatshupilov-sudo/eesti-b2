@@ -7,8 +7,8 @@
     "ru": "Эксперимент с перерывами для движения"
   },
   "instruction": {
-    "et": "Kuula ettekannet ja täida kümme lünka ühe või kahe sõnaga. Sobivad ka loetletud lühemad vastusevariandid. Harjutamisel kuula kaks korda.",
-    "ru": "Прослушайте сообщение и заполните десять пропусков одним или двумя словами. Принимаются указанные краткие варианты ответов. Для тренировки слушайте дважды."
+    "et": "Kuula ettekannet ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте выступление и заполните десять пропусков одним или двумя словами. Впишите ответ, подходящий по смыслу и грамматической форме. Для тренировки слушайте дважды."
   },
   "skill": "kuulamine",
   "topic": "tervis",
