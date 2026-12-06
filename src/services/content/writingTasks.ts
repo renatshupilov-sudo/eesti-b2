@@ -30,6 +30,7 @@ const dataTableSchema = z.object({
 
 export const writingTaskSchema = z.object({
   id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+  version: z.number().int().positive().default(1),
   kind: z.enum(WRITING_KINDS),
   title: localized,
   topic: z.string().min(1),

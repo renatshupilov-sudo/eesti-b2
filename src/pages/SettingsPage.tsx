@@ -1,3 +1,4 @@
+import { href, ROUTES } from '../hooks/useHashRoute';
 import { BackupPanel } from '../components/BackupPanel';
 import { useState } from 'react';
 import { useAppState } from '../hooks/useAppState';
@@ -62,6 +63,7 @@ export function SettingsPage() {
           ]}
         />
       </Card>
+      <Card><a className="font-semibold text-brand-600 underline dark:text-sky-400" href={href(ROUTES.review)}>{t.reviewQueue.title}</a></Card>
       <BackupPanel />
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold">{t.settings.data}</h2>

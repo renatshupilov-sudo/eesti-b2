@@ -1,3 +1,4 @@
+import { REVIEW_NOTES_KEY, parseReviewNotes } from './reviewNotes';
 import { EXERCISE_DRAFT_PREFIX, parseExerciseDraft } from './exerciseDrafts';
 import { z } from 'zod';
 import { STORAGE_KEY } from './schema';
@@ -85,6 +86,11 @@ export function prepareImport(text:string):ImportPreview {
       if(!parsed){report(key,1);continue;}
       entries[key]=JSON.stringify(parsed);continue;
     }
+    if(key===REVIEW_NOTES_KEY){
+      const parsed=parseReviewNotes(v);
+      if(!parsed){report(key,1);continue;}
+      entries[key]=JSON.stringify(parsed);continue;
+    }
     if(key===DICTIONARY_KEY){entries[key]=JSON.stringify([...new Set(rows(key,v,id))]);continue;}
     if(key===WRITING_KEY){
       if(!object(v)){report(key,1);continue;}
@@ -133,8 +139,8 @@ export function applyImport(preview:ImportPreview,storage:Storage=localStorage):
     throw error;
   }
 }
-export function downloadText(text:string,filename:string){
-  const url=URL.createObjectURL(new Blob([text],{type:'application/json'}));
+export function downloadText(text:string,filename:string,mime='application/json'){
+  const url=URL.createObjectURL(new Blob([text],{type:mime}));
   const anchor=document.createElement('a');anchor.href=url;anchor.download=filename;
   document.body.appendChild(anchor);anchor.click();anchor.remove();
   window.setTimeout(()=>URL.revokeObjectURL(url),1000);

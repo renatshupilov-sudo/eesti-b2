@@ -1,0 +1,7 @@
+# REVIEW-001
+
+Settings → Ülevaatuse järjekord (#/ulevaatus) lists schema-valid draft exercises (including their passages and listening scripts) and prototype writing tasks. Review previews are separate from regular exercise routes and do not record attempts or practice drafts. Writing previews show the task, table and illustrative answer without editing learner drafts. No authentication is implied: a public static build contains the draft content; the separate route is a review convenience, not an access boundary.
+
+Notes are local only, in eesti-b2:review-notes:v1, schema version 1. Identity is kind + id; content version is stored separately. A changed version is stale, included in the unreviewed filter, and requires a fresh decision; saving replaces that item's previous note. Writing tasks have a default content version of 1; authors must increment the optional version field when editing their prompt or sample. Export all notes as Markdown (including stale/not-in-queue labels) or JSON. STORE-001 backup validates/restores the envelope; malformed envelopes are skipped and reported. Corrupt local notes are not overwritten. No content status or reviewedBy is written, and exports do not automatically post GitHub issues. Actual changes require a PR after real human review.
+
+Scope: exercise registry and writing tasks, not separate vocabulary flashcards or grammar lesson reference cards. Draft audio may not exist; reviewers can inspect the script, but cannot claim to have listened to missing audio.

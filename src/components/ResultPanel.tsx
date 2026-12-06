@@ -23,10 +23,10 @@ export function ResultSummary({ summary }: { summary: Summary }) {
 }
 
 /** Explanations for wrong and unanswered slots. */
-export function Explanations({ results }: { results: readonly SlotResult[] }) {
+export function Explanations({ results, includeCorrect = false }: { results: readonly SlotResult[]; includeCorrect?: boolean }) {
   const { t, lang } = useAppState();
   const other = lang === 'et' ? 'ru' : 'et';
-  const toExplain = results.filter((r) => r.status !== 'correct');
+  const toExplain = results.filter((r) => includeCorrect || r.status !== 'correct');
   if (toExplain.length === 0) return null;
   return (
     <ul className="space-y-3" data-testid="explanations">

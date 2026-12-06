@@ -1,0 +1,31 @@
+import { expect,test } from '@playwright/test';
+test('review stale draft, persist a current note and keep learning progress untouched',async({page})=>{
+  const id='vaikemuuseumid-loigud-ja-vaited';
+  await page.addInitScript(id=>{
+    if(sessionStorage.getItem('review-seeded'))return;
+    localStorage.setItem('eesti-b2:review-notes:v1',JSON.stringify({version:1,notes:[{kind:'exercise',id,version:1,decision:'sobib',comment:'vana märkus',updatedAt:'2026-12-06T12:00:00Z'}]}));
+    sessionStorage.setItem('review-seeded','1');
+  },id);
+  await page.goto('./#/ulevaatus');
+  await page.getByTestId('review-unseen').check();
+  await page.getByTestId('review-row-'+id).click();
+  await expect(page.getByTestId('review-note-state')).toContainText('Aegunud');
+  await page.getByTestId('review-decision').selectOption('vajab parandust');
+  await page.getByTestId('review-comment').fill('Kontrolli sõnastust.');
+  await page.getByRole('button',{name:'Salvesta märkus'}).click();
+  await expect(page.getByTestId('review-note-state')).toContainText('Üle vaadatud');
+  await page.getByRole('button',{name:'Kontrolli',exact:true}).click();
+  await expect(page.getByTestId('result-line')).toBeVisible();
+  expect(await page.evaluate(()=>JSON.parse(localStorage.getItem('eesti-b2:state')??'{}').attempts?.length??0)).toBe(0);
+  expect(await page.evaluate(id=>localStorage.getItem('eesti-b2:exercise-draft:v1:'+id),id)).toBeNull();
+  await page.reload();
+  await expect(page.getByTestId('review-comment')).toHaveValue('Kontrolli sõnastust.');
+  await page.goto('./#/ulevaatus');
+  await page.getByTestId('review-unseen').check();
+  await expect(page.getByTestId('review-row-'+id)).toHaveCount(0);
+  const download=page.waitForEvent('download');
+  await page.getByRole('button',{name:'Markdown',exact:true}).click();
+  expect((await download).suggestedFilename()).toBe('eesti-b2-review-notes.md');
+  await page.goto('./#/harjutus/'+id);
+  await expect(page.getByRole('button',{name:'Kontrolli',exact:true})).toHaveCount(0);
+});
