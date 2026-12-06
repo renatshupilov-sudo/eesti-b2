@@ -134,7 +134,7 @@
     "kind": "poolametlik-kiri",
     "title": {
       "et": "Kiri koolitusfirmale muutunud kursuseaja kohta",
-      "ru": "Письмо организатору курсов об изменении времени курса"
+      "ru": "Письмо организатору языковых курсов об изменении времени занятий"
     },
     "topic": "keeleope",
     "level": "B2",
@@ -164,7 +164,7 @@
       "Kirjelda oma kogemuse põhjal, mis Eestis elamise juures on lihtsam ja mis raskem, kui ta ehk ootab.",
       "Kommenteeri abikaasa muresid: mis neist on sinu arvates põhjendatud ja mis mitte?",
       "Anna konkreetset nõu, kuidas abikaasa saaks esimestel kuudel keelt õppida ja inimestega tutvuda.",
-      "Anna oma soovitus ja põhjenda seda."
+      "Kas soovitad sõbral Eestisse kolida? Põhjenda oma vastust."
     ],
     "targetWords": 140,
     "minutes": 35,
@@ -180,7 +180,7 @@
     },
     "topic": "meedia",
     "level": "B2",
-    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega on iga aasta protsentide summa 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
+    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega annavad iga aasta protsendid kokku 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
     "points": [
       "Too välja kõige olulisemad muutused aastatel 2016–2026 ja märgi ära, kus muutus ei olnud ühtlane.",
       "Võrdle vähemalt kahte uudisteallikat, kasutades täpseid arve (protsente ja protsendipunkte).",
@@ -258,7 +258,7 @@
       "Too välja vähemalt kaks argumenti vaheaasta poolt.",
       "Too välja vähemalt kaks argumenti selle vastu.",
       "Vali üks vastuargument ja näita, kas ja kuidas saaks seda probleemi vältida.",
-      "Esita oma seisukoht, võttes arvesse ka vastaspoole argumente, ning tee kokkuvõte."
+      "Esita oma seisukoht, arvesta ka vastaspoole argumentidega ning tee kokkuvõte."
     ],
     "targetWords": 180,
     "minutes": 45,
