@@ -1,0 +1,392 @@
+{
+  "id": "meedia-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: meedia ja infoühiskond",
+    "ru": "Словосочетания B2: СМИ и информационное общество"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "meedia",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Kohaliku raadio ülesanne on {{g1}} kuulajatele teavet ka siis, kui internetiühendus katkeb.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "edastada"
+          ],
+          "options": [
+            "edastada",
+            "rahuldada",
+            "hüvitada",
+            "sooritada"
+          ],
+          "explanation": {
+            "et": "Teavet edastama tähendab infot vastuvõtjani viima. Teavet on osasihitis: jutt käib üldisest teabe edastamisest.",
+            "ru": "Teavet edastama — передавать информацию. Teavet — частичный объект в партитиве: речь о передаче информации в целом."
+          },
+          "references": [
+            {
+              "sonaveeb": "edastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Enne tundmatult veebilehelt saadud väite avaldamist tuleb teabeallika usaldusväärsust {{g2}}, võrreldes selle andmeid sõltumatute allikatega.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "kontrollida"
+          ],
+          "options": [
+            "kehtestada",
+            "kontrollida",
+            "väljastada",
+            "laenutada"
+          ],
+          "explanation": {
+            "et": "Usaldusväärsust kontrollima tähendab uurima, kas allikat saab usaldada. Osasihitis usaldusväärsust väljendab siin kontrollimisprotsessi.",
+            "ru": "Usaldusväärsust kontrollima — проверять достоверность источника. Партитив usaldusväärsust подчёркивает процесс проверки."
+          },
+          "references": [
+            {
+              "sonaveeb": "kontrollima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kontrollimata postitusi edasi jagades võib inimene tahtmatult {{g3}} väärinfot.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "levitada"
+          ],
+          "options": [
+            "allkirjastada",
+            "sooritada",
+            "levitada",
+            "tasuda"
+          ],
+          "explanation": {
+            "et": "Väärinfot levitama tähendab eksitavat või ebaõiget teavet teiste inimesteni viima. Väärinfot on osasihitis, sest info levitamise ulatus pole piiritletud.",
+            "ru": "Väärinfot levitama — распространять недостоверную информацию. Väärinfot — частичный объект: объём распространяемой информации не ограничен."
+          },
+          "references": [
+            {
+              "sonaveeb": "väärinfo"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Reklaami kujundaja püüab erksate värvide ja ootamatu pealkirjaga lugejate tähelepanu pidevalt {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "köita"
+          ],
+          "options": [
+            "hüvitada",
+            "registreerida",
+            "sooritada",
+            "köita"
+          ],
+          "explanation": {
+            "et": "Tähelepanu köitma tähendab huvi äratama. Pideva tegevuse korral on tähelepanu osasihitis; omastava ja osastava kuju langevad kokku.",
+            "ru": "Tähelepanu köitma — привлекать внимание. Здесь tähelepanu — частичный объект; форма партитива совпадает с формой генитива."
+          },
+          "references": [
+            {
+              "sonaveeb": "köitma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Veebiteenuse kasutaja saab oma privaatsust paremini {{g5}}, kui piirab võõraste ligipääsu isiklikule teabele.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "kaitsta"
+          ],
+          "options": [
+            "kaitsta",
+            "sõlmida",
+            "väljastada",
+            "annustada"
+          ],
+          "explanation": {
+            "et": "Privaatsust kaitsma tähendab hoidma eraelulist teavet soovimatu juurdepääsu eest. Privaatsust on osasihitis, sest kaitsmine on kestev tegevus.",
+            "ru": "Privaatsust kaitsma — защищать приватность. Privaatsust — партитив, поскольку защита является продолжающимся действием."
+          },
+          "references": [
+            {
+              "sonaveeb": "privaatsus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Enne intervjuu salvestamist palus ajakirjanik vestluspartneril anda kirjalik {{g6}} salvestise avaldamiseks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "nõusolek"
+          ],
+          "options": [
+            "töövõit",
+            "nõusolek",
+            "vaheaeg",
+            "ilmateade"
+          ],
+          "explanation": {
+            "et": "Nõusolekut andma tähendab millekski luba andma. Konstruktsioonis palus anda on konkreetse loa andmisel täissihitis nimetavas: kirjalik nõusolek.",
+            "ru": "Nõusolekut andma — давать согласие. В конструкции palus anda при выдаче конкретного согласия полный объект стоит в номинативе: kirjalik nõusolek."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõusolek"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Arutelu turvalisena hoidmiseks tuleb veebilehe haldajal {{g7}} kommentaare, eemaldades näiteks ähvardusi sisaldavaid postitusi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "modereerida"
+          ],
+          "options": [
+            "mõõdistada",
+            "külvata",
+            "modereerida",
+            "tihendada"
+          ],
+          "explanation": {
+            "et": "Kommentaare modereerima tähendab jälgima nende vastavust arutelureeglitele ja vajaduse korral sekkuma. Kommentaare on mitmuse osastavas, sest tegevus on korduv.",
+            "ru": "Kommentaare modereerima — модерировать комментарии. Kommentaare стоит во множественном партитиве: действие повторяется."
+          },
+          "references": [
+            {
+              "sonaveeb": "modereerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Ajakirjanik peab {{g8}} kohalikke sündmusi nii, et ka inimene, kes ise kohal ei viibinud, saaks toimunust ülevaate.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "kajastama"
+          ],
+          "options": [
+            "tarbima",
+            "annustama",
+            "rentima",
+            "kajastama"
+          ],
+          "explanation": {
+            "et": "Sündmusi kajastama tähendab toimunust avalikkusele teavet andma. Sündmusi on mitmuse osastavas, sest jutt käib üldisest ajakirjanduslikust tegevusest.",
+            "ru": "Sündmusi kajastama — освещать события. Множественный партитив sündmusi обозначает общую журналистскую деятельность."
+          },
+          "references": [
+            {
+              "sonaveeb": "kajastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Veebiteenuse pakkuja peab selgitama, mis eesmärgil ta kasutajate isikuandmeid {{g9}} ja kui kaua neid säilitab.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "töötleb"
+          ],
+          "options": [
+            "töötleb",
+            "hüvitab",
+            "sooritab",
+            "õmbleb"
+          ],
+          "explanation": {
+            "et": "Isikuandmeid töötlema tähendab andmetega toiminguid tegema, näiteks neid koguma või korrastama. Isikuandmeid on mitmuse osastavas, sest töötlemist käsitletakse protsessina.",
+            "ru": "Isikuandmeid töötlema — обрабатывать персональные данные. Isikuandmeid — множественный партитив, так как речь о процессе обработки."
+          },
+          "references": [
+            {
+              "sonaveeb": "töötlema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kui artiklis on esitatud kellegi teise sõnasõnaline ütlus, tuleb seda {{g10}} täpselt, muutmata selle sõnastust.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "tsiteerida"
+          ],
+          "options": [
+            "tasuda",
+            "tsiteerida",
+            "laenutada",
+            "istutada"
+          ],
+          "explanation": {
+            "et": "Ütlust tsiteerima tähendab kellegi sõnu täpselt edasi andma. Siin on asesõna seda osastavas: rõhk on tsiteerimise viisil.",
+            "ru": "Ütlust tsiteerima — цитировать высказывание. Местоимение seda стоит в партитиве: акцент на способе цитирования."
+          },
+          "references": [
+            {
+              "sonaveeb": "tsiteerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Toimetus otsustas veebilehel avalikult {{g11}} eksliku väite ning lisada selgituse, milline teave oli õige.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "ümber lükata"
+          ],
+          "options": [
+            "välja rentida",
+            "üle kanda",
+            "ümber lükata",
+            "kokku pakkida"
+          ],
+          "explanation": {
+            "et": "Väidet ümber lükkama tähendab näitama, et väide ei vasta tõele. Konkreetse väite kummutamisel on eksliku väite täissihitis omastavas.",
+            "ru": "Väidet ümber lükkama — опровергать утверждение. При опровержении конкретного утверждения полный объект eksliku väite стоит в генитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "lükkama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kui kasutaja unustab salasõna, saab ta oma kontole juurdepääsu {{g12}} uue salasõna määramise abil.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "taastada"
+          ],
+          "options": [
+            "küpsetada",
+            "mõõdistada",
+            "sooritada",
+            "taastada"
+          ],
+          "explanation": {
+            "et": "Juurdepääsu taastama tähendab kaotatud ligipääsu uuesti võimaldama. Konkreetse juurdepääsu taastamine on terviklik tulemus, seega on juurdepääsu täissihitis omastavas.",
+            "ru": "Juurdepääsu taastama — восстанавливать доступ. При восстановлении конкретного доступа полный объект juurdepääsu стоит в генитиве, совпадающем по форме с партитивом."
+          },
+          "references": [
+            {
+              "sonaveeb": "taastama"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}
