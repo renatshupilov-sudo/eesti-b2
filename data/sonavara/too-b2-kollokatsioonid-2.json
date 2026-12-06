@@ -1,0 +1,286 @@
+{
+  "id": "too-b2-kollokatsioonid-2",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Tööelu keerukamad sõnaühendid",
+    "ru": "Сложные сочетания в профессиональной сфере"
+  },
+  "instruction": {
+    "et": "Vali igasse lausesse konteksti ja keelekasutusega kõige paremini sobiv väljend.",
+    "ru": "Выберите для каждого предложения выражение, которое лучше всего подходит по смыслу и употреблению."
+  },
+  "skill": "sonavara",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "AI-created B2 original practice; independent linguistic/methodological audit pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuigi läbirääkimiste alguses olid pooled eri meelt, suudeti lõpuks uues töökorralduses ___, nii et vaidlus lõppes.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kokkuleppele jõuda"
+        },
+        {
+          "id": "b",
+          "text": "ettepanekud tagasi võtta"
+        },
+        {
+          "id": "c",
+          "text": "vastutust ümber jagada"
+        },
+        {
+          "id": "d",
+          "text": "seisukohti kahtluse alla seada"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kokkuleppele jõudma tähendab, et pooled leiavad ühise lahenduse. Vaidluse lõppemine kinnitab siin just seda tulemust.",
+        "ru": "Достичь договорённости — kokkuleppele jõudma. Завершение спора показывает, что стороны согласовали решение."
+      },
+      "references": [
+        {
+          "sonaveeb": "kokkulepe"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Ametiühing otsustas esialgu tööandjale mitte ___, vaid esitada põhjendatud ettepanekud ja alustada läbirääkimisi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "nõudmisi täpsustada"
+        },
+        {
+          "id": "b",
+          "text": "survet avaldada"
+        },
+        {
+          "id": "c",
+          "text": "kompromissi otsida"
+        },
+        {
+          "id": "d",
+          "text": "vastutust delegeerida"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Survet avaldama tähendab püüdma kedagi mõjutada, et ta oma käitumist või otsust muudaks. Siin valiti esialgu rahulikum läbirääkimiste tee.",
+        "ru": "Оказывать давление — survet avaldama. В ситуации сначала выбрали переговоры вместо давления."
+      },
+      "references": [
+        {
+          "sonaveeb": "surve"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___, mitte lepingust loobuda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mahtu vähendada"
+        },
+        {
+          "id": "b",
+          "text": "hinda langetada"
+        },
+        {
+          "id": "c",
+          "text": "tähtaega pikendada"
+        },
+        {
+          "id": "d",
+          "text": "tulemusi mõõta"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Tähtaega pikendama tähendab andma ülesande täitmiseks rohkem aega. Seadmete hilinemine on ajapikenduse põhjus.",
+        "ru": "Продлить срок — tähtaega pikendama. Задержка оборудования обосновывает дополнительное время."
+      },
+      "references": [
+        {
+          "sonaveeb": "tähtaeg"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Juhendaja ei piirdunud nõuannete jagamisega, vaid püüdis oma tegudega ___, järgides ise kõiki kokkulepitud reegleid.",
+      "options": [
+        {
+          "id": "a",
+          "text": "töökoormust vähendada"
+        },
+        {
+          "id": "b",
+          "text": "mõju hinnata"
+        },
+        {
+          "id": "c",
+          "text": "konflikti lahendada"
+        },
+        {
+          "id": "d",
+          "text": "eeskuju näidata"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Eeskuju näitama tähendab oma käitumisega teistele head tegutsemisviisi demonstreerima.",
+        "ru": "Показывать пример — eeskuju näitama. Наставник сам соблюдает правила, которым учит."
+      },
+      "references": [
+        {
+          "sonaveeb": "eeskuju"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Juht lubas töötajate vastuväiteid enne otsuse langetamist ___, selle asemel et need kohe tagasi lükata.",
+      "options": [
+        {
+          "id": "a",
+          "text": "põhjalikult kaaluda"
+        },
+        {
+          "id": "b",
+          "text": "avalikult toetada"
+        },
+        {
+          "id": "c",
+          "text": "kõrvale jätta"
+        },
+        {
+          "id": "d",
+          "text": "rangelt kontrollida"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Vastuväiteid kaaluma tähendab nende põhjendatust hindama, mitte neid automaatselt heaks kiitma või kõrvale jätma.",
+        "ru": "Тщательно рассмотреть возражения — vastuväiteid kaaluma; это не означает автоматически согласиться с ними."
+      },
+      "references": [
+        {
+          "sonaveeb": "vastuväide"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Et vältida olukorda, kus sama ülesandega tegelevad kaks osakonda, otsustati nende vastutusalad täpselt ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "tagasi võtta"
+        },
+        {
+          "id": "b",
+          "text": "kindlaks määrata"
+        },
+        {
+          "id": "c",
+          "text": "välja vahetada"
+        },
+        {
+          "id": "d",
+          "text": "edasi lükata"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vastutusala kindlaks määrama tähendab selgelt otsustama, mille eest iga osakond vastutab.",
+        "ru": "Чётко определить зоны ответственности — vastutusala kindlaks määrama, чтобы избежать дублирования работы."
+      },
+      "references": [
+        {
+          "sonaveeb": "vastutusala"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Uut süsteemi kasutusele võttes tuleb töötajatele muudatuse eesmärk arusaadavalt ___, et ei tekiks asjatuid arusaamatusi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "edasi lükata"
+        },
+        {
+          "id": "b",
+          "text": "avalikult vaidlustada"
+        },
+        {
+          "id": "c",
+          "text": "lahti seletada"
+        },
+        {
+          "id": "d",
+          "text": "tagasi võtta"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lahti seletama tähendab midagi üksikasjalikult ja arusaadavalt selgitama. Eesmärgi mõistmine aitab vältida segadust.",
+        "ru": "Разъяснить — lahti seletama. Здесь важно понятным образом объяснить цель изменений."
+      },
+      "references": [
+        {
+          "sonaveeb": "seletama"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Kuna sõltumatu eksperdi arvamus polnud veel saabunud, otsustas komisjon lõpliku otsuse ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jõustada"
+        },
+        {
+          "id": "b",
+          "text": "kehtestada"
+        },
+        {
+          "id": "c",
+          "text": "teatavaks teha"
+        },
+        {
+          "id": "d",
+          "text": "edasi lükata"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Otsust edasi lükkama tähendab otsustamist hilisemaks jätma. Komisjoni jaoks puudus veel oluline teave.",
+        "ru": "Отложить решение — otsust edasi lükkama. Комиссии ещё не хватало заключения эксперта."
+      },
+      "references": [
+        {
+          "sonaveeb": "otsus"
+        }
+      ]
+    }
+  ]
+}
