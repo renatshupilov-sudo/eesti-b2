@@ -93,11 +93,12 @@
         {
           "id": "g2",
           "answers": [
-            "küsimustiku"
+            "küsimustiku",
+            "lühikese küsimustiku"
           ],
           "explanation": {
-            "et": "Vajadusi uuriti lühikese küsimustikuga.",
-            "ru": "Потребности изучили с помощью анкеты."
+            "et": "Tekstis öeldakse „lühikese küsimustiku abil“; sobib ka üksnes „küsimustiku“, sest lause on mõlema variandiga korrektne.",
+            "ru": "В записи сказано «lühikese küsimustiku abil»; допустимо также «küsimustiku»: оба варианта грамматически подходят."
           }
         }
       ]
@@ -157,11 +158,12 @@
         {
           "id": "g6",
           "answers": [
-            "juhendi"
+            "juhendi",
+            "lühikese juhendi"
           ],
           "explanation": {
-            "et": "Koju antakse lühike juhend.",
-            "ru": "Домой дают краткую инструкцию."
+            "et": "Tekstis öeldakse „lühikese juhendi“. Vastuses sobib nii „juhendi“ kui ka „lühikese juhendi“.",
+            "ru": "В записи сказано «lühikese juhendi». Принимаются «juhendi» и «lühikese juhendi»."
           }
         }
       ]
@@ -189,11 +191,13 @@
         {
           "id": "g8",
           "answers": [
-            "iseseisvalt"
+            "iseseisvalt",
+            "ise",
+            "ilma abita"
           ],
           "explanation": {
-            "et": "Tähtis on iseseisev toimetulek.",
-            "ru": "Важна самостоятельность."
+            "et": "Tekstis kasutatakse väljendeid „iseseisvalt“, „ise lahenduseni jõuda“ ja „ilma juhendaja abita“. Siin sobivad sama tähendusega „iseseisvalt“, „ise“ või „ilma abita“.",
+            "ru": "В тексте встречаются «iseseisvalt», «ise lahenduseni jõuda» и «ilma juhendaja abita». В этом пропуске допустимы «iseseisvalt», «ise» и «ilma abita»."
           }
         }
       ]
