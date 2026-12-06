@@ -1,6 +1,6 @@
 {
   "id": "haridus-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: haridus ja ühiskond",
@@ -91,9 +91,9 @@
           ],
           "options": [
             "omandama",
-            "kehtestama",
+            "sõnastama",
             "sooritama",
-            "sõlmima"
+            "tõestama"
           ],
           "explanation": {
             "et": "Eksamit sooritama tähendab eksamiülesandeid täitma; edukalt sooritama tähendab eksamit läbima.",
@@ -120,9 +120,9 @@
             "tõsta"
           ],
           "options": [
-            "sõlmida",
-            "esitada",
-            "kehtestada",
+            "jaotada",
+            "laiendada",
+            "edastada",
             "tõsta"
           ],
           "explanation": {
@@ -151,9 +151,9 @@
           ],
           "options": [
             "määrata",
-            "sooritada",
-            "sõlmida",
-            "omandada"
+            "avaldada",
+            "koostada",
+            "sõnastada"
           ],
           "explanation": {
             "et": "Stipendiumi määrama tähendab otsustama, kellele stipendium antakse.",
@@ -211,12 +211,12 @@
           ],
           "options": [
             "sõlmima",
-            "sooritama",
+            "püstitama",
             "tegema",
-            "omandama"
+            "lahendama"
           ],
           "explanation": {
-            "et": "Otsust tegema tähendab valikut langetama; siin on lõpliku otsuse täissihitis.",
+            "et": "Otsust tegema tähendab otsustama, valikut tegema. Siin on lõpliku otsuse täissihitis.",
             "ru": "Принимать решение — otsust tegema; здесь форма otsuse обозначает полное дополнение."
           },
           "references": [
@@ -240,8 +240,8 @@
             "avaldada"
           ],
           "options": [
-            "sõlmida",
-            "kehtestada",
+            "rakendada",
+            "arvutada",
             "sooritada",
             "avaldada"
           ],
@@ -300,9 +300,9 @@
             "sõlmida"
           ],
           "options": [
-            "sooritada",
+            "läbida",
             "sõlmida",
-            "omandada",
+            "lahendada",
             "kehtestada"
           ],
           "explanation": {
@@ -330,10 +330,10 @@
             "pakkuda"
           ],
           "options": [
-            "sooritada",
-            "sõlmida",
+            "paigutada",
+            "koguda",
             "pakkuda",
-            "kehtestada"
+            "mõõta"
           ],
           "explanation": {
             "et": "Võimalusi pakkuma tähendab looma tingimused, milles saab midagi teha.",
@@ -360,9 +360,9 @@
             "täitma"
           ],
           "options": [
-            "sõlmima",
+            "järjestama",
             "avaldama",
-            "omandama",
+            "mõõtma",
             "täitma"
           ],
           "explanation": {
