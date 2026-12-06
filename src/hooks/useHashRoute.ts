@@ -25,6 +25,7 @@ export function href(path: string): string {
 }
 
 export type Route =
+  | { name: 'exam-reading' }
   | { name: 'home' }
   | { name: 'section'; section: 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' }
   | { name: 'exercise'; id: string }
@@ -37,6 +38,7 @@ export type Route =
 
 export const ROUTES = {
   home: '/',
+  examReading: '/eksam/lugemine',
   lugemine: '/lugemine',
   kuulamine: '/kuulamine',
   kirjutamine: '/kirjutamine',
@@ -52,6 +54,7 @@ export const ROUTES = {
 
 export function matchRoute(path: string): Route {
   const clean = path.split('?')[0]?.replace(/\/+$/, '') || '/';
+  if (clean === ROUTES.examReading) return { name: 'exam-reading' };
   if (clean === '/') return { name: 'home' };
   for (const section of ['lugemine', 'kuulamine', 'kirjutamine', 'grammatika', 'sonavara'] as const) {
     if (clean === `/${section}`) return { name: 'section', section };

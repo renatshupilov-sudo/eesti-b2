@@ -17,7 +17,21 @@ export const et = {
     voiceCredits:
       'Tekstide ettelugemine: Piperi hääl et_EE-news-medium (Rhasspy, MIT). Mudel on treenitud korpustel Speech Corpus of Estonian News Sentences (Tartu Ülikool, CC BY) ja Hi-Fi TTS (lugeja 92, CC BY 4.0).',
   },
+  exam: {
+  "title": "Lugemise proovieksam",
+  "intro": "70 minutit, neli ülesannet. Aeg jätkub ka lehe sulgemisel.",
+  "note": "Treening, mitte ametlik eksamitulemus.",
+  "start": "Alusta eksamit",
+  "finish": "Esita vastused",
+  "confirm": "Kas soovid eksami lõpetada?",
+  "done": "Eksami tulemus",
+  "again": "Uus katse",
+  "error": "Eksami salvestamine ebaõnnestus või ülesanded puuduvad.",
+  "history": "Lugemise proovieksami katsed",
+  "time": "Allesjäänud aeg"
+},
   nav: {
+    examReading: "Lugemise proovieksam",
     home: 'Avaleht',
     lugemine: 'Lugemine',
     kuulamine: 'Kuulamine',
