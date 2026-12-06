@@ -134,11 +134,11 @@
     "kind": "poolametlik-kiri",
     "title": {
       "et": "Kiri koolitusfirmale muutunud kursuseaja kohta",
-      "ru": "Письмо учебной фирме об изменении времени курса"
+      "ru": "Письмо организатору курсов об изменении времени курса"
     },
     "topic": "keeleope",
     "level": "B2",
-    "situation": "Registreerusid täiskasvanutele mõeldud eesti keele kursusele, mis pidi toimuma kolmapäeviti õhtul. Maksid kursuse eest ette ja võtsid töölt kolmapäeva õhtud vabaks. Nädal enne kursuse algust teatas koolitusfirma e-kirjaga, et rühm on liiga väike ning tunnid toimuvad hoopis laupäeva hommikuti koos teise rühmaga. Lepingus on kirjas, et firma võib aega muuta „vajaduse korral“. Kirjuta koolitusfirmale kiri.",
+    "situation": "Registreerusid täiskasvanutele mõeldud eesti keele kursusele, mis pidi toimuma kolmapäeviti õhtul. Maksid kursuse eest ette ja leppisid tööandjaga kokku, et kolmapäeva õhtud jäävad vabaks. Nädal enne kursuse algust teatas koolitusfirma e-kirjaga, et rühm on liiga väike ning tunnid toimuvad hoopis laupäeva hommikuti koos teise rühmaga. Lepingus on kirjas, et firma võib aega muuta „vajaduse korral“. Kirjuta koolitusfirmale kiri.",
     "points": [
       "Selgita olukorda ja seda, miks muudatus sind puudutab.",
       "Too välja, miks sinu arvates ei ole selline muudatus nädal enne algust õiglane, kuigi lepingus on aja muutmine lubatud.",
@@ -164,7 +164,7 @@
       "Kirjelda oma kogemuse põhjal, mis Eestis elamise juures on lihtsam ja mis raskem, kui ta ehk ootab.",
       "Kommenteeri abikaasa muresid: mis neist on sinu arvates põhjendatud ja mis mitte?",
       "Anna konkreetset nõu, kuidas abikaasa saaks esimestel kuudel keelt õppida ja inimestega tutvuda.",
-      "Ütle oma lõplik soovitus ja põhjenda seda."
+      "Anna oma soovitus ja põhjenda seda."
     ],
     "targetWords": 140,
     "minutes": 35,
@@ -180,7 +180,7 @@
     },
     "topic": "meedia",
     "level": "B2",
-    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega on iga aasta kogusumma 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
+    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega on iga aasta protsentide summa 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
     "points": [
       "Too välja kõige olulisemad muutused aastatel 2016–2026 ja märgi ära, kus muutus ei olnud ühtlane.",
       "Võrdle vähemalt kahte uudisteallikat, kasutades täpseid arve (protsente ja protsendipunkte).",
@@ -248,17 +248,17 @@
     "id": "arutlus-vaheaasta-enne-ulikooli",
     "kind": "arutlev-tekst",
     "title": {
-      "et": "Kas noored peaksid enne ülikooli vaheaasta tegema?",
+      "et": "Kas noored peaksid enne ülikooli vaheaasta võtma?",
       "ru": "Стоит ли молодым брать перерыв на год перед университетом?"
     },
     "topic": "haridus",
     "level": "B2",
-    "situation": "Paljud noored ei lähe pärast gümnaasiumi kohe ülikooli, vaid töötavad, reisivad või teevad vabatahtlikku tööd. Mõned haridusasjatundjad leiavad, et vaheaasta aitab teha teadlikuma erialavaliku, teised aga hoiatavad, et paljud ei jätka pärast pausi enam õpinguid. Kirjuta arutlev tekst teemal „Kas noored peaksid enne ülikooli vaheaasta tegema?“.",
+    "situation": "Paljud noored ei lähe pärast gümnaasiumi kohe ülikooli, vaid töötavad, reisivad või teevad vabatahtlikku tööd. Mõned haridusasjatundjad leiavad, et vaheaasta aitab teha teadlikuma erialavaliku, teised aga hoiatavad, et paljud ei jätka pärast pausi enam õpinguid. Kirjuta arutlev tekst teemal „Kas noored peaksid enne ülikooli vaheaasta võtma?“.",
     "points": [
       "Too välja vähemalt kaks argumenti vaheaasta poolt.",
       "Too välja vähemalt kaks argumenti selle vastu.",
       "Vali üks vastuargument ja näita, kas ja kuidas saaks seda probleemi vältida.",
-      "Esita oma seisukoht, mis arvestab ka vastaspoole argumente, ja tee kokkuvõte."
+      "Esita oma seisukoht, võttes arvesse ka vastaspoole argumente, ning tee kokkuvõte."
     ],
     "targetWords": 180,
     "minutes": 45,
