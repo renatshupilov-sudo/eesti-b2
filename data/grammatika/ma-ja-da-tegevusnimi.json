@@ -40,8 +40,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Tegusõnad hakkama, minema, tulema, jääma jt nõuavad ma-tegevusnime. Hakkama + ma: hakkan õppima.",
-        "ru": "Глаголы hakkama, minema, tulema, jääma и др. требуют ma-инфинитива. Hakkama + ma: hakkan õppima (начну учить)."
+        "et": "Hakkama väljendab siin tegevuse algust: hakkan õppima (ma-tegevusnimi).",
+        "ru": "Hakkama здесь обозначает начало действия: hakkan õppima (ma-инфинитив)."
       },
       "references": [
         {
@@ -72,8 +72,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tegusõnad ja väljendid meeldima, unustama, tahtma, vaja olema jt nõuavad da-tegevusnime. Meeldima + da: mulle meeldib joosta.",
-        "ru": "Глаголы и выражения meeldima, unustama, tahtma, vaja olema и др. требуют da-инфинитива. Meeldima + da: mulle meeldib joosta (мне нравится бегать)."
+        "et": "Meeldima puhul nimetab da-tegevusnimi meeldivat tegevust: mulle meeldib joosta.",
+        "ru": "При meeldima da-инфинитив обозначает действие, которое нравится: mulle meeldib joosta."
       },
       "references": [
         {
@@ -104,8 +104,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Tegusõnad hakkama, minema, tulema, jääma jt nõuavad ma-tegevusnime. Minema + ma: läheme vaatama.",
-        "ru": "Глаголы hakkama, minema, tulema, jääma и др. требуют ma-инфинитива. Minema + ma: läheme vaatama (идём смотреть)."
+        "et": "Minema koos eesmärki väljendava tegevusega: läheme kinno vaatama (ma-tegevusnimi).",
+        "ru": "При minema цель движения выражена ma-инфинитивом: läheme kinno vaatama."
       },
       "references": [
         {
@@ -136,8 +136,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tegusõnad ja väljendid meeldima, unustama, tahtma, vaja olema jt nõuavad da-tegevusnime. Vaja olema + da: sul on vaja minna.",
-        "ru": "Глаголы и выражения meeldima, unustama, tahtma, vaja olema и др. требуют da-инфинитива. Vaja olema + da: sul on vaja minna (тебе нужно пойти)."
+        "et": "Vaja olema koos da-tegevusnimega väljendab vajadust: sul on vaja minna.",
+        "ru": "Конструкция vaja olema с da-инфинитивом выражает необходимость: sul on vaja minna."
       },
       "references": [
         {
@@ -168,8 +168,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tegusõnad ja väljendid meeldima, unustama, tahtma, vaja olema jt nõuavad da-tegevusnime. Unustama + da: unustasin helistada.",
-        "ru": "Глаголы и выражения meeldima, unustama, tahtma, vaja olema и др. требуют da-инфинитива. Unustama + da: unustasin helistada (забыл позвонить)."
+        "et": "Unustama tähenduses tegemata jätma: unustasin helistada (da-tegevusnimi).",
+        "ru": "Unustama в значении забыть выполнить действие: unustasin helistada (da-инфинитив)."
       },
       "references": [
         {
@@ -200,8 +200,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Tegusõnad hakkama, minema, tulema, jääma jt nõuavad ma-tegevusnime. Jääma + ma: jäid mängima.",
-        "ru": "Глаголы hakkama, minema, tulema, jääma и др. требуют ma-инфинитива. Jääma + ma: jäid mängima (остались играть)."
+        "et": "Jääma koos jätkuvat tegevust väljendava ma-tegevusnimega: jäid õue mängima.",
+        "ru": "При jääma продолжающееся действие выражено ma-инфинитивом: jäid õue mängima."
       },
       "references": [
         {
