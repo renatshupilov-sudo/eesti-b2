@@ -179,7 +179,7 @@ const matchingItemSchema = z.object({
     .array(
       z.object({
         id: z.string().min(1),
-  grammar: z.array(z.string().min(1)).optional(),
+        grammar: z.array(z.string().min(1)).optional(),
         left: z.string().min(1),
         right: z.string().min(1),
         ...feedbackFields,

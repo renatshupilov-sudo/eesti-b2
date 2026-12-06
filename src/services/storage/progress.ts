@@ -59,7 +59,7 @@ export function recordAttempt(
         context: r.context,
         given: r.given ?? '',
         expected: r.expected,
-        grammar: exercise.grammar,
+        grammar: r.grammar ?? exercise.grammar,
         topic: exercise.topic,
         firstWrongAt: existing?.firstWrongAt ?? date,
         lastWrongAt: date,

@@ -286,7 +286,7 @@ export const et = {
   },
   delayed: {
     "title": "Täna kontrollida",
-    "note": "Kontrollid toimuvad 1, 3, 7, 14 ja 30 päeva järel. Õnnestumiseks peavad kõik vastused olema õiged; vea korral algab tsükkel uuesti.",
+    "note": "Kontrollid toimuvad 1, 3, 7, 14 ja 30 päeva järel. Kontrollitava teema kõik vastused peavad olema õiged; selle teema vea korral algab tsükkel uuesti.",
     "empty": "Täna ei ole ühtegi ootel kontrolli.",
     "next": "Järgmine kontroll: {date}",
     "completed": "Kontrollitsükkel lõpetatud",

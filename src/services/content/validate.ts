@@ -90,7 +90,7 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
     if ('gaps' in item) for (const gap of item.gaps) checkTags(gap.grammar, item.id + '/' + gap.id);
     if ('pairs' in item) for (const pair of item.pairs) checkTags(pair.grammar, item.id + '/' + pair.id);
     if ('statements' in item) for (const st of item.statements) checkTags(st.grammar, item.id + '/' + st.id);
-    if ('paragraphs' in item && 'fixedFirst' in item) for (const p of item.paragraphs) checkTags(p.grammar, item.id + '/' + p.id);
+    if ('fixedFirst' in item) for (const p of item.paragraphs) checkTags(p.grammar, item.id + '/' + p.id);
   }
 
   const itemIds = ex.items.map((i) => i.id);

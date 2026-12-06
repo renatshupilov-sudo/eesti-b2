@@ -45,7 +45,7 @@ describe('TRAIN-002', () => {
     const s=recordAttempt(defaultState('ru'),dragDrop,evaluateExercise(dragDrop,{'i1:g1':'vend'}),new Date(start));
     const { delayedChecks: _drop, ...legacy }=s;
     const migrated=migrate({...legacy,schemaVersion:1});
-    expect(migrated.schemaVersion).toBe(2);
+    expect(migrated.schemaVersion).toBe(3);
     expect(migrated.attempts).toEqual(s.attempts);
     expect(migrated.mistakes).toEqual(s.mistakes);
     expect(migrated.settings).toEqual(s.settings);
