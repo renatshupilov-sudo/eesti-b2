@@ -1,0 +1,220 @@
+{
+  "id": "b2-dialoog-linna-muuseum",
+  "version": 1,
+  "type": "true-false",
+  "title": {
+    "et": "Vestlus linnamuuseumi näitusest",
+    "ru": "Беседа о выставке городского музея"
+  },
+  "instruction": {
+    "et": "Kuula vestlust ja otsusta, kas väited on õiged või valed. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте беседу и определите, верны ли утверждения. Для тренировки слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-linna-muuseum.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Albert",
+      "B": "Mari"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Muuseumi kuraator"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast kultuurisaatesse. Räägime uuest näitusest, mis jutustab ühe linna argipäevast. Stuudios on muuseumi kuraator. Kas see näitus jääb muuseumi püsiekspositsiooni osaks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, avame selle neljaks kuuks. Hiljem jääb väike valik materjale digiarhiivi, kuid kogu väljapanekut me säilitada ei saa. Näitusel olevad esemed pärinevad eri kodudest ja paljud omanikud soovivad need pärast tagasi saada. Meie eesmärk ei ole koguda võimalikult palju asju, vaid jutustada nende kaudu inimeste lugusid."
+      },
+      {
+        "speaker": "A",
+        "text": "Kust te need esemed leidsite? Kas muuseum ostis need kokku?"
+      },
+      {
+        "speaker": "B",
+        "text": "Enamiku esemetest laenavad kohalikud pered. Mõni tõi vana foto, mõni tööriista või kirja. Me ei ostnud neid erakogudest. Omanikud otsustavad ise, kui kaua nende esemed väljapanekus olla võivad. Selline koostöö eeldab usaldust ja selget kokkulepet, sest mõnel fotol on näha ka inimesi, kes ei soovi avalikkuse tähelepanu."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas keskendute tuntud kunstnikele ja muusikutele või näeb ka tavalist elu?"
+      },
+      {
+        "speaker": "B",
+        "text": "Just igapäevaelu on selle näituse keskmes. Näitame, kuidas inimesed kunagi tööl käisid, vaba aega veetsid ja omavahel suhtlesid. Kuulsuste saavutusi siin eraldi ei tutvustata. Üks osa põhineb kohalike elanike mälestustel. Salvestasime intervjuusid, kuid valisime näitusele ainult need katkendid, mille kasutamiseks inimesed loa andsid."
+      },
+      {
+        "speaker": "A",
+        "text": "Näitusel on ka isiklikke kirju. Kuidas te nende avaldamise otsustate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Iga kirja puhul küsime omanikult eraldi nõusolekut. Kui tekstis mainitakse teisi inimesi, kaalume ka nende privaatsust. Mõnest kirjast näitame ainult ühte lõiku. Ühtlasi on kõik näituse lühitutvustused eesti ja vene keeles, et võimalikult paljud külastajad saaksid lugudest aru. Pikemad selgitused on saadaval muuseumi veebilehel."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas külastajad saavad vanu esemeid ise kätte võtta?"
+      },
+      {
+        "speaker": "B",
+        "text": "Originaale ei tohi puudutada, sest osa neist on väga õrnad. Valmistasime siiski mõned koopiad, mida võib käes hoida ja lähemalt uurida. Lisaks saab kuulata mälestuste helisalvestisi kõrvaklappidega. Nii ei sega üks külastaja teist. Mõne salvestise juurde on lisatud ka kirjalik kokkuvõte kuulmisraskustega inimeste jaoks."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas saavad näitust külastada koolirühmad? Ja kas publikult küsitakse tagasisidet?"
+      },
+      {
+        "speaker": "B",
+        "text": "Koolirühmad peavad külastuse eelnevalt broneerima, sest giid ei saa korraga kõiki vastu võtta. Tavakülastaja võib tulla ka ilma registreerimata. Tagasisidet saab anda nii pabervormil kui ka ruumis oleva QR-koodi kaudu. Küsimused puudutavad muu hulgas seda, millised lood jäid meelde ja millest oleks soov rohkem kuulda."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas sama näitus on hiljem internetis täielikult vaadatav?"
+      },
+      {
+        "speaker": "B",
+        "text": "Veebiversioonis avaldame vaid valitud fotod ja lühitekstid; kõiki esemeid ega helisalvestisi sinna ei lisata. Pärast näituse lõppu arutame, kas teha uus väljapanek mõnest teisest linnaosast. Selle otsuse juures võtame arvesse külastajate tagasisidet ning ka seda, kas inimesed soovivad meile edaspidi oma mälestusi usaldada."
+      },
+      {
+        "speaker": "A",
+        "text": "Suur tänu selgituste eest! Jääme näituse avamist ootama."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "b8fc1c86dfe60a1b50dd1af0142e94b8456da92cef9300bdb833e969c5c98707"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Näitus on avatud neli kuud.",
+          "answer": true,
+          "explanation": {
+            "et": "Kuraator ütleb, et näitus avatakse neljaks kuuks.",
+            "ru": "Выставка рассчитана на четыре месяца."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Muuseum ostis kõik väljapandavad esemed erakogudest.",
+          "answer": false,
+          "explanation": {
+            "et": "Enamik esemeid on perede käest laenatud, mitte ostetud.",
+            "ru": "Большинство предметов взято на время у семей, а не куплено."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Paljud näituse esemed tuleb omanikele tagasi anda.",
+          "answer": true,
+          "explanation": {
+            "et": "Omanikud soovivad esemed pärast näitust tagasi saada.",
+            "ru": "Многие владельцы хотят вернуть предметы после выставки."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Näitus keskendub peamiselt tuntud kunstnike saavutustele.",
+          "answer": false,
+          "explanation": {
+            "et": "Keskmes on kohalike inimeste igapäevaelu.",
+            "ru": "Главная тема — повседневная жизнь местных жителей."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Intervjuukatkendeid kasutatakse inimeste loal.",
+          "answer": true,
+          "explanation": {
+            "et": "Kasutatakse ainult neid mälestusi, mille avaldamiseks anti luba.",
+            "ru": "Используются только фрагменты с разрешения участников."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Näitusel on lühitutvustused nii eesti kui ka vene keeles.",
+          "answer": true,
+          "explanation": {
+            "et": "Lühitutvustused on kahes keeles.",
+            "ru": "Краткие описания представлены на двух языках."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Külastajad võivad näitusel olevaid originaalesemeid katsuda.",
+          "answer": false,
+          "explanation": {
+            "et": "Katsuda võib valmistatud koopiaid, mitte originaale.",
+            "ru": "Трогать можно копии, но не оригиналы."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Mälestuste helisalvestisi saab kuulata kõrvaklappidega.",
+          "answer": true,
+          "explanation": {
+            "et": "Salvestisi pakutakse kuulamiseks kõrvaklappidega.",
+            "ru": "Аудиозаписи можно слушать в наушниках."
+          }
+        },
+        {
+          "id": "s9",
+          "text": "Koolirühmad võivad tulla ette teatamata.",
+          "answer": false,
+          "explanation": {
+            "et": "Koolirühmad peavad külastuse broneerima.",
+            "ru": "Школьным группам нужна предварительная запись."
+          }
+        },
+        {
+          "id": "s10",
+          "text": "Tagasisidet saab jätta nii paberil kui ka QR-koodi abil.",
+          "answer": true,
+          "explanation": {
+            "et": "Kuraator mainib mõlemat tagasisideviisi.",
+            "ru": "Отзывы принимают на бумаге и через QR-код."
+          }
+        },
+        {
+          "id": "s11",
+          "text": "Veebis avaldatakse hiljem kogu näituse sisu.",
+          "answer": false,
+          "explanation": {
+            "et": "Veebi jõuab ainult valik fotosid ja lühitekste.",
+            "ru": "В интернете появится лишь часть материалов."
+          }
+        },
+        {
+          "id": "s12",
+          "text": "Uue näituse kavandamisel arvestatakse külastajate arvamust.",
+          "answer": true,
+          "explanation": {
+            "et": "Uue näituse otsustamisel arvestatakse tagasisidet.",
+            "ru": "При планировании новой выставки учтут отзывы."
+          }
+        }
+      ]
+    }
+  ]
+}
