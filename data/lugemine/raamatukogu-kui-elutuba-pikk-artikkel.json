@@ -27,6 +27,14 @@
       "Kas väikelinna raamatukogu tee sobib ka teistele, ei oska Mägi öelda. Suuremates linnades on kogukonnale avatud ruume rohkem ja raamatukogu roll võib seal olla teistsugune. Kolleegidel soovitab ta enne muudatusi kindlasti küsida kohalikelt elanikelt, mida nad raamatukogult ootavad, mitte teiste eeskuju pimesi kopeerida. Ühes on ta aga kindel: raamatukogu, mis ootab üksnes raamatusõpru, jääb peagi tühjaks."
     ]
   },
+  "narration": {
+    "file": "audio/lugemine/raamatukogu-kui-elutuba-pikk-artikkel.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voice": "Vesta",
+    "textSha256": "40e5603646ff13b42221e76bd6708d7f5d967d6c5dc0c045602f450025e1411d",
+    "generatedAt": "2026-12-06"
+  },
   "items": [
     {
       "id": "q1",

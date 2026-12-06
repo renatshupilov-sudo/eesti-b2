@@ -24,6 +24,14 @@
       "Sarnaseid piiranguid on viimastel aastatel kehtestanud mitmed Euroopa koolid. Haridusteadlased rõhutavad aga, et keeld üksi ei õpeta lapsi nutiseadmeid mõistlikult kasutama. Nende sõnul peaks kool samal ajal õpetama ka seda, kuidas digimaailmas oma aega ja tähelepanu juhtida."
     ]
   },
+  "narration": {
+    "file": "audio/lugemine/telefonid-kapis-oige-vale.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voice": "Vesta",
+    "textSha256": "f8e45a346f37cabf7d5ca18d143c45ab940e2759c9df4c2da27a1c5f6d1e2f08",
+    "generatedAt": "2026-12-06"
+  },
   "items": [
     {
       "id": "i1",

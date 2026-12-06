@@ -24,6 +24,14 @@
       "Kõige keerulisemaks on osutunud suurjäätmete ja elektroonikajäätmete kogumine. Suurjäätmeid, näiteks vana mööblit, ja elektroonikajäätmeid jäetakse endiselt aeg-ajalt konteinerite kõrvale, ehkki linnas on olemas jäätmejaam, kuhu neid saab viia tasuta või väikese tasu eest. Ühistu kaalub nüüd, kas korraldada kaks korda aastas suurjäätmete kogumispäev."
     ]
   },
+  "narration": {
+    "file": "audio/lugemine/sorteeriv-korteriuhistu-oige-vale.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voice": "Vesta",
+    "textSha256": "5238f6012b4a8fa974cc41f8e37c8d08b2d637592e8ea744d6be1e2ea8e55ff4",
+    "generatedAt": "2026-12-06"
+  },
   "items": [
     {
       "id": "i1",
