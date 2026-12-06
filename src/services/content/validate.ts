@@ -1,4 +1,4 @@
-import { exerciseSchema, taxonomySchema, type Exercise, type TaxonomyEntry } from '../../types/content';
+import { ERR_HOSTS, exerciseSchema, taxonomySchema, timecodeSeconds, type Exercise, type TaxonomyEntry } from '../../types/content';
 import { gapIdsInText } from '../../engine/gapText';
 import { normalizeAnswer, sentenceKey } from '../../engine/normalize';
 
@@ -37,6 +37,21 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
   }
   if (ex.source.kind !== 'original' && !ex.source.checkedAt) err('adapted/external source requires source.checkedAt');
   if (ex.source.kind !== 'original' && !ex.source.url) err('adapted/external source requires source.url');
+
+  // Listening: only real, listened ERR segments (no invented audio content).
+  if (ex.skill === 'kuulamine') {
+    const a = ex.audio;
+    if (!a) err('kuulamine needs audio (ERR recording, segment, listenedBy)');
+    else {
+      if (!(ERR_HOSTS as readonly string[]).includes(new URL(a.url).hostname)) err(`audio.url must point to ERR (${ERR_HOSTS.join(', ')})`);
+      if (timecodeSeconds(a.end) <= timecodeSeconds(a.start)) err('audio.end must be after audio.start');
+      if (ex.review.status !== 'draft' && ex.review.status !== 'rejected' && !a.listenedBy)
+        err(`review status "${ex.review.status}" requires audio.listenedBy (a person who listened to the segment)`);
+      if (a.listenedBy && !a.listenedAt) err('audio.listenedBy requires audio.listenedAt');
+    }
+    if (ex.source.kind !== 'external') err('kuulamine source.kind must be "external" (the ERR programme)');
+    if (ex.passage) err('kuulamine must not have a passage (a transcript would give the answers away)');
+  } else if (ex.audio) err('audio is only allowed for skill kuulamine');
 
   const itemIds = ex.items.map((i) => i.id);
   for (const d of dupes(itemIds)) err(`duplicate item id "${d}"`);
