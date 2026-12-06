@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+    "note": "Original fictional practice. Clip 3 wording revised after review; synthAudio scriptSha256 updated, audio must be generated from this script and listened to before publication. No audio verified."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -70,7 +70,7 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "d415662dfe3352415bd216711416e1072c97e0c23e435cf1749413008c59a80b"
+    "scriptSha256": "e408f62280d79fef303b705119e335a15a524812c1e9f4c98a51772e713b8e8f"
   },
   "items": [
     {
