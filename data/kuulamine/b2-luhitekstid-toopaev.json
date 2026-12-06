@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Clip 3 revised; regenerate and listen before publication."
+    "note": "Audio revised; regenerate and verify the recording before publication."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -34,7 +34,7 @@
       "B": "Albert",
       "C": "Mari",
       "D": "Kalev",
-      "E": "Albert"
+      "E": "Kalev"
     },
     "speakerNames": {
       "A": "Teadustaja",

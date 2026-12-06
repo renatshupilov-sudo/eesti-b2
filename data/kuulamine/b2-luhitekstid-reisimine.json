@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+    "note": "Audio revised; regenerate and verify the recording before publication."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-reisimine.mp3",
@@ -44,11 +44,11 @@
     "script": [
       {
         "speaker": "A",
-        "text": "Esimene tekst. Head reisijad! Laupäevase rongi väljumisaeg ei muutu, kuid seoses jaama remondiga tuleb rongile minna tavapärase esimese perrooni asemel kolmandalt perroonilt. Jaama sissepääsu juures on töötajad, kes aitavad vajaduse korral õige tee leida. Piletit ei ole vaja ümber vahetada. Palume tulla jaama vähemalt viisteist minutit enne väljumist, sest ajutine jalakäijate tee on tavalisest pikem. Jaama kohvik on avatud, kuid ootesaal jääb remondi lõpuni suletuks. Kui reisite koos väikeste lastega, soovitame varuda veel pisut rohkem aega. Jaama töötajad ei saa rongi väljumist hilinevate reisijate pärast edasi lükata. Kõik muudatused on kirjas ka jaama elektroonilisel infotablool. Kui te ei leia oma rongi numbrit, küsige abi infolauast. Sealt saab vajaduse korral ka teavet järgmiste ühenduste kohta. Palun jälgige teateid kuni rongile minekuni. Täname teid mõistva suhtumise eest."
+        "text": "Esimene tekst. Head reisijad! Laupäevase rongi väljumisaeg ei muutu, kuid jaama remondi tõttu tuleb rongile minna tavapärase esimese perrooni asemel kolmandalt perroonilt. Jaama sissepääsu juures on töötajad, kes aitavad vajaduse korral õige tee leida. Piletit ei ole vaja ümber vahetada. Palume tulla jaama vähemalt viisteist minutit enne väljumist, sest ajutine jalakäijate tee on tavalisest pikem. Jaama kohvik on avatud, kuid ootesaal jääb remondi lõpuni suletuks. Kui reisite koos väikeste lastega, soovitame varuda rohkem aega. Infot järgmiste ühenduste kohta saab jaama infolauast. Palun kontrollige enne rongile minekut ka rongi numbrit, sest kolmandalt perroonilt väljub samal hommikul mitu rongi."
       },
       {
         "speaker": "B",
-        "text": "Teine tekst. Tere! Helistan majutusasutusest seoses teie homse saabumisega. Tuba saab kasutada alates kella kolmest, kuid kui jõuate varem, võite kohvrid tasuta vastuvõttu jätta. Hommikusöök sisaldub hinnas. Kui soovite järgmisel hommikul enne söögisaali avamist lahkuda, tellige õhtul vastuvõtust kaasa pakitud hommikusöök. Me ei saa seda automaatselt kõigile varakult lahkuvatele külalistele valmistada, sest soovid on erinevad. Tellimuse esitamiseks piisab oma toa numbri ütlemisest."
+        "text": "Teine tekst. Tere! Helistan majutusasutusest, et rääkida teie homsest saabumisest. Tuba saab kasutada alates kella kolmest, kuid kui jõuate varem, võite kohvrid tasuta vastuvõttu jätta. Hommikusöök sisaldub hinnas. Kui soovite järgmisel hommikul enne söögisaali avamist lahkuda, tellige õhtul vastuvõtust kaasa pakitud hommikusöök. Me ei saa seda automaatselt kõigile varakult lahkuvatele külalistele valmistada, sest soovid on erinevad. Tellimuse esitamiseks piisab oma toa numbri ütlemisest."
       },
       {
         "speaker": "C",
@@ -68,7 +68,7 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "a106622a27650c5aea8fb679f432d45dade0c15a8513c297849d9a982a82c2c9"
+    "scriptSha256": "5965c4d57b479173461a2c4cbb6b863b545b5003c9047fb9d84d376ee97dbc5b"
   },
   "items": [
     {
@@ -119,15 +119,15 @@
     },
     {
       "id": "q3",
-      "prompt": "Millal saab reisija tühistatud sõidu eest raha tagasi?",
+      "prompt": "Millal saab reisija pileti eest raha tagasi?",
       "options": [
         {
           "id": "a",
-          "text": "Kui reisija unustab telefoni."
+          "text": "Kui reisija otsustab ise sõidust loobuda."
         },
         {
           "id": "b",
-          "text": "Alati, kui ilm halveneb."
+          "text": "Kui ilmateade lubab tugevat tuult."
         },
         {
           "id": "c",
@@ -136,8 +136,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kui vedaja reisi tühistab.",
-        "ru": "Верный ответ: Kui vedaja reisi tühistab."
+        "et": "Vedaja tühistatud reisi puhul saab raha tagasi või valida uue väljumise. Reisija enda loobumise korral kehtivad tavalised tagastustingimused.",
+        "ru": "При отмене рейса перевозчиком можно вернуть деньги или выбрать другой рейс. При самостоятельном отказе действуют обычные условия возврата."
       }
     },
     {
