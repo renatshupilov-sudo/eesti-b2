@@ -1,3 +1,4 @@
+import { AudioSource } from '../components/AudioSource';
 import { useMemo, useState, type ComponentType } from 'react';
 import type { Exercise } from '../types/content';
 import { getExercise } from '../services/content';
@@ -56,6 +57,8 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
         {lang === 'ru' && <span className="mt-1 block text-base font-normal text-slate-600 dark:text-slate-400">{exercise.title.ru}</span>}
       </PageTitle>
       <ExerciseMeta exercise={exercise} />
+
+      {exercise.audio && <AudioSource audio={exercise.audio} />}
 
       {exercise.passage && (
         <Card>

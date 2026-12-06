@@ -44,7 +44,7 @@ export const et = {
   },
   sections: {
     lugemine: 'Teksti mõistmine: põhimõte, detailid, autori seisukoht.',
-    kuulamine: 'Päris eesti keel ERR-i saadetest. Tuleb versioonis 0.4.',
+    kuulamine: 'Päris eesti keel ERR-i saadetest: kuula lõiku ja vasta küsimustele.',
     kirjutamine: 'Lausest kirjani: sõnajärg, sidesõnad, kirjavahemärgid.',
     grammatika: 'Käänded, rektsioon, sihitis, tegumood ja muu.',
     sonavara: 'Teemapõhine sõnavara ja sõnade tähendused.',
@@ -77,13 +77,20 @@ export const et = {
     comingSoon: 'tulekul',
   },
   kuulamine: {
-    title: 'Kuulamine on arendamisel',
+    title: 'Kuidas kuulamisharjutused on tehtud',
     body:
-      'Kuulamisharjutused tehakse päris ERR-i saadete põhjal (nt „Terevisioon“, „Ringvaade“, „Vikerhommik“). Iga harjutus koostatakse ainult pärast seda, kui saade on läbi kuulatud ja küsimused vastavad selle tegelikule sisule.',
+      'Kuulamisharjutused põhinevad päris ERR-i saadetel. Iga harjutus koostatakse alles siis, kui inimene on saate lõigu läbi kuulanud ja kontrollinud, et küsimused vastavad selle tegelikule sisule.',
     why:
-      'Seepärast ei ole siin praegu ühtegi mängijat ega küsimust: me ei näita mängijat, mis tegelikult ei mängi, ega koosta küsimusi saate pealkirja järgi.',
-    plan: 'Plaan: ametlik ERR-i mängija või link algallikale, ajavahemik, 5–10 kontrollitud küsimust, korduv kuulamine õppimisrežiimis.',
-    version: 'Oodatav versioon: 0.4',
+      'Saade avaneb ERR-i lehel uues aknas: mängijat me oma lehele ei manusta, sest ERR-i manustamistingimused ei ole veel kontrollitud. Harjutuse juures on kirjas, millist lõiku kuulata.',
+    plan: 'B2 eksamil kuuleb esimese ülesande lühikesi lõike üks kord, ülejäänud 3–4-minutilisi tekste kaks korda. Harjutades võid kuulata nii mitu korda, kui vaja.',
+    empty: 'Kuulamisharjutusi veel ei ole: ükski saade ei ole veel läbi kuulatud ja kontrollitud.',
+    listenTitle: 'Kuula ERR-is',
+    aired: 'Eetris',
+    segment: 'Lõik {start}–{end}',
+    open: 'Ava saade ERR-i lehel',
+    howTo: 'Salvestis avaneb uues aknas. Keri see kohale {start} ja kuula kuni {end}, seejärel vasta küsimustele.',
+    listened: 'Lõigu kuulas läbi ja küsimused kontrollis: {who}, {date}.',
+    notListened: 'Mustand: keegi ei ole seda lõiku veel läbi kuulanud.',
   },
   exercise: {
     notFound: 'Harjutust ei leitud.',

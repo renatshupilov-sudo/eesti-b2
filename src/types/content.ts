@@ -209,6 +209,37 @@ const sentenceBankItemSchema = z.object({
 });
 export type SentenceBankItem = z.infer<typeof sentenceBankItemSchema>;
 
+/** "mm:ss" or "h:mm:ss" position in a recording. */
+export const timecode = z.string().regex(/^(\d{1,2}:)?\d{1,2}:\d{2}$/, 'Expected mm:ss or h:mm:ss');
+
+/** ERR hosts a listening task may point to. */
+export const ERR_HOSTS = ['err.ee', 'www.err.ee', 'jupiter.err.ee', 'vikerraadio.err.ee', 'etv.err.ee', 'novaator.err.ee'] as const;
+
+/**
+ * A real ERR recording for a listening task. The app only links to it (no
+ * embedding until ERR's terms are verified, see docs/SOURCES.md). A task is
+ * written only after a person has listened to the segment: `listenedBy`.
+ */
+export const audioSchema = z.object({
+  provider: z.literal('err'),
+  url: safeUrl,
+  programme: z.string().min(1),
+  /** Air date of the episode. */
+  aired: isoDate,
+  /** The segment the questions are about. */
+  start: timecode,
+  end: timecode,
+  /** Who listened to the segment and checked the questions against it. Required unless draft. */
+  listenedBy: z.string().optional(),
+  listenedAt: isoDate.optional(),
+});
+export type Audio = z.infer<typeof audioSchema>;
+
+/** Seconds from a timecode ("1:02:03" → 3723). */
+export function timecodeSeconds(tc: string): number {
+  return tc.split(':').reduce((acc, part) => acc * 60 + Number(part), 0);
+}
+
 const passageSchema = z.object({
   title: z.string().min(1),
   paragraphs: z.array(z.string().min(1)).min(1),
@@ -226,6 +257,8 @@ const baseExercise = {
   /** Grammar category ids from data/taxonomy/grammar.json (may be empty). */
   grammar: z.array(z.string().min(1)),
   passage: passageSchema.optional(),
+  /** Listening tasks (skill kuulamine) only. */
+  audio: audioSchema.optional(),
   answerPolicy: z
     .object({
       /** Whether upper/lower case matters (e.g. proper nouns). Default false. */

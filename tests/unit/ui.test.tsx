@@ -220,7 +220,9 @@ describe('app shell', () => {
   it('listening page has no fake player', () => {
     const { container } = renderApp('/kuulamine');
     expect(container.querySelector('audio, video, iframe')).toBeNull();
-    expect(screen.getByText(/Kuulamine on arendamisel/)).toBeInTheDocument();
+    // Until someone has listened to a real ERR segment there are no tasks, and never an embedded player.
+    expect(screen.getByTestId('kuulamine-empty')).toBeInTheDocument();
+    expect(screen.getByText(/Kuidas kuulamisharjutused on tehtud/)).toBeInTheDocument();
   });
 
   it('unknown route shows not-found page', () => {
