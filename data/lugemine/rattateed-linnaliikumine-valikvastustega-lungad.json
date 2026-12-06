@@ -1,0 +1,289 @@
+{
+  "id": "rattateed-linnaliikumine-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Rattateed ja linnaliikumine",
+    "ru": "Велодорожки и передвижение по городу"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) üks sobiv variant neljast. Tekst on tehisintellekti loodud väljamõeldud õppetekst; inimesed, projekt ja arvud on fiktiivsed.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) один подходящий вариант из четырёх. Это вымышленный учебный текст, созданный ИИ; люди, проект и цифры вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [
+    "kaanded",
+    "pusiuhendid",
+    "rektsioon",
+    "sidesonad",
+    "ma-da-infinitiiv",
+    "korvallaused"
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people, project and figures invented. Independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühes Eesti väikelinnas otsustati rajada jalgrattatee, mis ühendaks raudteejaama elurajoonidega. Esialgu kavatses linnavalitsus keskenduda üksnes {{g1}} pikkusele, kuid elanikega kohtudes selgus, et tähtsam on selle terviklikkus. Kui rattur peab iga paarisaja meetri järel autode vahele sõitma, ei pruugi ta ennast turvaliselt tunda. Seetõttu otsustati enne ehituse algust {{g2}} kindlaks kohad, kus eri liiklejate teed ristuvad. Planeerija Liisi sõnul tuli eriti hoolikalt läbi mõelda koolide ümbrus, sest lapsed ei oska liikluses alati ohte õigesti hinnata. Linn pidi lahenduste valikul arvestama ka {{g3}}, kellel on vaja pääseda bussipeatustesse. Ühes kohas muudeti seetõttu rattatee asukohta, et peatuse ja kõnnitee vahele jääks piisavalt ruumi.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "rattatee"
+          ],
+          "options": [
+            "rattatee",
+            "rattateed",
+            "rattateel",
+            "rattateest"
+          ],
+          "grammar": [
+            "kaanded"
+          ],
+          "explanation": {
+            "et": "Pikkus kuulub rattateele: rattatee pikkus. Omastav täiend on siin rattatee.",
+            "ru": "Длина относится к велодорожке: rattatee pikkus. Определение стоит в родительном падеже."
+          }
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "teha"
+          ],
+          "options": [
+            "anda",
+            "teha",
+            "pidada",
+            "jätta"
+          ],
+          "grammar": [
+            "pusiuhendid"
+          ],
+          "explanation": {
+            "et": "Kindlaks tegema tähendab välja selgitama. Siin tuleb välja selgitada ristumiskohad.",
+            "ru": "Kindlaks tegema — выяснить, установить. Здесь необходимо определить места пересечения путей."
+          }
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "jalakäijatega"
+          ],
+          "options": [
+            "jalakäijatele",
+            "jalakäijatest",
+            "jalakäijatega",
+            "jalakäijatel"
+          ],
+          "grammar": [
+            "rektsioon"
+          ],
+          "explanation": {
+            "et": "Arvestama kellega? Jalakäijatega. Tegusõna nõuab selles konstruktsioonis kaasaütlevat.",
+            "ru": "Arvestama kellega? — учитывать кого-либо. В этой конструкции нужен комитатив: jalakäijatega."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Kõige rohkem vastuseisu tekitas kavatsus vähendada kesklinnas parkimiskohtade arvu. Kaupluste omanikud kartsid käibe langust, {{g4}} liikluskorralduse muutus ei tähendanud kõigi parkimiskohtade kaotamist. Linnavalitsus pakkus välja lahenduse, mille kohaselt jääksid alles kauba mahalaadimiseks vajalikud kohad. Samuti sooviti anda ettevõtjatele võimalus esitada oma {{g5}} ristmike ümberkujundamiseks enne ehitustööde algust. Arutelu tulemusena muudeti mitme ristmiku lahendust. Liis rõhutas, et elanike kaasamine ei tähenda iga soovi täitmist, vaid aitab otsuste tegemisel erinevaid huve {{g6}} võtta. Mõne ettepaneku elluviimisest tuli ohutuskaalutlustel siiski loobuda.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kuigi"
+          ],
+          "options": [
+            "selleks et",
+            "niipea kui",
+            "juhul kui",
+            "kuigi"
+          ],
+          "grammar": [
+            "sidesonad"
+          ],
+          "explanation": {
+            "et": "Kuigi väljendab mööndust: omanikud kartsid käibe langust sellest hoolimata, et kõik parkimiskohad ei kadunud.",
+            "ru": "Kuigi — хотя. Союз выражает уступку: владельцы опасались снижения оборота, хотя не все парковочные места исчезали."
+          }
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "ettepanekud"
+          ],
+          "options": [
+            "ettepanekud",
+            "tagajärjed",
+            "tunnistused",
+            "tulemused"
+          ],
+          "grammar": [],
+          "explanation": {
+            "et": "Ettepanekuid esitama tähendab lahendusi või muudatusi välja pakkuma. Siin soovitakse ettevõtjate arvamust kavandi kohta.",
+            "ru": "Esitama ettepanekuid — вносить предложения. Здесь предприниматели могут предложить изменения проекта."
+          }
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "arvesse"
+          ],
+          "options": [
+            "kinni",
+            "arvesse",
+            "kätte",
+            "vastu"
+          ],
+          "grammar": [
+            "pusiuhendid"
+          ],
+          "explanation": {
+            "et": "Arvesse võtma tähendab otsustamisel millegagi arvestama. Jutt käib eri huvide kaalumisest.",
+            "ru": "Arvesse võtma — принимать во внимание. Речь об учёте разных интересов при принятии решений."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Pärast tee avamist loendati ühe nädala jooksul raudteejaama lähedal mööduvaid rattureid. Neid oli keskmiselt 180 päevas, kuid ühe nädala põhjal ei saa veel kaugeleulatuvaid {{g7}} teha. Ilm, koolivaheaeg ja muud asjaolud võivad tulemust mõjutada. Et saada usaldusväärsem ülevaade, plaanib linn loendust korrata. Lisaks palutakse elanikel kirjeldada, millised takistused ei lase neil jalgrattaga {{g8}}. Mõned vastajad on juhtinud tähelepanu puudulikule valgustusele, teised aga soovivad rohkem katusega rattahoidlaid. Linnavalitsus peab otsustama, milliste {{g9}} kõrvaldamine annaks kõige suurema kasu. Selleks võrreldakse võimalike tööde maksumust ning küsitakse, kui palju inimesi iga muudatus puudutaks. Kõike korraga teha linna eelarve ei võimalda.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "järeldusi"
+          ],
+          "options": [
+            "kohustusi",
+            "nõudeid",
+            "järeldusi",
+            "kokkuleppeid"
+          ],
+          "grammar": [
+            "pusiuhendid"
+          ],
+          "explanation": {
+            "et": "Järeldusi tegema tähendab andmete põhjal hinnanguni jõudma. Ühe nädala andmeid on selleks vähe.",
+            "ru": "Järeldusi tegema — делать выводы. Одной недели наблюдений недостаточно для обоснованных выводов."
+          }
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "liikuda"
+          ],
+          "options": [
+            "liikuma",
+            "liikudes",
+            "liikunud",
+            "liikuda"
+          ],
+          "grammar": [
+            "ma-da-infinitiiv"
+          ],
+          "explanation": {
+            "et": "Laskma eitavas konstruktsioonis: ei lase neil liikuda. Siin kasutatakse da-tegevusnime.",
+            "ru": "Ei lase neil liikuda — не даёт им передвигаться. После laskma здесь нужен da-инфинитив."
+          }
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "puuduste"
+          ],
+          "options": [
+            "puuduste",
+            "puudused",
+            "puudustele",
+            "puudustest"
+          ],
+          "grammar": [
+            "kaanded"
+          ],
+          "explanation": {
+            "et": "Kõrvaldamine mille? Puuduste kõrvaldamine. Tegevusnime täiend on mitmuse omastavas.",
+            "ru": "Устранение чего? Puuduste kõrvaldamine — устранение недостатков. Определение при отглагольном существительном стоит в родительном падеже множественного числа."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Liisi hinnangul ei piisa sellest, kui rattateed hooldatakse {{g10}} – üksnes kord aastas suvise suurpuhastuse ajal. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte {{g12}} kõigile ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "harva"
+          ],
+          "options": [
+            "igapäevaselt",
+            "harva",
+            "iganädalaselt",
+            "igakuiselt"
+          ],
+          "grammar": [],
+          "explanation": {
+            "et": "Harva tähendab väikese sagedusega. Kord aastas ei ole iga päev, nädal ega kuu.",
+            "ru": "Harva — редко. Раз в год — не ежедневно, не еженедельно и не ежемесячно."
+          }
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "milles"
+          ],
+          "options": [
+            "millest",
+            "millele",
+            "milles",
+            "millega"
+          ],
+          "grammar": [
+            "kaanded",
+            "korvallaused"
+          ],
+          "explanation": {
+            "et": "Lepingus on tingimused kirjas. Seetõttu kasutatakse siduvat asesõna seesütlevas: leping, milles ...",
+            "ru": "Условия записаны в договоре (lepingus). Поэтому относительное местоимение стоит в инессиве: leping, milles ..."
+          }
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "peale suruda"
+          ],
+          "options": [
+            "kokku võtta",
+            "välja jätta",
+            "tagasi lükata",
+            "peale suruda"
+          ],
+          "grammar": [
+            "pusiuhendid"
+          ],
+          "explanation": {
+            "et": "Peale suruma tähendab sundima kedagi midagi omaks võtma. Linn tahab pakkuda valikut, mitte sundida.",
+            "ru": "Peale suruma — навязывать. Город хочет предоставить выбор, а не принуждать."
+          }
+        }
+      ]
+    }
+  ]
+}
