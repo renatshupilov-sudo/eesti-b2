@@ -13,7 +13,7 @@ import { Explanations, ResultSummary } from '../components/ResultPanel';
 import { fmt, loc } from '../i18n';
 import { recordExam, examResults } from '../services/exam/history';
 
-export function ExamReadingPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
+export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
   const { t, lang } = useAppState();
   const [session, setSession] = useState<ExamSession | null>(() => { try { return load(localStorage, Date.now(), mode); } catch { return null; } });
   const current = useRef(session);
@@ -55,6 +55,7 @@ export function ExamReadingPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
   return <article className="space-y-6">
     <PageTitle lead={fmt(mode === 'kuulamine' ? t.exam.listeningIntro : t.exam.intro, { count })}>{mode === 'kuulamine' ? t.exam.listeningTitle : t.exam.title}</PageTitle>
     <p>{t.exam.note}</p>
+    {mode === 'kuulamine' && <p>{t.exam.listeningPlayback}</p>}
     {failed && <p role="alert">{t.exam.error}</p>}
     {!session ? <Button onClick={begin}>{t.exam.start}</Button> : <>
       <div className="sticky top-14 z-20 rounded-lg bg-white p-3 shadow dark:bg-slate-900">
