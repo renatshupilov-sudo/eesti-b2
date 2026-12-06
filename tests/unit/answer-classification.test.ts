@@ -8,8 +8,11 @@ import { migrate } from '../../src/services/storage/storage';
 import { overallStats } from '../../src/services/storage/stats';
 import { fillGaps, sentence } from './fixtures';
 
-const classificationGap: Exercise = {
-  ...fillGaps,
+const baseFill = fillGaps as Extract<Exercise, { type: 'fill-gaps' }>;
+const baseSentence = sentence as Extract<Exercise, { type: 'sentence-builder' }>;
+
+const classificationGap: Extract<Exercise, { type: 'fill-gaps' }> = {
+  ...baseFill,
   answerPolicy: { caseSensitive: false },
   items: [{
     id: 'i1',
@@ -18,10 +21,10 @@ const classificationGap: Exercise = {
   }],
 };
 
-const classificationSentence: Exercise = {
-  ...sentence,
+const classificationSentence: Extract<Exercise, { type: 'sentence-builder' }> = {
+  ...baseSentence,
   items: [{
-    ...sentence.items[0]!,
+    ...baseSentence.items[0]!,
     classification: { knownIncorrect: ['eile ma käisin poes'] },
   }],
 };
@@ -72,7 +75,7 @@ describe('ENG-001: author-guided answer classification', () => {
 
   it('rejects contradictory or duplicate author classifications', () => {
     expect(crossCheckExercise(classificationGap, taxonomy)).toEqual([]);
-    const bad: Exercise = {
+    const bad: Extract<Exercise, { type: 'fill-gaps' }> = {
       ...classificationGap,
       items: [{
         ...classificationGap.items[0]!,
