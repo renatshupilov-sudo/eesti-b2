@@ -18,6 +18,8 @@ export function statusClasses(status: SlotStatus | undefined): string {
       return 'border-green-600 bg-green-50 text-green-900 dark:border-green-500 dark:bg-green-950 dark:text-green-100';
     case 'incorrect':
       return 'border-red-600 bg-red-50 text-red-900 dark:border-red-500 dark:bg-red-950 dark:text-red-100';
+    case 'unverified':
+      return 'border-sky-600 bg-sky-50 text-sky-900 dark:border-sky-400 dark:bg-sky-950 dark:text-sky-100';
     case 'unanswered':
       return 'border-amber-500 bg-amber-50 text-amber-900 dark:border-amber-400 dark:bg-amber-950 dark:text-amber-100';
     default:
@@ -29,6 +31,7 @@ export function statusClasses(status: SlotStatus | undefined): string {
 export function statusMark(status: SlotStatus | undefined): string {
   if (status === 'correct') return '✓';
   if (status === 'incorrect') return '✗';
+  if (status === 'unverified') return '≈';
   if (status === 'unanswered') return '?';
   return '';
 }
