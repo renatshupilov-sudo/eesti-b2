@@ -49,8 +49,8 @@
             "kuna"
           ],
           "explanation": {
-            "et": "„Selle asemel et“ + da-tegevusnimi (visata) näitab, et üks tegevus asendab teist. „Selle tõttu et“, „seepärast et“ ja „kuna“ vajavad pöördelist verbi (nt kuna nad viskavad).",
-            "ru": "«Selle asemel et» + da-инфинитив (visata) = «вместо того чтобы». После «selle tõttu et», «seepärast et» и «kuna» нужен спрягаемый глагол."
+            "et": "Siin moodustab „selle asemel et“ koos da-tegevusnimega (visata) konstruktsiooni, mis näitab, et üks tegevus asendab teist. „Selle tõttu et“, „seepärast et“ ja „kuna“ vajavad pöördelist verbi (nt kuna nad viskavad).",
+            "ru": "В этом предложении «selle asemel et» с da-инфинитивом (visata) означает «вместо того чтобы». После «selle tõttu et», «seepärast et» и «kuna» нужен спрягаемый глагол."
           }
         },
         {
@@ -65,8 +65,8 @@
             "kuigi"
           ],
           "explanation": {
-            "et": "Laused on vastanduses (seda toetab ka „siiski“): maksma ei pea, aga annetusi võetakse vastu. „Kuigi“ + kindla kõneviisi vorm (võetakse) on õige. „Ilma et“ nõuaks tingivat kõneviisi (võetaks), „selle asemel et“ da-tegevusnime, „nagu“ väljendab võrdlust.",
-            "ru": "Части противопоставлены (это подчёркивает и «siiski»): платить не нужно, но пожертвования принимают. «Kuigi» + изъявительное наклонение (võetakse) — верно. «Ilma et» требует условного наклонения (võetaks), «selle asemel et» — da-инфинитива, «nagu» выражает сравнение."
+            "et": "Laused on vastanduses (seda toetab ka „siiski“): maksma ei pea, aga annetusi võetakse vastu. „Kuigi“ + kindla kõneviisi vorm (võetakse) on õige. „Ilma et“ nõuaks tingivat kõneviisi (võetaks), „selle asemel et“ väljendaks ühe tegevuse asendamist teisega, „nagu“ väljendab võrdlust.",
+            "ru": "Части противопоставлены (это подчёркивает и «siiski»): платить не нужно, но пожертвования принимают. «Kuigi» + изъявительное наклонение (võetakse) — верно. «Ilma et» требует условного наклонения (võetaks), «selle asemel et» выражало бы замену одного действия другим, «nagu» выражает сравнение."
           }
         }
       ]
