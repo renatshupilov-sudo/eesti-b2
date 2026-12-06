@@ -1,3 +1,4 @@
+import { ExamMenuPage } from './pages/ExamMenuPage';
 import { ExamReadingPage } from './pages/ExamReadingPage';
 import { AppLayout } from './layouts/AppLayout';
 import { matchRoute, useHashRoute } from './hooks/useHashRoute';
@@ -16,8 +17,14 @@ export function App() {
   const route = matchRoute(path);
   let page;
   switch (route.name) {
+    case 'exam':
+      page = <ExamMenuPage />;
+      break;
+    case 'exam-listening':
+      page = <ExamReadingPage key="listening" mode="kuulamine" />;
+      break;
     case 'exam-reading':
-      page = <ExamReadingPage />;
+      page = <ExamReadingPage key="reading" />;
       break;
     case 'home':
       page = <HomePage />;

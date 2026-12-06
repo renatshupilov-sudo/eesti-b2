@@ -22,7 +22,8 @@ export function ProgressPage() {
   const { t, lang, state } = useAppState();
   const overall = overallStats(state.attempts);
   const exams = examHistory();
-  const examCard = <Card><h2>{t.exam.history}</h2><p>{t.exam.note}</p><ul>{exams.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul></Card>;
+  const listening = examHistory('kuulamine');
+  const examCard = <Card><h2>{t.exam.history}</h2><p>{t.exam.note}</p><ul>{exams.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul><h2>{t.exam.listeningHistory}</h2><ul>{listening.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul></Card>;
 
   if (state.attempts.length === 0) {
     return (
