@@ -1,0 +1,286 @@
+{
+  "id": "majandus-b2-kollokatsioonid",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Majanduse ja ettevõtluse sõnaühendid",
+    "ru": "Сочетания в экономике и предпринимательстве"
+  },
+  "instruction": {
+    "et": "Vali igasse lausesse konteksti ja keelekasutusega kõige paremini sobiv väljend.",
+    "ru": "Выберите для каждого предложения выражение, которое лучше всего подходит по смыслу и употреблению."
+  },
+  "skill": "sonavara",
+  "topic": "raha-ja-majandus",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "AI-created B2 original practice; independent linguistic/methodological audit pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Pärast mitut suurt tellimust ei suutnud kohalik tootja järsult kasvanud nõudlust ___ ning tarned hilinesid.",
+      "options": [
+        {
+          "id": "a",
+          "text": "rahuldada"
+        },
+        {
+          "id": "b",
+          "text": "vähendada"
+        },
+        {
+          "id": "c",
+          "text": "ühtlustada"
+        },
+        {
+          "id": "d",
+          "text": "suurendada"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Nõudlust rahuldama tähendab pakkuda piisavalt kaupa või teenust, et ostjate vajadused saaksid täidetud. Hilinenud tarned näitavad puudujääki.",
+        "ru": "Удовлетворять спрос — nõudlust rahuldama. Задержки поставок показывают, что производитель не справился со спросом."
+      },
+      "references": [
+        {
+          "sonaveeb": "nõudlus"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Hoolimata tulude vähenemisest püüdis ühendus kinnitatud eelarvest ___, et vältida täiendavat võlga.",
+      "options": [
+        {
+          "id": "a",
+          "text": "välja astuda"
+        },
+        {
+          "id": "b",
+          "text": "kinni pidada"
+        },
+        {
+          "id": "c",
+          "text": "maha arvata"
+        },
+        {
+          "id": "d",
+          "text": "üle kanda"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Eelarvest kinni pidama tähendab mitte kulutada rohkem, kui eelarves on ette nähtud.",
+        "ru": "Придерживаться утверждённого бюджета — eelarvest kinni pidama, то есть соблюдать предусмотренные расходы."
+      },
+      "references": [
+        {
+          "sonaveeb": "eelarve"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Soodsamate pakkumiste lisandumine võib hinnatõusu ___, sest ostjatel tekib rohkem valikuvõimalusi.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kiirendada"
+        },
+        {
+          "id": "b",
+          "text": "toetada"
+        },
+        {
+          "id": "c",
+          "text": "pidurdada"
+        },
+        {
+          "id": "d",
+          "text": "süvendada"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Hinnatõusu pidurdama tähendab aeglustada hindade kasvamist. Konkurents võib hinnasurvet vähendada, ehkki hindu ei pruugi langetada.",
+        "ru": "Сдерживать рост цен — hinnatõusu pidurdama. Конкуренция может замедлить рост, не обязательно снижая цены."
+      },
+      "references": [
+        {
+          "sonaveeb": "hinnatõus"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Et konkurentidelt rohkem kliente võita, plaanib ettevõte oma turuosa ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "mõõta"
+        },
+        {
+          "id": "b",
+          "text": "loovutada"
+        },
+        {
+          "id": "c",
+          "text": "säilitada"
+        },
+        {
+          "id": "d",
+          "text": "suurendada"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Turuosa suurendama tähendab saavutada senisest suurema osa kogu turu müügist.",
+        "ru": "Увеличивать долю рынка — turuosa suurendama. Компания стремится привлечь больше клиентов конкурентов."
+      },
+      "references": [
+        {
+          "sonaveeb": "turuosa"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Et vältida juhuslikku hinnakujundust, otsustas firma enne turule sisenemist selge hinnastrateegia ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "välja töötada"
+        },
+        {
+          "id": "b",
+          "text": "maha kanda"
+        },
+        {
+          "id": "c",
+          "text": "maha müüa"
+        },
+        {
+          "id": "d",
+          "text": "tagasi võtta"
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Strateegiat välja töötama tähendab selle põhimõtted ja tegevussammud läbi mõelda ning kujundada.",
+        "ru": "Разработать стратегию — strateegiat välja töötama: сформировать принципы и план действий."
+      },
+      "references": [
+        {
+          "sonaveeb": "strateegia"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Tarnelepingu muudatuse tõttu tuli tellijal ootamatud lisakulud enda kanda ___.",
+      "options": [
+        {
+          "id": "a",
+          "text": "jagada"
+        },
+        {
+          "id": "b",
+          "text": "võtta"
+        },
+        {
+          "id": "c",
+          "text": "anda"
+        },
+        {
+          "id": "d",
+          "text": "küsida"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Enda kanda võtma tähendab kohustuda ise millegi eest tasuma või vastutama. Siin jäävad lisakulud tellija maksta.",
+        "ru": "Взять на себя дополнительные расходы — lisakulud enda kanda võtma. Их должен оплатить заказчик."
+      },
+      "references": [
+        {
+          "sonaveeb": "kandma"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Lepingu järgi peab ostja ülejäänud võla hiljemalt kuu lõpuks ___, vastasel juhul lisandub viivis.",
+      "options": [
+        {
+          "id": "a",
+          "text": "kinnitama"
+        },
+        {
+          "id": "b",
+          "text": "hindama"
+        },
+        {
+          "id": "c",
+          "text": "tasuma"
+        },
+        {
+          "id": "d",
+          "text": "võrdlema"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Võlga tasuma tähendab võlgnetavat summat tagasi maksma. Tähtajaks maksmata jätmisel lisandub viivis.",
+        "ru": "Погасить долг — võlga tasuma. При просрочке начисляется пеня."
+      },
+      "references": [
+        {
+          "sonaveeb": "võlg"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Et ühe sektori langus ei seaks ohtu kogu ettevõtet, otsustati riske ___, investeerides mitmesse valdkonda.",
+      "options": [
+        {
+          "id": "a",
+          "text": "süvendada"
+        },
+        {
+          "id": "b",
+          "text": "koondada"
+        },
+        {
+          "id": "c",
+          "text": "ära kasutada"
+        },
+        {
+          "id": "d",
+          "text": "hajutada"
+        }
+      ],
+      "correct": "d",
+      "explanation": {
+        "et": "Riske hajutama tähendab jaotada tegevuse või investeeringud mitme võimaluse vahel, et ühe ebaõnnestumise mõju vähendada.",
+        "ru": "Диверсифицировать риски — riske hajutama, распределяя вложения между разными направлениями."
+      },
+      "references": [
+        {
+          "sonaveeb": "risk"
+        }
+      ]
+    }
+  ]
+}

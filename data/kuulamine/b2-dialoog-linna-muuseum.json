@@ -200,7 +200,7 @@
           "text": "Tagasisidet saab jätta nii paberil kui ka QR-koodi abil.",
           "answer": true,
           "explanation": {
-            "et": "Kuraator mainib mõlemat tagasisideviisi.",
+            "et": "Haridusprogrammide juht mainib mõlemat tagasisideviisi.",
             "ru": "Отзывы принимают на бумаге и через QR-код."
           }
         },
