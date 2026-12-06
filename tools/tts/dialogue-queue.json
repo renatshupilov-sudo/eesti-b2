@@ -1,1 +1,434 @@
-[]
+[
+  {
+    "id": "b2-dialoog-autovaba-tanav",
+    "file": "audio/kuulamine/b2-dialoog-autovaba-tanav.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Albert",
+      "B": "Mari"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Meie tänaval kavandatakse liikluskatset. Kas esialgu oli tõesti plaan sulgeda tänav autodele kogu suveks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, selline ettepanek oli laual. Avalikul arutelul selgus aga, et elanikud ei olnud sugugi ühel meelel. Mõned tervitasid vaiksemat elukeskkonda, teised kartsid, et nende kodudele pääseb senisest raskemini ligi. Seetõttu valisime lühema katseperioodi."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui kaua katse siis kestab?"
+      },
+      {
+        "speaker": "B",
+        "text": "Neljal järjestikusel nädalavahetusel. Tööpäevadel jääb liikluskorraldus endiseks. Kaubaautod saavad nädalavahetusel tänavale sõita hommikul kella seitsmest üheksani, hiljem tuleb kaup kohale tuua muul viisil. Selline kokkulepe sündis pärast vestlusi kohalike ettevõtjatega."
+      },
+      {
+        "speaker": "A",
+        "text": "Mis saab ühistranspordist ja inimestest, kellel on raske pikemaid vahemaid jalgsi läbida?"
+      },
+      {
+        "speaker": "B",
+        "text": "Bussipeatus viiakse ajutiselt kõrvaltänavale. Enne katseplaani kinnitamist kohtusime liikumisraskustega inimeste esindajatega. Nende ettepanekul jäetakse vajalikud juurdepääsud avatuks. Samuti paigaldame puhkamiseks istekohti. Katse ei tohiks tähendada, et osa inimesi jääb avalikust ruumist kõrvale."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas ettevõtjatele on ette nähtud ka mingeid uusi kohustusi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, näiteks väliterrassi avamine on kohvikute enda otsustada. Pakume selleks võimalust, kuid ei eelda, et kõik ettevõtted seda kasutavad. Mõnele sobib senine töökorraldus paremini. Meie eesmärk on katsetada ruumi kasutamist, mitte sundida ettevõtjaid oma ärimudelit muutma."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas saate teada, kas uus korraldus tegelikult toimib?"
+      },
+      {
+        "speaker": "B",
+        "text": "Loendame jalakäijaid ja rattureid ning võrdleme tulemusi varasemate nädalavahetustega. Lisaks küsime elanikelt ja ettevõtjatelt tagasisidet. Küsimustikule saab vastata internetis, kuid paberankeet on saadaval ka raamatukogus. Nii saavad arvamust avaldada inimesed, kes veebiteenuseid ei kasuta."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas on võimalik, et probleem lihtsalt liigub ühest tänavast teise?"
+      },
+      {
+        "speaker": "B",
+        "text": "Just sellepärast jälgime liiklust ka kõrvaltänavatel. Kui seal tekivad ummikud või suureneb müra, tuleb seda otsustamisel arvesse võtta. Üksnes katsetänava meeldivamaks muutumine ei tähenda veel, et kogu piirkonna olukord paraneb."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui tagasiside on hea, kas tänav jääbki autodele suletuks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mitte automaatselt. Kõigepealt avaldame katse tulemuste kokkuvõtte, et igaüks saaks sellega tutvuda. Seejärel arutame võimalikke lahendusi uuesti. Püsiv liikluskorraldus vajab eraldi otsust, mille tegemisel arvestatakse nii mõõtmistulemusi kui ka elanike vajadusi."
+      }
+    ],
+    "scriptSha256": "7e7d668f6cf5ad5462c20c59ca58579a82be417e1f53398be43aeeb251d67efd"
+  },
+  {
+    "id": "b2-dialoog-linna-muuseum",
+    "file": "audio/kuulamine/b2-dialoog-linna-muuseum.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Albert",
+      "B": "Mari",
+      "C": "Kalev"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast kultuurisaatesse. Räägime uuest näitusest, mis jutustab ühe linna argipäevast. Stuudios on muuseumi kuraator ja haridusprogrammide juht. Kas see näitus jääb muuseumi püsiekspositsiooni osaks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, avame selle neljaks kuuks. Hiljem jääb väike valik materjale digiarhiivi, kuid kogu väljapanekut me säilitada ei saa. Näitusel olevad esemed pärinevad eri kodudest ja paljud omanikud soovivad need pärast tagasi saada. Meie eesmärk ei ole koguda võimalikult palju asju, vaid jutustada nende kaudu inimeste lugusid."
+      },
+      {
+        "speaker": "A",
+        "text": "Kust te need esemed leidsite? Kas muuseum ostis need kokku?"
+      },
+      {
+        "speaker": "B",
+        "text": "Enamiku esemetest laenavad kohalikud pered. Mõni tõi vana foto, mõni tööriista või kirja. Me ei ostnud neid erakogudest. Omanikud otsustavad ise, kui kaua nende esemed väljapanekus olla võivad. Selline koostöö eeldab usaldust ja selget kokkulepet, sest mõnel fotol on näha ka inimesi, kes ei soovi avalikkuse tähelepanu."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas keskendute tuntud kunstnikele ja muusikutele või näeb ka tavalist elu?"
+      },
+      {
+        "speaker": "B",
+        "text": "Just igapäevaelu on selle näituse keskmes. Näitame, kuidas inimesed kunagi tööl käisid, vaba aega veetsid ja omavahel suhtlesid. Kuulsuste saavutusi siin eraldi ei tutvustata. Üks osa põhineb kohalike elanike mälestustel. Salvestasime intervjuusid, kuid valisime näitusele ainult need katkendid, mille kasutamiseks inimesed loa andsid."
+      },
+      {
+        "speaker": "A",
+        "text": "Näitusel on ka isiklikke kirju. Kuidas te nende avaldamise otsustate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Iga kirja puhul küsime omanikult eraldi nõusolekut. Kui tekstis mainitakse teisi inimesi, kaalume ka nende privaatsust. Mõnest kirjast näitame ainult ühte lõiku. Ühtlasi on kõik näituse lühitutvustused eesti ja vene keeles, et võimalikult paljud külastajad saaksid lugudest aru. Pikemad selgitused on saadaval muuseumi veebilehel."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas külastajad saavad vanu esemeid ise kätte võtta?"
+      },
+      {
+        "speaker": "C",
+        "text": "Originaale ei tohi puudutada, sest osa neist on väga õrnad. Valmistasime siiski mõned koopiad, mida võib käes hoida ja lähemalt uurida. Lisaks saab kuulata mälestuste helisalvestisi kõrvaklappidega. Nii ei sega üks külastaja teist. Mõne salvestise juurde on lisatud ka kirjalik kokkuvõte kuulmisraskustega inimeste jaoks."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas saavad näitust külastada koolirühmad? Ja kas publikult küsitakse tagasisidet?"
+      },
+      {
+        "speaker": "C",
+        "text": "Koolirühmad peavad külastuse eelnevalt broneerima, sest giid ei saa korraga kõiki vastu võtta. Tavakülastaja võib tulla ka ilma registreerimata. Tagasisidet saab anda nii pabervormil kui ka ruumis oleva QR-koodi kaudu. Küsimused puudutavad muu hulgas seda, millised lood jäid meelde ja millest oleks soov rohkem kuulda."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas sama näitus on hiljem internetis täielikult vaadatav?"
+      },
+      {
+        "speaker": "C",
+        "text": "Veebiversioonis avaldame vaid valitud fotod ja lühitekstid; kõiki esemeid ega helisalvestisi sinna ei lisata. Pärast näituse lõppu arutame, kas teha uus väljapanek mõnest teisest linnaosast. Selle otsuse juures võtame arvesse külastajate tagasisidet ning ka seda, kas inimesed soovivad meile edaspidi oma mälestusi usaldada."
+      },
+      {
+        "speaker": "A",
+        "text": "Suur tänu selgituste eest! Jääme näituse avamist ootama."
+      }
+    ],
+    "scriptSha256": "79a6b849885797b8de68a325291e936901974c811d7f73b26dfc9a93e78a10d9"
+  },
+  {
+    "id": "b2-intervjuu-paranduskohvik",
+    "file": "audio/kuulamine/b2-intervjuu-paranduskohvik.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast saatesse. Täna räägime paranduskohvikust, kus inimesed saavad katkistele esemetele uue elu anda. Meil on külas korraldaja. Kuidas see algatus sündis?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alguses kavatsesime korraldada lihtsalt kasutatud asjade vahetuse. Vestlustest kohalike elanikega selgus aga, et paljudel on kodus esemeid, mida nad tahaksid edasi kasutada, kuid ei oska ise parandada. Seetõttu otsustasime vahetuslaada asemel kokku tuua inimesed, kellel on praktilised oskused, ja need, kes soovivad õppida."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas külastaja võib katkise eseme teie juurde jätta ja sellele hiljem järele tulla?"
+      },
+      {
+        "speaker": "B",
+        "text": "Meie põhimõte on teistsugune. Külastaja osaleb võimaluse korral parandamises ise. Juhendaja aitab tal vea põhjust mõista ja näitab, kuidas tööriistu kasutada. Kui töö on ohtlik või nõuab erivarustust, soovitame pöörduda professionaalse töökoja poole. Me ei taha tekitada muljet, et iga asja saab koduste vahenditega korda teha."
+      },
+      {
+        "speaker": "A",
+        "text": "Milliseid kulusid peab külastaja arvestama?"
+      },
+      {
+        "speaker": "B",
+        "text": "Juhendamine on tasuta, sest meie abilised tegutsevad vabatahtlikult. Kui parandamiseks on vaja uut varuosa, peab külastaja selle ise hankima. Mõnikord leidub sobiv detail meie annetatud materjalide hulgas, kuid me ei saa seda ette lubada. Ruumi kasutamise eest tasub kohalik ühendus."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas hindate, kas ettevõtmine on edukas? Kas loete kokku kõik parandatud esemed?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alguses tegime tõesti nii. Hiljem mõistsime, et see näitaja ei kajasta kogu tulemust. Ka parandamata jäänud eseme omanik võib õppida midagi kasulikku, näiteks seda, kuidas edaspidi seadme eest hoolitseda. Nüüd küsime külastajatelt ka seda, mida nad õppisid ja kas nad julgeksid järgmine kord mõne lihtsama töö ise ette võtta."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas plaanite järgmisel aastal tegevust laiendada?"
+      },
+      {
+        "speaker": "B",
+        "text": "Huvi on suur, kuid me ei taha kohe rohkem kohtumisi korraldada. Praegu sõltub ettevõtmine liiga vähestest juhendajatest. Esmalt tahame leida ja välja õpetada uusi vabatahtlikke, et senised abilised ei peaks igal kohtumisel kohal olema. Alles siis otsustame, kas saame avada kohviku sagedamini."
+      },
+      {
+        "speaker": "A",
+        "text": "Aitäh vestluse eest. Niisiis pole eesmärk üksnes katkiseid asju parandada, vaid ka oskusi jagada."
+      }
+    ],
+    "scriptSha256": "40260e76fabc48389d386180148436b35ba5175c47b4ed06312d978da216d63e"
+  },
+  {
+    "id": "b2-intervjuu-taiskasvanuteope",
+    "file": "audio/kuulamine/b2-intervjuu-taiskasvanuteope.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast kuulama haridussaadet! Täna räägime lühikestest täienduskursustest ja sellest, kuidas tõendada töö käigus omandatud oskusi. Stuudios on ühe täiskasvanuhariduse programmi koordinaator. Miks teie programm üldse loodi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Meie poole pöördusid inimesed, kellel olid head praktilised oskused, kuid puudus võimalus neid tööandjale arusaadavalt näidata. Mõnel oli küll koolitustunnistus, kuid sellest ei selgunud, mida ta päriselt teha oskab. Tahtsime luua lühikesed õpiteekonnad, mille lõpus valmib konkreetne töö või näidisülesanne. See ei asenda kutsetunnistust ega kõrgkooli diplomit."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas valisite teemad? Võiks arvata, et alustasite kõige populaarsematest internetikursustest."
+      },
+      {
+        "speaker": "B",
+        "text": "Tegelikult mitte. Kõigepealt vestlesime eri valdkondade töötajate ja tööandjatega. Selgus näiteks, et paljudel on vaja paremini korraldada digitaalset dokumentatsiooni või anda kolleegidele sisukat tagasisidet. Alles nende vestluste järel vaatasime olemasolevaid kursusi ja otsustasime, mida saame pakkuda. Populaarne pealkiri ei tähenda veel tegelikku vajadust."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas piisab sellest, et inimene käib loengutes kohal?"
+      },
+      {
+        "speaker": "B",
+        "text": "Osalemine on muidugi tähtis, kuid üksnes kohaloleku põhjal tunnistust ei anta. Õppija peab lahendama praktilise ülesande ja selgitama, miks ta valis just sellise tööviisi. Juhendaja hindab tulemust koos õppijaga. Mõni teeb ülesande kohe ära, teine vajab täiendavat harjutamist. Eesmärk ei ole inimesi omavahel järjestada, vaid veenduda, et õpitut saab kasutada."
+      },
+      {
+        "speaker": "A",
+        "text": "Täiskasvanul on sageli keeruline töö ja pere kõrvalt õppida. Kuidas te seda arvestate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kohtume tavaliselt kord nädalas õhtul. Osa materjalidest on kättesaadav veebis, kuid kõik ülesanded ei ole iseseisvad: vahel tuleb arutada olukorda kaasõppijatega. Kui inimene mõne kohtumise vahele jätab, pakume talle võimalust puuduv osa järele teha. Samas ei saa lubada, et kogu kursuse läbimiseks piisab ainult salvestuste vaatamisest."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja kes selle eest maksab?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kohalik omavalitsus katab poole kursuse maksumusest. Ülejäänud osa eest maksab enamasti tööandja või õppija ise. Mõne tööandjaga oleme sõlminud eraldi kokkuleppe, kuid tasuta kursust kõigile lubada ei saa. Püüame siiski anda hinnast teada enne registreerimist, et kellelgi ei tekiks ootamatut kohustust."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas osalejad saavad pärast kursust kindlasti parema töö?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sellist lubadust me ei anna. Küsime kolm kuud hiljem, kas inimene on uusi oskusi töös kasutanud ja mis teda takistas. Palk või ametinimetus ei muutu alati kohe. Meie jaoks on oluline ka see, kas õppija tunneb ennast keerulise ülesandega kindlamalt. Järgmisel aastal soovime programmi laiendada, kuid enne peame analüüsima esimesi tulemusi ja koolitama uusi juhendajaid."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida soovitaksite inimesele, kes pole ammu õppinud ja tunneb end ebakindlalt?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alustada tasub ühest konkreetsest vajadusest, mitte püüda korraga kõike omandada. Meie nõustaja aitab valida sobiva taseme, kuid lõpliku otsuse teeb õppija ise. Esimesel kohtumisel ei pea kellelgi olema valmis vastuseid. Oluline on julgeda küsida ja oma varasemaid kogemusi teistega jagada. Nii võib inimene avastada, et ta oskab juba päris palju."
+      },
+      {
+        "speaker": "A",
+        "text": "Aitäh! Niisiis mõõdate pigem oskuste rakendamist kui lihtsalt välja antud tunnistuste arvu."
+      }
+    ],
+    "scriptSha256": "3e8e47c73f211cc72bd35f600bd02cd64638f8198cea11b75c93f9abd619dab9"
+  },
+  {
+    "id": "b2-luhitekstid-igapaevaelu",
+    "file": "audio/kuulamine/b2-luhitekstid-igapaevaelu.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head külastajad! Raamatukogu lugemissaal on homme remondi tõttu suletud. Raamatuid saab endiselt tagastada peaukse kõrval asuvasse kasti. Kui soovite tellitud raamatule järele tulla, pöörduge ajutise teeninduslaua poole teisel korrusel."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere, helistan rattatöökojast. Teie ratta pidurid on korras, kuid tellitud tagarehv ei ole veel kohale jõudnud. Võite ratta täna ära viia, kui vana rehv teile esialgu sobib. Uue paigaldamise eest me hiljem lisatasu ei küsi."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas sa jõuad reedel koosolekule?"
+      },
+      {
+        "speaker": "D",
+        "text": "Jõuan küll, aga mul on vaja varem lahkuda. Saatsin oma ettepanekud juba eile kirjalikult, nii et minu osa võiks arutada ka pärast lahkumist."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Korteriühistu tuletab meelde, et veekatkestus puudutab ainult maja parempoolset trepikoda. Vasakpoolses trepikojas võib veesurve ajutiselt langeda, kuid vett ei suleta. Palume mitte jätta kraane lahti."
+      },
+      {
+        "speaker": "B",
+        "text": "Viies tekst. Tänase matka alguskoht on muutunud, sest metsatee on üle ujutatud. Koguneme bussipeatuse juures, kust juhendaja viib meid mööda teist rada samasse sihtkohta. Matka pikkus jääb endiseks."
+      }
+    ],
+    "scriptSha256": "0688659255dc6e5f1dba0d3c76890211b5a2f4f4311ab192aeef18d3eda835e6"
+  },
+  {
+    "id": "b2-luhitekstid-toopaev",
+    "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev",
+      "E": "Albert"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head kolleegid! Reedene ohutuskoolitus algab tavapärasest pool tundi hiljem, kell kümme kolmkümmend. Kogunemiskoht jääb samaks. Palun võtke kaasa töötõend, sest koolitaja peab osalejate nimed registreerima. Need, kes on juba eelmises rühmas osalenud, ei pea uuesti tulema."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere! Helistan personaliosakonnast. Teie kandideerimisavaldus jõudis kohale, kuid üks lisadokument puudub. Palun laadige tõend värbamisportaali esmaspäeva õhtuks. E-kirjaga saadetud dokumente süsteem ei salvesta. Kui tekib tehniline probleem, andke meile enne tähtaega teada."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas saaksid järgmisel nädalal minu laupäevase vahetuse üle võtta?"
+      },
+      {
+        "speaker": "D",
+        "text": "Laupäeval ei saa, sest olen juba mujal tööl. Neljapäeva õhtul oleks mul aga aega. Kui juhataja on nõus vahetusi vahetama, võin siis sinu asemel töötada. Kirjuta talle palun enne, kui graafikut muudetakse."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Lähetusse sõitvatele töötajatele hüvitatakse rongipileti maksumus kuludokumendi alusel. Taksosõitu hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja eelnev kokkulepe juhiga on olemas. Oma autoga sõitmise tingimused leiate siseveebist."
+      },
+      {
+        "speaker": "E",
+        "text": "Viies tekst. Meie ettevõttes alustab järgmisel kuul mentorprogramm. Osaleda saavad nii uued kui ka kogenud töötajad, kuid kohtade arv on piiratud. Avaldusi vaadatakse saabumise järjekorras, mitte tööstaaži järgi. Huvilistel palume täita lühikese ankeedi hiljemalt kolmapäeval."
+      }
+    ],
+    "scriptSha256": "d415662dfe3352415bd216711416e1072c97e0c23e435cf1749413008c59a80b"
+  },
+  {
+    "id": "b2-monoloog-digioskused",
+    "file": "audio/kuulamine/b2-monoloog-digioskused.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Vesta"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Täna tutvustan teile üht väikest kogukonnaprojekti, mille algatas kohalik raamatukogu. Mõte tekkis sellest, et töötajad pidid külastajatele üha sagedamini selgitama, kuidas internetis igapäevaseid toiminguid teha. Üksikute küsimuste lahendamise asemel otsustati pakkuda regulaarseid õpitube."
+      },
+      {
+        "speaker": "A",
+        "text": "Enne programmi koostamist uuriti elanike vajadusi lühikese küsimustiku abil. Korraldajad eeldasid, et inimesed tahavad eelkõige õppida arvutis tekste vormistama. Vastustest selgus aga, et kõige rohkem sooviti harjutada digiteenuste kasutamist. Näiteks tekitas raskusi ametliku teabe leidmine või veebis aja broneerimine."
+      },
+      {
+        "speaker": "A",
+        "text": "Esimesel kohtumisel selgus, et osalejate varasem kogemus on väga erinev. Seepärast jagati nad väikestesse rühmadesse vastavalt nende oskustele. Ühed alustasid kõige lihtsamatest toimingutest, teised said lahendada keerukamaid ülesandeid. Nii ei pidanud keegi tundma, et ta teiste õppimist aeglustab."
+      },
+      {
+        "speaker": "A",
+        "text": "Oluline on ka turvalisus. Harjutamiseks kasutatakse väljamõeldud andmeid. Juhendaja ei palu osalejal kunagi oma pangakontole sisse logida ega paroole näidata. Kui inimene vajab abi päris teenuse kasutamisel, selgitatakse talle toiminguid, kuid otsused teeb ta ise."
+      },
+      {
+        "speaker": "A",
+        "text": "Et õpitu meelest ei läheks, saab iga osaleja pärast kohtumist kaasa lühikese juhendi. Seda võib kodus rahulikult lugeda ja järgmisele kohtumisele kaasa võtta. Juhendajad julgustavad inimesi küsimusi esitama ka siis, kui sama teemat on varem käsitletud."
+      },
+      {
+        "speaker": "A",
+        "text": "Vabatahtlikele korraldati eraldi koolitus, kus käsitleti muu hulgas andmekaitset. Samuti arutati, kuidas keerulisi mõisteid lihtsas keeles selgitada. Juhendaja ülesanne ei ole inimese eest klaviatuuril tegutseda, vaid aidata tal ise lahenduseni jõuda."
+      },
+      {
+        "speaker": "A",
+        "text": "Projekti edu ei hinnata ainult osalejate arvu järgi. Palju olulisem on teada, kas inimene tuleb mõne varem raske ülesandega toime iseseisvalt. Selleks palutakse osalejatel kursuse lõpus lahendada praktiline ülesanne ilma juhendaja abita."
+      },
+      {
+        "speaker": "A",
+        "text": "Edaspidi soovitakse pakkuda kohtumisi ka õhtuti, et tööl käivad inimesed saaksid osaleda. Selleks otsitakse praegu sobivat ruumi. Kui uus korraldus ennast õigustab, soovitakse saadud kogemusi jagada teiste raamatukogudega. Nii ei peaks iga asutus sarnast programmi päris algusest üles ehitama."
+      }
+    ],
+    "scriptSha256": "e8e7baea986cc6474c5d8a5529ad9180f29c243d20f93f921ce335846830ce34"
+  },
+  {
+    "id": "b2-monoloog-liikumispausid",
+    "file": "audio/kuulamine/b2-monoloog-liikumispausid.mp3",
+    "speed": 0.95,
+    "voices": {
+      "A": "Vesta"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere kõigile! Tutvustan täna ühe väljamõeldud ettevõtte kogemust, kus katsetati tööpäeva sisse sobivaid liikumispause. Kõik sai alguse töötajate tähelepanekutest: paljud tundsid, et pärast pikka arvutitööd oli raske keskenduda. Korraldajad ei kavatsenud kedagi sportima sundida. Kõigepealt sooviti teada saada, millised muutused sobiksid eri ülesannetega inimestele ning mida nad ise kasulikuks peaksid."
+      },
+      {
+        "speaker": "A",
+        "text": "Esmalt korraldati lühike küsitlus. Selle tulemusel selgus, et peamiseks probleemiks osutus pikk istumisaeg, mitte tingimata soovimatus liikuda. Mõnes osakonnas toimusid koosolekud järjest ja pausiks ei jäänudki aega. Teistes meeskondades oli töö liikuvam, kuid inimestel puudus võimalus vahel rahulikult puhata. Nii otsustati mitte kehtestada kõigile ühesugust ranget ajakava."
+      },
+      {
+        "speaker": "A",
+        "text": "Järgmise kuu jooksul prooviti mitut lahendust. Pauside ajal soovitati teha lihtsaid liigutusi, näiteks tõusta püsti ja end sirutada. Soovitused olid vabatahtlikud ning keegi ei pidanud oma tegevusest juhile aru andma. Pauside korraldus erines meeskonniti: klienditeenindajad leppisid ajad kolleegidega kokku, kontoritöötajad said aga ise sobiva hetke valida. Tähtis oli, et teenindus ei katkeks."
+      },
+      {
+        "speaker": "A",
+        "text": "Alguses pakkus juhtkond välja, et juhised koostab väljastpoolt kutsutud nõustaja. Töötajad soovisid siiski kaasa rääkida, sest nemad tundsid oma tööpäeva kõige paremini. Lõpuks koostasid juhendi töötajad ise ning nõustaja aitas teksti arusaadavaks muuta. Juhendisse lisati näiteid erinevatest ametitest, kuid sellest jäeti välja kindlad terviselubadused. Iga inimene võis valida endale sobiva võimaluse."
+      },
+      {
+        "speaker": "A",
+        "text": "Katse ajal täitsid osalejad lühikest päevikut. Sinna ei kirjutatud terviseandmeid ega täpset liikumise hulka, vaid märgiti, kas paus oli tööpäeva jooksul võimalik ning mis seda takistas. Üks töötaja kirjutas, et ühise koosoleku järel oli lihtne püsti tõusta. Teine märkis, et kiirel päeval ununes paus sootuks. Korraldajad kasutasid märkmeid ainult koondatud kujul."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuu lõpus arutati tulemusi ühisel kohtumisel. Kõige olulisemaks peeti järjepidevust, mitte ühe päeva jooksul tehtud pauside arvu. Töötajad leidsid, et liigne kontroll oleks muutnud hea mõtte uueks kohustuseks. Seepärast soovitati lisada võimalus teha lühike paus, kuid mitte siduda seda töötajate hindamisega. Need, kellel katse ei sobinud, said selgitada oma põhjuseid."
+      },
+      {
+        "speaker": "A",
+        "text": "Üllatuslikult ei soovinud kõik inimesed teha samu harjutusi. Osa eelistas jalutuskäiku hoone ümber, teised tahtsid lihtsalt mõneks hetkeks ekraanist eemale vaadata. Mõnes töörühmas mõeldi välja ühine jalutuskäik lõunapausi ajal, kuid osalemine jäi vabatahtlikuks. Sellest õpiti, et üks lahendus ei pruugi sobida kõigile ja valikuvõimalus on oluline."
+      },
+      {
+        "speaker": "A",
+        "text": "Nüüd koostatakse kokkuvõtet, mida tutvustatakse ka neile, kes katses ei osalenud. Projekti jätkamine sõltub juhtkonna otsusest, kuid enne soovitakse kuulda kõigi osakondade arvamusi. Eriti tähelepanelikult vaadatakse, kas pauside tegemine on võimalik ka vahetustega töötajatele. Korraldajate sõnul ei tähenda hea tulemus veel seda, et kõik üksikasjad olid õiged: järgmine katse võib olla praegusest üsna erinev."
+      }
+    ],
+    "scriptSha256": "92b1abf598a1dcaa2a9e5a61d5a1106470c171551c9243991670f23daaea06e2"
+  }
+]
