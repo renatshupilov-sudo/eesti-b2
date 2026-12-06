@@ -31,6 +31,7 @@ export type Route =
   | { name: 'writing'; id: string }
   | { name: 'mistakes' }
   | { name: 'progress' }
+  | { name: 'training' }
   | { name: 'settings' }
   | { name: 'not-found' };
 
@@ -43,6 +44,7 @@ export const ROUTES = {
   sonavara: '/sonavara',
   mistakes: '/minu-vead',
   progress: '/minu-edusammud',
+  training: '/treening',
   settings: '/seaded',
   exercise: (id: string) => `/harjutus/${encodeURIComponent(id)}`,
   writing: (id: string) => `/kirjutamine/${encodeURIComponent(id)}`,
@@ -56,6 +58,7 @@ export function matchRoute(path: string): Route {
   }
   if (clean === ROUTES.mistakes) return { name: 'mistakes' };
   if (clean === ROUTES.progress) return { name: 'progress' };
+  if (clean === ROUTES.training) return { name: 'training' };
   if (clean === ROUTES.settings) return { name: 'settings' };
   const wr = /^\/kirjutamine\/([^/]+)$/.exec(clean);
   if (wr?.[1]) return { name: 'writing', id: decodeURIComponent(wr[1]) };

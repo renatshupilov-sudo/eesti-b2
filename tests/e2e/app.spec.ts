@@ -75,6 +75,13 @@ test('progress, mistakes, language and theme survive a reload', async ({ page })
   await page.reload();
   await expect(page.getByTestId('mistakes-count')).toContainText('Vigu kokku: 1');
 
+  await page.goto('./#/treening');
+  await expect(page.getByTestId('plan-reason-tais-ja-osasihitis')).toContainText('Parandamata vigu: 1');
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  await page.goto('./#/minu-edusammud');
+  await expect(page.getByTestId('weekly-table')).toBeVisible();
+  expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+
   await page.goto('./#/seaded');
   await page.getByLabel('Tume', { exact: true }).check();
   await page.getByRole('button', { name: 'ru', exact: true }).click();

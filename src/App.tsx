@@ -6,6 +6,7 @@ import { ExercisePage } from './pages/ExercisePage';
 import { WritingPage } from './pages/WritingPage';
 import { MistakesPage } from './pages/MistakesPage';
 import { ProgressPage } from './pages/ProgressPage';
+import { TrainingPage } from './pages/TrainingPage';
 import { SettingsPage } from './pages/SettingsPage';
 import { NotFoundPage } from './pages/NotFoundPage';
 
@@ -31,6 +32,9 @@ export function App() {
       break;
     case 'progress':
       page = <ProgressPage />;
+      break;
+    case 'training':
+      page = <TrainingPage />;
       break;
     case 'settings':
       page = <SettingsPage />;
