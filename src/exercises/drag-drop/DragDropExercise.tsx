@@ -26,14 +26,22 @@ interface DragState {
  * 2. tap/click a word, then tap/click a gap;
  * 3. keyboard: Tab to a word, Enter/Space to pick it, Tab to a gap, Enter/Space to place.
  */
-export function DragDropExercise({ exercise, onChange, checked, results, seed }: ExerciseViewProps<'drag-drop'>) {
+export function DragDropExercise({ exercise, responses, onChange, checked, results, seed }: ExerciseViewProps<'drag-drop'>) {
   const { t } = useAppState();
   const chips = useMemo<Chip[]>(() => {
     const words = [...exercise.items.flatMap((i) => i.gaps.map((g) => g.answers[0] as string)), ...exercise.distractors];
     return shuffle(words.map((word, i) => ({ id: `c${i}`, word })), seed);
   }, [exercise, seed]);
 
-  const [placement, setPlacement] = useState<Placement>(emptyPlacement);
+  const [placement, setPlacement] = useState<Placement>(() => {
+    let restored = emptyPlacement();
+    for (const item of exercise.items) for (const gap of item.gaps) {
+      const key = slotKey(item.id, gap.id);
+      const chip = chips.find(c => c.word === responses[key] && !Object.values(restored.gaps).includes(c.id));
+      if (chip) restored = place(restored, chip.id, key);
+    }
+    return restored;
+  });
   const [selected, setSelected] = useState<string | null>(null);
   /** Ghost shown while dragging. The live drag state is kept in a ref so window listeners see it immediately. */
   const [ghost, setGhost] = useState<{ chip: Chip; x: number; y: number } | null>(null);

@@ -1,3 +1,4 @@
+import { EXERCISE_DRAFT_PREFIX, parseExerciseDraft } from './exerciseDrafts';
 import { z } from 'zod';
 import { STORAGE_KEY } from './schema';
 import { migrateWithStatus, sanitizeAttempts, sanitizeMistakes, BACKUP_KEY } from './storage';
@@ -79,6 +80,11 @@ export function prepareImport(text:string):ImportPreview {
       from=dates[0]??null;to=dates.at(-1)??null;
       entries[key]=JSON.stringify(s);continue;
     }
+    if(key.startsWith(EXERCISE_DRAFT_PREFIX)){
+      const parsed=parseExerciseDraft(key,v);
+      if(!parsed){report(key,1);continue;}
+      entries[key]=JSON.stringify(parsed);continue;
+    }
     if(key===DICTIONARY_KEY){entries[key]=JSON.stringify([...new Set(rows(key,v,id))]);continue;}
     if(key===WRITING_KEY){
       if(!object(v)){report(key,1);continue;}
@@ -135,4 +141,10 @@ export function downloadText(text:string,filename:string){
 }
 export function recoveryKeys(storage:Storage=localStorage):string[]{
   return Object.keys(snapshot(storage).entries).filter(k=>k===BACKUP_KEY||k.startsWith(BACKUP_KEY+':'));
+}
+
+/** Delete only saved raw recovery copies, not live state or import rollback. */
+export function clearRecovery(storage:Storage=localStorage):void{
+  for(const key of recoveryKeys(storage))storage.removeItem(key);
+  if(recoveryKeys(storage).length)throw new Error('Recovery deletion failed');
 }

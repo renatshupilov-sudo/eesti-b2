@@ -12,14 +12,31 @@ import { Button, cx } from '../../components/ui';
  * Works the same with mouse, touch and keyboard. Correctness is checked against
  * the list of accepted word orders in the data (Estonian word order is flexible).
  */
-export function SentenceBuilderExercise({ exercise, onChange, checked, results, seed }: ExerciseViewProps<'sentence-builder'>) {
+export function SentenceBuilderExercise({ exercise, responses, onChange, checked, results, seed }: ExerciseViewProps<'sentence-builder'>) {
   const { t } = useAppState();
   const order = useMemo(
     () => exercise.items.map((item, i) => shuffle(item.tokens.map((_, idx) => idx), seed + i * 13)),
     [exercise, seed],
   );
   /** itemId -> indices of tokens in the order the learner placed them */
-  const [built, setBuilt] = useState<Record<string, number[]>>({});
+  const [built, setBuilt] = useState<Record<string, number[]>>(() => {
+    const restored: Record<string, number[]> = {};
+    for (const item of exercise.items) {
+      const answer = responses[item.id];
+      if (!answer) continue;
+      // joinTokens removes spaces before punctuation; split those punctuation tokens
+      // back out and match each occurrence to an unused original token index.
+      const words = answer.replace(/([,.;:!?])/g, ' $1 ').trim().split(/\s+/);
+      const indices: number[] = [];
+      for (const word of words) {
+        const index = item.tokens.findIndex((token, i) => token === word && !indices.includes(i));
+        if (index < 0) break;
+        indices.push(index);
+      }
+      if (indices.length === words.length && joinTokens(indices.map(i => item.tokens[i]!)) === answer) restored[item.id] = indices;
+    }
+    return restored;
+  });
 
   const update = (itemId: string, tokens: readonly string[], next: number[]) => {
     setBuilt((b) => ({ ...b, [itemId]: next }));
