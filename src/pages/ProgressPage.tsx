@@ -62,7 +62,7 @@ export function ProgressPage() {
         <Stat label={t.progress.firstAccuracy} value={accuracy.first.percent === null ? '—' : `${accuracy.first.percent}%`} testId="first-accuracy" />
         <Stat label={t.progress.repeatAccuracy} value={accuracy.repeats.percent === null ? '—' : `${accuracy.repeats.percent}%`} testId="repeat-accuracy" />
       </div>
-      <p>{t.progress.firstNote}</p>
+      <p className="text-sm text-slate-600 dark:text-slate-400">{t.progress.firstNote}</p>
       <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="stat-words">{t.progress.wordsSaved}: {words}</p>
       {state.attempts.some((a) => (a.unverified ?? 0) > 0) && <p className="text-sm text-sky-800 dark:text-sky-300">{t.progress.unverifiedNote}</p>}
       <LinkButton href={href(ROUTES.training)}>{t.progress.toTraining}</LinkButton>
@@ -132,7 +132,7 @@ export function ProgressPage() {
             <li key={`${a.date}-${i}`} className="flex flex-wrap justify-between gap-2 border-b border-slate-100 py-1 dark:border-slate-800">
               <span lang="et">{getExercise(a.exerciseId)?.title.et ?? a.exerciseId}</span>
               <span className="text-slate-600 dark:text-slate-400">
-                {a.firstAttempt === false ? t.progress.repeatAccuracy : t.progress.firstAccuracy} · {a.correct}/{a.total - (a.unverified ?? 0)} · {formatDate(a.date, lang)}
+                {a.firstAttempt === false ? t.progress.repeatAttempt : t.progress.firstAttempt} · {a.correct}/{a.total - (a.unverified ?? 0)} · {formatDate(a.date, lang)}
               </span>
             </li>
           ))}

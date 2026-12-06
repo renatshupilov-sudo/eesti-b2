@@ -264,6 +264,8 @@ export const et = {
     expectedOld: 'Õige vastus harjutuse vanas versioonis',
   },
   progress: {
+    firstAttempt: 'Esimene katse',
+    repeatAttempt: 'Kordus',
     firstAccuracy: 'Esimese katse täpsus',
     repeatAccuracy: 'Korduskatsete täpsus',
     firstNote: 'Oskuste, grammatika ja nädalate näitajad põhinevad esimestel säilinud katsetel. Kordused on eraldi; varem kustunud ajalugu ei saa taastada.',

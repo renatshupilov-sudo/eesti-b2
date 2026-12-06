@@ -26,7 +26,7 @@ export function TrainingPage() {
   return (
     <div className="space-y-8">
       <PageTitle lead={t.training.intro}>{t.training.title}</PageTitle>
-      <Card><p>{t.progress.firstNote}</p><p>{t.progress.firstAccuracy}: <strong data-testid="first-accuracy">{accuracy.first.percent === null ? '—' : `${accuracy.first.percent}%`}</strong></p><p>{t.progress.repeatAccuracy}: <strong data-testid="repeat-accuracy">{accuracy.repeats.percent === null ? '—' : `${accuracy.repeats.percent}%`}</strong></p></Card>
+      <Card><p className="text-sm text-slate-600 dark:text-slate-400">{t.progress.firstNote}</p><p>{t.progress.firstAccuracy}: <strong data-testid="first-accuracy">{accuracy.first.percent === null ? '—' : `${accuracy.first.percent}%`}</strong></p><p>{t.progress.repeatAccuracy}: <strong data-testid="repeat-accuracy">{accuracy.repeats.percent === null ? '—' : `${accuracy.repeats.percent}%`}</strong></p></Card>
 
       <section aria-labelledby="training-plan-title">
         <h2 id="training-plan-title" className="mb-3 text-xl font-semibold">{t.training.planTitle}</h2>
