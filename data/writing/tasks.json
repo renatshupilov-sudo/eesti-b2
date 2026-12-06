@@ -128,5 +128,141 @@
     "minutes": 45,
     "status": "prototype",
     "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-koolitusfirmale-kursuse-aeg",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri koolitusfirmale muutunud kursuseaja kohta",
+      "ru": "Письмо учебной фирме об изменении времени курса"
+    },
+    "topic": "keeleope",
+    "level": "B2",
+    "situation": "Registreerusid täiskasvanutele mõeldud eesti keele kursusele, mis pidi toimuma kolmapäeviti õhtul. Maksid kursuse eest ette ja võtsid töölt kolmapäeva õhtud vabaks. Nädal enne kursuse algust teatas koolitusfirma e-kirjaga, et rühm on liiga väike ning tunnid toimuvad hoopis laupäeva hommikuti koos teise rühmaga. Lepingus on kirjas, et firma võib aega muuta „vajaduse korral“. Kirjuta koolitusfirmale kiri.",
+    "points": [
+      "Selgita olukorda ja seda, miks muudatus sind puudutab.",
+      "Too välja, miks sinu arvates ei ole selline muudatus nädal enne algust õiglane, kuigi lepingus on aja muutmine lubatud.",
+      "Paku vähemalt kaks võimalikku lahendust ja ütle, milline neist sulle kõige paremini sobiks.",
+      "Palu vastust kindlaks kuupäevaks ja ütle viisakalt, mida teed, kui sobivat lahendust ei leita."
+    ],
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-sobrale-eestisse-kolimine",
+    "kind": "mitteametlik-kiri",
+    "title": {
+      "et": "Kiri sõbrale, kes kaalub Eestisse kolimist",
+      "ru": "Письмо другу, который думает о переезде в Эстонию"
+    },
+    "topic": "elukoht",
+    "level": "B2",
+    "situation": "Sinu sõber elab välismaal ja kaalub Eestisse kolimist, sest talle pakuti siin tööd. Tema abikaasa kahtleb: ta ei oska eesti keelt ja kardab, et ei leia endale tööd ega sõpru. Sõber palus sinult ausat arvamust. Kirjuta talle kiri.",
+    "points": [
+      "Kirjelda oma kogemuse põhjal, mis Eestis elamise juures on lihtsam ja mis raskem, kui ta ehk ootab.",
+      "Kommenteeri abikaasa muresid: mis neist on sinu arvates põhjendatud ja mis mitte?",
+      "Anna konkreetset nõu, kuidas abikaasa saaks esimestel kuudel keelt õppida ja inimestega tutvuda.",
+      "Ütle oma lõplik soovitus ja põhjenda seda."
+    ],
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-noorte-uudisteallikad",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Kust noored uudiseid saavad",
+      "ru": "Откуда молодёжь узнаёт новости"
+    },
+    "topic": "meedia",
+    "level": "B2",
+    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega on iga aasta kogusumma 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Too välja kõige olulisemad muutused aastatel 2016–2026 ja märgi ära, kus muutus ei olnud ühtlane.",
+      "Võrdle vähemalt kahte uudisteallikat, kasutades täpseid arve (protsente ja protsendipunkte).",
+      "Paku välja vähemalt kaks võimalikku põhjust ja märgi, et tabel ise põhjusi ei näita.",
+      "Avalda oma arvamust: kas need muutused on ühiskonnale pigem ohuks või võimaluseks? Põhjenda."
+    ],
+    "data": {
+      "title": "Noorte peamine uudisteallikas (% vastanutest)",
+      "unit": "%",
+      "series": [
+        "2016",
+        "2021",
+        "2026"
+      ],
+      "rows": [
+        {
+          "label": "Televisioon",
+          "values": [
+            24,
+            15,
+            10
+          ]
+        },
+        {
+          "label": "Uudisteportaalid",
+          "values": [
+            38,
+            41,
+            30
+          ]
+        },
+        {
+          "label": "Sotsiaalmeedia",
+          "values": [
+            26,
+            33,
+            48
+          ]
+        },
+        {
+          "label": "Raadio",
+          "values": [
+            7,
+            5,
+            4
+          ]
+        },
+        {
+          "label": "Ei jälgi uudiseid",
+          "values": [
+            5,
+            6,
+            8
+          ]
+        }
+      ],
+      "note": "Arvud on väljamõeldud ja mõeldud ainult harjutamiseks."
+    },
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "arutlus-vaheaasta-enne-ulikooli",
+    "kind": "arutlev-tekst",
+    "title": {
+      "et": "Kas noored peaksid enne ülikooli vaheaasta tegema?",
+      "ru": "Стоит ли молодым брать перерыв на год перед университетом?"
+    },
+    "topic": "haridus",
+    "level": "B2",
+    "situation": "Paljud noored ei lähe pärast gümnaasiumi kohe ülikooli, vaid töötavad, reisivad või teevad vabatahtlikku tööd. Mõned haridusasjatundjad leiavad, et vaheaasta aitab teha teadlikuma erialavaliku, teised aga hoiatavad, et paljud ei jätka pärast pausi enam õpinguid. Kirjuta arutlev tekst teemal „Kas noored peaksid enne ülikooli vaheaasta tegema?“.",
+    "points": [
+      "Too välja vähemalt kaks argumenti vaheaasta poolt.",
+      "Too välja vähemalt kaks argumenti selle vastu.",
+      "Vali üks vastuargument ja näita, kas ja kuidas saaks seda probleemi vältida.",
+      "Esita oma seisukoht, mis arvestab ka vastaspoole argumente, ja tee kokkuvõte."
+    ],
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
   }
 ]
