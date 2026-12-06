@@ -1,0 +1,148 @@
+{
+  "id": "talv-vaikesaarel-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Talv väikesaarel",
+    "ru": "Зима на маленьком острове"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее."
+  },
+  "skill": "lugemine",
+  "topic": "linn-ja-maa",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Suvel on Eesti väikesaared täis puhkajaid, kuid sügise saabudes jääb paljudele saartele vaid käputäis püsielanikke. {{g1}} Talvine elu nõuab seetõttu hoolikat planeerimist ja head läbisaamist naabritega. Paljud suvitajad ei kujuta ettegi, kui vaikseks saar novembris jääb.",
+        "Kõige suurem mure on ühendus mandriga. Saarlased planeerivad oma arsti- ja poeskäigud praamigraafiku järgi. Praam sõidab talvel harvemini ning tormise ilmaga jäävad reisid sageli üldse ära. {{g2}} Kui meri külmub ja jää on piisavalt paks, avatakse mõnel pool jäätee, mis teeb liikumise lihtsamaks, kuid soojematel talvedel seda võimalust ei ole. Mõnele saarele lendab vajaduse korral ka väikelennuk, kuid sellega saab sõita vaid hea ilmaga.",
+        "Varude hulka kuuluvad lisaks toidule ka ravimid, küttepuud ja kütus generaatori jaoks. {{g3}} Kuigi elektrikatkestusi on viimastel aastatel varasemast vähem, võib tugev torm võrgu siiski mitmeks päevaks rivist välja lüüa. Seepärast on paljudes majades alles ka vana puupliit, millel saab elektrita süüa teha.",
+        "Arstiabi kättesaadavus on teine murekoht. {{g4}} Tõsisema haigestumise või õnnetuse korral kutsutakse appi päästehelikopter, ent halva nähtavuse korral võib ka see viibida. {{g5}} Mõnes külas on olemas ka defibrillaator, mille kasutamist on ühiselt harjutatud.",
+        "Hoolimata raskustest ei kujuta paljud püsielanikud ette, et nad elaksid kusagil mujal. {{g6}} Talveõhtud veedetakse sageli koos, kord ühe, kord teise naabri juures, ning külaseltsi majas tähistatakse sünnipäevi ja peetakse koosolekuid. Paljud ütlevad, et just talv on saarel aasta kõige rahulikum aeg.",
+        "Viimastel aastatel on saartele kolinud ka mõned noored pered ja kaugtöötajad. {{g7}} Kohalikud suhtuvad uustulnukatesse üldiselt heatahtlikult, sest iga uus püsielanik aitab säilitada praamiühendust ja kooli. {{g8}}"
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Nad hindavad vaikust, puhast loodust ja kogukonda, kus kõik üksteist tunnevad ja vajaduse korral appi tulevad."
+        },
+        {
+          "id": "x2",
+          "text": "Mitmepäevane eraldatus ei ole seepärast midagi erakordset ja kogenud saarlased hoiavad alati varusid."
+        },
+        {
+          "id": "x3",
+          "text": "Suvel pakuvad saared puhkajatele rohkesti meelelahutust ja vajalikud teenused on käe-jala juures."
+        },
+        {
+          "id": "x4",
+          "text": "Siiski hoiatavad nad, et esimene talv näitab kiiresti, kas inimene on saareeluks tõesti valmis."
+        },
+        {
+          "id": "x5",
+          "text": "Paljudel saartel ei ole alalist meditsiinitöötajat ning esmaabi andmine jääb sageli naabrite õlule."
+        },
+        {
+          "id": "x6",
+          "text": "Mõnel saarel elab talvel alla kümne inimese, lähim pood ja arst asuvad aga mandril."
+        },
+        {
+          "id": "x7",
+          "text": "Seetõttu on mitmed saarlased läbinud esmaabikoolituse ja hoiavad kodus põhjalikku esmaabikomplekti."
+        },
+        {
+          "id": "x8",
+          "text": "Neid on meelitanud kiire internetiühendus, mis võimaldab teha linnatööd ka keset merd."
+        },
+        {
+          "id": "x9",
+          "text": "Generaator on hädavajalik, sest elekter jõuab saartele merekaabli kaudu."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x6",
+          "explanation": {
+            "et": "Lause F kirjeldab talviseid raskusi; järgmine lause algab „seetõttu“ ja vajab just sellist põhjust. Lause C (suvised teenused) jääb üle: see ei selgita, miks talv nõuab planeerimist.",
+            "ru": "Предложение F описывает зимние трудности; следующее начинается с «поэтому» и требует такой причины. Предложение C (летние услуги) лишнее: оно не объясняет, почему зима требует планирования."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x2",
+          "explanation": {
+            "et": "Lause B järeldab ärajäänud praamireisidest eraldatuse; järgmise lõigu algus „Varude hulka“ viitab sõnale „varusid“.",
+            "ru": "Предложение B делает вывод из отменённых рейсов парома; начало следующего абзаца «В число запасов» отсылает к слову «запасы»."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x9",
+          "explanation": {
+            "et": "Lause I selgitab, miks generaator on vajalik; järgmine lause jätkab elektrikatkestuste teemat.",
+            "ru": "Предложение I объясняет, зачем нужен генератор; следующее продолжает тему отключений электричества."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x5",
+          "explanation": {
+            "et": "Lause E täpsustab, miks arstiabi on „murekoht“.",
+            "ru": "Предложение E уточняет, почему медицинская помощь — «проблема»."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x7",
+          "explanation": {
+            "et": "Lause G „Seetõttu“ järeldab, et kui abi võib viibida, peavad inimesed ise esmaabi oskama.",
+            "ru": "«Поэтому» в G: раз помощь может задержаться, люди сами должны уметь оказать первую помощь."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x1",
+          "explanation": {
+            "et": "Lause A selgitab, miks püsielanikud ei taha mujale kolida.",
+            "ru": "Предложение A объясняет, почему постоянные жители не хотят переезжать."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x8",
+          "explanation": {
+            "et": "Lause H „Neid“ viitab noortele peredele ja kaugtöötajatele ning nimetab kolimise põhjuse.",
+            "ru": "«Их» в H отсылает к молодым семьям и удалённым работникам и называет причину переезда."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x4",
+          "explanation": {
+            "et": "Lause D „Siiski hoiatavad nad“: kohalikud on heatahtlikud, kuid hoiatavad.",
+            "ru": "«Всё же они предупреждают» в D: местные доброжелательны, но предупреждают."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}

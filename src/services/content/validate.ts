@@ -124,6 +124,36 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
         if (dupes(item.paragraphs.map((p) => p.text.toLocaleLowerCase('et'))).length > 0) err(`${item.id}: duplicate paragraph text`);
       }
       break;
+    case 'true-false':
+      for (const item of ex.items) {
+        for (const d of dupes(item.statements.map((st) => st.id))) err(`${item.id}: duplicate statement id "${d}"`);
+        for (const d of dupes(item.statements.map((st) => st.text.toLocaleLowerCase('et')))) err(`${item.id}: duplicate statement "${d}"`);
+        const trues = item.statements.filter((st) => st.answer).length;
+        if (item.statements.length >= 4 && (trues === 0 || trues === item.statements.length)) err(`${item.id}: all statements have the same answer`);
+      }
+      break;
+    case 'sentence-bank':
+      // The text is in the item; a passage would duplicate it.
+      if (ex.passage) err('sentence-bank must not have a passage');
+      for (const item of ex.items) {
+        const sentenceIds = item.sentences.map((x) => x.id);
+        for (const d of dupes(sentenceIds)) err(`${item.id}: duplicate sentence id "${d}"`);
+        if (dupes(item.sentences.map((x) => x.text.toLocaleLowerCase('et'))).length > 0) err(`${item.id}: duplicate sentence text`);
+        if (item.sentences.length > 26) err(`${item.id}: at most 26 sentences in the bank`);
+        if (item.sentences.length <= item.gaps.length) err(`${item.id}: the bank needs at least one extra sentence`);
+        for (const d of dupes(item.gaps.map((g) => g.id))) err(`${item.id}: duplicate gap id "${d}"`);
+        for (const g of item.gaps) if (!sentenceIds.includes(g.answer)) err(`${item.id}/${g.id}: answer "${g.answer}" is not in the bank`);
+        for (const d of dupes(item.gaps.map((g) => g.answer))) err(`${item.id}: sentence "${d}" is the answer to more than one gap`);
+        const markers = item.paragraphs.flatMap((p) => gapIdsInText(p));
+        for (const d of dupes(markers)) err(`${item.id}: marker {{${d}}} appears more than once`);
+        const declared = item.gaps.map((g) => g.id);
+        for (const m of markers) if (!declared.includes(m)) err(`${item.id}: marker {{${m}}} has no gap`);
+        for (const g of declared) if (!markers.includes(g)) err(`${item.id}: gap "${g}" has no marker in the text`);
+        const answersInGapOrder = markers.map((m) => item.gaps.find((g) => g.id === m)?.answer);
+        const bankOrder = sentenceIds.filter((id) => answersInGapOrder.includes(id));
+        if (bankOrder.length > 2 && bankOrder.join() === answersInGapOrder.join()) err(`${item.id}: the bank lists the answers in gap order; mix it`);
+      }
+      break;
     case 'matching':
       for (const item of ex.items) {
         for (const d of dupes(item.pairs.map((p) => p.id))) err(`${item.id}: duplicate pair id "${d}"`);

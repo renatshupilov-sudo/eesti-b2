@@ -1,4 +1,5 @@
 import type { Exercise, Localized, Reference } from '../types/content';
+import { parseGapText } from './gapText';
 import { capitalizeFirst, formatSentence, isAccepted, sentenceKey } from './normalize';
 
 export type SlotStatus = 'correct' | 'incorrect' | 'unanswered';
@@ -172,7 +173,68 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           ];
         }),
       );
+
+    case 'true-false':
+      return exercise.items.flatMap((item) =>
+        item.statements.map((st) => {
+          const key = slotKey(item.id, st.id);
+          const given = responses[key] ?? null;
+          return {
+            key,
+            itemId: item.id,
+            status: status(given, given === String(st.answer)),
+            given: given === 'true' || given === 'false' ? trueFalseLabel(given === 'true') : given,
+            expected: [trueFalseLabel(st.answer)],
+            context: st.text,
+            explanation: st.explanation,
+            hint: st.hint,
+            example: st.example,
+            references: st.references,
+          };
+        }),
+      );
+
+    case 'sentence-bank':
+      return exercise.items.flatMap((item) => {
+        const label = (id: string | null) => {
+          const i = item.sentences.findIndex((s) => s.id === id);
+          return i < 0 ? id : `${paragraphLabel(i + 1)}: ${excerpt(item.sentences[i]!.text, 60)}`;
+        };
+        return item.gaps.map((gap) => {
+          const key = slotKey(item.id, gap.id);
+          const given = responses[key] ?? null;
+          return {
+            key,
+            itemId: item.id,
+            status: status(given, given === gap.answer),
+            given: given ? label(given) : null,
+            expected: [label(gap.answer) ?? gap.answer],
+            context: gapContext(item.paragraphs, gap.id),
+            explanation: gap.explanation,
+            hint: gap.hint,
+            example: gap.example,
+            references: gap.references,
+          };
+        });
+      });
   }
+}
+
+/** Display form of a true/false answer (content language is Estonian). */
+export function trueFalseLabel(value: boolean): string {
+  return value ? 'õige' : 'vale';
+}
+
+/** The words around a gap in a long text: "… end of previous sentence ___ start of next …". */
+export function gapContext(paragraphs: readonly string[], gapId: string, radius = 50): string {
+  const para = paragraphs.find((p) => p.includes(`{{${gapId}}}`)) ?? '';
+  const flat = parseGapText(para)
+    .map((seg) => (seg.kind === 'text' ? seg.value : seg.id === gapId ? '___' : '…'))
+    .join('');
+  const at = flat.indexOf('___');
+  const start = Math.max(0, at - radius);
+  const end = Math.min(flat.length, at + 3 + radius);
+  return (start > 0 ? '… ' : '') + flat.slice(start, end).trim() + (end < flat.length ? ' …' : '');
 }
 
 /** 1 → "A", 2 → "B", … (paragraph labels in reading tasks). */
