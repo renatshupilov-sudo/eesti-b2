@@ -33,13 +33,15 @@
       "A": "Vesta",
       "B": "Albert",
       "C": "Mari",
-      "D": "Kalev"
+      "D": "Kalev",
+      "E": "Albert"
     },
     "speakerNames": {
       "A": "Teadustaja",
-      "B": "Helistaja või teadustaja",
+      "B": "Personaliosakonna helistaja",
       "C": "Töötaja",
-      "D": "Kolleeg"
+      "D": "Kolleeg",
+      "E": "Mentorprogrammi teadustaja"
     },
     "script": [
       {
@@ -63,12 +65,12 @@
         "text": "Neljas tekst. Lähetusse sõitvatele töötajatele hüvitatakse rongipileti maksumus kuludokumendi alusel. Taksosõitu hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja eelnev kokkulepe juhiga on olemas. Oma autoga sõitmise tingimused leiate siseveebist."
       },
       {
-        "speaker": "B",
+        "speaker": "E",
         "text": "Viies tekst. Meie ettevõttes alustab järgmisel kuul mentorprogramm. Osaleda saavad nii uued kui ka kogenud töötajad, kuid kohtade arv on piiratud. Avaldusi vaadatakse saabumise järjekorras, mitte tööstaaži järgi. Huvilistel palume täita lühikese ankeedi hiljemalt kolmapäeval."
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "e2e80b1c8773beb4dafd3db3ab73c026ccf00f8c33f9b73a8f75f89d91ff2a80"
+    "scriptSha256": "d415662dfe3352415bd216711416e1072c97e0c23e435cf1749413008c59a80b"
   },
   "items": [
     {
@@ -119,25 +121,25 @@
     },
     {
       "id": "q3",
-      "prompt": "Mis tingimusel saab vestluskaaslane vahetust üle võtta?",
+      "prompt": "Mida pakub kolleeg?",
       "options": [
         {
           "id": "a",
-          "text": "Kui ta saab laupäeval vabaks."
+          "text": "Võtta üle laupäevane vahetus."
         },
         {
           "id": "b",
-          "text": "Kui teine töötaja leiab asendaja."
+          "text": "Muuta graafikut ilma juhatajaga rääkimata."
         },
         {
           "id": "c",
-          "text": "Kui juhataja nõustub neljapäevase vahetusega."
+          "text": "Töötada neljapäeval, kui juhataja nõustub."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Laupäev ei sobi; neljapäev on võimalik juhataja nõusolekul.",
-        "ru": "Суббота не подходит; четверг возможен с согласия руководителя."
+        "et": "Kolleeg ei saa laupäeval tulla, kuid pakub neljapäeva, kui juhataja vahetusega nõustub.",
+        "ru": "Коллега не может работать в субботу, но предлагает четверг при согласии руководителя."
       }
     },
     {
