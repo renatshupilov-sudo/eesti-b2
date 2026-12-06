@@ -1,14 +1,14 @@
 {
   "id": "toovestluseks-valmistumine-loikude-jarjekord",
-  "version": 3,
+  "version": 4,
   "type": "paragraph-order",
   "title": {
     "et": "Kuidas töövestluseks valmistuda",
     "ru": "Как подготовиться к собеседованию"
   },
   "instruction": {
-    "et": "Lõigud on segamini. Esimene lõik on paigas. Määra iga ülejäänud lõigu õige koht tekstis (2–6).",
-    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Определите правильное место каждого остального абзаца в тексте (2–6). Ищите смысловые связи: на что ссылаются местоимения и слова вроде «такие», «полученный»."
+    "et": "Lõigud on segamini. Esimene lõik on paigas. Määra iga ülejäänud lõigu õige koht tekstis (2–6). Harjutusvorm: praeguses B2-eksamis on selle asemel lünkadega tekst ja lausete valik.",
+    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Определите правильное место каждого остального абзаца в тексте (2–6). Ищите смысловые связи: на что ссылаются местоимения и слова вроде «такие», «полученный». Тренировочный формат: в действующем экзамене B2 вместо него текст с пропусками и банком предложений."
   },
   "skill": "lugemine",
   "topic": "too-ja-karjaar",
