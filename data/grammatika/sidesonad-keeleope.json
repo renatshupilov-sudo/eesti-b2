@@ -33,12 +33,15 @@
             "sest"
           ],
           "explanation": {
-            "et": "Sest toob põhjuse ja järgneb pealausele: otsustasin õppida, sest tahan suhelda. Lauset sõnaga sest ei alustata; lause alguses kasuta kuna.",
-            "ru": "«Sest» (потому что) вводит причину и следует за главной частью: решил учиться, потому что хочу общаться. Предложение с «sest» не начинают; в начале используйте «kuna»."
+            "et": "Sest juhatab siin sisse põhjuse pärast pealauset. Kui põhjus esitatakse enne pealauset, sobib kuna: Kuna tahan kolleegidega vabalt suhelda, otsustasin eesti keelt õppida. Kuna võib olla ka pealause järel.",
+            "ru": "Sest здесь вводит причину после главной части. Если причина стоит перед главной частью, подходит kuna. Kuna может стоять и после главной части."
           },
           "references": [
             {
               "sonaveeb": "sest"
+            },
+            {
+              "sonaveeb": "kuna"
             }
           ]
         }

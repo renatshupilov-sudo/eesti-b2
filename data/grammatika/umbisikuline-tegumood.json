@@ -28,9 +28,14 @@
           ],
           "base": "tähistama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Siin on olevik: tähistatakse.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Здесь настоящее время: tähistatakse (празднуют)."
-          }
+            "et": "tähistama: tähistatakse (olevik), tähistati (lihtminevik), ei tähistata (oleviku eitus). 24. juunil: korduv tegevus, olevik.",
+            "ru": "tähistama: tähistatakse (настоящее), tähistati (прошедшее), ei tähistata (отрицание настоящего). 24 июня: повторяющееся действие, настоящее время."
+          },
+          "references": [
+            {
+              "sonaveeb": "tähistama"
+            }
+          ]
         }
       ]
     },
@@ -45,9 +50,14 @@
           ],
           "base": "ehitama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Eelmisel aastal – lihtminevik: ehitati.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). «Eelmisel aastal» — прошедшее время: ehitati (построили)."
-          }
+            "et": "ehitama: ehitatakse (olevik), ehitati (lihtminevik), ei ehitata (oleviku eitus). Eelmisel aastal: lihtminevik.",
+            "ru": "ehitama: ehitatakse (настоящее), ehitati (прошедшее), ei ehitata (отрицание настоящего). В прошлом году: простое прошедшее."
+          },
+          "references": [
+            {
+              "sonaveeb": "ehitama"
+            }
+          ]
         }
       ]
     },
@@ -62,9 +72,14 @@
           ],
           "base": "suitsetama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Siin on eitus olevikus: ei suitsetata.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Отрицание: ei suitsetata (здесь не курят)."
-          }
+            "et": "suitsetama: suitsetatakse (olevik), suitsetati (lihtminevik), ei suitsetata (oleviku eitus). Siin on oleviku eitus; ei on juba lauses.",
+            "ru": "suitsetama: suitsetatakse (настоящее), suitsetati (прошедшее), ei suitsetata (отрицание настоящего). Здесь отрицание настоящего времени; ei уже дано."
+          },
+          "references": [
+            {
+              "sonaveeb": "suitsetama"
+            }
+          ]
         }
       ]
     },
@@ -79,8 +94,8 @@
           ],
           "base": "saatma",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Saatma: saadetakse – saadeti.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Saatma: saadetakse — saadeti (отправили)."
+            "et": "saatma: saadetakse (olevik), saadeti (lihtminevik), ei saadeta (oleviku eitus). Juba eile: lihtminevik. Pane tähele tüve saad- ja vormi saadeti.",
+            "ru": "saatma: saadetakse (настоящее), saadeti (прошедшее), ei saadeta (отрицание настоящего). Уже вчера: простое прошедшее. Обратите внимание на основу saad- и форму saadeti."
           },
           "references": [
             {
@@ -101,9 +116,14 @@
           ],
           "base": "küpsetama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Siin on olevik: küpsetatakse.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Настоящее время: küpsetatakse (пекут)."
-          }
+            "et": "küpsetama: küpsetatakse (olevik), küpsetati (lihtminevik), ei küpsetata (oleviku eitus). Kohviku tavapärane tegevus: olevik.",
+            "ru": "küpsetama: küpsetatakse (настоящее), küpsetati (прошедшее), ei küpsetata (отрицание настоящего). Обычное действие кафе: настоящее время."
+          },
+          "references": [
+            {
+              "sonaveeb": "küpsetama"
+            }
+          ]
         }
       ]
     },
@@ -118,9 +138,14 @@
           ],
           "base": "avaldama",
           "explanation": {
-            "et": "Umbisikuline tegumood näitab tegevust, mille tegija pole oluline. Olevik: -takse/-dakse, lihtminevik: -ti/-di, eitus olevikus: ei + -ta/-da (minevikus ei + -tud/-dud). Tulevikku väljendatakse eesti keeles tavaliselt olevikuga.",
-            "ru": "Безличный залог описывает действие без указания исполнителя. Настоящее время: -takse/-dakse, прошедшее: -ti/-di, отрицание в настоящем: ei + -ta/-da (в прошедшем ei + -tud/-dud). Будущее время в эстонском обычно выражается настоящим: avaldatakse (опубликуют)."
-          }
+            "et": "avaldama: avaldatakse (olevik), avaldati (lihtminevik), ei avaldata (oleviku eitus). Kahe nädala pärast: tulevikku väljendab siin olevik.",
+            "ru": "avaldama: avaldatakse (настоящее), avaldati (прошедшее), ei avaldata (отрицание настоящего). Через две недели: будущее здесь выражено настоящим."
+          },
+          "references": [
+            {
+              "sonaveeb": "avaldama"
+            }
+          ]
         }
       ]
     }
