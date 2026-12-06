@@ -87,13 +87,13 @@ Elan Kase tänaval ja pöördun teie poole seoses käimasoleva teeremondiga. Vii
 
 Müra tõttu on mul raske enne tööpäeva välja puhata. Ka minu naabritel, eriti väikeste lastega peredel, on keeruline leida rahulikku aega puhkamiseks. Mõistan siiski, et tänava remont on vajalik ning töid ei saa lõputult edasi lükata.
 
-Palun võimaluse korral piirata kõige mürarikkamad tööd päevase ajaga. Lisaks soovitan avaldada järgmise nädala tööplaani linna veebilehel ja saata see lähedal asuvate majade ühistutele. Nii saaksid elanikud häirivateks töödeks paremini valmistuda.
+Palun teha kõige mürarikkamad tööd võimaluse korral ainult päevasel ajal. Lisaks soovitan avaldada järgmise nädala tööplaani linna veebilehel ja saata see lähedal asuvate majade ühistutele. Nii saaksid elanikud häirivateks töödeks paremini valmistuda.
 
 Palun vastake hiljemalt kahe nädala jooksul ning andke teada, kas tööaegu on võimalik muuta ja millal remont eeldatavasti lõpeb. Loodan, et leiame lahenduse, mis arvestab nii ehitajate kui ka elanike vajadustega.
 
 Lugupidamisega
 Mari Kask`,
-  'kiri-tooandjale-paindlik-oppegraafik': `Tere, lugupeetud osakonnajuhataja!
+  'kiri-tooandjale-paindlik-oppegraafik': `Lugupeetud osakonnajuhataja!
 
 Soovin arutada võimalust muuta ajutiselt oma töögraafikut. Alustan järgmisel kuul kolmekuulist andmeanalüüsi täienduskoolitust. Õpitut saaksin kasutada meie igakuiste aruannete koostamisel ning korduvate tööülesannete lihtsustamisel.
 
@@ -114,7 +114,7 @@ Võimalik, et noorematel inimestel kulub rohkem vaba aega videote vaatamisele ja
 Minu arvates ei peaks lugemishuvi suurendamiseks inimestele lihtsalt rohkem raamatuid soovitama. Olulisem on aidata neil leida endale sobivaid teoseid. Raamatukogud võiksid korraldada eri vanuses inimestele ühiseid arutelusid ning tutvustada lühikesi, põnevaid raamatuid neile, kes pole harjunud regulaarselt lugema. Samuti tuleks teha e-raamatud kergesti kättesaadavaks. Nii saaks igaüks valida oma elukorraldusele ja huvidele vastava lugemisviisi.`,
   'kokkuvote-kultuuriurituste-kulastamine': `Tabel võrdleb kesklinna ja äärelinna elanike peamisi takistusi kultuuriüritustel käimisel. Kesklinnas nimetatakse kõige sagedamini piletite hinda, äärelinnas aga transpordivõimaluste puudust.
 
-Piletite hind on kesklinna vastajate peamine takistus 30 protsendil juhtudest ning äärelinnas 25 protsendil. Erinevus on viis protsendipunkti. Transpordi puhul on erinevus märksa suurem: äärelinnas nimetab seda 32 protsenti vastanutest, kesklinnas vaid kaheksa protsenti. Sobimatut kellaaega mainitakse kesklinnas samuti sagedamini, vastavalt 28 ja 20 protsendil juhtudest. Takistuste puudumist märgib viiendik kesklinna vastajatest, äärelinnas aga kümnendik.
+Piletite hinda peab peamiseks takistuseks 30% kesklinna ja 25% äärelinna vastajatest. Erinevus on viis protsendipunkti. Transpordi puhul on erinevus märksa suurem: äärelinnas nimetab seda 32 protsenti vastanutest, kesklinnas vaid kaheksa protsenti. Sobimatut kellaaega mainib 28% kesklinna ja 20% äärelinna vastajatest. Takistuste puudumist märgib viiendik kesklinna vastajatest, äärelinnas aga kümnendik.
 
 Võimalik, et äärelinna elanikud peavad pärast õhtuseid üritusi kauem bussi ootama või neil puudub sobiv ühendus koduga. Kesklinna elanike jaoks võivad suuremat rolli mängida muud kulutused ja tööpäeva pikkus. Tabel ise ei võimalda neid oletusi kontrollida.
 
