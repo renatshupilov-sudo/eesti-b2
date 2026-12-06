@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Praegu projekti igapäevast tööd {{g2}} spetsialist vastab osalejate küsimustele.",
+      "text": "Projekti igapäevast tööd {{g2}} spetsialist vastutab ka meeskonna tööjaotuse eest.",
       "grammar": [
         "kesksonad"
       ],
@@ -66,8 +66,8 @@
             "juhitud"
           ],
           "explanation": {
-            "et": "Juhtiv spetsialist = spetsialist, kes juhib projekti tööd. Ta ise teeb seda praegu; -v.",
-            "ru": "Juhtiv spetsialist — специалист, который сам сейчас руководит работой проекта; активное причастие на -v."
+            "et": "Juhtiv spetsialist = spetsialist, kes juhib projekti igapäevast tööd. Juhtimine on tema ülesanne, mitte lõpetatud tegevus; -v.",
+            "ru": "Juhtiv spetsialist — специалист, который руководит повседневной работой проекта. Это его обязанность, а не завершённое действие; -v."
           },
           "references": [
             {
@@ -117,17 +117,17 @@
         {
           "id": "g4",
           "answers": [
-            "arutatav"
+            "arutatava"
           ],
           "options": [
-            "arutav",
+            "arutava",
             "arutanud",
             "arutatud",
-            "arutatav"
+            "arutatava"
           ],
           "explanation": {
-            "et": "Arutatav eelnõu = eelnõu, mida praegu arutatakse. Umbisikulise tegumoe oleviku kesksõna -tav.",
-            "ru": "Arutatav eelnõu — проект, который сейчас обсуждают. Пассивное причастие настоящего времени на -tav."
+            "et": "Arutatav eelnõu = eelnõu, mida praegu arutatakse. Siin on eelnõu omastavas käändes: arutatava eelnõu lõplikku sõnastust. -v ja -tav kesksõna ühildub nimisõnaga, -nud ja -tud ei ühildu.",
+            "ru": "Arutatav eelnõu — законопроект, который сейчас обсуждают. Здесь eelnõu стоит в родительном падеже: arutatava eelnõu lõplikku sõnastust. Причастия на -v и -tav согласуются с существительным, а формы на -nud и -tud не согласуются."
           },
           "references": [
             {
@@ -147,17 +147,17 @@
         {
           "id": "g5",
           "answers": [
-            "hinnatav"
+            "hinnatava"
           ],
           "options": [
-            "hinnatav",
-            "hindav",
+            "hinnatava",
+            "hindava",
             "hinnanud",
             "hinnatud"
           ],
           "explanation": {
-            "et": "Hinnatav taotlus = taotlus, mida parajasti hinnatakse. Hinnang ei ole veel valmis; -tav.",
-            "ru": "Hinnatav taotlus — заявка, которую сейчас оценивают. Оценка ещё не завершена; -tav."
+            "et": "Hinnatav taotlus = taotlus, mida parajasti hinnatakse. Kaassõna kohta nõuab siin omastavat: hinnatava taotluse kohta. -v ja -tav kesksõna ühildub nimisõnaga, -nud ja -tud ei ühildu.",
+            "ru": "Hinnatav taotlus — заявка, которую сейчас оценивают. Послелог kohta требует родительного падежа: hinnatava taotluse kohta. Причастия на -v и -tav согласуются с существительным, а формы на -nud и -tud не согласуются."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Praegu kesklinnas {{g6}} õppehoone valmib alles järgmisel sügisel.",
+      "text": "Kesklinnas {{g6}} õppehoone ei ole veel katuse all ja ehitustööd jätkuvad.",
       "grammar": [
         "kesksonad"
       ],
@@ -186,8 +186,8 @@
             "ehitatud"
           ],
           "explanation": {
-            "et": "Ehitatav õppehoone = õppehoone, mida praegu ehitatakse. Hoone on tegevuse objekt; -tav.",
-            "ru": "Ehitatav õppehoone — учебное здание, которое сейчас строят. Пассивное причастие настоящего времени."
+            "et": "Ehitatav õppehoone = õppehoone, mida ehitatakse. Paigaldamata katus ja jätkuvad ehitustööd näitavad, et hoone pole valmis; -tav.",
+            "ru": "Ehitatav õppehoone — учебное здание, которое строят. Незавершённая крыша и продолжающиеся работы показывают, что строительство не закончено; -tav."
           },
           "references": [
             {
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Eelmisel aastal edukalt koolituse {{g7}} töötaja juhendab nüüd uusi kolleege.",
+      "text": "Koolituse edukalt {{g7}} töötaja sai tunnistuse, mis tõendab kõigi õpiväljundite saavutamist.",
       "grammar": [
         "kesksonad"
       ],
@@ -216,8 +216,8 @@
             "läbitud"
           ],
           "explanation": {
-            "et": "Koolituse läbinud töötaja = töötaja, kes läbis koolituse eelmisel aastal. -nud väljendab varasemat tegevust.",
-            "ru": "Koolituse läbinud töötaja — сотрудник, который прошёл обучение в прошлом году. Активное причастие прошедшего времени на -nud."
+            "et": "Koolituse läbinud töötaja = töötaja, kes läbis koolituse. Tunnistus tõendab, et töötaja on koolituse lõpetanud; -nud.",
+            "ru": "Koolituse läbinud töötaja — сотрудник, который прошёл обучение. Свидетельство подтверждает завершение обучения; -nud."
           },
           "references": [
             {
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Juba eelmisel kuul kokkuleppe {{g9}} pooled alustasid nüüd selle täitmist.",
+      "text": "Juba eelmisel kuul kokkuleppe {{g9}} pooled on nüüd alustanud selle täitmist.",
       "grammar": [
         "kesksonad"
       ],
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Eelmisel nädalal ajakirjas {{g12}} uurimistulemused on nüüd kõigile kättesaadavad.",
+      "text": "Teadusajakirjas {{g12}} uurimistulemused on lugejatele vabalt kättesaadavad ja neile saab viidata ajakirja artikli kaudu.",
       "grammar": [
         "kesksonad"
       ],
@@ -366,8 +366,8 @@
             "avaldatud"
           ],
           "explanation": {
-            "et": "Avaldatud tulemused = tulemused, mis eelmisel nädalal avaldati. -tud väljendab siin lõpetatud tegevust tulemuste suhtes.",
-            "ru": "Avaldatud tulemused — результаты, которые опубликовали на прошлой неделе; пассивное причастие прошедшего времени."
+            "et": "Avaldatud uurimistulemused = uurimistulemused, mis on avaldatud. -tud näitab, et tegevus on lõpetatud ja tulemused on selle objekt.",
+            "ru": "Avaldatud uurimistulemused — результаты исследования, которые опубликованы. Форма на -tud показывает, что действие завершено, а результаты являются его объектом."
           },
           "references": [
             {
