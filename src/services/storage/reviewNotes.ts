@@ -56,3 +56,25 @@ export function reviewMarkdown(data: ReviewNotes, targets: readonly ReviewTarget
   }
   return lines.join('\n');
 }
+
+/** Return the exact unreadable value, including an empty string. Never export a
+ * valid envelope as corrupt, or confuse an inaccessible store with corruption. */
+export function readCorruptReviewNotes(storage?: Storage): string | null {
+  try {
+    const raw = (storage ?? localStorage).getItem(REVIEW_NOTES_KEY);
+    if (raw === null) return null;
+    try { if (parseReviewNotes(JSON.parse(raw))) return null; } catch { /* malformed JSON */ }
+    return raw;
+  } catch { return null; }
+}
+
+/** Only clear the same unreadable value that was offered for download.
+ * The caller must obtain explicit confirmation after requesting the download. */
+export function clearCorruptReviewNotes(expected: string, storage?: Storage): boolean {
+  try {
+    const store = storage ?? localStorage;
+    if (readCorruptReviewNotes(store) !== expected) return false;
+    store.removeItem(REVIEW_NOTES_KEY);
+    return store.getItem(REVIEW_NOTES_KEY) === null;
+  } catch { return false; }
+}

@@ -8,7 +8,7 @@ import { writingTasks } from '../services/content/writingTasks';
 import { writingSamples } from '../services/exam/writingSamples';
 import { ExercisePlayer } from './ExercisePage';
 import { downloadText } from '../services/storage/backup';
-import { loadReviewNotes, reviewKey, reviewState, saveReviewNote, reviewMarkdown, type ReviewTarget, type ReviewNote } from '../services/storage/reviewNotes';
+import { readCorruptReviewNotes, clearCorruptReviewNotes, loadReviewNotes, reviewKey, reviewState, saveReviewNote, reviewMarkdown, type ReviewTarget, type ReviewNote } from '../services/storage/reviewNotes';
 
 type Row = ReviewTarget & { title: Localized; skill: Skill; status: 'draft' | 'prototype' };
 const queue: Row[] = [
@@ -46,10 +46,39 @@ function NoteEditor({ row, note }: { row: Row; note?: ReviewNote }) {
   </Card>;
 }
 
+function CorruptNotesRecovery({ onRecovered }: { onRecovered: () => void }) {
+  const { t } = useAppState();
+  const q = t.reviewQueue;
+  const [raw, setRaw] = useState<string | null>(null);
+  const [failed, setFailed] = useState(false);
+  return <Card className="space-y-3">
+    <p role="alert">{q.failed}</p>
+    {raw === null ? <Button variant="secondary" onClick={() => {
+      const value = readCorruptReviewNotes();
+      if (value === null) { setFailed(true); return; }
+      try {
+        downloadText(value, 'eesti-b2-review-notes-corrupt.txt', 'text/plain;charset=utf-8');
+        setRaw(value);
+        setFailed(false);
+      } catch { setFailed(true); }
+    }}>{q.recover}</Button> : <div className="space-y-2" role="group" aria-label={q.recover}>
+      <p>{q.recoverConfirm}</p>
+      <div className="flex flex-wrap gap-2">
+        <Button variant="danger" onClick={() => {
+          if (clearCorruptReviewNotes(raw)) onRecovered();
+          else { setRaw(null); setFailed(true); }
+        }}>{q.recoverClear}</Button>
+        <Button variant="secondary" onClick={() => { setRaw(null); setFailed(false); }}>{q.recoverCancel}</Button>
+      </div>
+    </div>}
+    {failed && <p role="alert">{q.recoverFailed}</p>}
+  </Card>;
+}
+
 export function ReviewPage({ id, kind }: { id?: string; kind?: ReviewTarget['kind'] }) {
   const { t, lang } = useAppState();
   const q = t.reviewQueue;
-  const [loaded] = useState(() => loadReviewNotes());
+  const [loaded, setLoaded] = useState(() => loadReviewNotes());
   const [unseen, setUnseen] = useState(false);
   const noteFor = (row: Row) => loaded.data.notes.find(n => reviewKey(n) === reviewKey(row));
   if (id) {
@@ -60,7 +89,7 @@ export function ReviewPage({ id, kind }: { id?: string; kind?: ReviewTarget['kin
     return <article className="space-y-5">
       <a className="underline" href={href(ROUTES.review)}>{q.back}</a>
       <PageTitle lead={q.preview}>{row.title[lang]}</PageTitle>
-      {loaded.failed && <p role="alert">{q.failed}</p>}
+      {loaded.failed && <CorruptNotesRecovery onRecovered={() => setLoaded(loadReviewNotes())} />}
       <NoteEditor row={row} note={noteFor(row)} />
       {ex && <>
         {ex.synthAudio && <Card className="space-y-2"><p>{q.audio}</p>{ex.synthAudio.script.map((line,i) => <p key={i} lang="et">{line.speaker}: {line.text}</p>)}</Card>}
@@ -78,7 +107,7 @@ export function ReviewPage({ id, kind }: { id?: string; kind?: ReviewTarget['kin
   const visible = queue.filter(row => !unseen || reviewState(row, noteFor(row)) !== 'current');
   return <div className="space-y-5">
     <PageTitle lead={q.intro}>{q.title}</PageTitle>
-    {loaded.failed && <p role="alert">{q.failed}</p>}
+    {loaded.failed && <CorruptNotesRecovery onRecovered={() => setLoaded(loadReviewNotes())} />}
     <Card className="space-y-3">
       <label className="flex items-center gap-2 min-h-11"><input type="checkbox" checked={unseen} onChange={e => setUnseen(e.target.checked)} data-testid="review-unseen" />{q.unseenOnly}</label>
       <p className="font-semibold">{q.export}</p>
