@@ -1,6 +1,6 @@
 {
   "id": "talv-vaikesaarel-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Talv väikesaarel",
@@ -21,7 +21,7 @@
         "Suvel on Eesti väikesaared täis puhkajaid, kuid sügise saabudes jääb paljudele saartele vaid käputäis püsielanikke. {{g1}} Talvine elu nõuab seetõttu hoolikat planeerimist ja head läbisaamist naabritega. Paljud suvitajad ei kujuta ettegi, kui vaikseks saar novembris jääb.",
         "Kõige suurem mure on ühendus mandriga. Saarlased planeerivad oma arsti- ja poeskäigud praamigraafiku järgi. Praam sõidab talvel harvemini ning tormise ilmaga jäävad reisid sageli üldse ära. {{g2}} Kui meri külmub ja jää on piisavalt paks, avatakse mõnel pool jäätee, mis teeb liikumise lihtsamaks, kuid soojematel talvedel seda võimalust ei ole. Mõnele saarele lendab vajaduse korral ka väikelennuk, kuid sellega saab sõita vaid hea ilmaga.",
         "Varude hulka kuuluvad lisaks toidule ka ravimid, küttepuud ja kütus generaatori jaoks. {{g3}} Kuigi elektrikatkestusi on viimastel aastatel varasemast vähem, võib tugev torm võrgu siiski mitmeks päevaks rivist välja lüüa. Seepärast on paljudes majades alles ka vana puupliit, millel saab elektrita süüa teha.",
-        "Arstiabi kättesaadavus on teine murekoht. {{g4}} Tõsisema haigestumise või õnnetuse korral kutsutakse appi päästehelikopter, ent halva nähtavuse korral võib ka see viibida. {{g5}} Mõnes külas on olemas ka defibrillaator, mille kasutamist on ühiselt harjutatud.",
+        "Arstiabi kättesaadavus on teine murekoht. {{g4}} Tõsisema haigestumise või õnnetuse korral kutsutakse appi päästehelikopter, ent halva nähtavuse korral võib ka helikopteri saabumine viibida. {{g5}} Mõnes külas on olemas ka defibrillaator, mille kasutamist on ühiselt harjutatud.",
         "Hoolimata raskustest ei kujuta paljud püsielanikud ette, et nad elaksid kusagil mujal. {{g6}} Talveõhtud veedetakse sageli koos, kord ühe, kord teise naabri juures, ning külaseltsi majas tähistatakse sünnipäevi ja peetakse koosolekuid. Paljud ütlevad, et just talv on saarel aasta kõige rahulikum aeg.",
         "Viimastel aastatel on saartele kolinud ka mõned noored pered ja kaugtöötajad. {{g7}} Kohalikud suhtuvad uustulnukatesse üldiselt heatahtlikult, sest iga uus püsielanik aitab säilitada praamiühendust ja kooli. {{g8}}"
       ],
@@ -36,7 +36,7 @@
         },
         {
           "id": "x3",
-          "text": "Suvel pakuvad saared puhkajatele rohkesti meelelahutust ja vajalikud teenused on käe-jala juures."
+          "text": "Selline ühendus mandriga võimaldab saarlastel ka kõige tugevama tormi ajal iga päev poes käia."
         },
         {
           "id": "x4",
@@ -56,11 +56,11 @@
         },
         {
           "id": "x8",
-          "text": "Neid on meelitanud kiire internetiühendus, mis võimaldab teha linnatööd ka keset merd."
+          "text": "Neid on meelitanud kiire internetiühendus, mis võimaldab teha kaugtööd ka keset merd."
         },
         {
           "id": "x9",
-          "text": "Generaator on hädavajalik, sest elekter jõuab saartele merekaabli kaudu."
+          "text": "Varugeneraatorist on abi siis, kui torm kahjustab saare elektriühendust mandriga."
         }
       ],
       "gaps": [
@@ -68,24 +68,24 @@
           "id": "g1",
           "answer": "x6",
           "explanation": {
-            "et": "Lause F kirjeldab talviseid raskusi; järgmine lause algab „seetõttu“ ja vajab just sellist põhjust. Lause C (suvised teenused) jääb üle: see ei selgita, miks talv nõuab planeerimist.",
-            "ru": "Предложение F описывает зимние трудности; следующее начинается с «поэтому» и требует такой причины. Предложение C (летние услуги) лишнее: оно не объясняет, почему зима требует планирования."
+            "et": "Lause F kirjeldab talviseid raskusi; järgmine lause algab „seetõttu“ ja vajab just sellist põhjust. Lause C jääb üle: „selline ühendus“ ei viita millelegi ja igapäevane poeskäik tormi ajal on vastuolus lõiguga 2.",
+            "ru": "Предложение F описывает зимние трудности; следующее начинается с «поэтому» и требует такой причины. Предложение C лишнее: «такое сообщение» ни к чему не отсылает, а ежедневные походы в магазин в шторм противоречат абзацу 2."
           }
         },
         {
           "id": "g2",
           "answer": "x2",
           "explanation": {
-            "et": "Lause B järeldab ärajäänud praamireisidest eraldatuse; järgmise lõigu algus „Varude hulka“ viitab sõnale „varusid“.",
-            "ru": "Предложение B делает вывод из отменённых рейсов парома; начало следующего абзаца «В число запасов» отсылает к слову «запасы»."
+            "et": "Lause B järeldab ärajäänud praamireisidest eraldatuse ja nimetab varusid; järgmises lõigus jätkatakse varude teemat („Varude hulka kuuluvad…“).",
+            "ru": "Предложение B делает вывод из отменённых рейсов и упоминает запасы; в следующем абзаце тема запасов продолжается («В число запасов входят…»)."
           }
         },
         {
           "id": "g3",
           "answer": "x9",
           "explanation": {
-            "et": "Lause I selgitab, miks generaator on vajalik; järgmine lause jätkab elektrikatkestuste teemat.",
-            "ru": "Предложение I объясняет, зачем нужен генератор; следующее продолжает тему отключений электричества."
+            "et": "Lause I selgitab, millal generaatorist on abi; järgmine lause jätkab elektrikatkestuste teemat.",
+            "ru": "Предложение I объясняет, когда помогает генератор; следующее продолжает тему отключений электричества."
           }
         },
         {
