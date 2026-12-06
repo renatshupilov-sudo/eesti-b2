@@ -40,7 +40,7 @@
     "script": [
       {
         "speaker": "A",
-        "text": "Tere kuulama haridussaadet. Täna räägime lühikestest täienduskursustest ja sellest, kuidas tõendada töö käigus omandatud oskusi. Stuudios on ühe täiskasvanuhariduse programmi koordinaator. Miks teie programm üldse loodi?"
+        "text": "Tere tulemast kuulama haridussaadet! Täna räägime lühikestest täienduskursustest ja sellest, kuidas tõendada töö käigus omandatud oskusi. Stuudios on ühe täiskasvanuhariduse programmi koordinaator. Miks teie programm üldse loodi?"
       },
       {
         "speaker": "B",
@@ -100,7 +100,7 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "89849d2cef09d903e28bbde0ae019e8917470ad976d080a3e55ead5d53656b7b"
+    "scriptSha256": "3e8e47c73f211cc72bd35f600bd02cd64638f8198cea11b75c93f9abd619dab9"
   },
   "items": [
     {
