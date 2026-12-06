@@ -1,4 +1,4 @@
-import { classifyAttempts, splitAttempts } from './firstAttempts';
+import { splitAttempts } from './firstAttempts';
 import { defaultState, mistakeId, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
 import { attemptRecordSchema, mistakeRecordSchema } from './records';
 import type { Lang } from '../../types/content';
@@ -63,9 +63,17 @@ export function migrateWithStatus(raw: unknown, fallbackLang: Lang = 'et'): Load
   const all = sanitizeAttempts(data.attempts, false);
   const archived = sanitizeAttempts(data.firstAttempts, false);
   const firstAttempts = splitAttempts([...archived, ...all]).first.map(a => ({ ...a, firstAttempt: true }));
-  const classified = classifyAttempts(all);
+  // Match a retained archive entry to at most one history row, including equal timestamps.
   const firstById = new Map(firstAttempts.map(a => [a.exerciseId, a]));
-  const attempts = classified.map(a => ({ ...a, firstAttempt: a.firstAttempt === true && firstById.get(a.exerciseId)?.date === a.date }));
+  const matched = new Set<string>();
+  const attempts = all.map(a => {
+    const original = firstById.get(a.exerciseId);
+    const first = a.firstAttempt !== false && !matched.has(a.exerciseId) && original?.date === a.date &&
+      original.exerciseVersion === a.exerciseVersion && original.total === a.total && original.correct === a.correct &&
+      original.incorrect === a.incorrect && original.unanswered === a.unanswered && (original.unverified ?? 0) === (a.unverified ?? 0);
+    if (first) matched.add(a.exerciseId);
+    return { ...a, firstAttempt: first };
+  });
   return {
     state: {
       schemaVersion: STORAGE_SCHEMA_VERSION,

@@ -1,3 +1,4 @@
+import { splitAttempts } from '../services/storage/firstAttempts';
 import { writingHistory } from '../services/exam/writingSession';
 import { examHistory } from '../services/exam/history';
 import { useAppState } from '../hooks/useAppState';
@@ -23,7 +24,7 @@ export function ProgressPage() {
   const { t, lang, state } = useAppState();
   const overall = overallStats(state.attempts);
   const accuracy = attemptAccuracy(state.attempts, state.firstAttempts);
-  const first = state.firstAttempts ?? state.attempts.filter(a => a.firstAttempt !== false);
+  const first = state.firstAttempts ?? splitAttempts(state.attempts).first;
   const exams = examHistory();
   const listening = examHistory('kuulamine');
   const writing = writingHistory();
