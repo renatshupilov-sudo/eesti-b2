@@ -1,0 +1,212 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { useAppState } from '../hooks/useAppState';
+import { href, ROUTES } from '../hooks/useHashRoute';
+import { fmt } from '../i18n';
+import { countWords, criteriaFor, getWritingTask, wordBand, type WritingTask } from '../services/content/writingTasks';
+import { clearDrafts, deleteDraft, loadDrafts, saveDraft } from '../services/storage/writingDrafts';
+import type { StorageSource } from '../services/storage/storage';
+import { Badge, Card, PageTitle, cx } from '../components/ui';
+
+export function WritingPage({ id }: { id: string }) {
+  const { t } = useAppState();
+  const task = getWritingTask(id);
+  if (!task) return <p>{t.writing.notFound}</p>;
+  return <WritingEditor key={task.id} task={task} />;
+}
+
+function formatTime(sec: number): string {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return `${m}:${String(s).padStart(2, '0')}`;
+}
+
+function Timer({ minutes }: { minutes: number }) {
+  const { t } = useAppState();
+  const [left, setLeft] = useState(minutes * 60);
+  const [running, setRunning] = useState(false);
+  useEffect(() => {
+    if (!running) return;
+    const timer = setInterval(() => setLeft((l) => (l > 0 ? l - 1 : 0)), 1000);
+    return () => clearInterval(timer);
+  }, [running]);
+  useEffect(() => {
+    if (left === 0) setRunning(false);
+  }, [left]);
+  const btn = 'min-h-11 rounded-lg border-2 border-slate-300 px-3 text-sm font-semibold dark:border-slate-600';
+  return (
+    <div className="flex flex-wrap items-center gap-2" aria-label={t.writing.timer}>
+      <span className="font-mono text-2xl tabular-nums" data-testid="writing-timer" role="timer" aria-live="off">
+        {formatTime(left)}
+      </span>
+      <button type="button" className={btn} onClick={() => setRunning((r) => !r)} disabled={left === 0}>
+        {running ? t.writing.pause : t.writing.start}
+      </button>
+      <button type="button" className={btn} onClick={() => { setRunning(false); setLeft(minutes * 60); }}>
+        {t.writing.reset}
+      </button>
+      {left === 0 && <span role="status" className="font-semibold text-red-700 dark:text-red-400">{t.writing.timeUp}</span>}
+    </div>
+  );
+}
+
+export function WritingEditor({ task, storage }: { task: WritingTask; storage?: StorageSource }) {
+  const { t, lang } = useAppState();
+  const source = storage ?? (() => globalThis.localStorage);
+  const initial = useMemo(() => loadDrafts(source), []); // eslint-disable-line react-hooks/exhaustive-deps
+  const [storeStatus, setStoreStatus] = useState(initial.status);
+  const draft = initial.drafts[task.id];
+  const [text, setText] = useState(draft?.text ?? '');
+  const [checked, setChecked] = useState<string[]>(draft?.checked ?? []);
+  const [saveOk, setSaveOk] = useState<boolean | null>(null);
+  const [confirmClear, setConfirmClear] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const first = useRef(true);
+
+  useEffect(() => {
+    if (first.current) {
+      first.current = false;
+      return;
+    }
+    if (storeStatus !== 'ok') return;
+    setSaveOk(saveDraft(task.id, { text, checked }, source));
+  }, [text, checked]); // eslint-disable-line react-hooks/exhaustive-deps
+
+  const words = countWords(text);
+  const band = wordBand(task.targetWords);
+  const lengthState = words < band.min ? 'short' : words > band.max ? 'long' : 'ok';
+  const crit = criteriaFor(task.kind);
+  const toggle = (cid: string) => setChecked((c) => (c.includes(cid) ? c.filter((x) => x !== cid) : [...c, cid]));
+
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      /* clipboard not available: the text stays selectable in the editor */
+    }
+  };
+  const clear = () => {
+    if (!confirmClear) return setConfirmClear(true);
+    deleteDraft(task.id, source);
+    first.current = true;
+    setText('');
+    setChecked([]);
+    setSaveOk(null);
+    setConfirmClear(false);
+  };
+
+  const box = (cid: string, label: string) => (
+    <li key={cid}>
+      <label className="flex min-h-11 cursor-pointer items-start gap-3 py-1">
+        <input type="checkbox" className="mt-1 h-5 w-5 accent-brand-600" checked={checked.includes(cid)} onChange={() => toggle(cid)} data-testid={`check-${cid}`} />
+        <span>{label}</span>
+      </label>
+    </li>
+  );
+
+  return (
+    <article className="space-y-6">
+      <div>
+        <a href={href(ROUTES.kirjutamine)} className="text-sm text-brand-600 hover:underline dark:text-sky-400">
+          ← {t.exercise.backToList}
+        </a>
+      </div>
+      <PageTitle lead={t.writing.kinds[task.kind]}>
+        <span lang="et">{task.title.et}</span>
+        {lang === 'ru' && <span className="mt-1 block text-base font-normal text-slate-600 dark:text-slate-400">{task.title.ru}</span>}
+      </PageTitle>
+      <div className="flex flex-wrap gap-2">
+        <Badge>{fmt(t.writing.target, { n: task.targetWords })}</Badge>
+        <Badge>{fmt(t.writing.minutes, { n: task.minutes })}</Badge>
+        <Badge>{task.level}</Badge>
+      </div>
+
+      <Card className="space-y-3">
+        <h2 className="text-lg font-semibold">{t.writing.situation}</h2>
+        <p lang="et" className="text-lg leading-relaxed">{task.situation}</p>
+        <p className="font-semibold">{t.writing.points}</p>
+        <ul lang="et" className="list-disc space-y-1 pl-6 text-lg">
+          {task.points.map((p) => (
+            <li key={p}>{p}</li>
+          ))}
+        </ul>
+      </Card>
+
+      {task.data && (
+        <Card className="space-y-2">
+          <h2 className="text-lg font-semibold">{t.writing.data}</h2>
+          <table className="w-full border-collapse text-left" lang="et" data-testid="writing-data">
+            <caption className="mb-2 text-left font-medium">{task.data.title}</caption>
+            <thead>
+              <tr>
+                <th scope="col" className="border-b-2 border-slate-300 py-2 pr-4 dark:border-slate-600"></th>
+                {task.data.series.map((s) => (
+                  <th key={s} scope="col" className="border-b-2 border-slate-300 py-2 pr-4 text-right dark:border-slate-600">{s}</th>
+                ))}
+              </tr>
+            </thead>
+            <tbody>
+              {task.data.rows.map((r) => (
+                <tr key={r.label}>
+                  <th scope="row" className="border-b border-slate-200 py-2 pr-4 font-normal dark:border-slate-700">{r.label}</th>
+                  {r.values.map((v, i) => (
+                    <td key={i} className="border-b border-slate-200 py-2 pr-4 text-right tabular-nums whitespace-nowrap dark:border-slate-700">{v}&nbsp;{task.data!.unit}</td>
+                  ))}
+                </tr>
+              ))}
+            </tbody>
+          </table>
+          <p className="text-sm text-slate-600 dark:text-slate-400">{task.data.note}</p>
+        </Card>
+      )}
+
+      <Card className="space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <label htmlFor="writing-text" className="text-lg font-semibold">{t.writing.editorLabel}</label>
+          <Timer minutes={task.minutes} />
+        </div>
+        <textarea
+          id="writing-text"
+          data-testid="writing-text"
+          lang="et"
+          spellCheck={false}
+          rows={14}
+          value={text}
+          onChange={(e) => setText(e.target.value)}
+          className="w-full rounded-lg border-2 border-slate-300 bg-white p-3 text-lg leading-relaxed dark:border-slate-600 dark:bg-slate-900"
+        />
+        <p aria-live="polite" data-testid="writing-count" className={cx('font-medium', lengthState === 'ok' ? 'text-green-700 dark:text-green-400' : 'text-slate-700 dark:text-slate-300')}>
+          {fmt(t.writing.words, { count: words })} ({fmt(t.writing.band, band)}). {lengthState === 'short' ? t.writing.tooShort : lengthState === 'long' ? t.writing.tooLong : t.writing.ok}
+        </p>
+        <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="writing-save-status">
+          {storeStatus === 'protected' ? t.writing.protected : storeStatus === 'unavailable' || saveOk === false ? t.writing.notSaved : saveOk ? t.writing.saved : ''}
+        </p>
+        {storeStatus === 'protected' && (
+          <button type="button" className="min-h-11 rounded-lg border-2 border-red-600 px-3 text-sm font-semibold text-red-700 dark:text-red-400" onClick={() => { if (clearDrafts(source)) setStoreStatus('ok'); }}>
+            {t.writing.resetProtected}
+          </button>
+        )}
+        <div className="flex flex-wrap gap-2">
+          <button type="button" onClick={copy} disabled={!text} className="min-h-11 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50">
+            {copied ? t.writing.copied : t.writing.copy}
+          </button>
+          <button type="button" onClick={clear} disabled={!text && checked.length === 0} className="min-h-11 rounded-lg border-2 border-slate-300 px-4 text-sm font-semibold disabled:opacity-50 dark:border-slate-600">
+            {confirmClear ? t.writing.clearConfirm : t.writing.clear}
+          </button>
+        </div>
+      </Card>
+
+      <Card className="space-y-3">
+        <h2 className="text-lg font-semibold">{t.writing.selfCheck}</h2>
+        <p className="text-slate-700 dark:text-slate-300">{t.writing.selfCheckLead}</p>
+        <h3 className="font-semibold">{t.writing.pointsGroup}</h3>
+        <ul lang="et">{task.points.map((p, i) => box(`punkt-${i + 1}`, p))}</ul>
+        <h3 className="font-semibold">{t.writing.taskGroup}</h3>
+        <ul>{crit.task.map((c) => box(c, t.writing.criteria[c]))}</ul>
+        <h3 className="font-semibold">{t.writing.languageGroup}</h3>
+        <ul>{crit.language.map((c) => box(c, t.writing.criteria[c]))}</ul>
+      </Card>
+    </article>
+  );
+}

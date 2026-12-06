@@ -28,6 +28,7 @@ export type Route =
   | { name: 'home' }
   | { name: 'section'; section: 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' }
   | { name: 'exercise'; id: string }
+  | { name: 'writing'; id: string }
   | { name: 'mistakes' }
   | { name: 'progress' }
   | { name: 'settings' }
@@ -44,6 +45,7 @@ export const ROUTES = {
   progress: '/minu-edusammud',
   settings: '/seaded',
   exercise: (id: string) => `/harjutus/${encodeURIComponent(id)}`,
+  writing: (id: string) => `/kirjutamine/${encodeURIComponent(id)}`,
 } as const;
 
 export function matchRoute(path: string): Route {
@@ -55,6 +57,8 @@ export function matchRoute(path: string): Route {
   if (clean === ROUTES.mistakes) return { name: 'mistakes' };
   if (clean === ROUTES.progress) return { name: 'progress' };
   if (clean === ROUTES.settings) return { name: 'settings' };
+  const wr = /^\/kirjutamine\/([^/]+)$/.exec(clean);
+  if (wr?.[1]) return { name: 'writing', id: decodeURIComponent(wr[1]) };
   const ex = /^\/harjutus\/([^/]+)$/.exec(clean);
   if (ex?.[1]) return { name: 'exercise', id: decodeURIComponent(ex[1]) };
   return { name: 'not-found' };

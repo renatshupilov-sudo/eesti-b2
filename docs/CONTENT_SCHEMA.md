@@ -74,6 +74,14 @@
 - `passage` (расшифровка) запрещён: он выдал бы ответы.
 - Поле `audio` у других навыков запрещено.
 
+### Письменные задания (`data/writing/tasks.json`, v0.6)
+Это не упражнения движка, а отдельный список:
+`{ id, kind, title, topic, level, situation, points: [...], data?, targetWords, minutes, status: "prototype", note }`.
+- `kind` — одно из `poolametlik-kiri`, `mitteametlik-kiri`, `kokkuvote-arvamus`, `arutlev-tekst`.
+- `targetWords`: 140 для писем и 180 для остальных (по harno.ee).
+- `data` — таблица `{ title, unit, series, rows: [{ label, values }], note }`; она есть только у `kokkuvote-arvamus`, и число значений в строке равно числу серий.
+- Черновики хранятся в `eesti-b2:writing:v1`: нечитаемые данные не перезаписываются, удалить их можно только явной кнопкой.
+
 ## Правила нормализации ответов
 Прощаются: пробелы по краям и повторные пробелы, разные Unicode-формы (õ как o + тильда), регистр — если `caseSensitive: false`. **Не прощаются:** окончания, буквы, диакритика (o ≠ õ), пунктуация.
 

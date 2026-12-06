@@ -1,0 +1,132 @@
+[
+  {
+    "id": "kiri-korteriuhistule-parkimine",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri korteriühistu juhatusele",
+      "ru": "Письмо правлению квартирного товарищества"
+    },
+    "topic": "elukoht",
+    "level": "B2",
+    "situation": "Elad kortermajas. Viimastel kuudel on hoovis parkimiskohti nappinud, sest maja ees parkivad ka naabermaja elanikud ja lähedal asuva kaupluse kliendid. Kirjuta korteriühistu juhatusele kiri.",
+    "points": [
+      "Tutvusta ennast lühidalt ja selgita, miks kirjutad.",
+      "Kirjelda probleemi ja seda, kuidas see sind mõjutab.",
+      "Tee kaks ettepanekut olukorra parandamiseks.",
+      "Palu juhatusel vastata ja nimeta, millal ootad vastust."
+    ],
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-sobrale-uus-too",
+    "kind": "mitteametlik-kiri",
+    "title": {
+      "et": "Kiri sõbrale uuest töökohast",
+      "ru": "Письмо другу о новой работе"
+    },
+    "topic": "too-ja-karjaar",
+    "level": "B2",
+    "situation": "Alustasid kuu aega tagasi uues töökohas teises linnas. Sinu sõber, kellega te pole ammu suhelnud, küsis sotsiaalmeedias, kuidas sul läheb. Kirjuta talle kiri.",
+    "points": [
+      "Räägi, miks otsustasid töökohta vahetada.",
+      "Kirjelda, mis sulle uues töös meeldib ja mis on olnud raske.",
+      "Kirjelda, kuidas oled uues linnas sisse elanud.",
+      "Kutsu sõber endale külla ja paku sobivat aega."
+    ],
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-toole-liikumine",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Kuidas linlased tööle liiguvad",
+      "ru": "Как горожане добираются до работы"
+    },
+    "topic": "transport",
+    "level": "B2",
+    "situation": "Tabelis on ühe Eesti linna elanike küsitluse tulemused: kuidas nad tavaliselt tööle liiguvad. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Too välja kõige olulisemad muutused aastatel 2016–2026.",
+      "Võrdle vähemalt kahte liikumisviisi.",
+      "Paku välja, mis võib muutusi põhjustada.",
+      "Avalda oma arvamust: kas muutused on linna jaoks head? Põhjenda."
+    ],
+    "data": {
+      "title": "Kuidas tullakse tööle (% vastanutest)",
+      "unit": "%",
+      "series": [
+        "2016",
+        "2026"
+      ],
+      "rows": [
+        {
+          "label": "Autoga",
+          "values": [
+            54,
+            46
+          ]
+        },
+        {
+          "label": "Ühistranspordiga",
+          "values": [
+            26,
+            24
+          ]
+        },
+        {
+          "label": "Jalgsi",
+          "values": [
+            12,
+            13
+          ]
+        },
+        {
+          "label": "Jalgrattaga või tõukerattaga",
+          "values": [
+            5,
+            10
+          ]
+        },
+        {
+          "label": "Töötab kodus",
+          "values": [
+            3,
+            7
+          ]
+        }
+      ],
+      "note": "Arvud on väljamõeldud ja mõeldud ainult harjutamiseks."
+    },
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "arutlus-neljapaevane-toonadal",
+    "kind": "arutlev-tekst",
+    "title": {
+      "et": "Kas neljapäevane töönädal sobib Eestisse?",
+      "ru": "Подходит ли Эстонии четырёхдневная рабочая неделя?"
+    },
+    "topic": "too-ja-karjaar",
+    "level": "B2",
+    "situation": "Mitmes Euroopa riigis on katsetatud neljapäevast töönädalat, mille puhul töötatakse neli päeva nädalas, kuid palk jääb samaks. Kirjuta arutlev tekst teemal „Kas neljapäevane töönädal sobib Eestisse?“.",
+    "points": [
+      "Too välja vähemalt kaks argumenti neljapäevase töönädala poolt.",
+      "Too välja vähemalt kaks argumenti selle vastu.",
+      "Kaalu, millistes ametites see sobiks ja millistes mitte.",
+      "Esita oma seisukoht ja tee kokkuvõte."
+    ],
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  }
+]
