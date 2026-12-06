@@ -1,7 +1,7 @@
 {
   "name": "eesti-b2",
   "private": true,
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Eesti B2 — õppeplatvorm eesti keele B2-taseme eksamiks valmistumiseks",
   "type": "module",
   "license": "UNLICENSED",
