@@ -264,5 +264,179 @@
     "minutes": 45,
     "status": "prototype",
     "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-linnavalitsusele-remondimura",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri linnavalitsusele remondimüra kohta",
+      "ru": "Письмо городской управе о шуме ремонтных работ"
+    },
+    "topic": "elukoht",
+    "situation": "Sinu kodutänaval tehakse teeremonti. Viimasel kahel nädalal on mürarikkad tööd alanud juba kell kuus hommikul ning mõnel päeval jätkunud hilisõhtuni. Tööde ajakava pole elanikele teatatud. Kirjuta linnavalitsusele kiri.",
+    "points": [
+      "Selgita, kus ja millal probleem esineb ning miks pöördud linnavalitsuse poole.",
+      "Kirjelda, kuidas müra mõjutab sinu ja teiste elanike igapäevaelu.",
+      "Paku kaks realistlikku lahendust, arvestades remondi vajalikkust.",
+      "Palu vastust kindlaks ajaks ja täpsusta, millist teavet ootad."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-tooandjale-paindlik-oppegraafik",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri tööandjale paindliku töögraafiku asjus",
+      "ru": "Письмо работодателю о гибком графике для учёбы"
+    },
+    "topic": "too-ja-karjaar",
+    "situation": "Alustad kolmekuulist erialast täienduskoolitust. Kaks korda nädalas algavad tunnid enne sinu tavapärase tööpäeva lõppu. Soovid jätkata täiskoormusega töötamist ja vältida kolleegidele lisakoormuse tekitamist. Kirjuta oma vahetule juhile kiri.",
+    "points": [
+      "Selgita koolituse eesmärki ja selle kasu sinu tööle.",
+      "Kirjelda ajakava konflikti ning paku konkreetne ajutine töögraafik.",
+      "Selgita, kuidas tagad oma tööülesannete täitmise ja koostöö kolleegidega.",
+      "Palu juhil ettepanekut arutada ning paku võimalust kokkulepet hiljem hinnata."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-raamatute-lugemine-vanuseruhmad",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Raamatute lugemine eri vanuserühmades",
+      "ru": "Чтение книг в разных возрастных группах"
+    },
+    "topic": "kultuur",
+    "situation": "Tabelis on ühe Eesti linna väljamõeldud küsitluse tulemused kolme vanuserühma kohta. Vastajad märkisid, mitu raamatut nad viimase 12 kuu jooksul lõpuni lugesid (ka e-raamatud). Iga vastaja valis ühe vastuse; iga vanuserühma protsendid annavad kokku 100%. Kirjuta kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Kirjelda peamisi erinevusi vanuserühmade vahel.",
+      "Võrdle vähemalt kaht näitajat, kasutades protsente ja protsendipunkte.",
+      "Paku võimalikke põhjusi, eristades oletusi tabeli andmetest.",
+      "Avalda põhjendatud arvamust, kuidas lugemishuvi toetada."
+    ],
+    "data": {
+      "title": "Viimase 12 kuu jooksul loetud raamatud (% vanuserühma vastanutest)",
+      "unit": "%",
+      "series": [
+        "18–29 a",
+        "30–49 a",
+        "50–69 a"
+      ],
+      "rows": [
+        {
+          "label": "0 raamatut",
+          "values": [
+            24,
+            18,
+            12
+          ]
+        },
+        {
+          "label": "1–3 raamatut",
+          "values": [
+            38,
+            32,
+            28
+          ]
+        },
+        {
+          "label": "4–9 raamatut",
+          "values": [
+            26,
+            31,
+            34
+          ]
+        },
+        {
+          "label": "10 või rohkem raamatut",
+          "values": [
+            12,
+            19,
+            26
+          ]
+        }
+      ],
+      "note": "Arvud ja küsitlus on väljamõeldud ning mõeldud ainult harjutamiseks."
+    },
+    "level": "B2",
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-kultuuriurituste-kulastamine",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Kultuuriürituste külastamist takistavad tegurid",
+      "ru": "Что мешает посещать культурные мероприятия"
+    },
+    "topic": "vaba-aeg",
+    "situation": "Ühe Eesti linna väljamõeldud küsitluses uuriti, mis takistab elanikel kõige rohkem kultuuriüritustel käimist. Tabel võrdleb kesklinna ja äärelinnas elavate vastajate vastuseid. Iga inimene valis ühe peamise takistuse või märkis, et takistusi ei ole. Mõlema rühma vastused annavad kokku 100%. Kirjuta kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Too välja kummagi elukoharühma kõige sagedasemad takistused.",
+      "Võrdle vähemalt kaht näitajat protsentides ja protsendipunktides.",
+      "Paku võimalikke selgitusi, kuid ära esita neid tõendatud põhjustena.",
+      "Avalda arvamust, milliseid meetmeid võiks linn kultuuri kättesaadavuse parandamiseks rakendada."
+    ],
+    "data": {
+      "title": "Peamine takistus kultuuriürituste külastamisel (% vastanutest)",
+      "unit": "%",
+      "series": [
+        "Kesklinn",
+        "Äärelinn"
+      ],
+      "rows": [
+        {
+          "label": "Piletite hind",
+          "values": [
+            30,
+            25
+          ]
+        },
+        {
+          "label": "Sobimatu kellaaeg",
+          "values": [
+            28,
+            20
+          ]
+        },
+        {
+          "label": "Transpordivõimaluste puudus",
+          "values": [
+            8,
+            32
+          ]
+        },
+        {
+          "label": "Huvipakkuvate ürituste puudus",
+          "values": [
+            14,
+            13
+          ]
+        },
+        {
+          "label": "Takistusi ei ole",
+          "values": [
+            20,
+            10
+          ]
+        }
+      ],
+      "note": "Arvud ja küsitlus on väljamõeldud ning mõeldud ainult harjutamiseks."
+    },
+    "level": "B2",
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
   }
 ]

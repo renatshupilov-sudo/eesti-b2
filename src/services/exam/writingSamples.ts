@@ -81,4 +81,42 @@ Teisalt võib pikk paus muuta õpingute jätkamise keeruliseks. Kui noor harjub 
 Õppimisharjumuste kadumist saaks minu arvates vältida selge plaaniga. Noor võiks enne vaheaasta algust määrata kindlaks ülikooli kandideerimise tähtajad ning läbida aasta jooksul mõne kursuse. Nii säiliks seos õppimisega ja oleks lihtsam hiljem õpingute juurde naasta.
 
 Mina toetaksin vaheaasta pidamist juhul, kui noorel on läbimõeldud eesmärk ja realistlik eelarve. Kui sobiv eriala on juba leitud ja õppimiseks on motivatsiooni, pole pausi tingimata vaja. Kokkuvõttes peaks otsus lähtuma noore vajadustest, mitte sõprade valikutest või ühiskondlikust survest.`,
+  'kiri-linnavalitsusele-remondimura': `Lugupeetud linnavalitsuse esindaja!
+
+Elan Kase tänaval ja pöördun teie poole seoses käimasoleva teeremondiga. Viimase kahe nädala jooksul on mürarikkad tööd alanud sageli juba kell kuus hommikul ning mõnikord jätkunud hilisõhtuni. Kuna elanikele pole ajakava teatatud, ei oska me oma päeva vastavalt planeerida.
+
+Müra tõttu on mul raske enne tööpäeva välja puhata. Ka minu naabritel, eriti väikeste lastega peredel, on keeruline leida rahulikku aega puhkamiseks. Mõistan siiski, et tänava remont on vajalik ning töid ei saa lõputult edasi lükata.
+
+Palun teha kõige mürarikkamad tööd võimaluse korral ainult päevasel ajal. Lisaks soovitan avaldada järgmise nädala tööplaani linna veebilehel ja saata see lähedal asuvate majade ühistutele. Nii saaksid elanikud häirivateks töödeks paremini valmistuda.
+
+Palun vastake hiljemalt kahe nädala jooksul ning andke teada, kas tööaegu on võimalik muuta ja millal remont eeldatavasti lõpeb. Loodan, et leiame lahenduse, mis arvestab nii ehitajate kui ka elanike vajadustega.
+
+Lugupidamisega
+Mari Kask`,
+  'kiri-tooandjale-paindlik-oppegraafik': `Lugupeetud osakonnajuhataja!
+
+Soovin arutada võimalust muuta ajutiselt oma töögraafikut. Alustan järgmisel kuul kolmekuulist andmeanalüüsi täienduskoolitust. Õpitut saaksin kasutada meie igakuiste aruannete koostamisel ning korduvate tööülesannete lihtsustamisel.
+
+Teisipäeviti ja neljapäeviti algavad tunnid kell 16, kuid minu tööpäev lõpeb kell 17. Teen ettepaneku alustada nendel päevadel tööd poolteist tundi varem ning lõpetada kell 15.30. Teistel päevadel töötaksin tavapärase graafiku alusel. Minu iganädalane tööaeg ei muutuks.
+
+Et vältida kolleegidele lisakoormuse tekkimist, planeeriksin koosolekud võimaluse korral päeva esimesse poolde. Kiireloomulised ülesanded lõpetaksin enne lahkumist ning lepiksin meeskonnaga eelnevalt kokku, kuidas vajalikku infot jagada. Samuti kontrolliksin igal nädalal, et kõik aruanded valmiksid tähtajaks.
+
+Kas saaksime minu ettepanekut järgmisel nädalal arutada? Soovitan proovida uut graafikut esmalt ühe kuu jooksul ja seejärel koos hinnata, kas töökorraldus toimib. Kui ilmnevad probleemid, olen valmis kokkulepet muutma. Tänan teid võimaluse kaalumise eest.
+
+Lugupidamisega
+Martin Saar`,
+  'kokkuvote-raamatute-lugemine-vanuseruhmad': `Tabelis võrreldakse kolme vanuserühma lugemisharjumusi ühe Eesti linna näitel. Andmed näitavad, mitu raamatut vastajad viimase aasta jooksul lõpuni lugesid. Kõige rohkem erinevad rühmad nende inimeste osakaalu poolest, kes ei lugenud ühtegi raamatut või lugesid vähemalt kümme.
+
+Noorimas vanuserühmas ei lugenud ühtegi raamatut 24 protsenti vastanutest, vanimas rühmas aga 12 protsenti. Erinevus on seega 12 protsendipunkti. Vähemalt kümme raamatut luges vanimas rühmas 26 protsenti ning noorimas ainult 12 protsenti. Keskmises vanuserühmas oli vastav näitaja 19 protsenti. Kõigis kolmes rühmas oli kõige levinum kas ühe kuni kolme või nelja kuni üheksa raamatu lugemine.
+
+Võimalik, et noorematel inimestel kulub rohkem vaba aega videote vaatamisele ja muudele digitegevustele. Samuti võivad lugemisharjumused sõltuda töökoormusest või varasemast lugemiskogemusest. Tabel ei sisalda siiski infot nende põhjuste kohta.
+
+Minu arvates ei peaks lugemishuvi suurendamiseks inimestele lihtsalt rohkem raamatuid soovitama. Olulisem on aidata neil leida endale sobivaid teoseid. Raamatukogud võiksid korraldada eri vanuses inimestele ühiseid arutelusid ning tutvustada lühikesi, põnevaid raamatuid neile, kes pole harjunud regulaarselt lugema. Samuti tuleks teha e-raamatud kergesti kättesaadavaks. Nii saaks igaüks valida oma elukorraldusele ja huvidele vastava lugemisviisi.`,
+  'kokkuvote-kultuuriurituste-kulastamine': `Tabel võrdleb kesklinna ja äärelinna elanike peamisi takistusi kultuuriüritustel käimisel. Kesklinnas nimetatakse kõige sagedamini piletite hinda, äärelinnas aga transpordivõimaluste puudust.
+
+Piletite hinda peab peamiseks takistuseks 30% kesklinna ja 25% äärelinna vastajatest. Erinevus on viis protsendipunkti. Transpordi puhul on erinevus märksa suurem: äärelinnas nimetab seda 32 protsenti vastanutest, kesklinnas vaid kaheksa protsenti. Sobimatut kellaaega mainib 28% kesklinna ja 20% äärelinna vastajatest. Takistuste puudumist märgib viiendik kesklinna vastajatest, äärelinnas aga kümnendik.
+
+Võimalik, et äärelinna elanikud peavad pärast õhtuseid üritusi kauem bussi ootama või neil puudub sobiv ühendus koduga. Kesklinna elanike jaoks võivad suuremat rolli mängida muud kulutused ja tööpäeva pikkus. Tabel ise ei võimalda neid oletusi kontrollida.
+
+Minu arvates peaks linn esmalt parandama õhtuseid transpordiühendusi, sest äärelinnas on see kõige sagedamini nimetatud takistus. Samuti võiks korraldada rohkem kontserte ja näitusi väljaspool kesklinna. Piletihinna probleemi leevendamiseks võiks pakkuda sooduspileteid väiksema sissetulekuga inimestele ning korraldada tasuta kogukonnaüritusi. Ürituste ajakava koostamisel tasuks küsida elanike arvamust. Nii ei sõltuks kultuurielus osalemine nii palju elukohast ega rahalistest võimalustest. Minu meelest on mitmekesine kultuurielu oluline kogu linnale, mitte ainult selle keskusele.`,
 };
