@@ -21,7 +21,7 @@ test('listening exam keeps deadline and hides transcripts until automatic submis
   await page.clock.fastForward(40 * 60_000);
   await expect(page.getByTestId('exam-results')).toBeVisible();
   await expect(page.getByTestId('transcript')).toHaveCount(4);
-  await expect(input).toBeDisabled();
+  await expect(input).toHaveAttribute('readonly', '');
   await page.reload();
   await expect(page.getByTestId('exam-results')).toBeVisible();
   expect(await page.evaluate(() => JSON.parse(localStorage.getItem('eesti-b2:exam-listening-history:v1')!).length)).toBe(1);
