@@ -166,3 +166,7 @@ blob-report/
 !.env.example
 *.local
 .DS_Store
+
+# TTS test output (never commit audio)
+tools/tts-test/out/
+tools/tts-test/.venv/
