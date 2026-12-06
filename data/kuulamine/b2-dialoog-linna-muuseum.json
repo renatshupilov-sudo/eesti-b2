@@ -22,8 +22,8 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+    "status": "validated",
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-linna-muuseum.mp3",
@@ -105,7 +105,10 @@
     "scriptSha256": "79a6b849885797b8de68a325291e936901974c811d7f73b26dfc9a93e78a10d9",
     "generatedAt": "2026-12-06",
     "audioSha256": "8dd66ee4be37f50c1248190567270c2ba9fa8447b70f06ccdc1fcaebc9edf621",
-    "configSha256": "194ec41060cafd314156b29b5999e24b8b4a12a4afd14cfcc0d8c9a8f2738543"
+    "configSha256": "194ec41060cafd314156b29b5999e24b8b4a12a4afd14cfcc0d8c9a8f2738543",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-06",
+    "listenedAudioSha256": "8dd66ee4be37f50c1248190567270c2ba9fa8447b70f06ccdc1fcaebc9edf621"
   },
   "items": [
     {

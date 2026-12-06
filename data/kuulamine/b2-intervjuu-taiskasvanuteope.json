@@ -22,8 +22,8 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+    "status": "validated",
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-taiskasvanuteope.mp3",
@@ -103,7 +103,10 @@
     "scriptSha256": "3e8e47c73f211cc72bd35f600bd02cd64638f8198cea11b75c93f9abd619dab9",
     "generatedAt": "2026-12-06",
     "audioSha256": "3b2c9a28d999dcea629035e068a9875e1e9adab66f644e95fb3542fdb9bc7a36",
-    "configSha256": "6556322d35bbb0c818674da7a82025a4e38f35271a26c5a5946f0a838daf0f2b"
+    "configSha256": "6556322d35bbb0c818674da7a82025a4e38f35271a26c5a5946f0a838daf0f2b",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-06",
+    "listenedAudioSha256": "3b2c9a28d999dcea629035e068a9875e1e9adab66f644e95fb3542fdb9bc7a36"
   },
   "items": [
     {

@@ -22,8 +22,8 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+    "status": "validated",
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-digioskused.mp3",
@@ -70,7 +70,10 @@
     "scriptSha256": "e8e7baea986cc6474c5d8a5529ad9180f29c243d20f93f921ce335846830ce34",
     "generatedAt": "2026-12-06",
     "audioSha256": "73a6ca56aa5487644232ea2c9a1591d56bfa052a414acfc25af7dbac623e1b98",
-    "configSha256": "c1996fde9699cc480bc96faf3f84f4f7c52d0e994d7eb5c1f47f2a45dacf42bc"
+    "configSha256": "c1996fde9699cc480bc96faf3f84f4f7c52d0e994d7eb5c1f47f2a45dacf42bc",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-06",
+    "listenedAudioSha256": "73a6ca56aa5487644232ea2c9a1591d56bfa052a414acfc25af7dbac623e1b98"
   },
   "items": [
     {
