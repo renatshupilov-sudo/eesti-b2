@@ -187,6 +187,7 @@ export const et = {
     resetCancel: 'Loobu',
     resetWarning: 'Kõik tulemused ja vead kustutatakse jäädavalt.',
     resetDone: 'Edusammud on kustutatud.',
+    dictionaryNote: 'Edusammude kustutamine ei kustuta isiklikku sõnastikku. Sõnastikku saab eraldi tühjendada sõnavara lehel.',
     storageFailed: 'Brauser ei luba andmeid salvestada. Tulemused kaovad lehe sulgemisel.',
     storageProtected:
       'Selles brauseris on andmed rakenduse uuemast versioonist. Neid ei muudeta ja selle seansi tulemusi ei salvestata. Kui soovid alustada uuesti, kustuta ajalugu seadetes.',
