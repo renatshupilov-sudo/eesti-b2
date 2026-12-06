@@ -1,6 +1,6 @@
 {
   "id": "kaebuse-esitamine-loikude-jarjekord",
-  "version": 2,
+  "version": 3,
   "type": "paragraph-order",
   "title": {
     "et": "Kuidas esitada kaebust katkise toote kohta",
@@ -53,7 +53,7 @@
         },
         {
           "id": "p5",
-          "text": "Pärast kaebuse saatmist jääb üle oodata. Kaupleja peab tarbija kaebusele vastama 15 päeva jooksul. Kui ta palub toote kontrollimiseks enda kätte, tasub üleandmise kohta küsida kirjalikku kinnitust, kuhu on märgitud ka toote seisukord.",
+          "text": "Pärast kaebuse saatmist jääb üle oodata. Kaupleja peab tarbija kaebusele vastama 15 päeva jooksul. Kui kaupleja soovib toodet kontrollida ja palub selle enda kätte anda, tasub üleandmise kohta küsida kirjalikku kinnitust, kuhu on märgitud ka toote seisukord.",
           "explanation": {
             "et": "„Pärast kaebuse saatmist“: kaebus on juba esitatud ja nõue sõnastatud (3. ja 4. lõik).",
             "ru": "«После отправки жалобы»: жалоба уже подана, требование сформулировано (абзацы 3 и 4)."
@@ -61,7 +61,7 @@
         },
         {
           "id": "p6",
-          "text": "Kui see tähtaeg möödub vastuseta või kaupleja keeldub kaebust põhjendamatult rahuldamast, ei pea ostja sellega leppima. Eesti kaupleja puhul võib pöörduda tarbijavaidluste komisjoni poole, välismaise e-poega tekkinud vaidluses aga Euroopa Liidu Tarbija Nõustamiskeskuse poole. Kohus jääb viimaseks võimaluseks.",
+          "text": "Kui see tähtaeg möödub vastuseta või kaupleja keeldub kaebust põhjendamatult rahuldamast, ei pea ostja sellega leppima. Eesti kaupleja puhul võib pöörduda tarbijavaidluste komisjoni poole, teises Euroopa Liidu liikmesriigis, Norras või Islandil tegutseva kauplejaga tekkinud vaidluse korral aga ELi tarbija nõustamiskeskuse poole. Kohus jääb viimaseks võimaluseks.",
           "explanation": {
             "et": "„See tähtaeg“ viitab eelmise lõigu 15 päevale; lõik kirjeldab viimast sammu.",
             "ru": "«Этот срок» отсылает к 15 дням из предыдущего абзаца; абзац описывает последний шаг."

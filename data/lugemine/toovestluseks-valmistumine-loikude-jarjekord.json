@@ -1,6 +1,6 @@
 {
   "id": "toovestluseks-valmistumine-loikude-jarjekord",
-  "version": 2,
+  "version": 3,
   "type": "paragraph-order",
   "title": {
     "et": "Kuidas töövestluseks valmistuda",
@@ -31,7 +31,7 @@
           "id": "p2",
           "text": "Ettevalmistus algab tööandja tundmaõppimisest. Tutvu ettevõtte kodulehe ja aastaaruandega ning uuri, mida on ettevõtte kohta viimasel ajal kirjutatud. Nii saad aimu organisatsiooni väärtustest ja käimasolevatest muudatustest ega satu segadusse, kui vestlejad küsivad, mida sa nende tegevusest tead.",
           "explanation": {
-            "et": "Jätkab lõpust: lõik A lõpeb sõnaga „valmistunud“, siin algab „Ettevalmistus“. Esimene samm on ettevõtte uurimine.",
+            "et": "Jätkab esimese lõigu mõtet: see lõpeb sõnaga „valmistunud“, siin algab „Ettevalmistus“. Esimene samm on ettevõtte uurimine.",
             "ru": "Продолжает конец первого абзаца («valmistunud» → «Ettevalmistus»). Первый шаг: изучить компанию."
           }
         },
@@ -61,7 +61,7 @@
         },
         {
           "id": "p6",
-          "text": "Ka kõige põhjalikum sisuline ettevalmistus võib aga nurjuda praktiliste üksikasjade tõttu. Selgita eelmisel päeval välja, kus vestlus toimub ja kui kaua sinna sõit aega võtab, ning arvesta võimalike viivitustega, näiteks liiklusummiku või bussi hilinemisega. Videovestluse korral kontrolli varem kaamerat, mikrofoni ja internetiühendust. Pärast vestlust saada lühike tänukiri – see jätab hoolsa mulje ka siis, kui otsus alles ootab.",
+          "text": "Ka kõige põhjalikum sisuline ettevalmistus võib aga nurjuda praktiliste üksikasjade tõttu. Selgita eelmisel päeval välja, kus vestlus toimub ja kui kaua sinna sõit aega võtab, ning arvesta võimalike viivitustega, näiteks liiklusummiku või bussi hilinemisega. Videovestluse korral kontrolli varem kaamerat, mikrofoni ja internetiühendust. Pärast vestlust saada lühike tänukiri – see jätab sinust tähelepaneliku ja motiveeritud kandidaadi mulje ka siis, kui otsust pole veel tehtud.",
           "explanation": {
             "et": "„Ka kõige põhjalikum sisuline ettevalmistus“ võtab kokku kõik eelnevad sammud; lõik lõpeb vestlusejärgse tegevusega.",
             "ru": "«Даже самая тщательная подготовка по содержанию» подводит итог предыдущим шагам; абзац заканчивается действиями после собеседования."
