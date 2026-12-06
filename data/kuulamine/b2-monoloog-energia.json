@@ -1,0 +1,239 @@
+{
+  "id": "b2-monoloog-energia",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Kortermaja energiakasutuse jälgimine",
+    "ru": "Контроль энергопотребления дома"
+  },
+  "instruction": {
+    "et": "Kuula ettekannet ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте выступление и заполните десять пропусков одним или двумя словами. Впишите ответ, подходящий по смыслу и грамматической форме. Для тренировки слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "tervis",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-energia.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Albert"
+    },
+    "speakerNames": {
+      "A": "Ettekandja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere! Tutvustan ühe korteriühistu kogemust energiakasutuse jälgimisel. Algatus sai alguse elanike küsimustest, sest küttearved erinesid kuude lõikes märgatavalt. Juhatus ei soovinud kohe tellida kallist remonti, vaid otsustas esmalt koguda andmeid. Selleks moodustati väike töörühm, kuhu kuulusid nii juhatuse liikmed kui ka vabatahtlikud elanikud."
+      },
+      {
+        "speaker": "A",
+        "text": "Esimese sammuna koguti kolme aasta arved. Ainult rahas väljendatud summade võrdlemine ei olnud piisav, sest energia hind muutus. Seetõttu vaadati eelkõige tarbitud energia kogust. Andmed koondati ühte tabelisse, mille juurde märgiti ka välisõhu keskmine temperatuur. Nii sai eristada külma ilma mõju muudest võimalikest põhjustest."
+      },
+      {
+        "speaker": "A",
+        "text": "Seejärel paigaldati mitmesse korterisse ajutised temperatuuriandurid. Osalemine oli vabatahtlik ja elanike nimesid aruandes ei avaldatud. Mõõtmised näitasid, et mõnes korteris oli temperatuur märksa kõrgem kui teistes. See ei tähendanud tingimata, et sealsed elanikud kasutasid küttesüsteemi valesti. Erinevusi võis põhjustada ka korterite asukoht hoones."
+      },
+      {
+        "speaker": "A",
+        "text": "Töörühm kutsus kohale küttesüsteemide spetsialisti. Tema soovitas enne suuremaid investeeringuid kontrollida süsteemi tasakaalu. Selgus, et osa radiaatoreid sai liiga palju soojust, teised aga liiga vähe. Pärast seadistamist muutus temperatuur korterites ühtlasemaks. Elanikelt paluti selle kohta kirjalikku tagasisidet, et tehnilisi mõõtmisi täiendada inimeste kogemustega."
+      },
+      {
+        "speaker": "A",
+        "text": "Järgmisena uuriti trepikodade valgustust. Varem põlesid lambid suure osa ööst, isegi kui keegi trepikojas ei viibinud. Ühes trepikojas katsetati liikumisandureid. Katse kestis kaks kuud, et saaks hinnata nii elektritarbimist kui ka elanike rahulolu. Alles pärast tulemuste arutamist otsustati, kas lahendus sobib ülejäänud majja."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõiki ettepanekuid ei võetud vastu. Näiteks soovitas üks elanik vähendada sooja vee temperatuuri, kuid juhatus ei teinud seda ilma spetsialisti hinnanguta. Kokkuhoid ei tohi tulla ohutuse arvelt. Samuti otsustati, et elanikele ei kehtestata kohustuslikke tarbimispiiranguid, sest perede vajadused on erinevad. Selle asemel jagati praktilisi soovitusi."
+      },
+      {
+        "speaker": "A",
+        "text": "Projekti lõpus koostati lühike aruanne. Selles eristati mõõdetud tulemusi ja hinnanguid tulevase kokkuhoiu kohta. Juhatus rõhutas, et ühe talve põhjal ei saa veel teha lõplikke järeldusi. Andmete kogumist jätkatakse järgmisel kütteperioodil. Samal ajal kavandatakse hoone põhjalikumat energiaauditit, mille põhjal saab otsustada suuremate tööde järjekorra."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõige olulisem õppetund oli koostöö. Kui elanikud mõistavad, miks andmeid kogutakse ja kuidas neid kasutatakse, on nad valmis kaasa aitama. Ühistu ei pidanud kohe tegema suuri kulutusi, et saada parem ülevaade hoone olukorrast. Väikesed katsed andsid võimaluse otsuseid põhjendada ning vältida kiirustades tehtud investeeringuid. Sama lähenemist saab kasutada ka teiste ühiste probleemide lahendamisel, kui eesmärgid on selged ja tulemused kõigile arusaadavad."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "0000000000000000000000000000000000000000000000000000000000000000"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "text": "Alguses moodustati väike {{g1}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "töörühm"
+          ],
+          "explanation": {
+            "et": "Tekstis: töörühm.",
+            "ru": "В записи: töörühm."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "text": "Koguti {{g2}} arved.",
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "kolme aasta"
+          ],
+          "explanation": {
+            "et": "Tekstis: kolme aasta.",
+            "ru": "В записи: kolme aasta."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "text": "Tabelisse märgiti välisõhu keskmine {{g3}}.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "temperatuur"
+          ],
+          "explanation": {
+            "et": "Tekstis: temperatuur.",
+            "ru": "В записи: temperatuur."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "text": "Korteritesse paigaldati ajutised {{g4}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "temperatuuriandurid"
+          ],
+          "explanation": {
+            "et": "Tekstis: temperatuuriandurid.",
+            "ru": "В записи: temperatuuriandurid."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "text": "Spetsialist soovitas kontrollida süsteemi {{g5}}.",
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "tasakaalu"
+          ],
+          "explanation": {
+            "et": "Tekstis: tasakaalu.",
+            "ru": "В записи: tasakaalu."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "text": "Elanikelt küsiti {{g6}}.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "kirjalikku tagasisidet",
+            "tagasisidet"
+          ],
+          "explanation": {
+            "et": "Tekstis: kirjalikku tagasisidet.",
+            "ru": "В записи: kirjalikku tagasisidet."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "text": "Trepikojas katsetati {{g7}}.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "liikumisandureid"
+          ],
+          "explanation": {
+            "et": "Tekstis: liikumisandureid.",
+            "ru": "В записи: liikumisandureid."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "text": "Katse kestis {{g8}}.",
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "kaks kuud"
+          ],
+          "explanation": {
+            "et": "Tekstis: kaks kuud.",
+            "ru": "В записи: kaks kuud."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "text": "Projekti lõpus koostati {{g9}}.",
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "lühike aruanne",
+            "aruanne"
+          ],
+          "explanation": {
+            "et": "Tekstis: lühike aruanne.",
+            "ru": "В записи: lühike aruanne."
+          }
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "Edaspidi kavandatakse põhjalikumat {{g10}}.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "energiaauditit"
+          ],
+          "explanation": {
+            "et": "Tekstis: energiaauditit.",
+            "ru": "В записи: energiaauditit."
+          }
+        }
+      ]
+    }
+  ]
+}
