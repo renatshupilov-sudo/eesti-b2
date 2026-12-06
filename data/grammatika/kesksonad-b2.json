@@ -1,0 +1,392 @@
+{
+  "id": "kesksonad-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kesksõnad: -v, -tav, -nud ja -tud",
+    "ru": "Причастия: -v, -tav, -nud и -tud"
+  },
+  "instruction": {
+    "et": "Vali nimisõna täiendiks sobiv kesksõna. Mõtle, kes tegutseb ja kas tegevus toimub praegu või on juba toimunud. Selgituses näed ka vastavat kõrvallauset.",
+    "ru": "Выберите причастие в роли определения. Учитывайте, кто выполняет действие и происходит ли оно сейчас или уже произошло. В объяснении приведено соответствующее придаточное предложение."
+  },
+  "skill": "grammatika",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [
+    "kesksonad"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Praegu noorte ettevõtlust rahaliselt {{g1}} sihtasutus otsib uusi koostööpartnereid.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "toetav"
+          ],
+          "options": [
+            "toetav",
+            "toetatav",
+            "toetanud",
+            "toetatud"
+          ],
+          "explanation": {
+            "et": "Toetav sihtasutus = sihtasutus, mis praegu noorte ettevõtlust toetab. Sihtasutus ise tegutseb; -v.",
+            "ru": "Toetav sihtasutus — фонд, который сейчас поддерживает молодёжное предпринимательство. Активное причастие настоящего времени на -v."
+          },
+          "references": [
+            {
+              "sonaveeb": "toetama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Praegu projekti igapäevast tööd {{g2}} spetsialist vastab osalejate küsimustele.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "juhtiv"
+          ],
+          "options": [
+            "juhitav",
+            "juhtiv",
+            "juhtinud",
+            "juhitud"
+          ],
+          "explanation": {
+            "et": "Juhtiv spetsialist = spetsialist, kes juhib projekti tööd. Ta ise teeb seda praegu; -v.",
+            "ru": "Juhtiv spetsialist — специалист, который сам сейчас руководит работой проекта; активное причастие на -v."
+          },
+          "references": [
+            {
+              "sonaveeb": "juhtima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Praegu vabatahtlikele koolitust {{g3}} ühendus otsib veel kahte koolitajat.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "korraldav"
+          ],
+          "options": [
+            "korraldatav",
+            "korraldanud",
+            "korraldav",
+            "korraldatud"
+          ],
+          "explanation": {
+            "et": "Korraldav ühendus = ühendus, mis praegu koolitust korraldab. Tegija on ühendus; -v.",
+            "ru": "Korraldav ühendus — объединение, которое сейчас организует обучение. Оно само выполняет действие; -v."
+          },
+          "references": [
+            {
+              "sonaveeb": "korraldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Volikogus just praegu {{g4}} eelnõu lõplikku sõnastust ei ole veel kinnitatud.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "arutatav"
+          ],
+          "options": [
+            "arutav",
+            "arutanud",
+            "arutatud",
+            "arutatav"
+          ],
+          "explanation": {
+            "et": "Arutatav eelnõu = eelnõu, mida praegu arutatakse. Umbisikulise tegumoe oleviku kesksõna -tav.",
+            "ru": "Arutatav eelnõu — проект, который сейчас обсуждают. Пассивное причастие настоящего времени на -tav."
+          },
+          "references": [
+            {
+              "sonaveeb": "arutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Parajasti {{g5}} taotluse kohta ei ole komisjon veel otsust teinud.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "hinnatav"
+          ],
+          "options": [
+            "hinnatav",
+            "hindav",
+            "hinnanud",
+            "hinnatud"
+          ],
+          "explanation": {
+            "et": "Hinnatav taotlus = taotlus, mida parajasti hinnatakse. Hinnang ei ole veel valmis; -tav.",
+            "ru": "Hinnatav taotlus — заявка, которую сейчас оценивают. Оценка ещё не завершена; -tav."
+          },
+          "references": [
+            {
+              "sonaveeb": "hindama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Praegu kesklinnas {{g6}} õppehoone valmib alles järgmisel sügisel.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "ehitatav"
+          ],
+          "options": [
+            "ehitav",
+            "ehitatav",
+            "ehitanud",
+            "ehitatud"
+          ],
+          "explanation": {
+            "et": "Ehitatav õppehoone = õppehoone, mida praegu ehitatakse. Hoone on tegevuse objekt; -tav.",
+            "ru": "Ehitatav õppehoone — учебное здание, которое сейчас строят. Пассивное причастие настоящего времени."
+          },
+          "references": [
+            {
+              "sonaveeb": "ehitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Eelmisel aastal edukalt koolituse {{g7}} töötaja juhendab nüüd uusi kolleege.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "läbinud"
+          ],
+          "options": [
+            "läbiv",
+            "läbitav",
+            "läbinud",
+            "läbitud"
+          ],
+          "explanation": {
+            "et": "Koolituse läbinud töötaja = töötaja, kes läbis koolituse eelmisel aastal. -nud väljendab varasemat tegevust.",
+            "ru": "Koolituse läbinud töötaja — сотрудник, который прошёл обучение в прошлом году. Активное причастие прошедшего времени на -nud."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Eelmisel aastal kutsekooli {{g8}} noor töötab nüüd oma erialal.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "lõpetanud"
+          ],
+          "options": [
+            "lõpetav",
+            "lõpetatav",
+            "lõpetatud",
+            "lõpetanud"
+          ],
+          "explanation": {
+            "et": "Lõpetanud noor = noor, kes eelmisel aastal kutsekooli lõpetas. Noor ise lõpetas kooli; -nud.",
+            "ru": "Lõpetanud noor — молодой человек, который окончил училище в прошлом году; активное причастие на -nud."
+          },
+          "references": [
+            {
+              "sonaveeb": "lõpetama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Juba eelmisel kuul kokkuleppe {{g9}} pooled alustasid nüüd selle täitmist.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "saavutanud"
+          ],
+          "options": [
+            "saavutanud",
+            "saavutav",
+            "saavutatav",
+            "saavutatud"
+          ],
+          "explanation": {
+            "et": "Kokkuleppe saavutanud pooled = pooled, kes saavutasid kokkuleppe juba varem. Tegija on pooled; -nud.",
+            "ru": "Kokkuleppe saavutanud pooled — стороны, которые ранее достигли соглашения; активное причастие прошедшего времени."
+          },
+          "references": [
+            {
+              "sonaveeb": "saavutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Mullu Riigikogus lõplikult {{g10}} seadus kehtib tänaseni.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "vastu võetud"
+          ],
+          "options": [
+            "vastu võttev",
+            "vastu võetud",
+            "vastu võetav",
+            "vastu võtnud"
+          ],
+          "explanation": {
+            "et": "Vastu võetud seadus = seadus, mis võeti mullu vastu. Umbisikulise tegumoe mineviku kesksõna -tud.",
+            "ru": "Vastu võetud seadus — закон, который приняли в прошлом году. Пассивное причастие прошедшего времени."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastu võtma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Juba eile direktori allkirjaga lõplikult {{g11}} õppekava avaldati täna kooli veebilehel.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "kinnitatud"
+          ],
+          "options": [
+            "kinnitav",
+            "kinnitatav",
+            "kinnitatud",
+            "kinnitanud"
+          ],
+          "explanation": {
+            "et": "Kinnitatud õppekava = õppekava, mis eile kinnitati. Kinnitamine on lõpetatud; -tud.",
+            "ru": "Kinnitatud õppekava — учебная программа, которую утвердили вчера. Действие завершено; -tud."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinnitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Eelmisel nädalal ajakirjas {{g12}} uurimistulemused on nüüd kõigile kättesaadavad.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "avaldatud"
+          ],
+          "options": [
+            "avaldav",
+            "avaldatav",
+            "avaldanud",
+            "avaldatud"
+          ],
+          "explanation": {
+            "et": "Avaldatud tulemused = tulemused, mis eelmisel nädalal avaldati. -tud väljendab siin lõpetatud tegevust tulemuste suhtes.",
+            "ru": "Avaldatud tulemused — результаты, которые опубликовали на прошлой неделе; пассивное причастие прошедшего времени."
+          },
+          "references": [
+            {
+              "sonaveeb": "avaldama"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}
