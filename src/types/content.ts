@@ -189,12 +189,12 @@ const matchingItemSchema = z.object({
 });
 export type MatchingItem = z.infer<typeof matchingItemSchema>;
 
-/** Statement ↔ paragraph (B2 reading task 2). `paragraph` is 1-based in exercise.passage. */
+/** Statement ↔ paragraph (B2 reading task 2). `paragraph` is 1-based in exercise.passage; 0 means no matching paragraph. */
 const paragraphMatchItemSchema = z.object({
   id: z.string().min(1),
   grammar: z.array(z.string().min(1)).optional(),
   statements: z
-    .array(z.object({ id: z.string().min(1), grammar: z.array(z.string().min(1)).optional(), text: z.string().min(1), paragraph: z.number().int().positive(), ...feedbackFields }))
+    .array(z.object({ id: z.string().min(1), grammar: z.array(z.string().min(1)).optional(), text: z.string().min(1), paragraph: z.number().int().nonnegative(), ...feedbackFields }))
     .min(2),
 });
 export type ParagraphMatchItem = z.infer<typeof paragraphMatchItemSchema>;
