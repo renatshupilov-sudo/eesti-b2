@@ -15,11 +15,23 @@ describe('writing exam', () => {
   });
   it('selects two required tasks and rotates on retry', () => {
     const s = startWriting(1000);
-    expect(s.taskIds.map(id => getWritingTask(id)?.kind)).toEqual(['poolametlik-kiri', 'kokkuvote-arvamus']);
+    expect(['poolametlik-kiri','mitteametlik-kiri']).toContain(getWritingTask(s.taskIds[0]!)?.kind);
+    expect(['kokkuvote-arvamus','arutlev-tekst']).toContain(getWritingTask(s.taskIds[1]!)?.kind);
     expect(s.taskIds.map(id => getWritingTask(id)?.targetWords)).toEqual([140, 180]);
     const next = startWriting(2000, s.taskIds);
     expect(next.taskIds.every(id => !s.taskIds.includes(id))).toBe(true);
     expect([...s.taskIds, ...next.taskIds].every(id => !!writingSamples[id])).toBe(true);
+  });
+  it('uses every eligible writing task before repeating and then chooses the oldest', () => {
+    const history: {startedAt:number;taskIds:string[]}[] = [];
+    const seen = [new Set<string>(), new Set<string>()];
+    for (let i=0;i<6;i++) {
+      const s = startWriting(1000+i, [], history, 42);
+      s.taskIds.forEach((id,j) => { expect(seen[j]!.has(id)).toBe(false); seen[j]!.add(id); });
+      history.push({startedAt:s.startedAt,taskIds:s.taskIds});
+    }
+    expect(startWriting(2000, [], history, 99).taskIds).toEqual(history[0]!.taskIds);
+    expect(startWriting(2000, [], history, 99)).toEqual(startWriting(2000, [], history, 99));
   });
   it('restores text and absolute deadline and rejects late edits', () => {
     const s = startWriting(1000);

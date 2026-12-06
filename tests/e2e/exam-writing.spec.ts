@@ -23,6 +23,7 @@ test('writing exam restores both drafts and reveals self-check only at timeout',
   await expect(page.getByTestId('writing-exam-complete')).toBeVisible();
   await expect(editors.nth(0)).toHaveAttribute('readonly', '');
   await expect(page.getByTestId('exam-writing-review')).toHaveCount(2);
+  await expect(page.getByTestId('exam-selected-tasks').locator('li')).toHaveCount(2);
   await expect(page.getByTestId('exam-writing-sample')).toHaveCount(2);
   await expect(page.getByTestId('result-line')).toHaveCount(0);
   await page.reload();

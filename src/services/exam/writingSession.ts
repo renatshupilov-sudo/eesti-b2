@@ -1,4 +1,5 @@
 import { getWritingTask, writingTasks, countWords } from '../content/writingTasks';
+import { leastRecentlySeen, withPrevious, type ExamExposure } from './rotation';
 import { isExpired, remainingMs, submit } from './deadline';
 
 export const WRITING_DURATION_MS = 80 * 60 * 1000;
@@ -17,11 +18,19 @@ export type WritingRecord = {
   tasks: { id: string; words: number }[];
 };
 
-export function startWriting(now = Date.now(), previous: readonly string[] = []): WritingSession {
-  const taskIds = (['poolametlik-kiri', 'kokkuvote-arvamus'] as const).map(kind => {
-    const pool = writingTasks.filter(t => t.kind === kind && t.level === 'B2');
-    const task = pool.find(t => !previous.includes(t.id)) ?? pool[0];
-    if (!task) throw new Error('Missing writing task: ' + kind);
+const writingKinds = [
+  ['poolametlik-kiri', 'mitteametlik-kiri'],
+  ['kokkuvote-arvamus', 'arutlev-tekst'],
+] as const;
+function eligibleWriting(kind: string, index: number): boolean {
+  return (writingKinds[index] as readonly string[] | undefined)?.includes(kind) ?? false;
+}
+export function startWriting(now = Date.now(), previous: readonly string[] = [], history: readonly ExamExposure[] = [], seed = now % 2147483647): WritingSession {
+  const exposures = withPrevious(history, previous, now);
+  const taskIds = writingKinds.map((_, index) => {
+    const pool = writingTasks.filter(t => eligibleWriting(t.kind, index) && t.level === 'B2');
+    const task = leastRecentlySeen(pool, exposures, seed + index);
+    if (!task) throw new Error('Missing writing task: ' + (index + 1));
     return task.id;
   });
   return { startedAt: now, deadline: now + WRITING_DURATION_MS, submittedAt: null, taskIds, drafts: {} };
@@ -42,7 +51,7 @@ export function loadWriting(storage: Storage = localStorage, now = Date.now()): 
     const s = JSON.parse(raw) as WritingSession;
     if (!Number.isFinite(s.startedAt) || s.deadline !== s.startedAt + WRITING_DURATION_MS ||
         !Array.isArray(s.taskIds) || s.taskIds.length !== 2 ||
-        s.taskIds.some((id, i) => { const t = getWritingTask(id); return !t || t.level !== 'B2' || t.kind !== ['poolametlik-kiri', 'kokkuvote-arvamus'][i]; }) ||
+        s.taskIds.some((id, i) => { const t = getWritingTask(id); return !t || t.level !== 'B2' || !eligibleWriting(t.kind, i); }) ||
         !s.drafts || typeof s.drafts !== 'object' || Array.isArray(s.drafts) ||
         Object.entries(s.drafts).some(([id, value]) => !s.taskIds.includes(id) || typeof value !== 'string') ||
         !(s.submittedAt === null || (Number.isFinite(s.submittedAt) && s.submittedAt >= s.startedAt && s.submittedAt <= s.deadline))) return null;

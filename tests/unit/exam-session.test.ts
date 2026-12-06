@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { exercises } from '../../src/services/content';
-import { answer, assemble, DURATION_MS, LISTENING_DURATION_MS, SESSION_KEY, isExpired, load, remainingMs, save, start, submit } from '../../src/services/exam/session';
+import { answer, assemble, eligibleReading, DURATION_MS, LISTENING_DURATION_MS, SESSION_KEY, isExpired, load, remainingMs, save, start, submit } from '../../src/services/exam/session';
 
 describe('reading exam session', () => {
   it('selects four published formats', () => {
@@ -31,10 +31,32 @@ describe('exam followups and listening', () => {
     const first = assemble(exercises);
     const second = assemble(exercises, first.map(e => e.id));
     first.forEach((e, i) => {
-      if (exercises.some(other => other.id !== e.id && other.skill === e.skill && other.type === e.type && other.level === 'B2' && !['draft','rejected'].includes(other.review.status))) {
+      if (exercises.some(other => other.id !== e.id && eligibleReading(other,i))) {
         expect(second[i]?.id).not.toBe(e.id);
       }
     });
+  });
+  it('excludes practice-only formats, short MC and paragraph zero, even when published', () => {
+    const first = assemble(exercises);
+    const match = first[1]!;
+    if (match.type !== 'paragraph-match') throw new Error('fixture');
+    const bad = { ...match, id: 'practice-zero', items: match.items.map(i => ({...i, statements:i.statements.map((s,j) => j === 0 ? {...s,paragraph:0} : s)})) };
+    expect(eligibleReading(bad,1)).toBe(false);
+    expect(eligibleReading(exercises.find(e=>e.id==='kaugtoo-plussid-ja-miinused')!,0)).toBe(false);
+    expect(eligibleReading(exercises.find(e=>e.type==='paragraph-order')!,3)).toBe(false);
+    expect(assemble([bad,...exercises], [], 'lugemine', [], 42).map(e=>e.id)).not.toContain(bad.id);
+  });
+  it('chooses unseen then least recently seen independently per part', () => {
+    const originals = assemble(exercises);
+    const pool = originals.flatMap(e => [e, {...e,id:e.id+'-two'}, {...e,id:e.id+'-three'}]);
+    const history: {startedAt:number;taskIds:string[]}[] = [];
+    for(let i=0;i<3;i++){
+      const tasks=assemble(pool, [], 'lugemine',history,42);
+      expect(tasks.every(e=>!history.some(h=>h.taskIds.includes(e.id)))).toBe(true);
+      history.push({startedAt:1000+i,taskIds:tasks.map(e=>e.id)});
+    }
+    expect(assemble(pool, [], 'lugemine',history,99).map(e=>e.id)).toEqual(history[0]!.taskIds);
+    expect(assemble([...pool].reverse(), [], 'lugemine',history,99).map(e=>e.id)).toEqual(history[0]!.taskIds);
   });
   it('stores ids and resolves current content, rejecting missing ids', () => {
     const s = start(exercises, 1000);

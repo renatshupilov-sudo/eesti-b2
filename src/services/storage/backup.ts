@@ -21,7 +21,7 @@ export type Backup = z.infer<typeof envelope>;
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 const count = z.number().int().nonnegative();
 const timestamp = z.number().finite().nonnegative().max(8.64e15);
-const examRow = z.object({startedAt:timestamp,submittedAt:timestamp,correct:count,total:count}).refine(r=>r.submittedAt>=r.startedAt && r.correct<=r.total);
+const examRow = z.object({startedAt:timestamp,submittedAt:timestamp,correct:count,total:count,taskIds:z.array(id).length(4).optional()}).refine(r=>r.submittedAt>=r.startedAt && r.correct<=r.total);
 const writingRow = z.object({startedAt:timestamp,submittedAt:timestamp,tasks:z.array(z.object({id,words:count}))}).refine(r=>r.submittedAt>=r.startedAt);
 const draft = z.object({text:z.string(),checked:z.array(z.string()),updatedAt:z.string()});
 const diagnosticContainer = z.object({version:z.literal(1),history:z.array(z.unknown())});
