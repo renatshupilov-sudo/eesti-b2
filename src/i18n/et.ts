@@ -138,7 +138,7 @@ export const et = {
       'toon-viisakas': 'Toon ja pöördumisvorm on viisakad ning sobivad kirja adressaadile ja olukorrale.',
       'toon-isiklik': 'Toon on sõbralik ja isiklik (sina-vorm).',
       'andmed-tapselt': 'Andmed on kirjeldatud täpselt ja olulisemad muutused on välja toodud.',
-      protsendid: 'Protsendid ja protsendipunktid on õigesti kasutatud (nt osakaal vähenes 8 protsendipunkti, mitte 8%).',
+      protsendid: 'Protsendid ja protsendipunktid on õigesti kasutatud (nt osakaal vähenes 54%-lt 46%-le ehk 8 protsendipunkti, mitte 8%).',
       'arvamus-eraldi': 'Oma arvamus on andmete kirjeldusest selgelt eristatud ja põhjendatud.',
       argumendid: 'Poolt- ja vastuargumendid on põhjendatud ning vajaduse korral näidetega toetatud.',
       seisukoht: 'Oma seisukoht on selgelt sõnastatud.',

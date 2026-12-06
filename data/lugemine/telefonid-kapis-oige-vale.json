@@ -1,13 +1,13 @@
 {
   "id": "telefonid-kapis-oige-vale",
-  "version": 4,
+  "version": 5,
   "type": "true-false",
   "title": {
     "et": "Telefonid kapis",
     "ru": "Телефоны в шкафчике"
   },
   "instruction": {
-    "et": "Loe teksti. Otsusta iga väite kohta, kas see on teksti põhjal õige või vale. Harjutusvorm: B2-eksami lugemisosas seda ülesandetüüpi praegu ei ole, eksamil on õige/vale-väited kuulamisosas. Tekst on väljamõeldud õppetekst: nimed, tsitaadid ja arvud ei pärine päris intervjuudest.",
+    "et": "Loe teksti. Otsusta iga väite kohta, kas see on teksti põhjal õige või vale. Harjutusvorm: see ülesandetüüp ei kuulu praegusesse B2-eksami lugemisossa, eksamil on õige/vale-väited kuulamisosas. Tekst on väljamõeldud õppetekst: nimed, tsitaadid ja arvud ei pärine päris intervjuudest.",
     "ru": "Прочитайте текст. Для каждого утверждения решите, верно оно или неверно по тексту. Тренировочный формат: в части «чтение» экзамена B2 такого типа сейчас нет, утверждения «верно/неверно» встречаются в аудировании. Текст — вымышленная учебная ситуация: имена, цитаты и цифры не взяты из реальных интервью."
   },
   "skill": "lugemine",
