@@ -1,0 +1,121 @@
+{
+  "id": "vaikemuuseumid-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Väikemuuseumid ja kohalik kultuuripärand",
+    "ru": "Малые музеи и местное культурное наследие"
+  },
+  "instruction": {
+    "et": "Loe väiteid ja teksti. Otsusta, millise tekstilõiguga (A–F) iga väide kokku sobib. Ühte lõiku võib valida mitu korda. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja arvud on fiktiivsed.",
+    "ru": "Прочитайте утверждения и текст. Определите, какому абзацу (A–F) соответствует каждое утверждение. Один абзац можно выбрать несколько раз. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и цифры вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Kuidas hoida elus kohalikku pärandit?",
+    "paragraphs": [
+      "Väikese rannaküla muuseumi juhataja Aino Lepp palub annetajatel tuua koos esemega ka selle kohta käiva loo. Eelmisel sügisel pakuti muuseumile vana õmblusmasinat, mille omanik oli valmistanud rõivaid mitme põlvkonna külalastele. Selliseid masinaid oli kogus juba kolm, kuid seekord otsustati ese vastu võtta just omaniku elukäigu tõttu. Aino sõnul võib väliselt üsna tavaline tarbeasi aidata mõista, kuidas piirkonna inimesed elatist teenisid ja üksteist abistasid. Ilma taustateabeta jääks see üksnes möödunud aja tehnika näiteks.",
+      "Naabervalla koduloomuuseumis on samuti palju kohalike perede annetatud esemeid. Ruumi nappuse tõttu ei saa kogu materjali enam vastu võtta. Muuseumitöötaja Peeter Kivi selgitab, et mõnikord piisab eseme pildistamisest ja selle mõõtmete kirjapanemisest. Nii dokumenteeriti näiteks ühes talus säilinud suur kangastelg, mida pererahvas kasutab endiselt. Muuseumi kogusse lisati fotod ja kirjeldus, kuid töövahend jäi omanike juurde. Peetri hinnangul ei pea kohalikku pärandit tingimata hoidlasse viima, et selle kohta teave säiliks.",
+      "Ühes endises vallamajas tegutseva muuseumi näitust aitasid koostada pensionärid, kelle mälestused täiendasid arhiivist leitud andmeid. Ühe koolimaja ehitamise aasta kohta esitasid kaks inimest aga erineva versiooni. Näituse tegijad ei valinud neist lihtsalt usutavamana tunduvat vastust, vaid võrdlesid jutustusi säilinud dokumentidega. Kui lahknevust ei õnnestunud selgitada, märgiti see näitusetekstis ära. Kuraator Sirje Oja leiab, et külastajal peab olema võimalik eristada tõendatud asjaolusid sellest, mida inimesed mäletavad.",
+      "Sama piirkonna teises muuseumis kogutakse samuti suulisi mälestusi, kuid seal on tähelepanu keskmes jutustajate õigus otsustada oma sõnade kasutamise üle. Muuseumitöötajad salvestasid aasta jooksul 24 vestlust. Enne materjali avaldamist saadeti igale osalejale tema jutu põhjal koostatud tekst. Mõni palus välja jätta perekondlikke üksikasju, üks inimene soovis oma nime asemel kasutada varjunime. Kõiki neid soove arvestati ka siis, kui näituse ülesehitust tuli seetõttu muuta. Muuseumi juht peab usaldusliku koostöö jätkumist tähtsamaks kui võimalikult mahuka materjali avaldamist.",
+      "Ühe mõisamuuseumi suvised töötoad meelitasid esialgu kohale peamiselt turiste. Kohalikud elanikud ütlesid tagasisides, et neile sobiks paremini mõni sügisõhtu, sest suvel ollakse hõivatud aiatööde ja külalistega. Muuseum katsetas seejärel hooajaväliseid kohtumisi, kus käsitleti piirkonna vanu töövõtteid. Selgus, et osalejad tõid ka ise kaasa tööriistu ja õpetasid teistele nende kasutamist. Nii kujunes varem peamiselt muuseumi töötajate korraldatud tegevusest ühine ettevõtmine, mille sisu mõjutavad ka külaelanikud.",
+      "Teises väikemuuseumis püütakse samuti kohalike osalust suurendada, ent selleks ei muudeta ürituste ajakava. Muuseum pakub hoopis noortele võimalust valmistada kooli uurimistöö raames oma näituseosa. Töötaja aitab neil leida allikaid ja annab nõu, kuid lõpliku teema ning esitluse viisi valivad õpilased. Üks rühm otsustas uurida piirkonna kunagisi bussiliine, kuigi muuseum oli algul pakkunud teemaks käsitööd. Juhataja sõnul aitab selline vabadus noortel näha, et ka nende enda küsimused võivad olla kohaliku ajaloo uurimisel olulised."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Säilitamise eesmärgi võib täita ka ilma füüsilist objekti asutusele üle andmata.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: „Muuseumi kogusse lisati fotod ja kirjeldus, kuid töövahend jäi omanike juurde.“ Lõigus A võeti ese seevastu kogusse selle loo pärast.",
+            "ru": "Абзац B: «В фонд добавили фотографии и описание, но орудие осталось у владельцев». В A предмет, напротив, приняли в фонд из-за связанной с ним истории."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Avalikkusele esitatav teave peab näitama, kus kindlate teadmiste piir lõpeb.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „külastajal peab olema võimalik eristada tõendatud asjaolusid sellest, mida inimesed mäletavad“. Lõigus D puudutab materjali valik jutustajate soove, mitte väidete tõendatust.",
+            "ru": "Абзац C: посетитель должен «различать подтверждённые обстоятельства и то, что помнят люди». В D отбор материала связан с пожеланиями рассказчиков, а не с доказанностью сведений."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Tegevuse toimumise aja muutmisel lähtuti püsielanike igapäevastest kohustustest.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „neile sobiks paremini mõni sügisõhtu, sest suvel ollakse hõivatud aiatööde ja külalistega“. Lõigus F öeldakse, et seal ajakava ei muudeta.",
+            "ru": "Абзац E: местным жителям лучше подходил осенний вечер, поскольку летом они заняты садом и гостями. В F прямо сказано, что расписание не меняют."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Samalaadsete kogumisobjektide vahel valides võib määravaks saada seos konkreetse inimese minevikuga.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: „Selliseid masinaid oli kogus juba kolm, kuid seekord otsustati ese vastu võtta just omaniku elukäigu tõttu.“ Lõigus B lähtutakse ruumipuudusest ja talletatakse eseme kohta käivad andmed.",
+            "ru": "Абзац A: «Таких машин в фонде уже было три, но на этот раз предмет решили принять именно из-за жизненного пути владельца». В B речь о нехватке места и документировании предмета."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Ka materjali esitamise esialgne plaan võib muutuda selleks, et kaitsta info andnud isiku huve.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: „Kõiki neid soove arvestati ka siis, kui näituse ülesehitust tuli seetõttu muuta.“ Lõigus C käsitletakse vastuoluliste meenutuste kontrollimist, mitte jutustaja õigust teavet piirata.",
+            "ru": "Абзац D: «Все эти пожелания учитывали, даже если из-за этого приходилось менять структуру выставки». В C обсуждается проверка противоречивых воспоминаний, а не право рассказчика ограничить публикацию."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Õppijatel lubatakse uurida ka küsimusi, mida juhendajad ise esialgu välja ei pakkunud.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: „Üks rühm otsustas uurida piirkonna kunagisi bussiliine, kuigi muuseum oli algul pakkunud teemaks käsitööd.“ Lõigus E aitavad elanikud ühistegevuse sisu kujundada, kuid seal ei räägita õpilaste uurimisteemadest.",
+            "ru": "Абзац F: «Одна группа решила изучить прежние автобусные маршруты, хотя музей сначала предложил тему ремёсел». В E местные жители влияют на содержание занятий, но речь не об исследовательских темах школьников."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Kui meenutuste vahel tekkinud vastuolu jääb lahendamata, ei varjata seda publiku eest.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „Kui lahknevust ei õnnestunud selgitada, märgiti see näitusetekstis ära.“ Lõigus D jäetakse materjali välja osalejate soovil, mitte lahendamata faktivastuolude tõttu.",
+            "ru": "Абзац C: «Если расхождение не удавалось объяснить, это отмечали в тексте выставки». В D материал исключают по просьбе участников, а не из-за неразрешённых фактических противоречий."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Inimestest, kellele programm oli suunatud, said ühtlasi teadmiste edasiandjad.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „osalejad tõid ka ise kaasa tööriistu ja õpetasid teistele nende kasutamist“. Lõigus F koostavad noored näituseosa, kuid seal ei kirjeldata osalejate õpetamist üksteisele praktilises tegevuses.",
+            "ru": "Абзац E: «участники сами приносили инструменты и учили других ими пользоваться». В F молодёжь готовит часть выставки, но не описывается взаимное обучение практическим навыкам."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people, institutions and figures invented. Independent linguistic and human review pending."
+  }
+}
