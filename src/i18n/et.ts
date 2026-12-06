@@ -295,7 +295,15 @@ export const et = {
     "start": "Alusta kontrolli",
     "unavailable": "Avaldatud harjutust ei ole."
   },
+  exerciseDraft: {"restored":"Pooleli jäänud vastused ja valikute järjekord taastati.","outdated":"Harjutuse versioon on muutunud. Varasemat mustandit ei kasutata.","failed":"Mustandit ei õnnestunud lugeda, salvestada või kustutada."},
   backup: {
+    attemptsLabel: "Katsed",
+    mistakesLabel: "Vead",
+    firstAttemptsLabel: "Esimesed katsed",
+    checksLabel: "Kontrollid",
+    clearRecovery: "Kustuta säilitatud algandmed",
+    clearRecoveryWarning: "Kas kustutada vigaste andmete taastamiseks säilitatud koopiad? Õppeandmed ja impordi varukoopia jäävad alles.",
+    clearRecoveryConfirm: "Kustuta algandmed",
     "title": "Varukoopia",
     "note": "Ekspordi kõik selle rakenduse kohalikud andmed JSON-failina. Fail võib sisaldada sinu kirjutatud tekste; hoia seda turvaliselt.",
     "export": "Ekspordi",
