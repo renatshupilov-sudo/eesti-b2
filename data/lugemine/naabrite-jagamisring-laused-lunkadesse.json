@@ -1,0 +1,150 @@
+{
+  "id": "naabrite-jagamisring-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Naabrite jagamisring: tööriistade ja oskuste laenutamine",
+    "ru": "Соседский круг обмена инструментами и навыками"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, ettevõtmine ja arvud on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, проект и цифры вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "linn-ja-maa",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Ühe Eesti väikelinna kortermajade elanikud asutasid jagamisringi, et laenata üksteisele harva vajalikke töövahendeid. Algataja Kadi Lepp oli märganud, et igas trepikojas leidub inimesi, kes ostavad koduseks remondiks seadmeid, mida nad hiljem peaaegu ei kasuta. {{g1}} Jagamisringi eesmärk oli vähendada just selliseid tarbetuid väljaminekuid. Alguses liitus ettevõtmisega 18 majapidamist. Liikmemaksu ei kehtestatud ning uusi seadmeid ühiselt ei ostetud.",
+        "Ühist nimekirja hakati pidama lihtsas veebikeskkonnas. Iga liige sai sinna lisada eseme nimetuse, selle seisukorra ja aja, millal seda laenata tohib. Kadi ei soovinud aga avaldada liikmete koduseid aadresse kõigile internetikasutajatele. {{g2}} Nii jäi täpne üleandmiskoht ainult omaniku ja laenaja teada. Esemete kättesaamiseks ei olnud vaja rajada eraldi ladu.",
+        "Esimesel kuul ilmnes, et üksnes vabade töövahendite nimekirjast ei piisa. Näiteks soovis üks elanik laenata plaadilõikurit, kuid polnud sellise seadmega varem töötanud. {{g3}} Pärast lühikest õpetust oskas laenaja hinnata, millise tööga ta ise hakkama saab. Sellest kogemusest tekkis mõte lisada nimekirja ka oskused: kes oskab parandada jalgratast, kes õmmelda kardinaid ja kes õpetada tööriista ohutult kasutama.",
+        "Oskuste jagamisel tekkis omakorda küsimus, kuidas vältida olukorda, kus mõned liikmed annavad pidevalt abi, kuid ei saa ise midagi vastu. Arutelul kaaluti võimalust pidada iga abistamise minuti üle täpset arvestust. {{g4}} Selle asemel lepiti kokku, et igaüks määrab ise, kui sageli ja millistel tingimustel ta teisi aitab. Osalemine pidi jääma vabatahtlikuks ning abi saamine ei eeldanud samaväärse teenuse osutamist.",
+        "Teistsugused kokkulepped kehtisid esemete puhul. Omanikud tahtsid olla kindlad, et saavad oma töövahendid tagasi samas seisukorras. {{g5}} Kui tagastamisel ilmnes uus kahjustus, oli võimalik nende piltide põhjal otsustada, kas see oli olemas juba enne laenamist. Selline korraldus aitas vältida asjatuid vaidlusi ega tähendanud, et iga väikese kulumisjälje eest tuleks hüvitist nõuda.",
+        "Jagamisringiga liitumiseks ei pidanud tingimata kasutama arvutit. Üks eakas elanik, kes ei soovinud veebikeskkonnas kontot luua, tahtis samuti oma aiatööriistu teistele pakkuda. {{g6}} Kord nädalas kandis vabatahtlik paberil tehtud muudatused veebinimekirja. Nii said ühes süsteemis osaleda ka erinevate digioskustega inimesed.",
+        "Kolme kuu pärast palus Kadi liikmetel kirja panna, millist kasu nad jagamisringist saanud olid. Vastustes nimetati nii kokkuhoidu kui ka võimalust omandada uusi praktilisi teadmisi. {{g7}} Seepärast ei käsitlenud korraldajad laenutuste arvu ainsa edunäitajana, vaid soovisid edaspidi uurida ka seda, kuidas muutub elanike omavaheline suhtlus.",
+        "Teistele linnaosadele soovitab Kadi alustada väikese rühmaga, kus inimesed saavad ise sobivad reeglid kokku leppida. Ta ei pea vajalikuks kehtestada igal pool täpselt samasugust süsteemi. {{g8}} Ühiseks põhimõtteks võiks tema hinnangul jääda hoopis see, et jagamine aitab lahendada tegelikke vajadusi ega muutu osalejatele uueks koormaks."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Enne eseme üleandmist hakati seetõttu selle seisukorda koos pildistama."
+        },
+        {
+          "id": "x2",
+          "text": "Mõnes piirkonnas võib olla suurem vajadus remondivahendite, teises aga näiteks aiandusalaste nõuannete järele."
+        },
+        {
+          "id": "x3",
+          "text": "Ühe töö jaoks ostetud puur võis niimoodi aastaid kapis seista, kuigi kõrvalmajas oli samasugune juba olemas."
+        },
+        {
+          "id": "x4",
+          "text": "Kogukonnakeskusesse pandi tema ja teiste sarnaste soovidega elanike jaoks üles pabertabel."
+        },
+        {
+          "id": "x5",
+          "text": "Kõige suurema nõudlusega seadmete ostmiseks kasutati liikmetelt kogutud kohustuslikku kuutasu."
+        },
+        {
+          "id": "x6",
+          "text": "Töövahendi omanik näitas talle enne laenamist, kuidas seadet seadistada ja milliseid ohutusnõudeid järgida."
+        },
+        {
+          "id": "x7",
+          "text": "Sellest kavast loobuti, sest arvepidamine oleks võtnud liiga palju aega ning muutnud naabrite abi justkui kohustuseks."
+        },
+        {
+          "id": "x8",
+          "text": "Mitu liiget märkis ka, et varem vaid tervituse tasemele jäänud tutvustest olid kujunenud sõprussuhted."
+        },
+        {
+          "id": "x9",
+          "text": "Seetõttu said huvilised veebis omanikule sõnumi saata, ilma et tema elukoht oleks avalikus vaates nähtav."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x3",
+          "explanation": {
+            "et": "Lause C toob konkreetse näite tarbetust ostust: samasugune puur oli naabruses juba olemas. Järgnev „just selliseid tarbetuid väljaminekuid“ üldistab seda näidet.",
+            "ru": "Предложение C приводит конкретный пример лишней покупки: такая же дрель уже была у соседей. Следующая фраза обобщает этот пример, говоря именно о таких ненужных расходах."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x9",
+          "explanation": {
+            "et": "Lause I selgitab privaatsusprobleemi lahendust: omanikuga saab ühendust võtta aadressi avaldamata. Järgnev lause täpsustab, kes üleandmiskohta teab.",
+            "ru": "Предложение I объясняет решение проблемы конфиденциальности: связаться с владельцем можно без публикации адреса. Следующая фраза уточняет, кому известно место передачи."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x6",
+          "explanation": {
+            "et": "Lause F kirjeldab praktilist juhendamist, mida kogenematu plaadilõikuri kasutaja vajas. Järgnev „Pärast lühikest õpetust“ viitab just sellele juhendamisele.",
+            "ru": "Предложение F описывает инструктаж, необходимый неопытному пользователю плиткореза. Следующая фраза «после короткого обучения» отсылает именно к этому инструктажу."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x7",
+          "explanation": {
+            "et": "Lause G lükkab tagasi eelnevalt kaalutud ajapõhise arvestuse ning põhjendab loobumist. Järgnev „Selle asemel“ tutvustab vabatahtlikku alternatiivi.",
+            "ru": "Предложение G отвергает обсуждавшийся учёт времени и объясняет причину. Следующее «вместо этого» вводит добровольную альтернативу."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x1",
+          "explanation": {
+            "et": "Lause A pakub lahenduse omanike murele eseme seisukorra pärast. Järgnev „nende piltide põhjal“ eeldab enne üleandmist tehtud fotosid.",
+            "ru": "Предложение A предлагает решение проблемы сохранности вещей. Следующая фраза «на основании этих фотографий» предполагает снимки, сделанные до передачи."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x4",
+          "explanation": {
+            "et": "Lause D annab veebikontota osalejale võimaluse kasutada pabertabelit. Järgmises lauses selgitatakse, kuidas paberil olev teave veebinimekirja jõuab.",
+            "ru": "Предложение D даёт участнику без учётной записи возможность пользоваться бумажной таблицей. Далее объясняется, как сведения с бумаги переносятся в онлайн-список."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x8",
+          "explanation": {
+            "et": "Lause H lisab rahalisele ja praktilisele kasule sotsiaalse tulemuse. Just sõprussuhete tekkimine põhjendab järgnevat otsust hinnata ka suhtlust, mitte ainult laenutusi.",
+            "ru": "Предложение H добавляет к экономической и практической пользе социальный результат. Именно возникновение дружеских отношений объясняет решение оценивать общение, а не только число выдач."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x2",
+          "explanation": {
+            "et": "Lause B toob näite, miks üks ja sama korraldus ei pruugi kõikjal sobida: piirkondade vajadused erinevad. Seejärel sõnastatakse kõigile sobiv ühine põhimõte. Lause E jääb üle, sest esimeses lõigus öeldakse, et liikmemaksu ei kehtestatud ja seadmeid ühiselt ei ostetud; kohustusliku kuutasuga seadmete ostmine on sellega vastuolus.",
+            "ru": "Предложение B показывает, почему одинаковая система не подходит всем: потребности районов различаются. Далее формулируется общий принцип. Предложение E лишнее: в первом абзаце сказано, что членские взносы не вводились и оборудование совместно не закупалось; покупка за обязательные ежемесячные взносы этому противоречит."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people, project and figures invented. Independent linguistic and human review pending."
+  }
+}
