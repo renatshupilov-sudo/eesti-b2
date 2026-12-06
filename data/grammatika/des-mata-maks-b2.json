@@ -1,6 +1,6 @@
 {
   "id": "des-mata-maks-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "des-vorm, -mata ja -maks",
@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "{{g1}} rühmatööd jagasid üliõpilased omavahel kogemusi.",
+      "text": "Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -27,17 +27,17 @@
         {
           "id": "g1",
           "answers": [
-            "Tehes"
+            "tehes"
           ],
           "options": [
-            "Tehes",
-            "Tegemata",
-            "Tegemaks",
-            "Tehtud"
+            "tehes",
+            "tegemata",
+            "tegemaks",
+            "tehtud"
           ],
           "explanation": {
-            "et": "Tehes rühmatööd = kui üliõpilased tegid rühmatööd. Kogemusi jagati töö käigus.",
-            "ru": "Tehes rühmatööd = когда студенты выполняли групповую работу. Действия происходили одновременно."
+            "et": "Rühmatööd tehes = kui üliõpilased tegid rühmatööd. Kogemusi jagati töö käigus.",
+            "ru": "Rühmatööd tehes = когда студенты выполняли групповую работу. Действия происходили одновременно."
           },
           "references": [
             {
@@ -97,7 +97,7 @@
           ],
           "explanation": {
             "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid. des-vorm väljendab siin selgitamise viisi.",
-            "ru": "Kasutades näiteid = объясняя так, что учитель использовал примеры. Форма des обозначает способ действия."
+            "ru": "Учитель объяснял сложное понятие, используя примеры из жизни; des-форма показывает способ действия."
           },
           "references": [
             {
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "{{g7}} aega, otsustas komisjon pidada koosoleku veebi teel.",
+      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebi teel.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -216,8 +216,8 @@
             "Säästetud"
           ],
           "explanation": {
-            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. maks-vorm väljendab otsuse eesmärki.",
-            "ru": "Säästmaks aega = чтобы комиссия сэкономила время. Форма maks выражает цель решения."
+            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“.",
+            "ru": "Säästmaks aega = чтобы комиссия сэкономила время. Форма maks выражает цель решения. Форма -maks характерна для книжной речи; в разговоре естественнее «et aega säästa» или «aja säästmiseks» (чтобы сэкономить время)."
           },
           "references": [
             {
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "{{g8}} liikluskoormust, kavandab linn uut ühistranspordiliini.",
+      "text": "{{g8}} liikluskoormust kavandab linn uut ühistranspordiliini.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -246,8 +246,8 @@
             "Vähendamaks"
           ],
           "explanation": {
-            "et": "Vähendamaks liikluskoormust = selleks, et linn vähendaks liikluskoormust. Uus liin on kavandatud vahend eesmärgi saavutamiseks.",
-            "ru": "Vähendamaks liikluskoormust = чтобы город снизил транспортную нагрузку. Новый маршрут — средство достижения цели."
+            "et": "Vähendamaks liikluskoormust = selleks, et linn vähendaks liikluskoormust. Uus liin on kavandatud vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et liikluskoormust vähendada“ või „liikluskoormuse vähendamiseks“.",
+            "ru": "Vähendamaks liikluskoormust = чтобы город снизил транспортную нагрузку. Новый маршрут — средство достижения цели. Форма -maks характерна для книжной речи; в разговоре естественнее «et liikluskoormust vähendada» или «liikluskoormuse vähendamiseks» (чтобы снизить транспортную нагрузку)."
           },
           "references": [
             {
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "{{g9}} kõigile õppematerjalidele võrdset juurdepääsu, kavatseb kool avada tasuta digikeskkonna.",
+      "text": "{{g9}} kõigile õppematerjalidele võrdset juurdepääsu kavatseb kool avada tasuta digikeskkonna.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -276,8 +276,8 @@
             "Tagatud"
           ],
           "explanation": {
-            "et": "Tagamaks võrdset juurdepääsu = selleks, et kool tagaks kõigile õppematerjalidele võrdse juurdepääsu. Digikeskkonna avamine on vahend eesmärgi saavutamiseks.",
-            "ru": "Tagamaks võrdset juurdepääsu = чтобы школа обеспечила равный доступ ко всем учебным материалам. Открытие цифровой среды — средство достижения цели."
+            "et": "Tagamaks võrdset juurdepääsu = selleks, et kool tagaks kõigile õppematerjalidele võrdse juurdepääsu. Digikeskkonna avamine on vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et tagada võrdne juurdepääs“ või „võrdse juurdepääsu tagamiseks“.",
+            "ru": "Tagamaks võrdset juurdepääsu = чтобы школа обеспечила равный доступ ко всем учебным материалам. Открытие цифровой среды — средство достижения цели. Форма -maks характерна для книжной речи; в разговоре естественнее «et tagada võrdne juurdepääs» или «võrdse juurdepääsu tagamiseks» (чтобы обеспечить равный доступ)."
           },
           "references": [
             {
