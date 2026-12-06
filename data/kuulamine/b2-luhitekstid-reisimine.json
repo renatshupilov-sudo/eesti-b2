@@ -1,0 +1,190 @@
+{
+  "id": "b2-luhitekstid-reisimine",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Reisijate teated",
+    "ru": "Сообщения для путешественников"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз."
+  },
+  "skill": "kuulamine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-reisimine.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Teenindaja",
+      "C": "Reisija",
+      "D": "Giid"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head reisijad! Laupäevase rongi väljumisaeg ei muutu, kuid seoses jaama remondiga tuleb rongile minna tavapärase esimese perrooni asemel kolmandalt perroonilt. Jaama sissepääsu juures on töötajad, kes aitavad vajaduse korral õige tee leida. Piletit ei ole vaja ümber vahetada. Palume tulla jaama vähemalt viisteist minutit enne väljumist, sest ajutine jalakäijate tee on tavalisest pikem. Jaama kohvik on avatud, kuid ootesaal jääb remondi lõpuni suletuks. Kui reisite koos väikeste lastega, soovitame varuda veel pisut rohkem aega. Jaama töötajad ei saa rongi väljumist hilinevate reisijate pärast edasi lükata. Kõik muudatused on kirjas ka jaama elektroonilisel infotablool. Kui te ei leia oma rongi numbrit, küsige abi infolauast. Sealt saab vajaduse korral ka teavet järgmiste ühenduste kohta. Palun jälgige teateid kuni rongile minekuni. Täname teid mõistva suhtumise eest."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere! Helistan majutusasutusest seoses teie homse saabumisega. Tuba saab kasutada alates kella kolmest, kuid kui jõuate varem, võite kohvrid tasuta vastuvõttu jätta. Hommikusöök sisaldub hinnas. Kui soovite järgmisel hommikul enne söögisaali avamist lahkuda, tellige õhtul vastuvõtust kaasa pakitud hommikusöök. Me ei saa seda automaatselt kõigile varakult lahkuvatele külalistele valmistada, sest soovid on erinevad. Tellimuse esitamiseks piisab oma toa numbri ütlemisest."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Tahtsin pühapäeval saarele sõita, aga kuulsin, et ilm võib muutuda. Kas meie piletid lähevad kaotsi, kui laev ei välju?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kui vedaja reisi tühistab, saab pileti eest raha tagasi või valida uue väljumise. Kui aga otsustad ise koju jääda, kehtivad tavalised tagastustingimused. Mina ootaksin vedaja ametlikku kinnitust: nad saadavad muudatuse korral sõnumi. Kontrolli, et broneeringus oleks sinu praegune telefoninumber. Sadamasse pole enne kinnituse saamist vaja sõita."
+      },
+      {
+        "speaker": "D",
+        "text": "Neljas tekst. Tänase jalutuskäigu alguspunkt on endiselt turuplats. Vihma tõttu jätame ära vaateplatvormi külastuse ja veedame selle aja vanas raekojas, kus tutvume hoone ajalooga. Retke kestus ja hind ei muutu. Kaasa tasub võtta vihmakindel jope, sest osa teekonnast kulgeb siiski õues. Raekoja külastamiseks ei pea eraldi piletit ostma. Kui teil on liikumisega raskusi, rääkige sellest enne retke algust giidile, kes oskab soovitada sobivamat teed."
+      },
+      {
+        "speaker": "A",
+        "text": "Viies tekst. Lennujaama busside sõiduplaan muutub järgmisest esmaspäevast. Varahommikune buss hakkab väljuma kesklinnast kümme minutit varem, et reisijatel jääks rohkem aega turvakontrolliks. Õhtuste busside ajad jäävad samaks. Internetist varem ostetud piletid kehtivad ka uue sõiduplaani järgi, kuid palume kontrollida väljumisaega enne kodust lahkumist. Muudatus ei puuduta nädalavahetuse busse. Uus sõiduplaan on nähtav nii peatustes kui ka vedaja veebilehel. Küsimuste korral saab helistada infotelefonile tööpäeviti."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "a106622a27650c5aea8fb679f432d45dade0c15a8513c297849d9a982a82c2c9"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis muutub rongireisil?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Väljumisperroon."
+        },
+        {
+          "id": "b",
+          "text": "Väljumisaeg."
+        },
+        {
+          "id": "c",
+          "text": "Pileti hind."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Väljumisperroon.",
+        "ru": "Верный ответ: Väljumisperroon."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida tuleb teha, et saada varajane hommikusöök kaasa?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maksta lisatasu."
+        },
+        {
+          "id": "b",
+          "text": "Esitada eelmisel õhtul tellimus."
+        },
+        {
+          "id": "c",
+          "text": "Saabuda söögisaali varem."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Esitada eelmisel õhtul tellimus.",
+        "ru": "Верный ответ: Esitada eelmisel õhtul tellimus."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Millal saab reisija tühistatud sõidu eest raha tagasi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui reisija unustab telefoni."
+        },
+        {
+          "id": "b",
+          "text": "Alati, kui ilm halveneb."
+        },
+        {
+          "id": "c",
+          "text": "Kui vedaja reisi tühistab."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kui vedaja reisi tühistab.",
+        "ru": "Верный ответ: Kui vedaja reisi tühistab."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida muudetakse jalutuskäigul?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Üht külastuskohta."
+        },
+        {
+          "id": "b",
+          "text": "Retke kestust."
+        },
+        {
+          "id": "c",
+          "text": "Alguspunkti."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Üht külastuskohta.",
+        "ru": "Верный ответ: Üht külastuskohta."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Milliseid busse muudatus puudutab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõiki õhtuseid busse."
+        },
+        {
+          "id": "b",
+          "text": "Tööpäevade varahommikusi busse."
+        },
+        {
+          "id": "c",
+          "text": "Nädalavahetuse busse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tööpäevade varahommikusi busse.",
+        "ru": "Верный ответ: Tööpäevade varahommikusi busse."
+      }
+    }
+  ]
+}

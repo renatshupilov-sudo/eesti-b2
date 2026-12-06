@@ -1,0 +1,210 @@
+{
+  "id": "b2-intervjuu-toidujaatmed",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Toidujäätmete vähendamine",
+    "ru": "Сокращение пищевых отходов"
+  },
+  "instruction": {
+    "et": "Kuula intervjuud ja vali iga küsimuse puhul üks õige vastus. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте интервью и выберите по одному правильному ответу. Для тренировки слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-toidujaatmed.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Söökla juhataja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Täna räägime sellest, kuidas üks koolisöökla vähendas toidujäätmeid. Meiega on söökla juhataja. Kas alustasite sellest, et tegite portsjonid väiksemaks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, kõigepealt kaalusime nädala jooksul eraldi köögis tekkinud jäätmeid ja õpilaste taldrikutelt tagasi tulnud toitu. Tahtsime aru saada, millises etapis kõige rohkem toitu raisku läheb. Selgus, et suur osa ülejäägist tekkis juba enne serveerimist, sest köök lähtus iga päev registreeritud õpilaste arvust, kuigi tegelik sööjate arv kõikus märgatavalt. Üksnes väiksemate portsjonitega poleks seda probleemi lahendanud."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas te siis sööjate arvu täpsemalt ennustama hakkasite?"
+      },
+      {
+        "speaker": "B",
+        "text": "Leppisime õpetajatega kokku, et väljasõitudest ja muudest suurematest puudumistest teatatakse köögile eelmisel päeval. Lisaks võrdleme nüüd sama nädalapäeva varasemaid andmeid. Täpset arvu ei saa muidugi kunagi teada, seetõttu valmistame osa toidust alles lõunavaheaja jooksul. See nõuab töö ümberkorraldamist, kuid võimaldab reageerida tegelikule vajadusele. Me ei taha, et viimased sööjad jääksid valikuta."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas õpilased pidid samuti oma harjumusi muutma?"
+      },
+      {
+        "speaker": "B",
+        "text": "Pakkusime neile võimalust valida kahe portsjoni suuruse vahel. Väiksema portsjoni võtnud õpilane võib hiljem tasuta juurde küsida. Alguses arvati, et väiksem portsjon tähendab kokkuhoidu õpilaste arvelt, seepärast selgitasime klassides, et eesmärk on vältida söömata toidu äraviskamist. Mõne nädala pärast muutus juurde küsimine tavaliseks. Oluline oli, et kedagi ei häbistataks tema valiku pärast."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas mõõtmistulemused näitasid kohe suurt muutust?"
+      },
+      {
+        "speaker": "B",
+        "text": "Esimesel nädalal mitte. Menüü oli sel ajal tavalisest erinev ja tulemusi ei saanud varasemaga õiglaselt võrrelda. Alles kahe kuu andmed näitasid püsivamat langust. Eriti vähenes serveerimata jäänud toidu kogus. Taldrikujäätmete puhul oli muutus tagasihoidlikum, sest mõni roog ei meeldi endiselt kõigile. Seetõttu küsime õpilastelt regulaarselt tagasisidet, kuid ei loobu toitainete poolest vajalikest toitudest ainult populaarsuse tõttu."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas kokkuhoitud raha võimaldab nüüd odavamalt toitlustada?"
+      },
+      {
+        "speaker": "B",
+        "text": "Praegu kasutame seda pigem menüü mitmekesistamiseks. Ostame mõnikord kallimaid hooajalisi köögivilju ja katsetame uusi retsepte. Meie eesmärk ei ole vähendada toidu kvaliteeti, vaid kasutada olemasolevaid vahendeid mõistlikumalt. Samuti ei taha me tekitada muljet, et kogu vastutus lasub sööjatel. Köögi planeerimine on vähemalt sama tähtis."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida soovitaksite teistele koolidele, kes tahavad samasugust projekti alustada?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alustage mõõtmisest ja rääkige inimestega, kes iga päev toitu valmistavad. Ärge kopeerige meie lahendust üks ühele, sest koolide töökorraldus on erinev. Valige üks muudatus, mille mõju saate jälgida, ning andke sellele piisavalt aega. Kui tulemused on teada, jagage neid ka õpilastega. Nii näevad nad, et nende osalemisel on tegelik tähendus. Meie kogemus näitab, et püsiv muutus sünnib väikestest läbimõeldud sammudest. Samuti tasub enne alustamist kokku leppida, kes andmeid kogub ja kellele tulemusi tutvustatakse."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "978328e7a4471797450918f63b36ca816ab039be47e0c3785be67c422ef5f505"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Millest projekt algas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Jäätmete eraldi kaalumisest."
+        },
+        {
+          "id": "b",
+          "text": "Portsjonite vähendamisest."
+        },
+        {
+          "id": "c",
+          "text": "Menüü vahetamisest."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Jäätmete eraldi kaalumisest.",
+        "ru": "Верный ответ: Jäätmete eraldi kaalumisest."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas köök arvestab puudumistega?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Küsib igal hommikul vanematelt."
+        },
+        {
+          "id": "b",
+          "text": "Saab õpetajatelt eelnevalt teavet."
+        },
+        {
+          "id": "c",
+          "text": "Valmistab alati sama koguse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Saab õpetajatelt eelnevalt teavet.",
+        "ru": "Верный ответ: Saab õpetajatelt eelnevalt teavet."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida võib väiksema portsjoni valinud õpilane teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Süüa ainult järgmisel vahetunnil."
+        },
+        {
+          "id": "b",
+          "text": "Vahetada roa raha vastu."
+        },
+        {
+          "id": "c",
+          "text": "Tasuta juurde küsida."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Tasuta juurde küsida.",
+        "ru": "Верный ответ: Tasuta juurde küsida."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Millal ilmnes püsivam muutus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kahe kuu andmete põhjal."
+        },
+        {
+          "id": "b",
+          "text": "Esimesel päeval."
+        },
+        {
+          "id": "c",
+          "text": "Enne projekti algust."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kahe kuu andmete põhjal.",
+        "ru": "Верный ответ: Kahe kuu andmete põhjal."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Milleks kasutatakse kokkuhoitud raha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Õpilastele tagasimakseteks."
+        },
+        {
+          "id": "b",
+          "text": "Menüü mitmekesistamiseks."
+        },
+        {
+          "id": "c",
+          "text": "Söökla sulgemiseks."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Menüü mitmekesistamiseks.",
+        "ru": "Верный ответ: Menüü mitmekesistamiseks."
+      }
+    }
+  ]
+}

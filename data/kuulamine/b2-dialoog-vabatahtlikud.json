@@ -1,0 +1,214 @@
+{
+  "id": "b2-dialoog-vabatahtlikud",
+  "version": 1,
+  "type": "true-false",
+  "title": {
+    "et": "Vabatahtlikud kogukonnaaias",
+    "ru": "Волонтёры в общественном саду"
+  },
+  "instruction": {
+    "et": "Kuula vestlust ja otsusta, kas väited on õiged või valed. Harjutamisel kuula kaks korda.",
+    "ru": "Прослушайте беседу и определите, верны ли утверждения. Для тренировки слушайте дважды."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-vabatahtlikud.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Aia koordinaator",
+      "C": "Vabatahtlik"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast kogukonnasaatesse! Täna räägime aiast, mis rajati endisele tühjale krundile. Stuudios on aia koordinaator ja üks vabatahtlik. Kellele see aed mõeldud on?"
+      },
+      {
+        "speaker": "B",
+        "text": "Aed on avatud kõigile piirkonna elanikele, mitte ainult neile, kellel on varasem aianduskogemus. Krunt kuulub linnale, kuid aia igapäevast tegevust korraldab kohalik mittetulundusühing. Linn lubas maad kasutada kolmeks aastaks. Selle aja jooksul tahame näidata, et aed on piirkonnale kasulik ja et suudame selle eest ühiselt hoolitseda."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas iga osaleja saab oma peenra?"
+      },
+      {
+        "speaker": "B",
+        "text": "Osa peenraid on ühised, osa jagatakse hooajaks peredele. Isikliku peenra soovijad peavad esitama avalduse, sest kohti on piiratud arv. Ühiste peenarde juures saab aga kaasa lüüa ka ilma eelneva registreerimiseta. Saak jagatakse seal töötanud inimeste vahel ja osa viiakse kohaliku päevakeskuse kööki."
+      },
+      {
+        "speaker": "C",
+        "text": "Mina tulin alguses lihtsalt uudistama. Mul ei olnud kodus isegi lillepotti. Esimesel päeval näitas üks kogenum vabatahtlik, kuidas taimi kasta ja milliseid umbrohtusid eemaldada. Tööriistad olid kohapeal olemas, nii et ma ei pidanud midagi ostma. Hiljem hakkasin käima kord nädalas ja tutvusin inimestega, keda ma varem oma naabruskonnas ei tundnud."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas korraldate tööd siis, kui kõik soovivad tulla samal ajal?"
+      },
+      {
+        "speaker": "B",
+        "text": "Suuremateks töödeks, näiteks kevadiseks peenarde ettevalmistamiseks, koostame ajakava. Igapäevase kastmise jaoks on eraldi vabatahtlike nimekiri. Me ei nõua kõigilt kindlat tundide arvu, sest inimestel on erinevad võimalused. Kui keegi ei saa kokkulepitud ajal tulla, palume sellest varakult teada anda, et leiaksime asendaja."
+      },
+      {
+        "speaker": "C",
+        "text": "Mulle sobib just see paindlikkus. Mõnikord saan aidata ainult pool tundi. Talvel ma aias ei tööta, kuid osalen seemnete vahetamise õhtutel. Need toimuvad lähedal asuvas rahvamajas. Seal saab ka järgmise hooaja plaane arutada. Kõik tegevused ei eelda seega füüsilist tööd õues."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas aia rajamisel tekkis ka erimeelsusi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, mõned naabrid kartsid alguses õhtust müra. Leppisime kokku, et pärast kella üheksat õhtul üritusi ei korraldata. Samuti jätsime osa krundist vabaks, et seal saaks rahulikult istuda. Aia reeglid on sissepääsu juures nähtaval ja neid saab vajaduse korral ühisel koosolekul muuta."
+      },
+      {
+        "speaker": "A",
+        "text": "Millised on järgmise hooaja plaanid?"
+      },
+      {
+        "speaker": "B",
+        "text": "Soovime rajada kõrgemad peenrad inimestele, kellel on raske kummarduda. Selleks taotleme toetust, kuid rahastamisotsust veel ei ole. Samuti tahame koguda külastajate arvamusi, enne kui otsustame uute tegevuste üle. Meie jaoks on oluline, et aed ei muutuks väikese püsiva seltskonna kinniseks kohaks."
+      },
+      {
+        "speaker": "C",
+        "text": "Loodan, et järgmisel aastal tuleb juurde uusi inimesi. Minu jaoks on kõige väärtuslikum see, et saan õppida teistelt ja samal ajal midagi kasulikku teha. Saagi suurus ei ole ainus põhjus, miks ma tagasi tulen."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "6bf3b66905bbb46840e17ee96f3b6cf94ab4716355800dcd810d2dc5483a4ea8"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Aed on mõeldud ainult kogenud aednikele.",
+          "answer": false,
+          "explanation": {
+            "et": "Väide ei vasta kuuldule.",
+            "ru": "Утверждение не соответствует записи."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Krunt kuulub linnale.",
+          "answer": true,
+          "explanation": {
+            "et": "Väide vastab kuuldule.",
+            "ru": "Утверждение соответствует записи."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Linn lubas maad kasutada kolmeks aastaks.",
+          "answer": true,
+          "explanation": {
+            "et": "Väide vastab kuuldule.",
+            "ru": "Утверждение соответствует записи."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Kõik peenrad on isiklikud.",
+          "answer": false,
+          "explanation": {
+            "et": "Väide ei vasta kuuldule.",
+            "ru": "Утверждение не соответствует записи."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Ühiste peenarde juures saab töötada registreerimata.",
+          "answer": true,
+          "explanation": {
+            "et": "Väide vastab kuuldule.",
+            "ru": "Утверждение соответствует записи."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Osa saagist antakse päevakeskusele.",
+          "answer": true,
+          "explanation": {
+            "et": "Väide vastab kuuldule.",
+            "ru": "Утверждение соответствует записи."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Vabatahtlik pidi alguses tööriistad ostma.",
+          "answer": false,
+          "explanation": {
+            "et": "Väide ei vasta kuuldule.",
+            "ru": "Утверждение не соответствует записи."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Kõigil on kohustus töötada sama arv tunde.",
+          "answer": false,
+          "explanation": {
+            "et": "Väide ei vasta kuuldule.",
+            "ru": "Утверждение не соответствует записи."
+          }
+        },
+        {
+          "id": "s9",
+          "text": "Talvel toimuvad seemnete vahetamise õhtud.",
+          "answer": true,
+          "explanation": {
+            "et": "Väide vastab kuuldule.",
+            "ru": "Утверждение соответствует записи."
+          }
+        },
+        {
+          "id": "s10",
+          "text": "Pärast kella üheksat õhtul korraldatakse üritusi.",
+          "answer": false,
+          "explanation": {
+            "et": "Väide ei vasta kuuldule.",
+            "ru": "Утверждение не соответствует записи."
+          }
+        },
+        {
+          "id": "s11",
+          "text": "Kõrgemate peenarde rahastus on juba kinnitatud.",
+          "answer": false,
+          "explanation": {
+            "et": "Väide ei vasta kuuldule.",
+            "ru": "Утверждение не соответствует записи."
+          }
+        },
+        {
+          "id": "s12",
+          "text": "Enne uusi tegevusi soovitakse koguda arvamusi.",
+          "answer": true,
+          "explanation": {
+            "et": "Väide vastab kuuldule.",
+            "ru": "Утверждение соответствует записи."
+          }
+        }
+      ]
+    }
+  ]
+}
