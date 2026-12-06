@@ -1,0 +1,207 @@
+{
+  "id": "raamatukogu-kui-elutuba-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Raamatukogu kui linna elutuba (pikk artikkel)",
+    "ru": "Библиотека как гостиная города (длинная статья)"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C).",
+    "ru": "Прочитайте статью и выберите один правильный ответ на каждый вопрос (A, B или C)."
+  },
+  "skill": "lugemine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Raamatukogu, kus raamat ei ole enam ainus põhjus tulla",
+    "paragraphs": [
+      "Veel paarkümmend aastat tagasi oli raamatukogu koht, kus käidi raamatuid laenutamas ja kus valitses range vaikus. Täna võib ühe Lõuna-Eesti väikelinna raamatukokku sisse astudes kohata hoopis teistsugust pilti: lugemissaalis peetakse keelekohvikut, lastenurgas käib meisterdamise töötuba ning teisel korrusel õpib rühm pensionäre nutitelefoniga pangatoiminguid tegema. Raamatukogu direktori Helle Mäe sõnul ei ole see juhus, vaid teadlik valik.",
+      "„Laenutuste arv on meil viimase kümne aastaga vähenenud umbes kolmandiku võrra,“ tunnistab Mägi. „Alguses tekitas see meis ärevust, sest rahastus sõltub osaliselt just nendest numbritest. Siis aga hakkasime küsima, miks inimesed üldse raamatukokku tulevad. Selgus, et paljud ei otsi raamatut, vaid kohta, kus olla.“ Tema sõnul on väikelinnas vähe paiku, kuhu saab minna tasuta ja ilma kindla põhjuseta: kohvikus tuleb midagi osta, kaubanduskeskuses ei ole mõnus kaua viibida.",
+      "Nii hakkas raamatukogu end teadlikult kujundama linna ühiseks elutoaks. Ümberehituseks saadi raha kohalikult omavalitsuselt ja ühelt fondilt: osa riiuleid viidi hoidlasse ning nende asemele toodi diivanid ja suured lauad, mille taga saab koos töötada. Kõige rohkem vaidlusi tekitas otsus lubada lugemissaali kohvi kaasa võtta. Mõned kauaaegsed lugejad pidasid seda lugupidamatuks raamatute vastu ega varjanud oma pahameelt. Lõpuks leiti kompromiss: kohvi võib juua ainult suurte laudade ääres, mitte riiulite vahel, ja üksnes kaanega topsist.",
+      "Erilise tähelepanu all on noored. Pärast tunde on teisel korrusel avatud noortenurk, kus saab mängida lauamänge, teha kodutöid ja kasutada arvuteid. Mägi tunnistab, et alguses kartsid töötajad müra ja korratust, kuid noored on reegleid üldiselt järginud. „Kui neile näidata, et nad on oodatud, hoiavad nad ruumi ise korras,“ ütleb ta.",
+      "Kriitikat on tulnud ka mujalt. Kultuuriajakirjanik Toomas Rebane leiab, et raamatukogudel on oht muutuda universaalseks teenuskeskuseks, mis teeb kõike natuke, aga mitte midagi põhjalikult. „Raamatukogu põhiülesanne on tagada kõigile ligipääs teadmistele ja kirjandusele. Kui selle kõrval tegeletakse kõige muuga, tuleb jälgida, et peamine ei jääks tahaplaanile,“ hoiatab ta. Rebase hinnangul ei tohi unustada, et paljudele eakatele ja väikese sissetulekuga inimestele on raamatukogu endiselt ainus koht, kust uut kirjandust kätte saada.",
+      "Helle Mägi ei pea seda vastuoluks. Tema sõnul toovad üritused majja inimesi, kes muidu poleks raamatukogu uksest sisse astunud, ning osa neist hakkab hiljem ka raamatuid laenutama. Täpset arvu on raske mõõta, kuid näiteks keelekohviku osalejate seas on laenutused selgelt kasvanud, eriti lihtsustatud keeles kirjutatud eestikeelsete raamatute puhul, mida varem küsiti harva. Mägi lisab, et raamatukogu ei ole uute raamatute arvelt kokku hoidnud: komplekteerimise eelarve on jäänud samaks ning lugejate soove arvestatakse varasemast rohkem.",
+      "Muutus on mõjutanud ka töötajaid. Kui varem seisnes raamatukoguhoidja töö peamiselt kogude korrastamises ja lugejate nõustamises, siis nüüd tuleb osata korraldada üritusi, juhendada digioskuste kursusi ja vahel lihtsalt kuulata. „Mõni inimene tuleb siia, sest tal pole kellegagi rääkida,“ ütleb Mägi. Kõik töötajad ei ole uute ülesannetega kergesti kohanenud ning kaks kauaaegset töötajat on vahepeal ametist lahkunud.",
+      "Kas väikelinna raamatukogu tee sobib ka teistele, ei oska Mägi öelda. Suuremates linnades on kogukonnale avatud ruume rohkem ja raamatukogu roll võib seal olla teistsugune. Kolleegidel soovitab ta enne muudatusi kindlasti küsida kohalikelt elanikelt, mida nad raamatukogult ootavad, mitte teiste eeskuju pimesi kopeerida. Ühes on ta aga kindel: raamatukogu, mis ootab üksnes raamatusõpru, jääb peagi tühjaks."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks hakkas raamatukogu oma tegevust muutma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rahastajad nõudsid, et raamatukogu korraldaks rohkem üritusi."
+        },
+        {
+          "id": "b",
+          "text": "Selgus, et paljud külastajad otsivad eelkõige kohta, kus aega veeta."
+        },
+        {
+          "id": "c",
+          "text": "Linna kohvikud ja kaubanduskeskus olid suletud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 2: „paljud ei otsi raamatut, vaid kohta, kus olla“. Rahastust mainitakse, kuid keegi ei nõudnud üritusi; kohvikuid ei suletud.",
+        "ru": "Абзац 2: «многие ищут не книгу, а место, где побыть». Финансирование упоминается, но никто не требовал мероприятий; кафе не закрывали."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis tekitas ümberehituse juures kõige rohkem vastuseisu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "osa riiulite viimine hoidlasse"
+        },
+        {
+          "id": "b",
+          "text": "luba võtta lugemissaali kaasa jooke"
+        },
+        {
+          "id": "c",
+          "text": "mööbli ostmine omavalitsuse raha eest"
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 3: „Kõige rohkem vaidlusi tekitas otsus lubada lugemissaali kohvi kaasa võtta.“",
+        "ru": "Абзац 3: «Больше всего споров вызвало решение разрешить приносить кофе в читальный зал»."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mille pärast muretseb Toomas Rebane?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raamatukogu võib oma peamise ülesande kõrvale jätta."
+        },
+        {
+          "id": "b",
+          "text": "Raamatukogud ei paku eakatele piisavalt üritusi."
+        },
+        {
+          "id": "c",
+          "text": "Raamatukogu teenused võivad muutuda tasuliseks."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 5: ta hoiatab, et „peamine ei jääks tahaplaanile“. Eakaid mainib ta lugejatena, mitte ürituste sihtrühmana.",
+        "ru": "Абзац 5: он предупреждает, чтобы «главное не отошло на задний план». Пожилых он упоминает как читателей, а не как аудиторию мероприятий."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas suhtub Helle Mägi Rebase kriitikasse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta nõustub, et üritusi tuleks vähendada."
+        },
+        {
+          "id": "b",
+          "text": "Ta leiab, et üritused ja lugemine toetavad teineteist."
+        },
+        {
+          "id": "c",
+          "text": "Ta tunnistab, et laenutused on ürituste tõttu vähenenud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 6: ta ei pea seda vastuoluks: üritused toovad majja inimesi, kes hakkavad ka laenutama. Laenutuste vähenemist (lõik 2) ta üritustega ei seo.",
+        "ru": "Абзац 6: она не видит противоречия: мероприятия приводят людей, которые потом берут книги. Снижение выдачи (абзац 2) она с мероприятиями не связывает."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida öeldakse keelekohviku osalejate kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad laenutavad nüüd rohkem lihtsustatud keeles raamatuid."
+        },
+        {
+          "id": "b",
+          "text": "Nende arv on viimastel aastatel kahekordistunud."
+        },
+        {
+          "id": "c",
+          "text": "Nad eelistavad lugeda venekeelset kirjandust."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 6: laenutused on kasvanud „eriti lihtsustatud keeles kirjutatud eestikeelsete raamatute puhul“. Osalejate arvu ei mainita.",
+        "ru": "Абзац 6: выдача выросла «особенно по эстонским книгам на упрощённом языке». Число участников не упоминается."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Mida öeldakse raamatukogu töötajate kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Neilt oodatakse nüüd varasemast mitmekesisemaid oskusi."
+        },
+        {
+          "id": "b",
+          "text": "Kõik töötajad on uute ülesannetega rahul."
+        },
+        {
+          "id": "c",
+          "text": "Ürituste korraldamiseks on palgatud uued töötajad."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 7: lisaks kogude korrastamisele tuleb osata korraldada üritusi, juhendada kursusi ja kuulata. Kaks töötajat lahkus, uute palkamisest juttu ei ole.",
+        "ru": "Абзац 7: кроме работы с фондами нужно уметь проводить мероприятия, вести курсы и слушать. Двое сотрудников ушли, о найме новых не говорится."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Millise järelduse teeb Mägi artikli lõpus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõik raamatukogud peaksid järgima tema raamatukogu eeskuju."
+        },
+        {
+          "id": "b",
+          "text": "Külastajate säilitamiseks peab raamatukogu pakkuma enamat kui raamatud."
+        },
+        {
+          "id": "c",
+          "text": "Suurlinnades on kogukonnale avatud ruume vähem kui väikelinnas."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 8: „raamatukogu, mis ootab üksnes raamatusõpru, jääb peagi tühjaks“. Teistel soovitab ta mitte tema eeskuju kopeerida, vaid küsida kohalikelt; suurlinnades on ruume rohkem, mitte vähem.",
+        "ru": "Абзац 8: «библиотека, которая ждёт только любителей книг, скоро опустеет». Коллегам она советует не копировать её пример, а спросить местных жителей; в больших городах таких мест больше, а не меньше."
+      }
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}

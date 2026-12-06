@@ -35,6 +35,8 @@ export const EXERCISE_TYPES = [
   'matching',
   'paragraph-match',
   'paragraph-order',
+  'true-false',
+  'sentence-bank',
 ] as const;
 export type ExerciseType = (typeof EXERCISE_TYPES)[number];
 
@@ -187,6 +189,26 @@ const paragraphOrderItemSchema = z.object({
 });
 export type ParagraphOrderItem = z.infer<typeof paragraphOrderItemSchema>;
 
+/** Õige / vale (B2 listening task 4; practised on a reading passage until real audio exists). */
+const trueFalseItemSchema = z.object({
+  id: z.string().min(1),
+  statements: z.array(z.object({ id: z.string().min(1), text: z.string().min(1), answer: z.boolean(), ...feedbackFields })).min(2),
+});
+export type TrueFalseItem = z.infer<typeof trueFalseItemSchema>;
+
+/**
+ * Sentence bank (B2 reading task 4 per harno.ee): a text with {{gN}} markers and
+ * a lettered bank of sentences, one more than there are gaps. Bank order is the
+ * display order (A, B, C…), so authors list it mixed, not in gap order.
+ */
+const sentenceBankItemSchema = z.object({
+  id: z.string().min(1),
+  paragraphs: z.array(z.string().min(1)).min(1),
+  sentences: z.array(z.object({ id: z.string().min(1), text: z.string().min(1) })).min(3),
+  gaps: z.array(z.object({ id: z.string().min(1), answer: z.string().min(1), ...feedbackFields })).min(2),
+});
+export type SentenceBankItem = z.infer<typeof sentenceBankItemSchema>;
+
 const passageSchema = z.object({
   title: z.string().min(1),
   paragraphs: z.array(z.string().min(1)).min(1),
@@ -224,6 +246,8 @@ export const exerciseSchema = z.discriminatedUnion('type', [
   z.object({ ...baseExercise, type: z.literal('matching'), items: z.array(matchingItemSchema).min(1) }),
   z.object({ ...baseExercise, type: z.literal('paragraph-match'), items: z.array(paragraphMatchItemSchema).min(1) }),
   z.object({ ...baseExercise, type: z.literal('paragraph-order'), items: z.array(paragraphOrderItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('true-false'), items: z.array(trueFalseItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('sentence-bank'), items: z.array(sentenceBankItemSchema).min(1) }),
 ]);
 
 export type Exercise = z.infer<typeof exerciseSchema>;

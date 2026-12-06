@@ -137,6 +137,8 @@ export const et = {
   matching: { choose: '— vali —', instructionsSr: 'Vali igale sõnale vaste rippmenüüst.' },
   paragraphMatch: { choose: '— lõik —', paragraph: 'Lõik', instructionsSr: 'Vali iga väite juurde lõik, kus see on öeldud. Ühte lõiku võib valida mitu korda.' },
   paragraphOrder: { choose: '— koht —', position: 'Koht tekstis', fixed: 'Teksti algus', instructionsSr: 'Vali igale lõigule tema koht tekstis. Esimene lõik on juba paigas.' },
+  trueFalse: { true: 'Õige', false: 'Vale', instructionsSr: 'Otsusta iga väite kohta, kas see on teksti põhjal õige või vale.' },
+  sentenceBank: { bank: 'Laused', choose: '— lause —', gapLabel: 'Lünk {n}', sentence: 'Lause', instructionsSr: 'Vali igasse lünka sobiv lause. Üks lause jääb üle.' },
   mistakes: {
     title: 'Minu vead',
     intro: 'Siin on sinu valed vastused. Kui teed harjutuse uuesti ja vastad õigesti, märgitakse viga parandatuks.',
@@ -203,6 +205,8 @@ export const et = {
     matching: 'Sobitamine',
     'paragraph-match': 'Lõigud ja väited',
     'paragraph-order': 'Lõikude järjekord',
+    'true-false': 'Õige või vale',
+    'sentence-bank': 'Laused lünkadesse',
   },
   review: {
     draft: 'Mustand',

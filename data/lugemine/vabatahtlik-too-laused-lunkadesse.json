@@ -1,0 +1,148 @@
+{
+  "id": "vabatahtlik-too-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Miks inimesed teevad tasuta tööd?",
+    "ru": "Почему люди работают бесплатно?"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее."
+  },
+  "skill": "lugemine",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Eestis tegeleb vabatahtliku tööga märkimisväärne osa täiskasvanutest, kuigi paljud neist ei nimeta seda nii. {{g1}} Vabatahtlikkuse alla kuulub aga iga tegevus, mida tehakse omal vabal tahtel ja tasu saamata teiste inimeste, looduse või ühiskonna heaks. Nii võib vabatahtlik olla nii loomade varjupaigas abiline kui ka spordivõistlusel kohtunik.",
+        "Uurijad on vabatahtlike motiive aastaid kaardistanud. {{g2}} Noorte puhul lisandub sageli veel üks põhjus: soov saada töökogemust, mida saab hiljem CV-sse kirjutada. Tööandjad hindavad sellist kogemust üha enam, sest see näitab algatusvõimet ja oskust meeskonnas töötada. Mõni tuleb vabatahtlikuks ka selleks, et leida uusi tuttavaid või proovida midagi, millega igapäevatöös kokku ei puutu.",
+        "Vabatahtlik töö ei ole siiski ainult ühepoolne andmine. {{g3}} Mitmed uuringud on näidanud, et regulaarselt vabatahtlikuna tegutsevad inimesed tunnevad end vähem üksikuna ja hindavad oma elukvaliteeti kõrgemaks. {{g4}} Vabatahtlik töö annab neile põhjuse kodust välja minna ja tunda end taas vajalikuna.",
+        "Organisatsioonide jaoks ei ole vabatahtlike kaasamine aga sugugi tasuta. {{g5}} Kui uus abiline jäetakse esimestel nädalatel omapäi, kaob tal kiiresti motivatsioon ning ta ei tule enam tagasi. Seetõttu on paljud ühingud määranud vabatahtlike koordinaatori, kelle ülesanne on uusi inimesi juhendada ja nendega ühendust hoida. Hea koordinaator teab, milliseid ülesandeid keegi teha tahab, ja oskab õigel ajal tänada.",
+        "Viimastel aastatel on levinud uus vorm – lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
+        "Vabatahtlikku tööd korraldavate organisatsioonide esindajad loodavad, et riik ja omavalitsused hakkavad seda rohkem väärtustama. {{g8}} Lõppude lõpuks on just vabatahtlikud need, kes sageli täidavad lüngad, mida avalik sektor ei jõua katta."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Paljud vabatahtlikud ütlevad, et saavad vastu rohkem, kui ise annavad."
+        },
+        {
+          "id": "x2",
+          "text": "Nende sõnul ei pea tunnustus olema rahaline: sageli piisab avalikust tänust või võimalusest osaleda tasuta koolitusel."
+        },
+        {
+          "id": "x3",
+          "text": "Naabri muru niitmist või külaseltsi talgutel osalemist peetakse lihtsalt heaks tavaks, mitte tööks."
+        },
+        {
+          "id": "x4",
+          "text": "Organisatsioonidele tähendab see aga lisatööd, sest iga kord tuleb leida ja juhendada uusi abilisi."
+        },
+        {
+          "id": "x5",
+          "text": "Kõige sagedamini nimetatakse soovi olla kasulik ning tunda, et oma tegevusega saab midagi muuta."
+        },
+        {
+          "id": "x6",
+          "text": "Seepärast maksavad paljud ühingud vabatahtlikele nende töö eest väikest töötasu."
+        },
+        {
+          "id": "x7",
+          "text": "Vabatahtlikke tuleb leida, välja õpetada ja nende tegevust korraldada, mis nõuab nii aega kui ka raha."
+        },
+        {
+          "id": "x8",
+          "text": "Eriti suur on see mõju eakatele, kelle suhtlusringkond on pärast pensionile jäämist ahenenud."
+        },
+        {
+          "id": "x9",
+          "text": "Inimene ei seo end pikemaks ajaks, vaid osaleb näiteks ühel heakorrapäeval või aitab korraldada ühte festivali."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x3",
+          "explanation": {
+            "et": "Lause C toob näited tegevustest, mida inimesed ei pea tööks; järgmine lause algab vastandava „aga“-ga.",
+            "ru": "Предложение C приводит примеры занятий, которые люди не считают работой; следующее предложение начинается с противительного «aga»."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x5",
+          "explanation": {
+            "et": "Lause E nimetab motiivi; järgmine lause räägib „veel ühest põhjusest“.",
+            "ru": "Предложение E называет мотив; следующее говорит «ещё об одной причине»."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x1",
+          "explanation": {
+            "et": "Lause A jätkab mõtet, et vabatahtlik töö ei ole ühepoolne andmine.",
+            "ru": "Предложение A продолжает мысль, что волонтёрство не одностороннее отдавание."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x8",
+          "explanation": {
+            "et": "Lause H „see mõju“ viitab eelmises lauses kirjeldatud uuringute tulemustele.",
+            "ru": "«Это влияние» в предложении H отсылает к результатам исследований из предыдущего предложения."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x7",
+          "explanation": {
+            "et": "Lause G selgitab, miks vabatahtlike kaasamine „ei ole tasuta“: see nõuab aega ja raha.",
+            "ru": "Предложение G объясняет, почему привлечение волонтёров «не бесплатно»: нужны время и деньги."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x9",
+          "explanation": {
+            "et": "Lause I kirjeldab episoodilist vabatahtlikku tööd; järgmine lause nimetab seda „paindlikkuseks“.",
+            "ru": "Предложение I описывает эпизодическое волонтёрство; следующее называет это «гибкостью»."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x4",
+          "explanation": {
+            "et": "Lause D vastandab: inimestele sobib, organisatsioonidele tähendab „aga“ lisatööd.",
+            "ru": "Предложение D противопоставляет: людям удобно, а организациям «же» это дополнительная работа."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x2",
+          "explanation": {
+            "et": "Lause B „Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Lause F (töötasu) jääb üle: see on vastuolus vabatahtliku töö määratlusega lõigus 1.",
+            "ru": "«По их словам» в B отсылает к представителям организаций и продолжает тему признания. Предложение F (зарплата) лишнее: оно противоречит определению волонтёрства в абзаце 1."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}
