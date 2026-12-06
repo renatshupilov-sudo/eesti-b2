@@ -60,7 +60,7 @@
     },
     {
       "id": "q2",
-      "prompt": "Ametiühing otsustas esialgu tööandjale mitte ___, vaid esitada põhjendatud ettepanekud ja alustada läbirääkimisi.",
+      "prompt": "Ametiühing otsustas esialgu tööandjat mitte ähvardada streigiga ega talle muul viisil ___, vaid alustada rahulikke läbirääkimisi.",
       "options": [
         {
           "id": "a",
@@ -92,7 +92,7 @@
     },
     {
       "id": "q3",
-      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___, et kogu kokkulepitud töömaht jõutaks siiski lõpule viia.",
+      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___, et kogu kokkulepitud töö jõutaks siiski lõpule viia.",
       "options": [
         {
           "id": "a",
@@ -156,7 +156,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Juht lubas töötajate vastuväiteid enne otsuse langetamist ___, selle asemel et need kohe tagasi lükata.",
+      "prompt": "Juht lubas enne otsustamist töötajate vastuväiteid ___, hinnates nende poolt- ja vastuargumente, ilma et ta võtaks kohe seisukoha.",
       "options": [
         {
           "id": "a",
@@ -172,7 +172,7 @@
         },
         {
           "id": "d",
-          "text": "rangelt kontrollida"
+          "text": "ümber lükata"
         }
       ],
       "correct": "a",
@@ -220,7 +220,7 @@
     },
     {
       "id": "q7",
-      "prompt": "Uut süsteemi kasutusele võttes tuleb töötajatele muudatuse eesmärk arusaadavalt ___, et ei tekiks asjatuid arusaamatusi.",
+      "prompt": "Uut süsteemi kasutusele võttes tuleb töötajatele muudatuse eesmärk ___, et vältida asjatuid arusaamatusi.",
       "options": [
         {
           "id": "a",
@@ -252,7 +252,7 @@
     },
     {
       "id": "q8",
-      "prompt": "Kuna sõltumatu eksperdi arvamus polnud veel saabunud, otsustas komisjon lõpliku otsuse ___.",
+      "prompt": "Kuna sõltumatu eksperdi arvamus polnud veel saabunud, otsustas komisjon lõpliku otsuse ___ ja tulla küsimuse juurde tagasi järgmisel koosolekul.",
       "options": [
         {
           "id": "a",
@@ -273,7 +273,7 @@
       ],
       "correct": "d",
       "explanation": {
-        "et": "Otsust edasi lükkama tähendab otsustamist hilisemaks jätma. Komisjoni jaoks puudus veel oluline teave.",
+        "et": "Otsust edasi lükkama tähendab jätta otsuse tegemine hilisemaks. Komisjoni jaoks puudus veel oluline teave.",
         "ru": "Отложить решение — otsust edasi lükkama. Комиссии ещё не хватало заключения эксперта."
       },
       "references": [
