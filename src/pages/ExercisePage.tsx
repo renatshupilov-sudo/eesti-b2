@@ -1,7 +1,7 @@
 import { useMemo, useState, type ComponentType } from 'react';
 import type { Exercise } from '../types/content';
 import { getExercise } from '../services/content';
-import { evaluateExercise, summarize, type Responses, type SlotResult } from '../engine/evaluate';
+import { evaluateExercise, paragraphLabel, summarize, type Responses, type SlotResult } from '../engine/evaluate';
 import { exerciseViews } from '../exercises/registry';
 import type { ExerciseViewProps } from '../exercises/types';
 import { useAppState } from '../hooks/useAppState';
@@ -61,9 +61,16 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
         <Card>
           <h2 className="mb-3 text-xl font-semibold" lang="et">{exercise.passage.title}</h2>
           <div className="space-y-3 text-lg leading-relaxed" lang="et">
-            {exercise.passage.paragraphs.map((p, i) => (
-              <p key={i}>{p}</p>
-            ))}
+            {exercise.passage.paragraphs.map((p, i) =>
+              exercise.type === 'paragraph-match' ? (
+                <p key={i} data-testid={`passage-paragraph-${i + 1}`}>
+                  <strong className="mr-2" aria-label={`${t.paragraphMatch.paragraph} ${paragraphLabel(i + 1)}`}>{paragraphLabel(i + 1)}</strong>
+                  {p}
+                </p>
+              ) : (
+                <p key={i}>{p}</p>
+              ),
+            )}
           </div>
         </Card>
       )}

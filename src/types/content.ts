@@ -33,6 +33,8 @@ export const EXERCISE_TYPES = [
   'fill-gaps',
   'sentence-builder',
   'matching',
+  'paragraph-match',
+  'paragraph-order',
 ] as const;
 export type ExerciseType = (typeof EXERCISE_TYPES)[number];
 
@@ -167,6 +169,24 @@ const matchingItemSchema = z.object({
 });
 export type MatchingItem = z.infer<typeof matchingItemSchema>;
 
+/** Statement ↔ paragraph (B2 reading task 2). `paragraph` is 1-based in exercise.passage. */
+const paragraphMatchItemSchema = z.object({
+  id: z.string().min(1),
+  statements: z
+    .array(z.object({ id: z.string().min(1), text: z.string().min(1), paragraph: z.number().int().positive(), ...feedbackFields }))
+    .min(2),
+});
+export type ParagraphMatchItem = z.infer<typeof paragraphMatchItemSchema>;
+
+/** Restore paragraph order (B2 reading task 4). `paragraphs` are listed in the correct order. */
+const paragraphOrderItemSchema = z.object({
+  id: z.string().min(1),
+  /** Shown first and not asked: gives the learner a starting point. */
+  fixedFirst: z.boolean().default(true),
+  paragraphs: z.array(z.object({ id: z.string().min(1), text: z.string().min(1), ...feedbackFields })).min(3),
+});
+export type ParagraphOrderItem = z.infer<typeof paragraphOrderItemSchema>;
+
 const passageSchema = z.object({
   title: z.string().min(1),
   paragraphs: z.array(z.string().min(1)).min(1),
@@ -202,6 +222,8 @@ export const exerciseSchema = z.discriminatedUnion('type', [
   z.object({ ...baseExercise, type: z.literal('multiple-choice'), items: z.array(mcItemSchema).min(1) }),
   z.object({ ...baseExercise, type: z.literal('sentence-builder'), items: z.array(sentenceItemSchema).min(1) }),
   z.object({ ...baseExercise, type: z.literal('matching'), items: z.array(matchingItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('paragraph-match'), items: z.array(paragraphMatchItemSchema).min(1) }),
+  z.object({ ...baseExercise, type: z.literal('paragraph-order'), items: z.array(paragraphOrderItemSchema).min(1) }),
 ]);
 
 export type Exercise = z.infer<typeof exerciseSchema>;

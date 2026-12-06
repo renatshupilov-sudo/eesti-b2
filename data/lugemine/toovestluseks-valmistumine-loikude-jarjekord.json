@@ -1,0 +1,87 @@
+{
+  "id": "toovestluseks-valmistumine-loikude-jarjekord",
+  "version": 1,
+  "type": "paragraph-order",
+  "title": {
+    "et": "Kuidas valmistuda töövestluseks",
+    "ru": "Как подготовиться к собеседованию"
+  },
+  "instruction": {
+    "et": "Lõigud on segamini. Esimene lõik on paigas. Vali igale ülejäänud lõigule tema koht tekstis (2–6).",
+    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Выберите для каждого остального абзаца его место в тексте (2–6)."
+  },
+  "skill": "lugemine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "fixedFirst": true,
+      "paragraphs": [
+        {
+          "id": "p1",
+          "text": "Töövestlus on paljudele pingeline kogemus. Hea ettevalmistus aitab aga närvilisust vähendada ja jätta tööandjale usaldusväärse mulje.",
+          "explanation": {
+            "et": "Sissejuhatus: nimetab teema ja eesmärgi.",
+            "ru": "Вступление: называет тему и цель."
+          }
+        },
+        {
+          "id": "p2",
+          "text": "Kõigepealt tasub põhjalikult tutvuda ettevõttega. Uuri, millega firma tegeleb, kes on tema kliendid ja millised uudised on temast viimasel ajal ilmunud. Nii saad vestluse ajal näidata, et oled huvitatud just sellest töökohast.",
+          "explanation": {
+            "et": "„Kõigepealt“ näitab esimest sammu.",
+            "ru": "«Kõigepealt» (прежде всего) указывает на первый шаг."
+          }
+        },
+        {
+          "id": "p3",
+          "text": "Seejärel loe veel kord läbi töökuulutus. Märgi üles nõuded, mida tööandja kandidaadilt ootab, ning mõtle iga nõude juurde konkreetne näide oma varasemast kogemusest.",
+          "explanation": {
+            "et": "„Seejärel“ jätkab eelmist sammu.",
+            "ru": "«Seejärel» (затем) продолжает предыдущий шаг."
+          }
+        },
+        {
+          "id": "p4",
+          "text": "Kui näited on valmis, harjuta vastamist valjusti. Palu sõbral või pereliikmel esitada sulle tavapäraseid küsimusi, näiteks miks soovid töökohta vahetada või millised on sinu nõrgad küljed.",
+          "explanation": {
+            "et": "„Kui näited on valmis“ viitab eelmise lõigu näidetele.",
+            "ru": "«Когда примеры готовы» отсылает к примерам из предыдущего абзаца."
+          }
+        },
+        {
+          "id": "p5",
+          "text": "Vestluse päeval jõua kohale mõni minut varem. Hilinemine jätab halva mulje isegi siis, kui põhjus on mõistetav, näiteks ummik või hilinenud buss.",
+          "explanation": {
+            "et": "„Vestluse päeval“: ettevalmistus on lõppenud, algab vestluse päev.",
+            "ru": "«Vestluse päeval» (в день собеседования): подготовка закончена."
+          }
+        },
+        {
+          "id": "p6",
+          "text": "Pärast vestlust saada lühike tänukiri. Selles võid veel kord rõhutada, miks sobid sellele ametikohale. Paljud kandidaadid jätavad selle sammu vahele, seega aitab see sul teistest eristuda.",
+          "explanation": {
+            "et": "„Pärast vestlust“: viimane samm.",
+            "ru": "«Pärast vestlust» (после собеседования): последний шаг."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}

@@ -104,6 +104,26 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
         }
       }
       break;
+    case 'paragraph-match': {
+      const n = ex.passage?.paragraphs.length ?? 0;
+      if (n === 0) err('paragraph-match needs a passage');
+      if (n > 26) err('paragraph-match supports at most 26 paragraphs');
+      for (const item of ex.items) {
+        for (const d of dupes(item.statements.map((s) => s.id))) err(`${item.id}: duplicate statement id "${d}"`);
+        for (const d of dupes(item.statements.map((s) => s.text.toLocaleLowerCase('et')))) err(`${item.id}: duplicate statement "${d}"`);
+        for (const s of item.statements)
+          if (s.paragraph > n) err(`${item.id}/${s.id}: paragraph ${s.paragraph} does not exist (passage has ${n})`);
+      }
+      break;
+    }
+    case 'paragraph-order':
+      // A passage would show the correct order and give the answers away.
+      if (ex.passage) err('paragraph-order must not have a passage');
+      for (const item of ex.items) {
+        for (const d of dupes(item.paragraphs.map((p) => p.id))) err(`${item.id}: duplicate paragraph id "${d}"`);
+        if (dupes(item.paragraphs.map((p) => p.text.toLocaleLowerCase('et'))).length > 0) err(`${item.id}: duplicate paragraph text`);
+      }
+      break;
     case 'matching':
       for (const item of ex.items) {
         for (const d of dupes(item.pairs.map((p) => p.id))) err(`${item.id}: duplicate pair id "${d}"`);

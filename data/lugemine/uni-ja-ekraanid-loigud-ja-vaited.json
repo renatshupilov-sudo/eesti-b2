@@ -1,0 +1,111 @@
+{
+  "id": "uni-ja-ekraanid-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Uni ja ekraanid",
+    "ru": "Сон и экраны"
+  },
+  "instruction": {
+    "et": "Loe teksti. Millises lõigus (A–E) on öeldud iga väide? Ühte lõiku võib valida mitu korda.",
+    "ru": "Прочитайте текст. В каком абзаце (A–E) говорится каждое утверждение? Один абзац можно выбрать несколько раз."
+  },
+  "skill": "lugemine",
+  "topic": "tervis",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Uni ja ekraanid",
+    "paragraphs": [
+      "Üha rohkem inimesi kasutab nutitelefoni veel viimasel minutil enne magamaminekut. Uuringute järgi teeb seda iga teine täiskasvanu ja peaaegu kõik noored. Arstid peavad seda üheks põhjuseks, miks paljud magavad halvemini kui varem.",
+      "Ekraanilt tulev sinine valgus annab ajule märku, et on veel päev. Seetõttu hakkab organism unehormooni melatoniini tootma hiljem ja uinumine võtab kauem aega. Mõju on suurem siis, kui ekraan on silmadele lähedal ja toas on muidu pime.",
+      "Valgus ei ole siiski ainus probleem. Sotsiaalmeedia ja uudised hoiavad meelt erksana: üks huvitav video viib järgmiseni ning plaanitud viis minutit venib tunniks. Ka tööga seotud kirjad võivad tekitada muret, mis ei lase lõõgastuda.",
+      "Unearstid soovitavad lõpetada ekraanide kasutamise vähemalt tund enne voodisse minekut. Telefoni võiks laadida teises toas ja äratuskellana kasutada tavalist kella. Kes ei suuda õhtul ilma telefonita, võiks vähemalt vähendada ekraani heledust ja lülitada välja teavitused.",
+      "Kõik eksperdid ei pea ekraane siiski peasüüdlaseks. Mõne teadlase arvates magavad inimesed halvasti eelkõige stressi ja ebaregulaarse päevarežiimi tõttu, telefon on aga lihtsalt see, millega unetut aega täidetakse."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Ekraani kasutamine lükkab edasi organismi loomuliku unehormooni tootmise.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: organism hakkab melatoniini tootma hiljem.",
+            "ru": "Абзац B: организм начинает вырабатывать мелатонин позже."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Probleem ei ole ainult valguses, vaid ka selles, mida ekraanilt vaadatakse.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „Valgus ei ole siiski ainus probleem“ – sotsiaalmeedia ja uudised hoiavad meelt erksana.",
+            "ru": "Абзац C: «свет — не единственная проблема»: соцсети и новости не дают успокоиться."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Mõnede teadlaste meelest ei ole telefon halva une peamine põhjus.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: halva une põhjus on eelkõige stress ja ebaregulaarne päevarežiim.",
+            "ru": "Абзац E: причина плохого сна прежде всего стресс и нерегулярный режим дня."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Telefoni võiks öösel hoida väljaspool magamistuba.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: „Telefoni võiks laadida teises toas“.",
+            "ru": "Абзац D: «телефон можно заряжать в другой комнате»."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Enne uinumist vaatavad ekraani eriti sageli noored.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: seda teeb „peaaegu kõik noored“.",
+            "ru": "Абзац A: это делают «почти все молодые люди»."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Lühikeseks plaanitud sirvimine võib venida palju pikemaks.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „plaanitud viis minutit venib tunniks“. Lõiku C saab kasutada kaks korda.",
+            "ru": "Абзац C: «запланированные пять минут растягиваются на час». Абзац C используется дважды."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Kui telefonist loobuda ei saa, aitab ka teavituste väljalülitamine.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: kes ei suuda ilma telefonita, võiks lülitada välja teavitused. Lõiku D saab kasutada kaks korda.",
+            "ru": "Абзац D: тем, кто не может без телефона, стоит отключить уведомления. Абзац D используется дважды."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}

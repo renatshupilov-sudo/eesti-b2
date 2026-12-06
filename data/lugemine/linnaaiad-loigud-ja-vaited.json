@@ -1,0 +1,121 @@
+{
+  "id": "linnaaiad-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Köögiviljad kortermaja hoovis",
+    "ru": "Овощи во дворе многоквартирного дома"
+  },
+  "instruction": {
+    "et": "Loe teksti. Millises lõigus (A–F) on öeldud iga väide? Ühte lõiku võib valida mitu korda.",
+    "ru": "Прочитайте текст. В каком абзаце (A–F) говорится каждое утверждение? Один абзац можно выбрать несколько раз."
+  },
+  "skill": "lugemine",
+  "topic": "linn-ja-maa",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Köögiviljad kortermaja hoovis",
+    "paragraphs": [
+      "Veel kümme aastat tagasi oli Tallinna kortermajade hoovides peamiselt muru ja parkimiskohti. Nüüd võib paljudes neist näha peenrakaste, kus kasvavad salat, redis ja maitsetaimed. Linnaaiandus on muutunud populaarseks eriti noorte perede seas, kes soovivad, et lapsed näeksid, kust toit tegelikult tuleb.",
+      "Ühise aia rajamine algab tavaliselt korteriühistu koosolekust. Kõik elanikud ei pruugi mõttest vaimustuses olla: mõni kardab, et peenrad muudavad hoovi korratuks, teine muretseb kulude pärast. Seepärast soovitavad kogenud aednikud alustada väikesest katsest – kahe-kolme kastiga, mille eest vastutavad kindlad inimesed.",
+      "Kulud ei ole siiski suured. Puidust kasti saab ehitada ise, mulda müüakse aianduskauplustes ja seemned on odavad. Kõige rohkem kulub hoopis aega. Taimi tuleb kasta, umbrohtu kitkuda ja saaki õigel ajal korjata. Kui suvel lähevad kõik puhkusele, võib terve töö mõne nädalaga raisku minna.",
+      "Aiandusega tegelevad inimesed räägivad sageli, et kõige väärtuslikum ei ole saak, vaid suhtlemine. Naabrid, kes varem trepikojas vaid noogutasid, vahetavad nüüd seemneid ja nõuandeid. Mõnes majas korraldatakse sügisel ühine saagipidu, kuhu igaüks toob midagi oma peenralt.",
+      "Teadlased hoiatavad aga, et linnas kasvatatud köögiviljad ei pruugi alati olla puhtad. Suure liiklusega tänavate ääres võib pinnases olla raskmetalle. Seetõttu tasub kasutada poest ostetud mulda ja paigutada kastid teest võimalikult kaugele. Lehtköögivilju soovitatakse enne söömist põhjalikult pesta.",
+      "Ka linnavalitsus on hakanud linnaaiandust toetama. Mõnes linnaosas saab taotleda väikest toetust peenrakastide ostmiseks ning tühjadele kruntidele on rajatud kogukonnaaedu. Ametnike sõnul aitavad rohelised hoovid ka vihmavett paremini kinni pidada ja suvist kuumust leevendada."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Mõned elanikud kardavad, et hoov ei näe pärast peenarde rajamist enam korras välja.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: „mõni kardab, et peenrad muudavad hoovi korratuks“.",
+            "ru": "Абзац B: «некоторые боятся, что грядки сделают двор неопрятным»."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Aiapidamisel on suurim kulu hoopis aeg, mitte raha.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „Kulud ei ole siiski suured … Kõige rohkem kulub hoopis aega.“",
+            "ru": "Абзац C: «Расходы невелики … больше всего уходит именно времени»."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Linnas kasvanud köögiviljad võivad sisaldada kahjulikke aineid.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: pinnases võib olla raskmetalle, köögiviljad ei pruugi olla puhtad.",
+            "ru": "Абзац E: в почве могут быть тяжёлые металлы, овощи не всегда чистые."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Ühine aed on toonud naabrid üksteisele lähemale.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: naabrid, kes varem vaid noogutasid, vahetavad nüüd seemneid ja nõuandeid.",
+            "ru": "Абзац D: соседи, которые раньше только кивали друг другу, теперь обмениваются семенами и советами."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Aiandajad võivad omavalitsuselt raha taotleda.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: „saab taotleda väikest toetust peenrakastide ostmiseks“.",
+            "ru": "Абзац F: «можно подать заявку на небольшое пособие для покупки грядочных ящиков»."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Paljud vanemad tahavad lastele näidata, kust toit pärit on.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: noored pered soovivad, „et lapsed näeksid, kust toit tegelikult tuleb“.",
+            "ru": "Абзац A: молодые семьи хотят, «чтобы дети видели, откуда на самом деле берётся еда»."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Kui taimede eest suvel keegi ei hoolitse, võib saak hävida.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: kui kõik lähevad puhkusele, „võib terve töö mõne nädalaga raisku minna“. Lõiku C saab kasutada kaks korda.",
+            "ru": "Абзац C: если все уедут в отпуск, «вся работа может за несколько недель пропасть». Абзац C используется дважды."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Haljastus aitab linnas leevendada ilmastiku mõju.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: rohelised hoovid peavad vihmavett kinni ja leevendavad suvist kuumust. Lõiku F saab kasutada kaks korda.",
+            "ru": "Абзац F: зелёные дворы задерживают дождевую воду и смягчают летнюю жару. Абзац F используется дважды."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}
