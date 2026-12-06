@@ -220,8 +220,8 @@ describe('app shell', () => {
   it('listening page has no fake player', () => {
     const { container } = renderApp('/kuulamine');
     expect(container.querySelector('audio, video, iframe')).toBeNull();
-    // Until someone has listened to a real ERR segment there are no tasks, and never an embedded player.
-    expect(screen.getByTestId('kuulamine-empty')).toBeInTheDocument();
+    // The overview lists published listening tasks (machine-voiced, human-checked); players live on the exercise page only.
+    expect(screen.queryByTestId('kuulamine-empty')).toBeNull();
     expect(screen.getByText(/Kuidas kuulamisharjutused on tehtud/)).toBeInTheDocument();
   });
 
