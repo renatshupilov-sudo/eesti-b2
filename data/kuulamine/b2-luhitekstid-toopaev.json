@@ -70,7 +70,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "e408f62280d79fef303b705119e335a15a524812c1e9f4c98a51772e713b8e8f"
+    "scriptSha256": "e408f62280d79fef303b705119e335a15a524812c1e9f4c98a51772e713b8e8f",
+    "generatedAt": "2026-12-06",
+    "audioSha256": "1e1acaa09f331d0bb4e06b4ec362fbaeaa9ce5d3097306cdfcc790dddfe11ce1",
+    "configSha256": "0601664d0bf31b99cc3dbfc425c91577f162a3c6e03631db7d148229bbf92334"
   },
   "items": [
     {
