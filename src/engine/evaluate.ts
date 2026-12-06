@@ -11,6 +11,8 @@ export interface SlotResult {
   /** Unique within the exercise: "itemId" or "itemId:gapId". */
   key: string;
   itemId: string;
+  /** Effective tags at assessment time; absent on legacy/custom results. */
+  grammar?: string[];
   status: SlotStatus;
   /** What the learner answered, in display form. */
   given: string | null;
@@ -72,6 +74,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           return {
             key,
             itemId: item.id,
+            grammar: gap.grammar ?? item.grammar ?? exercise.grammar,
             status: exGapStatus(exercise.type, given, gap.answers, gap.classification?.knownIncorrect, options),
             given,
             expected: gap.answers,
@@ -92,6 +95,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
         return {
           key: item.id,
           itemId: item.id,
+          grammar: item.grammar ?? exercise.grammar,
           status: status(given, given === item.correct),
           given: chosen ? chosen.text : null,
           expected: correct ? [correct.text] : [],
@@ -110,6 +114,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
         return {
           key: item.id,
           itemId: item.id,
+          grammar: item.grammar ?? exercise.grammar,
           status: classifyTyped(given, ok, item.classification?.knownIncorrect, (v, variants) => variants.some((a) => sentenceKey(a) === sentenceKey(v))),
           given: given ? capitalizeFirst(given) + item.punctuation : null,
           // Display form: restore token case (proper nouns), capitalise, add final punctuation.
@@ -136,6 +141,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           return {
             key,
             itemId: item.id,
+            grammar: pair.grammar ?? item.grammar ?? exercise.grammar,
             status: status(given, given === pair.id),
             given: chosen ? chosen.right : null,
             expected: [pair.right],
@@ -156,6 +162,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           return {
             key,
             itemId: item.id,
+            grammar: st.grammar ?? item.grammar ?? exercise.grammar,
             status: status(given, given === String(st.paragraph)),
             given: given ? paragraphLabel(Number(given)) : null,
             expected: [paragraphLabel(st.paragraph)],
@@ -178,6 +185,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
             {
               key,
               itemId: item.id,
+              grammar: p.grammar ?? item.grammar ?? exercise.grammar,
               status: status(given, given === String(index + 1)),
               given,
               expected: [String(index + 1)],
@@ -199,6 +207,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           return {
             key,
             itemId: item.id,
+            grammar: st.grammar ?? item.grammar ?? exercise.grammar,
             status: status(given, given === String(st.answer)),
             given: given === 'true' || given === 'false' ? trueFalseLabel(given === 'true') : given,
             expected: [trueFalseLabel(st.answer)],
@@ -223,6 +232,7 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           return {
             key,
             itemId: item.id,
+            grammar: gap.grammar ?? item.grammar ?? exercise.grammar,
             status: status(given, given === gap.answer),
             given: given ? label(given) : null,
             expected: [label(gap.answer) ?? gap.answer],

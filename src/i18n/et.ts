@@ -296,6 +296,7 @@ export const et = {
     "unavailable": "Avaldatud harjutust ei ole."
   },
   progress: {
+    topicHistoryNote: 'Vanad mitme grammatikateemaga katsed jäävad üldstatistikasse, kuid neid ei jagata teemade vahel, sest üksikvastuste tulemused puuduvad.',
     firstAttempt: 'Esimene katse',
     repeatAttempt: 'Kordus',
     firstAccuracy: 'Esimese katse täpsus',

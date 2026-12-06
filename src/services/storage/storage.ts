@@ -14,6 +14,7 @@ type Migration = (raw: Record<string, unknown>) => Record<string, unknown>;
  * V2 adds topic-based delayed checks without changing existing records.
  */
 const migrations: Record<number, Migration> = {
+  2: raw => ({ ...raw, schemaVersion: 3 }),
   1: raw => ({ ...raw, schemaVersion: 2, delayedChecks: seedDelayedChecks(Object.values(sanitizeMistakes(raw.mistakes))) }),
 };
 

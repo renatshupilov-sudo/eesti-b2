@@ -80,6 +80,19 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
     for (const e of recordingBindingErrors(ex.narration, 'narration')) err(e);
   }
 
+  const checkTags = (tags: string[] | undefined, where: string) => {
+    if (!tags) return;
+    for (const tag of tags) if (!taxonomy.grammar.has(tag)) err(where + ': unknown grammar category "' + tag + '"');
+    for (const tag of dupes(tags)) err(where + ': duplicate grammar category "' + tag + '"');
+  };
+  for (const item of ex.items) {
+    checkTags(item.grammar, item.id);
+    if ('gaps' in item) for (const gap of item.gaps) checkTags(gap.grammar, item.id + '/' + gap.id);
+    if ('pairs' in item) for (const pair of item.pairs) checkTags(pair.grammar, item.id + '/' + pair.id);
+    if ('statements' in item) for (const st of item.statements) checkTags(st.grammar, item.id + '/' + st.id);
+    if ('paragraphs' in item && 'fixedFirst' in item) for (const p of item.paragraphs) checkTags(p.grammar, item.id + '/' + p.id);
+  }
+
   const itemIds = ex.items.map((i) => i.id);
   for (const d of dupes(itemIds)) err(`duplicate item id "${d}"`);
 
