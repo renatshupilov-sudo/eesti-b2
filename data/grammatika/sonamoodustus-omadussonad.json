@@ -1,0 +1,392 @@
+{
+  "id": "sonamoodustus-omadussonad",
+  "version": 1,
+  "type": "fill-gaps",
+  "title": {
+    "et": "Omadussõnade tuletamine",
+    "ru": "Образование прилагательных"
+  },
+  "instruction": {
+    "et": "Moodusta sulgudes antud alussõnast näidatud liitega sobiv sõna. Kasuta lauses vajalikku käändevormi.",
+    "ru": "Образуйте слово от основы в скобках с указанным суффиксом. Используйте падежную форму, необходимую в предложении."
+  },
+  "skill": "grammatika",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "sonamoodustus"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Noorte {{g1}} aktiivsus aitab kaasa kohaliku elu arengule.",
+      "gaps": [
+        {
+          "id": "g1",
+          "base": "ühiskond; -lik",
+          "answers": [
+            "ühiskondlik"
+          ],
+          "explanation": {
+            "et": "Ühiskond → ühiskondlik: ühiskond- + -lik. Sõna kirjeldab ühiskonnaeluga seotud aktiivsust.",
+            "ru": "Ühiskond → ühiskondlik (общественный): ühiskond- + -lik. Здесь описана активность, связанная с жизнью общества."
+          },
+          "references": [
+            {
+              "sonaveeb": "ühiskondlik"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Uuringu {{g2}} meetod peab olema teistele uurijatele arusaadav.",
+      "gaps": [
+        {
+          "id": "g2",
+          "base": "teadus; -lik",
+          "answers": [
+            "teaduslik"
+          ],
+          "explanation": {
+            "et": "Teadus → teaduslik: teadus- + -lik. Täiend kirjeldab teadusuuringus kasutatavat meetodit.",
+            "ru": "Teadus → teaduslik (научный): teadus- + -lik. Прилагательное характеризует метод исследования."
+          },
+          "references": [
+            {
+              "sonaveeb": "teaduslik"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Asutuse {{g3}} vastus saadetakse taotlejale kirjalikult.",
+      "gaps": [
+        {
+          "id": "g3",
+          "base": "amet; -lik",
+          "answers": [
+            "ametlik"
+          ],
+          "explanation": {
+            "et": "Amet → ametlik: amet- + -lik. Siin tähendab ametlik asutuse nimel antud vastust.",
+            "ru": "Amet → ametlik (официальный): amet- + -lik. Здесь речь об ответе от имени учреждения."
+          },
+          "references": [
+            {
+              "sonaveeb": "ametlik"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ta sõlmis tööandjaga {{g4}} töölepingu.",
+      "gaps": [
+        {
+          "id": "g4",
+          "base": "aasta; -ne",
+          "answers": [
+            "aastase"
+          ],
+          "explanation": {
+            "et": "Aasta → aastane : aastase. Aastane tähendab siin ühe aasta pikkust. Ainsuse omastav aastase ühildub sõnaga töölepingu.",
+            "ru": "Aasta → aastane : aastase. Здесь aastane означает длительность в один год. Форма родительного падежа единственного числа aastase согласуется с töölepingu."
+          },
+          "references": [
+            {
+              "sonaveeb": "aastane"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Ettevõte korraldas töötajatele {{g5}} koolituse.",
+      "gaps": [
+        {
+          "id": "g5",
+          "base": "nädal; -ne",
+          "answers": [
+            "nädalase"
+          ],
+          "explanation": {
+            "et": "Nädal → nädalane : nädalase (nädala- + -ne). Täiend väljendab koolituse kestust: üks nädal. Ainsuse omastav nädalase ühildub sõnaga koolituse.",
+            "ru": "Nädal → nädalane : nädalase (nädala- + -ne). Прилагательное обозначает длительность обучения — одну неделю. Родительный падеж nädalase согласуется с koolituse."
+          },
+          "references": [
+            {
+              "sonaveeb": "nädalane"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Projekti {{g6}} toetus võimaldab osta vajalikke õppevahendeid.",
+      "gaps": [
+        {
+          "id": "g6",
+          "base": "raha; -line",
+          "answers": [
+            "rahaline"
+          ],
+          "explanation": {
+            "et": "Raha → rahaline: raha- + -line. Täiend näitab, et toetust antakse rahas.",
+            "ru": "Raha → rahaline (денежный): raha- + -line. Прилагательное показывает, что помощь предоставляется деньгами."
+          },
+          "references": [
+            {
+              "sonaveeb": "rahaline"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Komisjon andis ettepanekule {{g7}} hinnangu, mitte üksnes vormilise.",
+      "gaps": [
+        {
+          "id": "g7",
+          "base": "sisu; -line",
+          "answers": [
+            "sisulise"
+          ],
+          "explanation": {
+            "et": "Sisu → sisuline : sisulise. Siin on ainsuse omastav, mis ühildub sõnaga hinnangu; hinnatakse ettepaneku sisu.",
+            "ru": "Sisu → sisuline : sisulise (содержательный). Здесь родительный падеж согласуется с hinnangu; оценивается содержание предложения."
+          },
+          "references": [
+            {
+              "sonaveeb": "sisuline"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Pärast ettevõtte sulgemist jäi ta mitmeks kuuks {{g8}}.",
+      "gaps": [
+        {
+          "id": "g8",
+          "base": "töö; -tu",
+          "answers": [
+            "töötuks"
+          ],
+          "explanation": {
+            "et": "Töö → töötu : töötu : töötuks. Liide -tu väljendab siin töö puudumist; jääma järel näitab saav kääne seisundi muutust.",
+            "ru": "Töö → töötu : töötu : töötuks (безработный). -tu обозначает отсутствие работы; транслатив после jääma выражает изменение состояния."
+          },
+          "references": [
+            {
+              "sonaveeb": "töötu"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Pärast eksamit selgus, et tema hirm läbikukkumise ees oli {{g9}}.",
+      "gaps": [
+        {
+          "id": "g9",
+          "base": "põhjus; -tu",
+          "answers": [
+            "põhjusetu"
+          ],
+          "explanation": {
+            "et": "Põhjus : põhjuse → põhjusetu (põhjuse- + -tu). Siin tähendab see, et hirmul polnud tegelikku põhjust. Öeldistäide põhjusetu on nimetavas käändes.",
+            "ru": "Põhjus : põhjuse → põhjusetu (põhjuse- + -tu). Здесь это означает, что у страха не было реальной причины. Именная часть сказуемого põhjusetu стоит в именительном падеже."
+          },
+          "references": [
+            {
+              "sonaveeb": "põhjusetu"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Ettevõtte {{g10}} tegevusaasta võimaldas suurendada koolituseelarvet.",
+      "gaps": [
+        {
+          "id": "g10",
+          "base": "edu; -kas",
+          "answers": [
+            "edukas"
+          ],
+          "explanation": {
+            "et": "Edu → edukas: edu- + -kas. Täiend iseloomustab aastat, mil ettevõttel läks hästi.",
+            "ru": "Edu → edukas (успешный): edu- + -kas. Прилагательное характеризует год, в котором предприятие добилось успеха."
+          },
+          "references": [
+            {
+              "sonaveeb": "edukas"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Ülikool pakub {{g11}} üliõpilastele võimalust osaleda uurimisprojektides.",
+      "gaps": [
+        {
+          "id": "g11",
+          "base": "anne; -kas",
+          "answers": [
+            "andekatele"
+          ],
+          "explanation": {
+            "et": "Anne : ande → andekas : andeka : andekatele. Mitmuse alaleütlev ühildub sõnaga üliõpilastele.",
+            "ru": "Anne : ande → andekas : andeka : andekatele (талантливый). Аллатив множественного числа согласуется с üliõpilastele."
+          },
+          "references": [
+            {
+              "sonaveeb": "andekas"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Arutelul esitatud {{g12}} ettepanek aitas leida lahenduse, millega kõik nõustusid.",
+      "gaps": [
+        {
+          "id": "g12",
+          "base": "mõte; -kas",
+          "answers": [
+            "mõttekas"
+          ],
+          "explanation": {
+            "et": "Mõte : mõtte → mõttekas. Tüvi mõtte- ja liide -kas moodustavad siin sõna, mis tähendab sisukat või otstarbekat.",
+            "ru": "Mõte : mõtte → mõttekas (разумный, целесообразный). Основа mõtte- и суффикс -kas образуют прилагательное со значением осмысленности."
+          },
+          "references": [
+            {
+              "sonaveeb": "mõttekas"
+            },
+            {
+              "label": "EKI – sõnamoodustus",
+              "url": "https://teatmik.eki.ee/teatmik/category/sonamoodustus/"
+            },
+            {
+              "label": "Eesti keele käsiraamat – tuletusliited",
+              "url": "https://arhiiv.eki.ee/books/ekk09/index.php?link=SM_34"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}
