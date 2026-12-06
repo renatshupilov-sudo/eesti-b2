@@ -10,10 +10,11 @@ export function ResultSummary({ summary }: { summary: Summary }) {
   return (
     <div role="status" aria-live="polite" className="rounded-xl border border-slate-200 bg-slate-100 p-4 dark:border-slate-700 dark:bg-slate-800">
       <p className="text-lg font-bold" data-testid="result-line">
-        {fmt(t.exercise.resultLine, { correct: summary.correct, total: summary.total, percent: summary.percent })}
+        {fmt(t.exercise.resultLine, { correct: summary.correct, total: summary.assessed, percent: summary.percent })}
       </p>
+      {summary.unverified > 0 && <p className="text-sm" data-testid="unverified-count">{fmt(t.exercise.unverifiedLine, { count: summary.unverified })}</p>}
       {summary.unanswered > 0 && <p className="text-sm">{fmt(t.exercise.unansweredLine, { count: summary.unanswered })}</p>}
-      {summary.correct === summary.total && <p className="mt-1 text-green-800 dark:text-green-300">{t.exercise.allCorrect}</p>}
+      {summary.total > 0 && summary.unverified === 0 && summary.correct === summary.total && <p className="mt-1 text-green-800 dark:text-green-300">{t.exercise.allCorrect}</p>}
       <div className="mt-3 h-2 overflow-hidden rounded-full bg-slate-300 dark:bg-slate-700" aria-hidden="true">
         <div className="h-full bg-green-600" style={{ width: `${summary.percent}%` }} />
       </div>
@@ -51,6 +52,7 @@ export function Explanations({ results }: { results: readonly SlotResult[] }) {
               </>
             )}
           </dl>
+          {r.status === 'unverified' && <p className="mt-2 text-sm font-medium">{t.exercise.unverifiedNote}</p>}
           <p className="mt-2 text-sm text-slate-800 dark:text-slate-200" lang={lang}>
             <span className="font-medium">{t.exercise.explanation}: </span>
             {loc(r.explanation, lang)}
