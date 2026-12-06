@@ -5,12 +5,24 @@ test('export, reset and import restore first-attempt statistics',async({page},te
   await page.getByTestId('select-i1:g1').selectOption('ajalugu');
   await page.getByRole('button',{name:'Kontrolli'}).click();
   await page.goto('./#/seaded');
+  // Confirm the provider's initial/attempt write has completed before exporting.
+  await expect(page.getByRole('button',{name:'Ekspordi',exact:true})).toBeVisible();
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('eesti-b2:state')??'{}').attempts?.length)).toBe(1);
   const download=page.waitForEvent('download');
   await page.getByRole('button',{name:'Ekspordi',exact:true}).click();
   const file=testInfo.outputPath('progress.json');
   await (await download).saveAs(file);
-  await page.evaluate(()=>{localStorage.removeItem('eesti-b2:state');});
+  // Reset before the next document mounts; a one-shot flag prevents subsequent
+  // reloads (including import) from deleting restored state.
+  await expect(page.getByRole('button',{name:'Ekspordi',exact:true})).toBeVisible();
+  await page.addInitScript(()=>{
+    if(sessionStorage.getItem('backup-reset-done'))return;
+    localStorage.removeItem('eesti-b2:state');
+    sessionStorage.setItem('backup-reset-done','1');
+  });
   await page.reload();
+  await expect(page.getByRole('button',{name:'Ekspordi',exact:true})).toBeVisible();
+  await expect.poll(()=>page.evaluate(()=>JSON.parse(localStorage.getItem('eesti-b2:state')??'{}').attempts?.length)).toBe(0);
   await page.goto('./#/minu-edusammud');
   await expect(page.getByTestId('progress-empty')).toBeVisible();
   await page.goto('./#/seaded');
