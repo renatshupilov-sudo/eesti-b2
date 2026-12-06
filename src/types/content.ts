@@ -85,6 +85,8 @@ export const sourceSchema = z.object({
   checkedAt: isoDate.optional(),
 });
 
+export type Source = z.infer<typeof sourceSchema>;
+
 export const licenseSchema = z.object({
   /** SPDX id where one exists, otherwise a project-local id. */
   id: z.string().min(1),
@@ -250,7 +252,15 @@ export const narrationSchema = z.object({
   model: z.string().min(1),
   voice: z.string().min(1),
   textSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest'),
+  /** Playback speed used when generating (1 = normal). */
+  speed: z.number().min(0.5).max(1.5).default(1),
   generatedAt: isoDate,
+  /** SHA-256 of the MP3 file as generated (checked against public/ by validate:data). */
+  audioSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest').optional(),
+  /** SHA-256 of the synthesis settings (engine, model, voices, speed, text hash); see synthConfigText. */
+  configSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest').optional(),
+  /** audioSha256 of the recording the listener actually heard; must equal audioSha256. */
+  listenedAudioSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest').optional(),
   /** A person who listened to the whole recording and checked it against the text. */
   listenedBy: z.string().optional(),
   listenedAt: isoDate.optional(),
@@ -280,6 +290,12 @@ export const synthAudioSchema = z.object({
   speed: z.number().min(0.5).max(1.5).default(1),
   scriptSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest'),
   generatedAt: isoDate.optional(),
+  /** SHA-256 of the MP3 file as generated (checked against public/ by validate:data). */
+  audioSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest').optional(),
+  /** SHA-256 of the synthesis settings (engine, model, voices, speed, text hash); see synthConfigText. */
+  configSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest').optional(),
+  /** audioSha256 of the recording the listener actually heard; must equal audioSha256. */
+  listenedAudioSha256: z.string().regex(/^[0-9a-f]{64}$/, 'Expected a SHA-256 hex digest').optional(),
   /** A person who listened to the whole recording and checked it against the script and the questions. */
   listenedBy: z.string().optional(),
   listenedAt: isoDate.optional(),

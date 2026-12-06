@@ -1,4 +1,4 @@
-import type { SynthAudio } from "../types/content";
+import type { Source, SynthAudio } from "../types/content";
 import { useAppState } from "../hooks/useAppState";
 import { fmt } from "../i18n";
 import { Card } from "./ui";
@@ -7,7 +7,7 @@ import { Card } from "./ui";
  * Listening practice with machine voices. The player is always labelled as
  * practice (not exam audio); the transcript is revealed only after checking.
  */
-export function SynthListening({ audio, checked }: { audio: SynthAudio; checked: boolean }) {
+export function SynthListening({ audio, checked, source }: { audio: SynthAudio; checked: boolean; source: Source }) {
   const { t } = useAppState();
   const src = `${import.meta.env.BASE_URL}${audio.file}`;
   const voices = [...new Set(Object.values(audio.voices))].join(", ");
@@ -21,6 +21,7 @@ export function SynthListening({ audio, checked }: { audio: SynthAudio; checked:
         </audio>
         <p className="text-sm text-slate-600 dark:text-slate-400">
           {fmt(t.synthListening.practice, { voices })}{" "}
+          {source.kind === "adapted" ? fmt(t.synthListening.originAdapted, { source: source.name }) : t.synthListening.originOriginal}{" "}
           {audio.listenedBy
             ? fmt(t.narration.listened, { who: audio.listenedBy, date: audio.listenedAt ?? "" })
             : t.narration.notListened}

@@ -28,6 +28,8 @@ const base = exerciseSchema.parse({
     voice: 'Vesta',
     textSha256: '0'.repeat(64),
     generatedAt: '2026-12-06',
+    audioSha256: '1'.repeat(64),
+    configSha256: '2'.repeat(64),
   },
   items: [
     { id: 'q1', prompt: 'Küsimus?', options: [{ id: 'a', text: 'Üks' }, { id: 'b', text: 'Kaks' }, { id: 'c', text: 'Kolm' }], correct: 'a', explanation: { et: 'Selgitus.', ru: 'Объяснение.' } },

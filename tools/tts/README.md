@@ -63,3 +63,14 @@ says so, and the transcript opens only after checking.
   attribution in `source`/`license`). Never Harno sample tests, ERR or textbook texts.
 - Harno B2 listening formats to practise: short clips MC3, radio interview MC3, gaps of 1–2 words,
   õige/vale.
+
+# Binding audio, settings and listening (both `narration` and `synthAudio`)
+
+- `audioSha256`: SHA-256 of the MP3 in `public/`; `validate:data` fails if the file differs.
+- `configSha256`: SHA-256 of `narrationConfigText()` / `dialogueConfigText()` (engine, model,
+  voice(s), speed, text/script hash). Changing any of them without regenerating fails validation.
+- `listenedAudioSha256`: the file the listener heard; must equal `audioSha256`, so a regenerated
+  recording loses its "listened" status until someone listens again.
+- Apply new recordings with `npm run narration:apply -- <dir>` (fills generatedAt, hashes, speed;
+  clears the listened fields of changed files). After a person has listened to exactly those files:
+  `npm run narration:apply -- <dir> --listened-by "Name" --listened-at YYYY-MM-DD`.

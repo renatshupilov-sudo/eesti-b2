@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 import { fireEvent, render, screen } from '@testing-library/react';
 import { AppStateProvider } from '../../src/hooks/useAppState';
 import { ExercisePlayer } from '../../src/pages/ExercisePage';
-import { dialogueText } from '../../src/services/content/narration';
+import { dialogueConfigText, dialogueText, narrationConfigText, recordingBindingErrors } from '../../src/services/content/narration';
 import { crossCheckExercise } from '../../src/services/content/validate';
 import { exerciseSchema, type Exercise } from '../../src/types/content';
 import { defaultState } from '../../src/services/storage/schema';
@@ -30,8 +30,11 @@ const base = exerciseSchema.parse({
     speed: 0.95,
     scriptSha256: '0'.repeat(64),
     generatedAt: '2026-12-06',
+    audioSha256: '1'.repeat(64),
+    configSha256: '2'.repeat(64),
     listenedBy: 'Test Person',
     listenedAt: '2026-12-06',
+    listenedAudioSha256: '1'.repeat(64),
   },
   items: [
     { id: 'q1', prompt: 'Kes tervitab esimesena?', options: [{ id: 'a', text: 'Saatejuht' }, { id: 'b', text: 'Külaline' }, { id: 'c', text: 'Keegi' }], correct: 'a', explanation: { et: 'Selgitus.', ru: 'Объяснение.' } },
@@ -58,7 +61,7 @@ describe('synthetic listening (machine voices)', () => {
     expect(check({ audio: { provider: 'err', url: 'https://vikerraadio.err.ee/1/x', programme: 'X', aired: '2026-12-01', start: '1:00', end: '2:00' } }).join()).toContain('not both');
     expect(check({ synthAudio: { ...sa, script: [{ speaker: 'C', text: 'Hei' }] } }).join()).toContain('speaker "C" has no voice');
     expect(check({ synthAudio: { ...sa, file: 'audio/kuulamine/muu.mp3' } }).join()).toContain('named after the exercise id');
-    const unlistened = { ...sa, listenedBy: undefined, listenedAt: undefined };
+    const unlistened = { ...sa, listenedBy: undefined, listenedAt: undefined, listenedAudioSha256: undefined };
     expect(check({ synthAudio: unlistened }).join()).toContain('requires synthAudio.listenedBy');
     expect(check({ synthAudio: unlistened, review: { status: 'draft' } })).toEqual([]);
     expect(check({ source: { kind: 'external', name: 'X', url: 'https://err.ee/x', checkedAt: '2026-12-06' } }).join()).toContain('not external');
@@ -85,5 +88,37 @@ describe('synthetic listening (machine voices)', () => {
     fireEvent.click(screen.getByRole('radio', { name: /Saatejuht/ }));
     fireEvent.click(screen.getByRole('button', { name: 'Kontrolli' }));
     expect(screen.getByTestId('transcript').textContent).toMatch(/Saatejuht:\s+Tere!/);
+  });
+});
+
+describe('recording binding (audio + settings + listening)', () => {
+  const h = (c: string) => c.repeat(64);
+  it('generated audio needs audio and config hashes; listening is bound to the heard file', () => {
+    expect(recordingBindingErrors({ generatedAt: '2026-12-06' }, 'x').join()).toContain('x.audioSha256 is required');
+    expect(recordingBindingErrors({ generatedAt: '2026-12-06', audioSha256: h('a') }, 'x').join()).toContain('x.configSha256 is required');
+    const ok = { generatedAt: '2026-12-06', audioSha256: h('a'), configSha256: h('c'), listenedBy: 'P', listenedAt: '2026-12-06', listenedAudioSha256: h('a') };
+    expect(recordingBindingErrors(ok, 'x')).toEqual([]);
+    expect(recordingBindingErrors({ ...ok, listenedAudioSha256: undefined }, 'x').join()).toContain('requires x.listenedAudioSha256');
+    expect(recordingBindingErrors({ ...ok, audioSha256: h('b') }, 'x').join()).toContain('changed after it was listened to');
+  });
+
+  it('config text changes with model, any voice, speed or script', () => {
+    const c = dialogueConfigText(sa);
+    expect(dialogueConfigText({ ...sa, voices: { A: 'Kalev', B: 'Vesta' } })).not.toBe(c);
+    expect(dialogueConfigText({ ...sa, speed: 1 })).not.toBe(c);
+    expect(dialogueConfigText({ ...sa, model: 'other' })).not.toBe(c);
+    expect(dialogueConfigText({ ...sa, scriptSha256: h('f') })).not.toBe(c);
+    expect(dialogueConfigText({ ...sa, voices: { B: 'Vesta', A: 'Albert' } })).toBe(c);
+    const n = { engine: 'piper' as const, model: 'm', voice: 'Vesta', speed: 0.95, textSha256: h('1') };
+    expect(narrationConfigText({ ...n, voice: 'Mari' })).not.toBe(narrationConfigText(n));
+  });
+
+  it('adapted scripts are labelled with their source', () => {
+    render(
+      <AppStateProvider initial={defaultState()}>
+        <ExercisePlayer exercise={{ ...base, source: { kind: 'adapted', name: 'Vikipeedia, „Test“ (CC BY-SA 4.0)', url: 'https://et.wikipedia.org/wiki/Test', checkedAt: '2026-12-06' } } as Exercise} initialSeed={1} />
+      </AppStateProvider>,
+    );
+    expect(screen.getByTestId('synth-audio').textContent).toContain('kohandatud avatud litsentsiga allikast: Vikipeedia');
   });
 });
