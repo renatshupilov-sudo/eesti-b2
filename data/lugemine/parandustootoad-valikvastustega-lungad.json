@@ -1,0 +1,253 @@
+{
+  "id": "parandustootoad-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Parandustöötoad",
+    "ru": "Мастерские по ремонту вещей"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–12) sobiv variant. Igas lüngas on neli varianti, õige on ainult üks. Tekst on väljamõeldud õppetekst: asutused, inimesed ja arvud ei pärine päris sündmustest.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–12) подходящий вариант. В каждом пропуске четыре варианта, правильный только один. Текст — вымышленная учебная ситуация: организации, люди и цифры не взяты из реальных событий."
+  },
+  "skill": "lugemine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [
+    "ma-da-infinitiiv",
+    "sidesonad",
+    "rektsioon"
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; ChatGPT linguistic audit pending; human linguistic review pending."
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} vana triikraud või rebenenud jope prügikasti visata, proovitakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus. Osalemise eest ei pea maksma, {{g2}} annetusi võetakse siiski hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "selle asemel et"
+          ],
+          "options": [
+            "selle tõttu et",
+            "seepärast et",
+            "selle asemel et",
+            "kuna"
+          ],
+          "explanation": {
+            "et": "„Selle asemel et“ + da-tegevusnimi (visata) näitab, et üks tegevus asendab teist. „Selle tõttu et“, „seepärast et“ ja „kuna“ vajavad pöördelist verbi (nt kuna nad viskavad).",
+            "ru": "«Selle asemel et» + da-инфинитив (visata) = «вместо того чтобы». После «selle tõttu et», «seepärast et» и «kuna» нужен спрягаемый глагол."
+          }
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "kuigi"
+          ],
+          "options": [
+            "ilma et",
+            "selle asemel et",
+            "nagu",
+            "kuigi"
+          ],
+          "explanation": {
+            "et": "Laused on vastanduses (seda toetab ka „siiski“): maksma ei pea, aga annetusi võetakse vastu. „Kuigi“ + kindla kõneviisi vorm (võetakse) on õige. „Ilma et“ nõuaks tingivat kõneviisi (võetaks), „selle asemel et“ da-tegevusnime, „nagu“ väljendab võrdlust.",
+            "ru": "Части противопоставлены (это подчёркивает и «siiski»): платить не нужно, но пожертвования принимают. «Kuigi» + изъявительное наклонение (võetakse) — верно. «Ilma et» требует условного наклонения (võetaks), «selle asemel et» — da-инфинитива, «nagu» выражает сравнение."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Töötubades tegutsevad inimesed, kes {{g3}} oma oskusi teistega jagada. Nende seas on pensionil elektrikuid, õmblejaid ja ka noori, kes on õppinud telefone parandama. Üks vabatahtlikest, endine raadiomehaanik, ütleb, et talle meeldib {{g4}} ainult asju parandada, vaid ka seletada, kuidas need töötavad. Tema sõnul lahkuvad paljud külastajad töötoast märksa {{g5}}, sest nad on näinud, et seadme sisemuses pole midagi müstilist.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "soovivad"
+          ],
+          "options": [
+            "soovides",
+            "soovivad",
+            "soovinud",
+            "soovima"
+          ],
+          "explanation": {
+            "et": "Kõrvallause „kes …“ vajab pöördelist verbi: kes soovivad jagada. Teised vormid ei saa olla kõrvallause öeldis.",
+            "ru": "Придаточному «kes …» нужен спрягаемый глагол: kes soovivad jagada. Остальные формы не могут быть сказуемым."
+          }
+        },
+        {
+          "id": "g4",
+          "answers": [
+            "mitte"
+          ],
+          "options": [
+            "ei",
+            "mitte",
+            "ega",
+            "pole"
+          ],
+          "explanation": {
+            "et": "Püsiv konstruktsioon „mitte ainult …, vaid ka …“. „Ei“ on eitav abisõna pöördelise verbi juures, „pole“ on verbi olema eitav vorm, „ega“ ühendab eitavaid lauseosi – ükski neist ei sobi siia.",
+            "ru": "Устойчивая конструкция «mitte ainult …, vaid ka …» = «не только …, но и …»."
+          }
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "enesekindlamalt"
+          ],
+          "options": [
+            "enesekindlam",
+            "enesekindlamaid",
+            "enesekindlamalt",
+            "enesekindlaim"
+          ],
+          "explanation": {
+            "et": "„Lahkuvad kuidas?“ – vaja on määrsõna keskvõrret: enesekindlamalt. „Märksa“ tugevdab keskvõrret.",
+            "ru": "«Уходят как?» — нужна сравнительная степень наречия: enesekindlamalt (увереннее). «Märksa» усиливает сравнение."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Raha säästmine on küll üks põhjus, kuid korraldajate jaoks ei ole see töötubade {{g6}} eesmärk. Olulisem on vähendada jäätmete hulka ja muuta inimeste suhtumist asjadesse. Kui seade on {{g7}} parandatud, kasutatakse seda sageli veel mitu aastat. Samas tunnistavad vabatahtlikud, et kõike ei õnnestu päästa: paljud tänapäevased seadmed on ehitatud nii, et neid on peaaegu võimatu lahti {{g8}}, ning varuosi eraldi ei müüda. Kõige sagedamini tuuakse parandada riideid, laualampe ja väikeseid köögiseadmeid.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "ainus"
+          ],
+          "options": [
+            "ainult",
+            "üksi",
+            "üksnes",
+            "ainus"
+          ],
+          "explanation": {
+            "et": "Nimisõna „eesmärk“ ees on vaja omadussõna: ainus eesmärk (= ainuke). „Ainult“ ja „üksnes“ on määrsõnad ega saa olla nimisõna täiendina selles kohas, „üksi“ tähendab „ilma teisteta“.",
+            "ru": "Перед существительным «eesmärk» нужно прилагательное: ainus eesmärk (единственная цель). «Ainult», «üksnes» — наречия («только»), «üksi» — «в одиночку»."
+          }
+        },
+        {
+          "id": "g7",
+          "answers": [
+            "edukalt"
+          ],
+          "options": [
+            "edukalt",
+            "edukas",
+            "eduka",
+            "edukust"
+          ],
+          "explanation": {
+            "et": "Kesksõna „parandatud“ juurde sobib määrsõna: edukalt parandatud.",
+            "ru": "К причастию «parandatud» нужно наречие: edukalt (успешно)."
+          }
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "võtta"
+          ],
+          "options": [
+            "võtma",
+            "võtta",
+            "võttes",
+            "võtnud"
+          ],
+          "explanation": {
+            "et": "„On võimatu“ järel on da-tegevusnimi: võimatu lahti võtta.",
+            "ru": "После «on võimatu» (невозможно) нужен da-инфинитив: lahti võtta (разобрать)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Seetõttu {{g9}} töötubade korraldajad seadusemuudatusi, mis kohustaksid tootjaid pakkuma varuosi pikema aja jooksul. Euroopa Liidus on osa selliseid nõudeid juba {{g10}}. Senikaua jätkavad vabatahtlikud oma tööd, sest iga parandatud ese tähendab vähem prügi ning {{g11}} tarbimist. Mõni endine külastaja on hakanud ka ise vabatahtlikuna kaasa lööma. Järgmine töötuba {{g12}} kuu viimasel laupäeval linnaraamatukogus.",
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "toetavad"
+          ],
+          "options": [
+            "toetuvad",
+            "toetama",
+            "toetades",
+            "toetavad"
+          ],
+          "explanation": {
+            "et": "Lause vajab öeldist ja sihitist: korraldajad toetavad muudatusi. „Toetuma“ nõuab alaleütlevat (millele), teised vormid ei ole öeldised.",
+            "ru": "Нужно сказуемое с дополнением: toetavad muudatusi (поддерживают изменения). «Toetuma» требует аллатива (millele)."
+          }
+        },
+        {
+          "id": "g10",
+          "answers": [
+            "jõustunud"
+          ],
+          "options": [
+            "jõustuma",
+            "jõustuvad",
+            "jõustumine",
+            "jõustunud"
+          ],
+          "explanation": {
+            "et": "Täisminevik: on jõustunud (= on hakanud kehtima). Teised vormid ei sobi „on“ järele.",
+            "ru": "Перфект: on jõustunud (вступили в силу). Другие формы после «on» невозможны."
+          }
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "säästlikumat"
+          ],
+          "options": [
+            "säästlikum",
+            "säästlikumat",
+            "säästlikuma",
+            "säästlikumalt"
+          ],
+          "explanation": {
+            "et": "Selles lauses on sihitis „tarbimist“ osastavas (nagu ka „vähem prügi“ on hulga väljendus). Omadussõna ühildub: säästlikumat tarbimist.",
+            "ru": "Здесь дополнение «tarbimist» стоит в партитиве; прилагательное согласуется: säästlikumat tarbimist."
+          }
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "toimub"
+          ],
+          "options": [
+            "toimib",
+            "tekib",
+            "toimub",
+            "juhtub"
+          ],
+          "explanation": {
+            "et": "Ürituse kohta öeldakse „toimub“. „Toimib“ = töötab, „tekib“ ja „juhtub“ ei sobi planeeritud ürituse kohta.",
+            "ru": "О мероприятии говорят «toimub» (проходит). «Toimib» = функционирует; «tekib», «juhtub» не подходят к запланированному событию."
+          }
+        }
+      ]
+    }
+  ]
+}
