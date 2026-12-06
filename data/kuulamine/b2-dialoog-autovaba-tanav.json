@@ -22,8 +22,8 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+    "status": "validated",
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-autovaba-tanav.mp3",
@@ -92,7 +92,13 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "7e7d668f6cf5ad5462c20c59ca58579a82be417e1f53398be43aeeb251d67efd"
+    "scriptSha256": "7e7d668f6cf5ad5462c20c59ca58579a82be417e1f53398be43aeeb251d67efd",
+    "generatedAt": "2026-12-06",
+    "audioSha256": "864339139db4693712f77c1513263fb111d0882615d7829afcf7d85a1e665564",
+    "configSha256": "74ad4e70624bc59e64a088d42725aeae32bd928a222419b73b5b6be649ae7e26",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-06",
+    "listenedAudioSha256": "864339139db4693712f77c1513263fb111d0882615d7829afcf7d85a1e665564"
   },
   "items": [
     {

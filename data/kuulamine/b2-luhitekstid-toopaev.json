@@ -22,8 +22,8 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Original fictional practice; audio generation, human listening and independent audit pending."
+    "status": "validated",
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -70,7 +70,13 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "d415662dfe3352415bd216711416e1072c97e0c23e435cf1749413008c59a80b"
+    "scriptSha256": "d415662dfe3352415bd216711416e1072c97e0c23e435cf1749413008c59a80b",
+    "generatedAt": "2026-12-06",
+    "audioSha256": "ce2eac7d1059bd3b5f21f2e4a00b19c3b1c6642a2337a6c28aa5851f57018313",
+    "configSha256": "ca8fe8a018625b5cd48a462a76fb5f92c723235b4f78811bab241ea73e0dfe7a",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-06",
+    "listenedAudioSha256": "ce2eac7d1059bd3b5f21f2e4a00b19c3b1c6642a2337a6c28aa5851f57018313"
   },
   "items": [
     {
