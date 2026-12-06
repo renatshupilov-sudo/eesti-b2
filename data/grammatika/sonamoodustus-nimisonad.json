@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Töötajate {{g4}} seaduse ees on üks õigusriigi põhimõtteid.",
+      "text": "Kõigi inimeste {{g4}} seaduse ees on üks õigusriigi põhimõtteid.",
       "gaps": [
         {
           "id": "g4",
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Andmete {{g6}} on uuringu tulemuste usaldusväärsuse seisukohalt oluline.",
+      "text": "Andmete {{g6}} mõjutab otseselt uuringu tulemuste usaldusväärsust.",
       "gaps": [
         {
           "id": "g6",
@@ -358,8 +358,8 @@
             "saadik"
           ],
           "explanation": {
-            "et": "Saatma → saadik: tüvekuju saad- ja liide -ik. Siin tähendab saadik riigi esindajat.",
-            "ru": "Saatma → saadik (посланник, представитель): основа saad- и суффикс -ik. Здесь назван представитель государства."
+            "et": "Saadik on ajalooliselt seotud tegusõnaga saatma (tüvekuju saad- ja liide -ik). Tänapäeval on see iseseisev sõna, mis tähendab siin riigi esindajat; seda seost ei saa kasutada üldise tuletusreeglina.",
+            "ru": "Saadik (посланник, представитель) исторически связан с глаголом saatma (основа saad- и суффикс -ik). В современном языке это самостоятельное слово, здесь — представитель государства; эту связь нельзя считать общим правилом словообразования."
           },
           "references": [
             {

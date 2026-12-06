@@ -109,17 +109,17 @@
     },
     {
       "id": "i4",
-      "text": "Ettevõtte {{g4}} tegevusaruanne avaldatakse kevadel.",
+      "text": "Ta sõlmis tööandjaga {{g4}} töölepingu.",
       "gaps": [
         {
           "id": "g4",
           "base": "aasta; -ne",
           "answers": [
-            "aastane"
+            "aastase"
           ],
           "explanation": {
-            "et": "Aasta → aastane: aasta- + -ne. Siin kirjeldatakse ühe aasta kohta koostatud aruannet.",
-            "ru": "Aasta → aastane (годовой): aasta- + -ne. Здесь описан отчёт за один год."
+            "et": "Aasta → aastane : aastase. Aastane tähendab siin ühe aasta pikkust. Ainsuse omastav aastase ühildub sõnaga töölepingu.",
+            "ru": "Aasta → aastane : aastase. Здесь aastane означает длительность в один год. Форма родительного падежа единственного числа aastase согласуется с töölepingu."
           },
           "references": [
             {
@@ -139,17 +139,17 @@
     },
     {
       "id": "i5",
-      "text": "{{g5}} koolitus lõppes reedel, pärast viit õppepäeva.",
+      "text": "Ettevõte korraldas töötajatele {{g5}} koolituse.",
       "gaps": [
         {
           "id": "g5",
           "base": "nädal; -ne",
           "answers": [
-            "Nädalane"
+            "nädalase"
           ],
           "explanation": {
-            "et": "Nädal → nädalane: nädala- + -ne. Täiend väljendab koolituse kestust; lause alguses kasutatakse suurtähte.",
-            "ru": "Nädal → nädalane (недельный): nädala- + -ne. Прилагательное обозначает длительность обучения; в начале предложения нужна прописная буква."
+            "et": "Nädal → nädalane : nädalase (nädala- + -ne). Täiend väljendab koolituse kestust: üks nädal. Ainsuse omastav nädalase ühildub sõnaga koolituse.",
+            "ru": "Nädal → nädalane : nädalase (nädala- + -ne). Прилагательное обозначает длительность обучения — одну неделю. Родительный падеж nädalase согласуется с koolituse."
           },
           "references": [
             {
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Komisjon andis ettepanekule {{g7}} hinnangu, mitte üksnes vormilise hinnangu.",
+      "text": "Komisjon andis ettepanekule {{g7}} hinnangu, mitte üksnes vormilise.",
       "gaps": [
         {
           "id": "g7",
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Komisjon leidis, et taotleja suhtes esitatud kahtlus oli {{g9}}.",
+      "text": "Pärast eksamit selgus, et tema hirm läbikukkumise ees oli {{g9}}.",
       "gaps": [
         {
           "id": "g9",
@@ -268,8 +268,8 @@
             "põhjusetu"
           ],
           "explanation": {
-            "et": "Põhjus : põhjuse → põhjusetu. Liide -tu väljendab siin põhjuse puudumist; öeldistäide on nimetavas.",
-            "ru": "Põhjus : põhjuse → põhjusetu (беспочвенный). -tu выражает отсутствие основания; именная часть сказуемого в именительном падеже."
+            "et": "Põhjus : põhjuse → põhjusetu (põhjuse- + -tu). Siin tähendab see, et hirmul polnud tegelikku põhjust. Öeldistäide põhjusetu on nimetavas käändes.",
+            "ru": "Põhjus : põhjuse → põhjusetu (põhjuse- + -tu). Здесь это означает, что у страха не было реальной причины. Именная часть сказуемого põhjusetu стоит в именительном падеже."
           },
           "references": [
             {
