@@ -159,6 +159,8 @@ const sentenceItemSchema = z.object({
   tokens: z.array(z.string().min(1)).min(2),
   /** Every word order accepted as correct (lower-case, words separated by spaces). */
   accepted: z.array(z.string().min(1)).min(1),
+  /** Explicit known incorrect word orders; unknown orders are unverified. */
+  classification: answerClassificationSchema.optional(),
   /** Sentence-final punctuation added automatically. */
   punctuation: z.enum(['.', '?', '!']),
   translation: localized.optional(),
