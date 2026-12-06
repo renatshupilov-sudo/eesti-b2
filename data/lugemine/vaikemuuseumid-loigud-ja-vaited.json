@@ -1,6 +1,6 @@
 {
   "id": "vaikemuuseumid-loigud-ja-vaited",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-match",
   "title": {
     "et": "Väikemuuseumid ja kohalik kultuuripärand",
@@ -94,7 +94,7 @@
         },
         {
           "id": "s8",
-          "text": "Inimestest, kellele programm oli suunatud, said ühtlasi teadmiste edasiandjad.",
+          "text": "Inimestest, kellele programm oli suunatud, said ühtlasi praktiliste oskuste edasiandjad.",
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: „osalejad tõid ka ise kaasa tööriistu ja õpetasid teistele nende kasutamist“. Lõigus F koostavad noored näituseosa, kuid seal ei kirjeldata osalejate õpetamist üksteisele praktilises tegevuses.",
