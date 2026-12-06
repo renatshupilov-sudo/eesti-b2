@@ -38,7 +38,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühes Eesti väikelinnas otsustati rajada jalgrattatee, mis ühendaks raudteejaama elurajoonidega. Esialgu kavatses linnavalitsus keskenduda üksnes {{g1}} pikkusele, kuid elanikega kohtudes selgus, et tähtsam on selle terviklikkus. Kui rattur peab iga paarisaja meetri järel autode vahele sõitma, ei pruugi ta ennast turvaliselt tunda. Seetõttu otsustati enne ehituse algust {{g2}} kindlaks kohad, kus eri liiklejate teed ristuvad. Planeerija Liisi sõnul tuli eriti hoolikalt läbi mõelda koolide ümbrus, sest lapsed ei oska liikluses alati ohte õigesti hinnata. Linn pidi lahenduste valikul arvestama ka {{g3}}, kellel on vaja pääseda bussipeatustesse. Ühes kohas muudeti seetõttu rattatee asukohta, et peatuse ja kõnnitee vahele jääks piisavalt ruumi.",
+      "text": "Ühes Eesti väikelinnas otsustati rajada jalgrattatee, mis ühendaks raudteejaama elurajoonidega. Esialgu kavatses linnavalitsus keskenduda üksnes {{g1}} pikkusele, kuid kui elanikega kohtuti, selgus, et tähtsam on selle terviklikkus. Kui rattur peab iga paarisaja meetri järel autode vahele sõitma, ei pruugi ta ennast turvaliselt tunda. Seetõttu otsustati enne ehituse algust {{g2}} kindlaks kohad, kus eri liiklejate teed ristuvad. Planeerija Liisi sõnul tuli eriti hoolikalt läbi mõelda koolide ümbrus, sest lapsed ei oska liikluses alati ohte õigesti hinnata. Linn pidi lahenduste valikul arvestama ka {{g3}}, kellel on vaja pääseda bussipeatustesse. Ühes kohas muudeti seetõttu rattatee asukohta, et peatuse ja kõnnitee vahele jääks piisavalt ruumi.",
       "gaps": [
         {
           "id": "g1",
@@ -225,7 +225,7 @@
     },
     {
       "id": "p4",
-      "text": "Liisi hinnangul ei piisa sellest, kui rattateed hooldatakse {{g10}} – üksnes kord aastas suvise suurpuhastuse ajal. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte {{g12}} kõigile ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
+      "text": "Liisi hinnangul ei piisa sellest, kui rattateed hooldatakse {{g10}}. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Praegu tehakse suuremaid hooldustöid üksnes kord aastas suvise suurpuhastuse ajal. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte suruda kõigile {{g12}} ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
       "gaps": [
         {
           "id": "g10",
@@ -267,20 +267,20 @@
         {
           "id": "g12",
           "answers": [
-            "peale suruda"
+            "peale"
           ],
           "options": [
-            "kokku võtta",
-            "välja jätta",
-            "tagasi lükata",
-            "peale suruda"
+            "kokku",
+            "välja",
+            "tagasi",
+            "peale"
           ],
           "grammar": [
             "pusiuhendid"
           ],
           "explanation": {
-            "et": "Peale suruma tähendab sundima kedagi midagi omaks võtma. Linn tahab pakkuda valikut, mitte sundida.",
-            "ru": "Peale suruma — навязывать. Город хочет предоставить выбор, а не принуждать."
+            "et": "Kellelegi midagi peale suruma tähendab sundima kedagi midagi omaks võtma. Linn tahab pakkuda valikut, mitte sundida.",
+            "ru": "Suruma kellelegi midagi peale — навязывать кому-либо что-либо. Город хочет предоставить выбор, а не принуждать."
           }
         }
       ]
