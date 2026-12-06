@@ -1,0 +1,392 @@
+{
+  "id": "rektsioon-b2-2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Tegusõnade ja omadussõnade rektsioon II",
+    "ru": "Управление глаголов и прилагательных II"
+  },
+  "instruction": {
+    "et": "Vali neljast variandist sobiv käändevorm. Pane tähele ka kaassõnu.",
+    "ru": "Выберите подходящую падежную форму из четырёх вариантов. Обратите внимание также на послелоги."
+  },
+  "skill": "grammatika",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "rektsioon"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Uue teenuse käivitamine sõltub {{g1}}.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "linna eelarvest"
+          ],
+          "options": [
+            "linna eelarvest",
+            "linna eelarvesse",
+            "linna eelarvel",
+            "linna eelarvega"
+          ],
+          "explanation": {
+            "et": "Sõltuma millest? Siin määrab linna eelarve teenuse käivitamise võimaluse. Seestütlev: eelarvest.",
+            "ru": "Sõltuma millest? — зависеть от чего-либо. Здесь запуск услуги зависит от бюджета города; элатив eelarvest."
+          },
+          "references": [
+            {
+              "sonaveeb": "sõltuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Üliõpilased osalesid {{g2}} ja analüüsisid kogutud andmeid.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "rahvusvahelises uurimisprojektis"
+          ],
+          "options": [
+            "rahvusvahelisest uurimisprojektist",
+            "rahvusvahelises uurimisprojektis",
+            "rahvusvahelisse uurimisprojekti",
+            "rahvusvahelise uurimisprojektiga"
+          ],
+          "explanation": {
+            "et": "Osalema milles? Kui jutt on projektis kaasalöömisest, sobib seesütlev: rahvusvahelises uurimisprojektis. Ürituse puhul võib esineda ka alalütlev (nt konverentsil).",
+            "ru": "Osalema milles? — участвовать в чём-либо. При участии в проекте употребляется инессив: rahvusvahelises uurimisprojektis. Для мероприятий возможен и адессив, например konverentsil."
+          },
+          "references": [
+            {
+              "sonaveeb": "osalema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Uurimisrühm keskendus {{g3}}, mitte üksikutele tehnilistele detailidele.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "probleemi põhjustele"
+          ],
+          "options": [
+            "probleemi põhjustesse",
+            "probleemi põhjustest",
+            "probleemi põhjustele",
+            "probleemi põhjustega"
+          ],
+          "explanation": {
+            "et": "Keskenduma millele? Siin suunatakse tähelepanu probleemi põhjustele. Alaleütlev mitmuses: põhjustele.",
+            "ru": "Keskenduma millele? — сосредоточиться на чём-либо. Здесь аллатив множественного числа põhjustele."
+          },
+          "references": [
+            {
+              "sonaveeb": "keskenduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ettevõte loobus {{g4}}, sest nende hooldamine oli liiga kulukas.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "vananenud seadmetest"
+          ],
+          "options": [
+            "vananenud seadmetesse",
+            "vananenud seadmetele",
+            "vananenud seadmetega",
+            "vananenud seadmetest"
+          ],
+          "explanation": {
+            "et": "Loobuma millest? Siin loobuti seadmete kasutamisest. Seestütlev mitmuses: vananenud seadmetest.",
+            "ru": "Loobuma millest? — отказаться от чего-либо. Здесь отказались от устаревшего оборудования; элатив множественного числа vananenud seadmetest."
+          },
+          "references": [
+            {
+              "sonaveeb": "loobuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Uued töötajad harjusid mõne nädalaga {{g5}}.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "paindliku töökorraldusega"
+          ],
+          "options": [
+            "paindliku töökorraldusega",
+            "paindlikust töökorraldusest",
+            "paindlikule töökorraldusele",
+            "paindlikus töökorralduses"
+          ],
+          "explanation": {
+            "et": "Harjuma millega? Siin on kaasaütlev töökorraldusega: töötajad kohanesid uue korraldusega.",
+            "ru": "Harjuma millega? — привыкнуть к чему-либо. Здесь комитатив töökorraldusega, а не аллатив."
+          },
+          "references": [
+            {
+              "sonaveeb": "harjuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Kui töölepingu tingimused jäävad ebaselgeks, võib töötaja pöörduda {{g6}} poole.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "õigusnõustaja"
+          ],
+          "options": [
+            "õigusnõustajale",
+            "õigusnõustaja",
+            "õigusnõustajast",
+            "õigusnõustajaga"
+          ],
+          "explanation": {
+            "et": "Pöörduma kelle poole? Kaassõna poole nõuab omastavat: õigusnõustaja poole. Siin on poole juba lauses antud.",
+            "ru": "Pöörduma kelle poole? — обратиться к кому-либо. Послелог poole требует генитива õigusnõustaja; poole уже дан в предложении."
+          },
+          "references": [
+            {
+              "sonaveeb": "pöörduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Projektijuht vastutab {{g7}} eest.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "aruande õigeaegse esitamise"
+          ],
+          "options": [
+            "aruande õigeaegsest esitamisest",
+            "aruande õigeaegsele esitamisele",
+            "aruande õigeaegse esitamise",
+            "aruande õigeaegse esitamisega"
+          ],
+          "explanation": {
+            "et": "Vastutama mille eest? Kaassõna eest nõuab omastavat: aruande õigeaegse esitamise eest.",
+            "ru": "Vastutama mille eest? — отвечать за что-либо. Послелог eest требует генитива: aruande õigeaegse esitamise eest."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Pidev ajasurve mõjub {{g8}} halvasti.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "töötajate vaimsele tervisele"
+          ],
+          "options": [
+            "töötajate vaimsest tervisest",
+            "töötajate vaimse tervisega",
+            "töötajate vaimses tervises",
+            "töötajate vaimsele tervisele"
+          ],
+          "explanation": {
+            "et": "Mõjuma millele? Siin kirjeldatakse mõju tervisele, seega alaleütlev: töötajate vaimsele tervisele.",
+            "ru": "Mõjuma millele? — воздействовать на что-либо. Здесь аллатив: töötajate vaimsele tervisele."
+          },
+          "references": [
+            {
+              "sonaveeb": "mõjuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Komisjon kahtleb {{g9}}, sest andmeid koguti liiga lühikese aja jooksul.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "uuringu tulemuste usaldusväärsuses"
+          ],
+          "options": [
+            "uuringu tulemuste usaldusväärsuses",
+            "uuringu tulemuste usaldusväärsusest",
+            "uuringu tulemuste usaldusväärsusele",
+            "uuringu tulemuste usaldusväärsusega"
+          ],
+          "explanation": {
+            "et": "Kahtlema milles? Siin kaheldakse tulemuste usaldusväärsuses. Seesütlev: usaldusväärsuses.",
+            "ru": "Kahtlema milles? — сомневаться в чём-либо. Здесь инессив usaldusväärsuses, а не элатив."
+          },
+          "references": [
+            {
+              "sonaveeb": "kahtlema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Töötajate esindaja nõustus {{g10}}, kuid palus täpsustada rakendamise tähtaega.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "komisjoni ettepanekuga"
+          ],
+          "options": [
+            "komisjoni ettepanekust",
+            "komisjoni ettepanekuga",
+            "komisjoni ettepanekule",
+            "komisjoni ettepanekus"
+          ],
+          "explanation": {
+            "et": "Nõustuma millega? Siin on jutt ettepaneku heakskiitmisest. Kaasaütlev: komisjoni ettepanekuga.",
+            "ru": "Nõustuma millega? — согласиться с чем-либо. Здесь комитатив komisjoni ettepanekuga."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõustuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kooli juhtkond on uhke {{g11}} üle.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "õpilaste saavutuste"
+          ],
+          "options": [
+            "õpilaste saavutustest",
+            "õpilaste saavutustele",
+            "õpilaste saavutuste",
+            "õpilaste saavutustega"
+          ],
+          "explanation": {
+            "et": "Uhke mille üle? Kaassõna üle nõuab siin omastavat mitmust: õpilaste saavutuste üle.",
+            "ru": "Uhke mille üle? — гордиться чем-либо. Послелог üle здесь требует генитива множественного числа: õpilaste saavutuste üle."
+          },
+          "references": [
+            {
+              "sonaveeb": "uhke"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kohalikud ettevõtjad on huvitatud {{g12}}.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "koostööst kutsekooliga"
+          ],
+          "options": [
+            "koostööle kutsekooliga",
+            "koostöös kutsekooliga",
+            "koostööga kutsekooliga",
+            "koostööst kutsekooliga"
+          ],
+          "explanation": {
+            "et": "Huvitatud millest? Siin väljendab seestütlev huvi objekti: koostööst kutsekooliga.",
+            "ru": "Huvitatud millest? — заинтересован в чём-либо. Здесь элатив koostööst; kutsekooliga обозначает партнёра по сотрудничеству."
+          },
+          "references": [
+            {
+              "sonaveeb": "huvitatud"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}
