@@ -129,7 +129,60 @@ export function evaluateExercise(exercise: Exercise, responses: Responses): Slot
           };
         }),
       );
+
+    case 'paragraph-match':
+      return exercise.items.flatMap((item) =>
+        item.statements.map((st) => {
+          const key = slotKey(item.id, st.id);
+          const given = responses[key] ?? null;
+          return {
+            key,
+            itemId: item.id,
+            status: status(given, given === String(st.paragraph)),
+            given: given ? paragraphLabel(Number(given)) : null,
+            expected: [paragraphLabel(st.paragraph)],
+            context: st.text,
+            explanation: st.explanation,
+            hint: st.hint,
+            example: st.example,
+            references: st.references,
+          };
+        }),
+      );
+
+    case 'paragraph-order':
+      return exercise.items.flatMap((item) =>
+        item.paragraphs.flatMap((p, index) => {
+          if (index === 0 && item.fixedFirst) return [];
+          const key = slotKey(item.id, p.id);
+          const given = responses[key] ?? null;
+          return [
+            {
+              key,
+              itemId: item.id,
+              status: status(given, given === String(index + 1)),
+              given,
+              expected: [String(index + 1)],
+              context: excerpt(p.text),
+              explanation: p.explanation,
+              hint: p.hint,
+              example: p.example,
+              references: p.references,
+            },
+          ];
+        }),
+      );
   }
+}
+
+/** 1 → "A", 2 → "B", … (paragraph labels in reading tasks). */
+export function paragraphLabel(n: number): string {
+  return Number.isInteger(n) && n >= 1 && n <= 26 ? String.fromCharCode(64 + n) : '?';
+}
+
+/** First words of a paragraph for result lists and Minu vead. */
+export function excerpt(text: string, max = 80): string {
+  return text.length <= max ? text : text.slice(0, text.lastIndexOf(' ', max) > 0 ? text.lastIndexOf(' ', max) : max) + ' …';
 }
 
 export function summarize(results: readonly SlotResult[]): Summary {

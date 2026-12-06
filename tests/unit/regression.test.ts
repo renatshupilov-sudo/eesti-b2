@@ -13,6 +13,8 @@ function allExplanations(ex: Exercise): Localized[] {
   return ex.items.flatMap((item) => {
     if ('gaps' in item) return item.gaps.map((g) => g.explanation);
     if ('pairs' in item) return item.pairs.map((p) => p.explanation);
+    if ('statements' in item) return item.statements.map((s) => s.explanation);
+    if ('paragraphs' in item) return item.paragraphs.map((p) => p.explanation);
     return [item.explanation];
   });
 }

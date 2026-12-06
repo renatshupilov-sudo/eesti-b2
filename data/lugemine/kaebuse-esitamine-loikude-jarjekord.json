@@ -1,0 +1,79 @@
+{
+  "id": "kaebuse-esitamine-loikude-jarjekord",
+  "version": 1,
+  "type": "paragraph-order",
+  "title": {
+    "et": "Kuidas esitada kaebust katkise toote kohta",
+    "ru": "Как подать жалобу на неисправный товар"
+  },
+  "instruction": {
+    "et": "Lõigud on segamini. Esimene lõik on paigas. Vali igale ülejäänud lõigule tema koht tekstis (2–5).",
+    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Выберите для каждого остального абзаца его место в тексте (2–5)."
+  },
+  "skill": "lugemine",
+  "topic": "teenused",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "fixedFirst": true,
+      "paragraphs": [
+        {
+          "id": "p1",
+          "text": "Kui ostetud toode läheb kiiresti katki, on ostjal õigus nõuda selle parandamist, asendamist või raha tagastamist. Kaebuse esitamisel tasub aga tegutseda läbimõeldult.",
+          "explanation": {
+            "et": "Sissejuhatus: olukord ja ostja õigused.",
+            "ru": "Вступление: ситуация и права покупателя."
+          }
+        },
+        {
+          "id": "p2",
+          "text": "Esmalt otsi üles ostu tõendav dokument. Selleks sobib kassatšekk, pangakonto väljavõte või e-poe tellimuse kinnitus.",
+          "explanation": {
+            "et": "„Esmalt“ näitab esimest sammu.",
+            "ru": "«Esmalt» (сначала) указывает на первый шаг."
+          }
+        },
+        {
+          "id": "p3",
+          "text": "Kui tõend on olemas, pöördu kaupleja poole kirjalikult. Kirjelda lühidalt, mis tootega juhtus ja millal sa puuduse avastasid, ning lisa fotod.",
+          "explanation": {
+            "et": "„Kui tõend on olemas“ viitab eelmise lõigu dokumendile.",
+            "ru": "«Когда доказательство есть» отсылает к документу из предыдущего абзаца."
+          }
+        },
+        {
+          "id": "p4",
+          "text": "Pärast kirja saatmist anna kauplejale vastamiseks aega. Kui ta ei vasta või keeldub põhjendamatult, ära jäta asja sinnapaika.",
+          "explanation": {
+            "et": "„Pärast kirja saatmist“ jätkab eelmist sammu.",
+            "ru": "«После отправки письма» продолжает предыдущий шаг."
+          }
+        },
+        {
+          "id": "p5",
+          "text": "Sel juhul võid pöörduda tarbijavaidluste komisjoni poole. Avalduse esitamine komisjonile on tarbijale tasuta.",
+          "explanation": {
+            "et": "„Sel juhul“ viitab eelmise lõigu olukorrale: kaupleja keeldub või ei vasta.",
+            "ru": "«Sel juhul» (в этом случае) отсылает к ситуации из предыдущего абзаца: продавец отказывает или не отвечает."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending."
+  }
+}

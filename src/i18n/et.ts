@@ -135,6 +135,8 @@ export const et = {
     translation: 'Tõlge',
   },
   matching: { choose: '— vali —', instructionsSr: 'Vali igale sõnale vaste rippmenüüst.' },
+  paragraphMatch: { choose: '— lõik —', paragraph: 'Lõik', instructionsSr: 'Vali iga väite juurde lõik, kus see on öeldud. Ühte lõiku võib valida mitu korda.' },
+  paragraphOrder: { choose: '— koht —', position: 'Koht tekstis', fixed: 'Teksti algus', instructionsSr: 'Vali igale lõigule tema koht tekstis. Esimene lõik on juba paigas.' },
   mistakes: {
     title: 'Minu vead',
     intro: 'Siin on sinu valed vastused. Kui teed harjutuse uuesti ja vastad õigesti, märgitakse viga parandatuks.',
@@ -199,6 +201,8 @@ export const et = {
     'fill-gaps': 'Lünkade täitmine',
     'sentence-builder': 'Lause koostamine',
     matching: 'Sobitamine',
+    'paragraph-match': 'Lõigud ja väited',
+    'paragraph-order': 'Lõikude järjekord',
   },
   review: {
     draft: 'Mustand',
