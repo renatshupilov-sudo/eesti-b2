@@ -138,5 +138,12 @@
       "et": "des-, mata- ja maks-vorm",
       "ru": "Формы des, mata и maks"
     }
+  },
+  {
+    "id": "kaudne-koneviis",
+    "name": {
+      "et": "Kaudne kõneviis",
+      "ru": "Косвенное наклонение"
+    }
   }
 ]
