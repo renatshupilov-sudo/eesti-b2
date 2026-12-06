@@ -32,7 +32,7 @@ export type Route =
   | { name: 'diagnostic' }
   | { name: 'home' }
   | { name: 'section'; section: 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' }
-  | { name: 'exercise'; id: string }
+  | { name: 'exercise'; id: string; checkTopic?: string }
   | { name: 'writing'; id: string }
   | { name: 'mistakes' }
   | { name: 'progress' }
@@ -56,6 +56,7 @@ export const ROUTES = {
   progress: '/minu-edusammud',
   training: '/treening',
   settings: '/seaded',
+  delayed: (id: string, topic: string) => `/harjutus/${encodeURIComponent(id)}?check=${encodeURIComponent(topic)}`,
   exercise: (id: string) => `/harjutus/${encodeURIComponent(id)}`,
   writing: (id: string) => `/kirjutamine/${encodeURIComponent(id)}`,
 } as const;
@@ -78,6 +79,6 @@ export function matchRoute(path: string): Route {
   const wr = /^\/kirjutamine\/([^/]+)$/.exec(clean);
   if (wr?.[1]) return { name: 'writing', id: decodeURIComponent(wr[1]) };
   const ex = /^\/harjutus\/([^/]+)$/.exec(clean);
-  if (ex?.[1]) return { name: 'exercise', id: decodeURIComponent(ex[1]) };
+  if (ex?.[1]) return { name: 'exercise', id: decodeURIComponent(ex[1]), ...(path.includes('?check=') ? { checkTopic: new URLSearchParams(path.split('?')[1]).get('check') ?? undefined } : {}) };
   return { name: 'not-found' };
 }

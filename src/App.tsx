@@ -41,7 +41,7 @@ export function App() {
       page = <SectionPage section={route.section} />;
       break;
     case 'exercise':
-      page = <ExercisePage id={route.id} />;
+      page = <ExercisePage id={route.id} checkTopic={route.checkTopic} />;
       break;
     case 'writing':
       page = <WritingPage id={route.id} />;

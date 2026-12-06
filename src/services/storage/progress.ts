@@ -1,3 +1,5 @@
+import { updateDelayedChecks } from './delayedChecks';
+import { exercises } from '../content';
 import { splitAttempts } from './firstAttempts';
 import type { Exercise } from '../../types/content';
 import type { SlotResult } from '../../engine/evaluate';
@@ -18,6 +20,7 @@ export function recordAttempt(
   exercise: Exercise,
   results: readonly SlotResult[],
   now: Date = new Date(),
+  checkTopic?: string,
 ): StoredState {
   const date = now.toISOString();
   const s = summarize(results);
@@ -88,7 +91,8 @@ export function recordAttempt(
     // Unverified answers do not create or resolve mistakes and do not alter existing records.
   }
 
-  return { ...state, firstAttempts: firstAttempt ? [...firstAttempts, attempt] : firstAttempts, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
+  const delayedChecks = updateDelayedChecks(state.delayedChecks ?? {}, exercise, results, now.getTime(), checkTopic, exercises, firstAttempts.map(a => a.exerciseId));
+  return { ...state, delayedChecks, firstAttempts: firstAttempt ? [...firstAttempts, attempt] : firstAttempts, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
 }
 
 /** True when the exercise was edited after this mistake was recorded (or the version is unknown). */
@@ -101,5 +105,5 @@ export function isResolved(m: MistakeRecord): boolean {
 }
 
 export function resetProgress(state: StoredState): StoredState {
-  return { ...state, attempts: [], firstAttempts: [], mistakes: {} };
+  return { ...state, attempts: [], firstAttempts: [], mistakes: {}, delayedChecks: {} };
 }
