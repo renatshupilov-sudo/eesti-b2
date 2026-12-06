@@ -1,3 +1,4 @@
+import { ReviewPage } from './pages/ReviewPage';
 import { DiagnosticPage } from './pages/DiagnosticPage';
 import { ExamWritingPage } from './pages/ExamWritingPage';
 import { ExamMenuPage } from './pages/ExamMenuPage';
@@ -54,6 +55,9 @@ export function App() {
       break;
     case 'training':
       page = <TrainingPage />;
+      break;
+    case 'review':
+      page = <ReviewPage key={route.kind + ':' + route.id} id={route.id} kind={route.kind} />;
       break;
     case 'settings':
       page = <SettingsPage />;

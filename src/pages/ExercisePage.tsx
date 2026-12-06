@@ -25,11 +25,11 @@ export function ExercisePage({ id, seed, checkTopic }: { id: string; seed?: numb
   return <ExercisePlayer key={exercise.id + ':' + exercise.version + ':' + (checkTopic ?? '')} exercise={exercise} initialSeed={seed} checkTopic={checkTopic} />;
 }
 
-export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise: Exercise; initialSeed?: number; checkTopic?: string }) {
+export function ExercisePlayer({ exercise, initialSeed, checkTopic, reviewMode = false }: { exercise: Exercise; initialSeed?: number; checkTopic?: string; reviewMode?: boolean }) {
   const { t, lang, record, persistence, state } = useAppState();
   const [attempt, setAttempt] = useState(0);
   // Delayed checks and explicit seeded views are independent of ordinary practice drafts.
-  const ordinary = checkTopic === undefined && initialSeed === undefined;
+  const ordinary = !reviewMode && checkTopic === undefined && initialSeed === undefined;
   const [loaded] = useState(() => ordinary ? loadExerciseDraft(exercise) : { status: 'empty' as const, draft: undefined });
   const [draftFailed, setDraftFailed] = useState(loaded.status === 'failed');
   const [seed, setSeed] = useState(() => loaded.draft?.seed ?? initialSeed ?? newSeed());
@@ -58,7 +58,7 @@ export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise
   const check = () => {
     const evaluated = evaluateExercise(exercise, responses);
     setResults(evaluated);
-    record(exercise, evaluated, activeCheck ? checkTopic : undefined);
+    if (!reviewMode) record(exercise, evaluated, activeCheck ? checkTopic : undefined);
     if (ordinary) setDraftFailed(!deleteExerciseDraft(exercise));
   };
 
@@ -74,7 +74,7 @@ export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise
   return (
     <article className="space-y-6">
       <div>
-        <a href={href(`/${exercise.skill}`)} className="text-sm text-brand-600 hover:underline dark:text-sky-400">
+        <a href={href(reviewMode ? '/ulevaatus' : `/${exercise.skill}`)} className="text-sm text-brand-600 hover:underline dark:text-sky-400">
           ← {t.exercise.backToList}
         </a>
       </div>
@@ -135,8 +135,8 @@ export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise
       {results && (
         <section aria-label={t.exercise.result} className="space-y-4">
           <ResultSummary summary={summarize(results)} />
-          <Explanations results={results} />
-          {persistence === 'saved' ? (
+          <Explanations results={results} includeCorrect={reviewMode} />
+          {reviewMode ? null : persistence === 'saved' ? (
             <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="saved-note">{t.exercise.savedNote}</p>
           ) : (
             <p role="status" className="text-sm text-amber-900 dark:text-amber-200" data-testid="saved-note">

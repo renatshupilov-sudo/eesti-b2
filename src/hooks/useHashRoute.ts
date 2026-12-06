@@ -37,6 +37,7 @@ export type Route =
   | { name: 'mistakes' }
   | { name: 'progress' }
   | { name: 'training' }
+  | { name: 'review'; id?: string; kind?: 'exercise' | 'writing' }
   | { name: 'settings' }
   | { name: 'not-found' };
 
@@ -56,6 +57,8 @@ export const ROUTES = {
   progress: '/minu-edusammud',
   training: '/treening',
   settings: '/seaded',
+  review: '/ulevaatus',
+  reviewItem: (kind: 'exercise' | 'writing', id: string) => `/ulevaatus/${kind}/${encodeURIComponent(id)}`,
   delayed: (id: string, topic: string) => `/harjutus/${encodeURIComponent(id)}?check=${encodeURIComponent(topic)}`,
   exercise: (id: string) => `/harjutus/${encodeURIComponent(id)}`,
   writing: (id: string) => `/kirjutamine/${encodeURIComponent(id)}`,
@@ -75,6 +78,9 @@ export function matchRoute(path: string): Route {
   if (clean === ROUTES.mistakes) return { name: 'mistakes' };
   if (clean === ROUTES.progress) return { name: 'progress' };
   if (clean === ROUTES.training) return { name: 'training' };
+  if (clean === ROUTES.review) return { name: 'review' };
+  const review = /^\/ulevaatus\/(exercise|writing)\/([a-z0-9-]+)$/.exec(clean);
+  if (review?.[2]) return { name: 'review', kind: review[1] as 'exercise' | 'writing', id: review[2] };
   if (clean === ROUTES.settings) return { name: 'settings' };
   const wr = /^\/kirjutamine\/([^/]+)$/.exec(clean);
   if (wr?.[1]) return { name: 'writing', id: decodeURIComponent(wr[1]) };
