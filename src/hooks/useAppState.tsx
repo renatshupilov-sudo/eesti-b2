@@ -21,7 +21,7 @@ interface AppState {
   persistence: Persistence;
   setLang: (lang: Lang) => void;
   setTheme: (theme: ThemePreference) => void;
-  record: (exercise: Exercise, results: readonly SlotResult[]) => void;
+  record: (exercise: Exercise, results: readonly SlotResult[], checkTopic?: string) => void;
   reset: () => void;
 }
 
@@ -79,7 +79,7 @@ export function AppStateProvider({ children, initial }: { children: ReactNode; i
     [],
   );
   const record = useCallback(
-    (exercise: Exercise, results: readonly SlotResult[]) => setState((s) => recordAttempt(s, exercise, results)),
+    (exercise: Exercise, results: readonly SlotResult[], checkTopic?: string) => setState((s) => recordAttempt(s, exercise, results, new Date(), checkTopic)),
     [],
   );
   const reset = useCallback(() => {

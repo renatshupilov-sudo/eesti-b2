@@ -284,6 +284,17 @@ export const et = {
       "lugemine": "Lugemine"
     }
   },
+  delayed: {
+    "title": "Täna kontrollida",
+    "note": "Kontrollid toimuvad 1, 3, 7, 14 ja 30 päeva järel. Õnnestumiseks peavad kõik vastused olema õiged; vea korral algab tsükkel uuesti.",
+    "empty": "Täna ei ole ühtegi ootel kontrolli.",
+    "next": "Järgmine kontroll: {date}",
+    "completed": "Kontrollitsükkel lõpetatud",
+    "transfer": "Teine sama teema harjutus",
+    "fallback": "Teist harjutust pole. Kordad sama harjutust; valikud segatakse, kui harjutuse tüüp seda võimaldab.",
+    "start": "Alusta kontrolli",
+    "unavailable": "Avaldatud harjutust ei ole."
+  },
   progress: {
     firstAttempt: 'Esimene katse',
     repeatAttempt: 'Kordus',

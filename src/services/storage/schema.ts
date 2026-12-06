@@ -1,3 +1,4 @@
+import type { DelayedChecks } from './delayedChecks';
 import type { ExerciseType, Lang, Skill } from '../../types/content';
 
 /**
@@ -6,7 +7,7 @@ import type { ExerciseType, Lang, Skill } from '../../types/content';
  * be uploaded to a server database later (see docs/PROJECT_SPEC.md).
  */
 export const STORAGE_KEY = 'eesti-b2:state';
-export const STORAGE_SCHEMA_VERSION = 1;
+export const STORAGE_SCHEMA_VERSION = 2;
 
 /** Canonical key of a mistake record. */
 export const mistakeId = (exerciseId: string, slotKey: string) => `${exerciseId}::${slotKey}`;
@@ -74,6 +75,7 @@ export interface StoredState {
   mistakes: Record<string, MistakeRecord>;
   /** First checks retained independently of the bounded recent history. */
   firstAttempts?: AttemptRecord[];
+  delayedChecks?: DelayedChecks;
 }
 
 export function defaultState(lang: Lang = 'et'): StoredState {

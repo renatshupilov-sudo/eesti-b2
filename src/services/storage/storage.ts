@@ -1,3 +1,4 @@
+import { sanitizeDelayedChecks, seedDelayedChecks } from './delayedChecks';
 import { splitAttempts } from './firstAttempts';
 import { defaultState, mistakeId, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
 import { attemptRecordSchema, mistakeRecordSchema } from './records';
@@ -10,9 +11,11 @@ type Migration = (raw: Record<string, unknown>) => Record<string, unknown>;
 
 /**
  * migrations[n] upgrades data from schema version n to n + 1.
- * Version 1 is the first released schema, so the table is empty for now.
+ * V2 adds topic-based delayed checks without changing existing records.
  */
-const migrations: Record<number, Migration> = {};
+const migrations: Record<number, Migration> = {
+  1: raw => ({ ...raw, schemaVersion: 2, delayedChecks: seedDelayedChecks(Object.values(sanitizeMistakes(raw.mistakes))) }),
+};
 
 function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -81,6 +84,7 @@ export function migrateWithStatus(raw: unknown, fallbackLang: Lang = 'et'): Load
       attempts: attempts.slice(-MAX_ATTEMPTS),
       ...(firstAttempts.length ? { firstAttempts } : {}),
       mistakes: sanitizeMistakes(data.mistakes),
+      ...(data.delayedChecks !== undefined ? { delayedChecks: sanitizeDelayedChecks(data.delayedChecks) } : {}),
     },
     status: 'ok',
   };

@@ -1,3 +1,5 @@
+import { selectCheck } from '../services/storage/delayedChecks';
+import { exercises } from '../services/content';
 import { AudioSource } from '../components/AudioSource';
 import { NarrationPlayer } from '../components/NarrationPlayer';
 import { SynthListening } from '../components/SynthListening';
@@ -16,19 +18,22 @@ import { ExerciseMeta } from '../components/ExerciseMeta';
 import { Explanations, ResultSummary } from '../components/ResultPanel';
 import { NotFoundPage } from './NotFoundPage';
 
-export function ExercisePage({ id, seed }: { id: string; seed?: number }) {
+export function ExercisePage({ id, seed, checkTopic }: { id: string; seed?: number; checkTopic?: string }) {
   const exercise = getExercise(id);
   if (!exercise) return <NotFoundPage message="exercise" />;
-  return <ExercisePlayer key={exercise.id} exercise={exercise} initialSeed={seed} />;
+  return <ExercisePlayer key={exercise.id + ':' + (checkTopic ?? '')} exercise={exercise} initialSeed={seed} checkTopic={checkTopic} />;
 }
 
-export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; initialSeed?: number }) {
-  const { t, lang, record, persistence } = useAppState();
+export function ExercisePlayer({ exercise, initialSeed, checkTopic }: { exercise: Exercise; initialSeed?: number; checkTopic?: string }) {
+  const { t, lang, record, persistence, state } = useAppState();
   const [attempt, setAttempt] = useState(0);
   const [seed, setSeed] = useState(() => initialSeed ?? newSeed());
   const [responses, setResponses] = useState<Responses>({});
   const [results, setResults] = useState<SlotResult[] | null>(null);
 
+  const row = checkTopic ? state.delayedChecks?.[checkTopic] : undefined;
+  const selected = row && !row.completed && row.dueAt <= Date.now() ? selectCheck(row, exercises, (state.firstAttempts ?? state.attempts).map(a => a.exerciseId)) : null;
+  const activeCheck = attempt === 0 && selected?.exercise.id === exercise.id;
   const resultMap = useMemo(() => (results ? new Map(results.map((r) => [r.key, r])) : null), [results]);
   const View = exerciseViews[exercise.type] as ComponentType<ExerciseViewProps<typeof exercise.type>>;
 
@@ -37,7 +42,7 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
   const check = () => {
     const evaluated = evaluateExercise(exercise, responses);
     setResults(evaluated);
-    record(exercise, evaluated);
+    record(exercise, evaluated, activeCheck ? checkTopic : undefined);
   };
 
   const retry = () => {
@@ -59,6 +64,7 @@ export function ExercisePlayer({ exercise, initialSeed }: { exercise: Exercise; 
         {lang === 'ru' && <span className="mt-1 block text-base font-normal text-slate-600 dark:text-slate-400">{exercise.title.ru}</span>}
       </PageTitle>
       <ExerciseMeta exercise={exercise} />
+      {activeCheck && <p className="text-sm text-slate-600 dark:text-slate-400">{selected?.fallback ? t.delayed.fallback : t.delayed.transfer}</p>}
 
       {exercise.audio && <AudioSource audio={exercise.audio} />}
       {exercise.synthAudio && <SynthListening audio={exercise.synthAudio} checked={results !== null} source={exercise.source} />}
