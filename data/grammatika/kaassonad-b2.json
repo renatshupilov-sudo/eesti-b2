@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Projekt lükkus edasi {{g1}}, mis mõjutas kogu ajakava.",
+      "text": "Tööplaanis tuli projekti algus edasi tõsta {{g1}}.",
       "grammar": [
         "kaanded"
       ],
@@ -164,7 +164,7 @@
     },
     {
       "id": "i6",
-      "text": "Uus töökorraldus jõustub {{g6}} ning kehtib sellest kuupäevast alates.",
+      "text": "Jaanuari lõpus saadetud teates märgiti, et uus töökorraldus jõustub {{g6}} ning kehtib sellest kuupäevast alates.",
       "grammar": [
         "kaanded"
       ],
@@ -193,7 +193,7 @@
     },
     {
       "id": "i7",
-      "text": "Dokumentide esitamise tähtaega pikendati {{g7}}.",
+      "text": "Esialgne kolmapäevane tähtaeg nihutati kahe päeva võrra: dokumentide esitamise tähtaega pikendati {{g7}}.",
       "grammar": [
         "kaanded"
       ],
