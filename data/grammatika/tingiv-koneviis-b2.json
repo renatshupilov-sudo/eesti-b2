@@ -1,6 +1,6 @@
 {
   "id": "tingiv-koneviis-b2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Tingiv kõneviis: olevik ja minevik",
@@ -353,7 +353,7 @@
     },
     {
       "id": "i12",
-      "text": "Kui ma oleksin eile õhtul ukse lukustanud, {{g12}} võõras inimene öösel sisse pääsenud; tegelikult pääses ta sisse.",
+      "text": "Uks oli öösel lukustamata ning võõras inimene pääses sealt sisse. Lukus ust poleks ta saanud avada: kui ma oleksin eile õhtul ukse lukustanud, {{g12}} võõras inimene sealt öösel sisse pääsenud.",
       "grammar": [
         "tingiv-koneviis"
       ],
@@ -366,12 +366,12 @@
           "options": [
             "pole",
             "ei oleks",
-            "polnud",
+            "oleks",
             "ei olnud"
           ],
           "explanation": {
-            "et": "Ei oleks pääsenud väljendab minevikus täitumata eitavat tulemust. Ei olnud pääsenud ja polnud pääsenud kirjeldaksid tegelikku varasemat mittesissepääsemist, kuid inimene pääses sisse.",
-            "ru": "Ei oleks pääsenud выражает несостоявшийся отрицательный результат в прошлом. Ei olnud pääsenud и polnud pääsenud описывали бы фактическое отсутствие проникновения ранее, но человек проник внутрь."
+            "et": "Ei oleks pääsenud väljendab minevikus tegelikkusele vastupidist eitavat tulemust. Oleks pääsenud väljendaks jaatavat oletuslikku tulemust ega vastaks lukustamise eesmärgile; ei olnud pääsenud kirjeldaks tegelikku minevikku, kuid inimene pääses sisse.",
+            "ru": "Ei oleks pääsenud выражает отрицательный контрфактический результат в прошлом. Oleks pääsenud обозначало бы утвердительный гипотетический результат, не соответствующий цели запирания двери; ei olnud pääsenud описывало бы фактическое прошлое, но человек проник внутрь."
           },
           "references": [
             {
