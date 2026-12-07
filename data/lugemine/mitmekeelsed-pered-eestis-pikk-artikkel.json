@@ -1,6 +1,6 @@
 {
   "id": "mitmekeelsed-pered-eestis-pikk-artikkel",
-  "version": 4,
+  "version": 5,
   "type": "multiple-choice",
   "title": {
     "et": "Mitmekeelsed pered Eestis (pikk artikkel)",
@@ -33,7 +33,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Lapsel oli kodus vaja pingevaba suhtlemist, mitte järjekordset teadmiste kontrolli."
+          "text": "Lapsel oli kodus vaja pingevaba suhtlemist, mitte teadmiste kontrolli."
         },
         {
           "id": "b",
