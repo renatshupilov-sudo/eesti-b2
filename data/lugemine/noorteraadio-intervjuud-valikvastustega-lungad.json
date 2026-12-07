@@ -35,7 +35,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühes väikelinnas otsustas noortekeskus rajada helisalvestusruumi, kus huvilised saaksid õppida raadiosaadete tegemist. Keskuse töötajatel oli varem kogemusi kontsertide korraldamisega, kuid raadiosaadete puhul tuli neil arvestada teistsuguste vajadustega. Enne seadmete ostmist korraldati küsitlus, et saada {{g1}} sellest, milliseid oskusi noored soovivad omandada. Selgus, et paljud olid huvitatud intervjuude tegemisest, ent ei teadnud, kuidas vestlust ette valmistada. Seetõttu otsustati tehnika kasutamise kõrval panna rõhku ka küsimuste koostamisele. Koolitaja soovitas osalejatel vältida küsimusi, mis sisaldavad juba soovitud vastust, sest need võivad vestluspartneri arvamust soovitud suunas {{g2}}. Esimeses tunnis võrreldi eri küsimusi ja arutati nende võimalikku {{g3}} intervjueeritava käitumisele.",
+      "text": "Ühes väikelinnas otsustas noortekeskus rajada helisalvestusruumi, kus huvilised saaksid õppida raadiosaadete tegemist. Keskuse töötajatel oli varem kogemusi kontsertide korraldamisega, kuid raadiosaadete puhul tuli neil arvestada teistsuguste vajadustega. Enne seadmete ostmist korraldati küsitlus, et saada {{g1}} sellest, milliseid oskusi noored soovivad omandada. Selgus, et paljud olid huvitatud intervjuude tegemisest, ent ei teadnud, kuidas vestlust ette valmistada. Seetõttu otsustati tehnika kasutamise kõrval panna rõhku ka küsimuste koostamisele. Koolitaja soovitas osalejatel vältida küsimusi, mis sisaldavad juba soovitud vastust, sest need võivad vestluspartneri arvamust soovitud suunas {{g2}}. Esimeses tunnis võrreldi eri küsimusi ja arutati, kuidas küsimuse sõnastus võib muuta intervjueeritava vastust. Seejärel valiti harjutamiseks küsimused, mis annavad vastajale võimaluse oma seisukohta {{g3}}.",
       "gaps": [
         {
           "id": "g1",
@@ -82,21 +82,21 @@
         {
           "id": "g3",
           "answers": [
-            "mõju"
+            "põhjendada"
           ],
           "options": [
-            "allikat",
-            "sisu",
-            "vormi",
-            "mõju"
+            "katkestada",
+            "monteerida",
+            "jäljendada",
+            "põhjendada"
           ],
           "explanation": {
-            "et": "Mõju millelegi väljendab tagajärge, mida küsimus võib esile kutsuda.",
-            "ru": "Mõju millelegi — воздействие на что-либо, возможное последствие вопроса."
+            "et": "Seisukohta põhjendama tähendab selgitama, miks seda õigeks peetakse.",
+            "ru": "Seisukohta põhjendama — обосновывать свою позицию, объяснять её причины."
           },
           "references": [
             {
-              "sonaveeb": "mõju"
+              "sonaveeb": "põhjendama"
             }
           ]
         }
@@ -173,22 +173,22 @@
     },
     {
       "id": "p3",
-      "text": "Järgmiseks etapiks valmistati ette saade kohalikest vaba aja veetmise võimalustest. Osalejad jagasid ülesanded nii, et igaühel oleks selge {{g7}} konkreetse tööosa eest. Üks tegeles külaliste kutsumisega, teine kontrollis fakte ja kolmas töötles salvestusi. Kui ilmnes, et üks külaline ei saa kokkulepitud ajal tulla, tuli leida asendaja. Saate ilmumist ei soovitud edasi lükata, {{g8}} rühm otsustas valida teise sama valdkonna asjatundja. Mõned õppijad tahtsid vestluses käsitleda võimalikult palju teemasid, kuid saate kestus oli piiratud. Seepärast tuli teemade hulgast teha põhjendatud {{g9}} ja jätta vähem olulised küsimused järgmiseks korraks.",
+      "text": "Järgmiseks etapiks valmistati ette saade kohalikest vaba aja veetmise võimalustest. Osalejad jagasid ülesanded nii, et igaüks kannaks {{g7}} konkreetse tööosa eest. Üks tegeles külaliste kutsumisega, teine kontrollis fakte ja kolmas töötles salvestusi. Kui ilmnes, et üks külaline ei saa kokkulepitud ajal tulla, tuli leida asendaja. Saate ilmumist ei soovitud edasi lükata, {{g8}} rühm otsustas valida teise sama valdkonna asjatundja. Mõned õppijad tahtsid vestluses käsitleda võimalikult palju teemasid, kuid saate kestus oli piiratud. Seepärast tuli teemade hulgast teha põhjendatud {{g9}} ja jätta vähem olulised küsimused järgmiseks korraks.",
       "gaps": [
         {
           "id": "g7",
           "answers": [
-            "vastutus"
+            "vastutust"
           ],
           "options": [
-            "vastutus",
-            "kogemus",
+            "vastutust",
+            "kogemust",
             "huvi",
-            "tagasiside"
+            "tagasisidet"
           ],
           "explanation": {
-            "et": "Vastutus millegi eest tähendab kohustust tööosa eest hoolitseda.",
-            "ru": "Vastutus millegi eest — ответственность за конкретную часть работы."
+            "et": "Vastutust kandma millegi eest tähendab selle eest vastutama.",
+            "ru": "Vastutust kandma millegi eest — нести ответственность за что-либо."
           },
           "references": [
             {
@@ -242,26 +242,29 @@
     },
     {
       "id": "p4",
-      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad võtsid tagasisidet järgmise saate kavandamisel {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele kriitiliselt {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte tekitada osalejate vahel {{g12}} selle üle, kelle saadet kuulatakse rohkem.",
+      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad lähtusid järgmise saate kavandamisel kuulajate {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele kriitiliselt {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte tekitada osalejate vahel {{g12}} selle üle, kelle saadet kuulatakse rohkem.",
       "gaps": [
         {
           "id": "g10",
           "answers": [
-            "arvesse"
+            "tagasisidest"
           ],
           "options": [
-            "arvesse",
-            "maha",
-            "kinni",
-            "sisse"
+            "tagasisidest",
+            "salvestistest",
+            "esinemistest",
+            "tööülesannetest"
           ],
           "explanation": {
-            "et": "Arvesse võtma tähendab otsustamisel millegagi arvestama; tagasiside mõjutas saate kavandamist.",
-            "ru": "Arvesse võtma — учитывать при принятии решения; отзывы повлияли на планирование."
+            "et": "Lähtuma tagasisidest tähendab võtma otsuse aluseks kuulajate antud hinnanguid.",
+            "ru": "Lähtuma tagasisidest — исходить из отзывов слушателей при принятии решения."
           },
           "references": [
             {
-              "sonaveeb": "arvesse võtma"
+              "sonaveeb": "tagasiside"
+            },
+            {
+              "sonaveeb": "lähtuma"
             }
           ]
         },
