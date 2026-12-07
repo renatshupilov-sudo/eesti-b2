@@ -1,0 +1,150 @@
+{
+  "id": "koolisookla-menuu-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Õpilased koolisöökla menüü kujundajatena",
+    "ru": "Ученики составляют меню школьной столовой"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Ühe gümnaasiumi õpilasesindus tegi ettepaneku kaasata koolisöökla menüü koostamisse ka õpilasi. {{g1}} Direktor oli õpilaste ideega nõus, kuid seadis tingimuseks, et toit peab vastama tervisliku toitumise nõuetele ja mahtuma eelarvesse.",
+        "Esimese sammuna korraldati küsitlus. {{g2}} Selgus, et kõige rohkem kurdeti mitte maitse, vaid toidu jahtumise üle: pikas järjekorras seistes jäi supp külmaks. Paljud vastajad leidsid ka, et sööma jääb liiga vähe aega.",
+        "{{g3}} Seetõttu otsustati söögivahetunnid klasside kaupa hajutada, et järjekord jääks lühemaks.",
+        "Menüü muutmiseks moodustati töörühm, kuhu kuulusid kaks kokka, toitumisnõustaja ja neli õpilast. Töörühm kogunes iga kahe nädala tagant. {{g4}} Nii said õpilased aru, miks mõnda soovitud rooga ei saa iga päev pakkuda.",
+        "Õpilaste pakutud roogadest katsetati igal nädalal ühte. {{g5}} Kui vähemalt kaks kolmandikku hindajatest andis roale hea hinde, jäeti see püsivalt menüüsse. Nii lisandus poole aasta jooksul kuus uut rooga.",
+        "Kõik muudatused ei läinud siiski libedalt, sest uued road nõudsid ka köögilt teistsugust töökorraldust. {{g6}} Nad kartsid, et uute roogade valmistamine võtab köögis liiga palju aega ja nende töökoormus kasvab.",
+        "{{g7}} Selgus, et õpilased soovisid enamasti lihtsaid ja kiiresti valmivaid roogi, näiteks köögiviljasuppe ja kaussitoite.",
+        "Aasta lõpuks vähenes taldrikutele jäänud toidu kogus ligi kolmandiku võrra. {{g8}} Järgmisel õppeaastal plaanitakse sama mudelit katsetada ka naaberkooli algklassides."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Kohtumistel arutati iga uue roa hinda ja toiteväärtust."
+        },
+        {
+          "id": "x2",
+          "text": "Nende hirm osutus siiski suuresti alusetuks."
+        },
+        {
+          "id": "x3",
+          "text": "Mõned lapsevanemad soovisid, et koolis pakutaks ka tasulist lisatoitu."
+        },
+        {
+          "id": "x4",
+          "text": "Nende hinnangul jäi liiga palju toitu taldrikutele, sest mitmed road noortele ei maitsenud."
+        },
+        {
+          "id": "x5",
+          "text": "Kokad suhtusid uuendustesse alguses ettevaatlikult."
+        },
+        {
+          "id": "x6",
+          "text": "Pärast proovimist said sööjad seda hinnata ekraanil söökla väljapääsu juures."
+        },
+        {
+          "id": "x7",
+          "text": "Vastajatel paluti nimetada nii lemmikroogi kui ka põhjusi, miks nad mõnikord söömata jätavad."
+        },
+        {
+          "id": "x8",
+          "text": "Õpilasesinduse sõnul oli sama oluline see, et noored tundsid, et nende arvamusega arvestatakse."
+        },
+        {
+          "id": "x9",
+          "text": "See tulemus üllatas kokkasid, kes olid arvanud, et probleem on retseptides."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x4",
+          "explanation": {
+            "et": "„Nende“ viitab õpilasesindusele ja lause põhjendab ettepanekut; tekst lõpeb sama näitajaga (taldrikutele jäänud toit).",
+            "ru": "«Nende» — это ученический совет; предложение объясняет причину инициативы. В конце текста возвращаются к этому же показателю."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x7",
+          "explanation": {
+            "et": "Lause kirjeldab küsitluse sisu; järgmine lause „Selgus, et …“ annab vastuste tulemuse.",
+            "ru": "Предложение описывает содержание опроса; следующее «Selgus, et…» сообщает результат."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x9",
+          "explanation": {
+            "et": "„See tulemus“ viitab küsitluse leiule toidu jahtumise kohta; järgnev „Seetõttu“ toob lahenduse.",
+            "ru": "«Этот результат» — вывод опроса об остывании еды; следующее «Seetõttu» даёт решение."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x1",
+          "explanation": {
+            "et": "Töörühma kohtumistel räägiti hinnast ja toiteväärtusest; just sellest said õpilased aru, miks kõiki soove ei saa iga päev täita.",
+            "ru": "На встречах рабочей группы обсуждали цену и питательность блюд — поэтому ученики поняли, почему не все пожелания выполнимы."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x6",
+          "explanation": {
+            "et": "Katsetamise järel hinnati rooga; järgmine lause räägib hinnete põhjal tehtud otsusest.",
+            "ru": "После пробы блюдо оценивали; следующее предложение говорит о решении на основе оценок."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x5",
+          "explanation": {
+            "et": "Lause täpsustab, mis ei läinud libedalt; järgmise lause „Nad“ ja „nende töökoormus“ viitavad kokkadele.",
+            "ru": "Предложение уточняет, что шло негладко; «Nad» и «nende töökoormus» в следующем предложении относятся к поварам."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x2",
+          "explanation": {
+            "et": "„Nende hirm“ viitab eelmise lõigu kokkade kartusele; järgmine lause selgitab, miks kartus oli põhjendamatu.",
+            "ru": "«Их опасение» отсылает к страху поваров из предыдущего абзаца; следующее предложение объясняет, почему он не оправдался."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x8",
+          "explanation": {
+            "et": "„Sama oluline“ seob lause eelmises lauses kirjeldatud mõõdetava tulemusega (vähem toidujäätmeid). Üle jääb C: See lause jääb üle: lapsevanemaid ega tasulist lisatoitu tekstis mujal ei mainita ning ükski lünk ei jätka seda mõtet.",
+            "ru": "«Sama oluline» связывает предложение с измеримым результатом из предыдущего (меньше отходов). Лишнее — C: Это предложение лишнее: родители и платное дополнительное питание в тексте больше не упоминаются."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  }
+}
