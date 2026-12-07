@@ -48,9 +48,7 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
   }, []);
   const begin = () => {
     try {
-      const history = mode === 'lugemine'
-        ? examHistory(mode).flatMap(r => r.taskIds ? [{ startedAt: r.startedAt, taskIds: r.taskIds }] : [])
-        : [];
+      const history = examHistory(mode).flatMap(r => r.taskIds ? [{ startedAt: r.startedAt, taskIds: r.taskIds }] : []);
       const previous = current.current?.tasks.map(e => e.id) ?? [];
       const s = start(exercises, Date.now(), previous, mode, history);
       setNow(s.startedAt);

@@ -42,7 +42,7 @@ export function assemble(pool: Exercise[], previous: readonly string[] = [], mod
   return formats.map((type, index) => {
     const candidates = pool.filter(e => e.skill === mode && e.level === 'B2' && e.type === type && e.review.status !== 'draft' && e.review.status !== 'rejected');
     const eligible = mode === 'kuulamine' ? candidates.filter(e => e.synthAudio && (index === 0 ? e.id.startsWith('b2-luhitekstid-') : index === 1 ? e.id.startsWith('b2-intervjuu-') : true)) : candidates.filter(e => eligibleReading(e, index));
-    const task = mode === 'lugemine' ? leastRecentlySeen(eligible, withPrevious(history, previous, latestExposure(history)), seed + index) : eligible.find(e => !previous.includes(e.id)) ?? eligible[0];
+    const task = leastRecentlySeen(eligible, withPrevious(history, previous, latestExposure(history)), seed + index);
     if (!task) throw new Error('Missing published ' + mode + ' format: ' + type);
     return task;
   });
