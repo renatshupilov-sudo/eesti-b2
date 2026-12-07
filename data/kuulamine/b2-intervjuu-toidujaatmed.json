@@ -128,7 +128,7 @@
         },
         {
           "id": "c",
-          "text": "Arvestab üksnes eelmise nädala sööjate arvu ja menüüga."
+          "text": "Prognoosib puudumisi eelmise päeva menüü ja sööjate arvu järgi."
         }
       ],
       "correct": "b",
@@ -143,7 +143,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Saada lisaportsjoni ainult järgmise vahetunni ajal."
+          "text": "Saada lisaportsjoni järgmise päeva lõunasöögi ajal."
         },
         {
           "id": "b",
