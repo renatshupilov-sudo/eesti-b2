@@ -7,8 +7,8 @@
     "ru": "Как сделать многоквартирный дом безопаснее?"
   },
   "instruction": {
-    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
-    "ru": "Прочитайте статью и выберите один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный ИИ. Люди, организации и результаты вымышлены."
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed. Harjutus jäljendab eksami ülesehitust, kuid ei ole ametlik Harno ülesanne ega autentne ajakirjandusartikkel.",
+    "ru": "Прочитайте статью и выберите один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный ИИ. Люди, организации и результаты вымышлены. Упражнение воспроизводит структуру экзамена, но не является официальным заданием Harno или подлинной газетной статьёй."
   },
   "skill": "lugemine",
   "topic": "turvalisus",
@@ -31,175 +31,175 @@
   "passage": {
     "title": "Turvalisus algab naabritest",
     "paragraphs": [
-      "Ühe kortermaja elanikud olid aastaid kurtnud, et trepikotta pääsevad võõrad inimesed. Korteriühistu juhatus kaalus valvekaamerate paigaldamist, kuid enne otsuse tegemist tellis spetsialistilt hinnangu. Selgus, et suurim probleem polnud kaamerate puudumine, vaid välisuks, mis ei sulgunud korralikult. Selle parandamine maksis kavandatud valvesüsteemist märksa vähem.",
-      "Pärast ukse parandamist korraldas juhatus elanikele kohtumise. Seal selgitati, et lukustatud uksest pole kasu, kui elanikud lasevad tundmatuid inimesi majja nende tuleku põhjust küsimata. Samas rõhutati, et külalisi ei pea kahtlustama: piisab sellest, kui nad võtavad ühendust inimesega, kelle juurde nad tulid.",
-      "Kohtumisel selgus ka, et paljud naabrid ei tundnud üksteist isegi nägupidi. Seetõttu otsustati korraldada ühine talgupäev. Kuigi esialgu kardeti vähest huvi, tuli kohale üle poole maja elanikest. Ühise töö käigus vahetati telefoninumbreid ning lepiti kokku, kelle poole võiks hädaolukorras pöörduda.",
-      "Juhatus lõi elanikele ka ühise vestlusgrupi. Esialgu kasutati seda peamiselt kadunud võtmete ja tehniliste rikete kohta teabe jagamiseks. Hiljem hakkasid mõned elanikud sinna saatma pilte võõrastest inimestest. Juhatus palus sellest loobuda, sest inimese välimuse põhjal ei saa otsustada, kas ta kujutab endast ohtu.",
-      "Kõik elanikud ei kasutanud nutitelefoni. Et oluline teave jõuaks ka nendeni, jäeti trepikotta alles teadetetahvel. Kiireloomulise probleemi korral lubasid korrusevanemad vajaduse korral naabritele isiklikult teada anda. Nii ei pidanud keegi uue suhtlusviisiga kohanemiseks endale telefoni ostma.",
-      "Pool aastat hiljem korraldatud küsitluses ütles enamik vastanutest, et tunneb end kodus varasemast kindlamalt. Juhatus ei pidanud seda siiski tõendiks, et rikkumisi oleks vähem: nende arvu kohta puudusid võrreldavad andmed. Küsitlus näitas eelkõige muutust elanike enesetundes.",
-      "Edaspidi soovib juhatus korraldada kord aastas kohtumise, kus vaadatakse üle senised kokkulepped. Juhatuse esimehe arvates pole mõtet kehtestada reegleid, mida elanikud tegelikult järgida ei suuda. Seetõttu palutakse enne muudatuste tegemist kõigil elanikel oma arvamust avaldada."
+      "Ühe kortermaja elanikud olid aastaid kurtnud, et trepikotta pääsevad võõrad inimesed. Kui keldrist kadus kaks jalgratast, tegi mitu elanikku ettepaneku paigaldada sissepääsu juurde valvekaamerad. Korteriühistu juhatus küsis hinnapakkumisi, kuid enne otsuse tegemist palus turvaspetsialistil maja üle vaadata. Selgus, et välisukse sulgur ei töötanud korralikult ja uks jäi sageli praokile. Spetsialisti sõnul tuleks kõigepealt kõrvaldada see puudus, sest kaamera salvestab küll toimunu, kuid ei takista kedagi sisse astumast. Juhatus lükkas kaamerate paigaldamise edasi ja tellis ukse remondi, mis maksis kavandatud valvesüsteemist märksa vähem.",
+      "Pärast remonti korraldas juhatus elanikele kohtumise. Selgus, et osa elanikke avas harjumusest ukse igaühele, kes väljas fonoluku nuppu vajutas. Mõni kartis, et kui ta võõrale ust ei ava, jätab ta endast ebaviisaka mulje. Juhatuse esimees rõhutas, et majaelanik ei pea külalise isikut ega tema tuleku eesmärki kontrollima. Ta võib lihtsalt paluda külalisel helistada sellele inimesele, kelle juurde too on tulnud. Selline käitumine aitab vältida olukorda, kus keegi pääseb majja teise inimese korterisse helistades.",
+      "Samal kohtumisel selgus ka, et paljud naabrid ei tundnud üksteist isegi nägupidi. Üks pensionär rääkis, et oli kunagi haigestunud ega teadnud, kellelt võiks paluda abi poest toidu toomisel. Sellest tekkis mõte korraldada ühine talgupäev. Esialgu kaheldi, kas töö ja pere kõrvalt leitakse selleks aega, kuid kohale tuli üle poole maja elanikest. Pärast õue korrastamist joodi koos kohvi ja vahetati telefoninumbreid. Mõned naabrid leppisid omavahel kokku, et annavad vajaduse korral üksteisele teada, kui märkavad midagi ebatavalist.",
+      "Juhatus lõi elanikele ka ühise vestlusgrupi. Esialgu kasutati seda peamiselt kadunud võtmete ja tehniliste rikete kohta teabe jagamiseks. Hiljem hakkasid mõned elanikud sinna saatma pilte võõrastest inimestest, kes olid maja ümbruses liikunud. Ühel korral peeti naabri külalist ekslikult vargaks. Juhatus palus lõpetada selliste piltide jagamise ja soovitas selle asemel kirjeldada konkreetset juhtumit, kui on põhjust muretsemiseks. Esimehe sõnul ei muuda inimese võõras nägu teda veel ohtlikuks ning põhjendamatud kahtlustused võivad rikkuda suhteid nii elanike kui ka nende külalistega.",
+      "Vestlusgrupp ei sobinud siiski kõigile. Mõned vanemad elanikud kasutasid telefoni ainult helistamiseks, teised ei soovinud vabal ajal pidevalt sõnumeid lugeda. Seetõttu jäeti trepikotta alles teadetetahvel. Juhatus lubas sinna panna kõik teated, mis puudutavad terve maja elukorraldust, näiteks veevarustuse katkestusi ja remonditöid. Kiireloomulise probleemi korral lubasid korrusevanemad vajaduse korral naabritele isiklikult teada anda. Nii ei pidanud keegi majaelus osalemiseks uue seadme ostmisele raha kulutama. Samuti ei olnud elanikel kohustust vestlusgrupiga liituda, et olulise teabega kursis olla.",
+      "Pool aastat hiljem korraldatud küsitluses ütles enamik vastanutest, et tunneb end kodus varasemast kindlamalt. Mitu inimest tõi esile selle, et naabrite poole on nüüd lihtsam pöörduda. Üks elanik leidis, et kaamerate paigaldamiseks kogutud raha võiks hoopis kasutada hoovi valgustuse parandamiseks. Juhatus ei pidanud küsitluse tulemusi siiski tõendiks, et rikkumisi oleks vähem: varasemate juhtumite kohta puudusid võrreldavad andmed. Esimehe sõnul näitas küsitlus eelkõige muutust elanike turvatundes. Et hinnata muutust rikkumiste arvus, oleks vaja pikema aja jooksul kogutud andmeid.",
+      "Edaspidi soovib juhatus korraldada kord aastas kohtumise, kus vaadatakse üle senised kokkulepped. Esimehe hinnangul võib mõni esialgu mõistlikuna tundunud reegel aja jooksul elanikele koormavaks muutuda. Näiteks ei oleks otstarbekas nõuda, et keegi jälgiks vestlusgruppi ööpäev läbi. Seetõttu palutakse enne muudatuste tegemist kõigil elanikel oma arvamust avaldada, ka neil, kes koosolekule tulla ei saa. Esimees usub, et vastastikune usaldus ei teki üksnes uute seadmete abil. Sama tähtis on see, et inimesed mõistaksid kokkulepete eesmärki ning suudaksid neist igapäevaelus kinni pidada."
     ]
   },
   "items": [
     {
       "id": "q1",
-      "prompt": "Miks loobuti esialgu kaamerate paigaldamisest?",
+      "prompt": "Miks otsustas juhatus enne valvekaamerate paigaldamist ukse parandada?",
       "options": [
         {
           "id": "a",
-          "text": "Spetsialist leidis soodsama lahenduse peamisele probleemile."
+          "text": "Ukse remont aitas piirata kõrvaliste inimeste ligipääsu."
         },
         {
           "id": "b",
-          "text": "Elanikud ei soovinud trepikojas videovalvet kasutada."
+          "text": "Elanikud ei olnud nõus valvekaamerate hinda tasuma."
         },
         {
           "id": "c",
-          "text": "Juhatus ei leidnud sobivat valvesüsteemi pakkujat."
+          "text": "Spetsialist ei leidnud majale sobivat valvekaamerate asukohta."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: põhiprobleem oli rikkis välisuks ja selle remont oli odavam.",
-        "ru": "Абзац 1: основной проблемой была неисправная дверь, ремонт которой стоил дешевле."
+        "et": "Lõik 1: Spetsialist leidis, et rikkis ukse tõttu pääsesid kõrvalised isikud majja. Kaamera üksnes salvestaks juhtunu; remont aitab sissepääsu piirata. Teised põhjused ei ole tekstis esitatud.",
+        "ru": "Абзац 1: Специалист установил, что из-за неисправной двери посторонние могли попасть в дом. Камера лишь записывала бы происходящее, а ремонт ограничивает доступ. Другие причины в тексте не названы."
       }
     },
     {
       "id": "q2",
-      "prompt": "Mida soovitati elanikel külaliste puhul teha?",
+      "prompt": "Millist käitumist soovitas esimees tundmatu külalise puhul?",
       "options": [
         {
           "id": "a",
-          "text": "Paluda külalistel näidata sissepääsu juures isikut tõendavat dokumenti."
+          "text": "Küsida külaliselt tema tuleku eesmärki enne ukse avamist."
         },
         {
           "id": "b",
-          "text": "Suunata külaline ühendust võtma inimesega, keda ta külastab."
+          "text": "Teha külalisele ettepanek pöörduda otse võõrustaja poole."
         },
         {
           "id": "c",
-          "text": "Teatada juhatusele iga tundmatu külalise saabumisest."
+          "text": "Paluda külalisel oodata, kuni mõni naaber tema isikut kinnitab."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: külaline peaks võtma ühendust inimesega, kelle juurde ta tuli.",
-        "ru": "Абзац 2: посетителю следует связаться с человеком, к которому он пришёл."
+        "et": "Lõik 2: Esimees soovitas paluda külalisel helistada inimesele, kelle juurde ta tuli. Elanik ei pea ise külalise isikut ega tuleku eesmärki kontrollima.",
+        "ru": "Абзац 2: Председатель советовал попросить посетителя позвонить тому, к кому он пришёл. Жильцу не нужно самостоятельно проверять личность гостя или цель его визита."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mis oli talgupäeva oluline tulemus?",
+      "prompt": "Mida aitas ühine talgupäev saavutada peale õue korrastamise?",
       "options": [
         {
           "id": "a",
-          "text": "Elanikud valisid juhatusse uusi liikmeid."
+          "text": "Elanikud leidsid vabatahtlikud ukse seisukorra jälgimiseks."
         },
         {
           "id": "b",
-          "text": "Naabrid said omavahel tuttavamaks."
+          "text": "Elanikud sõlmisid kokkuleppe regulaarsete koristustööde kohta."
         },
         {
           "id": "c",
-          "text": "Elanikud kogusid raha uue välisukse ostmiseks."
+          "text": "Naabritel tekkis võimalus üksteisega vajaduse korral ühendust võtta."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Lõik 3: ühise töö ajal vahetati telefoninumbreid ja sõlmiti kokkuleppeid.",
-        "ru": "Абзац 3: во время совместной работы обменялись номерами телефонов и договорились о взаимопомощи."
+        "et": "Lõik 3: Naabrid tutvusid, vahetasid telefoninumbreid ja leppisid kokku, et annavad üksteisele vajaduse korral teada. Ukse jälgimist ega regulaarset koristamist kokku ei lepitud.",
+        "ru": "Абзац 3: Соседи познакомились, обменялись номерами телефонов и договорились при необходимости сообщать друг другу о необычных ситуациях. Договорённостей о наблюдении за дверью или регулярной уборке в тексте нет."
       }
     },
     {
       "id": "q4",
-      "prompt": "Miks sekkus juhatus vestlusgrupi tegevusse?",
+      "prompt": "Mis ajendas juhatust muutma vestlusgrupi kasutamise põhimõtteid?",
       "options": [
         {
           "id": "a",
-          "text": "Tehniliste rikete kohta jagati aegunud teavet."
+          "text": "Teabe jagamine võis viia inimeste alusetu süüdistamiseni."
         },
         {
           "id": "b",
-          "text": "Kadunud võtmete kohta esitati liiga vähe andmeid."
+          "text": "Tehniliste rikete teated jäid muude sõnumite varju."
         },
         {
           "id": "c",
-          "text": "Võõraste pildistamine võis tekitada põhjendamatuid kahtlusi."
-        }
-      ],
-      "correct": "c",
-      "explanation": {
-        "et": "Lõik 4: välimuse järgi ei saa hinnata inimese ohtlikkust.",
-        "ru": "Абзац 4: по внешности нельзя судить об опасности человека."
-      }
-    },
-    {
-      "id": "q5",
-      "prompt": "Miks säilitati teadetetahvel?",
-      "options": [
-        {
-          "id": "a",
-          "text": "Et teave oleks kättesaadav ka nutitelefonita elanikele."
-        },
-        {
-          "id": "b",
-          "text": "Et vestlusgrupis saaks avaldada vähem tehnilisi teateid."
-        },
-        {
-          "id": "c",
-          "text": "Et korrusevanemad saaksid oma tööaegu avalikult näidata."
+          "text": "Elanike arvamused sõnumite saatmise aja kohta lahknesid."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 5: osa elanikest ei kasutanud nutitelefoni.",
-        "ru": "Абзац 5: часть жильцов не пользовалась смартфоном."
+        "et": "Lõik 4: Üht külalist peeti ekslikult vargaks ning juhatus palus lõpetada võõraste piltide jagamise. Tehniliste teadete või sõnumite saatmise aja kohta sellist probleemi ei mainita.",
+        "ru": "Абзац 4: Одного гостя ошибочно приняли за вора, после чего правление попросило прекратить публикацию фотографий незнакомых людей. Проблемы с техническими сообщениями или временем их отправки не упоминаются."
       }
     },
     {
-      "id": "q6",
-      "prompt": "Millise järelduse sai küsitlusest teha?",
+      "id": "q5",
+      "prompt": "Millist põhimõtet järgiti teadete edastamisel?",
       "options": [
         {
           "id": "a",
-          "text": "Majas toime pandud rikkumiste arv oli vähenenud."
+          "text": "Igale korrusele määrati inimene, kes haldab vestlusgruppi."
         },
         {
           "id": "b",
-          "text": "Elanike turvatunne oli paranenud."
+          "text": "Oluline teave peab jõudma ka digikanalitest loobunud elanikeni."
         },
         {
           "id": "c",
-          "text": "Elanikud olid uute reeglitega täielikult rahul."
+          "text": "Paberil avaldatakse eelkõige tehniliste rikete kirjeldusi."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 6: küsitlus näitas turvatunde muutust, rikkumiste kohta võrreldavaid andmeid polnud.",
-        "ru": "Абзац 6: опрос показал изменение ощущения безопасности, сопоставимых данных о нарушениях не было."
+        "et": "Lõik 5: Teadetetahvlile pannakse kogu maja puudutavad teated ning kiire probleemi korral antakse teavet ka isiklikult. Vestlusgrupiga liitumine pole kohustuslik.",
+        "ru": "Абзац 5: На доске размещают объявления, касающиеся всего дома, а при срочной проблеме информацию сообщают и лично. Вступать в чат жильцы не обязаны."
       }
     },
     {
-      "id": "q7",
-      "prompt": "Mida peab juhatuse esimees edaspidi tähtsaks?",
+      "id": "q6",
+      "prompt": "Mida sai poole aasta pärast tehtud küsitluse põhjal väita?",
       "options": [
         {
           "id": "a",
-          "text": "Kohtumistel tuleks keskenduda tehnilistele lahendustele."
+          "text": "Rikkumiste arv oli võrreldes varasema ajaga vähenenud."
         },
         {
           "id": "b",
-          "text": "Reeglite täitmist peaks kontrollima sagedamini kui varem."
+          "text": "Elanike peamine soov oli parandada hoovi valgustust."
         },
         {
           "id": "c",
-          "text": "Kokkulepped peaksid olema elanikele jõukohased."
+          "text": "Suurem osa vastanutest tundis end kodus turvalisemalt."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 7: reeglid peavad olema sellised, mida elanikud suudavad järgida.",
-        "ru": "Абзац 7: правила должны быть выполнимыми для жильцов."
+        "et": "Lõik 6: Enamik vastanutest ütles, et tunneb end kindlamalt. Rikkumiste arvu kohta puudusid võrreldavad andmed ja valgustust mainis üks elanik.",
+        "ru": "Абзац 6: Большинство опрошенных стало чувствовать себя увереннее. Сопоставимых данных о количестве нарушений не было, а освещение упомянул один жилец."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Mida peab esimees uute kokkulepete sõlmimisel kõige olulisemaks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et reeglid oleksid põhjendatud ja elanikele jõukohased."
+        },
+        {
+          "id": "b",
+          "text": "Et reeglid püsiksid võimalikult kaua muutumatuna."
+        },
+        {
+          "id": "c",
+          "text": "Et reeglite täitmist kontrolliksid kindlad vastutavad isikud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 7: Esimees soovib kokkuleppeid korrapäraselt üle vaadata ning elanike arvamust kuulata. Tema sõnul peavad inimesed mõistma reeglite eesmärki ja suutma neid järgida.",
+        "ru": "Абзац 7: Председатель хочет регулярно пересматривать договорённости и учитывать мнения жильцов. По его словам, люди должны понимать цель правил и иметь возможность их соблюдать."
       }
     }
   ]
