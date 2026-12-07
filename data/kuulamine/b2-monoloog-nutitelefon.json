@@ -81,7 +81,7 @@
       "options": [
         {
           "id": "a",
-          "text": "See aitab lastel paremini õppida."
+          "text": "Nutitelefon on laste suurim vaenlane."
         },
         {
           "id": "b",
@@ -117,8 +117,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Peaaegu pooled kasutavad telefoni pärast keskööd.",
-        "ru": "Почти половина пользуется телефоном после полуночи."
+        "et": "Peaaegu pooled seitsmenda klassi õpilastest kasutavad telefoni pärast keskööd.",
+        "ru": "Почти половина семиклассников пользуется телефоном после полуночи."
       }
     },
     {
@@ -163,8 +163,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lapsed vaatavad, mida vanemad teevad.",
-        "ru": "Дети смотрят на то, что делают родители."
+        "et": "Lapsed vaatavad, mida vanemad teevad, seega ei tohiks vanem ise söögi ajal telefoni kasutada.",
+        "ru": "Дети смотрят на то, что делают родители, поэтому родителю самому не стоит пользоваться телефоном за едой."
       }
     },
     {

@@ -112,13 +112,13 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Auto ei käivitu talvel ja remont kallineb.",
-        "ru": "Машина зимой не заводится, а ремонт дорожает."
+        "et": "Vana auto ei taha talvel hästi käivituda ja remont läheb aina kallimaks.",
+        "ru": "Старая машина зимой плохо заводится, а ремонт всё дорожает."
       }
     },
     {
       "id": "q2",
-      "prompt": "Mis on Peetri jaoks laadimisega kõige suurem mure?",
+      "prompt": "Mis on Peetri jaoks laadimise juures kõige suurem mure?",
       "options": [
         {
           "id": "a",
@@ -145,7 +145,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Laadida saab ainult kodus."
+          "text": "Kodus laadimine on liiga kallis."
         },
         {
           "id": "b",
@@ -153,7 +153,7 @@
         },
         {
           "id": "c",
-          "text": "Talvel tuleb sõite rohkem planeerida."
+          "text": "Külmaga peab autot sagedamini laadima."
         }
       ],
       "correct": "c",
