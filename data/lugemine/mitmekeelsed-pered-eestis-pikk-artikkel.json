@@ -1,6 +1,6 @@
 {
   "id": "mitmekeelsed-pered-eestis-pikk-artikkel",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Mitmekeelsed pered Eestis (pikk artikkel)",
@@ -33,15 +33,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Nad mõistsid, et kodused vestlused meenutasid lapsele koolitundi."
+          "text": "Kodune sõnavarakontroll meenutas lapsele koolitundi."
         },
         {
           "id": "b",
-          "text": "Õpetaja leidis, et tütrel ei ole sõnavara enam vaja arendada."
+          "text": "Õpetaja hinnangul ei vajanud tütre sõnavara enam arendamist."
         },
         {
           "id": "c",
-          "text": "Tütar ei saanud enam vanemate küsimustest aru."
+          "text": "Tütar ei saanud enam kummaski keeles vanemate küsimustest aru."
         }
       ],
       "correct": "a",
@@ -56,15 +56,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Vigu parandatakse enne, kui laps saab oma lause lõpetada."
+          "text": "Vanemad parandavad lapse iga lause enne, kui ta jõuab mõtte lõpetada."
         },
         {
           "id": "b",
-          "text": "Keelepraktika on seotud tähendusliku ühise tegevusega."
+          "text": "Keelt harjutatakse tähendusliku ühistegevuse käigus."
         },
         {
           "id": "c",
-          "text": "Vene keelt kasutatakse ainult siis, kui eestikeelne sõna ei meenu."
+          "text": "Vene keelt kasutatakse vaid juhul, kui eestikeelne väljend ei meenu."
         }
       ],
       "correct": "b",
@@ -79,15 +79,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Juhendaja valiti üksnes tema keeleoskuse põhjal."
+          "text": "Ka uus huviring valiti üksnes juhendaja eesti keele oskuse põhjal."
         },
         {
           "id": "b",
-          "text": "Ringis ei pidanud poeg teiste lastega suhtlema."
+          "text": "Robootikaülesandeid sai poeg lahendada teiste lastega suhtlemata."
         },
         {
           "id": "c",
-          "text": "Tegevus ise motiveeris poega eesti keelt kasutama."
+          "text": "Huvi tegevuse vastu motiveeris poega eesti keelt kasutama."
         }
       ],
       "correct": "c",
@@ -102,15 +102,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Puudus võimalus eristada projekti mõju muudest võimalikest põhjustest."
+          "text": "Projekti mõju ei saanud muudest põhjustest eristada."
         },
         {
           "id": "b",
-          "text": "Enamik liitunud peredest ei osalenud ühelgi kohtumisel."
+          "text": "Enamik liitunud peredest ei jõudnud poole aasta jooksul ühelegi kohtumisele."
         },
         {
           "id": "c",
-          "text": "Vanematelt ei kogutud infot laste suhtlemise muutuste kohta."
+          "text": "Vanematelt ei küsitud kordagi laste koduste suhtlemisharjumuste kohta."
         }
       ],
       "correct": "a",
@@ -125,15 +125,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Vihikud asendati kohustuslike veebitundidega."
+          "text": "Soovijatele jagatud vihikud asendati kõigile kohustuslike veebitundidega."
         },
         {
           "id": "b",
-          "text": "Osalemise ajakava muudeti paindlikumaks ja kodutööd vabatahtlikuks."
+          "text": "Ajakava muudeti paindlikumaks ja kodutööd vabatahtlikuks."
         },
         {
           "id": "c",
-          "text": "Kohtumiste jaoks kehtestati üks kindel aeg nädalas."
+          "text": "Vahetustega töötavatele vanematele kehtestati üks kindel kohtumisaeg nädalas."
         }
       ],
       "correct": "b",
@@ -148,15 +148,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Lubada vanematel valida, milliseid kooli nõudeid järgida."
+          "text": "Anda vanematele võimalus valida, milliseid kooli nõudeid nad järgivad."
         },
         {
           "id": "b",
-          "text": "Asendada eestikeelsed teated iga pere kodukeeles teadetega."
+          "text": "Asendada kõik eestikeelsed kooliteated iga pere kodukeeles teadetega."
         },
         {
           "id": "c",
-          "text": "Teha nõutavad tegevused ja abi saamise võimalused vanematele selgemaks."
+          "text": "Selgitada vanematele nõutavaid tegevusi ja abi saamise võimalusi."
         }
       ],
       "correct": "c",
@@ -171,15 +171,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Kohandada keelekasutust lapse muutuvate vajadustega ja hinnata tema osalemisjulgust."
+          "text": "Kohandada keelekasutust lapse vajadustega ja hinnata tema osalemisjulgust."
         },
         {
           "id": "b",
-          "text": "Järgida valitud keelekasutuse mudelit ka siis, kui see lapsele ei sobi."
+          "text": "Järgida alguses valitud keelekasutuse mudelit ka siis, kui lapse vajadused muutuvad."
         },
         {
           "id": "c",
-          "text": "Mõõta edu eelkõige igas keeles räägitud minutite järgi."
+          "text": "Hinnata pere keelekasutuse edukust eelkõige igas keeles räägitud minutite järgi."
         }
       ],
       "correct": "a",

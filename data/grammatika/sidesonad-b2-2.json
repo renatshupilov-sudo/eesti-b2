@@ -1,6 +1,6 @@
 {
   "id": "sidesonad-b2-2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Sidesõnad ja lauseühendus II",
@@ -97,11 +97,11 @@
             "Seetõttu",
             "Mistõttu",
             "Ehkki",
-            "Selleks et"
+            "Seega"
           ],
           "explanation": {
-            "et": "Ehkki (= kuigi) alustab möönduskõrvallauset: väike eelarve ei takistanud tööde lõpetamist. Pealause siiski rõhutab ootusele vastupidist tulemust. Seetõttu on määrsõna, mistõttu viitab eelnevale põhjusele ja selleks et väljendab eesmärki.",
-            "ru": "Ehkki (= kuigi) — хотя, уступительный союз. Несмотря на малый бюджет, работы завершили. Siiski в главной части подчёркивает неожиданный результат. Seetõttu — наречие, mistõttu присоединяет следствие к предыдущей причине, selleks et выражает цель."
+            "et": "Ehkki (= kuigi) alustab möönduskõrvallauset: väike eelarve ei takistanud tööde lõpetamist. Siiski rõhutab ootusele vastupidist tulemust. Seetõttu ja seega on siduvad määrsõnad, mistõttu viitab eelnevale põhjusele.",
+            "ru": "Ehkki (= kuigi) вводит уступку: несмотря на малый бюджет, работы завершили. Siiski подчёркивает неожиданный результат. Seetõttu и seega — связующие наречия, mistõttu присоединяет следствие к предыдущей причине."
           },
           "references": [
             {
@@ -126,13 +126,13 @@
           ],
           "options": [
             "seega",
-            "selleks et",
+            "järelikult",
             "juhul kui",
             "sellest hoolimata"
           ],
           "explanation": {
-            "et": "Sellest hoolimata tähendab vaatamata eelnevale takistusele. Semikooloni järel algab iseseisev osalause, milles määrsõnalisele ühendile järgneb siin öeldis otsustas. Seega sobiks lauseehituselt, kuid väljendaks järeldust, mitte eelarvepiirangu kiuste tehtud otsust. Selleks et ja juhul kui alustavad kõrvallauset.",
-            "ru": "Sellest hoolimata — несмотря на это. После точки с запятой начинается самостоятельная часть, где за наречным сочетанием следует сказуемое otsustas. Seega синтаксически возможно, но выражало бы вывод, а не решение вопреки бюджетному ограничению. Selleks et и juhul kui вводят придаточное."
+            "et": "Sellest hoolimata väljendab takistusest hoolimata tehtud otsust. Seega ja järelikult väljendavad järeldust, mitte mööndust; juhul kui alustab tingimuskõrvallauset, mitte iseseisvat osalauset pärast semikoolonit.",
+            "ru": "Sellest hoolimata обозначает решение вопреки препятствию. Seega и järelikult выражают вывод, а не уступку; juhul kui вводит придаточное условия, а не самостоятельную часть после точки с запятой."
           },
           "references": [
             {
@@ -157,13 +157,13 @@
           ],
           "options": [
             "Juhul kui",
-            "Ehkki",
+            "Vaatamata sellele et",
             "Mistõttu",
             "Seevastu"
           ],
           "explanation": {
-            "et": "Juhul kui alustab tingimuskõrvallauset: toetust saab taotleda dokumentide õigeaegsel esitamisel. Ehkki väljendab mööndust, mistõttu vajab eelnevat põhjust ja seevastu alustab vastandavat iseseisvat osalauset.",
-            "ru": "Juhul kui — в случае если; вводит условие подачи документов в срок. Ehkki выражает уступку, mistõttu требует предшествующей причины, seevastu связывает самостоятельные противопоставленные части."
+            "et": "Juhul kui alustab tingimuskõrvallauset: toetust saab taotleda dokumentide õigeaegsel esitamisel. Vaatamata sellele et väljendab mööndust, mistõttu vajab eelnevat põhjust ja seevastu on vastandav määrsõna.",
+            "ru": "Juhul kui вводит условие подачи документов в срок. Vaatamata sellele et выражает уступку, mistõttu требует предшествующей причины, seevastu — противительное наречие."
           },
           "references": [
             {
@@ -187,14 +187,14 @@
             "Eeldusel et"
           ],
           "options": [
-            "Nii et",
+            "Niisiis",
             "Eeldusel et",
-            "Mistõttu",
+            "Ometi",
             "Seevastu"
           ],
           "explanation": {
-            "et": "Eeldusel et alustab tingimuskõrvallauset. Ohutu rada ja luba on matka toimumise eeldused. Nii et ja mistõttu vajavad eelnevat põhjust, seevastu on vastandav määrsõna.",
-            "ru": "Eeldusel et — при условии, что; вводит придаточное условия. Безопасный маршрут и разрешение — необходимые условия похода. Nii et и mistõttu требуют предшествующей причины, seevastu — противительное наречие."
+            "et": "Eeldusel et alustab tingimuskõrvallauset. Ohutu rada ja luba on matka toimumise eeldused. Niisiis, ometi ja seevastu on määrsõnad, mis ei alusta siin tingimuskõrvallauset.",
+            "ru": "Eeldusel et вводит условие: безопасный маршрут и разрешение необходимы для похода. Niisiis, ometi и seevastu — наречия, не вводящие здесь придаточное условия."
           },
           "references": [
             {
@@ -219,13 +219,13 @@
           ],
           "options": [
             "kuigi",
-            "sest",
+            "kuna",
             "seevastu",
-            "mistõttu"
+            "järelikult"
           ],
           "explanation": {
-            "et": "Seevastu kõrvutab kahe rühma erinevaid eesmärke. Tegemist on siduva määrsõnaga; semikooloni järel on iseseisev osalause ja öeldis uuris paikneb siin aluse ees. Ülejäänud sõnad alustavad kõrvallauset.",
-            "ru": "Seevastu — напротив, в отличие от этого; сопоставляет цели групп. Это связующее наречие, после точки с запятой самостоятельная часть со сказуемым uuris перед подлежащим. Остальные слова вводят придаточное."
+            "et": "Seevastu kõrvutab kahe rühma erinevaid eesmärke. Semikooloni järel algab iseseisev osalause, milles öeldis uuris paikneb aluse ees. Kuigi ja kuna alustavad kõrvallauset; järelikult väljendaks põhjendamatut järeldust.",
+            "ru": "Seevastu сопоставляет цели групп. После точки с запятой самостоятельная часть со сказуемым uuris перед подлежащим. Kuigi и kuna вводят придаточное; järelikult выражало бы необоснованный вывод."
           },
           "references": [
             {
@@ -249,14 +249,14 @@
             "ent"
           ],
           "options": [
-            "selleks et",
-            "juhul kui",
+            "enne kui",
+            "tingimusel et",
             "nii et",
             "ent"
           ],
           "explanation": {
-            "et": "Ent on vastandav rinnastav sidesõna, mis kõrvutab paber- ja veebiväljaande erinevat ilmumissagedust. Teised variandid väljendavad eesmärki, tingimust või tagajärge, mis ei sobi selle kõrvutusega.",
-            "ru": "Ent — противительный сочинительный союз, сопоставляет разную периодичность бумажного и интернет-издания. Остальные варианты обозначают цель, условие или следствие, а не сопоставление."
+            "et": "Ent on vastandav rinnastav sidesõna, mis kõrvutab paber- ja veebiväljaande ilmumissagedust. Enne kui väljendab ajalist järgnevust, tingimusel et tingimust ja nii et tagajärge, mitte kõrvutust.",
+            "ru": "Ent — противительный сочинительный союз, сопоставляющий периодичность изданий. Enne kui выражает время, tingimusel et — условие, nii et — следствие, а не сопоставление."
           },
           "references": [
             {
@@ -281,13 +281,13 @@
           ],
           "options": [
             "et",
-            "sest",
+            "ehkki",
             "kuigi",
-            "mistõttu"
+            "samal ajal kui"
           ],
           "explanation": {
-            "et": "Et koos da-tegevusnimega võimaldada väljendab eesmärki (mis eesmärgil?). Sest, kuigi ja mistõttu ei saa siin alustada sellist eesmärki väljendavat da-tegevusnimetarindit.",
-            "ru": "Et + da-инфинитив võimaldada выражает цель: чтобы дать возможность. Sest, kuigi и mistõttu не вводят здесь такую целевую инфинитивную конструкцию."
+            "et": "Et koos da-tegevusnimega võimaldada väljendab eesmärki. Ehkki, kuigi ja samal ajal kui ei saa siin alustada sellist eesmärki väljendavat da-tegevusnimetarindit.",
+            "ru": "Et с da-инфинитивом võimaldada выражает цель. Ehkki, kuigi и samal ajal kui не вводят здесь такую целевую инфинитивную конструкцию."
           },
           "references": [
             {
@@ -311,14 +311,14 @@
             "Selleks et"
           ],
           "options": [
-            "Nii et",
+            "Seepärast",
             "Selleks et",
-            "Seevastu",
-            "Sest"
+            "Samas",
+            "Vastasel juhul"
           ],
           "explanation": {
-            "et": "Selleks et alustab eesmärgikõrvallauset. Tingiva kõneviisi saaksid abil väljendatakse soovitud tulemust; pealause kirjeldab selle saavutamiseks tehtud korraldust. Nii et seob tagajärje eelneva põhjusega, sest juhatab põhjenduse sisse eelneva osalause järel ning seevastu on vastandav määrsõna.",
-            "ru": "Selleks et — для того чтобы; вводит придаточное цели. Условное наклонение saaksid обозначает желаемый результат, главная часть — меру для его достижения. Nii et присоединяет следствие к предыдущей причине, sest вводит обоснование после предшествующей части, seevastu — противительное наречие."
+            "et": "Selleks et alustab eesmärgikõrvallauset. Tingiv saaksid väljendab soovitud tulemust; pealause kirjeldab selle saavutamiseks tehtud korraldust. Seepärast, samas ja vastasel juhul on määrsõnalised sidendid, mis ei alusta eesmärgikõrvallauset.",
+            "ru": "Selleks et вводит придаточное цели. Условное saaksid обозначает желаемый результат. Seepärast, samas и vastasel juhul — наречные связующие выражения, не вводящие придаточное цели."
           },
           "references": [
             {
@@ -342,14 +342,14 @@
             "mistõttu"
           ],
           "options": [
-            "selleks et",
+            "ilma et",
             "enne kui",
             "mistõttu",
             "juhul kui"
           ],
           "explanation": {
-            "et": "Mistõttu seob järgneva tagajärjekõrvallause eelneva asjaoluga: rikutud varukoopia tõttu taastamine ei õnnestunud. Eesmärgi-, aja- ja tingimusseos ei sobi siin põhjusliku järgnevusega.",
-            "ru": "Mistõttu — вследствие чего; присоединяет придаточное следствия: из-за повреждённой резервной копии восстановление не удалось. Цель, временная связь и условие не передают эту причинно-следственную связь."
+            "et": "Mistõttu seob järgneva tagajärjekõrvallause eelneva asjaoluga: rikutud varukoopia tõttu taastamine ei õnnestunud. Ilma et väljendaks kaasneva tegevuse puudumist ja nõuaks teist lauseehitust; enne kui väljendab aega ning juhul kui tingimust.",
+            "ru": "Mistõttu присоединяет следствие: из-за повреждённой копии восстановление не удалось. Ilma et выражало бы отсутствие сопутствующего действия и требовало бы иной конструкции; enne kui — время, juhul kui — условие."
           },
           "references": [
             {
@@ -373,14 +373,14 @@
             "nii et"
           ],
           "options": [
-            "selleks et",
-            "ehkki",
-            "juhul kui",
+            "kuna",
+            "olgugi et",
+            "tingimusel et",
             "nii et"
           ],
           "explanation": {
-            "et": "Nii et alustab tagajärjekõrvallauset: lisaukse avamise tulemusel pääsesid külastajad sisse. Eesmärki väljendades oleks vaja teistsugust vormi (et külastajad pääseksid sisse); mööndus ja tingimus ei sobi kirjeldatud tegeliku tulemusega.",
-            "ru": "Nii et — так что, вводит следствие: открытие дополнительной двери позволило посетителям войти. Для цели потребовалась бы другая форма (et külastajad pääseksid sisse); уступка и условие не соответствуют фактическому результату."
+            "et": "Nii et alustab tagajärjekõrvallauset: lisaukse avamise tulemusel pääsesid külastajad sisse. Kuna pööraks põhjuse ja tagajärje ümber; olgugi et väljendab mööndust, tingimusel et tingimust.",
+            "ru": "Nii et вводит следствие: благодаря дополнительной двери посетители вошли. Kuna меняло бы направление причинной связи; olgugi et выражает уступку, tingimusel et — условие."
           },
           "references": [
             {

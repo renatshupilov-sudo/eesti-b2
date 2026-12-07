@@ -1,6 +1,6 @@
 {
   "id": "linnaputukad-ja-rohealad-pikk-artikkel",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Linnaputukad ja rohealad (pikk artikkel)",
@@ -33,15 +33,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Haljastuse hoolduse seost putukate toitumiskäitumisega."
+          "text": "Haljastusvõtete mõju putukate õitevalikule."
         },
         {
           "id": "b",
-          "text": "Kõigi linnas leiduvate putukaliikide levikut."
+          "text": "Kõigi linnas elavate putukaliikide levikut ja arvukust."
         },
         {
           "id": "c",
-          "text": "Üksnes suurtes parkides elavate putukate arvukust."
+          "text": "Üksnes suuremate linnaparkide putukate arvukust."
         }
       ],
       "correct": "a",
@@ -56,15 +56,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Et iga osaleja määraks kõik putukad liigini."
+          "text": "Et ka algajad osalejad määraksid kõik putukad liigini."
         },
         {
           "id": "b",
-          "text": "Et osalejad koguksid andmeid sama meetodi järgi."
+          "text": "Et kõik järgiksid sama tööjuhendit."
         },
         {
           "id": "c",
-          "text": "Et vaatlusi tehtaks ka vihmase ilmaga."
+          "text": "Et vaatlusi tehtaks ka vihmaga, sõltumata putukate aktiivsusest."
         }
       ],
       "correct": "b",
@@ -79,15 +79,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Et tõestada, et väikesed rohealad on alati paremad."
+          "text": "Et tõestada väikeste rohealade paremust kõigis ilmastikutingimustes."
         },
         {
           "id": "b",
-          "text": "Et vahetada välja esialgu valitud vaatluskohtade nimekiri."
+          "text": "Et asendada algsed vaatluspaigad uute, suuremate rohealadega."
         },
         {
           "id": "c",
-          "text": "Et selgitada, kas märgatud erinevused püsivad ka muudes tingimustes."
+          "text": "Et eristada püsivaid erinevusi ajutistest."
         }
       ],
       "correct": "c",
@@ -102,15 +102,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Et säilitada elanikele vajalikud liikumis- ja mänguvõimalused."
+          "text": "Et säilitada liikumis- ja mänguvõimalused."
         },
         {
           "id": "b",
-          "text": "Et katse hõlmaks kohe kõiki linna rohealasid."
+          "text": "Et samal hooajal saaks katset laiendada kõigile linna rohealadele."
         },
         {
           "id": "c",
-          "text": "Et kõik katsealad jääksid madala muruga kaetuks."
+          "text": "Et kogu katseala jääks laste mängimiseks madala muruga kaetuks."
         }
       ],
       "correct": "a",
@@ -125,15 +125,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui palju putukaid igal alal kokku elab."
+          "text": "Kui palju putukaid igal katsealal kokku elab."
         },
         {
           "id": "b",
-          "text": "Millised taimeliigid on vaatlushetkel õitsemas."
+          "text": "Millised taimed parajasti õitsevad."
         },
         {
           "id": "c",
-          "text": "Kui palju murupinda igal nädalal niidetakse."
+          "text": "Kui suur osa murualast igal nädalal niidetakse."
         }
       ],
       "correct": "b",
@@ -148,15 +148,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Kogutud andmed näitasid, et putukate arv vähenes."
+          "text": "Kogutud andmed näitasid putukate arvukuse vähenemist kogu linnas."
         },
         {
           "id": "b",
-          "text": "Loodusring otsustas kogutud tulemusi avalikkusele mitte näidata."
+          "text": "Loodusring otsustas jätta nii tulemused kui ka tööjuhendi avaldamata."
         },
         {
           "id": "c",
-          "text": "Vaatlused mõõtsid külastusi ega võimaldanud hinnata kogu linna putukate arvukust."
+          "text": "Loendati külastusi, mitte putukaid; valim oli piiratud."
         }
       ],
       "correct": "c",
@@ -171,15 +171,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Võimalust uurida kohalike praktiliste muudatuste mõju enne ulatuslikke otsuseid."
+          "text": "Uurida väikeste kohalike muudatuste mõju enne otsuseid."
         },
         {
           "id": "b",
-          "text": "Kohustust rakendada kõikjal täpselt samu haljastusvõtteid."
+          "text": "Rakendada kõigi linnade rohealadel täpselt samu hooldusvõtteid."
         },
         {
           "id": "c",
-          "text": "Võimalust lõpetada hooldusviiside võrdlemine pärast esimest hooaega."
+          "text": "Lõpetada eri hooldusviiside võrdlemine juba esimese hooaja järel."
         }
       ],
       "correct": "a",
