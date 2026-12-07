@@ -30,11 +30,11 @@
       "sentences": [
         {
           "id": "x1",
-          "text": "Üksnes näitusesaalis kasutamiseks antud nõusolek ei hõlmanud materjali avaldamist internetis."
+          "text": "Muuseum pidi neilt eraldi küsima nõusolekut lugude avaldamiseks internetis."
         },
         {
           "id": "x2",
-          "text": "Ühel neist hoiti kapis riideid, teisel oli sama mööbliese kohandatud laste mänguasjade hoidmiseks."
+          "text": "Ühel fotol oli kapp riiete hoidmiseks, teisel oli sama mööbliese kohandatud laste mänguasjade jaoks."
         },
         {
           "id": "x3",
@@ -46,7 +46,7 @@
         },
         {
           "id": "x5",
-          "text": "Muuseum kavatses näituse tarbeks laenatud esemed pärast hooaja lõppu oksjonil maha müüa."
+          "text": "Näituse tarbeks koguti ka hinnakirju, mille põhjal võrreldi mööbli maksumust eri kümnenditel."
         },
         {
           "id": "x6",
@@ -78,8 +78,8 @@
           "id": "g2",
           "answer": "x2",
           "explanation": {
-            "et": "„Ühel neist“ ja „teisel“ viitavad kahele fotole; järgnev „Selline muutus“ võtab kokku kapi otstarbe muutumise.",
-            "ru": "Ühel neist и teisel отсылают к двум фотографиям; Selline muutus («такое изменение») обобщает изменение назначения шкафа."
+            "et": "„Ühel fotol“ ja „teisel“ viitavad kahele fotole; järgnev „Selline muutus“ võtab kokku kapi otstarbe muutumise.",
+            "ru": "Ühel fotol и teisel отсылают к двум фотографиям; Selline muutus («такое изменение») обобщает изменение назначения шкафа."
           }
         },
         {
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x1",
           "explanation": {
-            "et": "Veebikogu jaoks tuleb küsida eraldi nõusolekut; „sellist luba“ viitab internetis avaldamise loale. Üle jääb x5: esemete müümine on vastuolus ajutise laenamise ja tagastamisega ning ei loo sidet ühegi lünga järgneva lausega.",
-            "ru": "Для онлайн-коллекции требуется отдельное согласие; sellist luba отсылает к разрешению на интернет-публикацию. Лишнее x5: продажа экспонатов противоречит временной передаче и возврату и не образует связного перехода ни в одном пропуске."
+            "et": "Veebikogu jaoks tuleb küsida eraldi nõusolekut; „sellist luba“ viitab internetis avaldamise loale. Üle jääb lause E (x5): hinnakirjad ja mööbli maksumus sobivad näituse teemaga, kuid ei anna ühegi lünga järel olevale viitele vajalikku sisu (meenutused, otstarbe muutus, kaks versiooni, tagastamiskuupäev, kaks tekstipikkust, koduste näidete võrdlused, külastajate vestlused või avaldamisluba).",
+            "ru": "Для онлайн-коллекции требуется отдельное согласие; sellist luba отсылает к разрешению на интернет-публикацию. Лишнее предложение E (x5): прейскуранты и стоимость мебели соответствуют теме выставки, но не дают необходимого смыслового основания ни одной последующей отсылке (воспоминания, изменение назначения, две версии, срок возврата, две длины текста, сравнения домашних примеров, разговоры посетителей или разрешение на публикацию)."
           }
         }
       ]
