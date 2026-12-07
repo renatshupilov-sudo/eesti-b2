@@ -66,13 +66,20 @@ export function load(storage: Storage = localStorage, now = Date.now(), mode: Ex
   if (!raw) return null;
   try {
     const stored = JSON.parse(raw) as Omit<ExamSession, 'tasks'> & { tasks: (string | Exercise)[] };
-    if (!Array.isArray(stored.tasks)) return null;
-    const tasks = stored.tasks.map(t => exercises.find(e => e.id === (typeof t === 'string' ? t : t.id) && e.skill === mode && !['draft', 'rejected'].includes(e.review.status)));
+    if (!stored || typeof stored !== 'object' || Array.isArray(stored) ||
+        (stored.mode !== undefined && stored.mode !== mode) ||
+        !Array.isArray(stored.tasks) || stored.tasks.length !== 4 ||
+        !Number.isFinite(stored.startedAt) || stored.startedAt < 0 ||
+        !Number.isFinite(stored.deadline) || stored.deadline !== stored.startedAt + duration(mode) ||
+        !stored.answers || typeof stored.answers !== 'object' || Array.isArray(stored.answers) ||
+        Object.values(stored.answers).some(value => typeof value !== 'string') ||
+        !(stored.submittedAt === null || (Number.isFinite(stored.submittedAt) &&
+          stored.submittedAt >= stored.startedAt && stored.submittedAt <= stored.deadline))) return null;
+    const tasks = stored.tasks.map(t => exercises.find(e => e.id === (typeof t === 'string' ? t : t.id) && e.skill === mode && e.level === 'B2' && !['draft', 'rejected'].includes(e.review.status)));
     if (tasks.some(t => !t)) return null;
     const s: ExamSession = { ...stored, mode, tasks: tasks as Exercise[] };
     if (mode === 'lugemine' && s.tasks.some((e,i) => !eligibleReading(e,i))) return null;
     if (s.tasks.some((e, i) => e.type !== (mode === 'lugemine' ? FORMATS : LISTENING_FORMATS)[i] || (mode === 'kuulamine' && (!e.synthAudio || (i === 0 && !e.id.startsWith('b2-luhitekstid-')) || (i === 1 && !e.id.startsWith('b2-intervjuu-')))))) return null;
-    if (!Number.isFinite(s.startedAt) || s.deadline !== s.startedAt + duration(mode) || !Array.isArray(s.tasks) || s.tasks.length !== 4 || !s.answers || typeof s.answers !== 'object' || !(s.submittedAt === null || Number.isFinite(s.submittedAt))) return null;
     return isExpired(s, now) ? submit(s, now) : s;
   } catch { return null; }
 }

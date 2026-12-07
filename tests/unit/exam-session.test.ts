@@ -83,3 +83,47 @@ describe('exam followups and listening', () => {
     expect(load(localStorage, 4000)?.deadline).toBe(reading.deadline);
   });
 });
+
+
+describe('exam session storage validation', () => {
+  function restoreWith(patch: Record<string, unknown>, mode: 'lugemine' | 'kuulamine' = 'lugemine') {
+    const s = start(exercises, 1000, [], mode);
+    const raw = JSON.stringify({ ...s, tasks: s.tasks.map(e => e.id), ...patch });
+    // Isolated storage: verify that loading an invalid record never mutates it.
+    const storage = {
+      getItem: () => raw,
+      setItem: () => { throw new Error('load must not write'); },
+      removeItem: () => { throw new Error('load must not remove'); },
+    } as unknown as Storage;
+    return load(storage, 2000, mode);
+  }
+  it.each([
+    { answers: [] },
+    { answers: { q1: 42 } },
+    { answers: { q1: null } },
+    { answers: { q1: ['a'] } },
+    { answers: null },
+    { mode: 'kuulamine' },
+    { startedAt: -1, deadline: DURATION_MS - 1 },
+    { deadline: '4201000' },
+    { submittedAt: 999 },
+    { submittedAt: 1000 + DURATION_MS + 1 },
+  ])('rejects invalid saved reading data: %j', patch => {
+    expect(restoreWith(patch)).toBeNull();
+  });
+  it('accepts a legacy session without an explicit mode and valid string answers', () => {
+    const restored = restoreWith({ mode: undefined, answers: { q1: 'a' } });
+    expect(restored?.mode).toBe('lugemine');
+    expect(restored?.answers).toEqual({ q1: 'a' });
+  });
+  it('accepts a submitted session at the deadline', () => {
+    expect(restoreWith({ submittedAt: 1000 + DURATION_MS })?.submittedAt)
+      .toBe(1000 + DURATION_MS);
+  });
+  it('applies the same validation to listening sessions', () => {
+    expect(restoreWith({ answers: { q1: false } }, 'kuulamine')).toBeNull();
+    expect(restoreWith({ mode: 'lugemine' }, 'kuulamine')).toBeNull();
+    expect(restoreWith({ answers: { q1: 'b' } }, 'kuulamine')?.answers)
+      .toEqual({ q1: 'b' });
+  });
+});
