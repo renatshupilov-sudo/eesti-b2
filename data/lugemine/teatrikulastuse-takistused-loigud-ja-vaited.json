@@ -1,6 +1,6 @@
 {
   "id": "teatrikulastuse-takistused-loigud-ja-vaited",
-  "version": 2,
+  "version": 3,
   "type": "paragraph-match",
   "title": {
     "et": "Kuidas jõuda uute teatrikülastajateni?",
@@ -94,7 +94,7 @@
         },
         {
           "id": "s8",
-          "text": "Teatrielamuse järel võisid noored pääseda tavapärasest koolitööga kaasnevast kohustusest oma mõtted paberile panna.",
+          "text": "Pärast etendust ei pidanud noored oma muljeid kirja panema.",
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: „Õpetajatele anti võimalus klassis lavastuse teemast rääkida, kuid pärast külastust ei nõutud õpilastelt kirjalikku analüüsi.“ Pärast teatris käimist ei pidanud õpilased kohustuslikku kirjalikku tööd tegema.",
