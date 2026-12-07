@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Tööplaanis tuli projekti algus edasi tõsta {{g1}}.",
+      "text": "Projekt lükkus edasi {{g1}}, mistõttu tuli kogu ajakava ümber teha.",
       "grammar": [
         "kaanded"
       ],
@@ -77,7 +77,7 @@
     },
     {
       "id": "i3",
-      "text": "Taotlus saadeti ametiasutusele {{g3}}; menetluse käiku sai hiljem portaalis jälgida.",
+      "text": "Taotlus saadeti ametiasutusele {{g3}}, mitte e-posti teel; menetluse käiku sai hiljem portaalis jälgida.",
       "grammar": [
         "kaanded"
       ],
@@ -164,7 +164,7 @@
     },
     {
       "id": "i6",
-      "text": "Jaanuari lõpus saadetud teates märgiti, et uus töökorraldus jõustub {{g6}} ning kehtib sellest kuupäevast alates.",
+      "text": "Jaanuari lõpus saadetud teates märgiti, et uus töökorraldus jõustub {{g6}}, täpsemalt veebruari esimesel päeval.",
       "grammar": [
         "kaanded"
       ],
@@ -193,7 +193,7 @@
     },
     {
       "id": "i7",
-      "text": "Esialgne kolmapäevane tähtaeg nihutati kahe päeva võrra: dokumentide esitamise tähtaega pikendati {{g7}}.",
+      "text": "Esialgne kolmapäevane tähtaeg nihutati kahe päeva võrra, nii et dokumente saab esitada {{g7}}.",
       "grammar": [
         "kaanded"
       ],
