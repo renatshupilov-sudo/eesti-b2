@@ -1,6 +1,6 @@
 {
   "id": "liiklus-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: transport ja liiklus",
@@ -58,7 +58,7 @@
     },
     {
       "id": "i2",
-      "text": "Bussi sisenedes tuleb reisijal oma kuukaart {{g2}}: hoida seda hetkeks vastava seadme juures, kuni süttib roheline tuli.",
+      "text": "Piletikontrolör leidis, et reisijal oli kehtiv kuukaart, kuid selle sõidu kohta puudus süsteemis kanne. Reisija oli bussi sisenedes unustanud kaardi {{g2}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -331,7 +331,7 @@
     },
     {
       "id": "i9",
-      "text": "Märjal teel läbib auto alates aeglustamise algusest kuni seismajäämiseni tavalisest pikema maa; pikeneb {{g9}}.",
+      "text": "Sõidukoolis tehti katse: sama kiirusega liikunud auto peatus märjal asfaldil mitu meetrit kaugemal kui kuival, kuigi juht vajutas mõlemal korral pedaali täpselt märgitud kohas. Märjal teel oli pikem {{g9}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -370,7 +370,7 @@
     },
     {
       "id": "i10",
-      "text": "Enne reavahetust lülitas juht sisse ühe külje vilkuva kollase tule, et teistele oma kavatsusest teada anda. Ta näitas {{g10}}.",
+      "text": "Kõrvalrajal sõitnud autojuht lasi Maril enda ette reastuda, sest Mari oli aegsasti vasakule {{g10}} näidanud.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -387,8 +387,8 @@
             "piduritulesid"
           ],
           "explanation": {
-            "et": "Suunda näitama tähendab anda suunatulega märku kavandatavast manöövrist; ohutuled hoiatavad ohu eest.",
-            "ru": "Suunda näitama — подавать указателем поворота сигнал о предстоящем манёвре; аварийные огни предупреждают об опасности."
+            "et": "Suunda näitama tähendab anda teistele liiklejatele märku kavandatavast manöövrist. Ohutuled ei näita, kummale poole juht reastuda soovib.",
+            "ru": "Suunda näitama — подавать сигнал о предстоящем манёвре. Аварийные огни не показывают, в какую сторону водитель собирается перестроиться."
           },
           "references": [
             {
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Kui kiirabi lähenes vilkurite ja helisignaaliga, liikusid sõiduteel seisvad autod servade poole, et kiirabiauto saaks jätkata takistusteta sõitu. Juhid vabastasid {{g12}}.",
+      "text": "Kui kiirabi lähenes vilkurite ja helisignaaliga, nihutasid kahes kõrvuti asuvas sõidureas seisvad juhid oma autod tee vastasservade poole. Nii vabastasid nad autode vahel {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -461,12 +461,12 @@
           "options": [
             "parkimiskoha",
             "läbipääsu",
-            "bussipeatuse",
-            "jalgrattahoidla"
+            "sõidutee serva",
+            "ristmiku"
           ],
           "explanation": {
-            "et": "Läbipääsu vabastama tähendab eemaldada liikumist takistavad sõidukid või muud takistused; parkimiskoha vabastamine võimaldaks teisel sinna parkida.",
-            "ru": "Läbipääsu vabastama — освобождать проезд от препятствий; освобождение парковочного места позволяет другому автомобилю припарковаться."
+            "et": "Läbipääsu vabastama tähendab teha ruumi takistamatuks liikumiseks. Sõidutee serva poole nihutatud autod hõivavad just serva, mitte ei vabasta seda; ristmiku või parkimiskoha vabastamist olukord ei kirjelda.",
+            "ru": "Läbipääsu vabastama — освобождать проезд для беспрепятственного движения. Машины, смещённые к краю проезжей части, занимают этот край, а не освобождают его; освобождение перекрёстка или парковочного места здесь не описано."
           },
           "references": [
             {
@@ -476,10 +476,10 @@
               "sonaveeb": "parkimiskoht"
             },
             {
-              "sonaveeb": "bussipeatus"
+              "sonaveeb": "sõidutee"
             },
             {
-              "sonaveeb": "jalgrattahoidla"
+              "sonaveeb": "ristmik"
             }
           ]
         }
