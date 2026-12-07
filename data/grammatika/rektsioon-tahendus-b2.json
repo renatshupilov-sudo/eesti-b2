@@ -1,0 +1,332 @@
+{
+  "id": "rektsioon-tahendus-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Rektsioon B2: sama verb, erinev tähendus",
+    "ru": "Управление B2: один глагол — разные значения"
+  },
+  "instruction": {
+    "et": "Vali lünka sobiv vorm. Pane tähele, et sama verbi järel võib erinev kääne või kaassõna muuta lause tähendust.",
+    "ru": "Выберите подходящую форму. Обратите внимание: после одного и того же глагола другой падеж или послелог меняет смысл."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "rektsioon"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "AI-authored original practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Mida sa {{g1}} mõtled – kas ta sobib meie meeskonda?",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "uuest juhist"
+          ],
+          "options": [
+            "uuest juhist",
+            "uuele juhile",
+            "uut juhti",
+            "uue juhiga"
+          ],
+          "explanation": {
+            "et": "Arvamuse küsimisel kasutatakse seestütlevat: mida sa mõtled kellestki/millestki. Mõtlema kellelegi tähendab kellegi peale mõtlemist (meenutama, igatsema).",
+            "ru": "При вопросе о мнении — elatiiv: mida sa mõtled kellestki. Mõtlema kellelegi — думать о ком-то (вспоминать)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Komisjon peab seda lahendust {{g2}}, kuigi see oleks tehniliselt teostatav.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "liiga kalliks"
+          ],
+          "options": [
+            "liiga kalliks",
+            "liiga kallist",
+            "liiga kallis",
+            "liiga kallile"
+          ],
+          "explanation": {
+            "et": "Pidama kedagi/midagi millekski tähendab hindama, arvama: peab lahendust kalliks (saav kääne).",
+            "ru": "Pidama что-то чем-то — считать: peab lahendust kalliks (транслатив)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Hoolimata ajapuudusest peab meeskond {{g3}} kinni.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "kokkulepitud tähtajast"
+          ],
+          "options": [
+            "kokkulepitud tähtajast",
+            "kokkulepitud tähtajale",
+            "kokkulepitud tähtaega",
+            "kokkulepitud tähtajaks"
+          ],
+          "explanation": {
+            "et": "Kinni pidama millestki tähendab järgima, täitma: tähtajast kinni pidama (seestütlev).",
+            "ru": "Kinni pidama millestki — соблюдать (elatiiv): tähtajast kinni pidama."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kolleegid peavad {{g4}} lugu, sest ta on aus ja abivalmis.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "uuest juhatajast"
+          ],
+          "options": [
+            "uuest juhatajast",
+            "uut juhatajat",
+            "uuele juhatajale",
+            "uue juhatajaga"
+          ],
+          "explanation": {
+            "et": "Lugu pidama kellestki tähendab austama; püsiühend nõuab seestütlevat.",
+            "ru": "Lugu pidama kellestki — уважать (устойчивое сочетание с elatiiv)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Laps kardab {{g5}}, sest see haukus teda kord väga valjusti.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "naabri koera"
+          ],
+          "options": [
+            "naabri koera pärast",
+            "naabri koera",
+            "naabri koerale",
+            "naabri koerast"
+          ],
+          "explanation": {
+            "et": "Kartma keda/mida (osastav) tähendab hirmu tunda. Kartma kellegi pärast tähendaks kellegi pärast muretsemist – haukumine näitab aga, et laps tunneb hirmu.",
+            "ru": "Kartma кого (партитив) — бояться. Kartma kellegi pärast — беспокоиться о ком-то; лай собаки показывает именно страх."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Juhataja tänas {{g6}} abi eest, mida nad olid kolimise ajal andnud.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "töötajaid"
+          ],
+          "options": [
+            "töötajatele",
+            "töötajaid",
+            "töötajatega",
+            "töötajatest"
+          ],
+          "explanation": {
+            "et": "Tänama keda (osastav) millegi eest: tänas töötajaid abi eest.",
+            "ru": "Tänama кого (партитив) за что: tänas töötajaid abi eest."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Ema ei saa öösel magada, sest ta kardab {{g7}}, kes sõidab pimedas üksi koju.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "poja pärast"
+          ],
+          "options": [
+            "poja pärast",
+            "poega",
+            "pojale",
+            "pojast"
+          ],
+          "explanation": {
+            "et": "Kartma kellegi pärast tähendab muretsema kellegi heaolu pärast. Kartma poega tähendaks, et ema tunneb hirmu poja ees.",
+            "ru": "Kartma kellegi pärast — переживать за кого-то. Kartma poega — бояться сына."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Kuni ema on tööl, hoolitseb vanem õde {{g8}} eest.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "nooremate vendade"
+          ],
+          "options": [
+            "nooremate vendade",
+            "nooremaid vendi",
+            "nooremate vendadega",
+            "noorematest vendadest"
+          ],
+          "explanation": {
+            "et": "Hoolitsema kellegi eest tähendab kellegi eest muretsema, teda hooldama; kaassõna eest nõuab omastavat.",
+            "ru": "Hoolitsema kellegi eest — заботиться о ком-то; послелог eest требует генитива."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Ühistu juhatus vastutab oma otsuste eest {{g9}} ees.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "üldkoosoleku"
+          ],
+          "options": [
+            "üldkoosoleku",
+            "üldkoosolekule",
+            "üldkoosolekut",
+            "üldkoosolekust"
+          ],
+          "explanation": {
+            "et": "Vastutama millegi eest kellegi ees: aruandekohustus on üldkoosoleku ees (omastav + kaassõna ees).",
+            "ru": "Vastutama за что перед кем: перед общим собранием — генитив + ees."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Üürileandja nõudis {{g10}} kahe kuu üüri suurust tagatisraha.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "üürnikult"
+          ],
+          "options": [
+            "üürnikult",
+            "üürnikule",
+            "üürnikku",
+            "üürnikust"
+          ],
+          "explanation": {
+            "et": "Nõudma kelleltki midagi: nõudja pöördub üürniku poole, seega alaltütlev.",
+            "ru": "Nõudma у кого (аблатив) что: nõudis üürnikult."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Sel aastal võttis {{g11}} osa üle saja võistleja.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "jooksuvõistlusest"
+          ],
+          "options": [
+            "jooksuvõistlusest",
+            "jooksuvõistlusel",
+            "jooksuvõistlusele",
+            "jooksuvõistlust"
+          ],
+          "explanation": {
+            "et": "Osa võtma millestki (seestütlev); sama tähendusega osalema nõuab aga alalütlevat või seesütlevat (osalema võistlusel).",
+            "ru": "Osa võtma чего-либо (elatiiv); синоним osalema требует адессива/инессива (osalema võistlusel)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Abiturient valmistub {{g12}} juba septembrist alates.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "riigieksamiks"
+          ],
+          "options": [
+            "riigieksamiks",
+            "riigieksamist",
+            "riigieksamit",
+            "riigieksamiga"
+          ],
+          "explanation": {
+            "et": "Valmistuma millekski (saav kääne): valmistub eksamiks.",
+            "ru": "Valmistuma к чему — транслатив: valmistub riigieksamiks."
+          }
+        }
+      ]
+    }
+  ]
+}
