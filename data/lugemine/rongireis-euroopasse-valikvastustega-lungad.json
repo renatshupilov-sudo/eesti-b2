@@ -1,6 +1,6 @@
 {
   "id": "rongireis-euroopasse-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Perega rongiga läbi Euroopa",
@@ -31,68 +31,68 @@
   "items": [
     {
       "id": "p1",
-      "text": "Kui Tamme pere eelmisel suvel puhkust {{g1}}, otsustati seekord lennukist loobuda ja sõita Kesk-Euroopasse rongiga. Isa Andrus {{g2}}, et rongireis on küll aeglasem, kuid lastele palju huvitavam. Ema Kristiina kahtles alguses, kas kaheksa- ja kümneaastased lapsed jaksavad mitu päeva järjest {{g3}}.",
+      "text": "Kui Tamme pere eelmisel kevadel suvepuhkust {{g1}}, tegi isa Andrus ootamatu ettepaneku: jätta seekord lennuk vahele ja sõita Kesk-Euroopasse rongiga. Tema meelest oli rongireis küll aeglasem, kuid lastele palju põnevam ja ka keskkonda {{g2}}. Ema Kristiina kahtles alguses, kas kaheksa- ja kümneaastased lapsed peavad mitmepäevasele rongisõidule {{g3}}. Lõpuks lepiti kokku, et sõit jagatakse lühemateks lõikudeks ja igas suuremas linnas peatutakse vähemalt üheks ööks.",
       "gaps": [
         {
           "id": "g1",
           "answers": [
-            "planeeris"
+            "kavandas"
           ],
           "options": [
-            "ehitas",
-            "planeeris",
-            "kaotas",
-            "rentis"
+            "veetis",
+            "kavandas",
+            "lõpetas",
+            "katkestas"
           ],
           "explanation": {
-            "et": "Puhkust planeerima tähendab seda ette kavandama. Ehitama, kaotama ja rentima puhkusega ei ühildu.",
-            "ru": "Puhkust planeerima — планировать отпуск."
+            "et": "Kevadel saab suvepuhkust alles kavandada (ette planeerida). Veetma, lõpetama ja katkestama eeldavad, et puhkus juba käib, kuid suvi pole veel alanud.",
+            "ru": "Весной летний отпуск можно только планировать (kavandama). Veetma (проводить), lõpetama (заканчивать) и katkestama (прерывать) предполагают, что отпуск уже идёт, а лето ещё не началось."
           },
           "references": [
             {
-              "sonaveeb": "planeerima"
+              "sonaveeb": "kavandama"
             }
           ]
         },
         {
           "id": "g2",
           "answers": [
-            "leidis"
+            "säästvam"
           ],
           "options": [
-            "otsis",
-            "keelas",
-            "leidis",
-            "mõõtis"
+            "koormavam",
+            "kahjustavam",
+            "säästvam",
+            "saastavam"
           ],
           "explanation": {
-            "et": "Leidma + et-lause tähendab arvamust avaldama. Otsima, keelama ja mõõtma et-lausega sel tähendusel ei ühildu.",
-            "ru": "Leidma, et… — считать, полагать."
+            "et": "Lause loetleb rongireisi eeliseid („kuid … palju põnevam ja ka …“), seega sobib ainult positiivne omadus: keskkonda säästev. Teised variandid kirjeldavad keskkonnale halba mõju.",
+            "ru": "Предложение перечисляет плюсы поездки на поезде („kuid … palju põnevam ja ka …“), поэтому подходит только положительное: keskkonda säästev — бережный к природе. Остальные варианты означают вред природе."
           },
           "references": [
             {
-              "sonaveeb": "leidma"
+              "sonaveeb": "säästma"
             }
           ]
         },
         {
           "id": "g3",
           "answers": [
-            "reisida"
+            "vastu"
           ],
           "options": [
-            "reisima",
-            "reisides",
-            "reisimas",
-            "reisida"
+            "vastu",
+            "üle",
+            "järele",
+            "alla"
           ],
           "explanation": {
-            "et": "Jaksama nõuab da-tegevusnime: jaksab reisida.",
-            "ru": "Jaksama требует da-инфинитива: jaksab reisida."
+            "et": "Vastu pidama (millele) tähendab millestki rasket läbi tegema, ilma et jõud otsa saaks. Üle, järele ja alla ei moodusta verbiga pidama selles tähenduses ühendit.",
+            "ru": "Vastu pidama (чему-либо) — выдержать что-то трудное. С глаголом pidama в этом значении не сочетаются üle, järele и alla."
           },
           "references": [
             {
-              "sonaveeb": "jaksama"
+              "sonaveeb": "vastu pidama"
             }
           ]
         }
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Igal riigil on oma raudtee {{g5}} ja ühtset piletit kogu teekonnaks ei olnud võimalik osta. Lõpuks {{g6}} Andrus ühe reisifoorumi abi, kus kogenud rongireisijad soovitasid, millises järjekorras pileteid broneerida.",
+      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Igal riigil on oma {{g5}}, mistõttu ühtset piletit kogu teekonnale osta ei saanud ja iga lõigu eest tuli maksta eraldi. Mõne lõigu piletid tulid müügile alles kaks kuud enne sõitu, teised olid saadaval juba pool aastat varem. Viimaks otsis Andrus abi ühest reisifoorumist, kus kogenud rongireisijad {{g6}}, millises järjekorras pileteid broneerida ja millistes jaamades tasub ümberistumiseks rohkem aega jätta.",
       "gaps": [
         {
           "id": "g4",
@@ -109,13 +109,13 @@
           ],
           "options": [
             "väga",
-            "märksa",
             "kõige",
-            "eriti"
+            "eriti",
+            "märksa"
           ],
           "explanation": {
-            "et": "Keskvõrret (keerulisemaks) võimendab märksa. Väga ja eriti sobivad algvõrdega, kõige ülivõrdega.",
-            "ru": "Märksa усиливает сравнительную степень; väga, eriti — с положительной."
+            "et": "Keskvõrde (keerulisemaks) ees kasutatakse sõnu märksa, palju, tunduvalt. Väga ja eriti käivad algvõrde ette (väga keeruline), kõige moodustab ülivõrde.",
+            "ru": "Перед сравнительной степенью (keerulisemaks) употребляются märksa, palju, tunduvalt („гораздо“). Väga и eriti ставятся перед положительной степенью (väga keeruline), kõige образует превосходную."
           },
           "references": [
             {
@@ -126,42 +126,42 @@
         {
           "id": "g5",
           "answers": [
-            "piletisüsteem"
+            "piletimüük"
           ],
           "options": [
-            "kliima",
-            "rahvuslill",
-            "piletisüsteem",
-            "hümn"
+            "sõiduplaan",
+            "piletimüük",
+            "rööpmelaius",
+            "vagunipark"
           ],
           "explanation": {
-            "et": "Järgnev lauseosa ühtsest piletist näitab, et jutt on piletisüsteemidest. Teised sõnad ei seostu piletite ostmisega.",
-            "ru": "Далее речь о едином билете, значит, речь о билетных системах."
+            "et": "Järeldus „ühtset piletit … osta ei saanud ja iga lõigu eest tuli maksta eraldi“ tuleneb sellest, et igal riigil on oma piletimüük. Sõiduplaan, rööpmelaius ja vagunipark on samuti raudteega seotud, kuid ei selgita, miks pileteid ei saanud korraga osta.",
+            "ru": "Вывод „нельзя было купить единый билет, за каждый участок платили отдельно“ объясняется тем, что в каждой стране своя продажа билетов (piletimüük). Расписание, ширина колеи и подвижной состав тоже относятся к железной дороге, но не объясняют, почему билет нельзя купить сразу."
           },
           "references": [
             {
-              "sonaveeb": "piletisüsteem"
+              "sonaveeb": "piletimüük"
             }
           ]
         },
         {
           "id": "g6",
           "answers": [
-            "kasutas"
+            "selgitasid"
           ],
           "options": [
-            "andis",
-            "pakkus",
-            "kasutas",
-            "osutas"
+            "kurtsid",
+            "keelasid",
+            "selgitasid",
+            "kahtlesid"
           ],
           "explanation": {
-            "et": "Abi kasutama tähendab teiste abile toetuma. Andma, pakkuma ja osutama tähendaksid, et Andrus ise aitas foorumit.",
-            "ru": "Abi kasutama — воспользоваться помощью. Остальные глаголы означали бы, что помогал сам Андрус."
+            "et": "Andrus otsis foorumist abi, seega kogenud reisijad andsid nõu: selgitasid, millises järjekorras pileteid broneerida. Kurtma, keelama ja kahtlema ei tähenda nõu andmist ega vasta abipalvele.",
+            "ru": "Андрус искал помощи на форуме, значит, опытные путешественники давали совет: объясняли (selgitasid), в каком порядке бронировать. Kurtma (жаловаться), keelama (запрещать) и kahtlema (сомневаться) не означают совет и не отвечают на просьбу о помощи."
           },
           "references": [
             {
-              "sonaveeb": "kasutama"
+              "sonaveeb": "selgitama"
             }
           ]
         }
@@ -169,26 +169,26 @@
     },
     {
       "id": "p3",
-      "text": "Reisi esimene päev möödus {{g7}}: lapsed vaatasid aknast metsi ja põlde ning mängisid lauamänge. Teisel päeval {{g8}} rong aga Poolas tehnilise rikke tõttu peaaegu kolm tundi. Pere jäi ümberistumiseks plaanitud rongist maha ja pidi järgmist {{g9}} ootama jaamas hilisõhtuni.",
+      "text": "Reisi esimene päev {{g7}} rahulikult: lapsed vaatasid aknast metsi ja põlde, lugesid ja mängisid lauamänge. Teisel päeval {{g8}} rong aga tehnilise rikke tõttu peaaegu kolm tundi. Pere jäi ümberistumiseks plaanitud rongist maha ja pidi jaamas hilisõhtuni uut {{g9}} ootama. Kristiina meenutab, et just siis oli tal kõige raskem kannatlikuks jääda, sest väsinud lapsed hakkasid omavahel tülitsema.",
       "gaps": [
         {
           "id": "g7",
           "answers": [
-            "rahulikult"
+            "möödus"
           ],
           "options": [
-            "rahulik",
-            "rahulikult",
-            "rahuliku",
-            "rahulikku"
+            "möödus",
+            "kulus",
+            "jäi",
+            "peatus"
           ],
           "explanation": {
-            "et": "Verbi möödus täpsustab määrsõna: möödus rahulikult.",
-            "ru": "Глагол möödus уточняется наречием: rahulikult."
+            "et": "Päev möödub (kulgeb) kuidagi: päev möödus rahulikult. Kuluma vajab laiendit (aeg kulus millegi peale), jääma ja peatuma ei kirjelda aja kulgemist.",
+            "ru": "День проходит (möödub) как-то: päev möödus rahulikult — день прошёл спокойно. Kuluma требует цели (время ушло на что-то), jääma и peatuma не описывают течение времени."
           },
           "references": [
             {
-              "sonaveeb": "rahulikult"
+              "sonaveeb": "mööduma"
             }
           ]
         },
@@ -199,13 +199,13 @@
           ],
           "options": [
             "kiirustas",
-            "lõpetas",
-            "hilines",
-            "väljus"
+            "väljus",
+            "pidurdas",
+            "hilines"
           ],
           "explanation": {
-            "et": "Rikke tõttu ja kestus „peaaegu kolm tundi“ näitavad hilinemist. Teised verbid ei sobi kestusega.",
-            "ru": "Из-за поломки и «почти три часа» — поезд опоздал (hilines)."
+            "et": "Järgmine lause ütleb, et pere jäi ümberistumiseks plaanitud rongist maha. Selle põhjuseks on rongi hilinemine: rong hilines rikke tõttu kolm tundi. Kiirustama ja pidurdama ei sobi kestusega „kolm tundi“ ega seleta mahajäämist; väljuma vajaks ajamäärust (nt „kolm tundi hiljem“).",
+            "ru": "В следующем предложении говорится, что семья опоздала на пересадку. Причина — опоздание поезда: rong hilines на три часа. Kiirustama (спешить) и pidurdama (тормозить) не сочетаются с „три часа“ и не объясняют, почему семья опоздала на пересадку; väljuma (отправляться) потребовал бы уточнения („на три часа позже“)."
           },
           "references": [
             {
@@ -219,18 +219,18 @@
             "ühendust"
           ],
           "options": [
-            "ühenduse",
+            "peatust",
             "ühendust",
-            "ühendusele",
-            "ühendusega"
+            "perrooni",
+            "vagunit"
           ],
           "explanation": {
-            "et": "Ootama nõuab osastavat sihitist: järgmist ühendust ootama.",
-            "ru": "Ootama требует частичного объекта: järgmist ühendust."
+            "et": "Pere jäi ümberistumisest ilma, seega tuli oodata uut rongiühendust. Kõik variandid on osastavas käändes; õiget vastust tuleb valida tähenduse järgi. Peatust, perrooni või vagunit ei oota keegi pärast ümberistumisest ilmajäämist.",
+            "ru": "Семья пропустила пересадку, поэтому пришлось ждать новый поезд (ühendus — железнодорожное сообщение, стыковка). Все варианты в партитиве, выбирать нужно по смыслу: остановку, платформу или вагон после пропущенной пересадки не ждут."
           },
           "references": [
             {
-              "sonaveeb": "ootama"
+              "sonaveeb": "ühendus"
             }
           ]
         }
@@ -238,47 +238,47 @@
     },
     {
       "id": "p4",
-      "text": "Hoolimata viivitustest {{g10}} reis lastele väga. Kristiina tunnistab, et kõige rohkem jäi talle meelde mitte mõni vaatamisväärsus, vaid see, et pere {{g11}} taas pikalt aega koos ilma ekraanideta. Järgmisel suvel {{g12}} Tammed sõita rongiga Põhja-Itaaliasse.",
+      "text": "{{g10}} viivitustele jäid lapsed reisiga väga rahule. Kristiina tunnistab, et kõige rohkem jäi talle meelde mitte mõni vaatamisväärsus, vaid see, et pere sai taas pikemalt koos aega veeta, {{g11}} keegi oleks ekraani vaadanud. Ka Andrus ei kahetse otsust, kuigi reis läks lennureisist kallimaks. Järgmisel suvel {{g12}} Tammed sõita rongiga Põhja-Itaaliasse, kuid seekord broneerivad nad piletid juba talvel.",
       "gaps": [
         {
           "id": "g10",
           "answers": [
-            "meeldis"
+            "Vaatamata"
           ],
           "options": [
-            "meeldisid",
-            "meeldis",
-            "meeldinud",
-            "meeldimas"
+            "Tänu",
+            "Vaatamata",
+            "Lisaks",
+            "Vastavalt"
           ],
           "explanation": {
-            "et": "Alus on ainsuses (reis), jutustus minevikus: meeldis.",
-            "ru": "Подлежащее в единственном числе (reis), повествование в прошедшем: meeldis."
+            "et": "Vaatamata millele väljendab vastandust: viivitusi oli, aga lapsed jäid rahule. Tänu viitab põhjusele (viivitused ei põhjustanud rahulolu), lisaks ja vastavalt ei sobi tähenduselt.",
+            "ru": "Vaatamata (чему-либо) — несмотря на: задержки были, но дети остались довольны. Tänu — благодаря (задержки не причина довольства), lisaks (кроме того) и vastavalt (согласно) не подходят по смыслу."
           },
           "references": [
             {
-              "sonaveeb": "meeldima"
+              "sonaveeb": "vaatamata"
             }
           ]
         },
         {
           "id": "g11",
           "answers": [
-            "veetis"
+            "ilma et"
           ],
           "options": [
-            "raiskas",
-            "ootas",
-            "veetis",
-            "mõõtis"
+            "nii et",
+            "kuigi",
+            "ilma et",
+            "selle asemel et"
           ],
           "explanation": {
-            "et": "Aega koos veetma tähendab koos olema. Raiskama annaks negatiivse tähenduse, mis ei sobi meeldejääva kogemusega.",
-            "ru": "Aega veetma — проводить время. Raiskama (тратить зря) противоречит смыслу."
+            "et": "Ilma et + tingiv kõneviis (oleks vaadanud) näitab, et midagi ei toimunud: pere oli koos ja keegi ei vaadanud ekraani. Nii et (tagajärg) ja kuigi (vastandus) annaksid lausele ebaloogilise tähenduse, nagu oleks keegi ekraani vaadanud; selle asemel et ei sobi tähenduselt, sest lause ütleb, et ekraani ei vaadanud keegi.",
+            "ru": "Ilma et + условное наклонение (oleks vaadanud) значит „без того чтобы“: никто не смотрел в экран. Nii et (следствие) и kuigi (уступка) дали бы нелогичный смысл, будто кто-то смотрел в экран; selle asemel et (вместо того чтобы) не подходит по смыслу: в экран не смотрел никто."
           },
           "references": [
             {
-              "sonaveeb": "veetma"
+              "sonaveeb": "ilma et"
             }
           ]
         },
@@ -289,13 +289,13 @@
           ],
           "options": [
             "väldivad",
-            "kavatsevad",
             "lõpetavad",
-            "kahetsevad"
+            "kahetsevad",
+            "kavatsevad"
           ],
           "explanation": {
-            "et": "Kavatsema + da-tegevusnimi väljendab plaani: kavatsevad sõita. Teised verbid da-tegevusnimega nii ei ühildu.",
-            "ru": "Kavatsema + da-инфинитив — планировать."
+            "et": "Kavatsema + da-tegevusnimi tähendab plaanimist: kavatsevad sõita. Selles lauses ei sobi teised verbid da-tegevusnimega: vältima ja kahetsema seostuvad tavaliselt nimisõnalise sihitisega (vältima sõitu, kahetsema otsust), lõpetama mine-tegevusnimega (lõpetama sõitmise).",
+            "ru": "Kavatsema + инфинитив на -da — намереваться: kavatsevad sõita. Другие глаголы здесь не сочетаются с -da: vältima и kahetsema обычно требуют дополнения-существительного (vältima sõitu, kahetsema otsust), lõpetama — отглагольного существительного на -mine (lõpetama sõitmise)."
           },
           "references": [
             {
