@@ -1,0 +1,393 @@
+{
+  "id": "sidesonad-b2-3",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Sidesõnad ja paarissidendid B2 (3)",
+    "ru": "Союзы и парные союзы B2 (3)"
+  },
+  "instruction": {
+    "et": "Vali neljast variandist üks, mis sobib nii osalausete tähendussuhte kui ka lauseehitusega.",
+    "ru": "Выберите один из четырёх вариантов, подходящий и по смысловой связи частей предложения, и по синтаксису."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "sidesonad",
+    "korvallaused"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Ta lahkus koosolekult, {{g1}} oleks kellegagi hüvasti jätnud.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "ilma et"
+          ],
+          "options": [
+            "selleks et",
+            "ilma et",
+            "kuna",
+            "samal ajal kui"
+          ],
+          "explanation": {
+            "et": "Ilma et väljendab, et midagi jäi tegemata; sellega käib tingiv kõneviis (oleks jätnud).",
+            "ru": "Ilma et — «не сделав чего-то»; употребляется с условным наклонением."
+          },
+          "references": [
+            {
+              "sonaveeb": "ilma et"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "{{g2}} pakk kohale jõuab, saadame sulle sõnumi.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "Niipea kui"
+          ],
+          "options": [
+            "Ilma et",
+            "Ehkki",
+            "Niipea kui",
+            "Seevastu"
+          ],
+          "explanation": {
+            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Kuigi ja seevastu väljendavad vastandust, ilma et ei sobi tähenduse poolest.",
+            "ru": "Niipea kui — как только."
+          },
+          "references": [
+            {
+              "sonaveeb": "niipea kui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Palun oota siin, {{g3}} ma dokumendid ära vormistan.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "kuni"
+          ],
+          "options": [
+            "kuigi",
+            "kuni",
+            "nagu",
+            "otsekui"
+          ],
+          "explanation": {
+            "et": "Kuni näitab tegevuse kestust teise tegevuse lõpuni.",
+            "ru": "Kuni — пока (до окончания действия)."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuni"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ankeet tuleb saata esmaspäevaks, {{g4}} ei saa sind kursusele registreerida.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "vastasel juhul"
+          ],
+          "options": [
+            "seevastu",
+            "pealegi",
+            "vastasel juhul",
+            "seetõttu"
+          ],
+          "explanation": {
+            "et": "Vastasel juhul tähendab „kui seda ei tehta“. Seetõttu oleks loogikavastane, pealegi ja seevastu ei sobi.",
+            "ru": "Vastasel juhul — в противном случае."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastasel juhul"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Korter oli kallis ja kesklinnast kaugel, {{g5}} polnud majas lifti.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "pealegi"
+          ],
+          "options": [
+            "järelikult",
+            "pealegi",
+            "ometi",
+            "kuna"
+          ],
+          "explanation": {
+            "et": "Pealegi lisab veel ühe samasuunalise (siin negatiivse) argumendi.",
+            "ru": "Pealegi — к тому же (добавляет ещё один довод)."
+          },
+          "references": [
+            {
+              "sonaveeb": "pealegi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Ilmateade lubas terveks päevaks vihma, {{g6}} paistis hommikust õhtuni päike.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "ometi"
+          ],
+          "options": [
+            "pealegi",
+            "järelikult",
+            "ometi",
+            "niisiis"
+          ],
+          "explanation": {
+            "et": "Ometi väljendab vastandust ootusega: oodati vihma, kuid paistis päike.",
+            "ru": "Ometi — тем не менее, однако."
+          },
+          "references": [
+            {
+              "sonaveeb": "ometi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Kursus on mõeldud {{g7}} algajatele kui ka edasijõudnutele.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "nii"
+          ],
+          "options": [
+            "kas",
+            "nii",
+            "mitte",
+            "küll"
+          ],
+          "explanation": {
+            "et": "Paarissidend on „nii … kui ka“.",
+            "ru": "Парный союз «nii … kui ka» — как …, так и."
+          },
+          "references": [
+            {
+              "sonaveeb": "nii"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Uus raamatukogu laenutab {{g8}} raamatuid, vaid ka tööriistu ja lauamänge.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "mitte ainult"
+          ],
+          "options": [
+            "nii",
+            "kas",
+            "nii et",
+            "mitte ainult"
+          ],
+          "explanation": {
+            "et": "Paarissidend on „mitte ainult … vaid ka“.",
+            "ru": "Парный союз «mitte ainult … vaid ka» — не только …, но и."
+          },
+          "references": [
+            {
+              "sonaveeb": "mitte ainult"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Võid ise valida, {{g9}} sõidad Tartusse rongi või bussiga.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "kas"
+          ],
+          "options": [
+            "kas",
+            "nii",
+            "ehkki",
+            "kuni"
+          ],
+          "explanation": {
+            "et": "Valikut väljendab „kas … või“.",
+            "ru": "Выбор выражается союзом «kas … või»."
+          },
+          "references": [
+            {
+              "sonaveeb": "kas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "{{g10}} ta oli pärast pikka päeva väsinud, lõpetas ta aruande samal õhtul.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "Olgugi et"
+          ],
+          "options": [
+            "Sest",
+            "Olgugi et",
+            "Niipea kui",
+            "Seega"
+          ],
+          "explanation": {
+            "et": "Olgugi et väljendab möönvat vastandust (väsimusest hoolimata). Sest ja seega annaksid ebaloogilise põhjuse-tagajärje seose.",
+            "ru": "Olgugi et — хотя (уступка)."
+          },
+          "references": [
+            {
+              "sonaveeb": "olgugi et"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Andmed olid puudulikud, {{g11}} ei saanud uuringu põhjal kindlaid järeldusi teha.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "seega"
+          ],
+          "options": [
+            "ometi",
+            "vaatamata sellele",
+            "seega",
+            "kuigi"
+          ],
+          "explanation": {
+            "et": "Seega väljendab järeldust: puudulikest andmetest järeldub, et kindlaid järeldusi teha ei saa.",
+            "ru": "Seega — следовательно."
+          },
+          "references": [
+            {
+              "sonaveeb": "seega"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Ta kirjeldas sündmusi nii üksikasjalikult, {{g12}} oleks ta ise kohal olnud.",
+      "grammar": [
+        "sidesonad"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "nagu"
+          ],
+          "options": [
+            "kuni",
+            "sest",
+            "nagu",
+            "juhul kui"
+          ],
+          "explanation": {
+            "et": "Nagu koos tingiva kõneviisiga (oleks olnud) väljendab võrdlust ebareaalse olukorraga.",
+            "ru": "Nagu + условное наклонение — «как будто»."
+          },
+          "references": [
+            {
+              "sonaveeb": "nagu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
