@@ -1,0 +1,206 @@
+{
+  "id": "kogukonna-ruumide-uhiskasutus-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuidas jagada kogukonna ruume?",
+    "ru": "Как совместно использовать общественные помещения?"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный ИИ. Люди, организации и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Ühine ruum vajab enamat kui võtit",
+    "paragraphs": [
+      "Kui ühe väikelinna endine postkontor tühjaks jäi, tekkis kohalikel elanikel mõte muuta hoone ühiskasutatavaks majaks. Esialgu nähti selles võimalust pakkuda ruume huviringidele, nõustajatele ja väikestele ühendustele, kellel polnud oma kooskäimiskohta. Linnavalitsus oli valmis hoonet viieks aastaks kasutusse andma, kuid tingimuseks seati, et igapäevase korralduse eest vastutab kohalik organisatsioon. Projekti eestvedaja Kadi rõhutas, et eesmärk ei ole avada lihtsalt uut kultuurikeskust. Sooviti luua koht, kus eri vanuses ja erinevate huvidega inimesed saaksid ruume kasutada ka siis, kui neil pole võimalik pikaajalist rendilepingut sõlmida.",
+      "Enne ruumide remonti küsiti elanike arvamust. Veebiküsitluses nimetati kõige sagedamini vaikset töökohta, laste tegevusi ja võimalust korraldada väiksemaid koosolekuid. Avalikul arutelul selgus aga, et inimesed mõistsid sõna „ühiskasutus“ erinevalt. Mõned soovisid, et iga ühendus saaks endale kindla toa, teised pidasid olulisemaks ruumide paindlikku jagamist. Kadi töörühm otsustas esialgu mitte määrata ruume ühelegi organisatsioonile alaliselt. Selle asemel koostati nädalaplaan, kuhu sai tegevusi lisada ning vajaduse korral ka muuta. Nii loodeti vältida olukorda, kus osa ruume seisab suurema osa ajast kasutamata.",
+      "Esimesed kuud näitasid, et graafiku koostamine ei lahendanud kõiki probleeme. Üks käsitööring vajas suuri laudu, mida tuli pärast kohtumist ruumi tagastamiseks kokku panna. Samal õhtul toimuv keelekursus eelistas aga paigutust, kus osalejad istusid väikestes rühmades. Alguses kulus ümberkorraldustele rohkem aega, kui korraldajad olid arvestanud. Seetõttu hakati iga tegevuse broneeringu juurde lisama infot mööbli paigutuse ja vajaliku ettevalmistuse kohta. Samuti lepiti kokku, et ruum peab olema järgmise rühma alguseks korras. Muudatus ei vähendanud kohtumiste arvu, kuid muutis nende vahetumise sujuvamaks.",
+      "Hoone kasutamisel kerkis esile ka küsimus, kes peaks kandma kulud. Linn tasus suurema remondi eest, kuid igapäevased väljaminekud, näiteks koristusvahendid, elekter ja väikesed parandustööd, jäid korraldava organisatsiooni kanda. Esialgu kaaluti kõigilt kasutajatelt võrdse kuutasu küsimist. Väiksemad ühendused juhtisid tähelepanu sellele, et nende tegevus toimub vaid paar korda kuus ning nende eelarve on piiratud. Töörühm otsustas tasu siduda kasutamise sageduse ja ruumi vajadustega. Lisaks lepiti kokku, et mõned avalikud üritused on tasuta ning nende korraldamise kulud kaetakse annetustest ja projektitoetustest. Korraldajad möönsid, et selline süsteem nõuab rohkem arvestamist, kuid hoiab ruumid kättesaadavana ka väiksema eelarvega rühmadele.",
+      "Mõne aja pärast selgus, et kõige keerulisem ei ole siiski raha ega mööbli jagamine, vaid vastutuse piiritlemine. Kui ühel õhtul jäi välisuks lukustamata, eeldas järgmine kasutaja, et eelmine rühm pidi selle sulgema. Keegi ei teadnud täpselt, kelle ülesanne oli kontrollida aknaid ja lülitada välja valgustus. Selle lahendamiseks määrati igale broneeringule kontaktisik, kes sai enne lahkumist lühikese kontrollnimekirja. Hoone üldise seisukorra jälgimine jäi siiski koordinaatorile. Kadi sõnul ei tähendanud see, et iga kasutaja peaks vastutama kogu maja eest, vaid et ühise vara hoidmine algab väikestest kokkulepetest.",
+      "Aasta lõpus hinnati projekti mõju. Külastajate arv oli kasvanud, kuid korraldajad ei pidanud seda ainsaks edukuse mõõdupuuks. Oluliseks peeti ka seda, et kaks varem omavahel suhtlemata ühendust olid hakanud ühiseid ettevõtmisi korraldama. Samas näitas tagasiside, et õhtustel aegadel oli ruume raske saada ning osa inimesi ei teadnud, kuidas broneeringut teha. Töörühm ei soovinud seetõttu kohe hoonet laiendada. Esmalt muudeti broneerimisjuhend lihtsamaks ja katsetati kord kuus hilisemat lahtiolekuaega. Alles pärast nende muudatuste mõju hindamist plaaniti otsustada, kas lisaruume on tegelikult vaja.",
+      "Kogukonnamaja kogemus näitas, et ühise ruumi loomine ei piirdu hoone üleandmise ega remondiga. Kasutajate vajadused muutuvad ning korraldus peab nendega kohanema, kuid reeglid peavad jääma arusaadavaks. Paindlikkus ei tähenda, et vastutus võiks hajuda või kulud jääda kellegi teise kanda. Samuti ei taga suur külastajate arv iseenesest seda, et kõik huvilised pääsevad tegevustes osalema. Kadi hinnangul on kõige olulisem hoida tasakaalu lihtsate kokkulepete, läbipaistva kulude jaotuse ja võimaluse vahel oma vajadustest teada anda. Nii saab ühiskasutatavast majast kujuneda püsiv kohtumispaik, mitte üksnes lühiajaline projekt."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis oli hoone kasutusse võtmise peamine eesmärk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pakkuda eri rühmadele paindlikku võimalust ruume kasutada."
+        },
+        {
+          "id": "b",
+          "text": "Luua hoonesse püsiv kultuuriasutus, mille ruume kasutavad linna valitud organisatsioonid."
+        },
+        {
+          "id": "c",
+          "text": "Korraldada hoones peamiselt linna enda üritusi."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 1: hoone pidi olema kasutatav ka ühendustele, kes ei saa sõlmida pikaajalist rendilepingut. Eesmärk polnud rajada tavapärast kultuurikeskust ega jagada ruume alaliselt.",
+        "ru": "Абзац 1: помещение предназначалось и для объединений, которые не могут заключить долгосрочный договор аренды. Целью не было создание обычного культурного центра или постоянное закрепление комнат."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks ei määratud ruume alguses kindlatele organisatsioonidele?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Linnavalitsus soovis enne remonti kasutuskorra üle otsustada."
+        },
+        {
+          "id": "b",
+          "text": "Sooviti vältida olukorda, kus ruumid jäävad pikaks ajaks tühjaks."
+        },
+        {
+          "id": "c",
+          "text": "Ühendustel oli keeruline oma tegevusaegu ühises plaanis kokku leppida."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 2: nädalaplaani eesmärk oli vältida olukorda, kus ruumid seisavad suurema osa ajast kasutamata. Linnavalitsuse keeldu ega ühenduste suutmatust aegu kokku leppida tekst ei maini.",
+        "ru": "Абзац 2: недельное расписание должно было предотвратить ситуацию, когда помещения большую часть времени пустуют. Запрет города или неспособность объединений договориться в тексте не упоминаются."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Milline muudatus aitas tegevuste vahetumist sujuvamaks muuta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rühmade vahetumiseks kavandati senisest pikem ajavahemik."
+        },
+        {
+          "id": "b",
+          "text": "Kasutajad leppisid kokku ühe kindla mööblipaigutuse."
+        },
+        {
+          "id": "c",
+          "text": "Broneeringusse lisati info ruumi ettevalmistamise kohta."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 3: broneeringu juurde hakati märkima mööbli paigutust ja ettevalmistust. Kohtumiste arvu ei vähendatud ning eri tegevustele ei kehtestatud ühesugust paigutust.",
+        "ru": "Абзац 3: к бронированию стали добавлять сведения о расстановке мебели и подготовке помещения. Число встреч не сокращали и не вводили одинаковую расстановку для всех."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks seoti kasutustasu kasutamise sageduse ja ruumi vajadustega?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et kasutustasu sõltuks ruumide kasutussagedusest."
+        },
+        {
+          "id": "b",
+          "text": "Et toetada ka väiksema eelarvega ühenduste osalemist."
+        },
+        {
+          "id": "c",
+          "text": "Et kasutajad kataksid kogu hoone varasema remondi maksumuse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 4: paar korda kuus tegutsevad väiksemad ühendused ei saanud kanda sama suurt tasu kui sagedased kasutajad. Tasu kohandati, et ruumid jääksid neile kättesaadavaks.",
+        "ru": "Абзац 4: небольшие объединения, встречающиеся пару раз в месяц, не могли платить столько же, сколько частые пользователи. Размер платы изменили, чтобы помещение оставалось для них доступным."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida näitas lukustamata välisukse juhtum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kasutajate ja koordinaatori vastutus vajas täpsustamist."
+        },
+        {
+          "id": "b",
+          "text": "Hoone koordinaator kontrollis ruume pärast kohtumisi."
+        },
+        {
+          "id": "c",
+          "text": "Koordinaatorilt võeti hoone seisukorra jälgimise ülesanne ära."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 5: kontaktisikule anti lahkumise kontrollnimekiri, üldise seisukorra jälgimine jäi koordinaatorile. Seega täpsustati vastutuse piire, mitte ei pandud kogu maja iga kasutaja õlule.",
+        "ru": "Абзац 5: контактному лицу дали контрольный список, а общее состояние здания осталось обязанностью координатора. Уточнили границы ответственности, а не возложили всё здание на каждого пользователя."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Miks ei otsustatud aasta lõpus kohe hoonet laiendada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tagasisides sooviti rohkem õhtuseid kasutusaegu ja suuremat ruumi."
+        },
+        {
+          "id": "b",
+          "text": "Linnavalitsus keeldus lisapinda projektile eraldamast."
+        },
+        {
+          "id": "c",
+          "text": "Enne tuli hinnata, kas korralduslikud muudatused aitavad."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 6: esmalt lihtsustati broneerimisjuhendit ja katsetati hilisemat lahtiolekuaega. Lisaruume kaaluti alles pärast nende muudatuste mõju hindamist.",
+        "ru": "Абзац 6: сначала упростили инструкцию бронирования и проверили более поздние часы работы. Дополнительные помещения собирались обсуждать после оценки этих изменений."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Millist üldist järeldust Kadi kogemuse põhjal toetab artikkel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ühise ruumi edukust näitab eelkõige külastajate arv."
+        },
+        {
+          "id": "b",
+          "text": "Paindlik kasutus eeldab selgeid kokkuleppeid ja jagatud vastutust."
+        },
+        {
+          "id": "c",
+          "text": "Püsiva kohtumispaiga loomiseks tuleb ruumid kindlatele rühmadele anda."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 7: Kadi rõhutab lihtsate kokkulepete, läbipaistva kulude jaotuse ja vajadustest teadaandmise tasakaalu. Külastajate arv üksi ei taga edu ning ruume ei soovitata alaliselt rühmadele jagada.",
+        "ru": "Абзац 7: Кади подчёркивает баланс простых договорённостей, прозрачного распределения расходов и возможности сообщать о потребностях. Одно число посетителей не гарантирует успеха, а постоянное закрепление комнат не предлагается."
+      }
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people, organization, project and results invented. Independent linguistic and human review pending."
+  }
+}
