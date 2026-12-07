@@ -1,6 +1,6 @@
 {
   "id": "sihitis-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Sihitise kääne: osastav või täissihitis?",
@@ -54,7 +54,7 @@
     },
     {
       "id": "i2",
-      "text": "Kuigi andmeid tuli juurde, koostas analüütik {{g2}} lõpuni ja edastas selle kell viis.",
+      "text": "Kuigi viimased andmed saabusid hilja, koostas analüütik {{g2}} lõpuni ja edastas selle kell viis.",
       "grammar": [
         "tais-ja-osasihitis",
         "sihitis"
@@ -241,8 +241,8 @@
             "dokumenti"
           ],
           "explanation": {
-            "et": "Tuleb + da-tegevusnimi: lõpetatud tegevuse täissihitis on nimetavas, mitte omastavas.",
-            "ru": "В конструкции tuleb + da-инфинитив полное дополнение при завершённом действии стоит в номинативе, а не в генитиве."
+            "et": "Tuleb + da-tegevusnimi moodustab siin aluseta tarindiga lause: tegevuse tegijat alusena ei nimetata. Tervikliku tulemusega tegevuse täissihitis on nimetavas (dokument), mitte omastavas.",
+            "ru": "В конструкции tuleb + da-инфинитив нет подлежащего, называющего исполнителя действия. При целостном результате полное дополнение стоит в номинативе (dokument), а не в генитиве."
           },
           "references": [
             {
@@ -301,12 +301,12 @@
         {
           "id": "g9",
           "answers": [
-            "ametikohta"
+            "ametit"
           ],
           "options": [
-            "ametikoht",
-            "ametikoha",
-            "ametikohta"
+            "amet",
+            "ameti",
+            "ametit"
           ],
           "explanation": {
             "et": "Armastama väljendab kestvat tunnet ja nõuab selles tähenduses osasihitist.",
@@ -314,7 +314,7 @@
           },
           "references": [
             {
-              "sonaveeb": "ametikoht"
+              "sonaveeb": "amet"
             },
             {
               "label": "EKI teatmik: Osasihitis ja täissihitis",
