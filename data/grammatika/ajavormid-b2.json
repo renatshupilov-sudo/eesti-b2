@@ -1,0 +1,392 @@
+{
+  "id": "ajavormid-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Ajavormid: olevik ja kolm minevikuaega",
+    "ru": "Времена глаголов: настоящее и три прошедших"
+  },
+  "instruction": {
+    "et": "Vali sulgudes nimetatud ajavormi õige kuju. Kõik laused on kindlas kõneviisis; jaatus tähendab jaatavat ning eitus eitavat kõneliiki. Mõtle ka sellele, millist ajalist seost vorm väljendab. Mõnes olukorras võiks kasutada ka teist ajavormi, kuid selles harjutuses tuleb valida just etteantud vorm. See on grammatika treening, mitte Harno eksami eraldi ülesanne.",
+    "ru": "Выберите правильную форму указанного в скобках времени. Все предложения в изъявительном наклонении; jaatus означает утверждение, eitus — отрицание. Обратите внимание также на временную связь, которую выражает форма. В некоторых ситуациях допустимо и другое время, но в этом упражнении требуется именно указанное. Это тренировка грамматики, а не отдельное задание экзамена Harno."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "ajavormid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (GPT); independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "(täisminevik, jaatus) Me {{g1}} viimase aasta jooksul töökorralduse üle mitu korda kolleegidega nõu pidanud.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "oleme"
+          ],
+          "options": [
+            "olime",
+            "oleme",
+            "ei ole",
+            "ei olnud"
+          ],
+          "explanation": {
+            "et": "Täismineviku jaatavas vormis on olema olevikus (me oleme) ja põhiverb nud-kesksõnas: oleme nõu pidanud. Olime moodustaks ennemineviku, ei ole eitava täismineviku ning ei olnud eitava ennemineviku. Siin kirjeldatakse senist kogemust.",
+            "ru": "В утвердительном перфекте вспомогательный olema стоит в настоящем времени (me oleme), основной глагол — в форме -nud: oleme nõu pidanud. Olime образует плюсквамперфект, ei ole — отрицательный перфект, ei olnud — отрицательный плюсквамперфект. Здесь речь о накопленном опыте."
+          },
+          "references": [
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "(lihtminevik, jaatus) Eelmisel koosolekul {{g2}} juhataja välja uue lahenduse, mida kolleegid hiljem arutasid.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "pakkus"
+          ],
+          "options": [
+            "pakub",
+            "on pakkunud",
+            "oli pakkunud",
+            "pakkus"
+          ],
+          "explanation": {
+            "et": "Pakkus on verbi pakkuma lihtmineviku ainsuse kolmas pööre. Koosolekul toimunud tegevust esitatakse minevikusündmusena. Pakub on olevik, on pakkunud täisminevik ja oli pakkunud enneminevik.",
+            "ru": "Pakkus — простое прошедшее, третье лицо единственного числа глагола pakkuma. Событие на собрании описано как прошедшее. Pakub — настоящее, on pakkunud — перфект, oli pakkunud — плюсквамперфект."
+          },
+          "references": [
+            {
+              "sonaveeb": "pakkuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "(enneminevik, jaatus) Kui me koosolekule jõudsime, {{g3}} teised juba päevakorra kinnitanud.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "olid"
+          ],
+          "options": [
+            "olid",
+            "on",
+            "ei ole",
+            "ei olnud"
+          ],
+          "explanation": {
+            "et": "Ennemineviku jaatav vorm on siin olid kinnitanud: mitmuse kolmanda pöörde abiverb on lihtminevikus. Kinnitamine toimus enne meie saabumist. On kinnitanud on täisminevik; ei ole ja ei olnud moodustaksid eitavad vormid.",
+            "ru": "Утвердительный плюсквамперфект здесь — olid kinnitanud: вспомогательный глагол в простом прошедшем, третье лицо множественного числа. Повестку утвердили до нашего прихода. On kinnitanud — перфект; ei ole и ei olnud образуют отрицательные формы."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinnitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "(olevik, jaatus) Homme {{g4}} ma töövestlusele, kuigi praegu on mul veel mitu asja ette valmistada.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "lähen"
+          ],
+          "options": [
+            "läksin",
+            "olen läinud",
+            "lähen",
+            "olin läinud"
+          ],
+          "explanation": {
+            "et": "Eesti keeles võib olevik väljendada ka tulevikku, kui aeg selgub kontekstist (homme). Lähen on oleviku ainsuse esimene pööre; ülejäänud vormid väljendavad eri minevikuaegu.",
+            "ru": "В эстонском настоящее время может обозначать будущее, если время ясно из контекста (homme — завтра). Lähen — настоящее, первое лицо единственного числа; остальные формы относятся к трём прошедшим временам."
+          },
+          "references": [
+            {
+              "sonaveeb": "minema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "(täisminevik, jaatus) Kas sa {{g5}} varem mõnes teises ettevõttes samasuguste ülesannetega tegelenud?",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "oled"
+          ],
+          "options": [
+            "olid",
+            "oled",
+            "ei ole",
+            "ei olnud"
+          ],
+          "explanation": {
+            "et": "Sa oled tegelenud on täismineviku jaatav ainsuse teine pööre. Küsimus puudutab senist kogemust. Olid tegelenud on enneminevik; ei ole ja ei olnud annaksid eitava küsimuse.",
+            "ru": "Sa oled tegelenud — утвердительный перфект, второе лицо единственного числа. Вопрос о накопленном опыте. Olid tegelenud — плюсквамперфект; ei ole и ei olnud сделали бы вопрос отрицательным."
+          },
+          "references": [
+            {
+              "sonaveeb": "tegelema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "(enneminevik, jaatus) Enne kui otsus teatavaks tehti, {{g6}} komisjon kõiki avaldusi põhjalikult läbi vaadanud.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "oli"
+          ],
+          "options": [
+            "on",
+            "ei ole",
+            "ei olnud",
+            "oli"
+          ],
+          "explanation": {
+            "et": "Oli läbi vaadanud on jaatav enneminevik: avalduste läbivaatamine eelnes teisele minevikusündmusele. On läbi vaadanud on täisminevik, eitavad variandid muudaksid lause mõtet.",
+            "ru": "Oli läbi vaadanud — утвердительный плюсквамперфект: рассмотрение заявлений предшествовало другому событию в прошлом. On läbi vaadanud — перфект, отрицательные варианты изменили бы смысл."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbi vaatama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "(olevik, eitus) Ma {{g7}} selle ettepanekuga nõus, sest see ei arvesta kõigi elanike vajadustega.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "ei ole"
+          ],
+          "options": [
+            "ei ole",
+            "ei olnud",
+            "ei ole olnud",
+            "ei olnud olnud"
+          ],
+          "explanation": {
+            "et": "Ei ole nõus väljendab praegust seisukohta. Ei olnud on lihtmineviku eitus, ei ole olnud täismineviku eitus ja ei olnud olnud ennemineviku eitus.",
+            "ru": "Ei ole nõus — не согласен сейчас. Ei olnud — отрицание в простом прошедшем, ei ole olnud — отрицательный перфект, ei olnud olnud — отрицательный плюсквамперфект."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "(lihtminevik, eitus) Eile me {{g8}} kokkuleppele, kuigi arutasime küsimust üle tunni.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "ei jõudnud"
+          ],
+          "options": [
+            "ei jõua",
+            "ei ole jõudnud",
+            "ei jõudnud",
+            "ei olnud jõudnud"
+          ],
+          "explanation": {
+            "et": "Lihtmineviku eituses kasutatakse ei + nud-kesksõna: ei jõudnud. Ei jõua on oleviku eitus, ei ole jõudnud täismineviku eitus ja ei olnud jõudnud ennemineviku eitus. Eile toimunud arutelu on lõppenud.",
+            "ru": "В отрицательном простом прошедшем используется ei + форма на -nud: ei jõudnud. Ei jõua — отрицание настоящего, ei ole jõudnud — перфекта, ei olnud jõudnud — плюсквамперфекта. Вчерашнее обсуждение завершилось."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõudma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "(enneminevik, eitus) Kui klient hommikul helistas, selgus, et me {{g9}} tema päringule veel vastanud.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "ei olnud"
+          ],
+          "options": [
+            "ei ole",
+            "ei olnud",
+            "oleme",
+            "olime"
+          ],
+          "explanation": {
+            "et": "Ei olnud vastanud on eitav enneminevik: vastust polnud antud selleks minevikuhetkeks, mil klient helistas. Ei ole vastanud on eitav täisminevik; oleme ja olime annaksid jaatavad vormid.",
+            "ru": "Ei olnud vastanud — отрицательный плюсквамперфект: к тому моменту в прошлом, когда позвонил клиент, ответа ещё не было. Ei ole vastanud — отрицательный перфект; oleme и olime образуют утвердительные формы."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "(olevik, jaatus) Kuigi töökoormus on suur, {{g10}} kolleegid üksteist igapäevaste probleemide lahendamisel.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "toetavad"
+          ],
+          "options": [
+            "toetasid",
+            "on toetanud",
+            "olid toetanud",
+            "toetavad"
+          ],
+          "explanation": {
+            "et": "Toetavad on oleviku mitmuse kolmas pööre. Lause kirjeldab praegust korduvat tegevust. Toetasid on lihtminevik, on toetanud täisminevik ja olid toetanud enneminevik.",
+            "ru": "Toetavad — настоящее время, третье лицо множественного числа. Предложение описывает регулярно повторяющееся действие сейчас. Toetasid — простое прошедшее, on toetanud — перфект, olid toetanud — плюсквамперфект."
+          },
+          "references": [
+            {
+              "sonaveeb": "toetama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "(lihtminevik, jaatus) Möödunud kuul {{g11}} korteriühistu liikmed kokku, et remondi ajakava muudetakse.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "leppisid"
+          ],
+          "options": [
+            "leppisid",
+            "lepivad",
+            "on leppinud",
+            "olid leppinud"
+          ],
+          "explanation": {
+            "et": "Leppisid kokku on lihtmineviku mitmuse kolmas pööre. Kokkulepe sõlmiti möödunud kuul. Lepivad on olevik, on leppinud täisminevik ja olid leppinud enneminevik.",
+            "ru": "Leppisid kokku — простое прошедшее, третье лицо множественного числа. Договорённость достигнута в прошлом месяце. Lepivad — настоящее, on leppinud — перфект, olid leppinud — плюсквамперфект."
+          },
+          "references": [
+            {
+              "sonaveeb": "kokku leppima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "(täisminevik, eitus) Me {{g12}} seni leidnud lahendust, mis sobiks kõigile osapooltele.",
+      "grammar": [
+        "ajavormid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "ei ole"
+          ],
+          "options": [
+            "ei olnud",
+            "oleme",
+            "ei ole",
+            "olime"
+          ],
+          "explanation": {
+            "et": "Ei ole leidnud on eitav täisminevik. Seni viitab ajavahemikule kuni praeguse hetkeni. Ei olnud leidnud on eitav enneminevik; oleme ja olime muudaksid lause jaatavaks.",
+            "ru": "Ei ole leidnud — отрицательный перфект. Seni обозначает период до настоящего момента. Ei olnud leidnud — отрицательный плюсквамперфект; oleme и olime сделали бы предложение утвердительным."
+          },
+          "references": [
+            {
+              "sonaveeb": "leidma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
