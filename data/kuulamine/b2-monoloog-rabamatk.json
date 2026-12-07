@@ -95,7 +95,7 @@
       "correct": "b",
       "explanation": {
         "et": "Laudtee on kitsas, seepärast tuleb liikuda ühes reas.",
-        "ru": "Настил узкий, идут друг за другом."
+        "ru": "Настил узкий, поэтому нужно идти друг за другом."
       }
     },
     {
@@ -164,7 +164,7 @@
       "correct": "a",
       "explanation": {
         "et": "Prügikastid meelitavad ligi loomi ja neid on ka raske tühjendada.",
-        "ru": "К тому же их трудно опорожнять."
+        "ru": "Мусорные баки привлекают животных, к тому же их трудно опорожнять."
       }
     },
     {
@@ -187,7 +187,7 @@
       "correct": "b",
       "explanation": {
         "et": "Tuleb kohe matkajuhile teada anda, tal on raadiosaatja ja esmaabipakk.",
-        "ru": "У гида есть рация и аптечка."
+        "ru": "Нужно сразу сообщить гиду: у него есть рация и аптечка."
       }
     }
   ]

@@ -113,7 +113,7 @@
       "correct": "c",
       "explanation": {
         "et": "Ettevõte kasvab ja kasutab uusi tehnoloogiaid, seepärast tahab ta just seal areneda.",
-        "ru": "Компания растёт и использует новые технологии."
+        "ru": "Компания растёт и использует новые технологии, поэтому он хочет развиваться именно там."
       }
     },
     {
@@ -164,7 +164,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Miks ei saa Ott laupäeviti töötada?",
+      "prompt": "Miks soovib Ott laupäevad kevadeni vabaks jätta?",
       "options": [
         {
           "id": "a",
@@ -182,7 +182,7 @@
       "correct": "a",
       "explanation": {
         "et": "Laupäeviti õpib ta kutsekoolis logistikat.",
-        "ru": "По субботам он изучает логистику в профтехучилище."
+        "ru": "По субботам он изучает логистику в профессиональном училище."
       }
     },
     {
@@ -205,7 +205,7 @@
       "correct": "b",
       "explanation": {
         "et": "Ta küsib, kas tal on katseajal mentor.",
-        "ru": "Он спрашивает о наставнике на испытательный срок."
+        "ru": "Он спрашивает, будет ли у него наставник на время испытательного срока."
       }
     }
   ]
