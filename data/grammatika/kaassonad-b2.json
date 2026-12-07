@@ -1,0 +1,380 @@
+{
+  "id": "kaassonad-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kaassõnad ja nende käänded",
+    "ru": "Послелоги, предлоги и падежи"
+  },
+  "instruction": {
+    "et": "Vali lause tähenduse ja grammatika põhjal sobiv kaassõnaühend. Harjutuse olukorrad on väljamõeldud.",
+    "ru": "Выберите подходящее сочетание служебного слова и падежной формы с учётом смысла и грамматики. Ситуации в упражнении вымышлены."
+  },
+  "skill": "grammatika",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "kaanded"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Projekt lükkus edasi {{g1}}, mistõttu tuli kogu ajakava ümber teha.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "suurenenud töökoormuse tõttu"
+          ],
+          "options": [
+            "suurenenud töökoormuse tõttu",
+            "suurenenud töökoormuse vältel",
+            "suurenenud töökoormuse asemel"
+          ],
+          "explanation": {
+            "et": "Tõttu on tagasõna, mis nõuab omastavas käändes nimisõna: töökoormuse tõttu. See väljendab põhjust. Sõnaveeb: „tõttu“.",
+            "ru": "Tõttu — послелог причины, перед которым существительное ставится в генитиве: töökoormuse tõttu. Сочетание указывает на причину. Sõnaveeb: «tõttu»."
+          },
+          "references": [
+            {
+              "sonaveeb": "tõttu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Ettevõte sai tähtajast kinni pidada {{g2}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "tänu kolleegide kiirele abile"
+          ],
+          "options": [
+            "tänu kolleegide kiirele abile",
+            "tänu kolleegide kiire abi tõttu",
+            "tänu kolleegide kiire abiga"
+          ],
+          "explanation": {
+            "et": "Tänu osutab soodsale põhjusele ning sellele järgneb tavaliselt alaleütlev kääne: abile. Nii väljendub, kelle või mille positiivse mõju tõttu tulemus saavutati. Sõnaveeb: „tänu“.",
+            "ru": "Tänu выражает благоприятную причину и обычно требует аллатива: abile. Так обозначается лицо или обстоятельство, благодаря которому достигнут результат. Sõnaveeb: «tänu»."
+          },
+          "references": [
+            {
+              "sonaveeb": "tänu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Taotlus saadeti ametiasutusele {{g3}}, mitte e-posti teel; menetluse käiku sai hiljem portaalis jälgida.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "veebikeskkonna kaudu"
+          ],
+          "options": [
+            "veebikeskkonna kaudu",
+            "veebikeskkonna asemel",
+            "veebikeskkonna tõttu"
+          ],
+          "explanation": {
+            "et": "Kaudu on tagasõna ehk kaassõna, mille ees olev nimisõna on omastavas käändes: veebikeskkonna kaudu. See väljendab kanalit või vahendit, mille abil taotlus saadeti. Sõnaveeb: „kaudu“.",
+            "ru": "Kaudu — послелог (kaassõna), перед которым существительное ставится в генитиве: veebikeskkonna kaudu. Он обозначает канал или средство отправки заявления. Sõnaveeb: «kaudu»."
+          },
+          "references": [
+            {
+              "sonaveeb": "kaudu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Meeskond jätkas välitöid {{g4}}, kuigi ilmateade soovitas töö edasi lükata.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "vaatamata tugevale tuulele"
+          ],
+          "options": [
+            "vaatamata tugevale tuulele",
+            "tugeva tuule tõttu",
+            "tugeva tuule asemel"
+          ],
+          "explanation": {
+            "et": "Vaatamata on eessõna, millele järgneb alaleütlev kääne: vaatamata tugevale tuulele. See väljendab takistust, mis ei peata tegevust. Sõnaveeb: „vaatamata“.",
+            "ru": "Vaatamata — предлог, после которого употребляется аллатив: vaatamata tugevale tuulele. Он обозначает препятствие, несмотря на которое действие продолжается. Sõnaveeb: «vaatamata»."
+          },
+          "references": [
+            {
+              "sonaveeb": "vaatamata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Meeskond jõudis kokkuleppele {{g5}} ja jätkas tööd.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "hoolimata pikast ooteajast"
+          ],
+          "options": [
+            "hoolimata pikast ooteajast",
+            "hoolimata pikale ooteajale",
+            "hoolimata pika ooteajaga"
+          ],
+          "explanation": {
+            "et": "Hoolimata on kaassõna, mida saab kasutada nii eessõna kui ka tagasõnana; siin eelneb see nimisõnafraasile. Sellele järgneb seestütlev kääne: pikast ooteajast. Sõnaveeb: „hoolimata“.",
+            "ru": "Hoolimata — служебное слово (kaassõna), которое может стоять как перед именной группой, так и после неё; здесь оно стоит перед ней. Далее употребляется элатив: pikast ooteajast. Sõnaveeb: «hoolimata»."
+          },
+          "references": [
+            {
+              "sonaveeb": "hoolimata"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Jaanuari lõpus saadetud teates märgiti, et uus töökorraldus jõustub {{g6}}, täpsemalt veebruari esimesel päeval.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "alates järgmisest kuust"
+          ],
+          "options": [
+            "alates järgmisest kuust",
+            "kuni järgmise kuuni",
+            "pärast järgmist kuud"
+          ],
+          "explanation": {
+            "et": "Alates on eessõna, mille järel kasutatakse seestütlevat käänet: järgmisest kuust. See märgib ajavahemiku alguspunkti. Sõnaveeb: „alates“.",
+            "ru": "Alates — предлог, после которого используется элатив: järgmisest kuust. Он обозначает начальную временную точку. Sõnaveeb: «alates»."
+          },
+          "references": [
+            {
+              "sonaveeb": "alates"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Esialgne kolmapäevane tähtaeg nihutati kahe päeva võrra, nii et dokumente saab esitada {{g7}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "kuni järgmise reedeni"
+          ],
+          "options": [
+            "kuni järgmise reedeni",
+            "alates järgmisest reedest",
+            "pärast järgmist reedet"
+          ],
+          "explanation": {
+            "et": "Ajalise piirini ulatumist väljendav kuni nõuab siin rajavat käänet: reedeni. See näitab, millise ajani tähtaeg kehtib. Sõnaveeb: „kuni“.",
+            "ru": "Kuni в значении временной границы требует здесь терминатива: reedeni. Форма указывает, до какого дня действует срок. Sõnaveeb: «kuni»."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuni"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Toetuse suurus määrati {{g8}}, võttes aluseks selles sätestatud tingimused.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "vastavalt uuele korrale"
+          ],
+          "options": [
+            "vastavalt uuele korrale",
+            "uue korra asemel",
+            "uue korra vältel"
+          ],
+          "explanation": {
+            "et": "Vastavalt nõuab alaleütlevat käänet: uuele korrale. See osutab reeglile või alusele, mille järgi otsus tehakse. Sõnaveeb: „vastavalt“.",
+            "ru": "Vastavalt требует аллатива: uuele korrale. Слово указывает на правило или основание, в соответствии с которым принимается решение. Sõnaveeb: «vastavalt»."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastavalt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Asutus muutis tööaegu {{g9}} ja teavitas sellest kliente.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "seoses töökorralduse muutumisega"
+          ],
+          "options": [
+            "seoses töökorralduse muutumisega",
+            "seoses töökorralduse muutumisele",
+            "seoses töökorralduse muutumisest"
+          ],
+          "explanation": {
+            "et": "Seoses nõuab kaasaütlevat käänet: muutumisega. Ühend näitab, millise asjaolu või sündmusega muudatus seotud on. Sõnaveeb: „seoses“.",
+            "ru": "Seoses требует комитатива: muutumisega. Сочетание указывает, с каким обстоятельством или событием связано изменение. Sõnaveeb: «seoses»."
+          },
+          "references": [
+            {
+              "sonaveeb": "seoses"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Töörühm kogus tagasisidet {{g10}} ning võrdles tulemusi projekti alguses, vahekokkuvõttes ja lõpphindamisel.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kogu projekti vältel"
+          ],
+          "options": [
+            "kogu projekti vältel",
+            "kogu projektile vältel",
+            "kogu projektiga vältel"
+          ],
+          "explanation": {
+            "et": "Vältel on tagasõna, mille ees olev nimisõna on omastavas käändes: projekti vältel. See väljendab ajavahemikku, mille jooksul tegevus kestab. Sõnaveeb: „vältel“.",
+            "ru": "Vältel — послелог, перед которым существительное ставится в генитиве: projekti vältel. Он обозначает период, в течение которого продолжается действие. Sõnaveeb: «vältel»."
+          },
+          "references": [
+            {
+              "sonaveeb": "vältel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Töötajad sõitsid koosolekule {{g11}} rongiga, sest bussiliiklus oli ajutiselt peatatud.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "bussi asemel"
+          ],
+          "options": [
+            "bussi asemel",
+            "bussi kõrval",
+            "bussi järel"
+          ],
+          "explanation": {
+            "et": "Asemel on tagasõna, mille ees kasutatakse omastavat käänet: bussi asemel. See näitab, et üks võimalus asendab teist. Sõnaveeb: „asemel“.",
+            "ru": "Asemel — послелог, перед которым используется генитив: bussi asemel. Он показывает, что один вариант заменяет другой. Sõnaveeb: «asemel»."
+          },
+          "references": [
+            {
+              "sonaveeb": "asemel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Lisatöö tehti {{g12}}, et projekt õigeks ajaks valmis saada.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "puhkuse arvelt"
+          ],
+          "options": [
+            "puhkuse arvelt",
+            "puhkusele arvelt",
+            "puhkusega arvelt"
+          ],
+          "explanation": {
+            "et": "Arvelt on tagasõna, mille ees olev nimisõna on omastavas käändes: puhkuse arvelt. Ühend väljendab, et ühe asja arvelt saadakse midagi teist. Sõnaveeb: „arvelt“.",
+            "ru": "Arvelt — послелог, перед которым существительное ставится в генитиве: puhkuse arvelt. Сочетание означает, что что-то достигается за счёт другого. Sõnaveeb: «arvelt»."
+          },
+          "references": [
+            {
+              "sonaveeb": "arvelt"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored grammar practice; independent linguistic and human review pending."
+  }
+}
