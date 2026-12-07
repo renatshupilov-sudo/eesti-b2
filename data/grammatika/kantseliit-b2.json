@@ -1,0 +1,395 @@
+{
+  "id": "kantseliit-b2",
+  "version": 2,
+  "type": "dropdown",
+  "title": {
+    "et": "Loomulik sõnastus ja kantseliit",
+    "ru": "Естественные формулировки и канцелярит"
+  },
+  "instruction": {
+    "et": "Vali loomulikum ja selgem variant. See on stiiliharjutus, mitte ametlik eksamiülesanne; olukorrad on väljamõeldud.",
+    "ru": "Выберите более естественный и ясный вариант. Это стилистическое упражнение, а не официальное экзаменационное задание; ситуации вымышлены."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "ma-da-infinitiiv",
+    "kaanded",
+    "umbisikuline",
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Raamatukogu kavatseb kevadel {{g1}}.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "korraldada elanikele kirjandusõhtu"
+          ],
+          "options": [
+            "korraldada elanikele kirjandusõhtu",
+            "viia läbi elanikele mõeldud kirjandusõhtu",
+            "teostada elanikele mõeldud kirjandusõhtu korraldamine",
+            "realiseerida kirjandusõhtu korraldamise plaan"
+          ],
+          "explanation": {
+            "et": "Ürituse puhul on korraldada täpne ja neutraalne verb. Üldverbid läbi viima, teostama ja realiseerima koos lisasõnadega muudavad mõtte raskepäraseks.",
+            "ru": "Для мероприятия korraldada — точный нейтральный глагол. Общие глаголы läbi viima, teostama и realiseerima с дополнительными словами утяжеляют мысль."
+          },
+          "references": [
+            {
+              "sonaveeb": "korraldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Teadlased soovivad {{g2}}, miks noored kodukohast lahkuvad.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "uurida"
+          ],
+          "options": [
+            "teostada uuringut selle kohta",
+            "uurida",
+            "läbi viia uurimist selle kohta",
+            "tegeleda selle küsimuse uurimisega"
+          ],
+          "explanation": {
+            "et": "Sisuline verb uurida seob küsimuse otse tegevusega. Üldverbiga moodustatud nimisõnatarindid muudavad sama mõtte pikemaks.",
+            "ru": "Смысловой глагол uurida непосредственно вводит исследуемый вопрос. Конструкции с отглагольными существительными и общими глаголами перегружают мысль."
+          },
+          "references": [
+            {
+              "sonaveeb": "uurima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "{{g3}}, et uut töötajat juhendada.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "Tal on piisavalt kogemusi"
+          ],
+          "options": [
+            "Ta omab piisavalt kogemusi",
+            "Tema käsutuses on piisavalt kogemusi",
+            "Tal on piisavalt kogemusi",
+            "Tal on olemas piisavas mahus omandatud kogemusi"
+          ],
+          "explanation": {
+            "et": "Kogemuse olemasolu väljendab neutraalselt tal on. Omama ja käsutuses olema on siin tarbetult ametlikud; olemas omandatud lisab ilma vajaduseta kogemuse olemasolule ja omandamisele osutavaid sõnu.",
+            "ru": "Нейтральное обозначение наличия опыта — tal on. Omama и käsutuses olema здесь излишне официальны; olemas omandatud без необходимости добавляет указание на наличие и приобретение опыта."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "{{g4}} pärast töötajatega nõupidamist.",
+      "grammar": [
+        "umbisikuline"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "Juht kinnitas uue töögraafiku"
+          ],
+          "options": [
+            "Juhi poolt kinnitati uus töögraafik",
+            "Uus töögraafik sai juhi poolt kinnitatud",
+            "Juht teostas uue töögraafiku kinnitamise",
+            "Juht kinnitas uue töögraafiku"
+          ],
+          "explanation": {
+            "et": "Kui tegija on teada, on isikuline lause selgem: juht kinnitas uue töögraafiku. Umbisikulises variandis on täissihitis nimetavas (uus töögraafik); poolt-tarind ja tegevusnimisõnaga üldverb muudavad teksti raskepäraseks.",
+            "ru": "Если исполнитель известен, личное предложение яснее: juht kinnitas uue töögraafiku. В безличном варианте полное дополнение стоит в именительном падеже (uus töögraafik); оборот с poolt и общий глагол с отглагольным существительным утяжеляют текст."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinnitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "{{g5}} enne otsuse tegemist.",
+      "grammar": [
+        "umbisikuline"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "Komisjon arutas elanike ettepanekuid"
+          ],
+          "options": [
+            "Komisjon arutas elanike ettepanekuid",
+            "Komisjoni poolt arutati elanike ettepanekuid",
+            "Elanike ettepanekud olid komisjoni poolt arutusel",
+            "Komisjon viis läbi elanike ettepanekute arutelu"
+          ],
+          "explanation": {
+            "et": "Teadaoleva tegija nimetamine alusena ja sisuline verb arutama on siin selgemad kui poolt-tarind või üldverbiga nimisõnaühend. Osasihitis ettepanekuid sobib mõlemas arutama-verbiga variandis.",
+            "ru": "Известного исполнителя лучше назвать подлежащим и употребить смысловой arutama вместо оборота с poolt или общего глагола с существительным. Партитив ettepanekuid подходит в обоих вариантах с arutama."
+          },
+          "references": [
+            {
+              "sonaveeb": "arutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Leidsin veebist uue juhendi. {{g6}} juhend selgitab ka taotluse täitmist.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "See"
+          ],
+          "options": [
+            "Antud",
+            "See",
+            "Kõnealune",
+            "Eespool nimetatud"
+          ],
+          "explanation": {
+            "et": "Vahetult eelmises lauses mainitud asja juurde naasmiseks piisab lihtsast asesõnast see. Antud, kõnealune ja eespool nimetatud on selles argises kontekstis tarbetult ametlikud viited; nende kasutamine ei ole igas olukorras väär.",
+            "ru": "Для ссылки на предмет из непосредственно предшествующего предложения достаточно see. Antud, kõnealune и eespool nimetatud в данном бытовом контексте излишне официальны; в других ситуациях они могут быть уместны."
+          },
+          "references": [
+            {
+              "sonaveeb": "see"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Vastuse saab saata {{g7}}; paberil pole seda vaja esitada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "e-postiga"
+          ],
+          "options": [
+            "e-posti kasutamise teel",
+            "elektroonilise postiteenuse vahendusel",
+            "e-postiga",
+            "elektroonilise postisüsteemi kaudu edastamise teel"
+          ],
+          "explanation": {
+            "et": "Saatmisvahendit väljendab lühidalt kaasaütlev e-postiga. Teised variandid kuhjavad vahendit ja edastamist tähistavaid sõnu, kuigi saatma juba nimetab tegevuse.",
+            "ru": "Средство отправки кратко выражено комитативом e-postiga. Другие варианты нагромождают обозначения средства и передачи, хотя само действие уже названо глаголом saatma."
+          },
+          "references": [
+            {
+              "sonaveeb": "e-post"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Õpilased mõõtsid õhu niiskust anduri {{g8}}; silma järgi nad seda ei hinnanud.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "abil"
+          ],
+          "options": [
+            "läbi",
+            "vahendusel",
+            "kasutamise teel",
+            "abil"
+          ],
+          "explanation": {
+            "et": "Mõõteriista väljendab selgelt anduri abil. Läbi on selles tähenduses tarbetu mall, vahendusel ja kasutamise teel muudavad lihtsa vahendisuhte raskepäraseks.",
+            "ru": "Измерительный инструмент ясно обозначается anduri abil. Läbi в данном значении — излишняя калька, vahendusel и kasutamise teel утяжеляют простое обозначение средства."
+          },
+          "references": [
+            {
+              "sonaveeb": "abil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Enne hoone avamist peab tehnik {{g9}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "kontrollima avariiväljapääse"
+          ],
+          "options": [
+            "kontrollima avariiväljapääse",
+            "teostama avariiväljapääsude kontrolli",
+            "viima läbi avariiväljapääsude kontrolli",
+            "tegema avariiväljapääsude kontrollimise toiminguid"
+          ],
+          "explanation": {
+            "et": "Kontrollima nimetab tegevuse otse. Üldverb koos kontrolli või kontrollimise toimingutega muudab sama nõude tarbetult pikaks.",
+            "ru": "Kontrollima прямо называет действие. Общий глагол с существительным kontroll или оборотом о действиях по проверке излишне удлиняет то же требование."
+          },
+          "references": [
+            {
+              "sonaveeb": "kontrollima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Töörühm koguneb homme, et {{g10}} enne avaldamist.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "aruannet parandada"
+          ],
+          "options": [
+            "aruande parandamist teostada",
+            "aruannet parandada",
+            "aruande parandamist läbi viia",
+            "aruande parandamisega seotud tegevusi teha"
+          ],
+          "explanation": {
+            "et": "Mine-nimisõna ja üldverbi ahela asemel kasuta sisulist da-tegevusnime. Et väljendab siin eesmärki, mille tegevus on aruande parandamine.",
+            "ru": "Вместо цепочки отглагольного существительного и общего глагола употребите смысловой da-инфинитив. Et обозначает цель — исправить отчёт."
+          },
+          "references": [
+            {
+              "sonaveeb": "parandama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Ühistu otsustas {{g11}} enne talve algust.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "katust remontida"
+          ],
+          "options": [
+            "katuse remontimist teostada",
+            "katuse remontimist läbi viia",
+            "katust remontida",
+            "katuse remontimisega seotud töid teostada"
+          ],
+          "explanation": {
+            "et": "Mine-tarind koos üldverbiga on tarbetult raskepärane. Remontida nimetab otsustatud tegevuse otse.",
+            "ru": "Цепочка с существительным на -mine и общим глаголом излишне тяжеловесна. Remontida прямо называет действие, о котором принято решение."
+          },
+          "references": [
+            {
+              "sonaveeb": "remontima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kliendid saavad oma küsimused esitada veebivormi {{g12}} ilma kontorisse tulemata.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "kaudu"
+          ],
+          "options": [
+            "läbi",
+            "vahendusel",
+            "täitmise teel",
+            "kaudu"
+          ],
+          "explanation": {
+            "et": "Suhtluskanalit väljendab loomulikult omastav koos kaassõnaga kaudu. Läbi on siin tarbetu mall; vahendusel ja täitmise teel väljendavad lihtsat kanalit raskepärasemalt.",
+            "ru": "Канал связи естественно обозначается родительным падежом с послелогом kaudu. Läbi здесь — ненужная калька; vahendusel и täitmise teel обозначают простой канал более тяжеловесно."
+          },
+          "references": [
+            {
+              "sonaveeb": "kaudu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored fictional style practice; independent linguistic and human review pending. Sõnaveeb headword references are lookup pointers."
+  }
+}
