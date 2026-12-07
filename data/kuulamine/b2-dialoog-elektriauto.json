@@ -7,8 +7,8 @@
     "ru": "Покупать ли электромобиль?"
   },
   "instruction": {
-    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте разговор двух коллег. Выберите один ответ на каждый вопрос."
+    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте разговор двух коллег. Выберите один ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "transport",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Independent review of revised questions pending. Human listening of the current recording pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-elektriauto.mp3",
@@ -109,8 +109,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vana auto ei taha talvel hästi käivituda ja remont läheb aina kallimaks.",
-        "ru": "Старая машина зимой плохо заводится, а ремонт всё дорожает."
+        "et": "Vana diiselauto käivitub talvel raskesti ja remont muutub kallimaks. Peeter ei räägi kolimisest ega tasuta laadimisest töökohal.",
+        "ru": "Старый дизельный автомобиль зимой плохо заводится, а ремонт дорожает. Пеэтер не говорит о переезде или бесплатной зарядке на работе."
       }
     },
     {
@@ -132,8 +132,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Maja parklas pistikut ei ole.",
-        "ru": "На парковке у дома нет розетки."
+        "et": "Maja parklas puudub laadimisvõimalus ja ühistu peab laadija paigaldamist liiga kalliks. Töökohas on laadimine võimalik, kuid kohad on hõivatud. Kaubanduskeskuse laadimishinda ei mainita.",
+        "ru": "На парковке дома нет возможности заряжать автомобиль, а товарищество считает установку зарядного устройства слишком дорогой. На работе зарядка возможна, но места заняты. Стоимость зарядки в торговом центре не упоминается."
       }
     },
     {
@@ -150,13 +150,13 @@
         },
         {
           "id": "c",
-          "text": "Külmaga peab autot sagedamini laadima."
+          "text": "Külmaga saab ühe laadimisega vähem sõita."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Külmaga ei jõua ühe laadimisega nii kaugele.",
-        "ru": "В мороз на одной зарядке можно проехать меньше."
+        "et": "Kolleegi õde planeerib talvel sõite hoolikamalt, sest ühe laadimisega läbitav vahemaa on külmaga lühem. Koduse laadimise hinnast ega aku vahetamise vajadusest ta ei räägi.",
+        "ru": "Сестра коллеги зимой тщательнее планирует поездки, потому что на холоде запас хода на одной зарядке меньше. О цене домашней зарядки или необходимости менять аккумулятор она не говорит."
       }
     },
     {
@@ -178,8 +178,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Bussiga kulub peaaegu kolm korda rohkem aega.",
-        "ru": "На автобусе дорога занимает почти втрое больше времени."
+        "et": "Bussiga kulub ümberistumise tõttu tööle jõudmiseks peaaegu kolm korda rohkem aega. Buss sõidab kesklinna ja pileti hinda ei nimetata.",
+        "ru": "Из-за пересадки дорога до работы на автобусе занимает почти втрое больше времени. Автобус ходит в центр, а стоимость билета не называется."
       }
     },
     {
@@ -192,7 +192,7 @@
         },
         {
           "id": "b",
-          "text": "Proovida esialgu jagatud autot."
+          "text": "Proovida esialgu ühiskasutusautot."
         },
         {
           "id": "c",
@@ -201,8 +201,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ta proovib kevadeni ühiskasutusautot.",
-        "ru": "До весны он попробует каршеринг."
+        "et": "Peeter proovib kevadeni ühiskasutusautot ja võrdleb selle kulu oma auto ülalpidamiskuluga. Ta ei kiirusta elektriauto ostmisega ega julge talvel rattaga sõita.",
+        "ru": "До весны Пеэтер попробует каршеринг и сравнит его стоимость с расходами на свою машину. Он не торопится покупать электромобиль и не решается зимой ездить на велосипеде."
       }
     }
   ]
