@@ -242,7 +242,7 @@
     },
     {
       "id": "p4",
-      "text": "Projekti lõpus küsiti osalejatelt, kas nad on hakanud digiteenuseid sagedamini kasutama. Vastused olid üldiselt julgustavad, ent nende põhjal ei saanud teha kindlaid järeldusi kogu linna elanike kohta. Nõustamispäevadel osalesid vabatahtlikud, {{g10}} ei pruukinud nad esindada neid inimesi, kes abi kõige rohkem vajavad. Korraldajad otsustasid järgmise etapi kavandamisel võtta {{g11}} ka sotsiaaltöötajate kogemusi. Nende kaudu loodetakse jõuda inimesteni, kes ise koolitusele ei registreeru. Projekti eesmärk ei ole sundida kõiki elanikke internetti kasutama. Pigem soovitakse, et inimene saaks teha teadliku valiku ega peaks vajalikust teenusest loobuma pelgalt oskuste {{g12}} tõttu.",
+      "text": "Projekti lõpus küsiti osalejatelt, kas nad on hakanud digiteenuseid sagedamini kasutama. Vastused olid üldiselt julgustavad, ent nende põhjal ei saanud teha kindlaid järeldusi kogu linna elanike kohta. Nõustamispäevadel osalesid vabatahtlikud, {{g10}} nad ei pruukinud esindada neid inimesi, kes abi kõige rohkem vajavad. Korraldajad otsustasid järgmise etapi kavandamisel võtta {{g11}} ka sotsiaaltöötajate kogemusi. Nende kaudu loodetakse jõuda inimesteni, kes ise koolitusele ei registreeru. Projekti eesmärk ei ole sundida kõiki elanikke internetti kasutama. Pigem soovitakse, et inimene saaks teha teadliku valiku ega peaks vajalikust teenusest loobuma pelgalt oskuste {{g12}} tõttu.",
       "gaps": [
         {
           "id": "g10",
@@ -274,11 +274,11 @@
             "vastu",
             "kaasa",
             "arvesse",
-            "kokku"
+            "maha"
           ],
           "explanation": {
-            "et": "„Arvesse võtma“ tähendab otsustamisel millegagi arvestama; kogemusi kasutatakse järgmise etapi plaanis.",
-            "ru": "Arvesse võtma — принимать во внимание; опыт учитывают при планировании следующего этапа."
+            "et": "„Arvesse võtma“ tähendab otsustamisel millegagi arvestama; sotsiaaltöötajate kogemusi kasutatakse järgmise etapi kavandamisel. „Kaasa võtma“ tähendab kedagi või midagi endaga kaasa viima, mitte otsustamisel arvestama. „Vastu võtma“ tähendab näiteks midagi saadut aktsepteerima, „maha võtma“ aga midagi eemaldama või vähendama; kumbki ei väljenda siin vajalikku tähendust.",
+            "ru": "Arvesse võtma — принимать во внимание: опыт социальных работников учитывают при планировании следующего этапа. Kaasa võtma означает брать кого-либо или что-либо с собой, а не учитывать при принятии решения. Vastu võtma — например, принимать полученное, maha võtma — снимать или уменьшать; ни одно из этих сочетаний не передаёт нужного здесь смысла."
           },
           "references": [
             {
