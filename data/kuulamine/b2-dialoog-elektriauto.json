@@ -68,7 +68,7 @@
       },
       {
         "speaker": "B",
-        "text": "Olen, aga bussiga kulub tööle peaaegu kolm korda rohkem aega, sest tuleb ümber istuda. Ja nädalavahetustel sõidame perega maale vanemate juurde, sinna bussiga ei pääse."
+        "text": "Olen sellele mõelnud, aga bussiga kulub tööle peaaegu kolm korda rohkem aega, sest tuleb ümber istuda. Ja nädalavahetustel sõidame perega maale vanemate juurde, sinna bussiga ei pääse."
       },
       {
         "speaker": "A",
@@ -84,13 +84,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "f703ba6edf7063a220480233c2449db0e58fbd6dc46b09f3261344e4b7ff4026",
+    "scriptSha256": "995008a2ef15ef048995c2c5a53556c5fb119eee0e887e918186178d01dba4ad",
     "generatedAt": "2026-12-07",
-    "audioSha256": "b4cac5eb0644930fd9b32fd5d88ebf7e33969ee697b33eaf86835dbe1a267b6d",
-    "configSha256": "3bbee0e3d155f5c606a7c629b845a61cd3506b2db5d9d68514ab0faad944dc75",
-    "listenedBy": "Renat",
-    "listenedAt": "2026-12-07",
-    "listenedAudioSha256": "b4cac5eb0644930fd9b32fd5d88ebf7e33969ee697b33eaf86835dbe1a267b6d"
+    "audioSha256": "6fae16f907672c6c99b2cee54c3dc539c380401f33d5ffd2e0bbc3596ac1b095",
+    "configSha256": "1f0bcf48f7b560094f33d0c7721df6348a5aaeed622f9aa00abdbf589ef80059"
   },
   "items": [
     {
