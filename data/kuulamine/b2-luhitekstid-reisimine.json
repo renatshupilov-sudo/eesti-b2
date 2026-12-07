@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice. Audio revised; regenerate and verify the recording before publication."
+    "note": "Original fictional practice. Human listening recorded (Renat, 2026-12-07); independent linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-reisimine.mp3",
@@ -148,7 +148,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Mis jalutuskäigu kavas muutub?",
+      "prompt": "Mida jalutuskäigu kavas muudetakse?",
       "options": [
         {
           "id": "a",
@@ -171,7 +171,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Mida muudatus puudutab?",
+      "prompt": "Mida busside sõiduplaani muudatus puudutab?",
       "options": [
         {
           "id": "a",
@@ -179,7 +179,7 @@
         },
         {
           "id": "b",
-          "text": "Varahommikuse bussi väljumisaega."
+          "text": "Tööpäevade varahommikust bussi."
         },
         {
           "id": "c",
@@ -188,8 +188,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Varahommikune buss väljub kümme minutit varem. Õhtuste busside ajad jäävad samaks ja nädalavahetuse busse muudatus ei puuduta.",
-        "ru": "Ранний утренний автобус будет отправляться на десять минут раньше. Время вечерних автобусов не меняется, автобусов выходного дня изменение не касается."
+        "et": "Tööpäeviti varahommikune buss väljub kümme minutit varem. Õhtuste busside ajad jäävad samaks ja nädalavahetuse busse muudatus ei puuduta.",
+        "ru": "Ранний утренний автобус по будням будет отправляться на десять минут раньше. Время вечерних автобусов не меняется, автобусов выходного дня изменение не касается."
       }
     }
   ]

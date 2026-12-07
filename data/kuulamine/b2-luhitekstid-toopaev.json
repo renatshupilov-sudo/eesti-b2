@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Audio revised; regenerate and verify the recording before publication."
+    "note": "Human listening recorded (Renat, 2026-12-07); independent linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -167,7 +167,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Taksosõitu hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumendi alusel hüvitatakse rongipiletit.",
+        "et": "Taksosõidu kulud hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumendi alusel hüvitatakse rongipiletit.",
         "ru": "Расходы на такси возмещают, только если общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. По документу о расходах возмещают билет на поезд."
       }
     },
