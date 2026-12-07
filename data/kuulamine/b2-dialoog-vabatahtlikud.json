@@ -1,6 +1,6 @@
 {
   "id": "b2-dialoog-vabatahtlikud",
-  "version": 1,
+  "version": 2,
   "type": "true-false",
   "title": {
     "et": "Vabatahtlikud kogukonnaaias",
@@ -102,11 +102,11 @@
       "statements": [
         {
           "id": "s1",
-          "text": "Aed on mõeldud ainult kogenud aednikele.",
+          "text": "Aias osalemise eelduseks on varasem aianduskogemus.",
           "answer": false,
           "explanation": {
-            "et": "Väide ei vasta kuuldule.",
-            "ru": "Утверждение не соответствует записи."
+            "et": "Kuuldud tekst: „Aed on avatud kõigile piirkonna elanikele, mitte ainult neile, kellel on varasem aianduskogemus.“ Varasem kogemus ei ole osalemise tingimus.",
+            "ru": "Текст записи: «Aed on avatud kõigile piirkonna elanikele, mitte ainult neile, kellel on varasem aianduskogemus.» Предыдущий опыт садоводства не является условием участия."
           }
         },
         {
@@ -114,8 +114,8 @@
           "text": "Krunt kuulub linnale.",
           "answer": true,
           "explanation": {
-            "et": "Väide vastab kuuldule.",
-            "ru": "Утверждение соответствует записи."
+            "et": "Kuuldud tekst: „Krunt kuulub linnale, kuid aia igapäevast tegevust korraldab kohalik mittetulundusühing.“ Maa omanik ja tegevuse korraldaja on eri osapooled.",
+            "ru": "Текст записи: «Krunt kuulub linnale, kuid aia igapäevast tegevust korraldab kohalik mittetulundusühing.» Владелец участка — город, а повседневной работой занимается местная некоммерческая организация."
           }
         },
         {
@@ -123,17 +123,17 @@
           "text": "Linn lubas maad kasutada kolmeks aastaks.",
           "answer": true,
           "explanation": {
-            "et": "Väide vastab kuuldule.",
-            "ru": "Утверждение соответствует записи."
+            "et": "Kuuldud tekst: „Linn lubas maad kasutada kolmeks aastaks.“ Kasutusperiood on kolm aastat.",
+            "ru": "Текст записи: «Linn lubas maad kasutada kolmeks aastaks.» Участком разрешено пользоваться три года."
           }
         },
         {
           "id": "s4",
-          "text": "Kõik peenrad on isiklikud.",
+          "text": "Peenrad jagatakse hooajaks peredele, ühiseid peenraid ei ole.",
           "answer": false,
           "explanation": {
-            "et": "Väide ei vasta kuuldule.",
-            "ru": "Утверждение не соответствует записи."
+            "et": "Kuuldud tekst: „Osa peenraid on ühised, osa jagatakse hooajaks peredele.“ Peredele jagatavad peenrad moodustavad vaid osa aiast.",
+            "ru": "Текст записи: «Osa peenraid on ühised, osa jagatakse hooajaks peredele.» Только часть грядок выделяется семьям, остальные общие."
           }
         },
         {
@@ -141,8 +141,8 @@
           "text": "Ühiste peenarde juures saab töötada registreerimata.",
           "answer": true,
           "explanation": {
-            "et": "Väide vastab kuuldule.",
-            "ru": "Утверждение соответствует записи."
+            "et": "Kuuldud tekst: „Ühiste peenarde juures saab aga kaasa lüüa ka ilma eelneva registreerimiseta.“ Avaldust on vaja isikliku peenra taotlemiseks, mitte ühiste tööde tegemiseks.",
+            "ru": "Текст записи: «Ühiste peenarde juures saab aga kaasa lüüa ka ilma eelneva registreerimiseta.» Заявление требуется для получения личной грядки, а не для участия в общих работах."
           }
         },
         {
@@ -150,8 +150,8 @@
           "text": "Osa saagist antakse päevakeskusele.",
           "answer": true,
           "explanation": {
-            "et": "Väide vastab kuuldule.",
-            "ru": "Утверждение соответствует записи."
+            "et": "Kuuldud tekst: „Saak jagatakse seal töötanud inimeste vahel ja osa viiakse kohaliku päevakeskuse kööki.“ Saaki jagatakse nii osalejatele kui ka päevakeskusele.",
+            "ru": "Текст записи: «Saak jagatakse seal töötanud inimeste vahel ja osa viiakse kohaliku päevakeskuse kööki.» Урожай распределяют между участниками, а часть передают в дневной центр."
           }
         },
         {
@@ -159,17 +159,17 @@
           "text": "Vabatahtlik pidi alguses tööriistad ostma.",
           "answer": false,
           "explanation": {
-            "et": "Väide ei vasta kuuldule.",
-            "ru": "Утверждение не соответствует записи."
+            "et": "Kuuldud tekst: „Tööriistad olid kohapeal olemas, nii et ma ei pidanud midagi ostma.“ Vabatahtlik sai kasutada kohapealseid vahendeid.",
+            "ru": "Текст записи: «Tööriistad olid kohapeal olemas, nii et ma ei pidanud midagi ostma.» Волонтёр мог воспользоваться инструментами, имевшимися на месте."
           }
         },
         {
           "id": "s8",
-          "text": "Kõigil on kohustus töötada sama arv tunde.",
+          "text": "Osalemiseks on kehtestatud ühesugune kohustuslik tööajanorm.",
           "answer": false,
           "explanation": {
-            "et": "Väide ei vasta kuuldule.",
-            "ru": "Утверждение не соответствует записи."
+            "et": "Kuuldud tekst: „Me ei nõua kõigilt kindlat tundide arvu, sest inimestel on erinevad võimalused.“ Töömaht sõltub inimese võimalustest, mitte ühisest tunninormist.",
+            "ru": "Текст записи: «Me ei nõua kõigilt kindlat tundide arvu, sest inimestel on erinevad võimalused.» Объём участия зависит от возможностей человека, а не от единой нормы часов."
           }
         },
         {
@@ -177,17 +177,17 @@
           "text": "Talvel toimuvad seemnete vahetamise õhtud.",
           "answer": true,
           "explanation": {
-            "et": "Väide vastab kuuldule.",
-            "ru": "Утверждение соответствует записи."
+            "et": "Kuuldud tekst: „Talvel ma aias ei tööta, kuid osalen seemnete vahetamise õhtutel.“ Talvine tegevus toimub ka väljaspool aeda.",
+            "ru": "Текст записи: «Talvel ma aias ei tööta, kuid osalen seemnete vahetamise õhtutel.» Зимой деятельность продолжается и за пределами сада."
           }
         },
         {
           "id": "s10",
-          "text": "Pärast kella üheksat õhtul korraldatakse üritusi.",
+          "text": "Õhtuseid üritusi lubatakse korraldada ka pärast kella üheksat.",
           "answer": false,
           "explanation": {
-            "et": "Väide ei vasta kuuldule.",
-            "ru": "Утверждение не соответствует записи."
+            "et": "Kuuldud tekst: „Leppisime kokku, et pärast kella üheksat õhtul üritusi ei korraldata.“ Naabrite müra pärast tekkinud mure tõttu piirati ürituste aega.",
+            "ru": "Текст записи: «Leppisime kokku, et pärast kella üheksat õhtul üritusi ei korraldata.» Из-за опасений соседей по поводу шума время мероприятий ограничили."
           }
         },
         {
@@ -195,8 +195,8 @@
           "text": "Kõrgemate peenarde rahastus on juba kinnitatud.",
           "answer": false,
           "explanation": {
-            "et": "Väide ei vasta kuuldule.",
-            "ru": "Утверждение не соответствует записи."
+            "et": "Kuuldud tekst: „Selleks taotleme toetust, kuid rahastamisotsust veel ei ole.“ Toetust alles taotletakse.",
+            "ru": "Текст записи: «Selleks taotleme toetust, kuid rahastamisotsust veel ei ole.» Финансирование ещё только запрашивается."
           }
         },
         {
@@ -204,8 +204,8 @@
           "text": "Enne uusi tegevusi soovitakse koguda arvamusi.",
           "answer": true,
           "explanation": {
-            "et": "Väide vastab kuuldule.",
-            "ru": "Утверждение соответствует записи."
+            "et": "Kuuldud tekst: „Samuti tahame koguda külastajate arvamusi, enne kui otsustame uute tegevuste üle.“ Külastajate tagasisidet soovitakse enne uute tegevuste valimist.",
+            "ru": "Текст записи: «Samuti tahame koguda külastajate arvamusi, enne kui otsustame uute tegevuste üle.» Отзывы посетителей хотят собрать до принятия решения о новых мероприятиях."
           }
         }
       ]
