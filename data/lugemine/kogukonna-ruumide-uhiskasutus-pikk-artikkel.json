@@ -1,6 +1,6 @@
 {
   "id": "kogukonna-ruumide-uhiskasutus-pikk-artikkel",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Kuidas jagada kogukonna ruume?",
@@ -102,7 +102,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Et kasutustasu sõltuks ruumide kasutussagedusest."
+          "text": "Et suuremad ühendused saaksid eelisjärjekorras ruume broneerida."
         },
         {
           "id": "b",
