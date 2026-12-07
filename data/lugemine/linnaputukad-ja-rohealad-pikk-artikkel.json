@@ -1,6 +1,6 @@
 {
   "id": "linnaputukad-ja-rohealad-pikk-artikkel",
-  "version": 4,
+  "version": 5,
   "type": "multiple-choice",
   "title": {
     "et": "Linnaputukad ja rohealad (pikk artikkel)",
@@ -33,11 +33,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Haljastusvõtete mõju putukate õitevalikule."
+          "text": "Kuidas rohealade hooldus mõjutab putukate toidutaimede valikut."
         },
         {
           "id": "b",
-          "text": "Kõigi linnas elavate putukaliikide levikut ja arvukust."
+          "text": "Kõigi linnas elavate putukaliikide levikut."
         },
         {
           "id": "c",
@@ -83,11 +83,11 @@
         },
         {
           "id": "b",
-          "text": "Et asendada algsed vaatluspaigad uute, suuremate rohealadega."
+          "text": "Et valida uurimiseks uued, suuremad alad."
         },
         {
           "id": "c",
-          "text": "Et kontrollida, kas erinevus ei olnud juhuslik."
+          "text": "Et selgitada, kas alade erinevus säilib ka teistsuguse ilmaga."
         }
       ],
       "correct": "c",
@@ -102,15 +102,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Et säilitada liikumis- ja mänguvõimalused."
+          "text": "Et elanikel oleks endiselt ruumi kõndimiseks ja mängimiseks."
         },
         {
           "id": "b",
-          "text": "Et samal hooajal saaks katset laiendada kõigile linna rohealadele."
+          "text": "Et laiendada katset kohe kogu linnale."
         },
         {
           "id": "c",
-          "text": "Et kogu katseala jääks laste mängimiseks madala muruga kaetuks."
+          "text": "Et jätta kõik katsealad laste mängimiseks madala muruga kaetuks."
         }
       ],
       "correct": "a",
@@ -148,15 +148,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Kogutud andmed näitasid putukate arvukuse vähenemist kogu linnas."
+          "text": "Andmed näitasid putukate arvukuse vähenemist."
         },
         {
           "id": "b",
-          "text": "Loodusring otsustas jätta nii tulemused kui ka tööjuhendi avaldamata."
+          "text": "Loodusring loobus tulemuste ja tööjuhendi avaldamisest."
         },
         {
           "id": "c",
-          "text": "Loendati külastusi, mitte putukaid; valim oli piiratud."
+          "text": "Sama putukat võidi loendada mitu korda ja uuriti vaid osa linnast."
         }
       ],
       "correct": "c",
