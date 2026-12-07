@@ -1,0 +1,206 @@
+{
+  "id": "linnamura-ja-helikeskkond-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Linnamüra ja helikeskkond (pikk artikkel)",
+    "ru": "Городской шум и звуковая среда (длинная статья)"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, projekt ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный ИИ. Люди, проект и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Mida räägivad linna helid meie elukeskkonnast?",
+    "paragraphs": [
+      "Kui linnas räägitakse mürast, mõeldakse tavaliselt tiheda liiklusega tänavatele. Vähem tähelepanu pööratakse sellele, kuidas inimesed tajuvad oma ümbrust kohtades, kus nad käivad puhkamas või sõpradega kohtumas. Ühes Eesti väikelinnas kutsus keskkonnateadlane Kärt Lepp kohalikke elanikke osalema projektis, mis keskendus just avalike puhkealade helidele. Linnavalitsusel oli juba olemas kaart, mis näitas suuremate teede läheduses valitsevat mürataset. Uue ettevõtmisega ei soovitud seda kaarti asendada ega koostada kõigi linnatänavate kohta täpsemaid mõõtmistulemusi. Kärt tahtis teada, miks võivad kaks mõõtmise järgi võrdselt vaikset kohta külastajatele täiesti erinevalt mõjuda. Selleks valiti uurimiseks väljakud, jalakäijate alad ja väiksemad puhkekohad. Projekti alguses paluti elanikel nimetada kohti, kus neile meeldib viibida, ning selgitada oma valikut. Nende vastused aitasid uurimisrühmal kavandada edasist tööd.",
+      "Heli tugevust saab väljendada detsibellides, kuid see arv üksi ei kirjelda inimese kogemust täielikult. Mõõteseade ei tee näiteks vahet sellel, kas heli tekitab mööduv veoauto või lähedal kasvava puu lehtede sahin. Uurimisrühm otsustas seetõttu koguda kahte liiki andmeid. Igas valitud kohas mõõdeti kümne minuti jooksul helitaset ning samal ajal paluti seal viibivatel vabatahtlikel kirjeldada kuuldud helisid. Nad märkisid ka, kas oleksid nõus selles paigas veel pool tundi istuma. Kärt ei palunud inimestel hinnata, kas mõõteseade näitab õiget arvu. Vastupidi, osalejad ei näinud mõõtmistulemust enne oma arvamuse avaldamist. Nii välditi olukorda, kus inimene muudab oma esialgset hinnangut üksnes seetõttu, et ekraanil olev näit tundub talle ootamatult kõrge või madal. Mõlemad andmestikud ühendati alles hiljem.",
+      "Esimeste tulemuste seas äratas tähelepanu kaks puhkekohta. Üks neist asus bussipeatuse taga, teine aga väikese sisehoovi servas. Mõlemas registreeriti ligikaudu sama keskmine helitase, ent sisehoovis viibinud inimesed soovisid seal sagedamini kauem peatuda. Bussipeatuse juures häirisid osalejaid eeskätt ootamatud tugevad helid, mis tekkisid sõidukite liikumisel. Sisehoovis kostis seevastu enamasti inimeste juttu ja puude kohinat. Kärt ei pidanud seda tõendiks, et vestlused on kõigile inimestele meeldivad või et liiklusheli on alati häiriv. Ka inimese tegevus mõjutab tema ootusi: bussile mineja võib pidada mootorimüra täiesti tavaliseks, samas kui raamatut lugev inimene tahaks samas kohas rahu. Seetõttu oleks ekslik teha ühe mõõtarvu põhjal otsus, milline paik pakub paremaid puhkamistingimusi. Arvestada tuleb ka heli iseloomu ja koha kasutamise eesmärki.",
+      "Uurimise järgmises etapis prooviti muuta ühe väljaku istekohtade paigutust. Linnavalitsus kaalus alguses tiheda liiklusega tänava äärde kõrge müratõkke rajamist, kuid katse jaoks ei olnud vaja nii kulukat lahendust. Mõned pingid pöörati tänavast eemale ja viidi väljaku keskel asuvate puude juurde. Teised jäeti endisesse asukohta. Esialgne kavatsus oli paigutada ümber kõik pingid, kuid sellest loobuti, sest muidu poleks saanud samal päeval võrrelda senist ja uut lahendust. Vabatahtlikel paluti külastada mõlemat tüüpi istekohti ning kirjeldada, millised helid nende tähelepanu kõige rohkem köitsid. Katse ajal ei muudetud tänava liikluskorraldust ega istutatud juurde puid. Nii sooviti uurida just istekoha asukoha ja suuna võimalikku mõju, mitte mitme eri muudatuse ühist tulemust. Püsivama ehitustöö üle lubati otsustada alles pärast katset.",
+      "Kui osalejate vastuseid hiljem analüüsiti, tekkis küsimus, kas kõigi inimeste kogemusi saab käsitleda ühesugusena. Näiteks eelistas osa vabatahtlikest kohta, kust oli hästi kuulda lähenevaid jalakäijaid. Teised hindasid kõrgemalt võimalust keskenduda oma mõtetele. Projekti kaasatud ligipääsetavuse nõustaja juhtis tähelepanu sellele, et heli võib anda inimesele olulist teavet tema ümber toimuva kohta. Eriti vajalik võib selline teave olla neile, kelle nägemine on piiratud. Nõustaja soovitas seetõttu mitte seada väljaku kujundamise eesmärgiks võimalikult paljude helide kõrvaldamist. Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida. Uurimisrühm lisas järgmisse küsitlusse küsimuse selle kohta, kas külastaja tunneb end valitud kohas turvaliselt. Varasem küsimus puhkamise kohta jäi samuti alles, sest meeldiv ja turvaline keskkond ei tähenda tingimata täpselt sama asja.",
+      "Sügisel avaldas uurimisrühm esialgse kokkuvõtte. Vabatahtlike hulgas oli palju inimesi, kes elasid uuritavate paikade läheduses, ning enamik külastusi toimus tööpäeviti pärastlõunal. Seetõttu ei saanud tulemuste põhjal öelda, kuidas hindavad samu kohti näiteks nädalavahetusel linna saabuvad külalised. Ka aastaaja mõju jäi lahtiseks: suvel kuuldav lehtede kohin kaob sügisel ning inimeste harjumused õues viibida muutuvad koos ilmaga. Linnavalitsuse esindaja pakkus välja, et kokkuvõttes võiks avaldada ühe arvu, mis näitaks, kui palju kogu linna helikeskkond projekti tulemusena paranes. Kärt leidis, et selline näitaja jätaks lugejale põhjendamatu mulje tulemuste üldkehtivusest. Selle asemel avaldati üksikute paikade kirjeldused koos teabega selle kohta, millal ja kellelt vastuseid saadi. Järgmiseks aastaks kavandati vaatlusi ka hommikuti ja puhkepäevadel.",
+      "See väike projekt ei tähenda, et linnad võiksid loobuda mürataseme mõõtmisest. Liiga tugev või pikaajaline müra võib kahjustada tervist ning selle vähendamine nõuab sageli abinõusid, mida ühe pingi ümberpaigutamine ei asenda. Kuid avaliku ruumi kvaliteeti kujundades tasub mõõtmiste kõrval küsida, kuidas inimesed paika tegelikult kasutavad. Just selline küsimus aitab märgata puudusi, mis võivad tehnilises aruandes kahe silma vahele jääda. Kõikjal ei ole võimalik ega vajalik luua ühesugust helikeskkonda. Mõnes paigas soovitakse rahu, teises kuulub inimeste tegevusest tekkiv heli loomulikult linnaruumi juurde. Kõige olulisem on põhjendada tehtavaid valikuid nii mõõtmiste kui ka kasutajate kogemustega. Kui need kaks teabeallikat annavad erineva pildi, ei ole põhjust üht neist kõrvale heita: hoopis nende erinevust tasub lähemalt uurida."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis oli uue projekti peamine eesmärk?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Selgitada, miks sarnase müranäiduga paikades end erinevalt tuntakse."
+        },
+        {
+          "id": "b",
+          "text": "Täiendada olemasolevat kaarti kõigi väiksemate linnatänavate mõõtmistulemustega."
+        },
+        {
+          "id": "c",
+          "text": "Kontrollida elanike nimetatud puhkekohtades senise mürakaardi tehnilist täpsust."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 1: „Kärt tahtis teada, miks võivad kaks mõõtmise järgi võrdselt vaikset kohta külastajatele täiesti erinevalt mõjuda.“. Olemasolevat kaarti ei tahetud asendada ega kõiki tänavaid mõõta; uuriti inimeste kogemust.",
+        "ru": "Абзац 1: «Kärt tahtis teada, miks võivad kaks mõõtmise järgi võrdselt vaikset kohta külastajatele täiesti erinevalt mõjuda.». Не планировали заменять карту или измерять все улицы: исследовали восприятие мест людьми."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks ei näidatud vabatahtlikele kohe mõõteseadme näitu?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et nad saaksid hiljem iseseisvalt hinnata mõõteseadme näitude usaldusväärsust."
+        },
+        {
+          "id": "b",
+          "text": "Et arvuline info ei suunaks nende isiklikku muljet."
+        },
+        {
+          "id": "c",
+          "text": "Et helitaseme mõõtmine toimuks alles pärast nende arvamuste kogumist."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 2: „Nii välditi olukorda, kus inimene muudab oma esialgset hinnangut üksnes seetõttu, et ekraanil olev näit tundub talle ootamatult kõrge või madal.“. Mõõtmine ja küsitlus toimusid samal ajal; seadme täpsust ei hinnatud.",
+        "ru": "Абзац 2: «Nii välditi olukorda, kus inimene muudab oma esialgset hinnangut üksnes seetõttu, et ekraanil olev näit tundub talle ootamatult kõrge või madal.». Измерение и опрос шли одновременно; точность прибора участники не оценивали."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Millise järelduse saab kahe puhkekoha võrdlusest teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ühesugune keskmine müranäit tagab eri paikades sama head puhkamistingimused."
+        },
+        {
+          "id": "b",
+          "text": "Inimeste vestlused sobivad igas olukorras puhkamiseks paremini kui liikluse helid."
+        },
+        {
+          "id": "c",
+          "text": "Sobivus sõltub sellest, mida inimene seal teeb ja kuuleb."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 3: „Arvestada tuleb ka heli iseloomu ja koha kasutamise eesmärki.“. Sama näiduga paiku hinnati erinevalt; vestluste üldist meeldivust ei väidetud.",
+        "ru": "Абзац 3: «Arvestada tuleb ka heli iseloomu ja koha kasutamise eesmärki.». Места с одинаковым показателем оценивались по-разному; приятность разговоров для всех не утверждалась."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks jäeti osa pinke endisele kohale?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et tekiks võrdlusalus ümberkorralduse hindamiseks."
+        },
+        {
+          "id": "b",
+          "text": "Et katsetada samal ajal liikluskorralduse muutmise ja pinkide liigutamise mõju."
+        },
+        {
+          "id": "c",
+          "text": "Et säilitada istumiskohad kuni tänavaäärse kõrge müratõkke valmimiseni."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 4: „muidu poleks saanud samal päeval võrrelda senist ja uut lahendust.“. Liiklust ei muudetud ja müratõket katse käigus ei rajatud.",
+        "ru": "Абзац 4: «muidu poleks saanud samal päeval võrrelda senist ja uut lahendust.». Движение не меняли, шумозащитный экран в ходе опыта не строили."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Millist lahendust eelistas ligipääsetavuse nõustaja?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõrvaldada väljakult võimalikult palju helisid, et kõik saaksid seal rahulikult mõelda."
+        },
+        {
+          "id": "b",
+          "text": "Jätta külastajatele valik eri omadustega paikade vahel."
+        },
+        {
+          "id": "c",
+          "text": "Asendada puhketingimuste hindamine täielikult külastajate turvatunde uurimisega."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 5: „Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida.“. Helid võivad olla informatiivsed; turvalisuse küsimus lisati varasemat küsimust eemaldamata.",
+        "ru": "Абзац 5: «Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida.». Звуки могут нести информацию; вопрос о безопасности добавили, не убирая прежний."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Miks loobuti kokkuvõttes ühest kogu linna iseloomustavast näitajast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Puhkepäevadel kogutud vastused osutusid tööpäevade tulemustega võrreldes vastuoluliseks."
+        },
+        {
+          "id": "b",
+          "text": "Linnavalitsus ei soovinud avaldada üksikute paikade kohta kogutud hinnanguid."
+        },
+        {
+          "id": "c",
+          "text": "Uuritud inimeste ja külastusaegade valik oli liiga piiratud."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 6: „selline näitaja jätaks lugejale põhjendamatu mulje tulemuste üldkehtivusest.“. Valim ja ajad ei esindanud kõiki kasutajaid; paikade kirjeldused avaldati ning puhkepäevade vaatlused alles kavandati.",
+        "ru": "Абзац 6: «selline näitaja jätaks lugejale põhjendamatu mulje tulemuste üldkehtivusest.». Выборка и время не представляли всех посетителей; описания мест опубликовали, а наблюдения в выходные только запланировали."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Millist seisukohta väljendab artikli autor viimases lõigus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tehnilisi näite ja inimeste muljeid tuleb käsitleda koos."
+        },
+        {
+          "id": "b",
+          "text": "Kasutajate arvamused peaksid avaliku ruumi planeerimisel asendama mürataseme mõõtmise."
+        },
+        {
+          "id": "c",
+          "text": "Kõigis linna puhkealades tuleks saavutada võimalikult sarnased akustilised tingimused."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 7: „Kõige olulisem on põhjendada tehtavaid valikuid nii mõõtmiste kui ka kasutajate kogemustega.“. Autor ei soovita mõõtmistest loobuda ega kõikjal ühesugust helikeskkonda luua.",
+        "ru": "Абзац 7: «Kõige olulisem on põhjendada tehtavaid valikuid nii mõõtmiste kui ka kasutajate kogemustega.». Автор не предлагает отказываться от измерений или создавать одинаковую звуковую среду повсюду."
+      }
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people, project and results invented. Independent linguistic and human review pending."
+  }
+}
