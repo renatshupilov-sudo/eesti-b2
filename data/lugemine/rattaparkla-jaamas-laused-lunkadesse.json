@@ -32,19 +32,19 @@
     {
       "id": "t1",
       "paragraphs": [
-        "Ühe väikelinna raudteejaama juures oli aastaid vaid kümme jalgrattakohta. Hommikuse rongi väljumise ajaks olid need tavaliselt hõivatud ja inimesed pidid jätma rattad tänava äärde. Mõni loobus seetõttu rattaga sõitmisest ja palus pereliikmel end autoga jaama viia. {{g1}} Et selgitada välja tegelik nõudlus, mitte lähtuda ainult ootenimekirja pikkusest, palus linnavalitsus huvilistel teatada, kui sageli nad kohta vajaksid.",
-        "Esialgu kavandati parklat jaama kõrval asuvale vabale platsile. Projekteerimise käigus aga selgus, et tugevate vihmade ajal koguneb sinna palju vett. {{g2}} Niisugune kõrguste vahe oleks muutnud ligipääsu ebamugavaks, mistõttu valiti lõpuks teine asukoht, veidi kaugemal jaamahoone sissepääsust.",
+        "Ühe väikelinna raudteejaama juures oli aastaid vaid kümme jalgrattakohta. Hommikuse rongi väljumise ajaks olid need tavaliselt hõivatud ja inimesed pidid jätma rattad tänava äärde. Mõni loobus seetõttu rattaga sõitmisest ja palus pereliikmel end autoga jaama viia. {{g1}} Linnavalitsusel oli vaja teada ka seda, kui sageli inimesed parklat kasutaksid: mõni sõidab rongiga iga päev, teine paar korda kuus.",
+        "Esialgu kavandati parklat jaama kõrval asuvale vabale platsile. Projekteerimise käigus aga selgus, et tugevate vihmade ajal koguneb sinna palju vett. {{g2}} Jalgrattaga üles sõita oleks olnud ebamugav, mistõttu valiti lõpuks teine asukoht, veidi kaugemal jaamahoone sissepääsust.",
         "Uude parklasse kavandati viiskümmend kohta. Osa neist pidi sobima ka tavalisest pikematele ratastele, millega vanemad lapsi lasteaeda viivad. {{g3}} Nende mõõtude põhjal muudeti enne ehitamist rattahoidjate paigutust, nii et suuremate rataste jaoks jäi piisavalt ruumi.",
-        "Parkla avamise järel tuli välja üks ootamatu puudus: õhtuti oli raske leida oma ratast, sest kõik hoidjad nägid ühesugused välja. {{g4}} Nüüd saab inimene näiteks meelde jätta, et jättis ratta sinisesse alasse, ega pea enam kogu parklat läbi käima.",
-        "Lisaks tehti ettepanek paigaldada parklasse pump ja mõned tööriistad, et enne rongile minekut saaks väiksemaid rikkeid parandada. {{g5}} Kokkuleppe kohaselt käib selle töökoja töötaja kord nädalas tööriistu kontrollimas ja vahetab vajaduse korral katkised osad välja.",
-        "Kolme kuu möödudes korraldati parklas küsitlus. Enamik vastanutest leidis, et rattaga jaama sõitmine on muutunud mugavamaks. {{g6}} Selle küsimuse uurimiseks otsustati hiljem korraldada küsitlus ka nende inimeste seas, kes saabuvad jaama jalgsi, bussiga või autoga.",
-        "Talvel osutus parkla kasutamine keerulisemaks, sest lumekoristusmasin ei mahtunud rattahoidjate vahele. {{g7}} Sellise lahenduse puhul jääb põhiline liikumistee vabaks ning ka talvel sõitvad ratturid pääsevad oma rataste juurde. Kevadel paigutatakse hoidjad taas endistele kohtadele.",
+        "Parkla avamise järel tuli välja üks ootamatu puudus: õhtuti oli raske leida oma ratast, sest kõik hoidjad nägid ühesugused välja. {{g4}} Nüüd saab inimene näiteks meelde jätta, et jättis ratta sinisele alale, ega pea enam kogu parklat läbi käima.",
+        "Lisaks paigaldati parklasse pump ja mõned tööriistad, et enne rongile minekut saaks väiksemaid rikkeid parandada. {{g5}} Kokkuleppe kohaselt käib selle töökoja töötaja kord nädalas tööriistu kontrollimas ja vahetab vajaduse korral katkised osad välja.",
+        "Kolme kuu möödudes korraldati parklas küsitlus. Enamik vastanutest leidis, et rattaga jaama sõitmine on muutunud mugavamaks. {{g6}} Hiljem küsiti parkla kasutajatelt ka seda, kuidas nad enne parkla rajamist jaama jõudsid.",
+        "Talvel osutus parkla kasutamine keerulisemaks, sest lumekoristusmasin ei mahtunud rattahoidjate vahele. {{g7}} Nüüd saab masin põhiliselt liikumisteelt lume ära lükata ning ka talvel sõitvad ratturid pääsevad oma rataste juurde. Kevadel paigutatakse hoidjad taas endistele kohtadele.",
         "Linnavalitsus kaalub nüüd rattaparklate rajamist ka bussipeatuste juurde. {{g8}} Tema sõnul tuleks enne ehitamist uurida iga peatuse kasutajate vajadusi, mitte lähtuda ainult raudteejaama juures kogutud andmetest."
       ],
       "sentences": [
         {
           "id": "x1",
-          "text": "Parkla kasutajad tegid ettepaneku tähistada hoidjate rühmad eri värvidega."
+          "text": "Kasutajate ettepanekul tähistati hoidjate rühmad eri värvidega."
         },
         {
           "id": "x2",
@@ -52,11 +52,11 @@
         },
         {
           "id": "x3",
-          "text": "Liiklusspetsialist Kärt soovitab edasiste plaanidega siiski mitte kiirustada."
+          "text": "Liiklusspetsialist Kärt Männik soovitab edasiste plaanidega siiski mitte kiirustada."
         },
         {
           "id": "x4",
-          "text": "Linna kodulehel avati ootenimekiri inimestele, kes soovisid tulevases parklas kohta reserveerida."
+          "text": "Linna kodulehel avati nimekiri inimestele, kes sooviksid uut rattaparklat regulaarselt kasutada."
         },
         {
           "id": "x5",
@@ -84,16 +84,16 @@
           "id": "g1",
           "answer": "x4",
           "explanation": {
-            "et": "Järgmises lauses mainitud ootenimekirja pikkus viitab kohast huvitatud inimeste nimekirjale. Linn uurib lisaks, kui sageli kohta vajataks.",
-            "ru": "Упомянутая далее длина списка ожидания отсылает к списку желающих получить место. Город дополнительно уточняет, как часто им потребуется место."
+            "et": "Linn kogub nimekirja abil andmeid võimalike kasutajate kohta. Järgmises lauses lisandub küsimus kasutamise sageduse kohta; pelgalt nimekiri ei näita, kui palju kohti iga päev vajatakse.",
+            "ru": "Город собирает сведения о потенциальных пользователях с помощью списка. Далее уточняется частота использования: сам по себе список не показывает, сколько мест требуется ежедневно."
           }
         },
         {
           "id": "g2",
           "answer": "x5",
           "explanation": {
-            "et": "Vihmavesi tekitas vajaduse tõsta parkla kõrgemale. Järgnev „niisugune kõrguste vahe“ viitab ligi meetri kõrgusele, mistõttu tuli asukohta muuta.",
-            "ru": "Из-за дождевой воды парковку пришлось бы поднять. Следующее выражение «niisugune kõrguste vahe» отсылает к перепаду почти в метр, из-за которого пришлось изменить место."
+            "et": "Vee kogunemise tõttu oleks parkla tulnud kõrgemale tõsta. Järgmine lause kirjeldab selle tagajärge ratturitele: üles sõitmine oleks ebamugav.",
+            "ru": "Из-за скопления воды парковку пришлось бы поднять. Следующее предложение описывает последствия для велосипедистов: заезжать наверх было бы неудобно."
           }
         },
         {
@@ -108,8 +108,8 @@
           "id": "g4",
           "answer": "x1",
           "explanation": {
-            "et": "Eelmises lauses kirjeldatakse ühesuguste hoidjate tõttu tekkinud probleemi. Järgmises lauses mainitud sinine ala on näide värvidega tähistamisest. Jalgrattaklubi liikmete kutsumine avamisele seda seost ei loo.",
-            "ru": "В предыдущем предложении описана проблема одинаковых стоек. Упомянутая далее синяя зона — пример цветовой маркировки. Приглашение членов велоклуба на открытие такой связи не создаёт."
+            "et": "Eelmises lauses kirjeldatakse ühesuguste hoidjate tõttu tekkinud probleemi. Järgmises lauses mainitud sinine ala on näide värvidega tähistamisest. Jalgrattaklubi liikmete kutsumine avamisele seda seost ei loo. Lause x9 ei sobi ka teistesse lünkadesse: avamisele kutsutud klubi liikmed ei selgita ühtegi järgnevat otsust, mõõtmist ega uurimisküsimust.",
+            "ru": "В предыдущем предложении описана проблема одинаковых стоек. Упомянутая далее синяя зона — пример цветовой маркировки. Приглашение членов велоклуба на открытие такой связи не создаёт. Предложение x9 не подходит и к другим пропускам: приглашённые на открытие члены клуба не объясняют ни последующие решения, ни замеры, ни исследовательский вопрос."
           }
         },
         {
@@ -124,24 +124,24 @@
           "id": "g6",
           "answer": "x6",
           "explanation": {
-            "et": "Esimese küsitluse põhjal teatakse seniste kasutajate arvamust, kuid ei teata, kas tekkis uusi rattureid. „Selle küsimuse“ uurimiseks küsitletakse ka teisi jaama saabujaid.",
-            "ru": "По первому опросу известно мнение нынешних пользователей, но неизвестно, появились ли новые велосипедисты. Для изучения этого вопроса опрашивают и других прибывающих на станцию."
+            "et": "Esimeses küsitluses hinnati mugavust, kuid ei uuritud varasemat liikumisviisi. Teises küsitluses saab välja selgitada, kas osa ratturitest saabus varem jaama muul viisil.",
+            "ru": "В первом опросе оценивали удобство, но не прежний способ передвижения. Во втором можно выяснить, добиралась ли часть велосипедистов раньше до станции другим способом."
           }
         },
         {
           "id": "g7",
           "answer": "x8",
           "explanation": {
-            "et": "Hoidjate koondamine ühte serva jätab ülejäänud ala lumekoristuseks vabaks. Järgmise lause „sellise lahenduse“ all mõeldakse just hoidjate ümberpaigutamist.",
-            "ru": "Перенос стоек к одному краю освобождает остальную территорию для уборки снега. «Sellise lahenduse» в следующем предложении означает именно перестановку стоек."
+            "et": "Hoidjate koondamine ühte serva vabastab liikumistee lumekoristusmasina jaoks. Kevadel pannakse hoidjad tagasi. Teised laused ei lahenda talvist ruumipuudust.",
+            "ru": "Перемещение стоек к одному краю освобождает проезд для снегоуборочной машины. Весной стойки возвращают на место. Другие предложения не решают проблему нехватки пространства зимой."
           }
         },
         {
           "id": "g8",
           "answer": "x3",
           "explanation": {
-            "et": "„Tema sõnul“ viitab liiklusspetsialist Kärdile. Tema soovitus uurida iga peatuse vajadusi selgitab, miks ei peaks kiirustama.",
-            "ru": "«Tema sõnul» отсылает к специалисту по транспорту Кярт. Её рекомендация изучить потребности каждой остановки объясняет, почему не нужно торопиться."
+            "et": "Liiklusspetsialist Kärt Männik on järgmises lauses sõna „tema“ vaste. Jutt käib uutest bussipeatuste parklatest. Lause x2 käsitleb perede rataste mõõtmist enne jaama parkla ehitamist, mida vajab lünk 3; see ei anna põhjendust edasiste plaanidega mitte kiirustada.",
+            "ru": "Специалист по дорожному движению Кярт Мянник — лицо, к которому относится слово «tema» далее. Речь идёт о новых парковках у автобусных остановок. Предложение x2 о замерах велосипедов перед строительством парковки у станции необходимо для пропуска 3 и не объясняет, почему не стоит торопиться с дальнейшими планами."
           }
         }
       ]
