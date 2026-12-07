@@ -1,0 +1,150 @@
+{
+  "id": "rattaparkla-jaamas-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Jalgrattaga rongijaama",
+    "ru": "На велосипеде до железнодорожной станции"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed. Harjutus jäljendab eksami ülesehitust, kuid ei ole ametlik Harno ülesanne ega autentne ajakirjandusartikkel.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены. Упражнение воспроизводит структуру экзамена, но не является официальным заданием Harno или подлинной газетной статьёй."
+  },
+  "skill": "lugemine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored learning text (GPT); independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Ühe väikelinna raudteejaama juures oli aastaid vaid kümme jalgrattakohta. Hommikuse rongi väljumise ajaks olid need tavaliselt hõivatud ja inimesed pidid jätma rattad tänava äärde. Mõni loobus seetõttu rattaga sõitmisest ja palus pereliikmel end autoga jaama viia. {{g1}} Linnavalitsusel oli vaja teada ka seda, kui sageli inimesed parklat kasutaksid: mõni sõidab rongiga iga päev, teine paar korda kuus.",
+        "Esialgu kavandati parklat jaama kõrval asuvale vabale platsile. Projekteerimise käigus aga selgus, et tugevate vihmade ajal koguneb sinna palju vett. {{g2}} Jalgrattaga üles sõita oleks olnud ebamugav, mistõttu valiti lõpuks teine asukoht, veidi kaugemal jaamahoone sissepääsust.",
+        "Uude parklasse kavandati viiskümmend kohta. Osa neist pidi sobima ka tavalisest pikematele ratastele, millega vanemad lapsi lasteaeda viivad. {{g3}} Nende mõõtude põhjal muudeti enne ehitamist rattahoidjate paigutust, nii et suuremate rataste jaoks jäi piisavalt ruumi.",
+        "Parkla avamise järel tuli välja üks ootamatu puudus: õhtuti oli raske leida oma ratast, sest kõik hoidjad nägid ühesugused välja. {{g4}} Nüüd saab inimene näiteks meelde jätta, et jättis ratta sinisele alale, ega pea enam kogu parklat läbi käima.",
+        "Lisaks paigaldati parklasse pump ja mõned tööriistad, et enne rongile minekut saaks väiksemaid rikkeid parandada. {{g5}} Kokkuleppe kohaselt käib selle töökoja töötaja kord nädalas tööriistu kontrollimas ja vahetab vajaduse korral katkised osad välja.",
+        "Kolme kuu möödudes korraldati parklas küsitlus. Enamik vastanutest leidis, et rattaga jaama sõitmine on muutunud mugavamaks. {{g6}} Hiljem küsiti parkla kasutajatelt ka seda, kuidas nad enne parkla rajamist jaama jõudsid.",
+        "Talvel osutus parkla kasutamine keerulisemaks, sest lumekoristusmasin ei mahtunud rattahoidjate vahele. {{g7}} Nüüd saab masin põhiliselt liikumisteelt lume ära lükata ning ka talvel sõitvad ratturid pääsevad oma rataste juurde. Kevadel paigutatakse hoidjad taas endistele kohtadele.",
+        "Linnavalitsus kaalub nüüd rattaparklate rajamist ka bussipeatuste juurde. {{g8}} Tema sõnul tuleks enne ehitamist uurida iga peatuse kasutajate vajadusi, mitte lähtuda ainult raudteejaama juures kogutud andmetest."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Kasutajate ettepanekul tähistati hoidjate rühmad eri värvidega."
+        },
+        {
+          "id": "x2",
+          "text": "Projekteerija palus kohalikel peredel mõõta oma rataste pikkust ja laiust."
+        },
+        {
+          "id": "x3",
+          "text": "Liiklusspetsialist Kärt Männik soovitab edasiste plaanidega siiski mitte kiirustada."
+        },
+        {
+          "id": "x4",
+          "text": "Linna kodulehel avati nimekiri inimestele, kes sooviksid uut rattaparklat regulaarselt kasutada."
+        },
+        {
+          "id": "x5",
+          "text": "Seetõttu oleks tulnud tõsta parkla maapinnast ligi meetri võrra kõrgemale."
+        },
+        {
+          "id": "x6",
+          "text": "Küsitluse tulemused ei näidanud aga, kas parkla meelitas rattaga sõitma ka uusi inimesi."
+        },
+        {
+          "id": "x7",
+          "text": "Tööriistade hooldamiseks sõlmiti kokkulepe lähedal asuva rattatöökojaga."
+        },
+        {
+          "id": "x8",
+          "text": "Lume koristamise hõlbustamiseks otsustati hoidjad talveks koondada parkla ühte serva."
+        },
+        {
+          "id": "x9",
+          "text": "Parkla avamise päevaks kutsuti kohale ka kohaliku jalgrattaklubi liikmed."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x4",
+          "explanation": {
+            "et": "Linn kogub nimekirja abil andmeid võimalike kasutajate kohta. Järgmises lauses lisandub küsimus kasutamise sageduse kohta; pelgalt nimekiri ei näita, kui palju kohti iga päev vajatakse.",
+            "ru": "Город собирает сведения о потенциальных пользователях с помощью списка. Далее уточняется частота использования: сам по себе список не показывает, сколько мест требуется ежедневно."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x5",
+          "explanation": {
+            "et": "Vee kogunemise tõttu oleks parkla tulnud kõrgemale tõsta. Järgmine lause kirjeldab selle tagajärge ratturitele: üles sõitmine oleks ebamugav.",
+            "ru": "Из-за скопления воды парковку пришлось бы поднять. Следующее предложение описывает последствия для велосипедистов: заезжать наверх было бы неудобно."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x2",
+          "explanation": {
+            "et": "„Nende mõõtude põhjal“ viitab peredelt saadud rataste pikkuse ja laiuse andmetele. Nende järgi muudeti hoidjate paigutust.",
+            "ru": "«Nende mõõtude põhjal» отсылает к полученным от семей данным о длине и ширине велосипедов. На их основе изменили расположение стоек."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x1",
+          "explanation": {
+            "et": "Eelmises lauses kirjeldatakse ühesuguste hoidjate tõttu tekkinud probleemi. Järgmises lauses mainitud sinine ala on näide värvidega tähistamisest. Jalgrattaklubi liikmete kutsumine avamisele seda seost ei loo. Lause x9 ei sobi ka teistesse lünkadesse: avamisele kutsutud klubi liikmed ei selgita ühtegi järgnevat otsust, mõõtmist ega uurimisküsimust.",
+            "ru": "В предыдущем предложении описана проблема одинаковых стоек. Упомянутая далее синяя зона — пример цветовой маркировки. Приглашение членов велоклуба на открытие такой связи не создаёт. Предложение x9 не подходит и к другим пропускам: приглашённые на открытие члены клуба не объясняют ни последующие решения, ни замеры, ни исследовательский вопрос."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x7",
+          "explanation": {
+            "et": "„Selle töökoja töötaja“ ja „kokkuleppe kohaselt“ viitavad lünka sobivas lauses nimetatud töökojale ning hoolduskokkuleppele.",
+            "ru": "«Selle töökoja töötaja» и «kokkuleppe kohaselt» отсылают к мастерской и договорённости о техническом обслуживании, названным в пропущенном предложении."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x6",
+          "explanation": {
+            "et": "Esimeses küsitluses hinnati mugavust, kuid ei uuritud varasemat liikumisviisi. Teises küsitluses saab välja selgitada, kas osa ratturitest saabus varem jaama muul viisil.",
+            "ru": "В первом опросе оценивали удобство, но не прежний способ передвижения. Во втором можно выяснить, добиралась ли часть велосипедистов раньше до станции другим способом."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x8",
+          "explanation": {
+            "et": "Hoidjate koondamine ühte serva vabastab liikumistee lumekoristusmasina jaoks. Kevadel pannakse hoidjad tagasi. Teised laused ei lahenda talvist ruumipuudust.",
+            "ru": "Перемещение стоек к одному краю освобождает проезд для снегоуборочной машины. Весной стойки возвращают на место. Другие предложения не решают проблему нехватки пространства зимой."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x3",
+          "explanation": {
+            "et": "Liiklusspetsialist Kärt Männik on järgmises lauses sõna „tema“ vaste. Jutt käib uutest bussipeatuste parklatest. Lause x2 käsitleb perede rataste mõõtmist enne jaama parkla ehitamist, mida vajab lünk 3; see ei anna põhjendust edasiste plaanidega mitte kiirustada.",
+            "ru": "Специалист по дорожному движению Кярт Мянник — лицо, к которому относится слово «tema» далее. Речь идёт о новых парковках у автобусных остановок. Предложение x2 о замерах велосипедов перед строительством парковки у станции необходимо для пропуска 3 и не объясняет, почему не стоит торопиться с дальнейшими планами."
+          }
+        }
+      ]
+    }
+  ]
+}
