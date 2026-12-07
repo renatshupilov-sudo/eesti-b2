@@ -1,0 +1,309 @@
+{
+  "id": "rongireis-euroopasse-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Perega rongiga läbi Euroopa",
+    "ru": "С семьёй на поезде по Европе"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "reisimine",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Kui Tamme pere eelmisel suvel puhkust {{g1}}, otsustati seekord lennukist loobuda ja sõita Kesk-Euroopasse rongiga. Isa Andrus {{g2}}, et rongireis on küll aeglasem, kuid lastele palju huvitavam. Ema Kristiina kahtles alguses, kas kaheksa- ja kümneaastased lapsed jaksavad mitu päeva järjest {{g3}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "planeeris"
+          ],
+          "options": [
+            "ehitas",
+            "planeeris",
+            "kaotas",
+            "rentis"
+          ],
+          "explanation": {
+            "et": "Puhkust planeerima tähendab seda ette kavandama. Ehitama, kaotama ja rentima puhkusega ei ühildu.",
+            "ru": "Puhkust planeerima — планировать отпуск."
+          },
+          "references": [
+            {
+              "sonaveeb": "planeerima"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "leidis"
+          ],
+          "options": [
+            "otsis",
+            "keelas",
+            "leidis",
+            "mõõtis"
+          ],
+          "explanation": {
+            "et": "Leidma + et-lause tähendab arvamust avaldama. Otsima, keelama ja mõõtma et-lausega sel tähendusel ei ühildu.",
+            "ru": "Leidma, et… — считать, полагать."
+          },
+          "references": [
+            {
+              "sonaveeb": "leidma"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "reisida"
+          ],
+          "options": [
+            "reisima",
+            "reisides",
+            "reisimas",
+            "reisida"
+          ],
+          "explanation": {
+            "et": "Jaksama nõuab da-tegevusnime: jaksab reisida.",
+            "ru": "Jaksama требует da-инфинитива: jaksab reisida."
+          },
+          "references": [
+            {
+              "sonaveeb": "jaksama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Igal riigil on oma raudtee {{g5}} ja ühtset piletit kogu teekonnaks ei olnud võimalik osta. Lõpuks {{g6}} Andrus ühe reisifoorumi abi, kus kogenud rongireisijad soovitasid, millises järjekorras pileteid broneerida.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "märksa"
+          ],
+          "options": [
+            "väga",
+            "märksa",
+            "kõige",
+            "eriti"
+          ],
+          "explanation": {
+            "et": "Keskvõrret (keerulisemaks) võimendab märksa. Väga ja eriti sobivad algvõrdega, kõige ülivõrdega.",
+            "ru": "Märksa усиливает сравнительную степень; väga, eriti — с положительной."
+          },
+          "references": [
+            {
+              "sonaveeb": "märksa"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "piletisüsteem"
+          ],
+          "options": [
+            "kliima",
+            "rahvuslill",
+            "piletisüsteem",
+            "hümn"
+          ],
+          "explanation": {
+            "et": "Järgnev lauseosa ühtsest piletist näitab, et jutt on piletisüsteemidest. Teised sõnad ei seostu piletite ostmisega.",
+            "ru": "Далее речь о едином билете, значит, речь о билетных системах."
+          },
+          "references": [
+            {
+              "sonaveeb": "piletisüsteem"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "kasutas"
+          ],
+          "options": [
+            "andis",
+            "pakkus",
+            "kasutas",
+            "osutas"
+          ],
+          "explanation": {
+            "et": "Abi kasutama tähendab teiste abile toetuma. Andma, pakkuma ja osutama tähendaksid, et Andrus ise aitas foorumit.",
+            "ru": "Abi kasutama — воспользоваться помощью. Остальные глаголы означали бы, что помогал сам Андрус."
+          },
+          "references": [
+            {
+              "sonaveeb": "kasutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Reisi esimene päev möödus {{g7}}: lapsed vaatasid aknast metsi ja põlde ning mängisid lauamänge. Teisel päeval {{g8}} rong aga Poolas tehnilise rikke tõttu peaaegu kolm tundi. Pere jäi ümberistumiseks plaanitud rongist maha ja pidi järgmist {{g9}} ootama jaamas hilisõhtuni.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "rahulikult"
+          ],
+          "options": [
+            "rahulik",
+            "rahulikult",
+            "rahuliku",
+            "rahulikku"
+          ],
+          "explanation": {
+            "et": "Verbi möödus täpsustab määrsõna: möödus rahulikult.",
+            "ru": "Глагол möödus уточняется наречием: rahulikult."
+          },
+          "references": [
+            {
+              "sonaveeb": "rahulikult"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "hilines"
+          ],
+          "options": [
+            "kiirustas",
+            "lõpetas",
+            "hilines",
+            "väljus"
+          ],
+          "explanation": {
+            "et": "Rikke tõttu ja kestus „peaaegu kolm tundi“ näitavad hilinemist. Teised verbid ei sobi kestusega.",
+            "ru": "Из-за поломки и «почти три часа» — поезд опоздал (hilines)."
+          },
+          "references": [
+            {
+              "sonaveeb": "hilinema"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "ühendust"
+          ],
+          "options": [
+            "ühenduse",
+            "ühendust",
+            "ühendusele",
+            "ühendusega"
+          ],
+          "explanation": {
+            "et": "Ootama nõuab osastavat sihitist: järgmist ühendust ootama.",
+            "ru": "Ootama требует частичного объекта: järgmist ühendust."
+          },
+          "references": [
+            {
+              "sonaveeb": "ootama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Hoolimata viivitustest {{g10}} reis lastele väga. Kristiina tunnistab, et kõige rohkem jäi talle meelde mitte mõni vaatamisväärsus, vaid see, et pere {{g11}} taas pikalt aega koos ilma ekraanideta. Järgmisel suvel {{g12}} Tammed sõita rongiga Põhja-Itaaliasse.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "meeldis"
+          ],
+          "options": [
+            "meeldisid",
+            "meeldis",
+            "meeldinud",
+            "meeldimas"
+          ],
+          "explanation": {
+            "et": "Alus on ainsuses (reis), jutustus minevikus: meeldis.",
+            "ru": "Подлежащее в единственном числе (reis), повествование в прошедшем: meeldis."
+          },
+          "references": [
+            {
+              "sonaveeb": "meeldima"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "veetis"
+          ],
+          "options": [
+            "raiskas",
+            "ootas",
+            "veetis",
+            "mõõtis"
+          ],
+          "explanation": {
+            "et": "Aega koos veetma tähendab koos olema. Raiskama annaks negatiivse tähenduse, mis ei sobi meeldejääva kogemusega.",
+            "ru": "Aega veetma — проводить время. Raiskama (тратить зря) противоречит смыслу."
+          },
+          "references": [
+            {
+              "sonaveeb": "veetma"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "kavatsevad"
+          ],
+          "options": [
+            "väldivad",
+            "kavatsevad",
+            "lõpetavad",
+            "kahetsevad"
+          ],
+          "explanation": {
+            "et": "Kavatsema + da-tegevusnimi väljendab plaani: kavatsevad sõita. Teised verbid da-tegevusnimega nii ei ühildu.",
+            "ru": "Kavatsema + da-инфинитив — планировать."
+          },
+          "references": [
+            {
+              "sonaveeb": "kavatsema"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
