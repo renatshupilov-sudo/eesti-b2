@@ -1,6 +1,6 @@
 {
   "id": "tooelu-malestused-helikogu-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Tööelu mälestused helikogus",
@@ -86,8 +86,8 @@
           "id": "g3",
           "answer": "x8",
           "explanation": {
-            "et": "Töövõtete tähendus vajab täpsustamist. Helen esitab küsimuse, jutustaja vastab sellele ning saadud vastuste põhjal saab koostada lühikesed selgitused. Seos on sisuline ja põhjuslik.",
-            "ru": "Значение рабочих приёмов нужно уточнить. Хелен задаёт вопрос, собеседник отвечает, а на основе полученных ответов можно составить краткие пояснения. Связь смысловая и причинно-следственная."
+            "et": "Märguannete tähendus vajab täpsustamist. Helen esitab küsimuse, jutustaja vastab sellele ning saadud vastuste põhjal saab koostada lühikesed selgitused. Seos on sisuline ja põhjuslik.",
+            "ru": "Значение сигналов нужно уточнить. Хелен задаёт вопрос, собеседник отвечает, а на основе полученных ответов можно составить краткие пояснения. Связь смысловая и причинно-следственная."
           }
         },
         {
