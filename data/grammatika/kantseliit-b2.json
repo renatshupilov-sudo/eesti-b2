@@ -1,0 +1,395 @@
+{
+  "id": "kantseliit-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Loomulik sõnastus ja kantseliit",
+    "ru": "Естественные формулировки и канцелярит"
+  },
+  "instruction": {
+    "et": "Vali loomulikum ja selgem variant. See on stiiliharjutus, mitte ametlik eksamiülesanne; olukorrad on väljamõeldud.",
+    "ru": "Выберите более естественный и ясный вариант. Это стилистическое упражнение, а не официальное экзаменационное задание; ситуации вымышлены."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "ma-da-infinitiiv",
+    "kaanded",
+    "umbisikuline",
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Raamatukogu kavatseb kevadel {{g1}} kohalikele elanikele mõeldud kirjandusõhtu.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "korraldada"
+          ],
+          "options": [
+            "korraldada",
+            "läbi viia",
+            "teostada",
+            "korraldama"
+          ],
+          "explanation": {
+            "et": "Tarbetu üldverb: ürituse puhul on korraldada täpsem kui läbi viia või teostada. Kavatsema nõuab da-tegevusnime.",
+            "ru": "Избыточный общий глагол: для мероприятия korraldada точнее, чем läbi viia или teostada. После kavatsema нужен da-инфинитив."
+          },
+          "references": [
+            {
+              "sonaveeb": "korraldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Teadlased soovivad {{g2}} põhjusi, miks noored kodukohast lahkuvad.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "uurida"
+          ],
+          "options": [
+            "teostada",
+            "uurida",
+            "läbi viia",
+            "uurima"
+          ],
+          "explanation": {
+            "et": "Üldverbi asemel kasuta sisulist verbi uurima; põhjusi ei viida läbi ega teostata. Soovima nõuab da-tegevusnime.",
+            "ru": "Вместо общего глагола нужен смысловой uurima: причины исследуют, а не осуществляют. После soovima нужен da-инфинитив."
+          },
+          "references": [
+            {
+              "sonaveeb": "uurima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "{{g3}} piisavalt kogemusi, et uut töötajat juhendada.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "Tal on"
+          ],
+          "options": [
+            "Ta omab",
+            "Ta omama",
+            "Tal on",
+            "Temal omab"
+          ],
+          "explanation": {
+            "et": "Omama on siin tarbetult ametlik omandit väljendav verb. Kogemuse olemasolu väljendab loomulikult alalütlev kääne koos verbiga olema: tal on. Omama ei ole igas kontekstis väär.",
+            "ru": "Omama здесь излишне официально выражает обладание. Нейтральная конструкция наличия опыта — внешний местный падеж с olema: tal on. Omama не ошибочно во всех контекстах."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "{{g4}} uue töögraafiku pärast töötajatega nõupidamist.",
+      "grammar": [
+        "umbisikuline"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "Juht kinnitas"
+          ],
+          "options": [
+            "Juhi poolt kinnitati",
+            "Juhi poolt kinnitas",
+            "Juht kinnitati",
+            "Juht kinnitas"
+          ],
+          "explanation": {
+            "et": "Poolt-tarind muudab teadaoleva tegija asjatult kaudseks. Isikulises lauses on juht alus ja kinnitas öeldis. Poolt ei ole alati keelatud.",
+            "ru": "Конструкция с poolt без необходимости скрывает известного деятеля. В личном предложении juht — подлежащее, kinnitas — сказуемое. Poolt не запрещено во всех случаях."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinnitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "{{g5}} elanike ettepanekud enne otsuse tegemist.",
+      "grammar": [
+        "umbisikuline"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "Komisjon arutas"
+          ],
+          "options": [
+            "Komisjon arutas",
+            "Komisjoni poolt arutati",
+            "Komisjoni poolt arutas",
+            "Komisjon arutati"
+          ],
+          "explanation": {
+            "et": "Poolt-passiivi asemel nimeta tegija alusena. Siin on komisjon teada ning arutas väljendab tema tegevust.",
+            "ru": "Вместо пассивной конструкции с poolt назовите исполнителя подлежащим: известная комиссия обсуждала предложения."
+          },
+          "references": [
+            {
+              "sonaveeb": "arutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Leidsin veebist uue juhendi. {{g6}} juhend selgitab ka taotluse täitmist.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "See"
+          ],
+          "options": [
+            "Antud",
+            "See",
+            "Etteantud",
+            "Seda"
+          ],
+          "explanation": {
+            "et": "Viitesõna antud on siin tarbetu kantseliit: jutt käib äsja nimetatud juhendist, mitte kellelegi antud või etteantud juhendist. Nimetavas käändes sobib see.",
+            "ru": "Канцелярское antud здесь избыточно: речь о только что упомянутой инструкции, а не о выданной или заданной заранее. Нужна форма именительного падежа see."
+          },
+          "references": [
+            {
+              "sonaveeb": "see"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Vastuse saab saata e-posti {{g7}}, paberil pole seda vaja esitada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "teel"
+          ],
+          "options": [
+            "läbi",
+            "vahendina",
+            "teel",
+            "põhjal"
+          ],
+          "explanation": {
+            "et": "Vahendit väljendava läbi asemel sobib siin kinnistunud ühend e-posti teel. Vahendina ja põhjal ei väljenda selles lauses saatmisviisi.",
+            "ru": "Вместо кальки läbi в значении средства здесь естественно e-posti teel. Vahendina и põhjal в этой фразе не обозначают способ отправки."
+          },
+          "references": [
+            {
+              "sonaveeb": "teel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Õpilased mõõtsid õhu niiskust anduri {{g8}}, mitte silma järgi.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "abil"
+          ],
+          "options": [
+            "läbides",
+            "ulatuses",
+            "aluselgi",
+            "abil"
+          ],
+          "explanation": {
+            "et": "Vahendi väljendamiseks sobib omastavas käändes nimisõna koos kaassõnaga abil. Läbides on des-vorm, ulatuses ja aluselgi ei väljenda siin mõõteriista.",
+            "ru": "Для обозначения инструмента используется родительный падеж с послелогом abil. Läbides — форма des; ulatuses и aluselgi здесь не обозначают измерительный прибор."
+          },
+          "references": [
+            {
+              "sonaveeb": "abil"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "{{g9}} koosolekut saadab sekretär osalejatele kokkuvõtte.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "Pärast"
+          ],
+          "options": [
+            "Pärast",
+            "Peale",
+            "Päraste",
+            "Järgnevalt"
+          ],
+          "explanation": {
+            "et": "Ajalise järgnevuse väljendamisel on pärast koosolekut neutraalne ja ühemõtteline. Peale võib samuti ajalises tähenduses esineda, kuid pärast väldib mitmetähenduslikkust; päraste ja järgnevalt ei sobi siinse osastavaga.",
+            "ru": "Для временной последовательности pärast koosolekut — нейтральная однозначная конструкция. Peale также встречается во временном значении, но pärast исключает двусмысленность; päraste и järgnevalt здесь не сочетаются с партитивом."
+          },
+          "references": [
+            {
+              "sonaveeb": "pärast"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Töörühm koguneb homme, et {{g10}} enne avaldamist.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "aruannet parandada"
+          ],
+          "options": [
+            "aruande parandamist teostada",
+            "aruannet parandada",
+            "aruande parandamist läbi viia",
+            "aruannet parandama"
+          ],
+          "explanation": {
+            "et": "Mine-nimisõna ja üldverbi ahela asemel kasuta sisulist da-tegevusnime. Et väljendab siin eesmärki, mille tegevus on aruande parandamine.",
+            "ru": "Вместо цепочки отглагольного существительного и общего глагола употребите смысловой da-инфинитив. Et обозначает цель — исправить отчёт."
+          },
+          "references": [
+            {
+              "sonaveeb": "parandama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Ühistu otsustas {{g11}} enne talve algust.",
+      "grammar": [
+        "ma-da-infinitiiv"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "katust remontida"
+          ],
+          "options": [
+            "katuse remontimist teostada",
+            "katuse remontimist läbi viia",
+            "katust remontida",
+            "katust remontima"
+          ],
+          "explanation": {
+            "et": "Mine-tarind koos üldverbiga on tarbetult raskepärane. Otsustama järel sobib da-tegevusnimi remontida, mis nimetab tegevuse otse.",
+            "ru": "Цепочка с существительным на -mine и teostama излишне тяжеловесна. После otsustama нужен da-инфинитив remontida, прямо называющий действие."
+          },
+          "references": [
+            {
+              "sonaveeb": "remontima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kliendid saavad oma küsimused esitada veebivormi {{g12}}, ilma kontorisse tulemata.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "kaudu"
+          ],
+          "options": [
+            "vahendisse",
+            "läbi",
+            "põhjalt",
+            "kaudu"
+          ],
+          "explanation": {
+            "et": "Suhtluskanalit väljendab loomulikult omastav koos kaassõnaga kaudu. Läbi on selles tähenduses tarbetu mall; vahendisse ja põhjalt ei väljenda siin kanalit.",
+            "ru": "Канал связи естественно обозначается родительным падежом с послелогом kaudu. Läbi в этом значении — ненужная калька; vahendisse и põhjalt здесь не выражают канал."
+          },
+          "references": [
+            {
+              "sonaveeb": "kaudu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored fictional style practice; independent linguistic and human review pending. Sõnaveeb headword references are lookup pointers."
+  }
+}
