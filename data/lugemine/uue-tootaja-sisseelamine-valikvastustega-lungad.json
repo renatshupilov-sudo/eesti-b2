@@ -3,8 +3,8 @@
   "version": 1,
   "type": "dropdown",
   "title": {
-    "et": "Uue töötaja sisseelamine",
-    "ru": "Адаптация нового сотрудника"
+    "et": "Esimesed kuud uuel töökohal",
+    "ru": "Первые месяцы на новой работе"
   },
   "instruction": {
     "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Et uutel töötajatel oleks lihtsam võõrasse töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht sisseelamisprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib probleemide korral juhendaja poole {{g3}}.",
+      "text": "Et uutel töötajatel oleks lihtsam võõrasse töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib lahenduse leidmiseks juhendajalt {{g3}}.",
       "gaps": [
         {
           "id": "g1",
@@ -78,21 +78,21 @@
         {
           "id": "g3",
           "answers": [
-            "pöörduda"
+            "nõu küsida"
           ],
           "options": [
-            "pöörduda",
-            "loobuda",
-            "kohanduda",
-            "ühineda"
+            "nõu küsida",
+            "luba küsida",
+            "andmeid nõuda",
+            "tasu oodata"
           ],
           "explanation": {
-            "et": "Kellegi poole pöörduma tähendab kelleltki abi või teavet küsima. Ülejäänud verbid ei moodusta selles tähenduses ühendit sõnadega juhendaja poole.",
-            "ru": "Kellegi poole pöörduma — обратиться к кому-либо за помощью или информацией. Остальные глаголы не образуют такого сочетания с juhendaja poole."
+            "et": "Juhendaja aitab lahendada töö käigus tekkinud probleeme, seega küsib töötaja temalt nõu. Luba, andmed ja tasu ei ole siin eesmärgiks; kõik variandid võivad seostuda alaltütleva käändega.",
+            "ru": "Наставник помогает решать рабочие проблемы, поэтому у него спрашивают совета. Разрешение, данные и оплата здесь не являются целью; все варианты допускают аблатив."
           },
           "references": [
             {
-              "sonaveeb": "pöörduma"
+              "sonaveeb": "nõu"
             }
           ]
         }
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Maret, kes asus ettevõttes tööle sügisel, tunnistab, et esialgu käisid mõned ülesanded talle {{g4}} jõu. Eriti raske oli harjuda uue arvutiprogrammiga, sest eelmises töökohas kasutati teistsugust süsteemi. Juhendaja ei parandanud tema eest kõiki vigu, vaid {{g5}} talle tagasisidet ja palus ülesannet uuesti täita. Iga nädala lõpus arutati, millele tuleks edaspidi rohkem tähelepanu {{g6}}.",
+      "text": "Maret, kes asus ettevõttes tööle sügisel, tunnistab, et esialgu käisid mõned ülesanded talle {{g4}} jõu. Eriti raske oli harjuda uue arvutiprogrammiga, sest eelmises töökohas kasutati teistsugust süsteemi. Juhendaja ei parandanud vigu tema eest, vaid {{g5}} talle tagasisidet ja palus ülesannet uuesti täita. Iga nädala lõpus arutati, millele tuleks edaspidi rohkem tähelepanu {{g6}}.",
       "gaps": [
         {
           "id": "g4",
@@ -156,8 +156,8 @@
             "pöörata"
           ],
           "explanation": {
-            "et": "Millelegi tähelepanu pöörama tähendab millelegi keskenduma. Siin arutatakse õppimise eesmärke; pidama, mõõtma ja säilitama ei sobi selles kontekstis.",
-            "ru": "Millelegi tähelepanu pöörama — уделять чему-либо внимание. Здесь обсуждаются цели обучения; pidama, mõõtma и säilitama не подходят в данном контексте."
+            "et": "Millelegi tähelepanu pöörama tähendab millelegi keskenduma. Koos arutatakse, millised teemad vajavad edaspidi suuremat tähelepanu; teised verbid ei anna selles lauses sama tähendust.",
+            "ru": "Millelegi tähelepanu pöörama — уделять чему-либо внимание. Вместе обсуждают, чему в дальнейшем следует уделять больше внимания; другие глаголы не передают этот смысл."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Programmi käigus selgus, et ka juhendajad vajavad tuge. Uus kolleeg ei jõua kõigega kohe kaasa tulla. Et juhendamine ei toimuks puhkeaja {{g7}}, vähendati ajutiselt juhendajate muude tööülesannete hulka. Korraldati ka koolitus, kus nad õppisid selgitama keerulisi töövõtteid nii, et õppija saaks neist {{g8}}. Juhendaja peab oskama ka ise abi {{g9}}, kui tal mõne küsimuse kohta teadmisi napib.",
+      "text": "Programmi käigus selgus, et ka juhendajad vajavad tuge. Kuna uus kolleeg ei jõua kõigega kohe kaasa tulla, kulub juhendamisele oodatust rohkem aega. Et juhendamine ei toimuks puhkeaja {{g7}}, vähendati ajutiselt juhendajate muude tööülesannete mahtu. Korraldati ka koolitus, kus nad õppisid selgitama keerulisi töövõtteid nii, et õppija saaks neist {{g8}}. Juhendaja peab oskama ka ise abi {{g9}}, kui tal mõne küsimuse kohta teadmisi napib.",
       "gaps": [
         {
           "id": "g7",
@@ -177,14 +177,14 @@
             "arvelt"
           ],
           "options": [
-            "käigus",
+            "eel",
             "nimel",
             "arvelt",
             "kaudu"
           ],
           "explanation": {
-            "et": "Millegi arvelt tähendab siin, et selleks kulutatakse aega, mis on mõeldud muuks. Muude tööülesannete vähendamine võimaldab juhendada tööajal, mitte puhkeaja arvelt. Käigus, nimel ja kaudu seda mõtet ei väljenda.",
-            "ru": "Millegi arvelt — за счёт чего-либо. Сокращение других обязанностей позволяет наставлять в рабочее время, а не за счёт отдыха. Остальные послелоги не передают этот смысл."
+            "et": "Millegi arvelt tähendab siin, et selleks kulutatakse aega, mis on mõeldud muuks. Muude tööülesannete vähendamine võimaldab juhendada tööajal, mitte puhkeaja arvelt. Eel, nimel ja kaudu seda mõtet ei väljenda.",
+            "ru": "Millegi arvelt — за счёт чего-либо. Сокращение других обязанностей позволяет наставлять в рабочее время, а не за счёт отдыха. Eel (перед), nimel (ради) и kaudu (через) не выражают этот смысл."
           },
           "references": [
             {
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Pärast katseaja lõppu küsiti uutelt töötajatelt, millistest programmi osadest oli neile kõige rohkem {{g10}}. Enamik vastanutest hindas võimalust rääkida oma raskustest, ilma et keegi oleks neid kohe halvaks töötajaks pidanud. Personalijuhi sõnul ei sobi programm kõigile ühtviisi hästi. Mõni töötaja vajab rohkem aega, teine soovib varem iseseisvalt tegutseda. Seetõttu otsustati lähtuda iga töötaja individuaalsetest {{g11}} ja programmi vastavalt kohandada. Maret leiab, et tal on nüüd piisavalt enesekindlust, et uute ülesannetega iseseisvalt {{g12}}.",
+      "text": "Pärast katseaja lõppu küsiti uutelt töötajatelt, milline programmi osa aitas neil tööga harjuda ehk millest oli kõige rohkem {{g10}}. Enamik vastanutest hindas võimalust rääkida oma raskustest, ilma et neid oleks kohe halvaks töötajaks peetud. Personalijuhi sõnul ei sobi programm kõigile ühtviisi hästi. Mõni töötaja vajab rohkem aega, teine vähem juhendamist. Seetõttu otsustati lähtuda iga töötaja individuaalsetest {{g11}} ja programmi vastavalt kohandada. Maret leiab, et tal on nüüd piisavalt enesekindlust, et uute ülesannetega iseseisvalt {{g12}}, ilma et ta peaks iga sammu juures abi küsima..",
       "gaps": [
         {
           "id": "g10",
@@ -246,14 +246,14 @@
             "kasu"
           ],
           "options": [
-            "võlga",
+            "kahju",
             "vaeva",
             "kasu",
             "koormust"
           ],
           "explanation": {
-            "et": "Järgnev lause kirjeldab seda, mida töötajad programmis hindasid. Millestki kasu olema tähendab, et miski aitab või toetab. Võlg, vaev ja koormus ei väljenda siin positiivset mõju.",
-            "ru": "Следующее предложение описывает, что сотрудники ценили в программе. Millestki kasu olema — приносить пользу. Võlg (долг), vaev (усилие) и koormus (нагрузка) не выражают здесь положительного эффекта."
+            "et": "Küsimus täpsustab, mis aitas töötajal tööga harjuda, seega küsitakse kasu kohta. Kahju on vastupidine, vaev ja koormus väljendavad pingutust, mitte abi.",
+            "ru": "Вопрос уточняет, что помогло привыкнуть к работе, поэтому речь о пользе. Kahju — вред, vaev и koormus обозначают усилие или нагрузку, а не помощь."
           },
           "references": [
             {
@@ -267,14 +267,14 @@
             "vajadustest"
           ],
           "options": [
-            "käskudest",
+            "ametikohtadest",
             "vajadustest",
-            "lubadustest",
-            "võlgadest"
+            "töötulemustest",
+            "töölepingutest"
           ],
           "explanation": {
-            "et": "Eelnevalt tuuakse näiteid erinevast abivajadusest ja iseseisvuse soovist. Programmi kohandatakse nende vajaduste, mitte käskude, lubaduste või võlgade põhjal.",
-            "ru": "Перед этим приведены примеры разной потребности в поддержке и самостоятельности. Программу адаптируют к этим потребностям, а не к приказам, обещаниям или долгам."
+            "et": "Eelnevalt võrreldakse seda, kui palju aega ja juhendamist eri inimesed vajavad. Need on individuaalsed vajadused. Ametikohad, töötulemused ega lepingutingimused pole selles lõigus kohandamise alus.",
+            "ru": "Перед этим сравнивается, сколько времени и наставничества нужно разным людям. Это индивидуальные потребности. Должности, результаты работы и трудовые договоры не названы основанием для адаптации программы."
           },
           "references": [
             {
@@ -289,13 +289,13 @@
           ],
           "options": [
             "toime tulla",
-            "alla anda",
-            "vahele jääda",
-            "kõrvale hoida"
+            "hiljaks jääda",
+            "hätta jääda",
+            "eksperimenteerida"
           ],
           "explanation": {
-            "et": "Millegagi toime tulema tähendab suutma midagi teha või olukorda lahendada. Maret tunneb end nüüd kindlamalt ja suudab ülesandeid täita; ülejäänud väljendid ei anna selles kontekstis sama mõtet.",
-            "ru": "Millegagi toime tulema — справляться с чем-либо. Теперь Марет увереннее и способна выполнять задания; остальные выражения не передают этот смысл."
+            "et": "Millegagi toime tulema tähendab suutma seda teha. Abi küsimise vajadus on vähenenud; hiljaks või hätta jäämine väljendaks raskust, eksperimenteerimine aga katsetamist, mitte tingimata ülesannete täitmist.",
+            "ru": "Millegagi toime tulema — справляться с чем-либо. Потребность в помощи уменьшилась; hiljaks jääma и hätta jääma означают опоздать или оказаться в затруднении, eksperimenteerima — экспериментировать, а не обязательно выполнить задание."
           },
           "references": [
             {
