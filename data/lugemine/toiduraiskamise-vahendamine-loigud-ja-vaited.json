@@ -1,0 +1,121 @@
+{
+  "id": "toiduraiskamise-vahendamine-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Kuidas vähendada toiduraiskamist kaupluses?",
+    "ru": "Как сократить пищевые отходы в магазине?"
+  },
+  "instruction": {
+    "et": "Loe väiteid ja teksti. Otsusta, millise tekstilõiguga (A–F) iga väide kokku sobib. Ühte lõiku võib valida mitu korda. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed. Harjutus jäljendab eksami ülesehitust, kuid ei ole ametlik Harno ülesanne ega autentne ajakirjandusartikkel.",
+    "ru": "Прочитайте утверждения и текст. Определите, какому абзацу (A–F) соответствует каждое утверждение. Один абзац можно выбрать несколько раз. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены. Упражнение воспроизводит структуру экзамена, но не является официальным заданием Harno или подлинной газетной статьёй."
+  },
+  "skill": "lugemine",
+  "topic": "raha-ja-majandus",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored learning text (GPT); independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Vähem toitu prügikasti",
+    "paragraphs": [
+      "Ühe toidukaupluse juhataja otsustas välja selgitada, miks jääb päeva lõpuks nii palju kaupa müümata. Kuu jooksul pandi kirja, millised tooted ja mis põhjusel müügilt kõrvaldati. Selgus, et eriti keeruline oli prognoosida värske leiva nõudlust. Näiteks telliti pühade eel tavalisest rohkem leiba, kuid paljud püsikliendid sõitsid sel ajal linnast ära. Seetõttu hakati tellimuste koostamisel arvestama ka varasemate pühade müügiandmetega.",
+      "Järgmisena muudeti allahindluste korraldust. Varem langetati hinda alles vahetult enne kaupluse sulgemist, kui ostjaid oli juba vähe. Nüüd märgistatakse tooted, mille säilivusaeg hakkab lõppema hommikul ning paigutatakse need eraldi riiulile. Juhataja sõnul polnud eesmärk müüa tingimata võimalikult odavalt, vaid anda klientidele rohkem aega ostu kavandamiseks. Riiuli juurde lisati ka selgitus, miks need tooted maksavad vähem.",
+      "Teatud osa müümata toidust antakse üle kohalikule heategevusühingule. Alguses tuli ühingu vabatahtlikul iga päev kauplusest uurida, kas midagi on üle jäänud. Nüüd saadab töötaja pärastlõunal ühingule nimekirja toodetest, mida saab õhtul ära viia. Nii on vabatahtlikel võimalik otsustada juba enne teele asumist, kas piisab sõiduautost või tuleb kasutada suuremat kaubikut.",
+      "Töötajate sõnul tekitas uus süsteem esialgu lisatööd. Kauba märgistamine ja üleandmiseks ettevalmistamine võttis rohkem aega, kui juhtkond oli arvestanud. Selle asemel et nõuda töötajatelt kiiremat tegutsemist, muudeti vahetuste korraldust. Õhtuse vahetuse töötajad alustavad nüüd veidi varem, et neil oleks võimalik osa ülesandeid täita koos päevase vahetuse kolleegidega. Nii ei pea keegi pärast tööpäeva lõppu kauemaks jääma.",
+      "Poole aasta pärast oli kaupluses äravisatava toidu kogus vähenenud. Juhataja ei pidanud seda siiski piisavaks, et hinnata muudatuste majanduslikku mõju. Arvesse tuleb võtta ka töötajate tööaega ning allahindlustega seotud saamata jäänud tulu. Seetõttu otsustati eraldi jälgida nii jäätmete kogust kui ka süsteemi rakendamise kulusid. Alles aasta lõpus kavatsetakse otsustada, kas muutused on end majanduslikult õigustanud.",
+      "Kaupluse kogemusest on huvitatud ka teised sama ettevõtte müügikohad. Juhataja soovitab neil alustada siiski enda jäätmete analüüsimisest, sest igas piirkonnas ostetakse erinevaid tooteid. Ühes poes võib üle jääda eelkõige leiba, teises aga köögivilju. Tema arvates tasub kogemusi jagada, kuid tellimuste ja allahindluste korraldus peab lähtuma konkreetse kaupluse vajadustest."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Tööülesannete täitmiseks muudeti eri vahetuste tööaja kattuvust.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: Õhtune vahetus alustab varem, et saaks osa tööst teha koos päevase vahetusega. Üheski teises lõigus ei käsitleta töötajate vahetuste korraldust.",
+            "ru": "Абзац D: Вечерняя смена начинается раньше, чтобы часть задач можно было выполнять вместе с дневной сменой. В других абзацах организация смен не рассматривается."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Varasemate sarnaste perioodide tulemusi hakati kasutama kauba tellimisel.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: Pühade ajal jäänud leiva ülejäägi tõttu hakati tellimisel arvestama varasemate pühade müügiandmetega. F räägib küll tellimustest, kuid mitte varasemate perioodide andmetest.",
+            "ru": "Абзац A: После выявления излишков хлеба в праздничный период при заказах стали учитывать данные о продажах за предыдущие праздники. В абзаце F тоже говорится о заказах, но не о данных прошлых периодов."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Säästetud toidu kogus üksi ei näita ettevõtte rahalist kasu.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: Juhataja rõhutab, et toidujäätmete vähenemise kõrval tuleb hinnata tööaega ja saamata jäänud tulu. Seega ei piisa üksnes jäätmete koguse mõõtmisest.",
+            "ru": "Абзац E: Руководитель подчёркивает, что наряду с сокращением отходов необходимо учитывать рабочее время и недополученный доход. Поэтому одного измерения количества отходов недостаточно."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Saadud teave võimaldab abistajatel valida sobiva transpordivahendi.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: Heategevusühing saab nimekirja enne sõitu ning saab selle põhjal valida sõiduauto või kaubiku. Teistes lõikudes ei käsitleta vabatahtlike transporti.",
+            "ru": "Абзац C: Благотворительная организация получает список до поездки и на его основе выбирает легковой автомобиль или фургон. В других абзацах транспорт волонтёров не обсуждается."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Soodushinnaga ostu tegemiseks jäetakse klientidele varasemast rohkem aega.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: Allahinnatud tooted märgistatakse hommikul, mitte vahetult enne sulgemist. See annab klientidele rohkem aega ostu kavandamiseks.",
+            "ru": "Абзац B: Уценённые товары маркируют утром, а не непосредственно перед закрытием. Это даёт покупателям больше времени для планирования покупки."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Ühes müügikohas toiminud lahendust ei soovitata teistesse muutmata üle kanda.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: Juhataja soovitab igal kauplusel lähtuda oma jäätmeanalüüsist ja kohalikust nõudlusest. A kirjeldab ühe kaupluse tellimusi, F aga annab soovituse teistele müügikohtadele.",
+            "ru": "Абзац F: Руководитель советует каждому магазину опираться на собственный анализ отходов и местный спрос. В абзаце A описаны заказы одного магазина, а в F даётся рекомендация другим торговым точкам."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Algne töökoormuse hinnang osutus liiga optimistlikuks.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: Märgistamine ja toidu üleandmiseks ettevalmistamine võttis rohkem aega, kui juhtkond oli arvestanud. Viiendas lõigus käsitletakse kulude edasist hindamist, mitte esialgset töökoormuse prognoosi.",
+            "ru": "Абзац D: Маркировка и подготовка продуктов к передаче занимали больше времени, чем рассчитывало руководство. В пятом абзаце обсуждается дальнейшая оценка затрат, а не первоначальный прогноз нагрузки."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Ostjatele selgitatakse ka tavahinnast erineva hinna põhjust.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: Allahinnatud toodete riiuli juurde lisati selgitus selle kohta, miks tooted maksavad vähem. Lõik E käsitleb allahindluste rahalist mõju ettevõttele, mitte ostjate teavitamist.",
+            "ru": "Абзац B: Возле полки с уценёнными товарами разместили объяснение, почему они стоят дешевле. В абзаце E обсуждается финансовое влияние скидок на предприятие, а не информирование покупателей."
+          }
+        }
+      ]
+    }
+  ]
+}
