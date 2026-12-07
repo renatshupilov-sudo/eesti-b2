@@ -11,7 +11,7 @@
     "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Сокращённое упражнение, а не полная часть экзамена; ситуации вымышлены, голос синтетический."
   },
   "skill": "kuulamine",
-  "topic": "too-ja-karjaar",
+  "topic": "transport",
   "level": "B2",
   "grammar": [],
   "source": {
@@ -79,7 +79,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Mis muutub rongireisil?",
+      "prompt": "Mis muutub laupäevase rongi puhul?",
       "options": [
         {
           "id": "a",
@@ -96,8 +96,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Väljumisaeg jääb samaks ja piletit ei pea vahetama. Muutub ainult perroon: esimese asemel väljub rong kolmandalt perroonilt.",
-        "ru": "Время отправления остаётся прежним, билет менять не нужно. Меняется только платформа: поезд отправится с третьей платформы вместо первой."
+        "et": "Väljumisaeg jääb samaks ja piletit ei pea vahetama. Muutub ainult perroon: esimese asemel väljub rong kolmandalt perroonilt. Pileti hinnast tekstis juttu ei ole.",
+        "ru": "Время отправления остаётся прежним, билет менять не нужно. Меняется только платформа: поезд отправится с третьей платформы вместо первой. О цене билета в тексте не говорится."
       }
     },
     {
@@ -110,7 +110,7 @@
         },
         {
           "id": "b",
-          "text": "Tellida see õhtul vastuvõtust."
+          "text": "Anda õhtul vastuvõtus oma soovist teada."
         },
         {
           "id": "c",
@@ -148,7 +148,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Mida muudetakse jalutuskäigul?",
+      "prompt": "Mis jalutuskäigu kavas muutub?",
       "options": [
         {
           "id": "a",

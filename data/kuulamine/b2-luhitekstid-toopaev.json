@@ -98,8 +98,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Koolitus algab pool tundi hiljem, koht jääb samaks.",
-        "ru": "Обучение начнётся на полчаса позже, место не меняется."
+        "et": "Koolitus algab pool tundi hiljem, kogunemiskoht jääb samaks. Osalejate nimekirja muutmisest juttu ei ole.",
+        "ru": "Обучение начнётся на полчаса позже, место сбора не меняется. Об изменении списка участников не говорится."
       }
     },
     {
@@ -108,7 +108,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Laadida see värbamisportaali."
+          "text": "Laadida see värbamisportaali üles."
         },
         {
           "id": "b",
@@ -121,8 +121,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Personaliosakond palub dokumendi portaali laadida.",
-        "ru": "Отдел кадров просит загрузить документ на портал."
+        "et": "Personaliosakond palub tõendi värbamisportaali üles laadida. E-kirjaga saadetud dokumente süsteem ei salvesta ja paberil toomisest juttu ei ole.",
+        "ru": "Отдел кадров просит загрузить справку на портал. Документы, отправленные по электронной почте, система не сохраняет, а о бумажном варианте речи нет."
       }
     },
     {
@@ -168,7 +168,7 @@
       "correct": "b",
       "explanation": {
         "et": "Taksosõitu hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumendi alusel hüvitatakse rongipiletit.",
-        "ru": "Такси оплачивают, только если общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. По документу о расходах возмещают билет на поезд."
+        "ru": "Расходы на такси возмещают, только если общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. По документу о расходах возмещают билет на поезд."
       }
     },
     {
