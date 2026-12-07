@@ -1,7 +1,8 @@
+import { prepareImport, serializeBackup, snapshot } from '../../src/services/storage/backup';
 import { describe, expect, it } from 'vitest';
 import { getWritingTask, writingTasks, countWords, wordBand } from '../../src/services/content/writingTasks';
 import { writingSamples } from '../../src/services/exam/writingSamples';
-import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, submit, remainingMs, WRITING_DURATION_MS, WRITING_SESSION_KEY } from '../../src/services/exam/writingSession';
+import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, submit, remainingMs, WRITING_DURATION_MS, WRITING_SESSION_KEY, WRITING_HISTORY_KEY } from '../../src/services/exam/writingSession';
 
 describe('writing exam', () => {
   it('provides a sample in the advisory word band for every writing task', () => {
@@ -65,5 +66,41 @@ describe('writing exam', () => {
     const s = startWriting(1000);
     localStorage.setItem(WRITING_SESSION_KEY, JSON.stringify({ ...s, taskIds: ['missing', s.taskIds[1]] }));
     expect(loadWriting(localStorage, 2000)).toBeNull();
+  });
+});
+
+describe('writing storage consistency', () => {
+  it('rejects the same malformed history rows on direct load and backup import', () => {
+    const valid = { startedAt: 1000, submittedAt: 2000, tasks: [
+      { id: 'historic-task-no-longer-in-pool', words: 140 },
+      { id: 'another-task', words: 0 },
+    ] };
+    const broken = [
+      { ...valid, startedAt: -1 },
+      { ...valid, submittedAt: 999 },
+      { ...valid, submittedAt: 9e15 },
+      { ...valid, tasks: [{ id: 'another-task', words: -1 }] },
+      { ...valid, tasks: [{ id: 'another-task', words: 1.5 }] },
+      { ...valid, tasks: [{ id: 'bad ID', words: 1 }] },
+      { ...valid, tasks: [{ id: 'another-task', words: '2' }] },
+      null,
+    ];
+    const raw = JSON.stringify([valid, ...broken]);
+    localStorage.setItem(WRITING_HISTORY_KEY, raw);
+    expect(writingHistory()).toEqual([valid]);
+    expect(localStorage.getItem(WRITING_HISTORY_KEY)).toBe(raw);
+    const preview = prepareImport(serializeBackup(snapshot()));
+    expect(JSON.parse(preview.entries[WRITING_HISTORY_KEY]!)).toEqual([valid]);
+    expect(preview.skipped).toContainEqual({ key: WRITING_HISTORY_KEY, count: broken.length });
+    expect(localStorage.getItem(WRITING_HISTORY_KEY)).toBe(raw);
+  });
+  it('rejects negative and out-of-range session timestamps without changing saved data', () => {
+    const s = startWriting(1000);
+    for (const startedAt of [-1, 8.64e15]) {
+      const raw = JSON.stringify({ ...s, startedAt, deadline: startedAt + WRITING_DURATION_MS });
+      localStorage.setItem(WRITING_SESSION_KEY, raw);
+      expect(loadWriting(localStorage, 0)).toBeNull();
+      expect(localStorage.getItem(WRITING_SESSION_KEY)).toBe(raw);
+    }
   });
 });
