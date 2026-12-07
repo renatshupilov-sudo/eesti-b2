@@ -1,0 +1,191 @@
+{
+  "id": "b2-monoloog-telefonipettused",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuidas ära tunda petukõnet",
+    "ru": "Как распознать мошеннический звонок"
+  },
+  "instruction": {
+    "et": "Kuula panga turvaspetsialisti esinemist. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте выступление специалиста банка по безопасности. Выберите один правильный ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "tehnoloogia",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-telefonipettused.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Turvaspetsialist"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere! Töötan panga turvaosakonnas ja räägin täna telefonipettustest, mida on viimasel ajal väga palju."
+      },
+      {
+        "speaker": "A",
+        "text": "Tüüpiline petukõne algab nii: helistaja tutvustab end pangatöötajana või politseinikuna ja ütleb, et teie kontol on märgatud kahtlast tegevust. Ta räägib kiiresti ja enesekindlalt ning jätab mulje, et raha päästmiseks tuleb tegutseda kohe."
+      },
+      {
+        "speaker": "A",
+        "text": "Seejärel palub petis teil öelda oma pangakaardi andmed või koodid või kinnitada telefonis mõni makse. Pidage meeles: pank ei küsi telefoni teel kunagi teie koode ega palu teil makset kinnitada. Kui keegi seda palub, on see kindel märk pettusest."
+      },
+      {
+        "speaker": "A",
+        "text": "Petised on muutunud osavamaks. Vahel võite telefoni ekraanil näha isegi panga õiget numbrit, sest helistaja numbrit on võimalik võltsida. Seepärast ei saa numbri järgi otsustada, kas kõne on ehtne."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida teha, kui saate sellise kõne? Lõpetage kõne viisakalt, aga kindlalt. Ärge avage ühtegi linki, mis teile pärast kõnet saadetakse. Kui kahtlete, helistage ise panga numbrile, mis on kirjas teie pangakaardi tagaküljel või panga kodulehel."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui olete andmed juba andnud, ärge häbenege abi küsida. Pettuse ohvriks võib langeda igaüks, ka haritud ja ettevaatlik inimene. Võtke kohe pangaga ühendust, et kaart ja internetipanga ligipääs sulgeda, ja teatage juhtunust politseile. Mida kiiremini tegutsete, seda suurem on võimalus raha tagasi saada."
+      },
+      {
+        "speaker": "A",
+        "text": "Lõpetuseks palun rääkige sellest oma vanemate ja vanavanematega. Paljud eakad ei tea neist pettustest ja just nemad on petiste peamine sihtmärk."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "5e369f97ea52c4eeed0698351dd2a949a5457a88a8efb51e4906447fbd99435c",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "d45fd6a7843ca7d70f1ad8d70da59b1f7d5737cad0c875110e7c30689b414db2",
+    "configSha256": "1e91ffde3e4a352741cf93bbe51a80e2d18ee402d43de6fad97dbcfe1c0902be"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas petis tavaliselt kõnet alustab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta pakub kliendile soodsat laenu."
+        },
+        {
+          "id": "b",
+          "text": "Ta väidab, et kontoga on probleem."
+        },
+        {
+          "id": "c",
+          "text": "Ta teatab, et klient on võitnud loosimisel auhinna."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Helistaja ütleb, et kontol on märgatud kahtlast tegevust.",
+        "ru": "Звонящий говорит, что на счёте замечена подозрительная активность."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida pank telefoni teel kunagi ei küsi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kliendi nime ja sünnikuupäeva."
+        },
+        {
+          "id": "b",
+          "text": "Koode ega makse kinnitamist."
+        },
+        {
+          "id": "c",
+          "text": "Sobivat aega kohtumiseks."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Pank ei küsi telefoni teel kunagi koode ega palu makset kinnitada; kui keegi seda palub, on see kindel märk pettusest.",
+        "ru": "Банк никогда не спрашивает по телефону коды и не просит подтвердить платёж; если об этом просят, это верный признак мошенничества."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks ei saa kõne ehtsust helistaja numbri järgi hinnata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pangad kasutavad klientidele helistamiseks varjatud numbreid."
+        },
+        {
+          "id": "b",
+          "text": "Ekraanil näidatav number võib olla võlts."
+        },
+        {
+          "id": "c",
+          "text": "Petised helistavad välismaalt."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Numbrit saab võltsida, nii et ekraanil võib näha isegi panga õiget numbrit.",
+        "ru": "Номер звонящего можно подделать, поэтому на экране может высветиться даже настоящий номер банка."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida soovitatakse teha, kui kõne tundub kahtlane?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vastata küsimustele ettevaatlikult."
+        },
+        {
+          "id": "b",
+          "text": "Helistada ise panga ametlikule numbrile."
+        },
+        {
+          "id": "c",
+          "text": "Avada saadetud link ja kontrollida seal oma andmeid."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Õige number on kaardi tagaküljel või panga kodulehel.",
+        "ru": "Правильный номер есть на обороте карты или на сайте банка."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida teha, kui andmed on juba petisele antud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oodata paar päeva ja jälgida, kas kontolt kaob raha."
+        },
+        {
+          "id": "b",
+          "text": "Pangale kiiresti teada anda."
+        },
+        {
+          "id": "c",
+          "text": "Vahetada telefoninumbrit."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tuleb kohe pangaga ühendust võtta, kaart sulgeda ja juhtunust politseile teatada.",
+        "ru": "Нужно сразу связаться с банком, заблокировать карту и сообщить о случившемся в полицию."
+      }
+    }
+  ]
+}
