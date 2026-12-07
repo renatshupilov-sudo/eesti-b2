@@ -1,0 +1,309 @@
+{
+  "id": "rahvajooks-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Esimene rahvajooks väikelinnas",
+    "ru": "Первый народный забег в маленьком городе"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "sport",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühe väikelinna spordiklubi otsustas eelmisel kevadel {{g1}} linna esimese rahvajooksu, mis oleks mõeldud nii kogenud jooksjatele kui ka algajatele. Klubi juhataja Liis tunnistas, et alguses {{g2}} meeskonnal kogemusi suurürituste korraldamisel. Seetõttu küsiti nõu naaberlinna kolleegidelt, kellel oli sarnase võistluse korraldamisest juba kümne aasta {{g3}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "korraldada"
+          ],
+          "options": [
+            "sooritada",
+            "korraldada",
+            "läbida",
+            "võita"
+          ],
+          "explanation": {
+            "et": "Jooksu korraldama tähendab ürituse ette valmistama ja läbi viima. Sooritama, läbima ja võitma kirjeldavad jooksja, mitte klubi tegevust.",
+            "ru": "Jooksu korraldama — организовать забег. Sooritama, läbima, võitma описывают действия бегуна, а не клуба."
+          },
+          "references": [
+            {
+              "sonaveeb": "korraldama"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "puudus"
+          ],
+          "options": [
+            "leidus",
+            "jätkus",
+            "puudus",
+            "tekkis"
+          ],
+          "explanation": {
+            "et": "Lause „Seetõttu küsiti nõu“ näitab, et kogemusi ei olnud: kogemusi puudus. Leiduma, jätkuma ja tekkima tähendaksid vastupidist.",
+            "ru": "«Seetõttu küsiti nõu» показывает, что опыта не было: kogemusi puudus. Leidus, jätkus, tekkis дают противоположный смысл."
+          },
+          "references": [
+            {
+              "sonaveeb": "puuduma"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "kogemus"
+          ],
+          "options": [
+            "harjumus",
+            "kohustus",
+            "kogemus",
+            "ülesanne"
+          ],
+          "explanation": {
+            "et": "Kümne aasta kogemus tähendab, et naabrid olid võistlust juba kaua korraldanud ja oskasid nõu anda. Harjumus, kohustus ja ülesanne ei selgita, miks neilt nõu küsiti.",
+            "ru": "Kümne aasta kogemus — десятилетний опыт, поэтому у соседей и спросили совета. Остальные варианты этого не объясняют."
+          },
+          "references": [
+            {
+              "sonaveeb": "kogemus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Kõige rohkem aega {{g4}} raja planeerimisele. Rada pidi olema piisavalt lai, et sajad jooksjad ei {{g5}} stardis üksteisele jalgu. Samas ei tohtinud kesklinna tänavad olla liikluseks liiga kaua {{g6}}, sest muidu oleksid kannatanud kohalikud poed ja bussiliinid.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kulus"
+          ],
+          "options": [
+            "jäi",
+            "kulus",
+            "tuli",
+            "kadus"
+          ],
+          "explanation": {
+            "et": "Aega kulub millelegi tähendab, et selle tegemiseks läheb aega. Jääma, tulema ja kaduma ei moodusta alaleütleva käändega seda tähendust.",
+            "ru": "Aega kulub millelegi — на что-то уходит время. Jääma, tulema, kaduma не дают этого значения."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuluma"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "jääks"
+          ],
+          "options": [
+            "käiks",
+            "jääks",
+            "läheks",
+            "saaks"
+          ],
+          "explanation": {
+            "et": "Kellelegi jalgu jääma on püsiväljend: segama, ees olema. Teiste verbidega seda väljendit ei ole.",
+            "ru": "Kellelegi jalgu jääma — путаться под ногами, мешать. С другими глаголами такого выражения нет."
+          },
+          "references": [
+            {
+              "sonaveeb": "jalgu jääma"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "suletud"
+          ],
+          "options": [
+            "ehitatud",
+            "suletud",
+            "valgustatud",
+            "puhastatud"
+          ],
+          "explanation": {
+            "et": "Jooksu ajaks suletakse tänavad liikluseks; kõrvallause poodidest ja bussidest näitab, et pikk sulgemine oleks kahjulik. Teised osalised ei seostu liikluse takistamisega.",
+            "ru": "Улицы закрывают для движения; придаточное про магазины и автобусы указывает именно на это. Другие причастия не связаны с перекрытием движения."
+          },
+          "references": [
+            {
+              "sonaveeb": "sulgema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "leidmine"
+          ],
+          "options": [
+            "palkamine",
+            "leidmine",
+            "kaotamine",
+            "tasustamine"
+          ],
+          "explanation": {
+            "et": "Järgmised laused räägivad, kui palju abilisi oli vaja ja kust nad lõpuks tulid: probleem oli nende leidmine. Vabatahtlikke ei palgata ega tasustata, kaotamine ei sobi sisuga.",
+            "ru": "Дальше говорится, сколько помощников нужно и откуда они пришли: проблема была в поиске (leidmine). Волонтёров не нанимают и им не платят."
+          },
+          "references": [
+            {
+              "sonaveeb": "leidma"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "jagaksid"
+          ],
+          "options": [
+            "koguksid",
+            "jagaksid",
+            "kuivataksid",
+            "peidaksid"
+          ],
+          "explanation": {
+            "et": "Joogipunktis jagatakse jooksjatele vett. Koguma, kuivatama ja peitma ei sobi joogipunkti ülesandega.",
+            "ru": "В пункте питья воду раздают бегунам (jagama). Koguma, kuivatama, peitma не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "jagama"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "tunnustust"
+          ],
+          "options": [
+            "karistust",
+            "tunnustust",
+            "hoiatust",
+            "keeldu"
+          ],
+          "explanation": {
+            "et": "Vabatahtlikku tööd tunnustatakse; karistus, hoiatus ja keeld oleksid hea teo eest loogikavastased.",
+            "ru": "За волонтёрскую работу получают признание (tunnustust); наказание, предупреждение и запрет нелогичны."
+          },
+          "references": [
+            {
+              "sonaveeb": "tunnustus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Jooksupäeval {{g10}} stardijoonele üle kaheksasaja osaleja, mis ületas korraldajate ootusi kaks korda. Mitmed osalejad kiitsid hiljem eelkõige sõbralikku {{g11}} ja hästi märgistatud rada. Klubi on juba {{g12}} järgmise aasta jooksu kuupäeva, et huvilised saaksid aegsasti treenima hakata.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kogunes"
+          ],
+          "options": [
+            "lahkus",
+            "kogunes",
+            "eraldus",
+            "kaotas"
+          ],
+          "explanation": {
+            "et": "Stardijoonele koguneb palju inimesi. Lahkuma ja eralduma tähendavad vastupidist liikumist, kaotama ei sobi ei vormilt ega sisult.",
+            "ru": "На старт собираются (kogunema). Lahkuma, eralduma — противоположное движение, kaotama не подходит."
+          },
+          "references": [
+            {
+              "sonaveeb": "kogunema"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "õhkkonda"
+          ],
+          "options": [
+            "tõusu",
+            "õhkkonda",
+            "vigastust",
+            "lõppu"
+          ],
+          "explanation": {
+            "et": "Sõbralik õhkkond on ürituse meeleolu, mida osalejad kiidavad. Sõbralik tõus, vigastus või lõpp ei ole loomulikud ühendid.",
+            "ru": "Sõbralik õhkkond — дружелюбная атмосфера. Остальные сочетания неестественны."
+          },
+          "references": [
+            {
+              "sonaveeb": "õhkkond"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "kinnitanud"
+          ],
+          "options": [
+            "kahetsenud",
+            "kinnitanud",
+            "lõpetanud",
+            "keelanud"
+          ],
+          "explanation": {
+            "et": "Kuupäeva kinnitama tähendab seda lõplikult määrama; kõrvallause „et huvilised saaksid aegsasti treenima hakata“ toetab seda. Teised verbid ei sobi.",
+            "ru": "Kuupäeva kinnitama — утвердить дату; придаточное о тренировках это подтверждает. Остальные глаголы не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinnitama"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
