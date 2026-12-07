@@ -3,6 +3,18 @@ import { normalizeAnswer } from '../../engine/normalize';
 
 const key = (text: string) => normalizeAnswer(text, { caseSensitive: false });
 
+// LINT-003: common absolute wording that may give away a distractor.
+// Explicit forms rather than stems: e.g. igav and kõikuma are not markers.
+const ABSOLUTE_MARKERS = [
+  'kõik', 'kõigi', 'kõigis', 'kõigil', 'kõigile', 'kõigist',
+  'iga', 'igal', 'igas', 'igast', 'ainult', 'üksnes', 'alati',
+  'mitte kunagi', 'täielikult', 'ainuke', 'ainus',
+] as const;
+const absolutePattern = new RegExp(
+  '(?<![\\p{L}\\p{M}\\p{N}_])(?:' + ABSOLUTE_MARKERS.join('|') + ')(?![\\p{L}\\p{M}\\p{N}_])', 'u',
+);
+const hasAbsoluteMarker = (text: string) => absolutePattern.test(key(text));
+
 /** A gap starts a sentence only at the beginning of its text or after . ! ?.
  * Whitespace is ignored; semicolons, colons and commas are not boundaries.
  * Ignore options starting with uncased characters (numbers, punctuation).
@@ -56,15 +68,28 @@ export function lintOptions(ex: Exercise): { errors: string[]; warnings: string[
   } else if (ex.type === 'multiple-choice') {
     let longest = 0;
     let shortest = 0;
+    let markedWrong = 0, wrongTotal = 0, markedCorrect = 0, correctTotal = 0;
     for (const item of ex.items) {
       // Existing cross-check also validates option IDs and membership of the key.
       checkDuplicates(item.options.map(o => o.text), item.id);
       const correct = item.options.find(o => o.id === item.correct);
       const wrong = item.options.filter(o => o.id !== item.correct);
       countWrong(wrong.map(o => o.text));
+      wrongTotal += wrong.length;
+      markedWrong += wrong.filter(o => hasAbsoluteMarker(o.text)).length;
+      if (correct) {
+        correctTotal++;
+        if (hasAbsoluteMarker(correct.text)) markedCorrect++;
+      }
       const length = (s: string) => Array.from(key(s)).length;
       if (correct && wrong.length && wrong.every(o => length(correct.text) > length(o.text))) longest++;
       if (correct && wrong.length && wrong.every(o => length(correct.text) < length(o.text))) shortest++;
+    }
+    // Compare proportions, not raw counts: MC usually has more wrong options than keys.
+    // Count each option once even if it contains several markers.
+    if (markedWrong > 2 && correctTotal > 0 && markedWrong * correctTotal > markedCorrect * wrongTotal) {
+      warnings.push('absolute markers in distractors ' + markedWrong + '/' + wrongTotal
+        + ' versus correct options ' + markedCorrect + '/' + correctTotal + ' (LINT-003)');
     }
     if (ex.items.length && longest * 2 >= ex.items.length) {
       warnings.push('correct option is strictly longest in ' + longest + '/' + ex.items.length + ' questions (>=50%)');
