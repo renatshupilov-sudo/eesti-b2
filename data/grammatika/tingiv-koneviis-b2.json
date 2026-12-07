@@ -245,11 +245,11 @@
             "rikuks",
             "rikub",
             "oleks rikkunud",
-            "hakkaks rikkuma"
+            "rikkuvat"
           ],
           "explanation": {
-            "et": "Oleks rikkunud väljendab näilist minevikus toimunud tegevust, mis ei vasta tõenditele. Rikuks ja hakkaks rikkuma väljendaksid praegust või tulevast oletuslikku tegevust, kuid jutt on eelmisest õhtust.",
-            "ru": "Oleks rikkunud выражает мнимое действие в прошлом, противоречащее доказательствам. Rikuks и hakkaks rikkuma относились бы к гипотетическому действию сейчас или в будущем, но речь о предыдущем вечере."
+            "et": "Oleks rikkunud väljendab näilist minevikus toimunud tegevust, mis ei vasta tõenditele. Rikuks viitaks siin oletuslikule praegusele või tulevasele tegevusele, rikkuvat aga vahendatud väitele, mitte tagasivaatavale võrdlusele.",
+            "ru": "Oleks rikkunud выражает мнимое действие в прошлом, противоречащее доказательствам. Rikuks здесь относилось бы к гипотетическому действию сейчас или в будущем, а rikkuvat — к передаче чужого утверждения, а не к сравнению с прошлым."
           },
           "references": [
             {
