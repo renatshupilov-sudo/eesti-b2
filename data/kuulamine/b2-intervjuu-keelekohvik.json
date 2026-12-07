@@ -116,7 +116,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Soov teenida lisaraha."
+          "text": "Soome keele kursus, kus ta õppis."
         },
         {
           "id": "b",
@@ -162,7 +162,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Iga viga parandatakse kohe."
+          "text": "Õppijad parandavad üksteise vigu."
         },
         {
           "id": "b",
@@ -176,7 +176,7 @@
       "correct": "c",
       "explanation": {
         "et": "Kui mõte on arusaadav, lastakse inimesel rääkida.",
-        "ru": "Постоянные исправления лишают смелости."
+        "ru": "Если мысль понятна, человеку дают договорить."
       }
     },
     {
@@ -222,7 +222,7 @@
       "correct": "a",
       "explanation": {
         "et": "Plaanis on kohtumised õues, näiteks pargis.",
-        "ru": "Летом хотят встречаться в парке."
+        "ru": "Летом хотят попробовать встречаться на улице, например в парке."
       }
     }
   ]
