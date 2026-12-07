@@ -21,7 +21,7 @@
       "Teine muutus puudutas etenduste algusaega. Linnast kaugemal elavad külastajad pidid sageli lahkuma enne viimast stseeni, sest muidu oleksid nad jäänud viimasest bussist maha. Teater proovis mõnel argipäeval alustada tavalisest tund aega varem. Esialgu kardeti, et töölt tulijad ei jõua kohale, kuid katseõhtutel seda probleemi peaaegu ei tekkinud. Uut kellaaega ei rakendatud siiski kogu mängukavas: hiljem algavad etendused sobisid paremini neile, kelle tööpäev lõppes õhtul.",
       "Etenduse järel korraldati mõnikord kohtumine näitlejatega. Esimesel korral esitas küsimusi peamiselt väike seltskond, kes tundis teatrit hästi. Teised kuulasid vaikides. Arutelu juht otsustas järgmisel kohtumisel jagada külastajatele paberilehed, millele võis kirjutada oma küsimuse nime lisamata. Nii jõudsid vestlusse ka mõtted inimestelt, kes ei tahtnud suure saali ees sõna võtta. Näitlejad said muu hulgas teada, et mõnda laval kasutatud sümbolit oli publik mõistnud hoopis teisiti, kui lavastaja oli kavatsenud.",
       "Teatri töötajad püüdsid muuta külastamise mugavamaks ka kuulmisraskustega inimestele. Mõnel etendusel kuvati laval räägitud teksti ekraanile. Esimestel katsetel ilmnes, et esiridades istujad pidid teksti jälgimiseks pidevalt pead tõstma. Lahenduse täiustamisel kutsuti proovi inimesed, kes kavatsesid uut võimalust ise kasutama hakata. Nende tähelepanekute põhjal muudeti ekraani kõrgust ja teksti suurust. Üks tehnik märkis, et seadmete ostmisest üksi ei piisa, kui nende paigutus ei vasta vaatajate vajadustele.",
-      "Kohalik ettevõte pakkus teatrile toetust tingimusel, et osa piletitest jagatakse õpilastele. Teater palus koolidel mitte valida osalejaid hinnete järgi. Selle asemel eelistati noori, kes ei olnud varem kutselise teatri etendusel käinud. Õpetajatele anti võimalus klassis lavastuse teemast rääkida, kuid pärast külastust ei nõutud õpilastelt kirjalikku analüüsi. Korraldajad soovisid, et esimene teatrikogemus ei tunduks järjekordse kohustusliku koolitööna.",
+      "Kohalik ettevõte pakkus teatrile toetust tingimusel, et osa piletitest jagatakse õpilastele tasuta. Teater palus koolidel mitte valida osalejaid hinnete järgi. Selle asemel eelistati noori, kes ei olnud varem kutselise teatri etendusel käinud. Õpetajatele anti võimalus klassis lavastuse teemast rääkida, kuid pärast külastust ei nõutud õpilastelt kirjalikku analüüsi. Korraldajad soovisid, et esimene teatrikogemus ei tunduks järjekordse kohustusliku koolitööna.",
       "Hooaja lõpus kogus teater andmeid selle kohta, kui sageli tulid esmakülastajad mõne kuu jooksul tagasi. Piletimüügi kasv üksi ei näidanud juhtkonna arvates, kas teater oli jõudnud uute huvilisteni: sama inimene võis osta mitu piletit. Tagasisides küsiti ka, kas külastaja oleks valmis järgmine kord ise etenduse valima. Järgmiseks hooajaks otsustati säilitada need lahendused, mis aitasid inimestel teatris käimist oma harjumuseks muuta, mitte piirduda ühekordse tasuta külastusega."
     ]
   },
@@ -31,7 +31,7 @@
       "statements": [
         {
           "id": "s1",
-          "text": "Teenuse kasutajate praktiline kogemus mõjutas tehnilise varustuse paigutust.",
+          "text": "Tulevaste vaatajate soovituste järgi muudeti abivahendi asukohta.",
           "paragraph": 4,
           "explanation": {
             "et": "Lõik D: „Nende tähelepanekute põhjal muudeti ekraani kõrgust ja teksti suurust.“ Kasutajate soovituste järgi muudeti ekraani asukohta ja kirja mõõtmeid.",
@@ -61,8 +61,8 @@
           "text": "Võimalus jääda tundmatuks aitas kaasata seni passiivseid vestluskaaslasi.",
           "paragraph": 3,
           "explanation": {
-            "et": "Lõik C: „Nii jõudsid vestlusse ka mõtted inimestelt, kes ei tahtnud suure saali ees sõna võtta.“ Nimeta küsimused võimaldasid ka tagasihoidlikel külastajatel arutelus osaleda.",
-            "ru": "Абзац C: «Nii jõudsid vestlusse ka mõtted inimestelt, kes ei tahtnud suure saali ees sõna võtta.» В обсуждение вошли мысли тех, кто не хотел выступать перед большим залом: вопросы можно было подавать анонимно."
+            "et": "Lõik C: „Arutelu juht otsustas järgmisel kohtumisel jagada külastajatele paberilehed, millele võis kirjutada oma küsimuse nime lisamata.“ Nimeta küsimused võimaldasid ka tagasihoidlikel külastajatel arutelus osaleda.",
+            "ru": "Абзац C: «Arutelu juht otsustas järgmisel kohtumisel jagada külastajatele paberilehed, millele võis kirjutada oma küsimuse nime lisamata.» Ведущий предложил писать вопросы без указания имени, чтобы включить в обсуждение тех, кто не хотел выступать публично."
           }
         },
         {
@@ -94,10 +94,10 @@
         },
         {
           "id": "s8",
-          "text": "Noortelt ei oodatud külastuse järel kohustuslikku teksti koostamist.",
+          "text": "Õppeasutus ei pidanud pärast kultuurisündmust nõudma õpilastelt kirjalikku tööd.",
           "paragraph": 5,
           "explanation": {
-            "et": "Lõik E: „Õpetajatele anti võimalus klassis lavastuse teemast rääkida, kuid pärast külastust ei nõutud õpilastelt kirjalikku analüüsi.“ Elamust ei muudetud hinnatavaks kirjalikuks ülesandeks.",
+            "et": "Lõik E: „Õpetajatele anti võimalus klassis lavastuse teemast rääkida, kuid pärast külastust ei nõutud õpilastelt kirjalikku analüüsi.“ Pärast teatris käimist ei pidanud õpilased kohustuslikku kirjalikku tööd tegema.",
             "ru": "Абзац E: «Õpetajatele anti võimalus klassis lavastuse teemast rääkida, kuid pärast külastust ei nõutud õpilastelt kirjalikku analüüsi.» Учителям предложили обсудить тему спектакля, но письменного анализа после посещения от учеников не требовали."
           }
         }
