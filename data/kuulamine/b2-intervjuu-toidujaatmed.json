@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-toidujaatmed.mp3",
@@ -88,7 +88,13 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "978328e7a4471797450918f63b36ca816ab039be47e0c3785be67c422ef5f505"
+    "scriptSha256": "978328e7a4471797450918f63b36ca816ab039be47e0c3785be67c422ef5f505",
+    "generatedAt": "2026-12-06",
+    "audioSha256": "a26041db67ff1b4f62a6e3f19dafb0f15ec29a6eb11501d79781c1a72842dcdf",
+    "configSha256": "7271f8c4a79ae69b95a9940b22590f5d0dc40b55115e8991db6fb481b713aeeb",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "a26041db67ff1b4f62a6e3f19dafb0f15ec29a6eb11501d79781c1a72842dcdf"
   },
   "items": [
     {

@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-vabatahtlikud.mp3",
@@ -94,7 +94,13 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "6bf3b66905bbb46840e17ee96f3b6cf94ab4716355800dcd810d2dc5483a4ea8"
+    "scriptSha256": "6bf3b66905bbb46840e17ee96f3b6cf94ab4716355800dcd810d2dc5483a4ea8",
+    "generatedAt": "2026-12-06",
+    "audioSha256": "d1abaccdbba9ea1ad33ba58f33726e90da22dd17088da280224b02185d726fe9",
+    "configSha256": "d27b99f66e7ea2b54724d18951ba19edcec8d2ccfc47dec714852aa200326515",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "d1abaccdbba9ea1ad33ba58f33726e90da22dd17088da280224b02185d726fe9"
   },
   "items": [
     {
