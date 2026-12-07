@@ -7,8 +7,8 @@
     "ru": "Как подготовиться к шторму"
   },
   "instruction": {
-    "et": "Kuula päästeteenistuse spetsialisti nõuandeid. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте советы специалиста спасательной службы. Выберите один правильный ответ на каждый вопрос."
+    "et": "Kuula päästeteenistuse spetsialisti nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Ilmaprognoos on väljamõeldud ja see ei ole päris tormihoiatus.",
+    "ru": "Прослушайте советы специалиста спасательной службы. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Прогноз погоды вымышлен, это не настоящее штормовое предупреждение."
   },
   "skill": "kuulamine",
   "topic": "keskkond",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. BLOCKED: script line on water must be corrected to 3 l per person per day (olevalmis.ee/elektrikatkestus), re-recorded on the PC and listened to again before publishing."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-tormihoiatus.mp3",
@@ -74,7 +74,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Miks võib tormi ajal elekter ära minna?",
+      "prompt": "Miks võib spetsialisti sõnul tormi ajal elekter ära minna?",
       "options": [
         {
           "id": "a",
@@ -91,8 +91,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Tuul võib murda puid elektriliinidele.",
-        "ru": "Ветер может повалить деревья на линии электропередачи."
+        "et": "Spetsialist ütleb, et tuul võib murda puid elektriliinidele. Elektrijaamade väljalülitamisest ega võrgu ülekoormusest ta ei räägi.",
+        "ru": "Специалист говорит, что ветер может повалить деревья на линии электропередачи. Об отключении электростанций или перегрузке сети речи нет."
       }
     },
     {
@@ -101,7 +101,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Värsket liha ja kala."
+          "text": "Värsket liha ja kala, mida saab sügavkülmas hoida."
         },
         {
           "id": "b",
@@ -109,13 +109,13 @@
         },
         {
           "id": "c",
-          "text": "Toitu, mis säilib ka külmikuta."
+          "text": "Toitu, mis ei vaja külmikut ega kuumutamist."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Soovitatakse toiduaineid, mida ei pea külmkapis hoidma ega kuumutama, näiteks konserve, leiba ja pähkleid.",
-        "ru": "Советуют продукты, которые не нужно хранить в холодильнике или разогревать, например консервы, хлеб и орехи."
+        "et": "Soovitatakse toitu, mida ei pea külmkapis hoidma ega kuumutama, näiteks konserve, leiba ja pähkleid. Värske liha ja kala vajavad külma. Toit, mida tuleb kuumutada, ilma elektrita ei sobi.",
+        "ru": "Советуют продукты, которые не нужно хранить в холодильнике или разогревать, например консервы, хлеб и орехи. Свежему мясу и рыбе нужен холод, а еда, которую надо разогревать, без электричества не подходит."
       }
     },
     {
@@ -137,13 +137,13 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Mastide akud tühjenevad.",
-        "ru": "Аккумуляторы вышек связи разряжаются."
+        "et": "Spetsialist ütleb, et elektrikatkestuse ajal tühjenevad sidemastide akud. Sellest, et liiga palju inimesi helistab või tuul murrab maste, ta ei räägi.",
+        "ru": "Специалист говорит, что во время отключения электричества разряжаются аккумуляторы вышек связи. О том, что звонит слишком много людей или ветер ломает вышки, речи нет."
       }
     },
     {
       "id": "q4",
-      "prompt": "Mida peate tegema, kui näete maas elektriliini?",
+      "prompt": "Mida tuleb teha, kui näete maas elektriliini?",
       "options": [
         {
           "id": "a",
@@ -160,13 +160,13 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Juhtme lähedale minna ei tohi, sest ka maas lebav juhe võib olla pinge all. Tuleb helistada hädaabinumbril.",
-        "ru": "К проводу подходить нельзя: даже лежащий на земле провод может быть под напряжением. Нужно позвонить по номеру 112."
+        "et": "Mahakukkunud elektriliini lähedale minna ei tohi, sest ka maas lebav juhe võib olla pinge all. Tuleb kohe helistada hädaabinumbril 112. Juhet teelt lükata ega lihtsalt elektri tagasitulekut oodata ei tohi.",
+        "ru": "К упавшей линии электропередачи подходить нельзя: даже лежащий на земле провод может быть под напряжением. Нужно сразу позвонить по номеру 112. Отодвигать провод или просто ждать, пока дадут свет, нельзя."
       }
     },
     {
       "id": "q5",
-      "prompt": "Millal saavad inimesed spetsialisti sõnul sageli vingumürgituse?",
+      "prompt": "Millises olukorras hoiatab spetsialist vingumürgituse ohu eest?",
       "options": [
         {
           "id": "a",
@@ -183,8 +183,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kui elekter on ära, kütavad inimesed tavalisest rohkem ja just siis saavad paljud vingumürgituse.",
-        "ru": "Чаще всего отравляются угарным газом, когда нет электричества и люди топят больше обычного."
+        "et": "Spetsialist ütleb, et igal talvel saab mitu inimest vingumürgituse just siis, kui elekter on ära ja inimesed kütavad tavalisest rohkem. Puhas korsten on hoopis ohutuse tingimus ja harvemast kütmisest ta ei räägi.",
+        "ru": "Специалист говорит, что каждую зиму несколько человек отравляются угарным газом именно тогда, когда нет электричества и люди топят больше обычного. Чистый дымоход, наоборот, условие безопасности, а о более редкой топке речи нет."
       }
     }
   ]

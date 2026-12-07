@@ -7,8 +7,8 @@
     "ru": "Семья переезжает в Тарту"
   },
   "instruction": {
-    "et": "Kuula kahe tuttava vestlust. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте разговор двух знакомых. Выберите один правильный ответ на каждый вопрос."
+    "et": "Kuula kahe tuttava vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте разговор двух знакомых. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "igapaevaelu",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-kolimine.mp3",
@@ -104,7 +104,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Miks pere Tartusse kolib?",
+      "prompt": "Miks Rasmuse pere Tartusse kolib?",
       "options": [
         {
           "id": "a",
@@ -112,17 +112,17 @@
         },
         {
           "id": "b",
-          "text": "Abikaasa sai seal uue töö."
+          "text": "Rasmuse abikaasa sai seal uue töö."
         },
         {
           "id": "c",
-          "text": "Tartus on korterid odavamad."
+          "text": "Tartus on korterid tunduvalt odavamad."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Rasmuse naine sai Tartu ülikoolis teaduri koha.",
-        "ru": "Жена Расмуса получила должность исследователя в Тартуском университете."
+        "et": "Rasmuse naine sai Tartu ülikoolis teaduri koha. Laste soovist või korterite hindadest kolimise põhjusena juttu ei ole; poeg oli kolimise pärast hoopis pahane.",
+        "ru": "Жена Расмуса получила должность исследователя в Тартуском университете. О желании детей или ценах на квартиры как причине переезда речи нет; сын, наоборот, был недоволен переездом."
       }
     },
     {
@@ -131,7 +131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sealt oleks lastel olnud kooli liiga pikk tee."
+          "text": "Sealt oleks lastel olnud kooliteel kaks bussivahetust."
         },
         {
           "id": "b",
@@ -144,13 +144,13 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Omanik tahtis kolme kuu üüri ette ja suurt tagatisraha.",
-        "ru": "Владелец хотел плату за три месяца вперёд и ещё большой залог, а такой суммы сразу у семьи нет."
+        "et": "Kolmas korter oli suur, valgusküllane ja kooli lähedal, kuid omanik tahtis kolme kuu üüri ette ja suurt tagatisraha. Ebamugav koolitee oli esimese ja pimedus teise korteri probleem.",
+        "ru": "Третья квартира была большой, светлой и рядом со школой, но владелец хотел плату за три месяца вперёд и большой залог. Неудобная дорога в школу была проблемой первой квартиры, а темнота — второй."
       }
     },
     {
       "id": "q3",
-      "prompt": "Kus hakkab pere alguses elama?",
+      "prompt": "Kus kavatseb pere alguses elada?",
       "options": [
         {
           "id": "a",
@@ -167,8 +167,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Naise töökoht ehk ülikool pakub esimeseks pooleks aastaks külalisteadlaste korterit.",
-        "ru": "Университет, где будет работать жена, предоставляет на первые полгода квартиру для приглашённых учёных."
+        "et": "Pere plaanib esimese poolaasta elada külalisteadlaste korteris, mida pakub naise töökoht ehk ülikool. Kolmanda korteri puhul oleks tulnud korraga maksta liiga suur summa ja esimene asus kesklinnast liiga kaugel.",
+        "ru": "Семья планирует первые полгода жить в квартире для приглашённых учёных, которую предоставляет место работы жены, то есть университет. За третью квартиру нужно было сразу заплатить слишком большую сумму, а первая была слишком далеко от центра."
       }
     },
     {
@@ -177,7 +177,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta on endiselt pahane, sest sõbrad jäävad Tallinna."
+          "text": "Ta on sama pahane kui alguses."
         },
         {
           "id": "b",
@@ -185,13 +185,13 @@
         },
         {
           "id": "c",
-          "text": "Ta on kolimisega nüüdseks rohkem leppinud."
+          "text": "Ta on kolimise mõttega paremini leppinud."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Alguses oli poeg väga pahane, kuid nüüd on ta veidi leebunud, sest Tartus on hea korvpalliklubi.",
-        "ru": "Сначала сын был очень недоволен, но теперь немного смягчился, потому что в Тарту есть хороший баскетбольный клуб."
+        "et": "Alguses oli poeg väga pahane, aga nüüd on ta veidi leebunud, sest Tartus on hea korvpalliklubi. Seega ei ole ta enam nii pahane kui alguses, kuid kolimist väga ootama ta ka ei hakanud; seikluseks peab seda tütar.",
+        "ru": "Сначала сын был очень недоволен, но теперь немного смягчился, потому что в Тарту есть хороший баскетбольный клуб. Значит, он уже не так сердит, но и с нетерпением переезда не ждёт; приключением переезд считает дочь."
       }
     },
     {
@@ -200,7 +200,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta teeb suurema osa tööst Tartust."
+          "text": "Ta teeb suurema osa tööst kaugtööna."
         },
         {
           "id": "b",
@@ -213,8 +213,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ülemus lubas, et ta võib enamasti kaugtööd teha ja Tallinnas käia ainult kord nädalas.",
-        "ru": "Начальник разрешил ему в основном работать удалённо и ездить в Таллинн только раз в неделю."
+        "et": "Ülemus lubas, et Rasmus võib enamasti kaugtööd teha ja Tallinnas käia ainult kord nädalas. Iga päev ta Tallinna ei sõida ja uut tööd ta ei otsi.",
+        "ru": "Начальник разрешил Расмусу в основном работать удалённо и ездить в Таллинн только раз в неделю. Каждый день он в Таллинн не ездит и новую работу не ищет."
       }
     }
   ]
