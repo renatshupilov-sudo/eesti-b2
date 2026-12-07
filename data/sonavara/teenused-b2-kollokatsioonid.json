@@ -107,8 +107,8 @@
             "väljastaks"
           ],
           "explanation": {
-            "et": "Klient peab tasuma õige arve. Arve esitamine, koostamine ja väljastamine on siin arve saatnud ettevõtte tegevused, mitte makse tegemine.",
-            "ru": "Клиент должен оплатить правильный счёт: arvet tasuma. Выставление, составление и выдача счёта здесь относятся к действиям компании, а не к оплате."
+            "et": "Klient peab tasuma õige arve. Arve esitamine, koostamine ja väljastamine on siin arve saatnud ettevõtte tegevused, mitte makse tegemine. Vorm tasuks on tingivas kõneviisis pärast palvet.",
+            "ru": "Клиент должен оплатить правильный счёт: arvet tasuma. Выставление, составление и выдача счёта здесь относятся к действиям компании, а не к оплате. Tasuks — форма условного наклонения в придаточном после просьбы."
           },
           "references": [
             {
@@ -137,7 +137,7 @@
             "pikendada"
           ],
           "explanation": {
-            "et": "Tähtaega pikendama tähendab andma töö lõpetamiseks rohkem aega. Järgima tähendab tähtajast kinni pidama, ületama sellest hilisemaks jääma ja kehtestama uut tähtaega määrama; siin soovitakse olemasolevat tähtaega kokkuleppel muuta.",
+            "et": "Tähtaega pikendama tähendab andma töö lõpetamiseks rohkem aega. Järgima tähendab tähtajast kinni pidama, ületama tähtajast hiljem lõpetama ja kehtestama uut tähtaega määrama; siin soovitakse olemasolevat tähtaega kokkuleppel muuta.",
             "ru": "Tähtaega pikendama — продлить срок. Järgima — соблюдать, ületama — выйти за пределы, kehtestama — установить; здесь хотят по согласованию продлить уже установленный срок."
           },
           "references": [
@@ -240,7 +240,7 @@
     },
     {
       "id": "i8",
-      "text": "Et vältida arusaamatusi, palus klient teenusepakkujal saata enne töö alustamist kirjaliku {{g8}} koos tööde ja hindade loeteluga.",
+      "text": "Enne kui klient otsustas, kas tellida remont, palus ta teenusepakkujal saata kirjaliku {{g8}} koos kavandatavate tööde ja hindade loeteluga.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -270,7 +270,7 @@
     },
     {
       "id": "i9",
-      "text": "Kliendi sõnul ei vastanud valminud töö kokkulepitud kvaliteedinõuetele, mistõttu palus ta töö uuesti teha ja puudused {{g9}}.",
+      "text": "Kliendi sõnul ei vastanud valminud töö kokkulepitud kvaliteedinõuetele. Ta palus töövõtjal puudused {{g9}}, et tulemus vastaks lepingule.",
       "grammar": [
         "pusiuhendid"
       ],
