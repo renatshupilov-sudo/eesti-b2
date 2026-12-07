@@ -7,11 +7,11 @@
     "ru": "Сообщения для путешественников"
   },
   "instruction": {
-    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord.",
-    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз."
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. Lühendatud harjutus, mitte täielik eksamiosa; olukorrad on väljamõeldud ja hääl on sünteetiline.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Сокращённое упражнение, а не полная часть экзамена; ситуации вымышлены, голос синтетический."
   },
   "skill": "kuulamine",
-  "topic": "too-ja-karjaar",
+  "topic": "transport",
   "level": "B2",
   "grammar": [],
   "source": {
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice. Audio revised; regenerate and verify the recording before publication."
+    "note": "Original fictional practice. Human listening recorded (Renat, 2026-12-07); independent linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-reisimine.mp3",
@@ -68,12 +68,18 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "5965c4d57b479173461a2c4cbb6b863b545b5003c9047fb9d84d376ee97dbc5b"
+    "scriptSha256": "5965c4d57b479173461a2c4cbb6b863b545b5003c9047fb9d84d376ee97dbc5b",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "b0ed0c35328fb5984b044a2061babd27393f1b1196b128cb59751af81cd782a1",
+    "configSha256": "678b25e369be819bf97c491ee8502cc2ee7166f2f3e51a04ed70b653c60c07b4",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "b0ed0c35328fb5984b044a2061babd27393f1b1196b128cb59751af81cd782a1"
   },
   "items": [
     {
       "id": "q1",
-      "prompt": "Mis muutub rongireisil?",
+      "prompt": "Mis muutub laupäevase rongi puhul?",
       "options": [
         {
           "id": "a",
@@ -90,8 +96,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Väljumisperroon.",
-        "ru": "Верный ответ: Väljumisperroon."
+        "et": "Väljumisaeg jääb samaks ja piletit ei pea vahetama. Muutub ainult perroon: esimese asemel väljub rong kolmandalt perroonilt. Pileti hinnast tekstis juttu ei ole.",
+        "ru": "Время отправления остаётся прежним, билет менять не нужно. Меняется только платформа: поезд отправится с третьей платформы вместо первой. О цене билета в тексте не говорится."
       }
     },
     {
@@ -100,21 +106,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Maksta lisatasu."
+          "text": "Maksta vastuvõtus lisatasu."
         },
         {
           "id": "b",
-          "text": "Esitada eelmisel õhtul tellimus."
+          "text": "Anda õhtul vastuvõtus oma soovist teada."
         },
         {
           "id": "c",
-          "text": "Saabuda söögisaali varem."
+          "text": "Tulla söögisaali enne selle avamist."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Esitada eelmisel õhtul tellimus.",
-        "ru": "Верный ответ: Esitada eelmisel õhtul tellimus."
+        "et": "Kaasa pakitud hommikusöök tuleb õhtul vastuvõtust tellida; piisab toa numbri ütlemisest. Hommikusöök sisaldub hinnas ja söögisaal on varahommikul veel kinni.",
+        "ru": "Завтрак с собой нужно заказать вечером на ресепшене, достаточно назвать номер комнаты. Завтрак включён в цену, а рано утром столовая ещё закрыта."
       }
     },
     {
@@ -142,7 +148,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Mida muudetakse jalutuskäigul?",
+      "prompt": "Mida jalutuskäigu kavas muudetakse?",
       "options": [
         {
           "id": "a",
@@ -159,31 +165,31 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Üht külastuskohta.",
-        "ru": "Верный ответ: Üht külastuskohta."
+        "et": "Vaateplatvormi asemel külastatakse raekoda; retke kestus ja alguspunkt ei muutu.",
+        "ru": "Вместо смотровой площадки посетят ратушу; длительность и место начала не меняются."
       }
     },
     {
       "id": "q5",
-      "prompt": "Milliseid busse muudatus puudutab?",
+      "prompt": "Mida busside sõiduplaani muudatus puudutab?",
       "options": [
         {
           "id": "a",
-          "text": "Kõiki õhtuseid busse."
+          "text": "Õhtuste busside väljumisaegu."
         },
         {
           "id": "b",
-          "text": "Tööpäevade varahommikusi busse."
+          "text": "Tööpäevade varahommikust bussi."
         },
         {
           "id": "c",
-          "text": "Nädalavahetuse busse."
+          "text": "Nädalavahetuse busside aegu."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tööpäevade varahommikusi busse.",
-        "ru": "Верный ответ: Tööpäevade varahommikusi busse."
+        "et": "Tööpäeviti varahommikune buss väljub kümme minutit varem. Õhtuste busside ajad jäävad samaks ja nädalavahetuse busse muudatus ei puuduta.",
+        "ru": "Ранний утренний автобус по будням будет отправляться на десять минут раньше. Время вечерних автобусов не меняется, автобусов выходного дня изменение не касается."
       }
     }
   ]

@@ -7,8 +7,8 @@
     "ru": "Короткие сообщения о работе"
   },
   "instruction": {
-    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord.",
-    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз."
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. Lühendatud harjutus, mitte täielik eksamiosa; olukorrad on väljamõeldud ja hääl on sünteetiline.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Сокращённое упражнение, а не полная часть экзамена; ситуации вымышлены, голос синтетический."
   },
   "skill": "kuulamine",
   "topic": "too-ja-karjaar",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Audio revised; regenerate and verify the recording before publication."
+    "note": "Human listening recorded (Renat, 2026-12-07); independent linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -70,7 +70,13 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "e408f62280d79fef303b705119e335a15a524812c1e9f4c98a51772e713b8e8f"
+    "scriptSha256": "e408f62280d79fef303b705119e335a15a524812c1e9f4c98a51772e713b8e8f",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "ad4d0f314c0dc9ffdbf4bae50e56dbee2e8ad68bac8e7d054971e2dfbad64211",
+    "configSha256": "cbe4ba2e1e16e99432f4b0879ddee4a97997ca9d229ec93e87ef8d297c4beef3",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "ad4d0f314c0dc9ffdbf4bae50e56dbee2e8ad68bac8e7d054971e2dfbad64211"
   },
   "items": [
     {
@@ -92,8 +98,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Koolitus algab pool tundi hiljem, koht jääb samaks.",
-        "ru": "Обучение начнётся на полчаса позже, место не меняется."
+        "et": "Koolitus algab pool tundi hiljem, kogunemiskoht jääb samaks. Osalejate nimekirja muutmisest juttu ei ole.",
+        "ru": "Обучение начнётся на полчаса позже, место сбора не меняется. Об изменении списка участников не говорится."
       }
     },
     {
@@ -102,7 +108,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Laadida see värbamisportaali."
+          "text": "Laadida see värbamisportaali üles."
         },
         {
           "id": "b",
@@ -115,8 +121,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Personaliosakond palub dokumendi portaali laadida.",
-        "ru": "Отдел кадров просит загрузить документ на портал."
+        "et": "Personaliosakond palub tõendi värbamisportaali üles laadida. E-kirjaga saadetud dokumente süsteem ei salvesta ja paberil toomisest juttu ei ole.",
+        "ru": "Отдел кадров просит загрузить справку на портал. Документы, отправленные по электронной почте, система не сохраняет, а о бумажном варианте речи нет."
       }
     },
     {
@@ -148,44 +154,44 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui töötaja esitab takso kuludokumendi."
+          "text": "Kui töötaja esitab taksosõidu kohta kuludokumendi."
         },
         {
           "id": "b",
-          "text": "Kui ühistransport ei sobi ja juhiga on varem kokku lepitud."
+          "text": "Kui ühistransport sihtkohta ei jõua ja juhiga on kokku lepitud."
         },
         {
           "id": "c",
-          "text": "Kui rongipilet on kadunud."
+          "text": "Kui rongipilet on kadunud ja uut ei saa enam osta."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vaja on nii sobiva ühistranspordi puudumist kui ka eelnevat kokkulepet.",
-        "ru": "Нужны отсутствие подходящего общественного транспорта и предварительное согласование."
+        "et": "Taksosõidu kulud hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumendi alusel hüvitatakse rongipiletit.",
+        "ru": "Расходы на такси возмещают, только если общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. По документу о расходах возмещают билет на поезд."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mille põhjal valitakse mentorprogrammi osalejad?",
+      "prompt": "Mis järjekorras vaadatakse mentorprogrammi avaldusi?",
       "options": [
         {
           "id": "a",
-          "text": "Avalduste saabumise järjekorra põhjal."
+          "text": "Saabumise järjekorras."
         },
         {
           "id": "b",
-          "text": "Tööstaaži pikkuse põhjal."
+          "text": "Tööstaaži järgi, pikemast alates."
         },
         {
           "id": "c",
-          "text": "Osakonnajuhi soovituse põhjal."
+          "text": "Osakonnajuhi soovituste järgi."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kohtade jagamisel loeb avalduse saabumise aeg.",
-        "ru": "Места распределяют по очередности поступления заявок."
+        "et": "Avaldusi vaadatakse saabumise järjekorras, mitte tööstaaži järgi. Juhi soovitusest tekstis juttu ei ole.",
+        "ru": "Заявки рассматривают в порядке поступления, а не по стажу. О рекомендации руководителя в тексте не говорится."
       }
     }
   ]
