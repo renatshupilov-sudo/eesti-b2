@@ -1,6 +1,6 @@
 {
   "id": "tehnoloogia-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: tehnoloogia ja digimaailm",
@@ -409,7 +409,7 @@
     },
     {
       "id": "i11",
-      "text": "Kui inimene tunneb rahutust kohe, kui tema taskusse mahtuv elektrooniline abivahend pole käepärast, isegi juhul, kui ta kasutab seda tavaliselt võrguühenduseta ja väljalülitatud märguannetega, võib ta olla hakanud {{g11}} sõltuma.",
+      "text": "Kui inimene muutub rahutuks kohe, kui telefon pole käepärast, isegi kui ta seda parasjagu ei kasuta, võib ta olla hakanud {{g11}} sõltuma.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -426,8 +426,8 @@
             "teavitustest"
           ],
           "explanation": {
-            "et": "Nutiseadmest sõltuma tähendab siin, et seadme puudumine tekitab rahutust. Kirjeldus keskendub füüsilise vahendi kättesaadavusele, mitte internetiühendusele, sotsiaalmeediale ega teavitustele: seadet kasutatakse ka võrguühenduseta ja märguanneteta.",
-            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства. Здесь тревогу вызывает отсутствие самого физического устройства, а не доступа к интернету, социальным сетям или уведомлениям: устройство используют и без подключения к сети и без уведомлений."
+            "et": "Nutiseadmest sõltuma tähendab siin, et juba seadme puudumine tekitab rahutust. Kirjeldus keskendub telefoni kättesaadavusele ka siis, kui inimene seda ei kasuta, mitte internetiühendusele, sotsiaalmeediale ega teavitustele.",
+            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства. Здесь тревогу вызывает отсутствие самого телефона под рукой, даже когда человек им не пользуется, а не отсутствие интернета, социальных сетей или уведомлений."
           },
           "references": [
             {
