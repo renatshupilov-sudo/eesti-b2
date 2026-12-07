@@ -44,8 +44,8 @@
           ],
           "options": [
             "kokkuleppele",
-            "järeldusele",
             "koosolekule",
+            "järeldusele",
             "vastuvõtule"
           ],
           "explanation": {
@@ -64,9 +64,9 @@
             "pöörduda"
           ],
           "options": [
+            "pöörduda",
             "loobuda",
             "keelduda",
-            "pöörduda",
             "sõltuda"
           ],
           "explanation": {
@@ -112,8 +112,8 @@
             "kuigi"
           ],
           "options": [
-            "kuigi",
             "sest",
+            "kuigi",
             "et",
             "kuni"
           ],
@@ -155,9 +155,9 @@
           ],
           "options": [
             "taotlema",
-            "säilitama",
-            "avaldama",
-            "võltsima"
+            "arvutama",
+            "töötlema",
+            "avaldama"
           ],
           "explanation": {
             "et": "Andmeid teistele avaldama tähendab neid teistele teatavaks tegema. Väljamõeldud näited võimaldavad seda vältida.",
@@ -181,10 +181,10 @@
             "toime"
           ],
           "options": [
+            "toime",
             "kaasa",
             "juurde",
-            "vastu",
-            "toime"
+            "vastu"
           ],
           "explanation": {
             "et": "„Millegagi toime tulema“ tähendab millegagi hakkama saama; jutt käib iseseisvast tegutsemisest.",
@@ -202,9 +202,9 @@
             "arendada"
           ],
           "options": [
-            "arendada",
             "kulutada",
             "avaldada",
+            "arendada",
             "hüvitada"
           ],
           "explanation": {
@@ -224,9 +224,9 @@
           ],
           "options": [
             "mööda",
-            "üle",
             "tagasi",
-            "eemale"
+            "eemale",
+            "üle"
           ],
           "explanation": {
             "et": "„Hirmust üle saama“ tähendab hirmu ületama; teised määrsõnad ei moodusta selles kontekstis sobivat ühendit.",
@@ -250,9 +250,9 @@
             "mistõttu"
           ],
           "options": [
+            "mistõttu",
             "otsekui",
             "kuni",
-            "mistõttu",
             "nagu"
           ],
           "explanation": {
@@ -273,8 +273,8 @@
           "options": [
             "vastu",
             "kaasa",
-            "kokku",
-            "arvesse"
+            "arvesse",
+            "kokku"
           ],
           "explanation": {
             "et": "„Arvesse võtma“ tähendab otsustamisel millegagi arvestama; kogemusi kasutatakse järgmise etapi plaanis.",
@@ -292,8 +292,8 @@
             "puudumise"
           ],
           "options": [
-            "puudumise",
             "levimise",
+            "puudumise",
             "kasutamise",
             "jagamise"
           ],
