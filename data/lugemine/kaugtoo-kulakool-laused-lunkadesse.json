@@ -1,0 +1,150 @@
+{
+  "id": "kaugtoo-kulakool-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Kaugtöö tõi külakooli uued õpilased",
+    "ru": "Удалённая работа привела в сельскую школу новых учеников"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "linn-ja-maa",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Kui ühe külakooli õpilaste arv langes kolm aastat tagasi alla kolmekümne, arutas vallavolikogu kooli sulgemist. {{g1}} Kooli direktor Merike veenis volikogu siiski andma koolile veel kaks aastat aega.",
+        "Samal ajal hakkas külla kolima noori peresid, kelle vanemad said pärast pandeemiat tööd teha kodust. {{g2}} Mõni neist ostis vana talu, teised üürisid tühjaks jäänud kortereid endise kolhoosi korterelamus.",
+        "{{g3}} Seetõttu tegi kool algusest peale kõik, et uued pered tunneksid end oodatuna. Igale uuele õpilasele määrati vanem õpilane, kes tutvustas talle kooli ja küla.",
+        "Uute õpilastega tulid ka uued ideed. Ühe isa ettepanekul hakati koolis õpetama programmeerimist. {{g4}} Kevadeks oli huviringis juba viisteist õpilast, nende seas mitu algklassilast.",
+        "Kõik ei läinud siiski sujuvalt. {{g5}} Mõned vanemad külaelanikud tundsid, et uued tulijad tahavad küla oma soovide järgi ümber kujundada. Vaidlusi tekitas näiteks see, kas külaplatsile rajada mänguväljak või jätta see heinamaaks.",
+        "Pingete leevendamiseks korraldas kool sügisel ühise talgupäeva. {{g6}} Pärast pikka tööpäeva istuti koos lõkke ääres ja mitu vanemat külaelanikku rääkis lastele, milline oli küla elu viiskümmend aastat tagasi.",
+        "Täna käib koolis 47 õpilast ja volikogu on sulgemise plaanist loobunud. {{g7}} Tema sõnul ei saa kool loota ainult sellele, et kaugtöö jääb alatiseks populaarseks.",
+        "Teised vallad on külakooli kogemuse vastu huvi tundnud. {{g8}} Merike soovitab aga mitte kopeerida ühe küla lahendust, vaid küsida kõigepealt kohalikelt, mida nemad vajavad."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Direktor teadis, et pered otsustavad kooli kasuks ainult siis, kui lapsed seal hästi kohanevad."
+        },
+        {
+          "id": "x2",
+          "text": "Kuna isa töötas ise tarkvaraarendajana, juhendas ta ringi kord nädalas vabatahtlikuna."
+        },
+        {
+          "id": "x3",
+          "text": "Ülalpidamiskulud ühe õpilase kohta olid valla teiste koolidega võrreldes peaaegu kaks korda suuremad."
+        },
+        {
+          "id": "x4",
+          "text": "Direktor on tulemusega rahul, kuid ei pea olukorda veel kindlaks."
+        },
+        {
+          "id": "x5",
+          "text": "Selle käigus koristati kooli ümbrus ning külaplatsi servale ehitati väike mänguväljak ja pingid eakatele."
+        },
+        {
+          "id": "x6",
+          "text": "Põliselanike ja uute tulijate ootused külaelule ei kattunud alati."
+        },
+        {
+          "id": "x7",
+          "text": "Neid ei meelitanud maale mitte ainult odavamad kinnisvarahinnad, vaid ka puhas loodus ja rahulik elutempo."
+        },
+        {
+          "id": "x8",
+          "text": "Volikogu otsustas kooli juba esimesel koosolekul sulgeda."
+        },
+        {
+          "id": "x9",
+          "text": "Mitmest omavalitsusest on kooli kutsutud oma kogemust tutvustama."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x3",
+          "explanation": {
+            "et": "Lause annab põhjuse, miks volikogu sulgemist arutas; „siiski“ järgmises lauses vastandab direktori seisukoha.",
+            "ru": "Предложение объясняет, почему совет обсуждал закрытие; «siiski» далее противопоставляет позицию директора."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x7",
+          "explanation": {
+            "et": "„Neid“ viitab noortele peredele; järgmine lause „Mõni neist…“ jätkab samade perede kirjeldamist.",
+            "ru": "«Neid» — молодые семьи; следующее «Mõni neist…» продолжает рассказ о них."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x1",
+          "explanation": {
+            "et": "„Seetõttu“ järgmises lauses vajab põhjust: direktori teadmine, et kohanemine on otsustav.",
+            "ru": "«Seetõttu» требует причины: директор знал, что всё решает адаптация детей."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x2",
+          "explanation": {
+            "et": "„Isa“ viitab eelmises lauses mainitud isale; järgmine lause räägib sama ringi kasvust.",
+            "ru": "«Isa» — отец из предыдущего предложения; дальше говорится о росте этого кружка."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x6",
+          "explanation": {
+            "et": "Lause täpsustab, mis „ei läinud sujuvalt“; järgnevad laused toovad näite ootuste erinevusest.",
+            "ru": "Предложение уточняет, что «не прошло гладко»; дальше приводится пример."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x5",
+          "explanation": {
+            "et": "„Selle käigus“ viitab talgupäevale; lahendus (mänguväljak servale) vastab eelmise lõigu vaidlusele.",
+            "ru": "«Selle käigus» — в ходе толоки; компромисс отвечает на спор из прошлого абзаца."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x4",
+          "explanation": {
+            "et": "„Tema sõnul“ järgmises lauses vajab eelnevat isikut (direktor) ja selgitab, miks olukord pole kindel.",
+            "ru": "«Tema sõnul» требует упомянутого человека (директор) и объясняет, почему ситуация не надёжна."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x9",
+          "explanation": {
+            "et": "Lause näitab, kuidas teiste valdade huvi avaldub; „aga“ järgmises lauses toob vastukaaluks direktori hoiatuse.",
+            "ru": "Предложение показывает интерес других волостей; «aga» далее вводит предостережение директора."
+          }
+        }
+      ]
+    }
+  ]
+}
