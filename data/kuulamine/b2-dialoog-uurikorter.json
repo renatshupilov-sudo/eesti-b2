@@ -124,8 +124,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kraanikausi alune toru lekib.",
-        "ru": "Протекает труба под раковиной."
+        "et": "Kraanikausi alune toru lekib. Naabri lagi pole veel märjaks saanud ja vee sai Liisa ise kinni keerata.",
+        "ru": "Протекает труба под раковиной. Потолок у соседей ещё не намок, а воду Лийза смогла перекрыть сама."
       }
     },
     {
@@ -207,7 +207,7 @@
         },
         {
           "id": "b",
-          "text": "Üür ei tõuse üldse."
+          "text": "Üür jääb esialgu samaks ja seda arutatakse sügisel."
         },
         {
           "id": "c",
@@ -216,8 +216,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kevadel tõuseb üür kahekümne viie euro võrra, see on pool plaanitud viiekümnest eurost. Sügisel vaadatakse olukord uuesti üle.",
-        "ru": "Весной плата вырастет на двадцать пять евро, то есть на половину запланированных пятидесяти. Осенью ситуацию снова обсудят."
+        "et": "Kevadel tõuseb üür kahekümne viie euro võrra, see on pool plaanitud viiekümnest eurost. Sügisel vaadatakse olukord uuesti üle. Üür ei jää samaks: see tõuseb juba kevadel.",
+        "ru": "Весной плата вырастет на двадцать пять евро, то есть на половину запланированных пятидесяти. Осенью ситуацию снова обсудят. Плата не остаётся прежней: она вырастет уже весной."
       }
     }
   ]

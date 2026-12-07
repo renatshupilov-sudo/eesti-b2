@@ -98,8 +98,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Telefon jääb alles, kuid eelistatud on internet.",
-        "ru": "Телефон остаётся, но предпочтителен интернет."
+        "et": "Plaanilise aja palutakse broneerida eelkõige internetis. Telefon jääb alles, kuid hommikuti on liinid koormatud; registratuur aitab ainult neid, kellel pole arvutit ega nutitelefoni.",
+        "ru": "Плановый приём просят бронировать прежде всего через интернет. Телефон остаётся, но по утрам линии перегружены; регистратура помогает только тем, у кого нет компьютера или смартфона."
       }
     },
     {
@@ -108,15 +108,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Retsepti pikendamise korral."
+          "text": "Kui soovite retsepti pikendada."
         },
         {
           "id": "b",
-          "text": "Analüüsitulemuste küsimise korral."
+          "text": "Kui küsite analüüside tulemusi."
         },
         {
           "id": "c",
-          "text": "Ägedate kaebuste korral."
+          "text": "Kui vajate kiiresti abi."
         }
       ],
       "correct": "c",
@@ -135,7 +135,7 @@
         },
         {
           "id": "b",
-          "text": "Hindab olukorda ja otsustab edasise."
+          "text": "Selgitab välja, millist abi patsient vajab."
         },
         {
           "id": "c",
@@ -145,7 +145,7 @@
       "correct": "b",
       "explanation": {
         "et": "Pereõde hindab olukorda ja otsustab, kas patsient vajab samal päeval arsti, kas piisab nõuandest või tuleb pöörduda erakorralise meditsiini osakonda. Ta ei saada kõiki kohe EMO-sse.",
-        "ru": "Медсестра оценивает ситуацию и решает, нужен ли врач в тот же день, достаточно ли совета или нужно обратиться в отделение экстренной помощи. Она не отправляет всех сразу в приёмный покой."
+        "ru": "Медсестра оценивает ситуацию и решает, нужен ли врач в тот же день, достаточно ли совета или нужно обратиться в отделение экстренной медицины. Она не отправляет всех сразу в отделение экстренной медицины."
       }
     },
     {
@@ -190,8 +190,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kolmapäeviti on keskus avatud kella seitsmeni.",
-        "ru": "По средам центр работает до семи вечера."
+        "et": "Kolmapäeviti on keskus nüüd avatud kella seitsmeni. Nädalavahetuse lahtiolekust ei räägita ja nõuandeliin töötas ööpäev läbi ka varem.",
+        "ru": "По средам центр теперь работает до семи вечера. О работе в выходные не говорится, а линия консультаций и раньше работала круглосуточно."
       }
     }
   ]
