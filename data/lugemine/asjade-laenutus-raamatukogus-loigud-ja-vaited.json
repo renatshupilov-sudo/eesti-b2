@@ -1,0 +1,121 @@
+{
+  "id": "asjade-laenutus-raamatukogus-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Raamatukogust saab laenata ka trelli",
+    "ru": "В библиотеке можно взять и дрель"
+  },
+  "instruction": {
+    "et": "Loe väiteid ja teksti. Otsusta, millise tekstilõiguga (A–F) iga väide kokku sobib. Ühte lõiku võib valida mitu korda. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте утверждения и текст. Определите, какому абзацу (A–F) соответствует каждое утверждение. Один абзац можно выбрать несколько раз. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "teenused",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Asjade laenutus raamatukogus",
+    "paragraphs": [
+      "Ühe linnaosa raamatukogus märgati, et lugejad küsisid töötajatelt üha sagedamini, kust saaks lühikeseks ajaks laenata trelli või aiakääre. Raamatukogu juhataja Maris tegi ettepaneku katsetada asjade laenutust. Tema hinnangul polnud mõistlik, et iga pere ostab seadme, mida kasutatakse paar korda aastas. Esimeseks katseajaks määrati üks aasta. Samas rõhutas ta, et raamatukogu ei soovi konkureerida kohalike tööriistapoodidega. Teenus pidi olema abiks eelkõige neile, kellel napib ostmiseks raha või kodus ruumi.",
+      "Esimesed esemed ei tulnud poest. Raamatukogu kutsus elanikke üles annetama korralikult töötavaid, kuid harva kasutatavaid tööriistu. Pakutud asju siiski kohe vastu ei võetud: vabatahtlik elektrik vaatas iga seadme läbi ning ohtlikuks peetud või varuosadeta esemed anti omanikele tagasi. Nii jõudis kogusse esialgu vaid umbes pool annetustest. Annetajad said ise otsustada, kas nende nimi märgitakse eseme juurde.",
+      "Laenutusreeglid koostati raamatulaenutuse eeskujul, kuid mõned erisused olid vältimatud. Seadme sai võtta kuni nädalaks, sest kõige nõutumate asjade järjekord kasvas kiiresti pikaks. Tagatisraha otsustati mitte küsida, sest selle arvestamine oleks töötajate koormust tunduvalt suurendanud. Selle asemel pidi laenaja esimesel korral läbima lühikese juhendamise, kus töötaja selgitas seadme ohutut kasutamist.",
+      "Esimese poolaasta jooksul tagastati enamik esemeid korras, kuid mõned jõudsid tagasi katkisena. Töötajad märkasid, et kahjustused ei tulenud tavaliselt hoolimatusest, vaid sellest, et laenaja ei teadnud, millist lisatarvikut millise töö jaoks kasutada. Seetõttu lisati igale komplektile piltidega juhendkaart, kus on kirjas ka see, kuidas seadet pärast tööd puhastada. Järgmisel poolaastal oli parandamist vajavaid seadmeid märgatavalt vähem.",
+      "Teenusel oli ka ootamatu kõrvalmõju. Inimesed, kes tulid seadmeid laenutama, hakkasid üksteiselt nõu küsima, kuidas näiteks riiulit seinale kinnitada või jalgratast hooldada. Raamatukogu otsustas seda vajadust toetada ja korraldab nüüd kord kuus parandusõhtuid, kus vabatahtlikud näitavad ette lihtsamaid töövõtteid. Neile õhtutele tuleb sageli rohkem inimesi kui raamatuesitlustele. Mõni kunagine osaleja juhendab nüüd ise teisi.",
+      "Nüüd arutatakse, kas teenust saaks pakkuda ka teistes linnaosades. Huvi on üles näidanud mitu raamatukogu, kuid neil napib vabatahtlikke, kes seadmeid kontrolliksid ja hooldaksid. Linnavalitsus on valmis katma osa kuludest, kuid soovib enne teada, mitu korda aastas iga eset keskmiselt laenutatakse. Maris peab sellist nõudmist õigustatuks, ent lisab, et arvud ei näita kõike: mõni inimene on tänu teenusele esimest korda raamatukokku jõudnud."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Laenutusaega piirati, sest huvi mõne eseme vastu oli suur.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „Seadme sai võtta kuni nädalaks, sest kõige nõutumate asjade järjekord kasvas kiiresti pikaks.“ Lühike laenutusaeg tulenes suurest nõudlusest.",
+            "ru": "Абзац C: Короткий срок выдачи объясняется большим спросом на некоторые вещи."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Teenus oli mõeldud eelkõige inimestele, kellel puuduvad vahendid või koht seadmete soetamiseks.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: „Teenus pidi olema abiks eelkõige neile, kellel napib ostmiseks raha või kodus ruumi.“",
+            "ru": "Абзац A: Услуга предназначалась прежде всего тем, у кого не хватает денег или места дома для покупки инструментов."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Laenutajad hakkasid omavahel praktilisi teadmisi vahetama.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „Inimesed, kes tulid seadmeid laenutama, hakkasid üksteiselt nõu küsima …“ Laenutajad jagasid omavahel oskusi.",
+            "ru": "Абзац E: Посетители стали обмениваться практическими советами друг с другом."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Teenuse laiendamise rahastaja soovib enne otsust näha, kui aktiivselt esemeid kasutatakse.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: „Linnavalitsus on valmis katma osa kuludest, kuid soovib enne teada, mitu korda aastas iga eset keskmiselt laenutatakse.“",
+            "ru": "Абзац F: Город готов покрыть часть расходов, но сначала хочет знать, как часто в среднем выдаётся каждый предмет."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Annetusi ei lisatud kogusse ilma eelneva tehnilise kontrollita.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: „Pakutud asju siiski kohe vastu ei võetud: vabatahtlik elektrik vaatas iga seadme läbi …“ Enne kogusse lisamist kontrolliti seadmete ohutust.",
+            "ru": "Абзац B: Пожертвованные вещи принимались только после технической проверки электриком."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Selgemad kasutusjuhised aitasid seadmete kahjustusi vähendada.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: „Seetõttu lisati igale komplektile piltidega juhendkaart, kus on kirjas ka see, kuidas seadet pärast tööd puhastada. Järgmisel poolaastal oli parandamist vajavaid seadmeid märgatavalt vähem.“",
+            "ru": "Абзац D: После добавления карточек с картинками поломок стало заметно меньше."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Esimest korda laenutaval inimesel tuli enne kasutamist saada väljaõpe.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „… laenaja pidi esimesel korral läbima lühikese juhendamise, kus töötaja selgitas seadme ohutut kasutamist.“ Lõigus D lisatakse juhendkaardid kõigile komplektidele, mitte ainult esmakordsetele laenajatele.",
+            "ru": "Абзац C: Первый раз берущий инструмент должен был пройти инструктаж (абзац C). Карточки в абзаце D прилагаются ко всем комплектам."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Praktilised õpiõhtud on osutunud populaarsemaks kui mõni traditsiooniline raamatukoguüritus.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „Neile õhtutele tuleb sageli rohkem inimesi kui raamatuesitlustele. Mõni kunagine osaleja juhendab nüüd ise teisi.“",
+            "ru": "Абзац E: На вечера ремонта приходит больше людей, чем на презентации книг."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); people, institutions and events invented. Self-audit only; independent linguistic and human review pending."
+  }
+}
