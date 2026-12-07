@@ -1,6 +1,6 @@
 {
   "id": "sidesonad-b2-2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Sidesõnad ja lauseühendus II",
@@ -35,11 +35,11 @@
             "Kuna",
             "Selleks et",
             "Nii et",
-            "Mistõttu"
+            "Sest"
           ],
           "explanation": {
-            "et": "Kuna juhatab sisse põhjuse enne pealauset: rongid ei sõitnud, seetõttu valiti buss. Nii et ja mistõttu seovad tagajärje eelneva põhjusega; selleks et väljendab eesmärki.",
-            "ru": "Kuna вводит причину перед главной частью: поезда не ходили, поэтому выбрали автобус. Nii et и mistõttu присоединяют следствие к предыдущей причине; selleks et выражает цель."
+            "et": "Kuna juhatab sisse põhjuse enne pealauset: rongid ei sõitnud, seetõttu valiti buss. Sest juhatab põhjenduse sisse eelneva osalause järel, nii et väljendab tagajärge ja selleks et eesmärki.",
+            "ru": "Kuna вводит причину перед главной частью: поезда не ходили, поэтому выбрали автобус. Sest вводит обоснование после предшествующей части, nii et — следствие, selleks et — цель."
           },
           "references": [
             {
@@ -125,14 +125,14 @@
             "sellest hoolimata"
           ],
           "options": [
-            "mistõttu",
+            "seega",
             "selleks et",
             "juhul kui",
             "sellest hoolimata"
           ],
           "explanation": {
-            "et": "Sellest hoolimata tähendab vaatamata eelnevale takistusele. Semikooloni järel algab iseseisev osalause, milles määrsõnalisele ühendile järgneb siin öeldis otsustas. Ülejäänud variandid alustavad kõrvallauset.",
-            "ru": "Sellest hoolimata — несмотря на это. После точки с запятой начинается самостоятельная часть, где за наречным сочетанием следует сказуемое otsustas. Другие варианты вводят придаточное."
+            "et": "Sellest hoolimata tähendab vaatamata eelnevale takistusele. Semikooloni järel algab iseseisev osalause, milles määrsõnalisele ühendile järgneb siin öeldis otsustas. Seega sobiks lauseehituselt, kuid väljendaks järeldust, mitte eelarvepiirangu kiuste tehtud otsust. Selleks et ja juhul kui alustavad kõrvallauset.",
+            "ru": "Sellest hoolimata — несмотря на это. После точки с запятой начинается самостоятельная часть, где за наречным сочетанием следует сказуемое otsustas. Seega синтаксически возможно, но выражало бы вывод, а не решение вопреки бюджетному ограничению. Selleks et и juhul kui вводят придаточное."
           },
           "references": [
             {
@@ -153,13 +153,13 @@
         {
           "id": "g5",
           "answers": [
-            "juhul kui"
+            "Juhul kui"
           ],
           "options": [
-            "juhul kui",
-            "ehkki",
-            "mistõttu",
-            "seevastu"
+            "Juhul kui",
+            "Ehkki",
+            "Mistõttu",
+            "Seevastu"
           ],
           "explanation": {
             "et": "Juhul kui alustab tingimuskõrvallauset: toetust saab taotleda dokumentide õigeaegsel esitamisel. Ehkki väljendab mööndust, mistõttu vajab eelnevat põhjust ja seevastu alustab vastandavat iseseisvat osalauset.",
@@ -184,11 +184,11 @@
         {
           "id": "g6",
           "answers": [
-            "eeldusel et"
+            "Eeldusel et"
           ],
           "options": [
             "Nii et",
-            "eeldusel et",
+            "Eeldusel et",
             "Mistõttu",
             "Seevastu"
           ],
@@ -314,11 +314,11 @@
             "Nii et",
             "Selleks et",
             "Seevastu",
-            "Mistõttu"
+            "Sest"
           ],
           "explanation": {
-            "et": "Selleks et alustab eesmärgikõrvallauset. Tingiva kõneviisi saaksid abil väljendatakse soovitud tulemust; pealause kirjeldab selle saavutamiseks tehtud korraldust. Nii et ja mistõttu vajavad eelnevat põhjust, seevastu on vastandav määrsõna.",
-            "ru": "Selleks et — для того чтобы; вводит придаточное цели. Условное наклонение saaksid обозначает желаемый результат, главная часть — меру для его достижения. Nii et и mistõttu требуют предшествующей причины, seevastu — противительное наречие."
+            "et": "Selleks et alustab eesmärgikõrvallauset. Tingiva kõneviisi saaksid abil väljendatakse soovitud tulemust; pealause kirjeldab selle saavutamiseks tehtud korraldust. Nii et seob tagajärje eelneva põhjusega, sest juhatab põhjenduse sisse eelneva osalause järel ning seevastu on vastandav määrsõna.",
+            "ru": "Selleks et — для того чтобы; вводит придаточное цели. Условное наклонение saaksid обозначает желаемый результат, главная часть — меру для его достижения. Nii et присоединяет следствие к предыдущей причине, sest вводит обоснование после предшествующей части, seevastu — противительное наречие."
           },
           "references": [
             {
@@ -348,8 +348,8 @@
             "juhul kui"
           ],
           "explanation": {
-            "et": "Mistõttu seob järgneva tagajärjekõrvallause eelneva asjaoluga: rikutud varukoopia tõttu taastamine ei õnnestunud. Eesmärgi-, mööndus- ja tingimusseos ei sobi siin põhjusliku järgnevusega.",
-            "ru": "Mistõttu — вследствие чего; присоединяет придаточное следствия: из-за повреждённой резервной копии восстановление не удалось. Цель, уступка и условие не передают эту причинно-следственную связь."
+            "et": "Mistõttu seob järgneva tagajärjekõrvallause eelneva asjaoluga: rikutud varukoopia tõttu taastamine ei õnnestunud. Eesmärgi-, aja- ja tingimusseos ei sobi siin põhjusliku järgnevusega.",
+            "ru": "Mistõttu — вследствие чего; присоединяет придаточное следствия: из-за повреждённой резервной копии восстановление не удалось. Цель, временная связь и условие не передают эту причинно-следственную связь."
           },
           "references": [
             {
