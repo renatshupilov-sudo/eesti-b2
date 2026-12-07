@@ -7,8 +7,8 @@
     "ru": "Языковое кафе в библиотеке"
   },
   "instruction": {
-    "et": "Kuula raadiointervjuud keelekohviku korraldajaga. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте радиоинтервью с организатором языкового кафе. Выберите один ответ на каждый вопрос."
+    "et": "Kuula raadiointervjuud keelekohviku korraldajaga. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте радиоинтервью с организатором языкового кафе. Выберите один ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "haridus",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Human listening and independent review of revised questions pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-keelekohvik.mp3",
@@ -120,7 +120,7 @@
         },
         {
           "id": "b",
-          "text": "Tema enda kogemus Helsingis."
+          "text": "Kogemus Helsingi vestlusringis."
         },
         {
           "id": "c",
@@ -129,8 +129,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vestlusring aitas tal soome keeles rääkimise hirmust üle saada.",
-        "ru": "Разговорный клуб помог ему перестать бояться говорить по-фински."
+        "et": "Soome keele kursusel õppis Toomas grammatikat, kuid vestlusringis sai ta rääkimisjulgust. Just selle kogemuse põhjal tekkis mõte korraldada Tartus sarnaseid kohtumisi. Ülikooli palvet ei mainita.",
+        "ru": "На курсе финского языка Тоомас освоил грамматику, но уверенность в разговоре приобрёл в разговорном клубе. Именно этот опыт подсказал ему идею подобных встреч в Тарту. О просьбе университета не говорится."
       }
     },
     {
@@ -152,8 +152,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Vabatahtlikke tuleb peaaegu sama palju kui õppijaid.",
-        "ru": "Волонтёров приходит почти столько же, сколько учащихся."
+        "et": "Toomast üllatas õppijate ja vabatahtlike arvu suhe. Ta nimetab eri taustaga osalejaid, kuid ei väida, et enamik on üliõpilased või et õppijaid tuli oodatust rohkem.",
+        "ru": "Тоомаса удивило соотношение числа учащихся и волонтёров. Он упоминает людей с разным жизненным опытом, но не говорит, что большинство — студенты или что учащихся оказалось больше ожидаемого."
       }
     },
     {
@@ -175,8 +175,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kui mõte on arusaadav, lastakse inimesel rääkida.",
-        "ru": "Если мысль понятна, человеку дают договорить."
+        "et": "Kui õppija mõte on arusaadav, lastakse tal rääkida, et säiliks julgus. Vestluses ei nõuta üksteise vigade parandamist ega räägita vigade nimekirjast.",
+        "ru": "Если мысль учащегося понятна, ему дают говорить, чтобы сохранить уверенность. В интервью не требуется исправлять ошибки друг друга и не упоминается список ошибок."
       }
     },
     {
@@ -189,7 +189,7 @@
         },
         {
           "id": "b",
-          "text": "Andma teada, et ta tuleb."
+          "text": "End kirja panema."
         },
         {
           "id": "c",
@@ -198,8 +198,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Laudu on vähe, seega tuleb end kirja panna.",
-        "ru": "Столов мало, поэтому нужно записаться."
+        "et": "Laudu on vähe ja iga laua taha soovitakse vabatahtlikku, mistõttu palutakse osalejatel registreeruda. Osalemine on tasuta ning keeletesti ei nõuta.",
+        "ru": "Столов мало, и за каждым хотят разместить волонтёра, поэтому участников просят зарегистрироваться. Участие бесплатное, языковой тест не требуется."
       }
     },
     {
@@ -221,8 +221,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Plaanis on kohtumised õues, näiteks pargis.",
-        "ru": "Летом хотят попробовать встречаться на улице, например в парке."
+        "et": "Suvel on osalejaid vähem. Toomas tahab proovida õues kohtumist, näiteks piknikku pargis, mitte vahetada raamatukogu või kohtumised ära jätta.",
+        "ru": "Летом участников меньше. Тоомас хочет попробовать встречи на открытом воздухе, например пикник в парке, а не менять библиотеку или отменять встречи."
       }
     }
   ]
