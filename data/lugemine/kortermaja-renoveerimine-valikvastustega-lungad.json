@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühe väikelinna viiekorruselise kortermaja elanikud olid aastaid kurtnud, et talvel on korterites külm, kuid küttearved on sellegipoolest suured. Korteriühistu juhatus otsustas lõpuks {{g1}} maja põhjaliku renoveerimise võimalusi. Esimese sammuna telliti energiaaudit, mille käigus spetsialist mõõtis, kui palju soojust hoonest välja {{g2}}. Auditi tulemused näitasid, et suurem osa kadudest tulenes {{g3}} seintest ja vanadest akendest.",
+      "text": "Ühe väikelinna viiekorruselise kortermaja elanikud olid aastaid kurtnud, et talvel on korterites külm, kuid küttearved on sellegipoolest suured. Mõnes korteris kasutati keskkütte kõrval ka elektriradiaatoreid, mis tegi elektriarved veelgi suuremaks. Korteriühistu juhatus otsustas lõpuks {{g1}} maja põhjaliku renoveerimise võimalusi. Esimese sammuna telliti energiaaudit, mille käigus spetsialist mõõtis, kui palju soojust hoonest välja {{g2}}. Auditi tulemused näitasid, et suurem osa kadudest tulenes {{g3}} seintest ja vanadest akendest.",
       "gaps": [
         {
           "id": "g1",
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Koosolekutel selgus, et riik toetab energiatõhususe parandamist, kui hoone vastab teatud {{g7}}. Toetus võis katta kuni kolmandiku kogumaksumusest, mis {{g8}} elanike kartusi märgatavalt. Lõpuks hääletas üldkoosolekul renoveerimise {{g9}} ligi kolm neljandikku korteriomanikest.",
+      "text": "Koosolekutel selgus, et riik toetab energiatõhususe parandamist, kui hoone vastab teatud {{g7}}. Toetus võis katta kuni kolmandiku kogumaksumusest. Võimalus toetust saada {{g8}} elanike kartusi märgatavalt. Lõpuks hääletas üldkoosolekul renoveerimise {{g9}} ligi kolm neljandikku korteriomanikest. Toetuse taotlemisel aitas ühistut energiaaudiitor, sest dokumente oli palju ja tähtaeg lühike.",
       "gaps": [
         {
           "id": "g7",
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui elanikud olid saanud esitada kõik oma {{g12}}.",
+      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Iga nädala ajakava pandi trepikojas teadetetahvlile üles, et elanikud teaksid, millal on oodata kõige rohkem müra. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui elanikud olid saanud esitada kõik oma {{g12}}. Järgmisena kavatseb ühistu korda teha ka maja ümbruse ja rajada hoovi jalgrattahoidla.",
       "gaps": [
         {
           "id": "g10",
@@ -291,11 +291,11 @@
             "arved",
             "võlad",
             "küsimused",
-            "kahtlused"
+            "kingitused"
           ],
           "explanation": {
-            "et": "Küsimusi esitama on püsiühend ja viitab infokoosolekutele. Kahtlusi väljendatakse, mitte ei esitata; arveid ja võlgu elanikud koosolekul ei esitanud.",
-            "ru": "Küsimusi esitama — задавать вопросы (инфособрания). Kahtlusi väljendama, а не esitama."
+            "et": "Küsimusi esitama on püsiühend ja viitab infokoosolekutele, kus arhitekt ja pangaesindaja vastasid elanike küsimustele. Arveid ja võlgu elanikud koosolekul ei esitanud ning kingitusi ei esitata.",
+            "ru": "Küsimusi esitama — задавать вопросы; это отсылает к информационным собраниям, где архитектор и представитель банка отвечали на вопросы жильцов. Счета и долги жильцы на собрании не представляли, а подарки не «esitatakse»."
           },
           "references": [
             {

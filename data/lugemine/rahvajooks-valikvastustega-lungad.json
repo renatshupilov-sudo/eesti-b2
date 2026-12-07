@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühe väikelinna spordiklubi otsustas eelmisel kevadel {{g1}} linna esimese rahvajooksu, mis oleks mõeldud nii kogenud jooksjatele kui ka algajatele. Klubi juhataja Liis tunnistas, et alguses {{g2}} meeskonnal kogemusi suurürituste korraldamisel. Seetõttu küsiti nõu naaberlinna kolleegidelt, kellel oli sarnase võistluse korraldamisest juba kümne aasta {{g3}}.",
+      "text": "Ühe väikelinna spordiklubi otsustas eelmisel kevadel {{g1}} linna esimese rahvajooksu, mis oleks mõeldud nii kogenud jooksjatele kui ka algajatele. Klubi juhataja Liis oli ise maratone jooksnud mitmes Euroopa linnas ja soovis, et ka kodulinnas toimuks midagi sarnast. Ta tunnistas, et alguses {{g2}} meeskonnal kogemusi suurürituste korraldamisel. Seetõttu küsiti nõu naaberlinna kolleegidelt, kellel oli sarnase võistluse korraldamisest juba kümne aasta {{g3}}. Kolleegid jagasid meelsasti oma ajakavasid ja kontrollnimekirju ning rääkisid ka vigadest, mida nad ise esimestel aastatel olid teinud.",
       "gaps": [
         {
           "id": "g1",
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Kõige rohkem aega {{g4}} raja planeerimise peale. Rada pidi olema piisavalt lai, et sajad jooksjad ei {{g5}} stardis üksteisele jalgu. Samas ei tohtinud kesklinna tänavad olla liikluseks liiga kaua {{g6}}, sest muidu oleksid kannatanud kohalikud poed ja bussiliinid.",
+      "text": "Kõige rohkem aega {{g4}} raja planeerimise peale. Rada pidi olema piisavalt lai, et sajad jooksjad ei {{g5}} stardis üksteisele jalgu. Samas ei tohtinud kesklinna tänavad olla liikluseks liiga kaua {{g6}}, sest muidu oleksid kannatanud kohalikud poed ja bussiliinid. Pärast mitut arutelu linnavalitsusega valiti ringikujuline rada, mis algas ja lõppes keskväljakul ning kulges mööda vanalinna tähtsamaid vaatamisväärsusi.",
       "gaps": [
         {
           "id": "g4",
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}.",
+      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}. Kõigile abilistele korraldati enne võistlust lühike koolitus, kus selgitati, kuidas käituda, kui mõni jooksja peaks end rajal halvasti tundma.",
       "gaps": [
         {
           "id": "g7",
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Jooksupäeval {{g10}} stardijoonele üle kaheksasaja osaleja – kaks korda rohkem, kui korraldajad olid oodanud. Mitmed osalejad kiitsid hiljem eelkõige sõbralikku {{g11}} ja hästi märgistatud rada. Klubi on juba {{g12}} järgmise aasta jooksu kuupäeva, et huvilised saaksid aegsasti treenima hakata.",
+      "text": "Jooksupäeval {{g10}} stardijoonele üle kaheksasaja osaleja – kaks korda rohkem, kui korraldajad olid oodanud. Mitmed osalejad kiitsid hiljem eelkõige sõbralikku {{g11}} ja hästi märgistatud rada. Mõni osaleja kurtis, et viimases joogipunktis said topsid enne viimaste jooksjate saabumist otsa, ning korraldajad lubasid järgmisel korral varusid suurendada. Klubi on juba {{g12}} järgmise aasta jooksu kuupäeva, et huvilised saaksid aegsasti treenima hakata.",
       "gaps": [
         {
           "id": "g10",
