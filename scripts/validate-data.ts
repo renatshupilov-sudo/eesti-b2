@@ -70,6 +70,8 @@ for (const ex of result.exercises) {
   checkRecording(ex.id, sa.file, sa, dialogueConfigText(sa));
 }
 for (const message of narrationErrors) console.error(`✗ narration: ${message}`);
+for (const warning of result.warnings) console.warn(`⚠ ${warning.file}: ${warning.message}`);
+console.log(`Option quality warnings: ${result.warnings.length} (non-blocking).`);
 for (const issue of result.issues) console.error(`✗ ${issue.file}: ${issue.message}`);
 const byType = new Map<string, number>();
 for (const ex of result.exercises) byType.set(ex.type, (byType.get(ex.type) ?? 0) + 1);

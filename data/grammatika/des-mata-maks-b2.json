@@ -1,6 +1,6 @@
 {
   "id": "des-mata-maks-b2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "des-vorm, -mata ja -maks",
@@ -297,13 +297,13 @@
         {
           "id": "g10",
           "answers": [
-            "Aruannet lugedes märkas analüütik arvutusviga."
+            "aruannet lugedes märkas analüütik arvutusviga."
           ],
           "options": [
-            "Aruannet lugedes ilmnes arvutusviga.",
-            "Aruannet lugedes märkas analüütik arvutusviga.",
-            "Aruannet lugedes osutus arvutus valeks.",
-            "Aruannet lugedes tekkis arvutusviga."
+            "aruannet lugedes ilmnes arvutusviga.",
+            "aruannet lugedes märkas analüütik arvutusviga.",
+            "aruannet lugedes osutus arvutus valeks.",
+            "aruannet lugedes tekkis arvutusviga."
           ],
           "explanation": {
             "et": "Aruannet lugedes märkas analüütik viga = kui analüütik luges aruannet, märkas ta viga. Selles lauses on mõlema tegevuse tegija analüütik; teistes variantides ei nimetata lugejat.",
@@ -327,13 +327,13 @@
         {
           "id": "g11",
           "answers": [
-            "Muuseumi külastades tutvusid õpilased kohaliku ajalooga."
+            "muuseumi külastades tutvusid õpilased kohaliku ajalooga."
           ],
           "options": [
-            "Muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
-            "Muuseumi külastades avanes uus näitus.",
-            "Muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
-            "Muuseumi külastades jäi näituseuks suletuks."
+            "muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
+            "muuseumi külastades avanes uus näitus.",
+            "muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
+            "muuseumi külastades jäi näituseuks suletuks."
           ],
           "explanation": {
             "et": "Kui õpilased külastasid muuseumi, tutvusid nad kohaliku ajalooga. Õpilased on mõlema tegevuse tegijad.",
@@ -357,13 +357,13 @@
         {
           "id": "g12",
           "answers": [
-            "Eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
+            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
           ],
           "options": [
-            "Eelarvet koostades selgus rahapuudus.",
-            "Eelarvet koostades kasvasid hinnad.",
-            "Eelarvet koostades muutus projekti tähtaeg.",
-            "Eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
+            "eelarvet koostades selgus rahapuudus.",
+            "eelarvet koostades kasvasid hinnad.",
+            "eelarvet koostades muutus projekti tähtaeg.",
+            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
           ],
           "explanation": {
             "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit.",
