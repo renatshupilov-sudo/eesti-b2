@@ -1,0 +1,221 @@
+{
+  "id": "b2-dialoog-uurikorter",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Üürnik ja korteriomanik",
+    "ru": "Арендатор и владелец квартиры"
+  },
+  "instruction": {
+    "et": "Kuula telefonivestlust üürniku ja korteriomaniku vahel. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте телефонный разговор арендатора с владельцем квартиры. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-uurikorter.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Liisa",
+      "B": "Omanik"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere! Siin Liisa, üürin teie korterit Kase tänaval. Kas teil on paar minutit aega?"
+      },
+      {
+        "speaker": "B",
+        "text": "Tere, Liisa. Muidugi. Kas midagi on juhtunud?"
+      },
+      {
+        "speaker": "A",
+        "text": "Jah, vannitoas lekib kraanikausi alune toru. Märkasin seda eile õhtul, kui põrandal oli väike lomp. Panin ämbri alla ja keerasin vee kinni, aga päris korda ma seda ise ei saa."
+      },
+      {
+        "speaker": "B",
+        "text": "Hea, et nii ruttu helistasite. Kui vesi jõuab alumise naabri lakke, läheb remont palju kallimaks. Kas põrand on märg ka kapi all?"
+      },
+      {
+        "speaker": "A",
+        "text": "Kapi all on natuke niiske, aga põrand pole veel paisunud. Tegin igaks juhuks pilte, saan need teile kohe saata."
+      },
+      {
+        "speaker": "B",
+        "text": "Saatke palun. Ma helistan oma tuttavale torumehele. Tavaliselt saab ta tulla paari päeva jooksul, aga kui tal on kiire, võib see venida nädala lõpuni. Kas teile sobiks, kui ta tuleb teie tööajal?"
+      },
+      {
+        "speaker": "A",
+        "text": "Pigem mitte. Ma ei tunne end hästi, kui korteris on võõras inimene ja mind pole kodus. Kas ta saaks tulla pärast kella viit? Neljapäeval olen ma terve päeva kodus, sest teen kaugtööd."
+      },
+      {
+        "speaker": "B",
+        "text": "Selge, ma küsin, kas neljapäev või mõni õhtu talle sobib. Kui ei sobi, tulen ise võtmega kaasa ja olen kogu aeg kohal, siis te ei pea muretsema."
+      },
+      {
+        "speaker": "A",
+        "text": "Aitäh, nii sobib. Kui me juba räägime, siis tahtsin küsida ka üüri kohta. Kirjutasite eelmisel kuul, et üür võib uuest aastast tõusta. Kas see on juba otsustatud?"
+      },
+      {
+        "speaker": "B",
+        "text": "Päris lõplikult veel mitte. Korteriühistu tõstis remondifondi makset ja küte on samuti kallimaks läinud. Mõtlesin üüri tõsta viiekümne euro võrra, aga lepingu järgi pean sellest teatama vähemalt kolm kuud ette."
+      },
+      {
+        "speaker": "A",
+        "text": "Ma saan aru, et kulud kasvavad. Samas on viiskümmend eurot minu jaoks üsna palju. Kas üüri saaks järk-järgult tõsta, näiteks pool kevadel ja ülejäänu sügisel?"
+      },
+      {
+        "speaker": "B",
+        "text": "See on mõistlik ettepanek. Te olete alati õigel ajal maksnud ja korterit hästi hoidnud, nii et ma ei taha teid kaotada. Teeme nii: kevadel tõuseb üür kahekümne viie euro võrra ja sügisel vaatame olukorra uuesti üle."
+      },
+      {
+        "speaker": "A",
+        "text": "Suur aitäh! Kas saaksite selle kokkuleppe mulle ka kirjalikult saata, et hiljem ei tekiks segadust?"
+      },
+      {
+        "speaker": "B",
+        "text": "Loomulikult. Koostan lepingu lisa ja saadan selle teile digiallkirjastamiseks. Ja ärge unustage pilte saata."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "95b04f4f5bce22123965cafa40d9e9384901b09dd42ee4124c985e215595cc9e",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "fa3dfdda6929ecd92cd0d3f51965e6429edff13904aff5ded1c70114bb6f3fac",
+    "configSha256": "cc616fc43d13f3104e6071a8f5e4a45529a4e96cd21e62c00e087dbf8c4331b9"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks Liisa omanikule helistab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vannitoas on veeleke."
+        },
+        {
+          "id": "b",
+          "text": "Naabri lagi on märjaks saanud."
+        },
+        {
+          "id": "c",
+          "text": "Kraani ei saa kinni keerata."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kraanikausi alune toru lekib.",
+        "ru": "Протекает труба под раковиной."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Millise aja pakub Liisa ise torumehe külastuseks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tööpäeval, kui ta on tööl."
+        },
+        {
+          "id": "b",
+          "text": "Pärast kella viit või neljapäeval."
+        },
+        {
+          "id": "c",
+          "text": "Laupäeva hommikul, kui ta on kodus."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Liisa tahab olla kodus, kui torumees tuleb.",
+        "ru": "Лийза хочет быть дома во время визита сантехника."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks tahab omanik üüri tõsta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Korteris tehti remont."
+        },
+        {
+          "id": "b",
+          "text": "Ühistu- ja küttekulud on kasvanud."
+        },
+        {
+          "id": "c",
+          "text": "Naabruses on üürid kõrgemad."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Remondifondi makse ja küte on kallinenud.",
+        "ru": "Подорожали взнос в ремонтный фонд и отопление."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida peab omanik lepingu järgi tegema enne üüri tõstmist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teavitama üürnikku mitu kuud varem."
+        },
+        {
+          "id": "b",
+          "text": "Küsima selleks korteriühistu nõusolekut."
+        },
+        {
+          "id": "c",
+          "text": "Tegema korteris remondi."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lepingu järgi tuleb teatada kolm kuud ette.",
+        "ru": "По договору нужно предупредить за три месяца."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Milles nad lõpuks kokku lepivad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Üür tõuseb juba järgmisest kuust viiekümne euro võrra."
+        },
+        {
+          "id": "b",
+          "text": "Üür ei tõuse üldse."
+        },
+        {
+          "id": "c",
+          "text": "Kevadel tõuseb üür poole plaanitud summa võrra."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kevadel lisandub kakskümmend viis eurot, sügisel vaadatakse uuesti.",
+        "ru": "Весной плата вырастет на двадцать пять евро, осенью решат снова."
+      }
+    }
+  ]
+}
