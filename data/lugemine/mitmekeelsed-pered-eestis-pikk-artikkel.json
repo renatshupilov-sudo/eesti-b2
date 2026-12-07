@@ -79,7 +79,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uus ring valiti ainult juhendaja keeleoskuse järgi."
+          "text": "Uue ringi valikul lähtuti juhendaja keeleoskusest."
         },
         {
           "id": "b",
@@ -92,8 +92,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: „määrav just lapse huvi tehnika vastu“ ja „tekib tal tegelik vajadus suhelda“. Eelmine ring valiti üksnes juhendaja keeleoskuse põhjal. Suhtlemine on ülesannete lahendamise osa.",
-        "ru": "Абзац 3: «решающее значение имеет интерес ребёнка к технике», возникает «реальная потребность общаться». Только по языковым навыкам преподавателя выбирали предыдущий кружок; общение необходимо для заданий."
+        "et": "Lõik 3: „määrav just lapse huvi tehnika vastu“ ja „tekib tal tegelik vajadus suhelda“. Varasem ring valiti juhendaja keeleoskuse põhjal, robootikaringis oli oluline poja huvi ja koostöö kaaslastega.",
+        "ru": "Абзац 3: решающим был интерес ребёнка к технике, возникла реальная потребность общаться. Прежний кружок выбрали по языку преподавателя, а в робототехнике важны интерес сына и совместная работа."
       }
     },
     {
@@ -102,7 +102,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Polnud võimalik kindlaks teha, kas perede suhtlemisharjumused muutusid projekti või muude tegurite mõjul."
+          "text": "Polnud selge, kas muutused tulenesid projektist või muudest teguritest."
         },
         {
           "id": "b",
@@ -152,7 +152,7 @@
         },
         {
           "id": "b",
-          "text": "Asendada kõik eestikeelsed kooliteated iga pere kodukeeles teadetega."
+          "text": "Tõlkida kooliteated vene keelde, et laps ei peaks vanemaid abistama."
         },
         {
           "id": "c",
