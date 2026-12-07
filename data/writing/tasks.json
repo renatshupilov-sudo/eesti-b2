@@ -438,5 +438,47 @@
     "minutes": 45,
     "status": "prototype",
     "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-raamatukogule-asjade-laenutus",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri raamatukogule asjade laenutuse asjus",
+      "ru": "Письмо в библиотеку о прокате вещей"
+    },
+    "topic": "teenused",
+    "situation": "Sinu linnaosa raamatukogu on hakanud lisaks raamatutele laenutama ka tööriistu ja kodumasinaid. Oled teenust paar korda kasutanud ja oled sellega üldiselt rahul. Suurema remonditöö jaoks jääb aga ühe nädala pikkune laenutusaeg liiga lühikeseks ja järjekord kõige vajalikumatele seadmetele on pikk. Kirjuta raamatukogu juhatajale kiri.",
+    "points": [
+      "Kirjelda lühidalt, milleks oled teenust kasutanud ja mis sulle selle juures meeldib.",
+      "Selgita, millist probleemi laenutusaja või järjekorraga oled kogenud.",
+      "Paku välja vähemalt üks konkreetne lahendus ja põhjenda, miks see oleks kasulik ka teistele laenutajatele.",
+      "Küsi, kas ja kuidas saaksid ise teenuse arendamisele kaasa aidata."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task (Claude); fictional situation; human linguistic review pending."
+  },
+  {
+    "id": "arutlus-tasuta-uhistransport",
+    "kind": "arutlev-tekst",
+    "title": {
+      "et": "Kas linnaliinibussid peaksid olema kõigile tasuta?",
+      "ru": "Должен ли городской общественный транспорт быть бесплатным для всех?"
+    },
+    "topic": "transport",
+    "level": "B2",
+    "situation": "Mõnes linnas on ühistransport elanikele juba tasuta, teistes arutatakse sama sammu. Pooldajate sõnul vähendaks see autoliiklust ja aitaks väiksema sissetulekuga inimesi. Vastased leiavad, et raha oleks parem kulutada sagedasematele ja mugavamatele liinidele, sest just ebamugavus hoiab inimesi bussist eemal. Kirjuta arutlev tekst teemal „Kas linnaliinibussid peaksid olema kõigile tasuta?“.",
+    "points": [
+      "Too välja vähemalt kaks argumenti tasuta ühistranspordi poolt.",
+      "Too välja vähemalt kaks argumenti selle vastu.",
+      "Kaalu, kas mõni vahelahendus (näiteks soodustus ainult teatud rühmadele) võiks olla parem.",
+      "Esita oma seisukoht, arvesta vastaspoole argumentidega ning tee kokkuvõte."
+    ],
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task (Claude); human linguistic review pending."
   }
 ]
