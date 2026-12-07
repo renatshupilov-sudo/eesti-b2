@@ -251,7 +251,7 @@
     },
     {
       "id": "i9",
-      "text": "{{g9}} muudeti asutuse tööaegu ja teavitati sellest kliente.",
+      "text": "Asutus muutis tööaegu {{g9}} ja teavitas sellest kliente.",
       "grammar": [
         "kaanded"
       ],
