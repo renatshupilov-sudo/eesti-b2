@@ -1,6 +1,6 @@
 {
   "id": "linnamura-ja-helikeskkond-pikk-artikkel",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Linnamüra ja helikeskkond (pikk artikkel)",
@@ -83,7 +83,7 @@
         },
         {
           "id": "b",
-          "text": "Vestlused on puhkajatele alati meeldivamad kui liiklusheli."
+          "text": "Puhkekoha sobivuse määrab seal kuuldavate vestluste hulk."
         },
         {
           "id": "c",
@@ -125,7 +125,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Kõrvaldada väljakult võimalikult palju helisid, et kõik saaksid seal rahulikult mõelda."
+          "text": "Rajada vaikne puhkeala külastajatele, kelle nägemine on piiratud."
         },
         {
           "id": "b",
@@ -133,13 +133,13 @@
         },
         {
           "id": "c",
-          "text": "Asendada puhketingimuste hindamine täielikult külastajate turvatunde uurimisega."
+          "text": "Asendada puhketingimuste hindamine külastajate turvatunde uurimisega."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 5: „Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida.“. Helid võivad olla informatiivsed; turvalisuse küsimus lisati varasemat küsimust eemaldamata.",
-        "ru": "Абзац 5: «Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida.». Звуки могут нести информацию; вопрос о безопасности добавили, не убирая прежний."
+        "et": "Lõik 5: „Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida.“. Helid võivad olla informatiivsed; turvalisuse küsimus lisati varasemat küsimust eemaldamata. Nõustaja rõhutas helidest saadava teabe tähtsust piiratud nägemisega inimestele, mitte neile eraldi vaikse ala rajamist.",
+        "ru": "Абзац 5: «Pigem võiks pakkuda erinevaid istumisvõimalusi, mille vahel inimene saab vastavalt oma vajadustele valida.». Звуки могут нести информацию; вопрос о безопасности добавили, не убирая прежний. Консультант подчеркнул важность звуковой информации для людей с ограниченным зрением, а не создание отдельной тихой зоны для них."
       }
     },
     {
@@ -179,7 +179,7 @@
         },
         {
           "id": "c",
-          "text": "Kõigis puhkealades tuleks saavutada sarnased akustilised tingimused."
+          "text": "Võtta sisehoovi helikeskkond teiste puhkealade kujundamisel eeskujuks."
         }
       ],
       "correct": "a",

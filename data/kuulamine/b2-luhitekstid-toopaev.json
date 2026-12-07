@@ -1,6 +1,6 @@
 {
   "id": "b2-luhitekstid-toopaev",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Lühiteated tööelust",
@@ -148,7 +148,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Iga lähetuse korral."
+          "text": "Kui töötaja esitab takso kuludokumendi."
         },
         {
           "id": "b",
@@ -156,7 +156,7 @@
         },
         {
           "id": "c",
-          "text": "Ainult juhul, kui rongipilet on kadunud."
+          "text": "Kui rongipilet on kadunud."
         }
       ],
       "correct": "b",
@@ -179,7 +179,7 @@
         },
         {
           "id": "c",
-          "text": "Ainult juhi soovituse põhjal."
+          "text": "Osakonnajuhi soovituse põhjal."
         }
       ],
       "correct": "a",
