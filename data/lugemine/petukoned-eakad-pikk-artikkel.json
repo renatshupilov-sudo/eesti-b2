@@ -1,0 +1,206 @@
+{
+  "id": "petukoned-eakad-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuidas petukõnedele vastu seista?",
+    "ru": "Как противостоять телефонным мошенникам?"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный ИИ. Люди, организации и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "turvalisus",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Petukõned ja eakad",
+    "paragraphs": [
+      "Möödunud aastal registreeris ühe maakonna politseijaoskond rohkem kui kakssada petukõnet, mille ohvriteks olid peamiselt eakad. Petturid esinesid tavaliselt pangatöötajate või politseinikena ning väitsid, et inimese konto on ohus ja raha tuleb kiiresti turvalisele kontole üle kanda. Kahju ulatus mõnel juhul kogu elu jooksul kogutud säästudeni.",
+      "Kohalik pank ja politsei otsustasid koos tegutseda. Nad hakkasid korraldama raamatukogudes ja päevakeskustes tasuta koolitusi, kus selgitati, kuidas petturid inimesi mõjutavad. Koolitaja Ene sõnul ei olnud eesmärk inimesi hirmutada, vaid anda neile lihtne reegel: pank ega politsei ei küsi kunagi telefoni teel paroole ega palu raha üle kanda.",
+      "Esimestel koolitustel oli osalejaid vähe. Paljud eakad pidasid end liiga ettevaatlikuks, et pettuse ohvriks langeda, ja arvasid, et koolitus on mõeldud kellelegi teisele. Olukord muutus, kui üks osaleja rääkis avalikult, kuidas ta oli peaaegu kaotanud kõik oma säästud. Pärast seda hakkasid inimesed kaasa võtma ka sõpru ja naabreid.",
+      "Koolitustel harjutati ka praktilisi olukordi. Osalejad mängisid läbi telefonikõnesid, kus koolitaja esines petturina ja püüdis neid kiirustama panna. Ene märkis, et kõige raskem on inimestel kõnet lihtsalt katkestada, sest nad ei taha olla ebaviisakad. Seetõttu harjutati lauset „Ma helistan teile ise tagasi“, mille järel tuleb toru ära panna.",
+      "Pank muutis ka oma sisemisi reegleid. Kui eakas klient soovib korraga üle kanda suure summa uuele saajale, helistab pangatöötaja talle ja küsib, kas keegi on teda raha ülekandmiseks survestanud. Mõned kliendid on selle peale pahandanud, sest kontroll tundub neile umbusaldusena, kuid panga hinnangul on see aidanud ära hoida mitu pettust.",
+      "Aasta pärast koolituste algust vähenes maakonnas õnnestunud petukõnede arv politsei andmetel ligi poole võrra. Politseinik hoiatab siiski, et petturid muudavad pidevalt oma võtteid. Viimasel ajal esinevad nad sageli hoopis lähedasena, kes on sattunud hätta ja vajab kiiresti raha.",
+      "Seepärast plaanivad korraldajad järgmisel aastal kaasata koolitustesse ka eakate lapsi ja lapselapsi. Nende hinnangul on kõige tõhusam kaitse see, kui perekonnas räägitakse rahaasjadest avameelselt ja lepitakse kokku, et kahtluse korral helistatakse alati enne raha saatmist mõnele pereliikmele."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas petturid tavaliselt tegutsesid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad saatsid eakatele võltsitud pangaarveid posti teel."
+        },
+        {
+          "id": "b",
+          "text": "Nad esinesid ametiisikutena ja nõudsid kiiret tegutsemist."
+        },
+        {
+          "id": "c",
+          "text": "Nad pakkusid eakatele kõrge intressiga investeeringuid."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 1: petturid esinesid „pangatöötaja või politseinikuna“ ja väitsid, et raha „tuleb kiiresti“ üle kanda. Posti ega investeeringuid tekst ei maini.",
+        "ru": "Абзац 1: мошенники представлялись сотрудниками банка или полиции и торопили. О почте и инвестициях речь не идёт."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis oli koolituse peamine sõnum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pank ja politsei ei küsi telefonis paroole."
+        },
+        {
+          "id": "b",
+          "text": "Eakad peaksid hoidma raha kodus, mitte pangas."
+        },
+        {
+          "id": "c",
+          "text": "Kahtlase kõne korral tuleb teavitada ajakirjandust."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 2: „pank ega politsei ei küsi kunagi telefoni teel paroole ega palu raha üle kanda“.",
+        "ru": "Абзац 2: банк и полиция никогда не спрашивают пароли по телефону."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks käis esimestel koolitustel vähe inimesi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Koolitused toimusid eakatele ebasobival ajal."
+        },
+        {
+          "id": "b",
+          "text": "Koolituste kohta polnud piisavalt infot jagatud."
+        },
+        {
+          "id": "c",
+          "text": "Paljud pidasid end liiga ettevaatlikuks, et ohvriks langeda."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 3: eakad „pidasid end liiga ettevaatlikuks, et pettuse ohvriks langeda“. Aega ja teavitamist tekst ei nimeta.",
+        "ru": "Абзац 3: многие считали себя слишком осторожными, чтобы стать жертвой."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida peeti koolitusel kõige raskemaks oskuseks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Petturi hääle äratundmist juba esimestest sõnadest."
+        },
+        {
+          "id": "b",
+          "text": "Kõne katkestamist, kartmata ebaviisakana näida."
+        },
+        {
+          "id": "c",
+          "text": "Pangaäpi turvaseadete iseseisvat muutmist."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 4: kõige raskem on „kõnet lihtsalt katkestada, sest nad ei taha olla ebaviisakad“.",
+        "ru": "Абзац 4: труднее всего просто прервать разговор, не боясь показаться невежливым."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuidas suhtuvad mõned kliendid panga uude kontrolli?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad tunnevad, et pank ei usalda neid."
+        },
+        {
+          "id": "b",
+          "text": "Nad on palunud kontrolli sagedamini teha."
+        },
+        {
+          "id": "c",
+          "text": "Nad on seetõttu panka vahetanud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 5: kontroll „tundub neile umbusaldusena“. Panga vahetamist või sagedasemat kontrolli tekst ei maini.",
+        "ru": "Абзац 5: проверка кажется им недоверием."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Mille eest politseinik hoiatab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Õnnestunud pettuste arv on hakanud jälle kasvama."
+        },
+        {
+          "id": "b",
+          "text": "Petturid vahetavad pidevalt oma võtteid."
+        },
+        {
+          "id": "c",
+          "text": "Koolituste mõju jääb lühiajaliseks."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 6: petturid „muudavad pidevalt oma võtteid“ ja esinevad nüüd lähedasena. Pettuste arv on hoopis vähenenud.",
+        "ru": "Абзац 6: мошенники постоянно меняют приёмы. Число удачных мошенничеств, наоборот, сократилось."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Miks soovitakse kaasata eakate pereliikmeid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pereliikmetel on rohkem aega koolitustel käia."
+        },
+        {
+          "id": "b",
+          "text": "Noored oskavad pangaäppe paremini kasutada."
+        },
+        {
+          "id": "c",
+          "text": "Avatud jutt rahast aitab pettust ära hoida."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 7: kõige tõhusam kaitse on see, kui „perekonnas räägitakse rahaasjadest avameelselt“.",
+        "ru": "Абзац 7: лучшая защита — открытые разговоры о деньгах в семье."
+      }
+    }
+  ]
+}
