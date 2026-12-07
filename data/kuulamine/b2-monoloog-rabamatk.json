@@ -1,0 +1,191 @@
+{
+  "id": "b2-monoloog-rabamatk",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Enne rabamatka",
+    "ru": "Перед походом по болоту"
+  },
+  "instruction": {
+    "et": "Kuula, mida matkajuht enne rabamatka räägib. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте инструктаж гида перед походом по болоту. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-rabamatk.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari"
+    },
+    "speakerNames": {
+      "A": "Matkajuht"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere hommikust ja tere tulemast rahvusparki! Olen teie matkajuht ja töötan siin looduskaitsjana. Enne kui rajale läheme, räägin lühidalt, mida tasub teada."
+      },
+      {
+        "speaker": "A",
+        "text": "Täna läbime umbes seitsmekilomeetrise ringi. Suurem osa rajast kulgeb mööda laudteed üle raba. Laudtee on kitsas, nii et palun liikuge ühes reas ja laske vastutulijatel mööda minna. Kui soovite pildistada, astuge selleks laudtee laiemasse kohta."
+      },
+      {
+        "speaker": "A",
+        "text": "Rabas ei ole kõik nii, nagu paistab. Mõnes kohas näeb sammal välja nagu kindel maa, aga selle all võib olla mitu meetrit vett. Seepärast palun ärge astuge laudteelt maha, isegi kui näete lähedal ilusat lille või marju."
+      },
+      {
+        "speaker": "A",
+        "text": "Matka keskel jõuame vaatetornini. Sealt avaneb vaade kogu rabale ja selge ilmaga on näha ka järv, kus sügisel peatuvad rändlinnud. Torni tohib korraga minna kuni kümme inimest, nii et vahel tuleb natuke oodata."
+      },
+      {
+        "speaker": "A",
+        "text": "Paljud küsivad, miks rahvuspargis ei ole prügikaste. Põhjus on lihtne: prügikastid meelitavad ligi loomi ja neid on raske tühjendada. Seepärast palume kogu oma prügi endaga kaasa viia. Ka õunasüda ei kuulu rappa, sest see ei ole siinse looduse osa."
+      },
+      {
+        "speaker": "A",
+        "text": "Telefonilevi on rajal kehv. Kui keegi peaks end halvasti tundma, andke mulle kohe teada. Mul on kaasas raadiosaatja ja esmaabipakk."
+      },
+      {
+        "speaker": "A",
+        "text": "Matk kestab umbes kolm tundi. Kui olete valmis, hakkame minema. Ja jääge vahel ka lihtsalt seisma ja kuulake: sellist vaikust nagu rabas ei koge te linnas kunagi."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "d6a3c2269c1fe50956fea9dcab0c92353221dd2ada4997fd3edc20a4d68194d9",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "c292ba436b3921a162aeae32e268a3a6c6c6d8aff2626093409d7400ff0ca231",
+    "configSha256": "b92604f4e5c700580b885fd9db6cbb91c252f952f7262b7ab1209b7e10d9705e"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas palutakse laudteel liikuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Väikeste rühmadena."
+        },
+        {
+          "id": "b",
+          "text": "Üksteise järel."
+        },
+        {
+          "id": "c",
+          "text": "Võimalikult kiiresti."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Laudtee on kitsas, seepärast tuleb liikuda ühes reas.",
+        "ru": "Настил узкий, идут друг за другом."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks ei tohi laudteelt maha astuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seal kasvavad haruldased lilled."
+        },
+        {
+          "id": "b",
+          "text": "Seal pesitsevad linnud."
+        },
+        {
+          "id": "c",
+          "text": "Maapind võib olla petlik."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Sambla all võib olla mitu meetrit vett.",
+        "ru": "Под мхом может быть несколько метров воды."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida on vaatetornist selge ilmaga näha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Küla, kus on vana kirik."
+        },
+        {
+          "id": "b",
+          "text": "Järve, kus rändlinnud puhkavad."
+        },
+        {
+          "id": "c",
+          "text": "Metsa, kus elavad põdrad."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Sügisel peatuvad järvel rändlinnud.",
+        "ru": "Осенью на озере останавливаются перелётные птицы."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks ei ole rahvuspargis prügikaste?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Need toovad loomi kohale."
+        },
+        {
+          "id": "b",
+          "text": "Külastajaid on liiga vähe."
+        },
+        {
+          "id": "c",
+          "text": "Need rikuvad vaadet."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Prügikastid meelitavad ligi loomi ja neid on ka raske tühjendada.",
+        "ru": "К тому же их трудно опорожнять."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida tuleb teha, kui keegi tunneb end halvasti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Helistada hädaabinumbril."
+        },
+        {
+          "id": "b",
+          "text": "Öelda sellest matkajuhile."
+        },
+        {
+          "id": "c",
+          "text": "Minna tagasi parklasse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tuleb kohe matkajuhile teada anda, tal on raadiosaatja ja esmaabipakk.",
+        "ru": "У гида есть рация и аптечка."
+      }
+    }
+  ]
+}
