@@ -73,7 +73,10 @@
     "scriptSha256": "e408f62280d79fef303b705119e335a15a524812c1e9f4c98a51772e713b8e8f",
     "generatedAt": "2026-12-07",
     "audioSha256": "ad4d0f314c0dc9ffdbf4bae50e56dbee2e8ad68bac8e7d054971e2dfbad64211",
-    "configSha256": "cbe4ba2e1e16e99432f4b0879ddee4a97997ca9d229ec93e87ef8d297c4beef3"
+    "configSha256": "cbe4ba2e1e16e99432f4b0879ddee4a97997ca9d229ec93e87ef8d297c4beef3",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "ad4d0f314c0dc9ffdbf4bae50e56dbee2e8ad68bac8e7d054971e2dfbad64211"
   },
   "items": [
     {
