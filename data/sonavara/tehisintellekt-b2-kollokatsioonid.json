@@ -1,0 +1,491 @@
+{
+  "id": "tehisintellekt-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: tehisintellekt",
+    "ru": "Словосочетания B2: искусственный интеллект"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "tehisintellekt",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Keelemudelit {{g1}} suurte tekstikogude peal, et see õpiks sõnade vahelisi seoseid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "treenitakse"
+          ],
+          "options": [
+            "harjutatakse",
+            "treenitakse",
+            "õpitakse",
+            "kasvatatakse"
+          ],
+          "explanation": {
+            "et": "Mudelit treenima on erialane püsiühend. Harjutama ja õppima kasutatakse inimese kohta, kasvatama taime või lapse kohta.",
+            "ru": "Mudelit treenima — обучать модель. Harjutama, õppima — о человеке, kasvatama — о растении или ребёнке."
+          },
+          "references": [
+            {
+              "sonaveeb": "treenima"
+            },
+            {
+              "sonaveeb": "harjutama"
+            },
+            {
+              "sonaveeb": "õppima"
+            },
+            {
+              "sonaveeb": "kasvatama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Vestlusrobot võib esitada usutavalt kõlavaid, kuid väljamõeldud fakte, seetõttu tuleb tema vastuseid alati {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "kontrollida"
+          ],
+          "options": [
+            "korrata",
+            "kopeerida",
+            "kontrollida",
+            "kustutada"
+          ],
+          "explanation": {
+            "et": "Väljamõeldud faktide oht nõuab vastuste kontrollimist. Kordamine ja kopeerimine levitaksid vigu edasi, kustutamine ei sobi sõnaga „alati“.",
+            "ru": "Риск выдуманных фактов требует проверки ответов (kontrollima)."
+          },
+          "references": [
+            {
+              "sonaveeb": "kontrollima"
+            },
+            {
+              "sonaveeb": "korrama"
+            },
+            {
+              "sonaveeb": "kopeerima"
+            },
+            {
+              "sonaveeb": "kustutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Enne rakenduse kasutamist peab kasutaja {{g3}} nõusoleku oma andmete töötlemiseks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "andma"
+          ],
+          "options": [
+            "tegema",
+            "andma",
+            "võtma",
+            "kandma"
+          ],
+          "explanation": {
+            "et": "Nõusolekut andma on kindel püsiühend. Tegema, võtma ja kandma nõusolekuga ei ühildu.",
+            "ru": "Nõusolekut andma — дать согласие."
+          },
+          "references": [
+            {
+              "sonaveeb": "andma"
+            },
+            {
+              "sonaveeb": "tegema"
+            },
+            {
+              "sonaveeb": "võtma"
+            },
+            {
+              "sonaveeb": "kandma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ettevõtted peavad {{g4}} vastutust selle eest, kuidas nende süsteemid otsuseid langetavad.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kandma"
+          ],
+          "options": [
+            "pidama",
+            "kandma",
+            "viima",
+            "hoidma"
+          ],
+          "explanation": {
+            "et": "Vastutust kandma tähendab vastutav olema. Pidama, viima ja hoidma vastutusega ei ühildu.",
+            "ru": "Vastutust kandma — нести ответственность."
+          },
+          "references": [
+            {
+              "sonaveeb": "kandma"
+            },
+            {
+              "sonaveeb": "pidama"
+            },
+            {
+              "sonaveeb": "viima"
+            },
+            {
+              "sonaveeb": "hoidma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kui treeningandmetes on eelarvamusi, võib algoritm neid oma otsustes {{g5}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "taastoota"
+          ],
+          "options": [
+            "kirjutada",
+            "tõlkida",
+            "taastoota",
+            "maksta"
+          ],
+          "explanation": {
+            "et": "Eelarvamusi taastootma tähendab neid uuesti esile tooma ja kinnistama. Teised verbid ei sobi tähenduse poolest.",
+            "ru": "Taastootma — воспроизводить (предубеждения)."
+          },
+          "references": [
+            {
+              "sonaveeb": "taastootma"
+            },
+            {
+              "sonaveeb": "kirjutama"
+            },
+            {
+              "sonaveeb": "tõlkima"
+            },
+            {
+              "sonaveeb": "maksma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Ekspertide sõnul ei tohiks tehisintellekti pimesi {{g6}}, eriti kui otsus puudutab inimeste tervist.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "usaldada"
+          ],
+          "options": [
+            "ehitada",
+            "usaldada",
+            "mõõta",
+            "kahtlustada"
+          ],
+          "explanation": {
+            "et": "Pimesi usaldama tähendab kontrollimata uskuma. Ehitama ja mõõtma ei sobi, pimesi kahtlustama ei ole loomulik ühend.",
+            "ru": "Pimesi usaldama — слепо доверять."
+          },
+          "references": [
+            {
+              "sonaveeb": "usaldama"
+            },
+            {
+              "sonaveeb": "ehitama"
+            },
+            {
+              "sonaveeb": "mõõtma"
+            },
+            {
+              "sonaveeb": "kahtlustama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Pank {{g7}} klienditeeninduses kasutusele vestlusroboti, mis vastab lihtsamatele küsimustele ööpäev läbi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "võttis"
+          ],
+          "options": [
+            "pani",
+            "tõi",
+            "võttis",
+            "andis"
+          ],
+          "explanation": {
+            "et": "Kasutusele võtma tähendab kasutama hakkama. Panema, tooma ja andma seda ühendit ei moodusta.",
+            "ru": "Kasutusele võtma — внедрить, начать использовать."
+          },
+          "references": [
+            {
+              "sonaveeb": "võtma"
+            },
+            {
+              "sonaveeb": "panema"
+            },
+            {
+              "sonaveeb": "tooma"
+            },
+            {
+              "sonaveeb": "andma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Tehisintellekti kiire areng on {{g8}} ka hirme, et paljud ametid kaovad.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "tekitanud"
+          ],
+          "options": [
+            "valmistanud",
+            "ehitanud",
+            "tekitanud",
+            "kirjutanud"
+          ],
+          "explanation": {
+            "et": "Hirmu tekitama on püsiühend. Valmistama, ehitama ja kirjutama hirmuga ei ühildu.",
+            "ru": "Hirmu tekitama — вызывать страх."
+          },
+          "references": [
+            {
+              "sonaveeb": "tekitama"
+            },
+            {
+              "sonaveeb": "valmistama"
+            },
+            {
+              "sonaveeb": "ehitama"
+            },
+            {
+              "sonaveeb": "kirjutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kunstnike hinnangul {{g9}} arendajad autoriõigust, kui kasutasid mudeli treenimiseks nende töid ilma loata.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "rikkusid"
+          ],
+          "options": [
+            "murdsid",
+            "rikkusid",
+            "lõhkusid",
+            "kaotasid"
+          ],
+          "explanation": {
+            "et": "Autoriõigust rikkuma tähendab seda mitte järgima. Murdma ja lõhkuma sobivad esemete kohta, kaotama ei anna õiget tähendust.",
+            "ru": "Autoriõigust rikkuma — нарушать авторское право."
+          },
+          "references": [
+            {
+              "sonaveeb": "rikkuma"
+            },
+            {
+              "sonaveeb": "murdma"
+            },
+            {
+              "sonaveeb": "lõhkuma"
+            },
+            {
+              "sonaveeb": "kaotama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Mitu riiki on {{g10}} tehisintellekti kasutamisele avalikus sektoris ranged reeglid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kehtestanud"
+          ],
+          "options": [
+            "ehitanud",
+            "tootnud",
+            "kehtestanud",
+            "istutanud"
+          ],
+          "explanation": {
+            "et": "Reegleid kehtestama tähendab neid ametlikult jõustama. Ehitama, tootma ja istutama reeglitega ei ühildu.",
+            "ru": "Reegleid kehtestama — устанавливать правила."
+          },
+          "references": [
+            {
+              "sonaveeb": "kehtestama"
+            },
+            {
+              "sonaveeb": "ehitama"
+            },
+            {
+              "sonaveeb": "tootma"
+            },
+            {
+              "sonaveeb": "istutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Tehisintellekt suudab sekunditega {{g11}} andmehulki, mille läbivaatamiseks kuluks inimesel kuid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "töödelda"
+          ],
+          "options": [
+            "töötada",
+            "töödelda",
+            "harida",
+            "küpsetada"
+          ],
+          "explanation": {
+            "et": "Andmeid töötlema (osastava sihitisega). Töötama vajab kaasaütlevat (andmetega töötama), harima ja küpsetama ei sobi.",
+            "ru": "Andmeid töötlema — обрабатывать данные. Töötama требует совместного падежа."
+          },
+          "references": [
+            {
+              "sonaveeb": "töötlema"
+            },
+            {
+              "sonaveeb": "töötama"
+            },
+            {
+              "sonaveeb": "harima"
+            },
+            {
+              "sonaveeb": "küpsetama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Valeinfo levitamiseks kasutatakse üha sagedamini tehisintellekti abil loodud {{g12}}, mis näivad ehtsad.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "võltsvideoid"
+          ],
+          "options": [
+            "õppevideoid",
+            "võltsvideoid",
+            "reisivideoid",
+            "muusikavideoid"
+          ],
+          "explanation": {
+            "et": "Valeinfo ja „näivad ehtsad“ viitavad võltsitud videotele. Teised videoliigid ei ole seotud valeinfoga.",
+            "ru": "Võltsvideo — поддельное видео (дипфейк)."
+          },
+          "references": [
+            {
+              "sonaveeb": "võltsvideo"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
