@@ -162,7 +162,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Talvel ei saa ta üldse külastusi teha."
+          "text": "Talvel peab ta paljud külastused ära jätma."
         },
         {
           "id": "b",
@@ -175,8 +175,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 6: õde tunnistab, et „tal ei jää alati aega inimestega rahulikult vestelda“. Talvel lükatakse mõni külastus edasi, mitte kõik; autoga ta just sõidab.",
-        "ru": "Абзац 6: медсестре не всегда хватает времени спокойно поговорить. Зимой откладываются лишь некоторые визиты; на машине она как раз ездит."
+        "et": "Lõik 6: õde tunnistab, et „tal ei jää alati aega inimestega rahulikult vestelda“. Talvel lükatakse mõni külastus edasi, mitte ei jäeta ära; autoga ta just sõidab.",
+        "ru": "Абзац 6: медсестре не всегда хватает времени спокойно поговорить. Зимой некоторые визиты лишь переносятся, а не отменяются; на машине она как раз ездит."
       }
     },
     {
