@@ -151,13 +151,13 @@
           ],
           "options": [
             "pidada",
-            "jagada",
-            "anda",
+            "mõõta",
+            "säilitada",
             "pöörata"
           ],
           "explanation": {
-            "et": "Millelegi tähelepanu pöörama tähendab millelegi tähelepanu suunama. Siin arutatakse õppimise eesmärke; ülejäänud verbid ei moodusta sõnaga tähelepanu selles tähenduses püsiühendit.",
-            "ru": "Millelegi tähelepanu pöörama — уделять чему-либо внимание. Здесь обсуждаются цели обучения; остальные глаголы не образуют в данном контексте нужного устойчивого сочетания."
+            "et": "Millelegi tähelepanu pöörama tähendab millelegi keskenduma. Siin arutatakse õppimise eesmärke; pidama, mõõtma ja säilitama ei sobi selles kontekstis.",
+            "ru": "Millelegi tähelepanu pöörama — уделять чему-либо внимание. Здесь обсуждаются цели обучения; pidama, mõõtma и säilitama не подходят в данном контексте."
           },
           "references": [
             {
@@ -249,11 +249,11 @@
             "võlga",
             "vaeva",
             "kasu",
-            "puudust"
+            "koormust"
           ],
           "explanation": {
-            "et": "Järgnev lause kirjeldab seda, mida töötajad programmis hindasid. Millestki kasu olema tähendab, et miski aitab või toetab. Võlg, vaev ja puudus ei väljenda siin positiivset mõju.",
-            "ru": "Следующее предложение описывает, что сотрудники ценили в программе. Millestki kasu olema — приносить пользу. Võlg (долг), vaev (усилие) и puudus (недостаток) не выражают здесь положительного эффекта."
+            "et": "Järgnev lause kirjeldab seda, mida töötajad programmis hindasid. Millestki kasu olema tähendab, et miski aitab või toetab. Võlg, vaev ja koormus ei väljenda siin positiivset mõju.",
+            "ru": "Следующее предложение описывает, что сотрудники ценили в программе. Millestki kasu olema — приносить пользу. Võlg (долг), vaev (усилие) и koormus (нагрузка) не выражают здесь положительного эффекта."
           },
           "references": [
             {
