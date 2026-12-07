@@ -41,13 +41,13 @@
         },
         {
           "id": "c",
-          "text": "Uurida, kas kantud rõivaid saab müüa."
+          "text": "Võrrelda uute ja kantud rõivaste müügihindu."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: „Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada.“ Eesmärk oli anda ostjale hindamisaluseid, mitte järjestada tootjaid ega uurida edasimüüki.",
-        "ru": "Абзац 1: «Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada.» Цель — дать покупателю критерии выбора долговечной и ремонтопригодной одежды, а не ранжировать производителей или изучать перепродажу."
+        "et": "Lõik 1: „Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada.“ Eesmärk oli anda ostjale hindamisaluseid, mitte järjestada tootjaid ega võrrelda müügihindu.",
+        "ru": "Абзац 1: «Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada.» Цель — дать покупателю критерии выбора долговечной и ремонтопригодной одежды, а не ранжировать производителей или сравнивать продажные цены."
       }
     },
     {
@@ -79,7 +79,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sobiva tõmbluku leidmise võimalus sõltub sellest, kuidas jaki vooder ja selle kinnitused on ehitatud."
+          "text": "Sobiva uue tõmbluku leidmine oli voodri ehituse tõttu ühe jaki puhul keerulisem."
         },
         {
           "id": "b",
@@ -106,7 +106,7 @@
         },
         {
           "id": "b",
-          "text": "Pesumasina programmide valikut sooviti võrrelda eri majapidamistes."
+          "text": "Uurida pesuprogrammide valikut kodudes."
         },
         {
           "id": "c",
@@ -125,7 +125,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Kasutatud rõiva hind määrab remondieelarve."
+          "text": "Parandamise huvi sõltus kasutatud rõivaste hinnast."
         },
         {
           "id": "b",
@@ -171,7 +171,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ostja peaks valima kallima rõiva, sest nii väheneb hilisem parandamisvajadus."
+          "text": "Eelistada kallimaid rõivaid nende kestvuse tõttu."
         },
         {
           "id": "b",
