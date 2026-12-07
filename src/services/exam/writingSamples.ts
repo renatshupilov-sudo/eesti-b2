@@ -119,4 +119,25 @@ Piletite hinda peab peamiseks takistuseks 30% kesklinna ja 25% äärelinna vasta
 Võimalik, et äärelinna elanikud peavad pärast õhtuseid üritusi kauem bussi ootama või neil puudub sobiv ühendus koduga. Kesklinna elanike jaoks võivad suuremat rolli mängida muud kulutused ja tööpäeva pikkus. Tabel ise ei võimalda neid oletusi kontrollida.
 
 Minu arvates peaks linn esmalt parandama õhtuseid transpordiühendusi, sest äärelinnas on see kõige sagedamini nimetatud takistus. Samuti võiks korraldada rohkem kontserte ja näitusi väljaspool kesklinna. Piletihinna probleemi leevendamiseks võiks pakkuda sooduspileteid väiksema sissetulekuga inimestele ning korraldada tasuta kogukonnaüritusi. Ürituste ajakava koostamisel tasuks küsida elanike arvamust. Nii ei sõltuks kultuurielus osalemine nii palju elukohast ega rahalistest võimalustest. Minu meelest on mitmekesine kultuurielu oluline kogu linnale, mitte ainult selle keskusele.`,
+  'kiri-raamatukogule-asjade-laenutus': `Lugupeetud raamatukogu juhataja!
+
+Kasutan teie asjade laenutust juba paar kuud. Laenasin trelli riiulite kinnitamiseks ja hiljem tapeedieemaldaja, kui hakkasin oma tuba remontima. Mulle meeldib, et seadmed on korras ning töötaja selgitas esimesel korral, kuidas neid ohutult kasutada.
+
+Suurema remondi juures jääb aga üks nädal sageli liiga lühikeseks. Kui töö venib, tuleb seade tagastada ja uuesti järjekorda panna, sest teised ootavad seda juba.
+
+Teen ettepaneku lubada laenutusaega ühe korra pikendada, kui keegi teine ei ole seadet broneerinud. Lisaks võiks veebilehel näha, millal seade eeldatavasti vabaneb. Nii saaksid ka teised laenutajad oma töid paremini planeerida ega peaks asjata raamatukokku tulema.
+
+Kui teil on abi vaja, olen valmis mõnel laupäeval vabatahtlikuna seadmeid kontrollima või uusi kasutajaid juhendama. Palun andke teada, kuidas saaksin kaasa aidata.
+
+Lugupidamisega
+Kati Mets`,
+  'arutlus-tasuta-uhistransport': `Tasuta ühistransport on viimastel aastatel paljudes linnades arutelu all. Esmapilgul tundub see lihtne viis linnaliiklust vähendada, kuid lähemal vaatlusel ei ole vastus nii ühene.
+
+Tasuta sõidu poolt räägib eelkõige see, et see aitab väiksema sissetulekuga inimesi, kelle jaoks igakuised sõidukulud on märgatav koormus. Teiseks võib tasuta buss meelitada osa autojuhte autot koju jätma, mis vähendaks ummikuid ja õhusaastet. Samuti kaoksid piletite müügi ja kontrolliga seotud kulud, mis moodustavad arvestatava summa.
+
+Teisalt on piletitulu linnale oluline sissetulek. Kui see kaob, võib raha nappida sagedasemate väljumiste ja uute liinide jaoks. Lisaks võib arvata, et paljud autojuhid ei vali autot hinna, vaid mugavuse pärast: kui buss sõidab harva ja on rahvast täis, ei muuda ka tasuta pilet nende otsust.
+
+Vahelahendusena võiks tasuta sõit kehtida eelkõige õpilastele, pensionäridele ja väikese sissetulekuga inimestele. Ülejäänud elanike piletiraha saaks suunata liiniveo parandamisse.
+
+Minu arvates on ühistranspordi kvaliteet tähtsam kui selle hind. Mõistan tasuta sõidu pooldajate head eesmärki, kuid kokkuvõttes peaks linn kõigepealt tagama, et buss oleks auto kõrval tõeliselt mugav valik.`,
 };

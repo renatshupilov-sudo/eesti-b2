@@ -25,7 +25,10 @@ describe('writing exam', () => {
   it('uses every eligible writing task before repeating and then chooses the oldest', () => {
     const history: {startedAt:number;taskIds:string[]}[] = [];
     const seen = [new Set<string>(), new Set<string>()];
-    for (let i=0;i<6;i++) {
+    const slot = (kinds: string[]) => writingTasks.filter(task => kinds.includes(task.kind)).length;
+    const n = slot(['poolametlik-kiri','mitteametlik-kiri']);
+    expect(slot(['kokkuvote-arvamus','arutlev-tekst'])).toBe(n);
+    for (let i=0;i<n;i++) {
       const s = startWriting(1000+i, [], history, 42);
       s.taskIds.forEach((id,j) => { expect(seen[j]!.has(id)).toBe(false); seen[j]!.add(id); });
       history.push({startedAt:s.startedAt,taskIds:s.taskIds});
