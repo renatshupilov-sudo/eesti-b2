@@ -1,0 +1,488 @@
+{
+  "id": "vaba-aeg-sport-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: vaba aeg ja sport",
+    "ru": "Словосочетания B2: досуг и спорт"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "vaba-aeg",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Minu naaber {{g1}} juba kakskümmend aastat orienteerumist ja käib igal suvel võistlustel.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "harrastab"
+          ],
+          "options": [
+            "mängib",
+            "harrastab",
+            "sooritab",
+            "peab"
+          ],
+          "explanation": {
+            "et": "Spordiala harrastama tähendab sellega vabal ajal regulaarselt tegelema. Orienteerumist ei mängita, sooritama ja pidama sellega ei ühildu.",
+            "ru": "Harrastama — заниматься (спортом, хобби). Mängima — играть (в игры), sooritama и pidama не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "harrastama"
+            },
+            {
+              "sonaveeb": "mängima"
+            },
+            {
+              "sonaveeb": "sooritama"
+            },
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Meie korvpallimeeskond {{g2}} finaalis kahjuks napilt lüüa.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "sai"
+          ],
+          "options": [
+            "jäi",
+            "sai",
+            "läks",
+            "tegi"
+          ],
+          "explanation": {
+            "et": "Lüüa saama tähendab kaotama. Teiste verbidega seda väljendit ei moodustata.",
+            "ru": "Lüüa saama — потерпеть поражение. С другими глаголами выражение не образуется."
+          },
+          "references": [
+            {
+              "sonaveeb": "saama"
+            },
+            {
+              "sonaveeb": "jääma"
+            },
+            {
+              "sonaveeb": "minema"
+            },
+            {
+              "sonaveeb": "tegema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Noor kergejõustiklane {{g3}} kaugushüppes uue Eesti rekordi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "püstitas"
+          ],
+          "options": [
+            "ehitas",
+            "püstitas",
+            "tõstis",
+            "pani"
+          ],
+          "explanation": {
+            "et": "Rekordit püstitama on kindel püsiühend. Ehitama, tõstma ja panema rekordiga ei ühildu.",
+            "ru": "Rekordit püstitama — установить рекорд."
+          },
+          "references": [
+            {
+              "sonaveeb": "püstitama"
+            },
+            {
+              "sonaveeb": "ehitama"
+            },
+            {
+              "sonaveeb": "tõstma"
+            },
+            {
+              "sonaveeb": "panema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kohtunik {{g4}} mängijale ohtliku vea eest punast kaarti.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "näitas"
+          ],
+          "options": [
+            "viskas",
+            "näitas",
+            "tõstis",
+            "kirjutas"
+          ],
+          "explanation": {
+            "et": "Kaarti näitama: kohtunik näitab mängijale kollast või punast kaarti. Teised verbid kaardiga sel tähendusel ei ühildu.",
+            "ru": "Kaarti näitama — показать карточку (о судье)."
+          },
+          "references": [
+            {
+              "sonaveeb": "näitama"
+            },
+            {
+              "sonaveeb": "viskama"
+            },
+            {
+              "sonaveeb": "tõstma"
+            },
+            {
+              "sonaveeb": "kirjutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Põlvevigastuse tõttu pidi jalgpallur terve hooaja vahele {{g5}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "jätma"
+          ],
+          "options": [
+            "panema",
+            "jätma",
+            "viskama",
+            "laskma"
+          ],
+          "explanation": {
+            "et": "Vahele jätma tähendab millestki osa mitte võtma. Vahele panema, viskama ja laskma tähendavad muud.",
+            "ru": "Vahele jätma — пропустить (сезон)."
+          },
+          "references": [
+            {
+              "sonaveeb": "jätma"
+            },
+            {
+              "sonaveeb": "panema"
+            },
+            {
+              "sonaveeb": "viskama"
+            },
+            {
+              "sonaveeb": "laskma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Pärast pikka tööpäeva aitab mul pingeid {{g6}} tunnine jalutuskäik metsas.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "maandada"
+          ],
+          "options": [
+            "kustutada",
+            "maandada",
+            "langetada",
+            "katkestada"
+          ],
+          "explanation": {
+            "et": "Pingeid maandama tähendab neid vähendama, lõõgastuma. Kustutama, langetama ja katkestama pingetega ei ühildu.",
+            "ru": "Pingeid maandama — снимать напряжение."
+          },
+          "references": [
+            {
+              "sonaveeb": "maandama"
+            },
+            {
+              "sonaveeb": "kustutama"
+            },
+            {
+              "sonaveeb": "langetama"
+            },
+            {
+              "sonaveeb": "katkestama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Enne finaali {{g7}} treener mängijatele südamele, et nad ei kaotaks keskendumist.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "pani"
+          ],
+          "options": [
+            "viis",
+            "pani",
+            "kandis",
+            "võttis"
+          ],
+          "explanation": {
+            "et": "Südamele panema tähendab tungivalt soovitama. Südamele võtma tähendab ise millegi pärast muretsema, mitte teistele soovitama.",
+            "ru": "Südamele panema — настоятельно внушать. Südamele võtma — принять близко к сердцу (о себе)."
+          },
+          "references": [
+            {
+              "sonaveeb": "panema"
+            },
+            {
+              "sonaveeb": "võtma"
+            },
+            {
+              "sonaveeb": "viima"
+            },
+            {
+              "sonaveeb": "kandma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Paljud linlased {{g8}} suvised nädalavahetused maakodus või mere ääres.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "veedavad"
+          ],
+          "options": [
+            "möödavad",
+            "veedavad",
+            "hoiavad",
+            "peavad"
+          ],
+          "explanation": {
+            "et": "Aega veetma tähendab kuskil aega mööda saatma. Hoidma ja pidama ajaga sel tähendusel ei ühildu, möödama ei ole sihiline verb.",
+            "ru": "Aega veetma — проводить время."
+          },
+          "references": [
+            {
+              "sonaveeb": "veetma"
+            },
+            {
+              "sonaveeb": "hoidma"
+            },
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Maratonijooksja {{g9}} võistluse kolmekümnendal kilomeetril jalavigastuse tõttu.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "katkestas"
+          ],
+          "options": [
+            "rikkus",
+            "katkestas",
+            "murdis",
+            "lõhkus"
+          ],
+          "explanation": {
+            "et": "Võistlust katkestama tähendab pooleli jätma. Rikkuma, murdma ja lõhkuma ei sobi võistlusega.",
+            "ru": "Katkestama — сойти с дистанции, прервать."
+          },
+          "references": [
+            {
+              "sonaveeb": "katkestama"
+            },
+            {
+              "sonaveeb": "rikkuma"
+            },
+            {
+              "sonaveeb": "murdma"
+            },
+            {
+              "sonaveeb": "lõhkuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kumbki meeskond ei suutnud väravat lüüa, nii et mäng jäi {{g10}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "viiki"
+          ],
+          "options": [
+            "võitu",
+            "viiki",
+            "kaotust",
+            "punkti"
+          ],
+          "explanation": {
+            "et": "Viiki jääma tähendab, et mäng lõpeb võrdse tulemusega. Teised sõnad selle verbiga sel tähendusel ei ühildu.",
+            "ru": "Viiki jääma — сыграть вничью."
+          },
+          "references": [
+            {
+              "sonaveeb": "viik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Linnavalitsus kavatseb järgmisel aastal metsapargi servale {{g11}} uue valgustatud terviseraja.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "rajada"
+          ],
+          "options": [
+            "kaevata",
+            "rajada",
+            "valmistada",
+            "toota"
+          ],
+          "explanation": {
+            "et": "Rada rajama tähendab seda ehitama või looma. Kaevama, valmistama ja tootma rajaga ei ühildu.",
+            "ru": "Rajama — прокладывать, создавать (тропу)."
+          },
+          "references": [
+            {
+              "sonaveeb": "rajama"
+            },
+            {
+              "sonaveeb": "kaevama"
+            },
+            {
+              "sonaveeb": "valmistama"
+            },
+            {
+              "sonaveeb": "tootma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Vanaema {{g12}} end vormis igapäevase ujumise ja aiatööga.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "hoiab"
+          ],
+          "options": [
+            "peab",
+            "hoiab",
+            "jääb",
+            "saab"
+          ],
+          "explanation": {
+            "et": "End vormis hoidma tähendab oma füüsilise seisundi eest hoolitsema. Pidama, jääma ja saama seda ühendit ei moodusta.",
+            "ru": "End vormis hoidma — поддерживать форму."
+          },
+          "references": [
+            {
+              "sonaveeb": "hoidma"
+            },
+            {
+              "sonaveeb": "pidama"
+            },
+            {
+              "sonaveeb": "jääma"
+            },
+            {
+              "sonaveeb": "saama"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
