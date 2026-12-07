@@ -47,8 +47,8 @@
             "loobuma"
           ],
           "explanation": {
-            "et": "Kedagi millestki teavitama tähendab kellelegi teavet edastama. Veenduma, lähtuma ja loobuma võivad samuti seostuda seestütlevaga, kuid ei väljenda kliendile teabe andmist.",
-            "ru": "Teavitama kedagi millestki — уведомлять кого-либо о чём-либо. Veenduma (убеждаться), lähtuma (исходить) и loobuma (отказываться) тоже сочетаются с элативом, но не означают информирование клиента."
+            "et": "Kedagi millestki teavitama tähendab kellelegi teavet edastama. Veenduma seostub seesütlevaga (milles), lähtuma ja loobuma seestütlevaga (millest); need verbid ei väljenda kliendile teabe andmist.",
+            "ru": "Teavitama kedagi millestki — уведомлять кого-либо о чём-либо. Veenduma требует инессива (milles), lähtuma и loobuma — элатива (millest); эти глаголы не обозначают информирование клиента."
           },
           "references": [
             {
@@ -120,7 +120,7 @@
     },
     {
       "id": "i4",
-      "text": "Kuna vajalik varuosa hilines, palus töökoda kliendilt nõusolekut tööde senist tähtaega nädala võrra {{g4}}, et töö saaks hiljem valmis.",
+      "text": "Kuna vajalik varuosa hilines, palus töökoda kliendilt nõusolekut tööde senist tähtaega nädala võrra {{g4}}, et lepingus oleks uus lõpetamiskuupäev.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -132,13 +132,13 @@
           ],
           "options": [
             "järgida",
-            "ületada",
+            "taastada",
             "kehtestada",
             "pikendada"
           ],
           "explanation": {
-            "et": "Tähtaega pikendama tähendab andma töö lõpetamiseks rohkem aega. Järgima tähendab tähtajast kinni pidama, ületama tähtajast hiljem lõpetama ja kehtestama uut tähtaega määrama; siin soovitakse olemasolevat tähtaega kokkuleppel muuta.",
-            "ru": "Tähtaega pikendama — продлить срок. Järgima — соблюдать, ületama — выйти за пределы, kehtestama — установить; здесь хотят по согласованию продлить уже установленный срок."
+            "et": "Tähtaega pikendama tähendab andma töö lõpetamiseks rohkem aega. Järgima tähendab tähtajast kinni pidama, taastama varasemat olukorda taastama ja kehtestama uut tähtaega määrama; siin soovitakse olemasolevat tähtaega nädala võrra edasi nihutada.",
+            "ru": "Tähtaega pikendama — продлить срок. Järgima — соблюдать, taastama — восстанавливать, kehtestama — устанавливать; здесь хотят перенести уже согласованный срок на неделю вперёд."
           },
           "references": [
             {
@@ -167,7 +167,7 @@
             "peatada"
           ],
           "explanation": {
-            "et": "Järgmisel päeval soovitakse kokkuleppe otsimist jätkata. Katkestama, lõpetama ja peatama tähendavad tegevuse seisma jätmist, mitte selle edasiviimist.",
+            "et": "Uuel kohtumisel soovitakse kokkuleppe otsimist jätkata. Katkestama, lõpetama ja peatama tähendavad tegevuse seisma jätmist, mitte selle edasiviimist.",
             "ru": "Läbirääkimisi jätkama — продолжить переговоры. Katkestama, lõpetama и peatama означают прервать, закончить или приостановить процесс."
           },
           "references": [
@@ -330,7 +330,7 @@
     },
     {
       "id": "i11",
-      "text": "Kliendile anti võimalus leping enne uut arveldusperioodi üles {{g11}}, kui ta ei soovinud teenuse kasutamist jätkata.",
+      "text": "Kliendile anti võimalus leping enne uut arveldusperioodi üles {{g11}}, kui ta ei soovi enam teenuse kasutamist jätkata.",
       "grammar": [
         "pusiuhendid"
       ],
