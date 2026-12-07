@@ -1,0 +1,209 @@
+{
+  "id": "b2-dialoog-elektriauto",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kas osta elektriauto?",
+    "ru": "Покупать ли электромобиль?"
+  },
+  "instruction": {
+    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте разговор двух коллег. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-elektriauto.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Kati",
+      "B": "Peeter"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Peeter, kuulsin, et mõtled auto vahetamise peale. Kas tõesti elektriauto?"
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, kaalun seda tõsiselt. Mu vana diiselauto ei taha talviti hästi käivituda ja remont läheb aina kallimaks. Pealegi sõidan iga päev tööle ainult viisteist kilomeetrit."
+      },
+      {
+        "speaker": "A",
+        "text": "Lühikesteks sõitudeks on elektriauto kindlasti mugav. Aga kas sa oled mõelnud, kus sa seda laadima hakkad? Sa elad ju kortermajas."
+      },
+      {
+        "speaker": "B",
+        "text": "See ongi kõige suurem küsimus. Maja parklas pistikut ei ole ja ühistu koosolekul öeldi, et laadija paigaldamine tuleks liiga kallis. Töö juures on küll kaks laadimiskohta, aga need on hommikuti kohe täis."
+      },
+      {
+        "speaker": "A",
+        "text": "Mu õde ostis eelmisel aastal elektriauto ja laadib seda peamiselt kaubanduskeskuse parklas, kui käib poes. Ta ütleb, et sellega harjub kiiresti, aga talvel peab sõite rohkem planeerima, sest külmaga ei jõua ühe laadimisega nii kaugele."
+      },
+      {
+        "speaker": "B",
+        "text": "Seda olen ka kuulnud. Teine mure on hind. Uus elektriauto on ikka märksa kallim kui samasugune bensiiniauto ja kasutatud auto puhul ei tea kunagi, mis seisus aku on."
+      },
+      {
+        "speaker": "A",
+        "text": "Aga äkki saaksid hoopis ilma autota hakkama? Sinu kodu juurest läheb ju buss kesklinna."
+      },
+      {
+        "speaker": "B",
+        "text": "Olen, aga bussiga kulub tööle peaaegu kolm korda rohkem aega, sest tuleb ümber istuda. Ja nädalavahetustel sõidame perega maale vanemate juurde, sinna bussiga ei pääse."
+      },
+      {
+        "speaker": "A",
+        "text": "Siis võiks ehk nädalavahetusteks kasutada ühiskasutusautot. Tööle saaks sõita jalgrattaga, viisteist kilomeetrit ei ole ju väga palju."
+      },
+      {
+        "speaker": "B",
+        "text": "Suvel küll, aga talvel ma rattaga sõita ei julge. Tead mis, ma ei kiirusta. Proovin kevadeni ühiskasutusautot ja vaatan, kui palju see kuus maksma läheb. Kui see läheb odavamalt maksma kui praeguse auto ülalpidamine, müün vana auto lihtsalt maha."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõlab mõistlikult. Anna siis teada, kuidas läks."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "f703ba6edf7063a220480233c2449db0e58fbd6dc46b09f3261344e4b7ff4026",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "b4cac5eb0644930fd9b32fd5d88ebf7e33969ee697b33eaf86835dbe1a267b6d",
+    "configSha256": "3bbee0e3d155f5c606a7c629b845a61cd3506b2db5d9d68514ab0faad944dc75"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks Peeter tahab autot vahetada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta kolib töökohast kaugemale."
+        },
+        {
+          "id": "b",
+          "text": "Vana auto ei ole töökindel."
+        },
+        {
+          "id": "c",
+          "text": "Töökoht pakub tasuta laadimist."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Auto ei käivitu talvel ja remont kallineb.",
+        "ru": "Машина зимой не заводится, а ремонт дорожает."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis on Peetri jaoks laadimisega kõige suurem mure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kodu juures ei saa autot laadida."
+        },
+        {
+          "id": "b",
+          "text": "Kaubanduskeskuses on laadimine kallis."
+        },
+        {
+          "id": "c",
+          "text": "Töö juures on laadimine keelatud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Maja parklas pistikut ei ole.",
+        "ru": "На парковке у дома нет розетки."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida räägib Peetri kolleeg oma õe elektriautost?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laadida saab ainult kodus."
+        },
+        {
+          "id": "b",
+          "text": "Akut tuleb tihti vahetada."
+        },
+        {
+          "id": "c",
+          "text": "Talvel tuleb sõite rohkem planeerida."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Külmaga ei jõua ühe laadimisega nii kaugele.",
+        "ru": "В мороз на одной зарядке можно проехать меньше."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks ei sobi Peetrile tööle sõitmiseks buss?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Bussipilet on liiga kallis."
+        },
+        {
+          "id": "b",
+          "text": "Sõit võtab liiga palju aega."
+        },
+        {
+          "id": "c",
+          "text": "Buss ei sõida kesklinna."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Bussiga kulub peaaegu kolm korda rohkem aega.",
+        "ru": "На автобусе дорога занимает почти втрое больше времени."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida Peeter otsustab teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Osta kohe uus elektriauto."
+        },
+        {
+          "id": "b",
+          "text": "Proovida esialgu jagatud autot."
+        },
+        {
+          "id": "c",
+          "text": "Sõita edaspidi aasta ringi rattaga."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ta proovib kevadeni ühiskasutusautot.",
+        "ru": "До весны он попробует каршеринг."
+      }
+    }
+  ]
+}
