@@ -1,0 +1,396 @@
+{
+  "id": "tingiv-koneviis-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Tingiv kõneviis: olevik ja minevik",
+    "ru": "Условное наклонение: настоящее и прошедшее время"
+  },
+  "instruction": {
+    "et": "Loe olukorda ja vali tähenduse, ajavormi ning kõneviisi poolest sobiv tegusõnavorm. Tegemist on väljamõeldud olukordadel põhineva harjutusega.",
+    "ru": "Прочитайте ситуацию и выберите форму глагола, подходящую по смыслу, времени и наклонению. Упражнение основано на вымышленных ситуациях."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "tingiv-koneviis",
+    "ajavormid",
+    "umbisikuline"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Kui mul oleks praegu piisavalt vaba aega, {{g1}} ma kaks korda nädalas kooris; tegelikult ei jõua ma proovidesse.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "laulaksin"
+          ],
+          "options": [
+            "oleksin laulnud",
+            "laulan",
+            "laulaksin",
+            "laulsin"
+          ],
+          "explanation": {
+            "et": "Tingiva kõneviisi olevik väljendab praegust täitumata võimalust. Oleksin laulnud viitaks minevikus laulmisele, mitte praegusele harjumusele.",
+            "ru": "Настоящее время условного наклонения выражает нереализуемую сейчас возможность. Oleksin laulnud относилось бы к пению в прошлом, а не к нынешней привычке."
+          },
+          "references": [
+            {
+              "sonaveeb": "laulma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Kui buss poleks eile hommikul hilinenud, {{g2}} me juba enne kella üheksat kohale jõudnud; tegelikult jõudsime alles kümneks.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "oleksime"
+          ],
+          "options": [
+            "oleksime",
+            "oleme",
+            "olime",
+            "oleksite"
+          ],
+          "explanation": {
+            "et": "Oleksime jõudnud väljendab minevikus täitumata tulemust. Olime jõudnud väljendaks tegelikku varasemat saabumist, mis on vastuolus viimase osalausega.",
+            "ru": "Oleksime jõudnud выражает несостоявшийся результат в прошлом. Olime jõudnud обозначало бы фактическое более раннее прибытие, что противоречит последней части предложения."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõudma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Matkaplaan on kokku lepitud: kui homme ilm paraneb, siis me {{g3}} matkale.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "läheme"
+          ],
+          "options": [
+            "läksime",
+            "oleme läinud",
+            "oleksime läinud",
+            "läheme"
+          ],
+          "explanation": {
+            "et": "Kindla kõneviisi olevik läheme väljendab siin tulevikus täidetavat kokkulepet. Läksime viitaks minevikule, kuid matk on kavandatud homseks.",
+            "ru": "Läheme — настоящее время изъявительного наклонения, обозначающее здесь запланированное будущее действие. Läksime относилось бы к прошлому, но поход запланирован на завтра."
+          },
+          "references": [
+            {
+              "sonaveeb": "minema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Mul ei ole praegu juhiluba. Kui see mul oleks, {{g4}} ma täna ise maale sõita.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "saaksin"
+          ],
+          "options": [
+            "oleksin saanud",
+            "saaksin",
+            "saan",
+            "sain"
+          ],
+          "explanation": {
+            "et": "Saaksin väljendab praegusest täitumata tingimusest sõltuvat võimalust. Oleksin saanud osutaks varasemale võimalusele.",
+            "ru": "Saaksin выражает возможность, зависящую от невыполненного сейчас условия. Oleksin saanud относилось бы к более ранней возможности."
+          },
+          "references": [
+            {
+              "sonaveeb": "saama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Vabandage, kas te {{g5}} palun praegu akna sulgeda? Mul on siin üsna külm.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "saaksite"
+          ],
+          "options": [
+            "saite",
+            "saaksite",
+            "saaksin",
+            "saaksid"
+          ],
+          "explanation": {
+            "et": "Saaksite on mitmuse teise isiku tingiva kõneviisi vorm, mis pehmendab palvet. Saite viitaks minevikule, kuid palve puudutab praegust hetke; saaksin ja saaksid ei ühildu pöördumisega te.",
+            "ru": "Saaksite — форма второго лица множественного числа условного наклонения, смягчающая просьбу. Saite относится к прошлому, тогда как просьба касается текущего момента; saaksin и saaksid не согласуются с обращением te."
+          },
+          "references": [
+            {
+              "sonaveeb": "saama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Pere jäi eelmisel nädalal kontserdipiletitest ilma. Ema ohkab: „Kui me ometi {{g6}} piletid õigel ajal ostnud!“",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "oleksime"
+          ],
+          "options": [
+            "oleme",
+            "olime",
+            "oleksite",
+            "oleksime"
+          ],
+          "explanation": {
+            "et": "Oleksime ostnud väljendab kahetsust minevikus tegemata jäänud teo pärast. Oleme ostnud tähendaks, et piletid on tegelikult ostetud, kuid pere jäi neist ilma.",
+            "ru": "Oleksime ostnud выражает сожаление о несовершённом действии в прошлом. Oleme ostnud означало бы, что билеты действительно куплены, но семья осталась без них."
+          },
+          "references": [
+            {
+              "sonaveeb": "ostma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Ta käitub praegu nii enesekindlalt, nagu {{g7}} ta selle töö ainus asjatundja; tegelikult õpib ta alles ametit.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "oleks"
+          ],
+          "options": [
+            "oleks",
+            "oleksin",
+            "olid",
+            "oleks olnud"
+          ],
+          "explanation": {
+            "et": "Nagu oleks väljendab näilist praegust olukorda. Oleks olnud viitaks varasemale seisundile, kuid võrdlus puudutab tema praegust käitumist ja asjatundlikkust.",
+            "ru": "Nagu oleks выражает мнимое положение дел в настоящем. Oleks olnud относилось бы к прошлому состоянию, но сравнение касается нынешнего поведения и компетентности."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Ta uuris hommikul kahjustatud dokumente, otsekui {{g8}} ta neid eelmisel õhtul ise rikkunud, kuigi oli kindlalt teada, et ta polnud siis kontoris.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "oleks"
+          ],
+          "options": [
+            "oleksime",
+            "oleksin",
+            "oleks",
+            "olete"
+          ],
+          "explanation": {
+            "et": "Otsekui oleks rikkunud väljendab näilist varasemat tegevust. Oleksin sobiks mina-vormiga, mitte alusega ta; eelmisel õhtul määrab võrdluse minevikulise aja.",
+            "ru": "Otsekui oleks rikkunud выражает мнимое предшествующее действие. Oleksin соответствует первому лицу, а не подлежащему ta; eelmisel õhtul задаёт прошедшее время сравнения."
+          },
+          "references": [
+            {
+              "sonaveeb": "rikkuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kui keskuse eelarves oleks praegu raha, {{g9}} siin iga nädal tasuta töötubasid, kuid tegelikult neid ei korraldata.",
+      "grammar": [
+        "tingiv-koneviis",
+        "umbisikuline"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "korraldataks"
+          ],
+          "options": [
+            "korraldatakse",
+            "korraldati",
+            "oleks korraldatud",
+            "korraldataks"
+          ],
+          "explanation": {
+            "et": "Korraldataks on umbisikulise tingiva kõneviisi olevik. Oleks korraldatud väljendaks minevikus võimalikku, kuid toimumata jäänud tegevust.",
+            "ru": "Korraldataks — настоящее время безличного условного наклонения. Oleks korraldatud обозначало бы возможное, но несостоявшееся действие в прошлом."
+          },
+          "references": [
+            {
+              "sonaveeb": "korraldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kui varuosad oleksid eelmisel kuul õigel ajal saabunud, {{g10}} remont juba siis lõpuni tehtud, kuid tööd jäid pooleli.",
+      "grammar": [
+        "tingiv-koneviis",
+        "umbisikuline"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "oleks"
+          ],
+          "options": [
+            "oleks",
+            "on",
+            "oli",
+            "oleksime"
+          ],
+          "explanation": {
+            "et": "Oleks tehtud on umbisikulise tingiva kõneviisi minevik. Oli tehtud tähendaks tegelikult lõpetatud remonti, kuid tööd jäid pooleli.",
+            "ru": "Oleks tehtud — прошедшее время безличного условного наклонения. Oli tehtud означало бы фактически завершённый ремонт, но работы остались незавершёнными."
+          },
+          "references": [
+            {
+              "sonaveeb": "tegema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kui maja kõrval oleks praegu bussipeatus, {{g11}} meil vaja tööle minemiseks autot kasutada; praegu peame autoga sõitma.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "ei oleks"
+          ],
+          "options": [
+            "ei ole",
+            "ei olnud",
+            "ei oleks",
+            "ei oleks olnud"
+          ],
+          "explanation": {
+            "et": "Ei oleks on tingiva kõneviisi oleviku eitus. Ei oleks olnud väljendaks minevikku, kuid siin räägitakse praegusest vajadusest.",
+            "ru": "Ei oleks — отрицание настоящего времени условного наклонения. Ei oleks olnud относилось бы к прошлому, но здесь речь о нынешней необходимости."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kui ma oleksin eile õhtul ukse lukustanud, {{g12}} võõras inimene öösel sisse pääsenud; tegelikult pääses ta sisse.",
+      "grammar": [
+        "tingiv-koneviis"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "ei oleks"
+          ],
+          "options": [
+            "pole",
+            "ei oleks",
+            "polnud",
+            "ei olda"
+          ],
+          "explanation": {
+            "et": "Ei oleks pääsenud väljendab minevikus täitumata eitavat tulemust. Polnud pääsenud kirjeldaks tegelikku varasemat mittesissepääsemist, kuid inimene pääses sisse.",
+            "ru": "Ei oleks pääsenud выражает несостоявшийся отрицательный результат в прошлом. Polnud pääsenud описывало бы фактическое отсутствие проникновения ранее, но человек проник внутрь."
+          },
+          "references": [
+            {
+              "sonaveeb": "pääsema"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice; independent linguistic and human review pending."
+  }
+}
