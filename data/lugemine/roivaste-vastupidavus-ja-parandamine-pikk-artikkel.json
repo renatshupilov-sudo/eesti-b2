@@ -79,7 +79,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sobiva uue tõmbluku leidmine oli voodri ehituse tõttu ühe jaki puhul keerulisem."
+          "text": "Sobivat tõmblukku oli ühe jaki jaoks raskem leida."
         },
         {
           "id": "b",
@@ -106,7 +106,7 @@
         },
         {
           "id": "b",
-          "text": "Uurida pesuprogrammide valikut kodudes."
+          "text": "Pesuprogrammide valikut taheti kodudes võrrelda."
         },
         {
           "id": "c",
@@ -156,13 +156,13 @@
         },
         {
           "id": "c",
-          "text": "Et väikese katse põhjal saaks võrrelda kogu turul müüdavaid rõivaid."
+          "text": "Et laiendada katset hiljem kogu rõivaturule."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 6: „Ühine hinne varjaks selliseid erinevusi.“ Ostjate vajadused erinevad; seetõttu ei sobi omaduste kaalumine üheks hindeks. Müügihinna muutmist ei kavandatud ja kogu turu kohta järelduste tegemine välistati.",
-        "ru": "Абзац 6: «Ühine hinne varjaks selliseid erinevusi.» Потребности покупателей различаются, поэтому единый балл скрывал бы важные различия. Изменение цен не планировалось, выводы обо всём рынке были исключены."
+        "et": "Lõik 6: „Ühine hinne varjaks selliseid erinevusi.“ Ostjate vajadused erinevad; seetõttu ei sobi omaduste kaalumine üheks hindeks. Müügihinna muutmist ega katse laiendamist ei nimetatud selle valiku põhjusena.",
+        "ru": "Абзац 6: «Ühine hinne varjaks selliseid erinevusi.» Потребности покупателей различаются, поэтому единый балл скрывал бы важные различия. Ни изменение цен, ни расширение эксперимента не названы причиной такого выбора."
       }
     },
     {
@@ -171,7 +171,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Eelistada kallimaid rõivaid nende kestvuse tõttu."
+          "text": "Eelistada kallimaid rõivaid nende parema kestvuse ja väiksema parandamisvajaduse tõttu."
         },
         {
           "id": "b",
