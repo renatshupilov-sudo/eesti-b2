@@ -1,6 +1,6 @@
 {
   "id": "roivaste-vastupidavus-ja-parandamine-pikk-artikkel",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Rõivaste vastupidavus ja parandamine (pikk artikkel)",
@@ -69,8 +69,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: „Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud.“ Nõrk koht oli õmbluses, mitte katses uuritud kangas; laborikatse ei tekitanud seda kahjustust ja vabatahtlike katse täiendas uuringut.",
-        "ru": "Абзац 2: «Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud.» Слабым местом оказался шов, а не исследуемая ткань. Лабораторный опыт не вызвал это повреждение, а испытание при носке дополнило исследование."
+        "et": "Lõik 2: „Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud.“ Nõrk koht oli õmbluses, mitte katses uuritud kangas; laborikatse ei tekitanud seda kahjustust ja vabatahtlike katse täiendas uuringut. Hõõrumiskatses kasutatud kangaproov paiknes varruka õmblusest eemal, seega ei saanud selle katse käigus õmblus kahjustada.",
+        "ru": "Абзац 2: «Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud.» Слабым местом оказался шов, а не исследуемая ткань. Лабораторный опыт не вызвал это повреждение, а испытание при носке дополнило исследование. В лаборатории испытывали образец ткани, взятый вдали от шва рукава, поэтому это испытание не могло повредить сам шов."
       }
     },
     {
@@ -106,7 +106,7 @@
         },
         {
           "id": "b",
-          "text": "Pesuprogrammide valikut taheti kodudes võrrelda."
+          "text": "Osalejate harjumusi peeti sobivaks lähtekohaks."
         },
         {
           "id": "c",
@@ -115,8 +115,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 4: „Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks.“ Ühise pesemisviisi asemel õpetati lugema konkreetse rõiva märgistust; majapidamiste võrdlus ega tabeli eelistamine polnud muutuse põhjus.",
-        "ru": "Абзац 4: «Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks.» Вместо общего режима стирки участников учили понимать маркировку конкретного изделия. Причиной не были сравнение домохозяйств или предпочтение общей таблицы."
+        "et": "Lõik 4: „Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks.“ Ühise pesemisviisi asemel õpetati lugema konkreetse rõiva märgistust; pesemisharjumuste aluseks võtmine ega tabeli eelistamine polnud muutuse põhjus.",
+        "ru": "Абзац 4: «Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks.» Вместо общего режима стирки участников учили понимать маркировку конкретного изделия. Причиной не были использование привычек участников как основы рекомендаций или предпочтение общей таблицы."
       }
     },
     {
@@ -152,7 +152,7 @@
         },
         {
           "id": "b",
-          "text": "Et kauplused saaksid toodete hinda muuta."
+          "text": "Et hinnasildi kõrvale mahuks lühem tekst."
         },
         {
           "id": "c",
@@ -161,8 +161,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 6: „Ühine hinne varjaks selliseid erinevusi.“ Ostjate vajadused erinevad; seetõttu ei sobi omaduste kaalumine üheks hindeks. Müügihinna muutmist ega katse laiendamist ei nimetatud selle valiku põhjusena.",
-        "ru": "Абзац 6: «Ühine hinne varjaks selliseid erinevusi.» Потребности покупателей различаются, поэтому единый балл скрывал бы важные различия. Ни изменение цен, ни расширение эксперимента не названы причиной такого выбора."
+        "et": "Lõik 6: „Ühine hinne varjaks selliseid erinevusi.“ Ostjate vajadused erinevad; seetõttu ei sobi omaduste kaalumine üheks hindeks. Lühem hinnasildi kõrval olev hinnang oli hoopis kaubandusettevõtte esindaja ettepanek, millest loobuti; katse laiendamist ei nimetatud valiku põhjusena.",
+        "ru": "Абзац 6: «Ühine hinne varjaks selliseid erinevusi.» Потребности покупателей различаются, поэтому единый балл скрывал бы важные различия. Краткая оценка рядом с ценником была предложением представителя торговли, от которого отказались; расширение эксперимента не названо причиной выбора."
       }
     },
     {
