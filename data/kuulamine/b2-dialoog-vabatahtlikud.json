@@ -1,6 +1,6 @@
 {
   "id": "b2-dialoog-vabatahtlikud",
-  "version": 2,
+  "version": 3,
   "type": "true-false",
   "title": {
     "et": "Vabatahtlikud kogukonnaaias",
@@ -111,7 +111,7 @@
         },
         {
           "id": "s2",
-          "text": "Krunt kuulub linnale.",
+          "text": "Aia maa-ala on linna omandis.",
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Krunt kuulub linnale, kuid aia igapäevast tegevust korraldab kohalik mittetulundusühing.“ Maa omanik ja tegevuse korraldaja on eri osapooled.",
@@ -120,7 +120,7 @@
         },
         {
           "id": "s3",
-          "text": "Linn lubas maad kasutada kolmeks aastaks.",
+          "text": "Kasutusõigus anti aiapidajatele kolmeks aastaks.",
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Linn lubas maad kasutada kolmeks aastaks.“ Kasutusperiood on kolm aastat.",
@@ -138,7 +138,7 @@
         },
         {
           "id": "s5",
-          "text": "Ühiste peenarde juures saab töötada registreerimata.",
+          "text": "Ühistele peenardele võib appi tulla ilma end kirja panemata.",
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Ühiste peenarde juures saab aga kaasa lüüa ka ilma eelneva registreerimiseta.“ Avaldust on vaja isikliku peenra taotlemiseks, mitte ühiste tööde tegemiseks.",
@@ -192,7 +192,7 @@
         },
         {
           "id": "s11",
-          "text": "Kõrgemate peenarde rahastus on juba kinnitatud.",
+          "text": "Kõrgpeenarde ehitamiseks vajalikku toetust ei ole veel eraldatud.",
           "answer": false,
           "explanation": {
             "et": "Kuuldud tekst: „Selleks taotleme toetust, kuid rahastamisotsust veel ei ole.“ Toetust alles taotletakse.",
