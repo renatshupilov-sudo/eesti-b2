@@ -117,5 +117,33 @@
       "et": "Püsiühendid",
       "ru": "Устойчивые выражения"
     }
+  },
+  {
+    "id": "sonamoodustus",
+    "name": {
+      "et": "Sõnamoodustus",
+      "ru": "Словообразование"
+    }
+  },
+  {
+    "id": "kesksonad",
+    "name": {
+      "et": "Kesksõnad",
+      "ru": "Причастия"
+    }
+  },
+  {
+    "id": "des-mata-maks",
+    "name": {
+      "et": "des-, mata- ja maks-vorm",
+      "ru": "Формы des, mata и maks"
+    }
+  },
+  {
+    "id": "kaudne-koneviis",
+    "name": {
+      "et": "Kaudne kõneviis",
+      "ru": "Косвенное наклонение"
+    }
   }
 ]

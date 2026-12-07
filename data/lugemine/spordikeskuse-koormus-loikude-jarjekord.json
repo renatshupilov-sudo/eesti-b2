@@ -1,0 +1,111 @@
+{
+  "id": "spordikeskuse-koormus-loikude-jarjekord",
+  "version": 1,
+  "type": "paragraph-order",
+  "title": {
+    "et": "Kuidas vähendada spordikeskuse järjekordi?",
+    "ru": "Как уменьшить очереди в спортивном центре?"
+  },
+  "instruction": {
+    "et": "Lõigud on segamini. Esimene lõik on paigas. Määra iga ülejäänud lõigu õige koht tekstis (2–9). Jälgi sidendeid, viiteid ja mõttekäiku. Harjutusvorm: praeguses B2-eksamis on selle asemel lünkadega tekst ja lausete valik. Tekst on tehisintellekti loodud väljamõeldud õppetekst; inimesed ja sündmused on fiktiivsed.",
+    "ru": "Абзацы перепутаны. Первый абзац на своём месте. Определите правильную позицию остальных абзацев (2–9). Следите за связками, отсылками и логикой. Тренировочный формат: в действующем экзамене B2 вместо него текст с пропусками и банком предложений. Это вымышленный учебный текст, созданный ИИ; люди и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "teenused",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "fixedFirst": true,
+      "paragraphs": [
+        {
+          "id": "p1",
+          "text": "Ühe väikelinna spordikeskuses märgati, et pärast tööpäeva oli jõusaal sageli rahvast täis, samal ajal kui hommikuti seisis suur osa seadmetest kasutamata. Keskuse juhataja Liis arvas, et külastuste ühtlasem jaotumine aitaks vähendada järjekordi ilma uusi ruume ehitamata. Ta palus töötajatel koguda andmeid selle kohta, mis kell inimesed saabuvad ja kui kaua nad keskuses viibivad.",
+          "explanation": {
+            "et": "Sissejuhatus tutvustab probleemi ja andmete kogumise eesmärki.",
+            "ru": "Вступление знакомит с проблемой и целью сбора данных."
+          }
+        },
+        {
+          "id": "p2",
+          "text": "Nende andmete põhjal koostatud graafikul paistis silma, et õhtune koormus kasvas eriti kiiresti teisipäeviti ja neljapäeviti. Külastajate arvust üksi ei selgunud aga, miks just need päevad olid nii populaarsed. Selle põhjuse väljaselgitamiseks otsustati küsida külastajatelt, milliste kohustustega nad oma treeninguaega sobitavad.",
+          "explanation": {
+            "et": "„Nende andmete“ viitab saabumis- ja viibimisandmetele sissejuhatuses; tekib küsimus õhtuse koormuse põhjustest.",
+            "ru": "«Эти данные» — сведения о времени прибытия и продолжительности посещений из вступления; возникает вопрос о причинах вечерней нагрузки."
+          }
+        },
+        {
+          "id": "p3",
+          "text": "Vastustest ilmnes, et paljud lapsevanemad tulid treenima ajal, mil nende lapsed osalesid samas hoones toimuvates huvialaringides. Teistel nädalapäevadel oleks keskuse külastamine tähendanud neile eraldi sõitu. Seega ei olnud tipptunni valik tingimata isiklik eelistus. Juhataja loobus mõttest tõsta nendel õhtutel sissepääsuhinda ja pakkus selle asemel välja võimaluse treeninguid ette broneerida.",
+          "explanation": {
+            "et": "„Vastustest“ osutab vahetult eelnevale küsitlusele; selgunud põhjus viib broneerimise ettepanekuni.",
+            "ru": "«Из ответов» отсылает к предшествующему опросу; выявленная причина приводит к предложению бронирования."
+          }
+        },
+        {
+          "id": "p4",
+          "text": "Seda võimalust katsetati ühe kuu jooksul. Külastaja sai valida pooleteisetunnise ajavahemiku, kuid ei pidanud märkima, milliseid seadmeid ta kasutab. Töötajad lootsid, et nii saab saalis viibivate inimeste arvu paremini ette näha. Katse ajal selgus siiski, et osa broneerinud inimesi ei ilmunud kohale ega vabastanud oma kohta.",
+          "explanation": {
+            "et": "„Seda võimalust“ viitab treeningute ette broneerimisele; katse toob esile kasutamata kohtade probleemi.",
+            "ru": "«Эту возможность» означает предварительное бронирование тренировок; эксперимент выявляет проблему неиспользованных мест."
+          }
+        },
+        {
+          "id": "p5",
+          "text": "Just kasutamata kohtade tõttu hakkas keskus saatma külastajatele paar tundi enne treeningut meeldetuletust. Teates oli ka link, mille kaudu sai oma tulekust loobuda. Vabanenud ajad tehti kohe teistele huvilistele nähtavaks. Uus lahendus toimis enamasti hästi, kuid üks pensionär juhtis tähelepanu sellele, et tal ei ole telefoni, millega selliseid linke avada.",
+          "explanation": {
+            "et": "„Just kasutamata kohtade tõttu“ jätkab eelneva katse tulemust; meeldetuletused toovad esile ligipääsu takistuse.",
+            "ru": "«Именно из-за неиспользованных мест» продолжает результат предыдущего эксперимента; напоминания выявляют препятствие доступности."
+          }
+        },
+        {
+          "id": "p6",
+          "text": "Tema tähelepaneku järel otsustati jätta osa kohtadest vastuvõtulaua kaudu broneeritavaks. Nii said töötajad ka telefoni teel tehtud broneeringuid samasse süsteemi sisestada. Samuti lepiti kokku, et külastaja võib oma aja tühistada helistades. Eri kanalite ühendamine tähendas vastuvõtutöötajatele lisakohustust, mille mahtu polnud esialgu osatud hinnata.",
+          "explanation": {
+            "et": "„Tema tähelepaneku“ all mõeldakse eelmises lõigus mainitud pensionäri probleemi; alternatiivne kanal lisab töötajatele ülesandeid.",
+            "ru": "«Его замечание» относится к проблеме пенсионера из предыдущего абзаца; альтернативный канал увеличивает нагрузку сотрудников."
+          }
+        },
+        {
+          "id": "p7",
+          "text": "Selle lisakohustuse hindamiseks palus Liis vastuvõtus nädala jooksul üles märkida, kui palju aega kulus kõnedele ja broneeringute muutmisele. Selgus, et eriti keeruline oli korraga teenindada saabuvaid külastajaid ja vastata telefonile. Seetõttu eraldati päevas kaks rahulikumat ajavahemikku, mil üks töötaja tegeles peamiselt telefonitsi saabunud soovidega.",
+          "explanation": {
+            "et": "„Selle lisakohustuse“ viitab telefonibroneeringute haldamisele; mõõtmise tulemusel muudetakse töökorraldust.",
+            "ru": "«Эта дополнительная обязанность» — обработка телефонных бронирований; замеры приводят к изменению организации работы."
+          }
+        },
+        {
+          "id": "p8",
+          "text": "Pärast töökorralduse muutmist koguti taas andmeid nii külastuste kui ka vastuvõtu koormuse kohta. Võrreldes esialgse graafikuga olid kõige tihedamad ajad veidi rahulikumad, samas ei vähenenud keskuse külastuste koguarv. Töötajate tagasiside näitas, et telefonikõnede jaoks eraldatud ajad olid vähendanud katkestusi vastuvõtulauas. Juhataja pidas tähtsaks just nende tulemuste koosesinemist.",
+          "explanation": {
+            "et": "„Pärast töökorralduse muutmist“ eeldab eelnevas lõigus kirjeldatud uusi telefoniaegu; tulemused seovad külastajate ja töötajate vajadused.",
+            "ru": "«После изменения организации работы» предполагает введённые в предыдущем абзаце часы для звонков; результаты связывают потребности посетителей и сотрудников."
+          }
+        },
+        {
+          "id": "p9",
+          "text": "Need tulemused veensid Liisi, et ruumipuudust ei pea lahendama tingimata ehitustöödega. Samas ei piisa ka uue tehnilise süsteemi kasutuselevõtust, kui selle tõttu jääb osa inimesi teenusest kõrvale või muutub töötajate koormus liiga suureks. Keskus otsustas jätkata katset ning vaadata kord kuus üle nii saali kasutuse kui ka teeninduse näitajad. Nii sai algsest järjekordade vähendamise soovist laiem teenuse arendamise ülesanne.",
+          "explanation": {
+            "et": "„Need tulemused“ viitab eelmise lõigu kahele positiivsele muutusele; kokkuvõte naaseb sissejuhatuse järjekordade probleemi juurde.",
+            "ru": "«Эти результаты» отсылает к двум положительным изменениям из предыдущего абзаца; заключение возвращается к исходной проблеме очередей."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people, project and outcomes invented. Independent linguistic and human review pending."
+  }
+}

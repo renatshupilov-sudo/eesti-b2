@@ -124,6 +124,7 @@ const answerClassificationSchema = z.object({
 
 const gapSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   /** Accepted answers. The first one is the canonical answer shown to the learner. */
   answers: z.array(z.string().min(1)).min(1),
   /** Dictionary/base form shown next to a typed gap, e.g. "Tallinn". */
@@ -138,6 +139,7 @@ export type Gap = z.infer<typeof gapSchema>;
 
 const gapItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   /** Text with gap markers: "Mul on kaks {{g1}} ja üks õde." */
   text: z.string().min(1),
   gaps: z.array(gapSchema).min(1),
@@ -146,6 +148,7 @@ export type GapItem = z.infer<typeof gapItemSchema>;
 
 const mcItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   prompt: z.string().min(1),
   options: z.array(z.object({ id: z.string().min(1), text: z.string().min(1) })).min(2),
   correct: z.string().min(1),
@@ -155,6 +158,7 @@ export type McItem = z.infer<typeof mcItemSchema>;
 
 const sentenceItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   /** Words to arrange. Lower-case except proper nouns; "," is its own token. */
   tokens: z.array(z.string().min(1)).min(2),
   /** Every word order accepted as correct (lower-case, words separated by spaces). */
@@ -170,10 +174,12 @@ export type SentenceItem = z.infer<typeof sentenceItemSchema>;
 
 const matchingItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   pairs: z
     .array(
       z.object({
         id: z.string().min(1),
+        grammar: z.array(z.string().min(1)).optional(),
         left: z.string().min(1),
         right: z.string().min(1),
         ...feedbackFields,
@@ -183,11 +189,12 @@ const matchingItemSchema = z.object({
 });
 export type MatchingItem = z.infer<typeof matchingItemSchema>;
 
-/** Statement ↔ paragraph (B2 reading task 2). `paragraph` is 1-based in exercise.passage. */
+/** Statement ↔ paragraph (B2 reading task 2). `paragraph` is 1-based in exercise.passage; 0 means no matching paragraph. */
 const paragraphMatchItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   statements: z
-    .array(z.object({ id: z.string().min(1), text: z.string().min(1), paragraph: z.number().int().positive(), ...feedbackFields }))
+    .array(z.object({ id: z.string().min(1), grammar: z.array(z.string().min(1)).optional(), text: z.string().min(1), paragraph: z.number().int().nonnegative(), ...feedbackFields }))
     .min(2),
 });
 export type ParagraphMatchItem = z.infer<typeof paragraphMatchItemSchema>;
@@ -195,16 +202,18 @@ export type ParagraphMatchItem = z.infer<typeof paragraphMatchItemSchema>;
 /** Restore paragraph order (B2 reading task 4). `paragraphs` are listed in the correct order. */
 const paragraphOrderItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   /** Shown first and not asked: gives the learner a starting point. */
   fixedFirst: z.boolean().default(true),
-  paragraphs: z.array(z.object({ id: z.string().min(1), text: z.string().min(1), ...feedbackFields })).min(3),
+  paragraphs: z.array(z.object({ id: z.string().min(1), grammar: z.array(z.string().min(1)).optional(), text: z.string().min(1), ...feedbackFields })).min(3),
 });
 export type ParagraphOrderItem = z.infer<typeof paragraphOrderItemSchema>;
 
 /** Õige / vale (B2 listening task 4; practised on a reading passage until real audio exists). */
 const trueFalseItemSchema = z.object({
   id: z.string().min(1),
-  statements: z.array(z.object({ id: z.string().min(1), text: z.string().min(1), answer: z.boolean(), ...feedbackFields })).min(2),
+  grammar: z.array(z.string().min(1)).optional(),
+  statements: z.array(z.object({ id: z.string().min(1), grammar: z.array(z.string().min(1)).optional(), text: z.string().min(1), answer: z.boolean(), ...feedbackFields })).min(2),
 });
 export type TrueFalseItem = z.infer<typeof trueFalseItemSchema>;
 
@@ -215,9 +224,10 @@ export type TrueFalseItem = z.infer<typeof trueFalseItemSchema>;
  */
 const sentenceBankItemSchema = z.object({
   id: z.string().min(1),
+  grammar: z.array(z.string().min(1)).optional(),
   paragraphs: z.array(z.string().min(1)).min(1),
   sentences: z.array(z.object({ id: z.string().min(1), text: z.string().min(1) })).min(3),
-  gaps: z.array(z.object({ id: z.string().min(1), answer: z.string().min(1), ...feedbackFields })).min(2),
+  gaps: z.array(z.object({ id: z.string().min(1), grammar: z.array(z.string().min(1)).optional(), answer: z.string().min(1), ...feedbackFields })).min(2),
 });
 export type SentenceBankItem = z.infer<typeof sentenceBankItemSchema>;
 

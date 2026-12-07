@@ -49,9 +49,12 @@
             "kuna"
           ],
           "explanation": {
-            "et": "Siin moodustab „selle asemel et“ koos da-tegevusnimega (visata) konstruktsiooni, mis näitab, et üks tegevus asendab teist. „Selle tõttu et“, „seepärast et“ ja „kuna“ vajavad pöördelist verbi (nt kuna nad viskavad).",
-            "ru": "В этом предложении «selle asemel et» с da-инфинитивом (visata) означает «вместо того чтобы». После «selle tõttu et», «seepärast et» и «kuna» нужен спрягаемый глагол."
-          }
+            "et": "Siin väljendab „selle asemel et visata“ tegevust, mille asemel tehakse midagi muud. Selles lauses sobib da-tegevusnimi visata; teistes kontekstides võib selle sidendiga esineda ka pöördeline verb. Pakutud põhjussidendid vajaksid siin teistsugust lauseehitust.",
+            "ru": "Здесь «selle asemel et visata» обозначает действие, вместо которого выполняется другое. В этом предложении подходит da-инфинитив visata; в других контекстах с этим союзом возможна и личная форма глагола. Предложенные причинные союзы потребовали бы здесь иной конструкции."
+          },
+          "grammar": [
+            "sidesonad"
+          ]
         },
         {
           "id": "g2",
@@ -67,7 +70,10 @@
           "explanation": {
             "et": "Laused on vastanduses (seda toetab ka „siiski“): maksma ei pea, aga annetusi võetakse vastu. „Kuigi“ + kindla kõneviisi vorm (võetakse) on õige. „Ilma et“ nõuaks tingivat kõneviisi (võetaks), „selle asemel et“ väljendaks ühe tegevuse asendamist teisega, „nagu“ väljendab võrdlust.",
             "ru": "Части противопоставлены (это подчёркивает и «siiski»): платить не нужно, но пожертвования принимают. «Kuigi» + изъявительное наклонение (võetakse) — верно. «Ilma et» требует условного наклонения (võetaks), «selle asemel et» выражало бы замену одного действия другим, «nagu» выражает сравнение."
-          }
+          },
+          "grammar": [
+            "sidesonad"
+          ]
         }
       ]
     },
@@ -105,7 +111,10 @@
           "explanation": {
             "et": "Püsiv konstruktsioon „mitte ainult …, vaid ka …“. „Ei“ on eitav abisõna pöördelise verbi juures, „pole“ on verbi olema eitav vorm, „ega“ ühendab eitavaid lauseosi – ükski neist ei sobi siia.",
             "ru": "Устойчивая конструкция «mitte ainult …, vaid ka …» = «не только …, но и …»."
-          }
+          },
+          "grammar": [
+            "pusiuhendid"
+          ]
         },
         {
           "id": "g5",
@@ -121,7 +130,10 @@
           "explanation": {
             "et": "„Lahkuvad kuidas?“ – vaja on määrsõna keskvõrret: enesekindlamalt. „Märksa“ tugevdab keskvõrret.",
             "ru": "«Уходят как?» — нужна сравнительная степень наречия: enesekindlamalt (увереннее). «Märksa» усиливает сравнение."
-          }
+          },
+          "grammar": [
+            "vordlusastmed"
+          ]
         }
       ]
     },
@@ -175,7 +187,10 @@
           "explanation": {
             "et": "„On võimatu“ järel on da-tegevusnimi: võimatu lahti võtta.",
             "ru": "После «on võimatu» (невозможно) нужен da-инфинитив: lahti võtta (разобрать)."
-          }
+          },
+          "grammar": [
+            "ma-da-infinitiiv"
+          ]
         }
       ]
     },
@@ -213,7 +228,10 @@
           "explanation": {
             "et": "Täisminevik: on jõustunud (= on hakanud kehtima). Teised vormid ei sobi „on“ järele.",
             "ru": "Перфект: on jõustunud (вступили в силу). Другие формы после «on» невозможны."
-          }
+          },
+          "grammar": [
+            "ajavormid"
+          ]
         },
         {
           "id": "g11",
@@ -229,7 +247,10 @@
           "explanation": {
             "et": "Selles lauses on sihitis „tarbimist“ osastavas (nagu ka „vähem prügi“ on hulga väljendus). Omadussõna ühildub: säästlikumat tarbimist.",
             "ru": "Здесь дополнение «tarbimist» стоит в партитиве; прилагательное согласуется: säästlikumat tarbimist."
-          }
+          },
+          "grammar": [
+            "osastav"
+          ]
         },
         {
           "id": "g12",

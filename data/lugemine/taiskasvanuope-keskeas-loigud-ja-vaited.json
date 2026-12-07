@@ -1,0 +1,121 @@
+{
+  "id": "taiskasvanuope-keskeas-loigud-ja-vaited",
+  "version": 2,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Täiskasvanuõpe ja ümberõpe keskeas",
+    "ru": "Обучение и переобучение в зрелом возрасте"
+  },
+  "instruction": {
+    "et": "Loe kuut tekstilõiku (A–F) ja kaheksat väidet. Sobita iga lõiguga üks väide. Kahe ülejäänud väite puhul vali „Ei sobi ühegi lõiguga“. Tekst on tehisintellekti loodud väljamõeldud õppetekst; inimesed ja arvud on fiktiivsed. (harjutusvariant; eksamil sobib iga väide mõne lõiguga)",
+    "ru": "Прочитайте шесть абзацев (A–F) и восемь утверждений. Сопоставьте каждый абзац с одним утверждением. Для двух лишних выберите «Не подходит ни к одному абзацу». Это вымышленный учебный текст, созданный ИИ; люди и цифры вымышлены. (тренировочный вариант; на экзамене каждое утверждение подходит к какому-то абзацу)"
+  },
+  "skill": "lugemine",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [],
+  "passage": {
+    "title": "Uus amet või uus oskus?",
+    "paragraphs": [
+      "Neljakümne kuue aastane laohoidja Merle Põld otsustas pärast ettevõtte töökorralduse muutust õppida raamatupidamist. Ta ei kartnud niivõrd uut eriala kui mõtet, et temast palju nooremad õppijad saavad ülesannetega kiiremini hakkama. Esimesel kohtumisel selgus aga, et kursusel tuli sageli analüüsida olukordi, mida Merle oli oma senises ametis kogenud. Näiteks oskas ta selgitada, miks tegelik kaubakogus ei pruugi dokumentides märgituga kattuda. Sellest hetkest ei pidanud ta oma varasemat töökäiku enam takistuseks, vaid millekski, millele õppides toetuda.",
+      "Väikese koolituskeskuse juht Tanel Uus märkas, et õpingutest loobusid sageli ka need, kes said ülesannetega hästi hakkama. Vestlustes ilmnes, et vahetustega töötajad ei suutnud pikalt ette kindlaks määratud õhtutel kohal käia. Keskus jagas õppe sisu lühemateks osadeks ning andis osalejatele võimaluse valida, millal nad järgmise osa läbivad. Kõiki ülesandeid tuli endiselt täita ja lõputöö nõuded ei muutunud. Taneli sõnul aitas just selline korraldus inimestel koolitust pereelu ja ametikohustustega ühendada.",
+      "Haiglas töötanud Külli Saar soovis kandideerida tarkvara testija ametikohale. Ta kaalus esialgu põhjalikku ja kallist kursust, kuid proovis kõigepealt tasuta sissejuhatavat töötuba. Seal sai ta teha samasuguseid ülesandeid nagu igapäevases testimistöös. Üllatuseks avastas ta, et talle ei meeldinud tundide kaupa vigade põhjuseid otsida. Selle asemel valis ta terviseandmete korrastamisega seotud õppe. Külli hinnangul hoidis lühike proovikogemus ära kuluka otsuse, mida ta oleks hiljem kahetsenud.",
+      "Ühes Lääne-Eesti koolituskeskuses küsiti 36 kursuse lõpetanult, kuidas nad õpitut kasutavad. Vaid üheksa olid asunud tööle täiesti uuel tegevusalal, ent 18 kirjeldasid, kuidas nad olid oma senisel töökohal hakanud täitma teistsuguseid ülesandeid. Mõned neist võtsid üle kolleegide juhendamise, teised said iseseisvalt hakkama uue arvutiprogrammiga. Keskuse hinnangul annaks üksnes töökoha vahetanute loendamine seetõttu liiga kitsa pildi sellest, mida koolitus inimestele andis.",
+      "Õppejõud Reet Kask peab oluliseks, et täiskasvanule ei antaks kohe kätte valmis lahendust iga kord, kui ta hätta jääb. Tema kursusel võrreldakse väikestes rühmades erinevaid lahenduskäike ja selgitatakse, miks mõni neist ei toimi. Õppija võib oma esialgset vastust muuta ning põhjendada, mida ta teisiti teeks. Reet märgib, et eksimusest rääkimine aitab õppijal märgata oma mõtlemise nõrku kohti. Seepärast ei hinnata harjutuste puhul ainult lõpptulemust.",
+      "Personalijuht Jaan Vesi leiab, et ettevõtte toetus ei tohiks piirduda koolitusarve tasumisega. Tema meeskonnas lepitakse enne kursuse algust kokku üks tegelik tööülesanne, mille õppija pärast kursust enda peale võtab. Kogenud kolleeg on vajaduse korral nõuandja, kuid ei tee ülesannet tema eest ära. Jaani sõnul on muidu oht, et inimene saab küll tunnistuse, kuid naaseb täpselt samade harjumuste juurde. Uut oskust aitab kinnistada võimalus seda päriselt rakendada."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Enne suurema rahalise kohustuse võtmist tasub uurida, kas tulevase ameti sisu inimesele üldse sobib.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „proovis kõigepealt tasuta sissejuhatavat töötuba“ ja „hoidis lühike proovikogemus ära kuluka otsuse“. Külli sai enne kursuse valimist aru, et testimistöö ei sobi talle.",
+            "ru": "Абзац C: «сначала попробовала бесплатное вводное занятие»; пробный опыт «позволил избежать дорогостоящего решения». Кюлли выяснила, что тестирование ей не подходит."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Varem omandatud praktilised teadmised võivad vähendada ebakindlust uues õpikeskkonnas.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: „ei pidanud ta oma varasemat töökäiku enam takistuseks, vaid millekski, millele õppides toetuda“. Merle kogemus osutus ülesannete lahendamisel kasulikuks.",
+            "ru": "Абзац A: она перестала считать предыдущий трудовой путь препятствием и увидела в нём опору для учёбы. Опыт Мерле помог при решении задач."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Töökohal tuleks luua tingimused, et värskelt omandatud pädevus ei jääks üksnes paberile.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: „lepitakse enne kursuse algust kokku üks tegelik tööülesanne“ ja „Uut oskust aitab kinnistada võimalus seda päriselt rakendada“. Tunnistusest üksi ei piisa.",
+            "ru": "Абзац F: «до начала курса договариваются об одной реальной рабочей задаче»; закрепить навык помогает его применение на практике. Одного сертификата недостаточно."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Õppijate püsimiseks programmis tehti hindamise tingimused varasemast leebemaks.",
+          "paragraph": 0,
+          "explanation": {
+            "et": "Ükski lõik ei kinnita seda. Lõigus B öeldakse vastupidi: „lõputöö nõuded ei muutunud“. Lõigus E kirjeldatakse tagasisidet harjutustele, mitte hindamisnõuete leevendamist.",
+            "ru": "Ни один абзац не подтверждает утверждение. В B сказано обратное: «требования к итоговой работе не изменились». В E описывается обратная связь, а не смягчение требований."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Ebaõnnestunud katse analüüsimine on osa sellest, kuidas inimene õpib oma arutluskäiku parandama.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „eksimusest rääkimine aitab õppijal märgata oma mõtlemise nõrku kohti“. Õppija selgitab, mida ta järgmisel korral teisiti teeks.",
+            "ru": "Абзац E: «обсуждение ошибки помогает учащемуся заметить слабые стороны своего мышления». Учащийся объясняет, что сделал бы иначе."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Õppe paindlikum ülesehitus võimaldas jätkata ka neil, kelle igapäevased kohustused ei allunud püsivale graafikule.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: „vahetustega töötajad ei suutnud ... õhtutel kohal käia“ ning osalejad said valida, millal järgmise osa läbivad. Nõuded jäid samaks.",
+            "ru": "Абзац B: работники со сменным графиком не могли посещать занятия в заранее определённые вечера; участники получили возможность выбирать время прохождения следующего модуля."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Kursuse korraldajad eelistasid vastu võtta inimesi, kes olid juba sarnases valdkonnas töötanud.",
+          "paragraph": 0,
+          "explanation": {
+            "et": "Ükski lõik ei kirjelda sellist vastuvõtutingimust. Lõigus A osutus senine töökogemus kasulikuks, kuid sellest ei tehtud vastuvõtu eeldust.",
+            "ru": "Ни один абзац не описывает такое условие приёма. В A предыдущий опыт оказался полезным, но не был назван условием зачисления."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Kutsealase arengu mõõtmisel tuleb arvestada ka muutustega inimese olemasolevas ametis.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: 18 lõpetanut „olid oma senisel töökohal hakanud täitma teistsuguseid ülesandeid“. Ainult uude valdkonda siirdunute arvestamine annaks liiga kitsa pildi.",
+            "ru": "Абзац D: 18 выпускников «начали выполнять другие задачи на прежнем рабочем месте». Учёт только сменивших сферу дал бы слишком узкую картину."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text; people and figures invented. Independent linguistic and human review pending."
+  }
+}

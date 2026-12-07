@@ -1,0 +1,398 @@
+{
+  "id": "uhendtegusonad-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Ühendtegusõnad B2: tähendus ja kontekst",
+    "ru": "Фразовые глаголы B2: значение и контекст"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv määrsõna, et moodustuks õige ühendtegusõna. Tegemist on väljamõeldud olukordadel põhineva harjutusega.",
+    "ru": "Выберите частицу, образующую подходящий по контексту фразовый глагол. Упражнение основано на вымышленных ситуациях."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Uurijad peavad tunnistajate ütluste põhjal {{g1}} selgitama, miks häiresüsteem ei käivitunud.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "välja"
+          ],
+          "options": [
+            "läbi",
+            "maha",
+            "välja",
+            "üles"
+          ],
+          "explanation": {
+            "et": "Välja selgitama tähendab uurimisega teada saama. Küsimus „miks“ osutab teadmata põhjuse tuvastamisele, mitte selgituse kordamisele või füüsilisele tegevusele.",
+            "ru": "Välja selgitama — выяснять посредством исследования. Вопрос miks указывает на установление неизвестной причины, а не на повторение объяснения или физическое действие."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja selgitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Kandidaat kukkus kutseeksamil {{g2}} ega saanud seetõttu tunnistust.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "läbi"
+          ],
+          "options": [
+            "läbi",
+            "ette",
+            "juurde",
+            "vastu"
+          ],
+          "explanation": {
+            "et": "Eksamil läbi kukkuma tähendab eksamit mitte sooritama. Tunnistuse saamata jäämine kinnitab seda tähendust.",
+            "ru": "Eksamil läbi kukkuma — провалить экзамен. Отсутствие свидетельства подтверждает это значение."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbi kukkuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Pettur kasutas kannatanu usaldust {{g3}} ja veenis teda oma sääste üle kandma.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "ära"
+          ],
+          "options": [
+            "kaasa",
+            "edasi",
+            "tagasi",
+            "ära"
+          ],
+          "explanation": {
+            "et": "Kellegi usaldust ära kasutama tähendab sellest omakasu saama teise inimese arvel. Ülekandele veenmine näitab kuritarvitamist.",
+            "ru": "Kellegi usaldust ära kasutama — злоупотреблять чьим-либо доверием ради собственной выгоды. Уговоры перевести сбережения показывают злоупотребление."
+          },
+          "references": [
+            {
+              "sonaveeb": "ära kasutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Pooled leppisid {{g4}}, et tööde hind ei muutu enne aasta lõppu.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kokku"
+          ],
+          "options": [
+            "üle",
+            "kokku",
+            "maha",
+            "välja"
+          ],
+          "explanation": {
+            "et": "Kokku leppima tähendab ühisele otsusele jõudma. Et-lause täpsustab kokkuleppe sisu.",
+            "ru": "Kokku leppima — договориться. Придаточное с et раскрывает содержание соглашения."
+          },
+          "references": [
+            {
+              "sonaveeb": "kokku leppima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kuna koosolekul ei olnud otsustamiseks vajalikku arvu liikmeid, jäi hääletus {{g5}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "ära"
+          ],
+          "options": [
+            "üles",
+            "ära",
+            "ette",
+            "kaasa"
+          ],
+          "explanation": {
+            "et": "Ära jääma tähendab, et kavandatud sündmus ei toimu. Kvoorumi puudumise tõttu hääletust ei korraldatud.",
+            "ru": "Ära jääma — не состояться. Из-за отсутствия кворума голосование не проводилось."
+          },
+          "references": [
+            {
+              "sonaveeb": "ära jääma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Üürileandja ütles lepingu {{g6}}, järgides lepingus sätestatud etteteatamistähtaega.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "üles"
+          ],
+          "options": [
+            "juurde",
+            "vastu",
+            "läbi",
+            "üles"
+          ],
+          "explanation": {
+            "et": "Lepingut üles ütlema tähendab lepingulist suhet lõpetama vastava avaldusega. Etteteatamistähtaeg on selle toimingu tunnus.",
+            "ru": "Lepingut üles ütlema — расторгать договор посредством уведомления. Срок предварительного уведомления указывает на эту процедуру."
+          },
+          "references": [
+            {
+              "sonaveeb": "üles ütlema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Kehtiv määrus näeb {{g7}}, et taotlejale tuleb otsust kirjalikult põhjendada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "ette"
+          ],
+          "options": [
+            "ette",
+            "tagasi",
+            "kõrvale",
+            "eemale"
+          ],
+          "explanation": {
+            "et": "Õigusakt näeb ette ehk sätestab nõude. Siin ei kirjeldata nägemist, vaid kohustust.",
+            "ru": "Õigusakt näeb ette — нормативный акт предусматривает требование. Речь об обязанности, а не о зрении."
+          },
+          "references": [
+            {
+              "sonaveeb": "ette nägema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Pärast pikki läbirääkimisi andis juht töötajate survele {{g8}} ja loobus kavandatud kärpest.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "järele"
+          ],
+          "options": [
+            "peale",
+            "välja",
+            "järele",
+            "edasi"
+          ],
+          "explanation": {
+            "et": "Survele järele andma tähendab vastupanust loobuma. Kärpest loobumine näitab, et juht muutis oma seisukohta.",
+            "ru": "Survele järele andma — уступить давлению. Отказ от сокращения показывает изменение позиции."
+          },
+          "references": [
+            {
+              "sonaveeb": "järele andma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kuigi alguses olid õppijate tulemused sarnased, jäi pikalt haigena puudunud õpilane teistest {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "maha"
+          ],
+          "options": [
+            "kokku",
+            "kõrvale",
+            "mööda",
+            "maha"
+          ],
+          "explanation": {
+            "et": "Teistest maha jääma tähendab edeneda aeglasemalt kui teised. Pikk puudumine selgitab õppetöös tekkinud vahet. Alla jääma tähendab kellelegi millegi poolest halvemaks osutumist, maha jääma aga siinses kontekstis teistest aeglasemalt edenemist. Kõrvale jääma tähendab millestki eemale või osaluseta jäämist ega väljenda siin õppetöö edenemise vahet.",
+            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет разницу в учебном прогрессе. Alla jääma означает уступать кому-либо по определённому показателю, тогда как maha jääma здесь означает отставать в учебном прогрессе. Kõrvale jääma — оставаться в стороне или не участвовать, а не отставать в продвижении по учебной программе."
+          },
+          "references": [
+            {
+              "sonaveeb": "maha jääma"
+            },
+            {
+              "sonaveeb": "alla jääma"
+            },
+            {
+              "sonaveeb": "kõrvale jääma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kui ettevõte ei suuda võlgu tasuda, võib ta olla sunnitud oma tehase {{g10}} panema ja töötajad koondama.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kinni"
+          ],
+          "options": [
+            "kinni",
+            "järele",
+            "sisse",
+            "paika"
+          ],
+          "explanation": {
+            "et": "Tehase kinni panema tähendab tehase tegevust lõpetama. Võlgade tasumise võimatus ja koondamine näitavad sulgemist, mitte käivitamist või korraldamist.",
+            "ru": "Tehase kinni panema — закрыть завод. Неплатёжеспособность и увольнение сотрудников указывают на закрытие, а не запуск или организацию работы."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinni panema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kuna algne eelarve osutus ebarealistlikuks, töötas komisjon {{g11}} uue rahastamismudeli, mis arvestas tegelikke kulusid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "välja"
+          ],
+          "options": [
+            "lahti",
+            "eemale",
+            "välja",
+            "peale"
+          ],
+          "explanation": {
+            "et": "Mudelit välja töötama tähendab seda kavandama ja looma. Uus mudel asendab sobimatut varasemat lahendust.",
+            "ru": "Mudelit välja töötama — разрабатывать модель. Новая модель заменяет неподходящее прежнее решение."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja töötama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Enne kui otsuse vaidlustad, mõtle oma põhjendused hoolikalt {{g12}}: kas need tuginevad tõenditele või oletustele?",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "läbi"
+          ],
+          "options": [
+            "kinni",
+            "läbi",
+            "alla",
+            "otsa"
+          ],
+          "explanation": {
+            "et": "Põhjendusi läbi mõtlema tähendab neid põhjalikult kaaluma. Küsimus tõendite kohta suunab argumente kontrollima, mitte lihtsalt otsust kordama.",
+            "ru": "Põhjendusi läbi mõtlema — тщательно обдумывать аргументы. Вопрос о доказательствах направляет на проверку обоснований."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbi mõtlema"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice; independent linguistic and human review pending."
+  }
+}

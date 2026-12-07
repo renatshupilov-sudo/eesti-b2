@@ -53,7 +53,7 @@ describe('storage', () => {
         bad: 42,
       },
     });
-    expect(migrated.attempts).toEqual([goodAttempt]);
+    expect(migrated.attempts).toEqual([{ ...goodAttempt, firstAttempt: true }]);
     expect(Object.keys(migrated.mistakes)).toEqual([good.id]);
   });
 

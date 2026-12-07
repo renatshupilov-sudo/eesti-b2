@@ -1,3 +1,4 @@
+import type { DelayedChecks } from './delayedChecks';
 import type { ExerciseType, Lang, Skill } from '../../types/content';
 
 /**
@@ -6,7 +7,7 @@ import type { ExerciseType, Lang, Skill } from '../../types/content';
  * be uploaded to a server database later (see docs/PROJECT_SPEC.md).
  */
 export const STORAGE_KEY = 'eesti-b2:state';
-export const STORAGE_SCHEMA_VERSION = 1;
+export const STORAGE_SCHEMA_VERSION = 3;
 
 /** Canonical key of a mistake record. */
 export const mistakeId = (exerciseId: string, slotKey: string) => `${exerciseId}::${slotKey}`;
@@ -16,6 +17,15 @@ export type ThemePreference = 'light' | 'dark' | 'system';
 export interface Settings {
   lang: Lang;
   theme: ThemePreference;
+}
+
+export interface TopicScore {
+  grammar: string;
+  total: number;
+  correct: number;
+  incorrect: number;
+  unanswered: number;
+  unverified: number;
 }
 
 /** One completed check of an exercise. */
@@ -34,6 +44,10 @@ export interface AttemptRecord {
   unanswered: number;
   /** Optional for backward compatibility with older LocalStorage attempts. */
   unverified?: number;
+  /** False persists even after the first record rolls out of bounded history. */
+  firstAttempt?: boolean;
+  /** Snapshot of actual per-topic slot totals; absent in legacy records. */
+  topicScores?: TopicScore[];
 }
 
 /** A wrong answer, aggregated per exercise slot. */
@@ -70,6 +84,9 @@ export interface StoredState {
   settings: Settings;
   attempts: AttemptRecord[];
   mistakes: Record<string, MistakeRecord>;
+  /** First checks retained independently of the bounded recent history. */
+  firstAttempts?: AttemptRecord[];
+  delayedChecks?: DelayedChecks;
 }
 
 export function defaultState(lang: Lang = 'et'): StoredState {

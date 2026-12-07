@@ -6,7 +6,7 @@ import { fmt } from '../i18n';
 import { APP_VERSION } from '../utils/version';
 import type { Lang } from '../types/content';
 
-type NavKey = 'home' | 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' | 'training' | 'mistakes' | 'progress' | 'settings';
+type NavKey = 'exam' | 'home' | 'lugemine' | 'kuulamine' | 'kirjutamine' | 'grammatika' | 'sonavara' | 'training' | 'mistakes' | 'progress' | 'settings';
 
 const NAV: { key: NavKey; path: string; dot?: string }[] = [
   { key: 'home', path: ROUTES.home },
@@ -15,6 +15,7 @@ const NAV: { key: NavKey; path: string; dot?: string }[] = [
   { key: 'kirjutamine', path: ROUTES.kirjutamine, dot: 'bg-orange-500' },
   { key: 'grammatika', path: ROUTES.grammatika, dot: 'bg-violet-600' },
   { key: 'sonavara', path: ROUTES.sonavara, dot: 'bg-violet-600' },
+  { key: 'exam', path: ROUTES.exam },
   { key: 'training', path: ROUTES.training },
   { key: 'mistakes', path: ROUTES.mistakes },
   { key: 'progress', path: ROUTES.progress },
@@ -67,7 +68,7 @@ function ThemeToggle() {
 }
 
 export function AppLayout({ path, children }: { path: string; children: ReactNode }) {
-  const { t } = useAppState();
+  const { t, recovered } = useAppState();
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -146,6 +147,7 @@ export function AppLayout({ path, children }: { path: string; children: ReactNod
           <div className="sticky top-20">{navLinks}</div>
         </nav>
         <main id="main" tabIndex={-1} className="min-w-0 flex-1 outline-none">
+          {recovered && <p role="alert" className="mb-4 rounded-lg bg-amber-100 p-3 text-amber-900 dark:bg-amber-950 dark:text-amber-100">{t.backup.recovered} <a className="underline" href={href(ROUTES.settings)}>{t.settings.title}</a></p>}
           {children}
         </main>
       </div>

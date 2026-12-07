@@ -1,3 +1,7 @@
+import { topicScores } from './topicScores';
+import { updateDelayedChecks } from './delayedChecks';
+import { exercises } from '../content';
+import { splitAttempts } from './firstAttempts';
 import type { Exercise } from '../../types/content';
 import type { SlotResult } from '../../engine/evaluate';
 import { summarize } from '../../engine/evaluate';
@@ -17,15 +21,20 @@ export function recordAttempt(
   exercise: Exercise,
   results: readonly SlotResult[],
   now: Date = new Date(),
+  checkTopic?: string,
 ): StoredState {
   const date = now.toISOString();
   const s = summarize(results);
+  const firstAttempts = state.firstAttempts ?? splitAttempts(state.attempts).first;
+  const firstAttempt = !firstAttempts.some(a => a.exerciseId === exercise.id) && !state.attempts.some(a => a.exerciseId === exercise.id);
   const attempt: AttemptRecord = {
+    firstAttempt,
     exerciseId: exercise.id,
     exerciseVersion: exercise.version,
     exerciseType: exercise.type,
     skill: exercise.skill,
     grammar: exercise.grammar,
+    topicScores: topicScores(exercise, results),
     topic: exercise.topic,
     date,
     total: s.total,
@@ -50,7 +59,7 @@ export function recordAttempt(
         context: r.context,
         given: r.given ?? '',
         expected: r.expected,
-        grammar: exercise.grammar,
+        grammar: r.grammar ?? exercise.grammar,
         topic: exercise.topic,
         firstWrongAt: existing?.firstWrongAt ?? date,
         lastWrongAt: date,
@@ -66,6 +75,7 @@ export function recordAttempt(
         ...existing,
         exerciseVersion: exercise.version,
         expected: r.expected,
+        grammar: r.grammar ?? exercise.grammar,
         context: r.context,
         attempts: existing.attempts + 1,
         lastResult: 'correct',
@@ -84,7 +94,8 @@ export function recordAttempt(
     // Unverified answers do not create or resolve mistakes and do not alter existing records.
   }
 
-  return { ...state, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
+  const delayedChecks = updateDelayedChecks(state.delayedChecks ?? {}, exercise, results, now.getTime(), checkTopic, exercises, firstAttempts.map(a => a.exerciseId));
+  return { ...state, delayedChecks, firstAttempts: firstAttempt ? [...firstAttempts, attempt] : firstAttempts, attempts: [...state.attempts, attempt].slice(-MAX_ATTEMPTS), mistakes };
 }
 
 /** True when the exercise was edited after this mistake was recorded (or the version is unknown). */
@@ -97,5 +108,5 @@ export function isResolved(m: MistakeRecord): boolean {
 }
 
 export function resetProgress(state: StoredState): StoredState {
-  return { ...state, attempts: [], mistakes: {} };
+  return { ...state, attempts: [], firstAttempts: [], mistakes: {}, delayedChecks: {} };
 }

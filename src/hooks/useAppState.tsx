@@ -19,9 +19,10 @@ interface AppState {
    *   backed up) and is left untouched until the user resets progress.
    */
   persistence: Persistence;
+  recovered: boolean;
   setLang: (lang: Lang) => void;
   setTheme: (theme: ThemePreference) => void;
-  record: (exercise: Exercise, results: readonly SlotResult[]) => void;
+  record: (exercise: Exercise, results: readonly SlotResult[], checkTopic?: string) => void;
   reset: () => void;
 }
 
@@ -79,7 +80,7 @@ export function AppStateProvider({ children, initial }: { children: ReactNode; i
     [],
   );
   const record = useCallback(
-    (exercise: Exercise, results: readonly SlotResult[]) => setState((s) => recordAttempt(s, exercise, results)),
+    (exercise: Exercise, results: readonly SlotResult[], checkTopic?: string) => setState((s) => recordAttempt(s, exercise, results, new Date(), checkTopic)),
     [],
   );
   const reset = useCallback(() => {
@@ -94,12 +95,13 @@ export function AppStateProvider({ children, initial }: { children: ReactNode; i
       t: dictionaries[state.settings.lang],
       storageOk: persistence === 'saved',
       persistence,
+      recovered: loaded.status === 'corrupt',
       setLang,
       setTheme,
       record,
       reset,
     }),
-    [state, persistence, setLang, setTheme, record, reset],
+    [state, persistence, loaded.status, setLang, setTheme, record, reset],
   );
 
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;

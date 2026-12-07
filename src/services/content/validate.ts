@@ -2,6 +2,7 @@ import { ERR_HOSTS, NARRATION_TYPES, exerciseSchema, taxonomySchema, timecodeSec
 import { gapIdsInText } from '../../engine/gapText';
 import { normalizeAnswer, sentenceKey } from '../../engine/normalize';
 import { recordingBindingErrors } from './narration';
+import { lintOptions } from './optionLint';
 
 export interface ValidationIssue {
   file: string;
@@ -80,6 +81,19 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
     for (const e of recordingBindingErrors(ex.narration, 'narration')) err(e);
   }
 
+  const checkTags = (tags: string[] | undefined, where: string) => {
+    if (!tags) return;
+    for (const tag of tags) if (!taxonomy.grammar.has(tag)) err(where + ': unknown grammar category "' + tag + '"');
+    for (const tag of dupes(tags)) err(where + ': duplicate grammar category "' + tag + '"');
+  };
+  for (const item of ex.items) {
+    checkTags(item.grammar, item.id);
+    if ('gaps' in item) for (const gap of item.gaps) checkTags(gap.grammar, item.id + '/' + gap.id);
+    if ('pairs' in item) for (const pair of item.pairs) checkTags(pair.grammar, item.id + '/' + pair.id);
+    if ('statements' in item) for (const st of item.statements) checkTags(st.grammar, item.id + '/' + st.id);
+    if ('fixedFirst' in item) for (const p of item.paragraphs) checkTags(p.grammar, item.id + '/' + p.id);
+  }
+
   const itemIds = ex.items.map((i) => i.id);
   for (const d of dupes(itemIds)) err(`duplicate item id "${d}"`);
 
@@ -109,7 +123,6 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
             if (!gap.options || gap.options.length < 2) err(`${item.id}/${gap.id}: dropdown gap needs ≥2 options`);
             else {
               const normOptions = gap.options.map((o) => normalizeAnswer(o, opts));
-              for (const d of dupes(normOptions)) err(`${item.id}/${gap.id}: duplicate option "${d}"`);
               const correctOptions = normOptions.filter((o) => normAnswers.includes(o));
               if (correctOptions.length === 0) err(`${item.id}/${gap.id}: no option is a correct answer`);
             }
@@ -136,8 +149,6 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
       for (const item of ex.items) {
         const ids = item.options.map((o) => o.id);
         for (const d of dupes(ids)) err(`${item.id}: duplicate option id "${d}"`);
-        for (const d of dupes(item.options.map((o) => normalizeAnswer(o.text, { caseSensitive: false }))))
-          err(`${item.id}: duplicate option text "${d}"`);
         if (!ids.includes(item.correct)) err(`${item.id}: correct option "${item.correct}" not among options`);
       }
       break;
@@ -219,6 +230,7 @@ export function crossCheckExercise(ex: Exercise, taxonomy: { topics: Set<string>
       }
       break;
   }
+  errors.push(...lintOptions(ex).errors);
   return errors;
 }
 
@@ -227,6 +239,7 @@ export interface ValidationResult {
   topics: TaxonomyEntry[];
   grammar: TaxonomyEntry[];
   issues: ValidationIssue[];
+  warnings: ValidationIssue[];
 }
 
 /**
@@ -239,6 +252,7 @@ export function validateContent(
   grammarRaw: unknown,
 ): ValidationResult {
   const issues: ValidationIssue[] = [];
+  const warnings: ValidationIssue[] = [];
   const parseTax = (raw: unknown, file: string): TaxonomyEntry[] => {
     const r = taxonomySchema.safeParse(raw);
     if (!r.success) {
@@ -279,7 +293,8 @@ export function validateContent(
     if (folder !== ex.skill) issues.push({ file, message: `folder "${folder}" must equal skill "${ex.skill}"` });
 
     for (const message of crossCheckExercise(ex, tax)) issues.push({ file, message });
+    for (const message of lintOptions(ex).warnings) warnings.push({ file, message });
     exercises.push(ex);
   }
-  return { exercises: exercises.filter((e) => !duplicateIds.has(e.id)), topics, grammar, issues };
+  return { exercises: exercises.filter((e) => !duplicateIds.has(e.id)), topics, grammar, issues, warnings };
 }

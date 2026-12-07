@@ -12,14 +12,36 @@ import { Button, cx } from '../../components/ui';
  * Works the same with mouse, touch and keyboard. Correctness is checked against
  * the list of accepted word orders in the data (Estonian word order is flexible).
  */
-export function SentenceBuilderExercise({ exercise, onChange, checked, results, seed }: ExerciseViewProps<'sentence-builder'>) {
+export function SentenceBuilderExercise({ exercise, responses, onChange, checked, results, seed }: ExerciseViewProps<'sentence-builder'>) {
   const { t } = useAppState();
   const order = useMemo(
     () => exercise.items.map((item, i) => shuffle(item.tokens.map((_, idx) => idx), seed + i * 13)),
     [exercise, seed],
   );
   /** itemId -> indices of tokens in the order the learner placed them */
-  const [built, setBuilt] = useState<Record<string, number[]>>({});
+  const [built, setBuilt] = useState<Record<string, number[]>>(() => {
+    const restored: Record<string, number[]> = {};
+    for (const item of exercise.items) {
+      const answer = responses[item.id];
+      if (!answer) continue;
+      const remaining = new Set(item.tokens.map((_, i) => i));
+      const indices: number[] = [];
+      let rest = answer;
+      while (rest.length) {
+        const index = [...remaining].find(i => {
+          const token = item.tokens[i]!;
+          const prefix = indices.length && !/^[,.;:!?]/.test(token) ? ' ' + token : token;
+          return rest.startsWith(prefix) && (rest.length === prefix.length || /^[ ,.;:!?]/.test(rest.slice(prefix.length)));
+        });
+        if (index === undefined) break;
+        const token = item.tokens[index]!;
+        rest = rest.slice(token.length + (indices.length && !/^[,.;:!?]/.test(token) ? 1 : 0));
+        indices.push(index); remaining.delete(index);
+      }
+      if (!rest && joinTokens(indices.map(i => item.tokens[i]!)) === answer) restored[item.id] = indices;
+    }
+    return restored;
+  });
 
   const update = (itemId: string, tokens: readonly string[], next: number[]) => {
     setBuilt((b) => ({ ...b, [itemId]: next }));

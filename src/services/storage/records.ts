@@ -14,6 +14,9 @@ import { EXERCISE_TYPES, SKILLS } from '../../types/content';
 const isoDateTime = z.iso.datetime({ offset: true });
 const count = z.number().int().nonnegative();
 
+const topicScoreSchema = z.object({
+  grammar: z.string().min(1), total: count, correct: count, incorrect: count, unanswered: count, unverified: count,
+}).refine(s => s.total > 0 && s.total === s.correct + s.incorrect + s.unanswered + s.unverified);
 export const attemptRecordSchema = z
   .object({
     exerciseId: z.string().min(1),
@@ -28,7 +31,10 @@ export const attemptRecordSchema = z
     incorrect: count,
     unanswered: count,
     unverified: count.optional(),
+    firstAttempt: z.boolean().optional(),
+    topicScores: z.array(topicScoreSchema).optional(),
   })
+  .refine(a => !a.topicScores || (new Set(a.topicScores.map(s => s.grammar)).size === a.topicScores.length && a.topicScores.every(s => s.total <= a.total && s.correct <= a.correct && s.incorrect <= a.incorrect && s.unanswered <= a.unanswered && s.unverified <= (a.unverified ?? 0))), 'invalid topic scores')
   .refine((a) => a.total >= 1, 'empty attempt')
   .refine((a) => a.correct + a.incorrect + a.unanswered + (a.unverified ?? 0) === a.total, 'counts do not add up');
 

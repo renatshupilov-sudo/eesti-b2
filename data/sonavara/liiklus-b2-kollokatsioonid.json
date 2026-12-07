@@ -1,0 +1,500 @@
+{
+  "id": "liiklus-b2-kollokatsioonid",
+  "version": 2,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: transport ja liiklus",
+    "ru": "Словосочетания B2: транспорт и дорожное движение"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Rong jõuab sihtjaama kell 14.10 ja sealt edasi viiva bussi graafikujärgne väljumine on kell 15.10; reisija peab arvestama tunnise {{g1}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "ümberistumisajaga"
+          ],
+          "options": [
+            "sõiduajaga",
+            "hilinemisajaga",
+            "ümberistumisajaga",
+            "parkimisajaga"
+          ],
+          "explanation": {
+            "et": "Ümberistumisaeg on kahe järjestikuse sõiduki vahel ootamiseks kuluv aeg; sõiduaeg kirjeldab teel olemist.",
+            "ru": "Ümberistumisaeg — время пересадки между двумя транспортными средствами; sõiduaeg — время самой поездки."
+          },
+          "references": [
+            {
+              "sonaveeb": "ümberistumisaeg"
+            },
+            {
+              "sonaveeb": "sõiduaeg"
+            },
+            {
+              "sonaveeb": "hilinemisaeg"
+            },
+            {
+              "sonaveeb": "parkimisaeg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Piletikontrolör leidis, et reisijal oli kehtiv kuukaart, kuid selle sõidu kohta puudus süsteemis kanne. Reisija oli bussi sisenedes unustanud kaardi {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "valideerida"
+          ],
+          "options": [
+            "valideerida",
+            "pikendada",
+            "tagastada",
+            "tühistada"
+          ],
+          "explanation": {
+            "et": "Sõidukaardi valideerimine registreerib sõiduõiguse kasutamise; pikendamine muudaks kaardi kehtivusaega.",
+            "ru": "Валидация проездной карты регистрирует использование права на проезд; продление изменило бы срок её действия."
+          },
+          "references": [
+            {
+              "sonaveeb": "valideerima"
+            },
+            {
+              "sonaveeb": "pikendama"
+            },
+            {
+              "sonaveeb": "tagastama"
+            },
+            {
+              "sonaveeb": "tühistama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Remonditööde tõttu oli üks sõidurada suletud ja autod liikusid pikaks veninud järjekorras sammukiirusel. Ristmiku ette tekkis seetõttu ulatuslik {{g3}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "ummik"
+          ],
+          "options": [
+            "ümbersõit",
+            "möödasõit",
+            "sõidukeeld",
+            "ummik"
+          ],
+          "explanation": {
+            "et": "Ummik tähendab liikluse takerdumist sõidukite suure hulga tõttu; ümbersõit on takistust vältiv teine marsruut.",
+            "ru": "Ummik — затор, при котором движение транспорта затруднено; ümbersõit — объезд препятствия по другому маршруту."
+          },
+          "references": [
+            {
+              "sonaveeb": "ummik"
+            },
+            {
+              "sonaveeb": "ümbersõit"
+            },
+            {
+              "sonaveeb": "möödasõit"
+            },
+            {
+              "sonaveeb": "sõidukeeld"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kui tänav ehitustööde ajaks suleti, paluti juhtidel jälgida ajutisi viitasid ja kasutada {{g4}}, mis võimaldas jõuda sihtkohta suletud lõiku läbimata.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "ümbersõiduteed"
+          ],
+          "options": [
+            "parkimisala",
+            "ümbersõiduteed",
+            "ühissõidukipeatust",
+            "jalakäijate ala"
+          ],
+          "explanation": {
+            "et": "Ümbersõidutee võimaldab vältida suletud teelõiku; parkimisala on mõeldud sõidukite hoidmiseks, mitte alternatiivseks marsruudiks.",
+            "ru": "Ümbersõidutee — маршрут объезда закрытого участка; парковочная зона предназначена для стоянки, а не объезда."
+          },
+          "references": [
+            {
+              "sonaveeb": "ümbersõidutee"
+            },
+            {
+              "sonaveeb": "parkimisala"
+            },
+            {
+              "sonaveeb": "ühissõidukipeatus"
+            },
+            {
+              "sonaveeb": "jalakäija"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Juht jättis auto nii, et buss ei pääsenud reisijate pealevõtmiseks peatusesse. Sellega ta {{g5}} ühissõiduki juurdepääsu.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "takistas"
+          ],
+          "options": [
+            "hõlbustas",
+            "takistas",
+            "taastas",
+            "tagas"
+          ],
+          "explanation": {
+            "et": "Juurdepääsu takistama tähendab muuta kohale jõudmine raskeks; juurdepääsu tagamine tähendaks hoopis selle võimaldamist.",
+            "ru": "Juurdepääsu takistama — препятствовать доступу; juurdepääsu tagama означает, наоборот, обеспечивать доступ."
+          },
+          "references": [
+            {
+              "sonaveeb": "takistama"
+            },
+            {
+              "sonaveeb": "hõlbustama"
+            },
+            {
+              "sonaveeb": "taastama"
+            },
+            {
+              "sonaveeb": "tagama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Linnaservas saab auto jätta ja jätkata sõitu trammiga. Nii saab ühe teekonna jooksul omavahel kombineerida eri {{g6}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "liikumisviise"
+          ],
+          "options": [
+            "sõiduradu",
+            "parkimisreegleid",
+            "kiiruspiiranguid",
+            "liikumisviise"
+          ],
+          "explanation": {
+            "et": "Liikumisviise kombineerima tähendab kasutada ühel teekonnal eri liiki transporti; sõiduradade kombineerimine ei kirjelda auto ja trammi kasutamist.",
+            "ru": "Liikumisviise kombineerima — сочетать разные способы передвижения в одной поездке; сочетание полос движения не описывает пересадку с автомобиля на трамвай."
+          },
+          "references": [
+            {
+              "sonaveeb": "liikumisviis"
+            },
+            {
+              "sonaveeb": "sõidurada"
+            },
+            {
+              "sonaveeb": "parkimisreegel"
+            },
+            {
+              "sonaveeb": "kiiruspiirang"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Auto on jalgratturiga kõrvuti ja hakkab temast mööduma. Et vältida kokkupõrget, peab juht nende vahel hoidma piisavat {{g7}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "külgvahet"
+          ],
+          "options": [
+            "külgvahet",
+            "pikivahet",
+            "pidurdusteekonda",
+            "reaktsiooniaega"
+          ],
+          "explanation": {
+            "et": "Külgvahe on sõidukite vaheline kaugus külgsuunas; pikivahe on samas suunas üksteise järel liikuvate sõidukite vahe.",
+            "ru": "Külgvahe — боковой интервал между транспортными средствами; pikivahe — продольная дистанция между движущимися друг за другом машинами."
+          },
+          "references": [
+            {
+              "sonaveeb": "külgvahe"
+            },
+            {
+              "sonaveeb": "pikivahe"
+            },
+            {
+              "sonaveeb": "pidurdusteekond"
+            },
+            {
+              "sonaveeb": "reaktsiooniaeg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Enne sõidu alustamist avastas rattur, et hoova vajutamisel ei suru klotsid korralikult vastu velge. Ta otsustas lasta töökojas {{g8}} reguleerida.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "pidureid"
+          ],
+          "options": [
+            "käike",
+            "juhtrauda",
+            "pidureid",
+            "sadulat"
+          ],
+          "explanation": {
+            "et": "Pidurite reguleerimine taastab pidurdusmehhanismi õige töö; käikude reguleerimine puudutab ülekannet, mitte ratta peatamist.",
+            "ru": "Регулировка тормозов восстанавливает работу тормозного механизма; регулировка передач относится к трансмиссии, а не к остановке колеса."
+          },
+          "references": [
+            {
+              "sonaveeb": "pidur"
+            },
+            {
+              "sonaveeb": "käik"
+            },
+            {
+              "sonaveeb": "juhtraud"
+            },
+            {
+              "sonaveeb": "sadul"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Sõidukoolis tehti katse: sama kiirusega liikunud auto peatus märjal asfaldil mitu meetrit kaugemal kui kuival, kuigi juht vajutas mõlemal korral pedaali täpselt märgitud kohas. Märjal teel oli pikem {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "pidurdusteekond"
+          ],
+          "options": [
+            "reaktsiooniaeg",
+            "sõiduraja laius",
+            "sõiduki teljevahe",
+            "pidurdusteekond"
+          ],
+          "explanation": {
+            "et": "Pidurdusteekond on pidurdamise algusest peatumiseni läbitud vahemaa; reaktsiooniaeg eelneb pidurdamisele.",
+            "ru": "Pidurdusteekond — тормозной путь от начала торможения до остановки; время реакции предшествует торможению."
+          },
+          "references": [
+            {
+              "sonaveeb": "pidurdusteekond"
+            },
+            {
+              "sonaveeb": "reaktsiooniaeg"
+            },
+            {
+              "sonaveeb": "sõidurada"
+            },
+            {
+              "sonaveeb": "teljevahe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kõrvalrajal sõitnud autojuht lasi Maril enda ette reastuda, sest Mari oli aegsasti vasakule {{g10}} näidanud.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "suunda"
+          ],
+          "options": [
+            "suunda",
+            "ohutulesid",
+            "kaugtulesid",
+            "piduritulesid"
+          ],
+          "explanation": {
+            "et": "Suunda näitama tähendab anda teistele liiklejatele märku kavandatavast manöövrist. Ohutuled ei näita, kummale poole juht reastuda soovib.",
+            "ru": "Suunda näitama — подавать сигнал о предстоящем манёвре. Аварийные огни не показывают, в какую сторону водитель собирается перестроиться."
+          },
+          "references": [
+            {
+              "sonaveeb": "suunda näitama"
+            },
+            {
+              "sonaveeb": "ohutuli"
+            },
+            {
+              "sonaveeb": "kaugtuli"
+            },
+            {
+              "sonaveeb": "pidurituli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Reguleerimata ristmikul lähenes kõrvalteelt auto. Juht pidi enne ristmiku ületamist ootama, kuni eesõigusega sõidukid olid möödunud, sest ta pidi neile {{g11}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "teed andma"
+          ],
+          "options": [
+            "järele sõitma",
+            "vastu sõitma",
+            "teed andma",
+            "järgnema"
+          ],
+          "explanation": {
+            "et": "Teed andma tähendab lasta eesõigusega liiklejal takistamatult liikuda; järgnemine tähendab liikuda tema järel, mitte oodata tema möödumist.",
+            "ru": "Teed andma — уступать дорогу, не препятствуя движению имеющего преимущество; järgnema означает следовать за ним, а не ждать, пока он проедет."
+          },
+          "references": [
+            {
+              "sonaveeb": "teed andma"
+            },
+            {
+              "sonaveeb": "järele sõitma"
+            },
+            {
+              "sonaveeb": "vastu sõitma"
+            },
+            {
+              "sonaveeb": "järgnema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kui kiirabi lähenes vilkurite ja helisignaaliga, nihutasid kahes kõrvuti asuvas sõidureas seisvad juhid oma autod tee vastasservade poole. Nii vabastasid nad autode vahel {{g12}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "läbipääsu"
+          ],
+          "options": [
+            "parkimiskoha",
+            "läbipääsu",
+            "sõidutee serva",
+            "ristmiku"
+          ],
+          "explanation": {
+            "et": "Läbipääsu vabastama tähendab teha ruumi takistamatuks liikumiseks. Sõidutee serva poole nihutatud autod hõivavad just serva, mitte ei vabasta seda; ristmiku või parkimiskoha vabastamist olukord ei kirjelda.",
+            "ru": "Läbipääsu vabastama — освобождать проезд для беспрепятственного движения. Машины, смещённые к краю проезжей части, занимают этот край, а не освобождают его; освобождение перекрёстка или парковочного места здесь не описано."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbipääs"
+            },
+            {
+              "sonaveeb": "parkimiskoht"
+            },
+            {
+              "sonaveeb": "sõidutee"
+            },
+            {
+              "sonaveeb": "ristmik"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice; independent linguistic and human review pending."
+  }
+}

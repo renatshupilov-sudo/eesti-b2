@@ -1,0 +1,316 @@
+{
+  "id": "noorteraadio-intervjuud-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Noored õpivad raadiosaateid tegema",
+    "ru": "Молодёжь учится создавать радиопередачи"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "meedia",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid",
+    "rektsioon",
+    "sidesonad"
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored practice text; people, project and outcomes invented. Independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühes väikelinnas otsustas noortekeskus rajada helisalvestusruumi, kus huvilised saaksid õppida raadiosaadete tegemist. Keskuse töötajatel oli varem kogemusi kontsertide korraldamisega, kuid raadiosaadete puhul tuli neil arvestada teistsuguste vajadustega. Enne seadmete ostmist korraldati küsitlus, et saada {{g1}} sellest, milliseid oskusi noored soovivad omandada. Selgus, et paljud olid huvitatud intervjuude tegemisest, ent ei teadnud, kuidas vestlust ette valmistada. Seetõttu otsustati tehnika kasutamise kõrval panna rõhku ka küsimuste koostamisele. Koolitaja soovitas osalejatel vältida küsimusi, mis sisaldavad juba soovitud vastust, sest need võivad vestluspartneri arvamust soovitud suunas {{g2}}. Esimeses tunnis võrreldi eri küsimusi ja arutati, kuidas küsimuse sõnastus võib muuta intervjueeritava vastust. Seejärel valiti harjutamiseks küsimused, mis annavad vastajale võimaluse oma seisukohta {{g3}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "ülevaade"
+          ],
+          "options": [
+            "ettepanek",
+            "erand",
+            "ülevaade",
+            "luba"
+          ],
+          "explanation": {
+            "et": "Saada ülevaade millestki tähendab omandada üldine ettekujutus.",
+            "ru": "Saada ülevaade millestki — получить общее представление."
+          },
+          "references": [
+            {
+              "sonaveeb": "ülevaade"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "mõjutada"
+          ],
+          "options": [
+            "mõjutada",
+            "salvestada",
+            "edastada",
+            "tsiteerida"
+          ],
+          "explanation": {
+            "et": "Suunav küsimus võib muuta vastaja arvamust või vastust; see on mõjutamine.",
+            "ru": "Наводящий вопрос может изменить мнение или ответ собеседника: это влияние."
+          },
+          "references": [
+            {
+              "sonaveeb": "mõjutama"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "põhjendada"
+          ],
+          "options": [
+            "katkestada",
+            "monteerida",
+            "jäljendada",
+            "põhjendada"
+          ],
+          "explanation": {
+            "et": "Seisukohta põhjendama tähendab selgitama, miks seda õigeks peetakse.",
+            "ru": "Seisukohta põhjendama — обосновывать свою позицию, объяснять её причины."
+          },
+          "references": [
+            {
+              "sonaveeb": "põhjendama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Esimeste salvestuste ajal ilmnes, et osalejad keskendusid sageli järgmisele küsimusele ega pannud tähele, mida vestluspartner parajasti rääkis. Koolitaja palus neil esialgu küsimuste arvu vähendada ning kuuldu põhjal täpsustusi küsida. Üks õppija suutis nii avastada huvitava asjaolu, mida ta polnud varem teadnud. Teine sai aru, et vestluspartner oli tema küsimust teisiti mõistnud, {{g4}} ta oli küsimuse sõnastust hoolikalt ette valmistanud. Pärast salvestamist kuulati vestlus ühiselt üle. Tähtis oli teha {{g5}} fakti ja isikliku hinnangu vahel, et kuulaja saaks aru, millised väited on kontrollitavad. Kui mõne väite kohta puudusid tõendid, ei soovitatud seda kohe saatest eemaldada, vaid paluti selle õigsuses enne avaldamist {{g6}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kuigi"
+          ],
+          "options": [
+            "sest",
+            "kuigi",
+            "kuni",
+            "et"
+          ],
+          "explanation": {
+            "et": "Kuigi väljendab mööndust: hoolikas ettevalmistus ei välistanud arusaamatust.",
+            "ru": "Kuigi — хотя: тщательная подготовка не исключила недопонимания."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuigi"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "vahet"
+          ],
+          "options": [
+            "otsust",
+            "vahet",
+            "katset",
+            "muudatust"
+          ],
+          "explanation": {
+            "et": "Vahet tegema millegi vahel tähendab nähtusi eristama.",
+            "ru": "Vahet tegema millegi vahel — различать явления."
+          },
+          "references": [
+            {
+              "sonaveeb": "vahet tegema"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "veenduda"
+          ],
+          "options": [
+            "osaleda",
+            "sõltuda",
+            "loobuda",
+            "veenduda"
+          ],
+          "explanation": {
+            "et": "Veenduma mille õigsuses tähendab kontrollimise järel kindlust saama.",
+            "ru": "Veenduma mille õigsuses — убедиться в правильности чего-либо."
+          },
+          "references": [
+            {
+              "sonaveeb": "veenduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Järgmiseks etapiks valmistati ette saade kohalikest vaba aja veetmise võimalustest. Osalejad jagasid ülesanded nii, et igaüks kannaks {{g7}} konkreetse tööosa eest. Üks tegeles külaliste kutsumisega, teine kontrollis fakte ja kolmas töötles salvestusi. Kui ilmnes, et üks külaline ei saa kokkulepitud ajal tulla, tuli leida asendaja. Saate ilmumist ei soovitud edasi lükata, {{g8}} rühm otsustas valida teise sama valdkonna asjatundja. Mõned õppijad tahtsid vestluses käsitleda võimalikult palju teemasid, kuid saate kestus oli piiratud. Seepärast tuli teemade hulgast teha põhjendatud {{g9}} ja jätta vähem olulised küsimused järgmiseks korraks.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "vastutust"
+          ],
+          "options": [
+            "vastutust",
+            "kogemust",
+            "huvi",
+            "tagasisidet"
+          ],
+          "explanation": {
+            "et": "Vastutust kandma millegi eest tähendab selle eest vastutama.",
+            "ru": "Vastutust kandma millegi eest — нести ответственность за что-либо."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastutus"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "mistõttu"
+          ],
+          "options": [
+            "niipea kui",
+            "otsekui",
+            "mistõttu",
+            "kuni"
+          ],
+          "explanation": {
+            "et": "Mistõttu väljendab tagajärge: tähtaja säilitamiseks valiti asendaja.",
+            "ru": "Mistõttu — вследствие чего: ради соблюдения срока выбрали замену."
+          },
+          "references": [
+            {
+              "sonaveeb": "mistõttu"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "valik"
+          ],
+          "options": [
+            "võrdlus",
+            "kokkuvõte",
+            "kirjeldus",
+            "valik"
+          ],
+          "explanation": {
+            "et": "Valikut tegema tähendab otsustama, millised teemad alles jätta.",
+            "ru": "Valikut tegema — выбирать, какие темы оставить."
+          },
+          "references": [
+            {
+              "sonaveeb": "valik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad lähtusid järgmise saate kavandamisel kuulajate {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele kriitiliselt {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte tekitada osalejate vahel {{g12}} selle üle, kelle saadet kuulatakse rohkem.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "tagasisidest"
+          ],
+          "options": [
+            "tagasisidest",
+            "salvestistest",
+            "esinemistest",
+            "tööülesannetest"
+          ],
+          "explanation": {
+            "et": "Lähtuma tagasisidest tähendab võtma otsuse aluseks kuulajate antud hinnanguid.",
+            "ru": "Lähtuma tagasisidest — исходить из отзывов слушателей при принятии решения."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagasiside"
+            },
+            {
+              "sonaveeb": "lähtuma"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "analüüsida"
+          ],
+          "options": [
+            "reklaamida",
+            "levitada",
+            "analüüsida",
+            "salvestada"
+          ],
+          "explanation": {
+            "et": "Õnnestumiste ja puuduste hindamine on tööprotsessi analüüs.",
+            "ru": "Оценка успехов и недостатков — анализ рабочего процесса."
+          },
+          "references": [
+            {
+              "sonaveeb": "analüüsima"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "võistlust"
+          ],
+          "options": [
+            "koostööd",
+            "võistlust",
+            "usaldust",
+            "vastutust"
+          ],
+          "explanation": {
+            "et": "Võistlus selle üle, kelle tulemus on parem, tähendab omavahelist konkureerimist.",
+            "ru": "Võistlus selle üle — соревнование за лучший результат."
+          },
+          "references": [
+            {
+              "sonaveeb": "võistlus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

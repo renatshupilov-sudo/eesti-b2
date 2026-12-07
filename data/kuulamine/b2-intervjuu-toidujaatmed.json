@@ -1,6 +1,6 @@
 {
   "id": "b2-intervjuu-toidujaatmed",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Toidujäätmete vähendamine",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-toidujaatmed.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "978328e7a4471797450918f63b36ca816ab039be47e0c3785be67c422ef5f505",
     "generatedAt": "2026-12-06",
     "audioSha256": "a26041db67ff1b4f62a6e3f19dafb0f15ec29a6eb11501d79781c1a72842dcdf",
-    "configSha256": "7271f8c4a79ae69b95a9940b22590f5d0dc40b55115e8991db6fb481b713aeeb"
+    "configSha256": "7271f8c4a79ae69b95a9940b22590f5d0dc40b55115e8991db6fb481b713aeeb",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "a26041db67ff1b4f62a6e3f19dafb0f15ec29a6eb11501d79781c1a72842dcdf"
   },
   "items": [
     {
@@ -100,21 +103,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Jäätmete eraldi kaalumisest."
+          "text": "Köögi ja taldrikute toiduülejääkide eraldi mõõtmisest."
         },
         {
           "id": "b",
-          "text": "Portsjonite vähendamisest."
+          "text": "Kahe portsjonisuuruse pakkumisest."
         },
         {
           "id": "c",
-          "text": "Menüü vahetamisest."
+          "text": "Sööjate arvu täpsemast planeerimisest."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Jäätmete eraldi kaalumisest.",
-        "ru": "Верный ответ: Jäätmete eraldi kaalumisest."
+        "et": "Alguses kaaluti köögi- ja taldrikujäätmeid eraldi, et leida peamine raiskamise põhjus.",
+        "ru": "Сначала отдельно взвешивали кухонные отходы и остатки с тарелок, чтобы определить основную причину потерь."
       }
     },
     {
@@ -123,21 +126,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Küsib igal hommikul vanematelt."
+          "text": "Lähtub hommikul registreeritud sööjate arvust."
         },
         {
           "id": "b",
-          "text": "Saab õpetajatelt eelnevalt teavet."
+          "text": "Saab õpetajatelt infot puudumiste kohta päev varem."
         },
         {
           "id": "c",
-          "text": "Valmistab alati sama koguse."
+          "text": "Prognoosib puudumisi eelmise päeva menüü ja sööjate arvu järgi."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Saab õpetajatelt eelnevalt teavet.",
-        "ru": "Верный ответ: Saab õpetajatelt eelnevalt teavet."
+        "et": "Õpetajad annavad suurematest puudumistest teada eelmisel päeval; varasemaid andmeid kasutatakse lisaks.",
+        "ru": "Учителя сообщают о массовом отсутствии накануне; предыдущие данные используются дополнительно."
       }
     },
     {
@@ -146,21 +149,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Süüa ainult järgmisel vahetunnil."
+          "text": "Saada lisaportsjoni järgmise päeva lõunasöögi ajal."
         },
         {
           "id": "b",
-          "text": "Vahetada roa raha vastu."
+          "text": "Tellida suurema portsjoni järgmiseks päevaks."
         },
         {
           "id": "c",
-          "text": "Tasuta juurde küsida."
+          "text": "Paluda lisatoitu ilma selle eest maksmata."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Tasuta juurde küsida.",
-        "ru": "Верный ответ: Tasuta juurde küsida."
+        "et": "Väiksema portsjoni valinud õpilane võib hiljem tasuta toitu juurde küsida.",
+        "ru": "Ученик, выбравший меньшую порцию, может бесплатно попросить добавку."
       }
     },
     {
@@ -169,21 +172,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Kahe kuu andmete põhjal."
+          "text": "Kui mõõtmistulemusi oli kogunenud kahe kuu jagu."
         },
         {
           "id": "b",
-          "text": "Esimesel päeval."
+          "text": "Juba esimese nädala lõpuks."
         },
         {
           "id": "c",
-          "text": "Enne projekti algust."
+          "text": "Pärast mõnenädalast portsjonikatset."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kahe kuu andmete põhjal.",
-        "ru": "Верный ответ: Kahe kuu andmete põhjal."
+        "et": "Esimese nädala menüü erines tavalisest; püsivamat langust näitasid alles kahe kuu andmed.",
+        "ru": "Меню первой недели отличалось от обычного; устойчивое снижение показали только данные за два месяца."
       }
     },
     {
@@ -192,21 +195,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Õpilastele tagasimakseteks."
+          "text": "Toidu hinna alandamiseks."
         },
         {
           "id": "b",
-          "text": "Menüü mitmekesistamiseks."
+          "text": "Uute roogade proovimiseks."
         },
         {
           "id": "c",
-          "text": "Söökla sulgemiseks."
+          "text": "Köögi mõõtmisvahendite ostmiseks."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Menüü mitmekesistamiseks.",
-        "ru": "Верный ответ: Menüü mitmekesistamiseks."
+        "et": "Säästetud raha eest ostetakse näiteks hooajalisi köögivilju ja katsetatakse uusi retsepte.",
+        "ru": "На сэкономленные деньги покупают сезонные овощи и пробуют новые рецепты."
       }
     }
   ]

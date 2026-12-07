@@ -1,3 +1,5 @@
+import { sanitizeDelayedChecks, seedDelayedChecks } from './delayedChecks';
+import { splitAttempts } from './firstAttempts';
 import { defaultState, mistakeId, STORAGE_KEY, STORAGE_SCHEMA_VERSION, type AttemptRecord, type MistakeRecord, type StoredState } from './schema';
 import { attemptRecordSchema, mistakeRecordSchema } from './records';
 import type { Lang } from '../../types/content';
@@ -9,9 +11,12 @@ type Migration = (raw: Record<string, unknown>) => Record<string, unknown>;
 
 /**
  * migrations[n] upgrades data from schema version n to n + 1.
- * Version 1 is the first released schema, so the table is empty for now.
+ * V2 adds topic-based delayed checks without changing existing records.
  */
-const migrations: Record<number, Migration> = {};
+const migrations: Record<number, Migration> = {
+  2: raw => ({ ...raw, schemaVersion: 3 }),
+  1: raw => ({ ...raw, schemaVersion: 2, delayedChecks: seedDelayedChecks(Object.values(sanitizeMistakes(raw.mistakes))) }),
+};
 
 function isObject(v: unknown): v is Record<string, unknown> {
   return typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -59,12 +64,28 @@ export function migrateWithStatus(raw: unknown, fallbackLang: Lang = 'et'): Load
   const theme =
     settings.theme === 'light' || settings.theme === 'dark' || settings.theme === 'system' ? settings.theme : 'system';
 
+  const all = sanitizeAttempts(data.attempts, false);
+  const archived = sanitizeAttempts(data.firstAttempts, false);
+  const firstAttempts = splitAttempts([...archived, ...all]).first.map(a => ({ ...a, firstAttempt: true }));
+  // Match a retained archive entry to at most one history row, including equal timestamps.
+  const firstById = new Map(firstAttempts.map(a => [a.exerciseId, a]));
+  const matched = new Set<string>();
+  const attempts = all.map(a => {
+    const original = firstById.get(a.exerciseId);
+    const first = a.firstAttempt !== false && !matched.has(a.exerciseId) && original?.date === a.date &&
+      original.exerciseVersion === a.exerciseVersion && original.total === a.total && original.correct === a.correct &&
+      original.incorrect === a.incorrect && original.unanswered === a.unanswered && (original.unverified ?? 0) === (a.unverified ?? 0);
+    if (first) matched.add(a.exerciseId);
+    return { ...a, firstAttempt: first };
+  });
   return {
     state: {
       schemaVersion: STORAGE_SCHEMA_VERSION,
       settings: { lang, theme },
-      attempts: sanitizeAttempts(data.attempts),
+      attempts: attempts.slice(-MAX_ATTEMPTS),
+      ...(firstAttempts.length ? { firstAttempts } : {}),
       mistakes: sanitizeMistakes(data.mistakes),
+      ...(data.delayedChecks !== undefined ? { delayedChecks: sanitizeDelayedChecks(data.delayedChecks) } : {}),
     },
     status: 'ok',
   };
@@ -76,14 +97,14 @@ export function migrate(raw: unknown, fallbackLang: Lang = 'et'): StoredState {
 }
 
 /** Keeps only well-formed attempt records (bounded to MAX_ATTEMPTS, newest kept). */
-export function sanitizeAttempts(raw: unknown): AttemptRecord[] {
+export function sanitizeAttempts(raw: unknown, bounded = true): AttemptRecord[] {
   if (!Array.isArray(raw)) return [];
   const valid: AttemptRecord[] = [];
   for (const item of raw) {
     const r = attemptRecordSchema.safeParse(item);
     if (r.success) valid.push(r.data);
   }
-  return valid.slice(-MAX_ATTEMPTS);
+  return bounded ? valid.slice(-MAX_ATTEMPTS) : valid;
 }
 
 /**
@@ -136,7 +157,7 @@ export function loadStateWithStatus(source: StorageSource = defaultStorage): Loa
   } catch {
     return { state: defaultState(lang), status: 'unavailable' };
   }
-  if (!text) return { state: defaultState(lang), status: 'empty' };
+  if (text === null) return { state: defaultState(lang), status: 'empty' };
 
   let parsed: unknown;
   try {
@@ -145,16 +166,28 @@ export function loadStateWithStatus(source: StorageSource = defaultStorage): Loa
     parsed = undefined;
   }
   const result = migrateWithStatus(parsed, lang);
-  if (result.status === 'corrupt') {
+  const partial = result.status === 'ok' && isObject(parsed) && (
+    (parsed.attempts !== undefined && (!Array.isArray(parsed.attempts) || sanitizeAttempts(parsed.attempts,false).length !== parsed.attempts.length)) ||
+    (parsed.firstAttempts !== undefined && (!Array.isArray(parsed.firstAttempts) || sanitizeAttempts(parsed.firstAttempts,false).length !== parsed.firstAttempts.length)) ||
+    (parsed.mistakes !== undefined && (!isObject(parsed.mistakes) || Object.keys(sanitizeMistakes(parsed.mistakes)).length !== Object.keys(parsed.mistakes).length)) ||
+    (parsed.delayedChecks !== undefined && (!isObject(parsed.delayedChecks) || Object.keys(sanitizeDelayedChecks(parsed.delayedChecks)).length !== Object.keys(parsed.delayedChecks).length))
+  );
+  if (result.status === 'corrupt' || partial) {
     // Keep the unreadable text so it can still be recovered by hand. If even the
     // backup cannot be written, treat the data like `newer`: never overwrite it.
     try {
-      storage.setItem(BACKUP_KEY, text);
+      const existing = storage.getItem(BACKUP_KEY);
+      if (existing === null || existing === text) storage.setItem(BACKUP_KEY, text);
+      else {
+        let n = 1;
+        while (storage.getItem(BACKUP_KEY + ':' + n) !== null && storage.getItem(BACKUP_KEY + ':' + n) !== text) n++;
+        storage.setItem(BACKUP_KEY + ':' + n, text);
+      }
     } catch {
       return { state: result.state, status: 'newer' };
     }
   }
-  return result;
+  return partial ? { ...result, status: 'corrupt' } : result;
 }
 
 export function loadState(source: StorageSource = defaultStorage): StoredState {

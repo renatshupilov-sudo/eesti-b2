@@ -13,9 +13,10 @@ export function ParagraphMatchExercise({ exercise, responses, onChange, checked,
   const { t } = useAppState();
   const count = exercise.passage?.paragraphs.length ?? 0;
   const letters = Array.from({ length: count }, (_, i) => i + 1);
+  const allowsUnused = exercise.items.some(item => item.statements.some(st => st.paragraph === 0));
   return (
     <div className="space-y-6">
-      <p className="sr-only">{t.paragraphMatch.instructionsSr}</p>
+      <p className="sr-only">{allowsUnused ? t.paragraphMatch.instructionsUnusedSr : t.paragraphMatch.instructionsSr}</p>
       {exercise.items.map((item) => (
         <ol key={item.id} className="space-y-3">
           {item.statements.map((st, i) => {
@@ -38,6 +39,7 @@ export function ParagraphMatchExercise({ exercise, responses, onChange, checked,
                   className="min-h-11 w-full rounded-lg border-2 border-slate-300 bg-white px-2 text-base dark:border-slate-600 dark:bg-slate-900"
                 >
                   <option value="">{t.paragraphMatch.choose}</option>
+                  {allowsUnused && <option value="0">{t.paragraphMatch.unused}</option>}
                   {letters.map((n) => (
                     <option key={n} value={String(n)}>
                       {t.paragraphMatch.paragraph} {paragraphLabel(n)}

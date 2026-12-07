@@ -1,0 +1,500 @@
+{
+  "id": "meedia-b2-kollokatsioonid",
+  "version": 2,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: meedia ja infoühiskond",
+    "ru": "Словосочетания B2: СМИ и информационное общество"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "meedia",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Kohaliku raadio ülesanne on {{g1}} kuulajatele teavet ka siis, kui internetiühendus katkeb.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "edastada"
+          ],
+          "options": [
+            "edastada",
+            "tutvuda",
+            "lähtuda",
+            "viidata"
+          ],
+          "explanation": {
+            "et": "Teavet edastama tähendab infot vastuvõtjani viima. Teavet on osasihitis: jutt käib üldisest teabe edastamisest. Tutvuda teabega, lähtuda teabest, viidata teabele — need verbid nõuavad teistsugust laiendit.",
+            "ru": "Teavet edastama — передавать информацию. Teavet — частичный объект в партитиве: речь о передаче информации в целом. Tutvuda teabega, lähtuda teabest, viidata teabele — эти глаголы требуют других падежей."
+          },
+          "references": [
+            {
+              "sonaveeb": "edastama"
+            },
+            {
+              "sonaveeb": "tutvuma"
+            },
+            {
+              "sonaveeb": "lähtuma"
+            },
+            {
+              "sonaveeb": "viitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Enne tundmatult veebilehelt saadud väite avaldamist tuleb teabeallika usaldusväärsust {{g2}}, võrreldes selle andmeid sõltumatute allikatega.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "kontrollida"
+          ],
+          "options": [
+            "veenduda",
+            "kontrollida",
+            "kahelda",
+            "tugineda"
+          ],
+          "explanation": {
+            "et": "Usaldusväärsust kontrollima tähendab uurima, kas allikat saab usaldada. Osasihitis usaldusväärsust väljendab siin kontrollimisprotsessi. Veenduda ja kahelda usaldusväärsuses; tugineda usaldusväärsusele.",
+            "ru": "Usaldusväärsust kontrollima — проверять достоверность источника. Партитив usaldusväärsust подчёркивает процесс проверки. Veenduda и kahelda требуют инессива usaldusväärsuses; tugineda — аллатива usaldusväärsusele."
+          },
+          "references": [
+            {
+              "sonaveeb": "kontrollima"
+            },
+            {
+              "sonaveeb": "veenduma"
+            },
+            {
+              "sonaveeb": "kahtlema"
+            },
+            {
+              "sonaveeb": "tuginema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kontrollimata postitusi edasi jagades võib inimene tahtmatult {{g3}} väärinfot.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "levitada"
+          ],
+          "options": [
+            "reageerida",
+            "hoiduda",
+            "levitada",
+            "vastu vaielda"
+          ],
+          "explanation": {
+            "et": "Väärinfot levitama tähendab eksitavat või ebaõiget teavet teiste inimesteni viima. Väärinfot on osasihitis, sest info levitamise ulatus pole piiritletud. Reageerida väärinfole, hoiduda väärinfost, vaielda väärinfole vastu — osastav ei sobi.",
+            "ru": "Väärinfot levitama — распространять недостоверную информацию. Väärinfot — частичный объект: объём распространяемой информации не ограничен. Reageerida väärinfole, hoiduda väärinfost, vaielda väärinfole vastu — партитив не подходит."
+          },
+          "references": [
+            {
+              "sonaveeb": "väärinfo"
+            },
+            {
+              "sonaveeb": "reageerima"
+            },
+            {
+              "sonaveeb": "hoiduma"
+            },
+            {
+              "sonaveeb": "vastu vaidlema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Reklaami kujundaja püüab erksate värvide ja ootamatu pealkirjaga lugejate tähelepanu pidevalt {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "köita"
+          ],
+          "options": [
+            "keskenduda",
+            "süveneda",
+            "orienteeruda",
+            "köita"
+          ],
+          "explanation": {
+            "et": "Tähelepanu köitma tähendab huvi äratama. Pideva tegevuse korral on tähelepanu osasihitis; omastava ja osastava kuju langevad kokku. Keskenduda millele, süveneda millesse, orienteeruda milles — ükski neist ei võta siin osastavat sihitist.",
+            "ru": "Tähelepanu köitma — привлекать внимание. Здесь tähelepanu — частичный объект; форма партитива совпадает с формой генитива. Keskenduda millele, süveneda millesse, orienteeruda milles — ни один не принимает здесь прямой объект в партитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "köitma"
+            },
+            {
+              "sonaveeb": "keskenduma"
+            },
+            {
+              "sonaveeb": "süvenema"
+            },
+            {
+              "sonaveeb": "orienteeruma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Veebiteenuse kasutaja saab oma privaatsust paremini {{g5}}, kui piirab võõraste ligipääsu isiklikule teabele.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "kaitsta"
+          ],
+          "options": [
+            "kaitsta",
+            "hoolitseda",
+            "seista",
+            "muretseda"
+          ],
+          "explanation": {
+            "et": "Privaatsust kaitsma tähendab hoidma eraelulist teavet soovimatu juurdepääsu eest. Privaatsust on osasihitis, sest kaitsmine on kestev tegevus. Hoolitseda privaatsuse eest, seista privaatsuse eest, muretseda privaatsuse pärast. Siin on vaja sihilist verbi.",
+            "ru": "Privaatsust kaitsma — защищать приватность. Privaatsust — партитив, поскольку защита является продолжающимся действием. Hoolitseda privaatsuse eest, seista privaatsuse eest, muretseda privaatsuse pärast. Здесь нужен переходный глагол."
+          },
+          "references": [
+            {
+              "sonaveeb": "privaatsus"
+            },
+            {
+              "sonaveeb": "hoolitsema"
+            },
+            {
+              "sonaveeb": "seisma"
+            },
+            {
+              "sonaveeb": "muretsema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Enne intervjuu salvestamist palus ajakirjanik vestluspartneril anda kirjalik {{g6}} salvestise avaldamiseks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "nõusolek"
+          ],
+          "options": [
+            "vastulause",
+            "nõusolek",
+            "keeld",
+            "kaebus"
+          ],
+          "explanation": {
+            "et": "Nõusolekut andma tähendab millekski luba andma. Konstruktsioonis palus anda on konkreetse loa andmisel täissihitis nimetavas: kirjalik nõusolek. Vastulause ja kaebus väljendavad vastuseisu või rahulolematust; keeld välistab avaldamise, mitte ei anna selleks luba.",
+            "ru": "Nõusolekut andma — давать согласие. В конструкции palus anda при выдаче конкретного согласия полный объект стоит в номинативе: kirjalik nõusolek. Возражение и жалоба выражают несогласие или недовольство; запрет исключает публикацию, а не разрешает её."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõusolek"
+            },
+            {
+              "sonaveeb": "vastulause"
+            },
+            {
+              "sonaveeb": "keeld"
+            },
+            {
+              "sonaveeb": "kaebus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Arutelu turvalisena hoidmiseks tuleb veebilehe haldajal {{g7}} kommentaare, eemaldades näiteks ähvardusi sisaldavaid postitusi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "modereerida"
+          ],
+          "options": [
+            "sekkuda",
+            "vastata",
+            "modereerida",
+            "juhinduda"
+          ],
+          "explanation": {
+            "et": "Kommentaare modereerima tähendab jälgima nende vastavust arutelureeglitele ja vajaduse korral sekkuma. Kommentaare on mitmuse osastavas, sest tegevus on korduv. Sekkuda arutellu, vastata kommentaaridele, juhinduda reeglitest. Siin on osastavas kommentaare, mis sobib verbiga modereerida.",
+            "ru": "Kommentaare modereerima — модерировать комментарии. Kommentaare стоит во множественном партитиве: действие повторяется. Sekkuda arutellu, vastata kommentaaridele, juhinduda reeglitest. Здесь комментарии — прямой объект в партитиве при modereerida."
+          },
+          "references": [
+            {
+              "sonaveeb": "modereerima"
+            },
+            {
+              "sonaveeb": "sekkuma"
+            },
+            {
+              "sonaveeb": "vastama"
+            },
+            {
+              "sonaveeb": "juhinduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Ajakirjanik peab {{g8}} kohalikke sündmusi nii, et ka inimene, kes ise kohal ei viibinud, saaks toimunust ülevaate.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "kajastama"
+          ],
+          "options": [
+            "teatama",
+            "osalema",
+            "kõnelema",
+            "kajastama"
+          ],
+          "explanation": {
+            "et": "Sündmusi kajastama tähendab toimunust avalikkusele teavet andma. Sündmusi on mitmuse osastavas, sest jutt käib üldisest ajakirjanduslikust tegevusest. Teatama ja kõnelema sündmustest, osalema sündmustel; kajastama sündmusi.",
+            "ru": "Sündmusi kajastama — освещать события. Множественный партитив sündmusi обозначает общую журналистскую деятельность. Teatama и kõnelema — sündmustest, osalema — sündmustel; kajastama — sündmusi."
+          },
+          "references": [
+            {
+              "sonaveeb": "kajastama"
+            },
+            {
+              "sonaveeb": "teatama"
+            },
+            {
+              "sonaveeb": "osalema"
+            },
+            {
+              "sonaveeb": "kõnelema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Veebiteenuse pakkuja peab selgitama, mis eesmärgil ta kasutajate isikuandmeid {{g9}} ja kui kaua neid säilitab.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "töötleb"
+          ],
+          "options": [
+            "töötleb",
+            "pääseb ligi",
+            "puutub kokku",
+            "vastutab"
+          ],
+          "explanation": {
+            "et": "Isikuandmeid töötlema tähendab andmetega toiminguid tegema, näiteks neid koguma või korrastama. Isikuandmeid on mitmuse osastavas, sest töötlemist käsitletakse protsessina. Pääseb isikuandmetele ligi, puutub isikuandmetega kokku, vastutab isikuandmete eest.",
+            "ru": "Isikuandmeid töötlema — обрабатывать персональные данные. Isikuandmeid — множественный партитив, так как речь о процессе обработки. Pääseb isikuandmetele ligi, puutub isikuandmetega kokku, vastutab isikuandmete eest — другие конструкции управления."
+          },
+          "references": [
+            {
+              "sonaveeb": "töötlema"
+            },
+            {
+              "sonaveeb": "ligi pääsema"
+            },
+            {
+              "sonaveeb": "kokku puutuma"
+            },
+            {
+              "sonaveeb": "vastutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kui artiklis on esitatud kellegi teise sõnasõnaline ütlus, tuleb seda {{g10}} täpselt, muutmata selle sõnastust.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "tsiteerida"
+          ],
+          "options": [
+            "refereerida",
+            "tsiteerida",
+            "parafraseerida",
+            "lühendada"
+          ],
+          "explanation": {
+            "et": "Ütlust tsiteerima tähendab kellegi sõnu täpselt edasi andma. Siin on asesõna seda osastavas: rõhk on tsiteerimise viisil. Refereerimine annab sisu kokkuvõtlikult edasi, parafraseerimine muudab sõnastust ja lühendamine jätab osa välja; siin tuleb säilitada sõnasõnaline kuju.",
+            "ru": "Ütlust tsiteerima — цитировать высказывание. Местоимение seda стоит в партитиве: акцент на способе цитирования. Реферирование передаёт содержание кратко, парафраз меняет формулировку, сокращение убирает часть текста; здесь необходимо сохранить дословную форму."
+          },
+          "references": [
+            {
+              "sonaveeb": "tsiteerima"
+            },
+            {
+              "sonaveeb": "refereerima"
+            },
+            {
+              "sonaveeb": "parafraseerima"
+            },
+            {
+              "sonaveeb": "lühendama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Toimetus otsustas veebilehel avalikult {{g11}} eksliku väite ning lisada selgituse, milline teave oli õige.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "ümber lükata"
+          ],
+          "options": [
+            "vastu astuda",
+            "kaasa minna",
+            "ümber lükata",
+            "kinni pidada"
+          ],
+          "explanation": {
+            "et": "Väidet ümber lükkama tähendab näitama, et väide ei vasta tõele. Konkreetse väite kummutamisel on eksliku väite täissihitis omastavas. Astuda väitele vastu, minna väitega kaasa, pidada väitest kinni — need ühendid ei võta siin täissihitist.",
+            "ru": "Väidet ümber lükkama — опровергать утверждение. При опровержении конкретного утверждения полный объект eksliku väite стоит в генитиве. Astuda väitele vastu, minna väitega kaasa, pidada väitest kinni — эти конструкции не принимают здесь полный объект."
+          },
+          "references": [
+            {
+              "sonaveeb": "lükkama"
+            },
+            {
+              "sonaveeb": "vastu astuma"
+            },
+            {
+              "sonaveeb": "kaasa minema"
+            },
+            {
+              "sonaveeb": "kinni pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kui kasutaja unustab salasõna, saab ta oma kontole juurdepääsu {{g12}} uue salasõna määramise abil.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "taastada"
+          ],
+          "options": [
+            "pääseda",
+            "loobuda",
+            "keelduda",
+            "taastada"
+          ],
+          "explanation": {
+            "et": "Juurdepääsu taastama tähendab kaotatud ligipääsu uuesti võimaldama. Konkreetse juurdepääsu taastamine on terviklik tulemus, seega on juurdepääsu täissihitis omastavas. Pääseda kontole, loobuda juurdepääsust, keelduda juurdepääsust. Ükski neist ei väljenda kaotatud ligipääsu taastamist antud sihitisega.",
+            "ru": "Juurdepääsu taastama — восстанавливать доступ. При восстановлении конкретного доступа полный объект juurdepääsu стоит в генитиве, совпадающем по форме с партитивом. Pääseda kontole, loobuda juurdepääsust, keelduda juurdepääsust. Ни один из этих вариантов не выражает восстановление доступа с данным объектом."
+          },
+          "references": [
+            {
+              "sonaveeb": "taastama"
+            },
+            {
+              "sonaveeb": "pääsema"
+            },
+            {
+              "sonaveeb": "loobuma"
+            },
+            {
+              "sonaveeb": "keelduma"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}

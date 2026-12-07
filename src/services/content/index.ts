@@ -36,6 +36,7 @@ export function isPublished(e: Exercise): boolean {
 /** In `npm run dev` authors see drafts too (marked in the UI), so they can try them before validating. */
 const SHOW_UNPUBLISHED = import.meta.env.DEV && import.meta.env.MODE !== 'test';
 
+export const reviewExercises: Exercise[] = result.exercises.filter(e => validIds.has(e.id) && e.review.status === 'draft');
 export const exercises: Exercise[] = result.exercises.filter((e) => validIds.has(e.id) && (isPublished(e) || SHOW_UNPUBLISHED));
 export const topics: TaxonomyEntry[] = result.topics;
 export const grammarCategories: TaxonomyEntry[] = result.grammar;

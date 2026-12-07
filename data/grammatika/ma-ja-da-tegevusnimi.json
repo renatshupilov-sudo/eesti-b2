@@ -104,8 +104,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Minema koos eesmärki väljendava tegevusega: läheme kinno vaatama (ma-tegevusnimi).",
-        "ru": "При minema цель движения выражена ma-инфинитивом: läheme kinno vaatama."
+        "et": "Minema puhul väljendab ma-tegevusnimi siin liikumise eesmärki: läheme kinno vaatama. Sama vormi kasutatakse eesmärgi väljendamiseks ka verbiga tulema, näiteks tule appi koristama.",
+        "ru": "При minema цель движения здесь выражает ma-инфинитив: läheme kinno vaatama. Такая же форма используется для выражения цели с tulema, например tule appi koristama."
       },
       "references": [
         {
@@ -168,8 +168,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Unustama tähenduses tegemata jätma: unustasin helistada (da-tegevusnimi).",
-        "ru": "Unustama в значении забыть выполнить действие: unustasin helistada (da-инфинитив)."
+        "et": "Kui unustama tähendab, et tegevus jäi tegemata, kasutatakse da-tegevusnime: unustasin helistada.",
+        "ru": "Если unustama означает, что действие забыли выполнить, используется da-инфинитив: unustasin helistada."
       },
       "references": [
         {
@@ -200,8 +200,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Jääma koos jätkuvat tegevust väljendava ma-tegevusnimega: jäid õue mängima.",
-        "ru": "При jääma продолжающееся действие выражено ma-инфинитивом: jäid õue mängima."
+        "et": "Jääma puhul väljendab ma-tegevusnimi siin tegevust, mida lapsed pärast kooli jätkavad: jäid õue mängima.",
+        "ru": "При jääma ma-инфинитив здесь обозначает действие, которое дети продолжают после школы: jäid õue mängima."
       },
       "references": [
         {

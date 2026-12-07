@@ -1,3 +1,5 @@
+import { topicScore, exerciseHasTopic } from './topicScores';
+import { splitAttempts } from './firstAttempts';
 import type { Exercise } from '../../types/content';
 import type { AttemptRecord, MistakeRecord } from './schema';
 import { isResolved } from './progress';
@@ -55,9 +57,10 @@ export function grammarTrend(
   const cutoff = now.getTime() - recentDays * 86_400_000;
   let eA = 0, eC = 0, rA = 0, rC = 0;
   for (const a of attempts) {
-    if (!a.grammar.includes(grammarId)) continue;
-    if (new Date(a.date).getTime() >= cutoff) { rA += a.total - (a.unverified ?? 0); rC += a.correct; }
-    else { eA += a.total - (a.unverified ?? 0); eC += a.correct; }
+    const score = topicScore(a, grammarId);
+    if (!score) continue;
+    if (new Date(a.date).getTime() >= cutoff) { rA += score.total - score.unverified; rC += score.correct; }
+    else { eA += score.total - score.unverified; eC += score.correct; }
   }
   const earlier = eA === 0 ? null : Math.round((eC / eA) * 100);
   const recent = rA === 0 ? null : Math.round((rC / rA) * 100);
@@ -77,7 +80,7 @@ export function weakCategories(attempts: readonly AttemptRecord[], mistakes: rea
   const weak: string[] = problemCategories(mistakes, 10)
     .map((p) => p.id)
     .filter((id) => !id.startsWith('topic:'));
-  const lowPercent = [...statsByGrammar(attempts)]
+  const lowPercent = [...statsByGrammar(splitAttempts(attempts).first)]
     .filter(([, v]) => v.percent !== null && v.percent < WEAK_PERCENT)
     .sort((a, b) => (a[1].percent ?? 0) - (b[1].percent ?? 0))
     .map(([id]) => id);
@@ -85,7 +88,7 @@ export function weakCategories(attempts: readonly AttemptRecord[], mistakes: rea
   return weak;
 }
 
-export type PlanReason = 'open-mistakes' | 'weak-grammar' | 'new-in-grammar';
+export type PlanReason = 'open-mistakes' | 'weak-grammar' | 'new-in-grammar' | 'diagnostic';
 
 export interface PlanItem {
   exerciseId: string;
@@ -111,6 +114,8 @@ export function trainingPlan(
   mistakes: readonly MistakeRecord[],
   available: readonly Exercise[],
   limit = 6,
+  firstAttempts?: readonly AttemptRecord[],
+  diagnosticTopics: readonly string[] = [],
 ): PlanItem[] {
   const ids = new Set(available.map((e) => e.id));
   const plan: PlanItem[] = [];
@@ -132,16 +137,21 @@ export function trainingPlan(
     used.add(exerciseId);
   }
 
-  const weak = weakCategories(attempts, mistakes);
+  const weak = weakCategories(firstAttempts ?? attempts, mistakes);
 
   const lastTried = new Map<string, string>();
-  for (const a of attempts) {
+  for (const a of [...(firstAttempts ?? []), ...attempts]) {
     const prev = lastTried.get(a.exerciseId);
     if (!prev || a.date > prev) lastTried.set(a.exerciseId, a.date);
   }
 
+  for (const g of diagnosticTopics) {
+    const candidates = available.filter(e => !used.has(e.id) && (g === 'lugemine' || g === 'sonavara' ? e.skill === g : exerciseHasTopic(e, g)));
+    const candidate = candidates.find(e => !lastTried.has(e.id)) ?? candidates[0];
+    if (candidate && plan.length < limit) { plan.push({ exerciseId: candidate.id, reason: 'diagnostic', open: 0, grammar: g }); used.add(candidate.id); }
+  }
   for (const g of weak) {
-    const candidates = available.filter((e) => e.grammar.includes(g) && !used.has(e.id));
+    const candidates = available.filter((e) => exerciseHasTopic(e, g) && !used.has(e.id));
     const fresh = candidates.filter((e) => !lastTried.has(e.id));
     const old = candidates
       .filter((e) => lastTried.has(e.id))

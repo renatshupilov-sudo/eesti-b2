@@ -1,0 +1,392 @@
+{
+  "id": "uhiskond-b2-kollokatsioonid",
+  "version": 3,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: ühiskond ja vastutus",
+    "ru": "Словосочетания B2: общество и ответственность"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Riik võib teenuseosutajatele {{g1}} rangemaid nõudeid, et kaitsta tarbijate huve.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "esitada"
+          ],
+          "options": [
+            "esitada",
+            "kohelda",
+            "rahulduda",
+            "jaotada"
+          ],
+          "explanation": {
+            "et": "Nõudeid esitama tähendab teatavaks tegema, mida teiselt poolelt oodatakse.",
+            "ru": "Предъявлять требования — nõudeid esitama."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõue"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Volikogu saab otsuse vastu {{g2}} üksnes juhul, kui selle poolt hääletab nõutav arv liikmeid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "võtta"
+          ],
+          "options": [
+            "kanda",
+            "võtta",
+            "anda",
+            "hoida"
+          ],
+          "explanation": {
+            "et": "Otsust vastu võtma tähendab otsust ametlikult kinnitama, näiteks hääletusega.",
+            "ru": "Принимать официальное решение — otsust vastu võtma."
+          },
+          "references": [
+            {
+              "sonaveeb": "otsus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kui ehitaja lõhub töö käigus naabermaja akna, peab ta omanikule tekitatud kahju {{g3}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "hüvitama"
+          ],
+          "options": [
+            "ennetama",
+            "jaotama",
+            "hüvitama",
+            "sätestama"
+          ],
+          "explanation": {
+            "et": "Kahju hüvitama tähendab kannatanule tekkinud kaotuse korvama.",
+            "ru": "Возмещать ущерб — kahju hüvitama."
+          },
+          "references": [
+            {
+              "sonaveeb": "kahju"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ühe küsitluse põhjal ei tasu kogu elanikkonna kohta lõplikke järeldusi {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "teha"
+          ],
+          "options": [
+            "pidada",
+            "sõlmida",
+            "korvata",
+            "teha"
+          ],
+          "explanation": {
+            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal järeldusele jõudma.",
+            "ru": "Делать выводы — järeldusi tegema."
+          },
+          "references": [
+            {
+              "sonaveeb": "järeldus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kuigi ühendus toetab reformi eesmärki, on tal õigus {{g5}} kriitikat selle rakendamise kohta.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "avaldada"
+          ],
+          "options": [
+            "avaldada",
+            "hüvitada",
+            "kehtestada",
+            "mõõta"
+          ],
+          "explanation": {
+            "et": "Kriitikat avaldama tähendab puudustele osutavat hinnangut väljendama.",
+            "ru": "Высказывать критику — kriitikat avaldama."
+          },
+          "references": [
+            {
+              "sonaveeb": "kriitika"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Elanike esindaja soovis komisjoni tähelepanu {{g6}} asjaolule, et hoones puudub ligipääs ratastooliga.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "juhtida"
+          ],
+          "options": [
+            "viia",
+            "juhtida",
+            "seada",
+            "ulatada"
+          ],
+          "explanation": {
+            "et": "Tähelepanu millelegi juhtima tähendab aidata kellelgi olulist asjaolu märgata.",
+            "ru": "Обращать чьё-либо внимание на что-либо — tähelepanu millelegi juhtima."
+          },
+          "references": [
+            {
+              "sonaveeb": "tähelepanu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Koostöö aitab ühendusel {{g7}} eesmärgi vähendada noorte tõrjutust.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "saavutada"
+          ],
+          "options": [
+            "sõlmida",
+            "omandada",
+            "saavutada",
+            "registreerida"
+          ],
+          "explanation": {
+            "et": "Eesmärki saavutama tähendab soovitud tulemuseni jõudma.",
+            "ru": "Достигать цели — eesmärki saavutama."
+          },
+          "references": [
+            {
+              "sonaveeb": "eesmärk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Igal elanikul on õigus {{g8}} oma huve seaduslike vahenditega, näiteks esitada vaie.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "kaitsta"
+          ],
+          "options": [
+            "hüvitada",
+            "jaotada",
+            "sooritada",
+            "kaitsta"
+          ],
+          "explanation": {
+            "et": "Huve kaitsma tähendab tegutsema selle nimel, et inimese huve arvestataks.",
+            "ru": "Защищать интересы — huve kaitsma."
+          },
+          "references": [
+            {
+              "sonaveeb": "õigus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kui ametnik rikub teadlikult seadust, võidakse ta seaduses ette nähtud korras vastutusele {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "võtta"
+          ],
+          "options": [
+            "võtta",
+            "anda",
+            "viia",
+            "seada"
+          ],
+          "explanation": {
+            "et": "Vastutusele võtma tähendab õigusrikkumise eest seaduses ette nähtud vastutust kohaldama.",
+            "ru": "Привлекать к ответственности — vastutusele võtma."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastutus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Enne avalikku arutelu paluti ekspertidel küsimuse suhtes põhjendatud seisukoht {{g10}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kujundada"
+          ],
+          "options": [
+            "korvata",
+            "kujundada",
+            "läbida",
+            "kehtestada"
+          ],
+          "explanation": {
+            "et": "Seisukohta kujundama tähendab asjaolusid kaaludes oma hinnangut välja töötama.",
+            "ru": "Формировать позицию — seisukohta kujundama."
+          },
+          "references": [
+            {
+              "sonaveeb": "seisukoht"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Avalik asutus ei tohi inimese õigusi põhjendamatult {{g11}}, näiteks keelata seadusega lubatud tegevust.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "piirata"
+          ],
+          "options": [
+            "tasuda",
+            "sooritada",
+            "piirata",
+            "lähtuda"
+          ],
+          "explanation": {
+            "et": "Õigusi piirama tähendab õiguste kasutamise võimalusi vähendama.",
+            "ru": "Ограничивать права — õigusi piirama."
+          },
+          "references": [
+            {
+              "sonaveeb": "õigus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Otsustaja peab vältima olukorda, kus tema isiklikud huvid lähevad avalike huvidega {{g12}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "vastuollu"
+          ],
+          "options": [
+            "kokkuvõttesse",
+            "järjekorda",
+            "arvesse",
+            "vastuollu"
+          ],
+          "explanation": {
+            "et": "Vastuollu minema tähendab omavahel sobimatuks või vastandlikuks muutuma.",
+            "ru": "Вступать в противоречие — vastuollu minema."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastuolu"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "tooelu-malestused-helikogu-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Tööelu mälestused helikogus",
+    "ru": "Воспоминания о трудовой жизни в аудиоархиве"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Ühe väikelinna kultuurikeskus otsustas koguda kohalike elanike mälestusi kunagistest töökohtadest. Korraldaja Helen soovis, et valmiv helikogu ei piirduks ettevõtete juhtide jutustustega. {{g1}} Nii jõudis vestlejate hulka näiteks endine pagar, kes ei olnud varem ühelgi avalikul üritusel oma tööst rääkinud.",
+        "Esimest vestlust salvestati keskuse fuajees. Alles hiljem, kõrvaklappidega materjali kuulates, sai Helen aru, kui sageli oli ukse avanemise heli jutustaja hääle summutanud. {{g2}} Järgmisel kohtumisel oli kõne juba hästi kuuldav, kuigi kasutati täpselt sama tehnikat.",
+        "Vestlejad meenutasid sageli asju, mille tähendus oli noorematele kuulajatele võõras. Üks mees rääkis näiteks tööpäeva alguses kasutatud märguannetest, kuid ei osanud arvata, et neid tuleks selgitada. {{g3}} Saadud vastuste põhjal sai hiljem avaldamiseks lisada lühikesi märkusi, ilma et oleks tulnud jutustaja enda sõnu ümber teha.",
+        "Üks naine soovis kohtumise katkestada, kui jutt jõudis kunagise tööõnnetuseni. Helen ei hakanud teda veenma, vaid lõpetas selleks päevaks salvestamise. {{g4}} Vahepeal oli naisel olnud võimalik rahulikult otsustada, millest ta soovib siiski rääkida.",
+        "Kui materjali hakati avaldamiseks ette valmistama, tuli otsustada, kuidas aidata kuulajal pikki vestlusi kasutada. Tunniajases jutustuses võis ühe teema leidmiseks kuluda palju aega. {{g5}} Nii sai huviline minna otse teda huvitava osa algusesse, ilma et oleks pidanud ülejäänud juttu kuulama.",
+        "Projekti tutvustamiseks kutsuti kohalikud elanikud ühisele kuulamisõhtule. Korraldajad olid valinud katkendid, mis kirjeldasid sarnaseid töösituatsioone eri aastakümnetel. {{g6}} Ootamatu erinevus tekitas arutelu selle üle, kuidas oli muutunud töötaja võimalus oma tööpäeva korraldada.",
+        "Kuulamisõhtu järel pakkusid mitu inimest, et nad võiksid keskusele saata ka vanu tööriistu. Keskusel ei olnud aga sobivaid hoiutingimusi suuremate esemete jaoks. {{g7}} Sellisel kujul sai esemete välimuse ja kasutusviisi kohta teavet säilitada, ilma et oleks olnud vaja uut hoidlat rajada.",
+        "Esialgu oli kavas panna projektile kindel lõpptähtaeg. Avaliku tutvustuse järel hakkasid aga ühendust võtma inimesed, kes polnud algsest üleskutsest kuulnud. {{g8}} Edaspidi sai helikogu seetõttu täiendada ka pärast esimese kogumisvooru ametlikku lõppu."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Materjal jagati teemade kaupa osadeks ning iga osa juurde märgiti vastav minut ja sekund."
+        },
+        {
+          "id": "x2",
+          "text": "Selle asemel lepiti omanikega kokku, et nad pildistavad esemeid ja kirjeldavad kirjalikult nende otstarvet."
+        },
+        {
+          "id": "x3",
+          "text": "Ta palus kohalikel ühendustel leida ka inimesi, kes tavaliselt oma kogemusi teistega ei jaga."
+        },
+        {
+          "id": "x4",
+          "text": "Mõnes tehases olid töötajatele ette nähtud ka ühised suvised väljasõidud."
+        },
+        {
+          "id": "x5",
+          "text": "Juba nädala pärast helistas naine ise ja tegi ettepaneku pooleli jäänud vestlust jätkata."
+        },
+        {
+          "id": "x6",
+          "text": "Vanema jutustaja sõnul määras puhkepausi alguse meister, noorem kirjeldas aga võimalust ise sobiv hetk valida."
+        },
+        {
+          "id": "x7",
+          "text": "Pärast seda viidi järgmine intervjuu üle majas asuvasse väikesesse kõrvalruumi."
+        },
+        {
+          "id": "x8",
+          "text": "Helen pani iga sellise märguande kohta kirja küsimuse ja palus jutustajal sellele pärast salvestamist vastata."
+        },
+        {
+          "id": "x9",
+          "text": "Seetõttu otsustati jätta uute kaastööde vastuvõtmise võimalus avatuks."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x3",
+          "explanation": {
+            "et": "Soov kaasata ka teisi peale juhtide viib üleskutseni leida vähe kuuldud jutustajaid; pagar on selle tulemusena kaasatud inimene.",
+            "ru": "Желание услышать не только руководителей приводит к поиску людей, редко выступающих публично; пекарь — пример такого участника."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x7",
+          "explanation": {
+            "et": "Ukse müra rikkus esimese salvestuse. Ruumi vahetamine seletab järgmise kohtumise paremat heli sama tehnikaga; seos põhineb põhjusel ja tagajärjel.",
+            "ru": "Шум двери мешал первой записи. Перенос в другую комнату объясняет улучшение звука при той же технике; связь причинно-следственная."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x8",
+          "explanation": {
+            "et": "Töövõtete tähendus vajab täpsustamist. Helen esitab küsimuse, jutustaja vastab sellele ning saadud vastuste põhjal saab koostada lühikesed selgitused. Seos on sisuline ja põhjuslik.",
+            "ru": "Значение рабочих приёмов нужно уточнить. Хелен задаёт вопрос, собеседник отвечает, а на основе полученных ответов можно составить краткие пояснения. Связь смысловая и причинно-следственная."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x5",
+          "explanation": {
+            "et": "Esimene vestlus katkeb; naise hilisem algatus näitab, miks vahepealne mõtlemisaeg oli oluline. Seos on ajaline, mitte märksõna kordus.",
+            "ru": "Первая беседа прерывается; позднейшая инициатива женщины объясняет значение времени на размышление. Связь строится на хронологии."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x1",
+          "explanation": {
+            "et": "Pika salvestuse hulgast vajaliku koha leidmise raskusele vastab ajamärgiste lisamine; järgmine lause kirjeldab selle praktilist kasu.",
+            "ru": "На проблему поиска нужного места в длинной записи отвечает разметка по времени; следующее предложение описывает её пользу."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x6",
+          "explanation": {
+            "et": "Eelnevalt nimetatud eri ajastute katkendid sisaldavad erinevat puhkeaja korraldust; „Ootamatu erinevus“ viitab just sellele võrdlusele.",
+            "ru": "Фрагменты разных эпох показывают различную организацию перерывов; «неожиданное различие» относится именно к этому сопоставлению."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x2",
+          "explanation": {
+            "et": "Hoiuruumi puudumine tingib teistsuguse kogumisviisi. Fotod ja kirjeldused võimaldavad säilitada teavet ilma esemeid hoiustamata; seos on põhjuslik.",
+            "ru": "Отсутствие места для хранения требует другого способа сбора. Фото и описания сохраняют сведения без хранения вещей; связь причинно-следственная."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x9",
+          "explanation": {
+            "et": "Pärast tutvustust ilmuvad uued huvilised, mistõttu loobutakse jäigast tähtajast. Järgnev lause kirjeldab otsuse tulemust. Üle jääb D (x4): suvised väljasõidud sobivad tööelu teemaga, kuid ei selgita ühtegi kirjeldatud otsust, muutust ega järgnevat viidet.",
+            "ru": "После презентации появляются новые участники, поэтому от жёсткого срока отказываются. Далее описан результат решения. Лишнее D (x4): летние поездки подходят к теме трудовой жизни, но не объясняют ни одно из описанных решений, изменений или последующих отсылок."
+          }
+        }
+      ]
+    }
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text; people, project and events invented. Independent linguistic and human review pending."
+  }
+}

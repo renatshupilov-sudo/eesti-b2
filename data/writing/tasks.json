@@ -134,7 +134,7 @@
     "kind": "poolametlik-kiri",
     "title": {
       "et": "Kiri koolitusfirmale muutunud kursuseaja kohta",
-      "ru": "Письмо организатору курсов об изменении времени курса"
+      "ru": "Письмо организатору языковых курсов об изменении времени занятий"
     },
     "topic": "keeleope",
     "level": "B2",
@@ -164,7 +164,7 @@
       "Kirjelda oma kogemuse põhjal, mis Eestis elamise juures on lihtsam ja mis raskem, kui ta ehk ootab.",
       "Kommenteeri abikaasa muresid: mis neist on sinu arvates põhjendatud ja mis mitte?",
       "Anna konkreetset nõu, kuidas abikaasa saaks esimestel kuudel keelt õppida ja inimestega tutvuda.",
-      "Anna oma soovitus ja põhjenda seda."
+      "Kas soovitad sõbral Eestisse kolida? Põhjenda oma vastust."
     ],
     "targetWords": 140,
     "minutes": 35,
@@ -180,7 +180,7 @@
     },
     "topic": "meedia",
     "level": "B2",
-    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega on iga aasta protsentide summa 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
+    "situation": "Tabelis on 16–24-aastaste noorte küsitluse tulemused ühes Eesti maakonnas kolmel aastal. Vastajad märkisid, mis on nende peamine uudisteallikas. Iga vastaja valis ühe vastuse, seega annavad iga aasta protsendid kokku 100%. Kirjuta tabeli põhjal kokkuvõte ja avalda oma arvamust.",
     "points": [
       "Too välja kõige olulisemad muutused aastatel 2016–2026 ja märgi ära, kus muutus ei olnud ühtlane.",
       "Võrdle vähemalt kahte uudisteallikat, kasutades täpseid arve (protsente ja protsendipunkte).",
@@ -248,18 +248,192 @@
     "id": "arutlus-vaheaasta-enne-ulikooli",
     "kind": "arutlev-tekst",
     "title": {
-      "et": "Kas noored peaksid enne ülikooli vaheaasta võtma?",
+      "et": "Kas noored peaksid enne ülikooli vaheaasta pidama?",
       "ru": "Стоит ли молодым брать перерыв на год перед университетом?"
     },
     "topic": "haridus",
     "level": "B2",
-    "situation": "Paljud noored ei lähe pärast gümnaasiumi kohe ülikooli, vaid töötavad, reisivad või teevad vabatahtlikku tööd. Mõned haridusasjatundjad leiavad, et vaheaasta aitab teha teadlikuma erialavaliku, teised aga hoiatavad, et paljud ei jätka pärast pausi enam õpinguid. Kirjuta arutlev tekst teemal „Kas noored peaksid enne ülikooli vaheaasta võtma?“.",
+    "situation": "Paljud noored ei lähe pärast gümnaasiumi kohe ülikooli, vaid töötavad, reisivad või teevad vabatahtlikku tööd. Mõned haridusasjatundjad leiavad, et vaheaasta aitab teha teadlikuma erialavaliku, teised aga hoiatavad, et paljud ei jätka pärast pausi enam õpinguid. Kirjuta arutlev tekst teemal „Kas noored peaksid enne ülikooli vaheaasta pidama?“.",
     "points": [
       "Too välja vähemalt kaks argumenti vaheaasta poolt.",
       "Too välja vähemalt kaks argumenti selle vastu.",
       "Vali üks vastuargument ja näita, kas ja kuidas saaks seda probleemi vältida.",
-      "Esita oma seisukoht, võttes arvesse ka vastaspoole argumente, ning tee kokkuvõte."
+      "Esita oma seisukoht, arvesta ka vastaspoole argumentidega ning tee kokkuvõte."
     ],
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-linnavalitsusele-remondimura",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri linnavalitsusele remondimüra kohta",
+      "ru": "Письмо городской управе о шуме ремонтных работ"
+    },
+    "topic": "elukoht",
+    "situation": "Sinu kodutänaval tehakse teeremonti. Viimasel kahel nädalal on mürarikkad tööd alanud juba kell kuus hommikul ning mõnel päeval jätkunud hilisõhtuni. Tööde ajakava pole elanikele teatatud. Kirjuta linnavalitsusele kiri.",
+    "points": [
+      "Selgita, kus ja millal probleem esineb ning miks pöördud linnavalitsuse poole.",
+      "Kirjelda, kuidas müra mõjutab sinu ja teiste elanike igapäevaelu.",
+      "Paku kaks realistlikku lahendust, arvestades remondi vajalikkust.",
+      "Palu vastust kindlaks ajaks ja täpsusta, millist teavet ootad."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kiri-tooandjale-paindlik-oppegraafik",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri tööandjale paindliku töögraafiku asjus",
+      "ru": "Письмо работодателю о гибком графике для учёбы"
+    },
+    "topic": "too-ja-karjaar",
+    "situation": "Alustad kolmekuulist erialast täienduskoolitust. Kaks korda nädalas algavad tunnid enne sinu tavapärase tööpäeva lõppu. Soovid jätkata täiskoormusega töötamist ja vältida kolleegidele lisakoormuse tekitamist. Kirjuta oma vahetule juhile kiri.",
+    "points": [
+      "Selgita koolituse eesmärki ja selle kasu sinu tööle.",
+      "Kirjelda ajakava konflikti ning paku konkreetne ajutine töögraafik.",
+      "Selgita, kuidas tagad oma tööülesannete täitmise ja koostöö kolleegidega.",
+      "Palu juhil ettepanekut arutada ning paku võimalust kokkulepet hiljem hinnata."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-raamatute-lugemine-vanuseruhmad",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Raamatute lugemine eri vanuserühmades",
+      "ru": "Чтение книг в разных возрастных группах"
+    },
+    "topic": "kultuur",
+    "situation": "Tabelis on ühe Eesti linna väljamõeldud küsitluse tulemused kolme vanuserühma kohta. Vastajad märkisid, mitu raamatut nad viimase 12 kuu jooksul lõpuni lugesid (ka e-raamatud). Iga vastaja valis ühe vastuse; iga vanuserühma protsendid annavad kokku 100%. Kirjuta kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Kirjelda peamisi erinevusi vanuserühmade vahel.",
+      "Võrdle vähemalt kaht näitajat, kasutades protsente ja protsendipunkte.",
+      "Paku võimalikke põhjusi, eristades oletusi tabeli andmetest.",
+      "Avalda põhjendatud arvamust, kuidas lugemishuvi toetada."
+    ],
+    "data": {
+      "title": "Viimase 12 kuu jooksul loetud raamatud (% vanuserühma vastanutest)",
+      "unit": "%",
+      "series": [
+        "18–29 a",
+        "30–49 a",
+        "50–69 a"
+      ],
+      "rows": [
+        {
+          "label": "0 raamatut",
+          "values": [
+            24,
+            18,
+            12
+          ]
+        },
+        {
+          "label": "1–3 raamatut",
+          "values": [
+            38,
+            32,
+            28
+          ]
+        },
+        {
+          "label": "4–9 raamatut",
+          "values": [
+            26,
+            31,
+            34
+          ]
+        },
+        {
+          "label": "10 või rohkem raamatut",
+          "values": [
+            12,
+            19,
+            26
+          ]
+        }
+      ],
+      "note": "Arvud ja küsitlus on väljamõeldud ning mõeldud ainult harjutamiseks."
+    },
+    "level": "B2",
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-kultuuriurituste-kulastamine",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Kultuuriürituste külastamist takistavad tegurid",
+      "ru": "Что мешает посещать культурные мероприятия"
+    },
+    "topic": "vaba-aeg",
+    "situation": "Ühe Eesti linna väljamõeldud küsitluses uuriti, mis takistab elanikel kõige rohkem kultuuriüritustel käimist. Tabel võrdleb kesklinna ja äärelinnas elavate vastajate vastuseid. Iga inimene valis ühe peamise takistuse või märkis, et takistusi ei ole. Mõlema rühma vastused annavad kokku 100%. Kirjuta kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Too välja kummagi elukoharühma kõige sagedasemad takistused.",
+      "Võrdle vähemalt kaht näitajat protsentides ja protsendipunktides.",
+      "Paku võimalikke selgitusi, kuid ära esita neid tõendatud põhjustena.",
+      "Avalda arvamust, milliseid meetmeid võiks linn kultuuri kättesaadavuse parandamiseks rakendada."
+    ],
+    "data": {
+      "title": "Peamine takistus kultuuriürituste külastamisel (% vastanutest)",
+      "unit": "%",
+      "series": [
+        "Kesklinn",
+        "Äärelinn"
+      ],
+      "rows": [
+        {
+          "label": "Piletite hind",
+          "values": [
+            30,
+            25
+          ]
+        },
+        {
+          "label": "Sobimatu kellaaeg",
+          "values": [
+            28,
+            20
+          ]
+        },
+        {
+          "label": "Transpordivõimaluste puudus",
+          "values": [
+            8,
+            32
+          ]
+        },
+        {
+          "label": "Huvipakkuvate ürituste puudus",
+          "values": [
+            14,
+            13
+          ]
+        },
+        {
+          "label": "Takistusi ei ole",
+          "values": [
+            20,
+            10
+          ]
+        }
+      ],
+      "note": "Arvud ja küsitlus on väljamõeldud ning mõeldud ainult harjutamiseks."
+    },
+    "level": "B2",
     "targetWords": 180,
     "minutes": 45,
     "status": "prototype",

@@ -1,7 +1,10 @@
+import { splitAttempts } from '../services/storage/firstAttempts';
+import { writingHistory } from '../services/exam/writingSession';
+import { examHistory } from '../services/exam/history';
 import { useAppState } from '../hooks/useAppState';
-import { loc } from '../i18n';
+import { fmt, loc } from '../i18n';
 import { getExercise, grammarName, topicName } from '../services/content';
-import { overallStats, problemCategories, statsByGrammar, statsBySkill } from '../services/storage/stats';
+import { attemptAccuracy, overallStats, problemCategories, statsByGrammar, statsBySkill } from '../services/storage/stats';
 import { Card, LinkButton, PageTitle } from '../components/ui';
 import { formatDate, formatDay } from '../utils/date';
 import { href, ROUTES } from '../hooks/useHashRoute';
@@ -20,20 +23,27 @@ function Stat({ label, value, testId }: { label: string; value: string | number;
 export function ProgressPage() {
   const { t, lang, state } = useAppState();
   const overall = overallStats(state.attempts);
+  const accuracy = attemptAccuracy(state.attempts, state.firstAttempts);
+  const first = state.firstAttempts ?? splitAttempts(state.attempts).first;
+  const exams = examHistory();
+  const listening = examHistory('kuulamine');
+  const writing = writingHistory();
+  const examCard = <Card><h2>{t.exam.history}</h2><p>{t.exam.note}</p><ul>{exams.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul><h2>{t.exam.listeningHistory}</h2><ul>{listening.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.correct}/{e.total}</li>)}</ul><h2>{t.exam.writingHistory}</h2><p>{t.exam.writingNoScore}</p><ul>{writing.map(e => <li key={e.startedAt}>{new Date(e.submittedAt).toLocaleString(lang)} · {e.tasks.map(task => fmt(t.writing.words, { count: task.words })).join(' / ')}</li>)}</ul></Card>;
 
   if (state.attempts.length === 0) {
     return (
       <div className="space-y-6">
         <PageTitle lead={t.progress.intro}>{t.progress.title}</PageTitle>
         <Card><p data-testid="progress-empty">{t.progress.empty}</p></Card>
+        {examCard}
       </div>
     );
   }
 
-  const bySkill = [...statsBySkill(state.attempts)];
-  const byGrammar = [...statsByGrammar(state.attempts)];
+  const bySkill = [...statsBySkill(first)];
+  const byGrammar = [...statsByGrammar(first)];
   const problems = problemCategories(Object.values(state.mistakes));
-  const weeks = weeklyTrend(state.attempts);
+  const weeks = weeklyTrend(first);
   const words = loadDictionary().ids.length;
   const trendLabel = (tr: Trend) =>
     tr === 'up' ? `↑ ${t.progress.trendUp}` : tr === 'down' ? `↓ ${t.progress.trendDown}` : tr === 'same' ? `= ${t.progress.trendSame}` : t.progress.trendNone;
@@ -48,9 +58,11 @@ export function ProgressPage() {
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         <Stat label={t.progress.attempts} value={overall.attempts} testId="stat-attempts" />
         <Stat label={t.progress.uniqueExercises} value={overall.uniqueExercises} />
-        <Stat label={t.progress.correct} value={`${overall.correct} / ${overall.answers}`} testId="stat-correct" />
-        <Stat label={t.progress.successRate} value={overall.percent === null ? '—' : `${overall.percent}%`} />
+        <Stat label={t.progress.correct} value={`${accuracy.first.correct} / ${accuracy.first.answers}`} testId="stat-correct" />
+        <Stat label={t.progress.firstAccuracy} value={accuracy.first.percent === null ? '—' : `${accuracy.first.percent}%`} testId="first-accuracy" />
+        <Stat label={t.progress.repeatAccuracy} value={accuracy.repeats.percent === null ? '—' : `${accuracy.repeats.percent}%`} testId="repeat-accuracy" />
       </div>
+      <p className="text-sm text-slate-600 dark:text-slate-400">{t.progress.firstNote}</p>
       <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="stat-words">{t.progress.wordsSaved}: {words}</p>
       {state.attempts.some((a) => (a.unverified ?? 0) > 0) && <p className="text-sm text-sky-800 dark:text-sky-300">{t.progress.unverifiedNote}</p>}
       <LinkButton href={href(ROUTES.training)}>{t.progress.toTraining}</LinkButton>
@@ -92,8 +104,9 @@ export function ProgressPage() {
         </Card>
         <Card>
           <h2 className="mb-3 text-lg font-semibold">{t.progress.byGrammar}</h2>
-          <Table rows={byGrammar.map(([k, v]) => [nameOf(k), v.correct, v.answers, v.percent])} trends={byGrammar.map(([k]) => trendLabel(grammarTrend(state.attempts, k).trend))} />
+          <Table rows={byGrammar.map(([k, v]) => [nameOf(k), v.correct, v.answers, v.percent])} trends={byGrammar.map(([k]) => trendLabel(grammarTrend(first, k).trend))} />
           <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t.progress.trendNote}</p>
+          <p className="mt-2 text-xs text-slate-600 dark:text-slate-400">{t.progress.topicHistoryNote}</p>
         </Card>
       </div>
 
@@ -120,13 +133,14 @@ export function ProgressPage() {
             <li key={`${a.date}-${i}`} className="flex flex-wrap justify-between gap-2 border-b border-slate-100 py-1 dark:border-slate-800">
               <span lang="et">{getExercise(a.exerciseId)?.title.et ?? a.exerciseId}</span>
               <span className="text-slate-600 dark:text-slate-400">
-                {a.correct}/{a.total - (a.unverified ?? 0)} · {formatDate(a.date, lang)}
+                {a.firstAttempt === false ? t.progress.repeatAttempt : t.progress.firstAttempt} · {a.correct}/{a.total - (a.unverified ?? 0)} · {formatDate(a.date, lang)}
               </span>
             </li>
           ))}
         </ul>
       </Card>
 
+      {examCard}
       <p className="rounded-lg bg-slate-100 p-3 text-sm dark:bg-slate-800">{t.progress.readinessNote}</p>
     </div>
   );

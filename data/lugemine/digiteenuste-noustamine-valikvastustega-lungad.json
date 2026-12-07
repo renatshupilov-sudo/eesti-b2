@@ -1,0 +1,313 @@
+{
+  "id": "digiteenuste-noustamine-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kuidas toetada digiteenuste kasutajaid?",
+    "ru": "Как помочь пользователям цифровых услуг?"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "teenused",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid",
+    "rektsioon",
+    "sidesonad"
+  ],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored practice text; people, project and outcomes invented. Independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühes Eesti väikelinnas hakati uurima, miks osa inimesi väldib avalikke digiteenuseid isegi siis, kui neil on kodus arvuti ja internetiühendus. Esialgu arvati, et probleem on peamiselt seadmete puudumises, kuid elanikega vesteldes jõuti teistsugusele {{g1}}: paljud ei julgenud oma andmeid veebis sisestada, sest kartsid teha parandamatuid vigu. Mõni oli varem kogemata vale dokumendi saatnud ega teadnud, kelle poole abi saamiseks {{g2}}. Linn otsustas korraldada nõustamispäevi, mille eesmärk oli vähendada inimeste ebakindlust, mitte nende eest toiminguid ära teha. Selleks tuli kõigepealt välja {{g3}}, millistes olukordades oli seniste pöördumiste põhjal abi kõige sagedamini vaja.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "järeldusele"
+          ],
+          "options": [
+            "kokkuleppele",
+            "koosolekule",
+            "järeldusele",
+            "vastuvõtule"
+          ],
+          "explanation": {
+            "et": "Püsiühend „järeldusele jõudma“ väljendab andmete põhjal tekkinud arusaama; siin ei kirjeldata kokkulepet ega üritust.",
+            "ru": "Устойчивое сочетание järeldusele jõudma — прийти к выводу; речь не о соглашении или мероприятии."
+          },
+          "references": [
+            {
+              "sonaveeb": "järeldus"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "pöörduda"
+          ],
+          "options": [
+            "pöörduda",
+            "loobuda",
+            "keelduda",
+            "sõltuda"
+          ],
+          "explanation": {
+            "et": "Abi saamiseks pöördutakse kellegi poole. Teised verbid ei väljenda abi otsimist ega sobi selle ühendiga.",
+            "ru": "За помощью обращаются к кому-либо: kellegi poole pöörduma. Остальные глаголы не обозначают обращение за помощью."
+          },
+          "references": [
+            {
+              "sonaveeb": "pöörduma"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "selgitada"
+          ],
+          "options": [
+            "jätta",
+            "jagada",
+            "kuulutada",
+            "selgitada"
+          ],
+          "explanation": {
+            "et": "Välja selgitama tähendab uurimisega teada saama. Seniste pöördumiste põhjal tuvastati abivajadus; välja jätma, jagama ega kuulutama ei väljenda seda uurimistegevust.",
+            "ru": "Välja selgitama — выяснить посредством исследования. По прежним обращениям определяют потребность в помощи; välja jätma, jagama и kuulutama такого исследования не обозначают."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja selgitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Nõustajad märkasid peagi, et inimesed oskavad sageli juhiseid järgida, kuid jäävad hätta ootamatute teadetega. Üks osaleja oli näiteks veendunud, et süsteem oli tema avalduse tagasi lükanud, {{g4}} nõustaja oli talle juba selgitanud, et ekraanil paluti vaid lisada puuduv fail. Teine kartis, et tema pangakaart võidakse sulgeda, kui ta kahtlasele e-kirjale ei vasta. Seetõttu pöörati koolitusel erilist {{g5}} sellele, kuidas eristada ametlikke teateid petukirjadest. Õppijatele näidati ka, kuidas kontrollida veebilehe aadressi ja milliste tunnuste põhjal võib kahtlustada pettust. Harjutamiseks kasutati väljamõeldud näiteid, et osalejad ei peaks oma isikuandmeid teistele {{g6}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kuigi"
+          ],
+          "options": [
+            "sest",
+            "kuigi",
+            "et",
+            "kuni"
+          ],
+          "explanation": {
+            "et": "Kuigi väljendab mööndust: osaleja jäi oma eksliku arvamuse juurde hoolimata nõustaja selgitusest. Põhjuslikku ega ajalist seost siin ei väljendata.",
+            "ru": "Kuigi — хотя, уступительный союз: участник сохранил ошибочное мнение вопреки объяснению консультанта. Здесь не причинная и не временная связь."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuigi"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "tähelepanu"
+          ],
+          "options": [
+            "vastutust",
+            "tähelepanu",
+            "kogemust",
+            "usaldust"
+          ],
+          "explanation": {
+            "et": "Ühend „tähelepanu pöörama millelegi“ tähendab midagi teadlikult jälgima või käsitlema.",
+            "ru": "Tähelepanu pöörama millelegi — уделять внимание чему-либо. Другие существительные в этом сочетании не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "tähelepanu"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "avaldama"
+          ],
+          "options": [
+            "taotlema",
+            "arvutama",
+            "töötlema",
+            "avaldama"
+          ],
+          "explanation": {
+            "et": "Andmeid teistele avaldama tähendab neid teistele teatavaks tegema. Väljamõeldud näited võimaldavad seda vältida.",
+            "ru": "Andmeid teistele avaldama — раскрывать данные другим. Вымышленные примеры позволяют этого избежать."
+          },
+          "references": [
+            {
+              "sonaveeb": "avaldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Alguses soovisid mõned osalejad, et nõustaja istuks nende kõrval ja kinnitaks iga valiku õigsust. Nõustajad aga leidsid, et selline abi võib tekitada liigset sõltuvust. Nad loobusid järk-järgult valmis vastuste andmisest ning palusid õppijal kõigepealt ise lahendust otsida. Kui inimene eksis, ei peetud seda läbikukkumiseks, vaid võimaluseks tehtud valikut analüüsida. Mõne nädala pärast suutsid paljud osalejad tavapäraste toimingutega iseseisvalt {{g7}} tulla. Keerulisemate küsimuste korral said nad endiselt nõustaja poole pöörduda. Nii õnnestus vältida olukorda, kus abi asemel võetakse inimeselt võimalus oma oskusi {{g8}}. Üks osaleja ütles, et kõige tähtsam oli tema jaoks hirmust {{g9}} saada.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "toime"
+          ],
+          "options": [
+            "toime",
+            "kaasa",
+            "juurde",
+            "vastu"
+          ],
+          "explanation": {
+            "et": "„Millegagi toime tulema“ tähendab millegagi hakkama saama; jutt käib iseseisvast tegutsemisest.",
+            "ru": "Millegagi toime tulema — справляться с чем-либо; речь о самостоятельном выполнении действий."
+          },
+          "references": [
+            {
+              "sonaveeb": "toime tulema"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "arendada"
+          ],
+          "options": [
+            "kulutada",
+            "avaldada",
+            "arendada",
+            "hüvitada"
+          ],
+          "explanation": {
+            "et": "Oskusi arendama tähendab neid paremaks muutma. Iseseisev harjutamine loob selleks võimaluse.",
+            "ru": "Oskusi arendama — развивать навыки. Самостоятельная практика создаёт такую возможность."
+          },
+          "references": [
+            {
+              "sonaveeb": "arendama"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "üle"
+          ],
+          "options": [
+            "mööda",
+            "tagasi",
+            "eemale",
+            "üle"
+          ],
+          "explanation": {
+            "et": "„Hirmust üle saama“ tähendab hirmu ületama; teised määrsõnad ei moodusta selles kontekstis sobivat ühendit.",
+            "ru": "Hirmust üle saama — преодолеть страх; остальные наречия не образуют нужного сочетания."
+          },
+          "references": [
+            {
+              "sonaveeb": "üle saama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Projekti lõpus küsiti osalejatelt, kas nad on hakanud digiteenuseid sagedamini kasutama. Vastused olid üldiselt julgustavad, ent nende põhjal ei saanud teha kindlaid järeldusi kogu linna elanike kohta. Nõustamispäevadel osalesid vabatahtlikud, {{g10}} nad ei pruukinud esindada neid inimesi, kes abi kõige rohkem vajavad. Korraldajad otsustasid järgmise etapi kavandamisel võtta {{g11}} ka sotsiaaltöötajate kogemusi. Nende kaudu loodetakse jõuda inimesteni, kes ise koolitusele ei registreeru. Projekti eesmärk ei ole sundida kõiki elanikke internetti kasutama. Pigem soovitakse, et inimene saaks teha teadliku valiku ega peaks vajalikust teenusest loobuma pelgalt oskuste {{g12}} tõttu.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "mistõttu"
+          ],
+          "options": [
+            "mistõttu",
+            "otsekui",
+            "kuni",
+            "nagu"
+          ],
+          "explanation": {
+            "et": "Mistõttu väljendab tagajärge: vabatahtlik osalemine võib piirata valimi esinduslikkust.",
+            "ru": "Mistõttu — вследствие чего; добровольный отбор может ограничивать репрезентативность выборки."
+          },
+          "references": [
+            {
+              "sonaveeb": "mistõttu"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "arvesse"
+          ],
+          "options": [
+            "vastu",
+            "kaasa",
+            "arvesse",
+            "maha"
+          ],
+          "explanation": {
+            "et": "„Arvesse võtma“ tähendab otsustamisel millegagi arvestama; sotsiaaltöötajate kogemusi kasutatakse järgmise etapi kavandamisel. „Kaasa võtma“ tähendab kedagi või midagi endaga kaasa viima, mitte otsustamisel arvestama. „Vastu võtma“ tähendab näiteks midagi saadut aktsepteerima, „maha võtma“ aga midagi eemaldama või vähendama; kumbki ei väljenda siin vajalikku tähendust.",
+            "ru": "Arvesse võtma — принимать во внимание: опыт социальных работников учитывают при планировании следующего этапа. Kaasa võtma означает брать кого-либо или что-либо с собой, а не учитывать при принятии решения. Vastu võtma — например, принимать полученное, maha võtma — снимать или уменьшать; ни одно из этих сочетаний не передаёт нужного здесь смысла."
+          },
+          "references": [
+            {
+              "sonaveeb": "arvesse võtma"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "puudumise"
+          ],
+          "options": [
+            "levimise",
+            "puudumise",
+            "kasutamise",
+            "jagamise"
+          ],
+          "explanation": {
+            "et": "Loobumise põhjuseks on vajalike oskuste puudumine, mitte nende kasutamine, jagamine või levik.",
+            "ru": "Причина отказа — отсутствие необходимых навыков, а не их применение, распространение или передача."
+          },
+          "references": [
+            {
+              "sonaveeb": "puudumine"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

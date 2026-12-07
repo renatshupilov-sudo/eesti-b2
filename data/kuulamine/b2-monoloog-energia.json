@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; linguistic audit and regenerated audio listening required."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-energia.mp3",
@@ -73,7 +73,10 @@
     "scriptSha256": "7790e56a1b8058d105654bbeb4e2349f52efed62f7e8cd3f46a3a3e1483ff962",
     "generatedAt": "2026-12-06",
     "audioSha256": "6a53bb080e9d86df447b7794a39fa3a10754a740394c75cf4ad372cd8e82a90f",
-    "configSha256": "88c2b131dbb5454b400e9770a0e33c5db917f2ab87609777dce657e6a86c69fb"
+    "configSha256": "88c2b131dbb5454b400e9770a0e33c5db917f2ab87609777dce657e6a86c69fb",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "6a53bb080e9d86df447b7794a39fa3a10754a740394c75cf4ad372cd8e82a90f"
   },
   "items": [
     {

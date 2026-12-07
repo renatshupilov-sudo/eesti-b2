@@ -1,0 +1,500 @@
+{
+  "id": "tehnoloogia-b2-kollokatsioonid",
+  "version": 3,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: tehnoloogia ja digimaailm",
+    "ru": "Словосочетания B2: технологии и цифровой мир"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "tehnoloogia",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Arendaja peab leitud turvaaugu {{g1}} enne uue versiooni avaldamist, et takistada selle ärakasutamist.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "paikama"
+          ],
+          "options": [
+            "arhiveerima",
+            "sünkroonima",
+            "paikama",
+            "tihendama"
+          ],
+          "explanation": {
+            "et": "Turvaauku paikama tähendab tarkvaras avastatud nõrkust parandama. Arhiveerimine säilitab materjali, sünkroonimine ühtlustab andmeid ning tihendamine vähendab näiteks faili mahtu; need ei kõrvalda turvaauku.",
+            "ru": "Turvaauku paikama — устранять уязвимость программного обеспечения. Архивация сохраняет материалы, синхронизация согласует данные, сжатие уменьшает размер файла; эти действия не устраняют уязвимость."
+          },
+          "references": [
+            {
+              "sonaveeb": "paikama"
+            },
+            {
+              "sonaveeb": "arhiveerima"
+            },
+            {
+              "sonaveeb": "sünkroonima"
+            },
+            {
+              "sonaveeb": "tihendama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Et arvuti saaks tootja avaldatud veaparandused ja uued funktsioonid, peab kasutaja regulaarselt tarkvara {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "uuendama"
+          ],
+          "options": [
+            "uuendama",
+            "krüpteerima",
+            "varundama",
+            "vormindama"
+          ],
+          "explanation": {
+            "et": "Tarkvara uuendama tähendab paigaldama selle uuema versiooni või parandused. Krüpteerimine kaitseb sisu lugemise eest, varundamine säilitab koopia ja vormindamine valmistab ette andmekandja või muudab esituskuju.",
+            "ru": "Tarkvara uuendama — обновлять ПО, устанавливать новую версию или исправления. Шифрование защищает содержимое от чтения, резервное копирование сохраняет копию, форматирование подготавливает носитель или меняет оформление."
+          },
+          "references": [
+            {
+              "sonaveeb": "krüpteerima"
+            },
+            {
+              "sonaveeb": "uuendama"
+            },
+            {
+              "sonaveeb": "varundama"
+            },
+            {
+              "sonaveeb": "vormindama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Ettevõte otsustas enne tundlike dokumentide saatmist need {{g3}}, et kõrvaline isik ei saaks nende sisu ilma salajase võtmeta lugeda.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "krüpteerida"
+          ],
+          "options": [
+            "skaneerida",
+            "printida",
+            "sortida",
+            "krüpteerida"
+          ],
+          "explanation": {
+            "et": "Dokumente krüpteerima tähendab nende sisu krüptograafiliselt kaitsema. Skaneerimine loob digitaalse kujutise, printimine paberkoopia ja sortimine muudab järjestust; need ei tekita võtmega kaitstud sisu.",
+            "ru": "Dokumente krüpteerima — шифровать документы. Сканирование создаёт цифровое изображение, печать — бумажную копию, сортировка меняет порядок; эти операции не создают зашифрованное содержимое."
+          },
+          "references": [
+            {
+              "sonaveeb": "skaneerima"
+            },
+            {
+              "sonaveeb": "printima"
+            },
+            {
+              "sonaveeb": "krüpteerima"
+            },
+            {
+              "sonaveeb": "sortima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Enne kõvaketta vahetamist soovitas IT-töötaja failid teisele andmekandjale {{g4}}, et need oleksid alles ka ketta rikke korral.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "varundada"
+          ],
+          "options": [
+            "avalikustada",
+            "varundada",
+            "indekseerida",
+            "redigeerida"
+          ],
+          "explanation": {
+            "et": "Faile varundama tähendab looma andmetest taastamiseks sobiva koopia. Avalikustamine teeb sisu kättesaadavaks, indekseerimine hõlbustab otsingut ja redigeerimine muudab sisu; ükski neist ei tähenda varukoopia loomist.",
+            "ru": "Faile varundama — создавать резервные копии файлов для восстановления. Публикация открывает доступ, индексирование облегчает поиск, редактирование меняет содержимое; это не создание резервной копии."
+          },
+          "references": [
+            {
+              "sonaveeb": "avalikustama"
+            },
+            {
+              "sonaveeb": "indekseerima"
+            },
+            {
+              "sonaveeb": "redigeerima"
+            },
+            {
+              "sonaveeb": "varundama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kalendrirakendus võimaldab telefoni ja arvuti kalendrid {{g5}}, nii et ühes seadmes tehtud muudatus ilmub ka teises.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "sünkroonida"
+          ],
+          "options": [
+            "vormistada",
+            "sünkroonida",
+            "kustutada",
+            "krüpteerida"
+          ],
+          "explanation": {
+            "et": "Kalendreid sünkroonima tähendab hoidma eri seadmetes olevad kalendriandmed omavahel kooskõlas. Vormistamine, kustutamine ja krüpteerimine ei taga muudatuste ülekandumist.",
+            "ru": "Kalendreid sünkroonima — синхронизировать календари, поддерживать согласованность данных на устройствах. Оформление, удаление и шифрование не обеспечивают перенос изменений."
+          },
+          "references": [
+            {
+              "sonaveeb": "sünkroonima"
+            },
+            {
+              "sonaveeb": "vormistama"
+            },
+            {
+              "sonaveeb": "kustutama"
+            },
+            {
+              "sonaveeb": "krüpteerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Olemasolevale pangakontole sisenedes peab klient end ID-kaardi abil {{g6}}, et süsteem saaks kontrollida tema isikusamasust.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "autentima"
+          ],
+          "options": [
+            "profileerima",
+            "registreerima",
+            "blokeerima",
+            "autentima"
+          ],
+          "explanation": {
+            "et": "End autentima tähendab tõendama oma identiteeti süsteemile. Profileerimine kirjeldab kasutaja tunnuseid, registreerimine loob kirje ja blokeerimine tõkestab ligipääsu; need ei tähenda isikusamasuse tõendamist.",
+            "ru": "End autentima — подтверждать свою личность в системе. Профилирование описывает характеристики пользователя, регистрация создаёт запись, блокировка ограничивает доступ; это не подтверждение личности."
+          },
+          "references": [
+            {
+              "sonaveeb": "profileerima"
+            },
+            {
+              "sonaveeb": "autentima"
+            },
+            {
+              "sonaveeb": "registreerima"
+            },
+            {
+              "sonaveeb": "blokeerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Kui ruuteri seadistus on rikutud, saab seadme tehase algseadetele {{g7}} ning seejärel võrgu uuesti seadistada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "lähtestada"
+          ],
+          "options": [
+            "lähtestada",
+            "monteerida",
+            "skannida",
+            "dubleerida"
+          ],
+          "explanation": {
+            "et": "Tehase algseadetele lähtestama tähendab taastama seadme algse konfiguratsiooni. Monteerimine, skannimine ja dubleerimine ei taasta algseadeid.",
+            "ru": "Tehase algseadetele lähtestama — сбрасывать до заводских настроек. Монтаж, сканирование и дублирование не восстанавливают первоначальную конфигурацию."
+          },
+          "references": [
+            {
+              "sonaveeb": "monteerima"
+            },
+            {
+              "sonaveeb": "skannima"
+            },
+            {
+              "sonaveeb": "lähtestama"
+            },
+            {
+              "sonaveeb": "dubleerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Videokoosolekul katkes heli, sest mitu suurt allalaadimist koormasid võrku ja kasutasid ära suure osa ühenduse {{g8}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "ribalaiusest"
+          ],
+          "options": [
+            "salasõnast",
+            "kasutajanimest",
+            "ribalaiusest",
+            "failivormingust"
+          ],
+          "explanation": {
+            "et": "Ühenduse ribalaius kirjeldab siin andmeedastusvõimsust. Salasõna ja kasutajanimi on ligipääsutunnused, failivorming kirjeldab andmete esitust; neid allalaadimisel ära ei kasutata.",
+            "ru": "Ribalaius здесь обозначает пропускную способность соединения. Пароль и имя пользователя — реквизиты доступа, формат файла описывает представление данных; загрузки их не расходуют."
+          },
+          "references": [
+            {
+              "sonaveeb": "salasõna"
+            },
+            {
+              "sonaveeb": "kasutajanimi"
+            },
+            {
+              "sonaveeb": "failivorming"
+            },
+            {
+              "sonaveeb": "ribalaius"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Turvameeskonna ülesanne on {{g9}} küberrünnakuid, peatades pahatahtliku võrguliikluse enne teenuse häirimist.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "tõrjuda"
+          ],
+          "options": [
+            "käivitada",
+            "registreerida",
+            "simuleerida",
+            "tõrjuda"
+          ],
+          "explanation": {
+            "et": "Küberrünnakuid tõrjuma tähendab ründeid tagasi hoidma või peatama. Käivitamine alustab rünnet, registreerimine dokumenteerib seda ja simuleerimine jäljendab rünnet; siin on eesmärk kaitse.",
+            "ru": "Küberrünnakuid tõrjuma — отражать кибератаки. Запуск начинает атаку, регистрация фиксирует её, симуляция имитирует; здесь цель — защита."
+          },
+          "references": [
+            {
+              "sonaveeb": "tõrjuma"
+            },
+            {
+              "sonaveeb": "käivitama"
+            },
+            {
+              "sonaveeb": "registreerima"
+            },
+            {
+              "sonaveeb": "simuleerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Uus rakendus võimaldab lepingu {{g10}} nii, et osapooled saavad oma nõusolekut õiguslikult siduval viisil kinnitada ka eri riikides viibides, ilma paberit kasutamata.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "digiallkirjastada"
+          ],
+          "options": [
+            "digiallkirjastada",
+            "digitaliseerida",
+            "salvestada",
+            "kodeerida"
+          ],
+          "explanation": {
+            "et": "Lepingut digiallkirjastama tähendab varustama dokumendi digiallkirjaga. Digitaliseerimine viib materjali digikujule, salvestamine säilitab faili ja kodeerimine teisendab esitusviisi; need ei anna dokumendile allkirja.",
+            "ru": "Lepingut digiallkirjastama — подписывать договор цифровой подписью. Оцифровка переводит материал в цифровой вид, сохранение записывает файл, кодирование меняет представление; это не подписание."
+          },
+          "references": [
+            {
+              "sonaveeb": "digitaliseerima"
+            },
+            {
+              "sonaveeb": "digiallkirjastama"
+            },
+            {
+              "sonaveeb": "salvestama"
+            },
+            {
+              "sonaveeb": "kodeerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kui inimene muutub rahutuks kohe, kui telefon pole käepärast, isegi kui ta seda parasjagu ei kasuta, võib ta olla hakanud {{g11}} sõltuma.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "nutiseadmest"
+          ],
+          "options": [
+            "internetiühendusest",
+            "sotsiaalmeediast",
+            "nutiseadmest",
+            "teavitustest"
+          ],
+          "explanation": {
+            "et": "Nutiseadmest sõltuma tähendab siin, et juba seadme puudumine tekitab rahutust. Kirjeldus keskendub telefoni kättesaadavusele ka siis, kui inimene seda ei kasuta, mitte internetiühendusele, sotsiaalmeediale ega teavitustele.",
+            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства. Здесь тревогу вызывает отсутствие самого телефона под рукой, даже когда человек им не пользуется, а не отсутствие интернета, социальных сетей или уведомлений."
+          },
+          "references": [
+            {
+              "sonaveeb": "internetiühendus"
+            },
+            {
+              "sonaveeb": "sotsiaalmeedia"
+            },
+            {
+              "sonaveeb": "nutiseade"
+            },
+            {
+              "sonaveeb": "teavitus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Rakendus hoiatab kasutajat, kui telefoni aku hakkab {{g12}}: alles on vähe energiat ja seade võib peagi välja lülituda.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "tühjenema"
+          ],
+          "options": [
+            "kuumenema",
+            "tühjenema",
+            "paisuma",
+            "jahtuma"
+          ],
+          "explanation": {
+            "et": "Aku tühjenema tähendab, et aku laeng väheneb. Kuumenemine ja jahtumine kirjeldavad temperatuuri muutumist, paisumine aga mõõtmete suurenemist; hoiatus puudutab siin vähest allesjäänud energiat.",
+            "ru": "Aku tühjenema — аккумулятор разряжается, его заряд уменьшается. Нагревание и охлаждение описывают изменение температуры, вздутие — увеличение размеров; здесь предупреждение относится к малому оставшемуся запасу энергии."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuumenema"
+            },
+            {
+              "sonaveeb": "tühjenema"
+            },
+            {
+              "sonaveeb": "paisuma"
+            },
+            {
+              "sonaveeb": "jahtuma"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored fictional practice; independent linguistic and human review pending."
+  }
+}

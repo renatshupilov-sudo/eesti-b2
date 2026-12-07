@@ -1,0 +1,392 @@
+{
+  "id": "rektsioon-b2-3",
+  "version": 2,
+  "type": "dropdown",
+  "title": {
+    "et": "Tegusõnade rektsioon III: verbid ja käänded",
+    "ru": "Управление глаголов III: глаголы и падежи"
+  },
+  "instruction": {
+    "et": "Vali neljast variandist tegusõna rektsioonile vastav käändevorm. Pane tähele ka kaassõnu.",
+    "ru": "Выберите из четырёх вариантов падежную форму, соответствующую управлению глагола. Обратите внимание также на послелоги."
+  },
+  "skill": "grammatika",
+  "topic": "riik-ja-uhiskond",
+  "level": "B2",
+  "grammar": [
+    "rektsioon"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Pärast lepingu tingimustega tutvumist keeldus ettevõtja {{g1}}, sest pakutud tähtaeg oli liiga lühike.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "tellimusest"
+          ],
+          "options": [
+            "tellimusest",
+            "tellimusega",
+            "tellimusele",
+            "tellimuses"
+          ],
+          "explanation": {
+            "et": "Keelduma millest? Seestütlev: tellimusest. Ettevõtja ei võtnud tellimust vastu.",
+            "ru": "Keelduma millest? — отказываться от чего-либо. Элатив tellimusest: предприниматель не принял заказ."
+          },
+          "references": [
+            {
+              "sonaveeb": "keelduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Komisjoni liige kontrollis algdokumente, et veenduda {{g2}}.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "andmete õigsuses"
+          ],
+          "options": [
+            "andmete õigsusest",
+            "andmete õigsuses",
+            "andmete õigsusesse",
+            "andmete õigsusega"
+          ],
+          "explanation": {
+            "et": "Veenduma milles? Seesütlev: andmete õigsuses. Kontrollimise eesmärk on saada kindlus, et andmed on õiged.",
+            "ru": "Veenduma milles? — убедиться в чём-либо. Инессив andmete õigsuses: в правильности данных."
+          },
+          "references": [
+            {
+              "sonaveeb": "veenduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kuna remondiks ei jätkunud raha, pidi ühistu esialgu piirduma {{g3}}.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "hädavajalike parandustöödega"
+          ],
+          "options": [
+            "hädavajalikest parandustöödest",
+            "hädavajalikel parandustöödel",
+            "hädavajalike parandustöödega",
+            "hädavajalikesse parandustöödesse"
+          ],
+          "explanation": {
+            "et": "Piirduma millega? Kaasaütlev: hädavajalike parandustöödega. Tehakse ainult kõige vajalikumad tööd.",
+            "ru": "Piirduma millega? — ограничиваться чем-либо. Комитатив hädavajalike parandustöödega: только необходимым ремонтом."
+          },
+          "references": [
+            {
+              "sonaveeb": "piirduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ekspert tugines oma hinnangus {{g4}}, mitte kontrollimata kuulujuttudele.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kontrollitud dokumentidele"
+          ],
+          "options": [
+            "kontrollitud dokumentidest",
+            "kontrollitud dokumentides",
+            "kontrollitud dokumentidega",
+            "kontrollitud dokumentidele"
+          ],
+          "explanation": {
+            "et": "Tuginema millele? Alaleütlev: kontrollitud dokumentidele. Dokumendid on hinnangu alus.",
+            "ru": "Tuginema millele? — опираться на что-либо. Аллатив kontrollitud dokumentidele: документы служат основанием оценки."
+          },
+          "references": [
+            {
+              "sonaveeb": "tuginema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Vahendaja soovitas vaidluse ajal hoiduda {{g5}}, et mitte suhteid veelgi halvendada.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "isiklikest solvangutest"
+          ],
+          "options": [
+            "isiklikest solvangutest",
+            "isiklike solvangutega",
+            "isiklikele solvangutele",
+            "isiklikesse solvangutesse"
+          ],
+          "explanation": {
+            "et": "Hoiduma millest? Seestütlev: isiklikest solvangutest. Soovitatakse solvamist vältida.",
+            "ru": "Hoiduma millest? — воздерживаться от чего-либо. Элатив isiklikest solvangutest: от личных оскорблений."
+          },
+          "references": [
+            {
+              "sonaveeb": "hoiduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Ettevõte otsustas senisest rohkem panustada {{g6}}, et töötajad oskaksid uusi seadmeid kasutada.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "töötajate väljaõppesse"
+          ],
+          "options": [
+            "töötajate väljaõppest",
+            "töötajate väljaõppesse",
+            "töötajate väljaõppes",
+            "töötajate väljaõppega"
+          ],
+          "explanation": {
+            "et": "Panustama millesse? Sisseütlev: töötajate väljaõppesse. Siin suunatakse ressursse töötajate väljaõppesse.",
+            "ru": "Panustama millesse? — вкладываться во что-либо. Иллатив töötajate väljaõppesse: ресурсы направляются на обучение сотрудников."
+          },
+          "references": [
+            {
+              "sonaveeb": "panustama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Uue töökorralduse arutamisel viitas juht {{g7}}, mille järgi tuleb töötajaid muudatustest aegsasti teavitada.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "kehtivale määrusele"
+          ],
+          "options": [
+            "kehtivast määrusest",
+            "kehtivas määruses",
+            "kehtivale määrusele",
+            "kehtiva määrusega"
+          ],
+          "explanation": {
+            "et": "Viitama millele? Alaleütlev: kehtivale määrusele. Juht osutas õigusakti sätetele.",
+            "ru": "Viitama millele? — ссылаться на что-либо. Аллатив kehtivale määrusele: на действующее постановление."
+          },
+          "references": [
+            {
+              "sonaveeb": "viitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Pärast kutsetunnistuse saamist otsustas Mari kandideerida {{g8}}, mille puhul nõutakse varasemat juhtimiskogemust.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "osakonnajuhataja ametikohale"
+          ],
+          "options": [
+            "osakonnajuhataja ametikohast",
+            "osakonnajuhataja ametikohasse",
+            "osakonnajuhataja ametikohaga",
+            "osakonnajuhataja ametikohale"
+          ],
+          "explanation": {
+            "et": "Kandideerima millele? Alaleütlev: osakonnajuhataja ametikohale. Mari soovib saada osakonnajuhataja ametikohta.",
+            "ru": "Kandideerima millele? — претендовать на должность. Аллатив osakonnajuhataja ametikohale."
+          },
+          "references": [
+            {
+              "sonaveeb": "kandideerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Pärast põhjalikku arutelu otsustas juhatus uue teenuse kavandamisel lähtuda {{g9}}.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "liikmete tegelikest vajadustest"
+          ],
+          "options": [
+            "liikmete tegelikest vajadustest",
+            "liikmete tegelikele vajadustele",
+            "liikmete tegelike vajadustega",
+            "liikmete tegelikes vajadustes"
+          ],
+          "explanation": {
+            "et": "Lähtuma millest? Seestütlev: liikmete tegelikest vajadustest. Vajadused on otsuse lähtepunkt.",
+            "ru": "Lähtuma millest? — исходить из чего-либо. Элатив liikmete tegelikest vajadustest: потребности служат исходной точкой решения."
+          },
+          "references": [
+            {
+              "sonaveeb": "lähtuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Koolitusel käsitleti juhtumeid, kus inimesed eksisid {{g10}} vastu ega järginud kokkulepitud korda.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kehtivate reeglite"
+          ],
+          "options": [
+            "kehtivatest reeglitest",
+            "kehtivate reeglite",
+            "kehtivatele reeglitele",
+            "kehtivate reeglitega"
+          ],
+          "explanation": {
+            "et": "Eksima mille vastu? Kaassõna vastu nõuab siin omastavat: kehtivate reeglite vastu. Jutt käib reeglite rikkumisest.",
+            "ru": "Eksima mille vastu? — нарушать что-либо. Послелог vastu требует генитива: kehtivate reeglite vastu."
+          },
+          "references": [
+            {
+              "sonaveeb": "eksima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Enne lõpliku otsuse tegemist tutvus nõukogu {{g11}}, et teada saada, mida sõltumatud eksperdid soovitavad.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "ekspertide hinnangutega"
+          ],
+          "options": [
+            "ekspertide hinnangutest",
+            "ekspertide hinnangutele",
+            "ekspertide hinnangutega",
+            "ekspertide hinnangutes"
+          ],
+          "explanation": {
+            "et": "Tutvuma millega? Kaasaütlev: ekspertide hinnangutega. Nõukogu luges ekspertide hinnanguid.",
+            "ru": "Tutvuma millega? — знакомиться с чем-либо. Комитатив ekspertide hinnangutega: с оценками экспертов."
+          },
+          "references": [
+            {
+              "sonaveeb": "tutvuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Ühistu esimees vabandas elanike ees {{g12}} pärast, sest teade jõudis nendeni alles pärast koosolekut.",
+      "grammar": [
+        "rektsioon"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "hilinenud teavitamise"
+          ],
+          "options": [
+            "hilinenud teavitamisest",
+            "hilinenud teavitamisele",
+            "hilinenud teavitamisega",
+            "hilinenud teavitamise"
+          ],
+          "explanation": {
+            "et": "Vabandama mille pärast? Kaassõna pärast nõuab omastavat: hilinenud teavitamise pärast.",
+            "ru": "Vabandama mille pärast? — извиняться за что-либо. Послелог pärast требует генитива: за несвоевременное уведомление."
+          },
+          "references": [
+            {
+              "sonaveeb": "vabandama"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice; independent linguistic and human review pending."
+  }
+}

@@ -1,0 +1,9 @@
+# EXAM-003
+
+Reading uses the existing published-content policy (draft/rejected excluded) and strict supported blueprint: MC3 with passage and 7 questions, six paragraphs/eight matched statements without paragraph 0, twelve four-option gaps, eight sentence gaps with nine candidates. Paragraph order and short practice articles are excluded. Writing uses both official variants per part (semi-formal/informal letter; source summary/opinion or argumentative text), retaining prototype labels and no automatic score.
+
+Selection ranks IDs independently per part: never seen first, then oldest latest exposure. Ties use a deterministic shuffle of ID-sorted candidates with seed derived from session start time plus part index. Completed exam history is used; current prior session IDs are included as most recent. Old reading history without IDs remains valid but cannot reconstruct unknown exposures; when a saved completed session exists its matching legacy record is enriched. No change to listening selection. Saved reading sessions incompatible with the new blueprint are rejected on reload; ordinary compatible sessions retain IDs and deadline. Results show titles and IDs. Backup preserves optional reading history taskIds.
+
+Draft reading sets do not enter the exam until a real human has reviewed them and a separate PR changes their status to an eligible published status. Automated validation or AI review alone does not publish these drafts. Currently some reading parts have only one published eligible set, so repeats are unavoidable. Rotation does not claim exposure outside exam attempts. No content status changed.
+
+TODO (kuulamine): extend the seeded history-based rotation to listening once multiple human-reviewed, published audio sets exist for each slot. Until then listening retains its existing previous-attempt-only selection.
