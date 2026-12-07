@@ -1,0 +1,441 @@
+{
+  "id": "sihitis-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Sihitise kääne: osastav või täissihitis?",
+    "ru": "Падеж дополнения: партитив или полное дополнение?"
+  },
+  "instruction": {
+    "et": "Vali konteksti põhjal õige sihitise vorm. Tegemist on väljamõeldud olukordadel põhineva grammatikaharjutusega, mitte ametliku eksamiülesandega.",
+    "ru": "Выберите правильную форму дополнения по контексту. Это грамматическое упражнение на вымышленных ситуациях, а не официальное экзаменационное задание."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "tais-ja-osasihitis",
+    "sihitis"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Personalijuht vaatas {{g1}} läbi ja saatis selle allkirjastamiseks juhatusele.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "lepingu"
+          ],
+          "options": [
+            "lepingu",
+            "leping",
+            "lepingut"
+          ],
+          "explanation": {
+            "et": "Läbi vaatama tähistab siin lõpule jõudnud kontrolli; jaatavas isikulises lauses on ainsuse täissihitis omastavas.",
+            "ru": "Läbi vaatama здесь обозначает завершённую проверку; в утвердительном личном предложении полное дополнение в единственном числе стоит в генитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "leping"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Kuigi andmeid tuli juurde, koostas analüütik {{g2}} lõpuni ja edastas selle kell viis.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "aruande"
+          ],
+          "options": [
+            "aruanne",
+            "aruande",
+            "aruannet"
+          ],
+          "explanation": {
+            "et": "Lõpuni ja edastamine näitavad, et aruanne sai valmis. Ainsuse täissihitis on isikulises lauses omastavas.",
+            "ru": "Lõpuni и отправка указывают на завершение отчёта. Полное дополнение в единственном числе при личном глаголе стоит в генитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "aruanne"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Komisjon ei kinnitanud {{g3}}, sest eelarve andmed olid puudulikud.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "taotlust"
+          ],
+          "options": [
+            "taotlus",
+            "taotluse",
+            "taotlust"
+          ],
+          "explanation": {
+            "et": "Eitava öeldise sihitis on üldjuhul osastavas; siin ei ole vastandust ega muud erandit.",
+            "ru": "При отрицательном сказуемом дополнение обычно стоит в партитиве; здесь нет противопоставления или другого исключения."
+          },
+          "references": [
+            {
+              "sonaveeb": "taotlus"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kokk valas kannust kastmesse veidi {{g4}}, ülejäänu jättis järgmise roa jaoks.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "puljongit"
+          ],
+          "options": [
+            "puljongit",
+            "puljong",
+            "puljongi"
+          ],
+          "explanation": {
+            "et": "Veidi väljendab piiritlemata kogust ja nõuab osastavat: kasutati osa puljongist.",
+            "ru": "Veidi обозначает неопределённое количество и требует партитива: использована часть бульона."
+          },
+          "references": [
+            {
+              "sonaveeb": "puljong"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Palun loe {{g5}} enne seadme kasutamist lõpuni läbi.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "juhend"
+          ],
+          "options": [
+            "juhendi",
+            "juhend",
+            "juhendit"
+          ],
+          "explanation": {
+            "et": "Käskiva kõneviisi teise isiku ja lõpetatud tegevuse korral on täissihitis nimetavas.",
+            "ru": "При повелительном наклонении второго лица и завершённом действии полное дополнение стоит в номинативе."
+          },
+          "references": [
+            {
+              "sonaveeb": "juhend"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Pärast avalikku arutelu kinnitatakse {{g6}} lõplikult ja avaldatakse see valla veebilehel.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "otsus"
+          ],
+          "options": [
+            "otsuse",
+            "otsust",
+            "otsus"
+          ],
+          "explanation": {
+            "et": "Umbisikulise öeldise korral on ainsuse täissihitis nimetavas. Lõplikult kinnitamine ja avaldamine näitavad terviklikku tulemust.",
+            "ru": "При безличном сказуемом полное дополнение в единственном числе стоит в номинативе. Окончательное утверждение и публикация задают завершённость."
+          },
+          "references": [
+            {
+              "sonaveeb": "otsus"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Enne tähtaja saabumist tuleb {{g7}} tervikuna läbi lugeda ja allkirjastada.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "dokument"
+          ],
+          "options": [
+            "dokument",
+            "dokumendi",
+            "dokumenti"
+          ],
+          "explanation": {
+            "et": "Tuleb + da-tegevusnimi: lõpetatud tegevuse täissihitis on nimetavas, mitte omastavas.",
+            "ru": "В конструкции tuleb + da-инфинитив полное дополнение при завершённом действии стоит в номинативе, а не в генитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "dokument"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Toetuse saamiseks on vaja {{g8}} lõpuni täita ja portaalis esitada.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "avaldus"
+          ],
+          "options": [
+            "avalduse",
+            "avaldus",
+            "avaldust"
+          ],
+          "explanation": {
+            "et": "On vaja + da-tegevusnimi korral on tervikliku tulemusega tegevuse täissihitis nimetavas.",
+            "ru": "В конструкции on vaja + da-инфинитив полное дополнение при действии с целостным результатом стоит в номинативе."
+          },
+          "references": [
+            {
+              "sonaveeb": "avaldus"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Hoolimata keerulistest töötingimustest armastab õpetaja oma {{g9}}.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "ametikohta"
+          ],
+          "options": [
+            "ametikoht",
+            "ametikoha",
+            "ametikohta"
+          ],
+          "explanation": {
+            "et": "Armastama väljendab kestvat tunnet ja nõuab selles tähenduses osasihitist.",
+            "ru": "Armastama выражает длительное чувство и в этом значении требует дополнения в партитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "ametikoht"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kandidaat ootab komisjonilt {{g10}} juba kolmandat nädalat.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "vastust"
+          ],
+          "options": [
+            "vastust",
+            "vastus",
+            "vastuse"
+          ],
+          "explanation": {
+            "et": "Ootama väljendab kestvat tegevust; oodatav vastus pole veel saabunud. Sihitis on osastavas.",
+            "ru": "Ootama выражает длительное действие; ожидаемый ответ ещё не получен. Дополнение стоит в партитиве."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastus"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Ühistu küsib linnalt {{g11}} juba mitu kuud, kuid pole seda seni saanud.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "toetust"
+          ],
+          "options": [
+            "toetus",
+            "toetust",
+            "toetuse"
+          ],
+          "explanation": {
+            "et": "Küsima tähendab siin toetuse taotlemist; korduv, seni tulemuseta tegevus väljendub osasihitisega.",
+            "ru": "Küsima здесь означает запрашивать поддержку; повторяющееся действие без полученного результата выражается партитивом."
+          },
+          "references": [
+            {
+              "sonaveeb": "toetus"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Vabatahtlik aitab {{g12}} igal nädalal igapäevaste toimingutega.",
+      "grammar": [
+        "tais-ja-osasihitis",
+        "sihitis"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "naabrit"
+          ],
+          "options": [
+            "naaber",
+            "naabri",
+            "naabrit"
+          ],
+          "explanation": {
+            "et": "Aitama nõuab selles tähenduses osastavas sihitist. Igal nädalal korduv abi ei väljenda piiritletud tulemust.",
+            "ru": "Aitama в этом значении требует дополнения в партитиве. Еженедельная помощь не обозначает завершённый результат."
+          },
+          "references": [
+            {
+              "sonaveeb": "naaber"
+            },
+            {
+              "label": "EKI teatmik: Osasihitis ja täissihitis",
+              "url": "https://teatmik.eki.ee/teatmik/osasihitis-ja-taissihitis/"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored grammar practice; independent linguistic and human review pending."
+  }
+}
