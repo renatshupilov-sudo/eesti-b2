@@ -1,3 +1,4 @@
+import { z } from 'zod';
 import { getWritingTask, writingTasks, countWords } from '../content/writingTasks';
 import { leastRecentlySeen, withPrevious, type ExamExposure } from './rotation';
 import { isExpired, remainingMs, submit } from './deadline';
@@ -12,11 +13,17 @@ export type WritingSession = {
   taskIds: string[];
   drafts: Record<string, string>;
 };
-export type WritingRecord = {
-  startedAt: number;
-  submittedAt: number;
-  tasks: { id: string; words: number }[];
-};
+// Shared with backup import so the same history record is valid on both paths.
+const historyTimestamp = z.number().finite().nonnegative().max(8.64e15);
+export const writingRecordSchema = z.object({
+  startedAt: historyTimestamp,
+  submittedAt: historyTimestamp,
+  tasks: z.array(z.object({
+    id: z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/),
+    words: z.number().int().nonnegative(),
+  })),
+}).refine(r => r.submittedAt >= r.startedAt);
+export type WritingRecord = z.infer<typeof writingRecordSchema>;
 
 const writingKinds = [
   ['poolametlik-kiri', 'mitteametlik-kiri'],
@@ -49,7 +56,7 @@ export function loadWriting(storage: Storage = localStorage, now = Date.now()): 
   if (!raw) return null;
   try {
     const s = JSON.parse(raw) as WritingSession;
-    if (!Number.isFinite(s.startedAt) || s.deadline !== s.startedAt + WRITING_DURATION_MS ||
+    if (!Number.isFinite(s.startedAt) || s.startedAt < 0 || !Number.isFinite(s.deadline) || s.deadline > 8.64e15 || s.deadline !== s.startedAt + WRITING_DURATION_MS ||
         !Array.isArray(s.taskIds) || s.taskIds.length !== 2 ||
         s.taskIds.some((id, i) => { const t = getWritingTask(id); return !t || t.level !== 'B2' || !eligibleWriting(t.kind, i); }) ||
         !s.drafts || typeof s.drafts !== 'object' || Array.isArray(s.drafts) ||
@@ -61,7 +68,11 @@ export function loadWriting(storage: Storage = localStorage, now = Date.now()): 
 export function writingHistory(storage: Storage = localStorage): WritingRecord[] {
   try {
     const rows: unknown = JSON.parse(storage.getItem(WRITING_HISTORY_KEY) ?? '[]');
-    return Array.isArray(rows) ? rows.filter((r): r is WritingRecord => r && Number.isFinite(r.startedAt) && Number.isFinite(r.submittedAt) && Array.isArray(r.tasks) && r.tasks.every((t: { id: string; words: number }) => t && typeof t.id === 'string' && Number.isFinite(t.words))) : [];
+    if (!Array.isArray(rows)) return [];
+    return rows.flatMap(row => {
+      const parsed = writingRecordSchema.safeParse(row);
+      return parsed.success ? [parsed.data] : [];
+    });
   } catch { return []; }
 }
 export function recordWriting(s: WritingSession, storage: Storage = localStorage) {
