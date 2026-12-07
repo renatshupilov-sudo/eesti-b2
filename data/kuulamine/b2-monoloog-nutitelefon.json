@@ -7,8 +7,8 @@
     "ru": "Дети и смартфон"
   },
   "instruction": {
-    "et": "Kuula koolipsühholoogi esinemist lastevanemate koosolekul. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте выступление школьного психолога на родительском собрании. Выберите один ответ на каждый вопрос."
+    "et": "Kuula koolipsühholoogi esinemist lastevanemate koosolekul. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Ka küsitluse andmed on väljamõeldud.",
+    "ru": "Прослушайте выступление школьного психолога на родительском собрании. Выберите один ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Данные опроса также вымышлены."
   },
   "skill": "kuulamine",
   "topic": "tehnoloogia",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Independent review of revised questions pending. Owner listening attestation retained for the unchanged recording."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-nutitelefon.mp3",
@@ -81,44 +81,44 @@
       "options": [
         {
           "id": "a",
-          "text": "Nutitelefon on laste suurim vaenlane."
+          "text": "Nutitelefoni kasutamine kahjustab laste suhteid sõpradega."
         },
         {
           "id": "b",
-          "text": "See segab peamiselt koolitööd."
+          "text": "Suurim probleem on telefoni kasutamine koolitöö tegemiseks."
         },
         {
           "id": "c",
-          "text": "Halb on ainult liigne kasutamine."
+          "text": "Probleem tekib, kui telefon tõrjub välja olulised tegevused."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Probleem tekib, kui ekraan tõrjub välja une, liikumise ja kohtumised.",
-        "ru": "Проблема возникает, когда экран вытесняет сон, движение и встречи."
+        "et": "Psühholoog tunnistab, et telefon aitab suhelda ja õppida. Probleem on selles, kui ekraan võtab une, liikumise või vahetu suhtlemise aja. Ta ei nimeta telefoni ennast kahjulikuks ega pea koolitööks kasutamist peamiseks probleemiks.",
+        "ru": "Психолог признаёт, что телефон помогает общаться и учиться. Проблема возникает, когда экран вытесняет сон, движение или непосредственное общение. Сам телефон он не считает вредным и не называет его использование для учёбы основной проблемой."
       }
     },
     {
       "id": "q2",
-      "prompt": "Mida näitas kooli küsitlus?",
+      "prompt": "Mida näitas küsitlus seitsmenda klassi õpilaste kohta?",
       "options": [
         {
           "id": "a",
-          "text": "Paljud kasutavad telefoni hilisööni."
+          "text": "Ligi pooled kasutavad telefoni pärast keskööd."
         },
         {
           "id": "b",
-          "text": "Enamik õpilasi ei kasuta koolis telefoni."
+          "text": "Enamik väldib telefoni kasutamist koolipäeva jooksul."
         },
         {
           "id": "c",
-          "text": "Õpetajad kasutavad tunnis liiga palju telefoni."
+          "text": "Paljud kasutavad telefoni peamiselt koduste ülesannete tegemiseks."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Peaaegu pooled seitsmenda klassi õpilastest kasutavad telefoni pärast keskööd.",
-        "ru": "Почти половина семиклассников пользуется телефоном после полуночи."
+        "et": "Väljamõeldud kooliküsitluse järgi kasutab peaaegu pool seitsmenda klassi õpilastest telefoni ka pärast keskööd. Koolipäeval kasutamise sagedust ega kodutööde osakaalu küsitluse kirjeldus ei nimeta.",
+        "ru": "Согласно вымышленному школьному опросу, почти половина семиклассников пользуется телефоном и после полуночи. Частота использования в течение школьного дня и доля домашних заданий в описании опроса не указаны."
       }
     },
     {
@@ -140,13 +140,13 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kui laps saab kaasa rääkida, peab ta reeglitest paremini kinni.",
-        "ru": "Если ребёнок участвует в обсуждении, он лучше соблюдает правила."
+        "et": "Laps järgib reegleid paremini, kui saab nende üle otsustamisel kaasa rääkida. Vanematele erandit ega kooli nõuet psühholoog ei maini.",
+        "ru": "Ребёнок лучше соблюдает правила, если участвует в их обсуждении. Психолог не говорит об исключении для родителей или требовании школы."
       }
     },
     {
       "id": "q4",
-      "prompt": "Mida tähendab psühholoogi sõnul eeskujuks olemine?",
+      "prompt": "Millise näite toob psühholoog vanema eeskujust?",
       "options": [
         {
           "id": "a",
@@ -163,8 +163,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lapsed vaatavad, mida vanemad teevad, seega ei tohiks vanem ise söögi ajal telefoni kasutada.",
-        "ru": "Дети смотрят на то, что делают родители, поэтому родителю самому не стоит пользоваться телефоном за едой."
+        "et": "Psühholoog selgitab, et vanemal on raske nõuda lapselt telefoni käest panemist, kui ta ise söögi ajal uudiseid loeb. Näide puudutab vanema käitumist, mitte ohtudest rääkimist või teise telefoni ostmist.",
+        "ru": "Психолог объясняет, что родителю трудно требовать от ребёнка отложить телефон, если он сам за едой читает новости. Пример касается поведения родителя, а не разговоров об опасностях или покупки другого телефона."
       }
     },
     {
@@ -186,8 +186,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Telefon muutub lapse silmis väärtuslikumaks.",
-        "ru": "Телефон становится для ребёнка ещё ценнее."
+        "et": "Psühholoogi sõnul võib telefoni äravõtmine peamise karistusena muuta selle lapse jaoks väärtuslikumaks ja tekitada rohkem tülisid. Koolitöö takistamist ega kooli reegleid ta põhjuseks ei too.",
+        "ru": "По словам психолога, изъятие телефона как основное наказание может сделать его более ценным для ребёнка и привести к новым ссорам. Он не ссылается на помехи учёбе или школьные правила."
       }
     }
   ]
