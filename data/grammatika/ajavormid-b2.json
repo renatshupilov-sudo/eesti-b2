@@ -30,7 +30,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "(täisminevik, jaatus) Me {{g1}} viimase aasta jooksul töökorralduse üle mitu korda kolleegidega nõu pidanud.",
+      "text": "(täisminevik, jaatus) Me {{g1}} viimase aasta jooksul mitu korda kolleegidega töökorralduse üle nõu pidanud.",
       "grammar": [
         "ajavormid"
       ],
@@ -162,8 +162,8 @@
           ],
           "options": [
             "olid",
-            "oled",
             "ei ole",
+            "oled",
             "ei olnud"
           ],
           "explanation": {
@@ -191,10 +191,10 @@
             "oli"
           ],
           "options": [
+            "oli",
             "on",
             "ei ole",
-            "ei olnud",
-            "oli"
+            "ei olnud"
           ],
           "explanation": {
             "et": "Oli läbi vaadanud on jaatav enneminevik: avalduste läbivaatamine eelnes teisele minevikusündmusele. On läbi vaadanud on täisminevik, eitavad variandid muudaksid lause mõtet.",
@@ -221,10 +221,10 @@
             "ei ole"
           ],
           "options": [
-            "ei ole",
             "ei olnud",
             "ei ole olnud",
-            "ei olnud olnud"
+            "ei olnud olnud",
+            "ei ole"
           ],
           "explanation": {
             "et": "Ei ole nõus väljendab praegust seisukohta. Ei olnud on lihtmineviku eitus, ei ole olnud täismineviku eitus ja ei olnud olnud ennemineviku eitus.",
@@ -252,8 +252,8 @@
           ],
           "options": [
             "ei jõua",
-            "ei ole jõudnud",
             "ei jõudnud",
+            "ei ole jõudnud",
             "ei olnud jõudnud"
           ],
           "explanation": {
@@ -281,8 +281,8 @@
             "ei olnud"
           ],
           "options": [
-            "ei ole",
             "ei olnud",
+            "ei ole",
             "oleme",
             "olime"
           ],
@@ -341,8 +341,8 @@
             "leppisid"
           ],
           "options": [
-            "leppisid",
             "lepivad",
+            "leppisid",
             "on leppinud",
             "olid leppinud"
           ],
