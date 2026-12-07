@@ -31,7 +31,7 @@
   "passage": {
     "title": "Petukõned ja eakad",
     "paragraphs": [
-      "Möödunud aastal said ühe maakonna politseijaoskonnale teada üle kahesaja petukõne, mille ohvriteks olid peamiselt eakad. Petturid esinesid tavaliselt pangatöötaja või politseinikuna ning väitsid, et inimese konto on ohus ja raha tuleb kiiresti turvalisele kontole üle kanda. Kahju ulatus mõnel juhul kogu elu jooksul kogutud säästudeni.",
+      "Möödunud aastal registreeris ühe maakonna politseijaoskond rohkem kui kakssada petukõnet, mille ohvriteks olid peamiselt eakad. Petturid esinesid tavaliselt pangatöötajate või politseinikena ning väitsid, et inimese konto on ohus ja raha tuleb kiiresti turvalisele kontole üle kanda. Kahju ulatus mõnel juhul kogu elu jooksul kogutud säästudeni.",
       "Kohalik pank ja politsei otsustasid koos tegutseda. Nad hakkasid korraldama raamatukogudes ja päevakeskustes tasuta koolitusi, kus selgitati, kuidas petturid inimesi mõjutavad. Koolitaja Ene sõnul ei olnud eesmärk inimesi hirmutada, vaid anda neile lihtne reegel: pank ega politsei ei küsi kunagi telefoni teel paroole ega palu raha üle kanda.",
       "Esimestel koolitustel oli osalejaid vähe. Paljud eakad pidasid end liiga ettevaatlikuks, et pettuse ohvriks langeda, ja arvasid, et koolitus on mõeldud kellelegi teisele. Olukord muutus, kui üks osaleja rääkis avalikult, kuidas ta oli peaaegu kaotanud kõik oma säästud. Pärast seda hakkasid inimesed kaasa võtma ka sõpru ja naabreid.",
       "Koolitustel harjutati ka praktilisi olukordi. Osalejad mängisid läbi telefonikõnesid, kus koolitaja esines petturina ja püüdis neid kiirustama panna. Ene märkis, et kõige raskem on inimestel kõnet lihtsalt katkestada, sest nad ei taha olla ebaviisakad. Seetõttu harjutati lauset „Ma helistan teile ise tagasi“, mille järel tuleb toru ära panna.",
@@ -51,7 +51,7 @@
         },
         {
           "id": "b",
-          "text": "Nad esinesid ametiisikuna ja nõudsid kiiret tegutsemist."
+          "text": "Nad esinesid ametiisikutena ja nõudsid kiiret tegutsemist."
         },
         {
           "id": "c",
@@ -120,7 +120,7 @@
         },
         {
           "id": "b",
-          "text": "Kõne katkestamist ilma ebaviisakuse hirmuta."
+          "text": "Kõne katkestamist, kartmata ebaviisakana näida."
         },
         {
           "id": "c",
@@ -139,7 +139,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nad tunnevad, et neisse ei usaldata."
+          "text": "Nad tunnevad, et pank ei usalda neid."
         },
         {
           "id": "b",
@@ -158,7 +158,7 @@
     },
     {
       "id": "q6",
-      "prompt": "Mida hoiatab politseinik?",
+      "prompt": "Mille eest politseinik hoiatab?",
       "options": [
         {
           "id": "a",
