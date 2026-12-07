@@ -37,11 +37,11 @@
         },
         {
           "id": "b",
-          "text": "Rajada linna uus suur kultuurikeskus."
+          "text": "Luua hoonesse püsiv kultuuriasutus, mille ruume kasutavad linna valitud organisatsioonid."
         },
         {
           "id": "c",
-          "text": "Anda igale ühendusele eraldi alaline tööruum."
+          "text": "Korraldada hoones peamiselt linna enda üritusi."
         }
       ],
       "correct": "a",
@@ -79,11 +79,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Kohtumiste arvu vähendati, et ruume saaks kauem ette valmistada."
+          "text": "Kohtumiste arvu vähendati ja ruumide kasutusaegu muudeti, et ettevalmistuseks jääks rohkem aega."
         },
         {
           "id": "b",
-          "text": "Kõigile kasutajatele kehtestati sama mööblipaigutus."
+          "text": "Kõigile kasutajatele määrati ühesugune laudade ja toolide paigutus."
         },
         {
           "id": "c",
@@ -102,7 +102,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sest kõik ühendused kasutasid maja sama palju."
+          "text": "Et iga ühendus panustaks kuludesse täpselt sama summa, sõltumata ruumi kasutamise sagedusest."
         },
         {
           "id": "b",
@@ -110,7 +110,7 @@
         },
         {
           "id": "c",
-          "text": "Et katta kogu remondikulu kasutajate maksetest."
+          "text": "Et kasutajad kataksid kogu hoone varasema remondi maksumuse."
         }
       ],
       "correct": "b",
@@ -129,11 +129,11 @@
         },
         {
           "id": "b",
-          "text": "Koordinaator ei saanud enam hoone seisukorda jälgida."
+          "text": "Iga kasutaja peab edaspidi kontrollima kõiki ruume, tehnosüsteeme ja hoone välispiirdeid pärast iga külastust."
         },
         {
           "id": "c",
-          "text": "Kõik kasutajad pidid hakkama maja eest tervikuna vastutama."
+          "text": "Koordinaatorilt võeti hoone seisukorra jälgimise ülesanne ära."
         }
       ],
       "correct": "a",
@@ -148,11 +148,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Külastajate arv oli aasta jooksul vähenenud."
+          "text": "Külastajate arv kasvas aasta jooksul sedavõrd kiiresti, et olemasolevad ruumid jäid juba kasutusest välja."
         },
         {
           "id": "b",
-          "text": "Linn ei olnud nõus lisaruume remontima."
+          "text": "Linnavalitsus keeldus lisapinda projektile eraldamast."
         },
         {
           "id": "c",
