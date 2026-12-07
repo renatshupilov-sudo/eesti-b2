@@ -1,0 +1,206 @@
+{
+  "id": "kogukonnaode-maavallas-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Õde, kes tuleb koju",
+    "ru": "Медсестра, которая приходит домой"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный ИИ. Люди, организации и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "tervis",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Kogukonnaõde maavallas",
+    "paragraphs": [
+      "Kui väikese maavalla ainus perearst kolm aastat tagasi pensionile läks, ei leitud talle mõnda aega asendajat. Lähim tervisekeskus asus kolmekümne kilomeetri kaugusel ja bussiga sinna sõit võttis pool päeva. Vallavanema sõnul hakkasid eakad elanikud oma muresid edasi lükkama: kerge köha või kõrge vererõhk tundus liiga väike põhjus, et terve päev kodust ära olla.",
+      "Lahenduse pakkus välja üks kohalik õde, kes oli töötanud aastaid haiglas ja soovis kodule lähemal tööd teha. Tema ettepanekul palkas vald kogukonnaõe, kes käib inimestel kodus, mõõdab vererõhku ja veresuhkrut, vaatab üle ravimid ning on vajaduse korral ühenduses tervisekeskuse arstiga. Ametikoht loodi esialgu kaheks aastaks ja seda rahastati osaliselt riiklikust projektist.",
+      "Esimesed kuud olid keerulisemad, kui keegi oli oodanud. Paljud eakad ei tahtnud võõrast inimest koju lasta, sest kartsid, et neid hakatakse veenma hooldekodusse kolima. Õde hakkas seetõttu käima külapäevadel ja raamatukogus, kus ta mõõtis soovijatele vererõhku ja rääkis oma tööst. Usaldus tekkis aeglaselt, kuid kevadeks oli tema nimekirjas juba üle saja inimese.",
+      "Kõige suurem muutus puudutas ravimeid. Selgus, et mitu eakat võttis samal ajal arstilt saadud ravimeid ja apteegist ostetud käsimüügitooteid, mis koos võisid tervist kahjustada. Mõni ei mäletanud, milliseid tablette on juba võetud, ja jättis annuseid vahele. Õde koostas igaühele lihtsa nädalaplaani ning palus vajaduse korral appi ka sugulasi.",
+      "Ka tervisekeskuse arstid märkasid muutust. Kuna õde andis neile teada aegsasti, kui kellegi seisund halvenes, jõudsid nad probleemidele jälile enne, kui need kiirabi vajavaks muutusid. Ühe arsti hinnangul vähenes valla elanike kiirabikutsete arv esimese aasta jooksul ligi veerandi võrra, kuigi ta lisas, et nii lühikese aja põhjal ei saa teha kindlaid järeldusi.",
+      "Kõik ei ole siiski nii roosiline. Ühe õe tööaeg on piiratud ja suurem osa sellest kulub autoga sõitmisele, sest valla külad asuvad üksteisest kaugel. Talvel, kui teed on halvasti läbitavad, tuleb mõni külastus edasi lükata. Õde ise tunnistab, et tal ei jää alati aega inimestega rahulikult vestelda, kuigi just see on tema hinnangul üksi elavatele eakatele sama oluline kui vererõhu mõõtmine.",
+      "Projekti rahastus lõpeb järgmisel aastal ja vald peab otsustama, kas jätkata teenust oma eelarvest. Volikogus on arvamused lahknenud: osa liikmeid peab kulu liiga suureks, teised leiavad, et ennetamine tuleb lõpuks odavam kui haiglaravi. Vallavanem loodab, et sarnase teenuse vastu tunnevad huvi ka naabervallad ja kulusid saaks mitme omavalitsuse vahel jagada."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks jätsid eakad elanikud pärast perearsti lahkumist arsti juurde minemata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kerge mure pärast ei tahetud terve päev ära olla."
+        },
+        {
+          "id": "b",
+          "text": "Neil polnud usaldust uue tervisekeskuse arstide vastu."
+        },
+        {
+          "id": "c",
+          "text": "Bussiliin tervisekeskusesse suleti sama aasta jooksul."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 1: kerge mure „tundus liiga väike põhjus, et terve päev kodust ära olla“. Usaldust arstide vastu ega bussiliini sulgemist tekst ei maini.",
+        "ru": "Абзац 1: из-за мелкой проблемы не хотелось терять целый день. О недоверии к врачам или закрытии автобусной линии в тексте нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas kogukonnaõe ametikoht tekkis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Riik nõudis vallalt, et iga küla saaks oma õe."
+        },
+        {
+          "id": "b",
+          "text": "Idee pakkus välja kohalik õde, kes oli varem haiglas töötanud."
+        },
+        {
+          "id": "c",
+          "text": "Tervisekeskus saatis ühe oma õdedest valda tööle."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 2: lahenduse pakkus välja kohalik õde, kes „soovis kodule lähemal tööd teha“. Riik ainult rahastas osaliselt projekti.",
+        "ru": "Абзац 2: идею предложила местная медсестра, которая хотела работать ближе к дому. Государство лишь частично финансировало проект."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis oli algul peamine takistus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Õel puudusid vajalikud mõõteseadmed."
+        },
+        {
+          "id": "b",
+          "text": "Raamatukogu ei lubanud oma ruume kasutada."
+        },
+        {
+          "id": "c",
+          "text": "Eakad kartsid hooldekodusse saatmist."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 3: eakad „kartsid, et neid hakatakse veenma hooldekodusse kolima“. Raamatukogus õde hoopis käis.",
+        "ru": "Абзац 3: пожилые боялись, что их будут уговаривать переехать в дом престарелых. В библиотеке медсестра как раз работала с людьми."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Millise probleemi avastas õde ravimitega seoses?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Osa ravimeid oli apteegis eakatele liiga kallis."
+        },
+        {
+          "id": "b",
+          "text": "Mõned eakad kasutasid ravimeid, mis koos võisid ohtlikud olla."
+        },
+        {
+          "id": "c",
+          "text": "Arstid kirjutasid eakatele välja liiga palju erinevaid ravimeid."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 4: retseptiravimid ja käsimüügitooted „koos võisid tervist kahjustada“. Hinda ega arstide vigu tekst ei nimeta.",
+        "ru": "Абзац 4: рецептурные и безрецептурные препараты вместе могли навредить. О цене или ошибках врачей в тексте нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuidas suhtub arst kiirabikutsete vähenemisse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta peab seda heaks märgiks, kuid ettevaatlikult."
+        },
+        {
+          "id": "b",
+          "text": "Ta on veendunud, et see on ainult õe töö tulemus."
+        },
+        {
+          "id": "c",
+          "text": "Ta kahtleb, kas kiirabikutsete andmed on õigesti kogutud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 5: arst lisas, et „nii lühikese aja põhjal ei saa teha kindlaid järeldusi“. Andmete kogumist ta ei kritiseeri.",
+        "ru": "Абзац 5: врач добавил, что по такому короткому периоду нельзя делать твёрдых выводов. Сбор данных он не критикует."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Mida peab õde oma töös puudujäägiks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Talvel peab ta paljud külastused ära jätma."
+        },
+        {
+          "id": "b",
+          "text": "Tal jääb vähe aega eakatega lihtsalt juttu ajada."
+        },
+        {
+          "id": "c",
+          "text": "Tal puudub auto, mistõttu kaugemad külad jäävad külastamata."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 6: õde tunnistab, et „tal ei jää alati aega inimestega rahulikult vestelda“. Talvel lükatakse mõni külastus edasi, mitte ei jäeta ära; autoga ta just sõidab.",
+        "ru": "Абзац 6: медсестре не всегда хватает времени спокойно поговорить. Зимой некоторые визиты лишь переносятся, а не отменяются; на машине она как раз ездит."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Milline on teenuse tulevik artikli järgi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Volikogu on otsustanud teenuse lõpetada."
+        },
+        {
+          "id": "b",
+          "text": "Naabervallad on juba lubanud kulud jagada."
+        },
+        {
+          "id": "c",
+          "text": "Jätkamine sõltub sellest, kas vald võtab kulud enda kanda."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 7: vald „peab otsustama, kas jätkata teenust oma eelarvest“; volikogu arvamused lahknevad ja naabervaldade osalus on alles lootus.",
+        "ru": "Абзац 7: волость должна решить, финансировать ли услугу сама; мнения в совете разделились, участие соседей — лишь надежда."
+      }
+    }
+  ]
+}
