@@ -3,12 +3,12 @@
   "version": 1,
   "type": "multiple-choice",
   "title": {
-    "et": "Teated kultuurielust",
-    "ru": "Объявления о культурной жизни"
+    "et": "Lühitekstid kultuurielust",
+    "ru": "Короткие тексты о культурной жизни"
   },
   "instruction": {
-    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus.",
-    "ru": "Прослушайте пять коротких фрагментов. Выберите один правильный ответ к каждому фрагменту."
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте пять коротких фрагментов. Выберите один правильный ответ к каждому фрагменту. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-kultuur.mp3",
@@ -93,8 +93,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Hilinejad pääsevad saali alles vaheajal.",
-        "ru": "Опоздавших пускают в зал только в антракте."
+        "et": "Hilinejad pääsevad oma kohale alles vaheajal. Raha tagastamisest, teisest etendusest ega tagumisest reast teates juttu ei ole.",
+        "ru": "Опоздавшие попадают на свои места только в антракте. О возврате денег, другом спектакле или заднем ряду в объявлении речи нет."
       }
     },
     {
@@ -116,8 +116,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ekskursioon võib toimuda reedel või neljapäeval ingliskeelse giidiga.",
-        "ru": "Экскурсия может пройти в пятницу или в четверг с англоязычным гидом."
+        "et": "Muuseum pakub kaht võimalust: sama ekskursiooni reedel või neljapäeval teise giidiga, kes räägib ainult inglise keelt. Neljapäeval eestikeelset ekskursiooni seega ei ole ja hinnast juttu ei ole.",
+        "ru": "Музей предлагает два варианта: ту же экскурсию в пятницу или в четверг с другим гидом, который говорит только по-английски. Значит, в четверг экскурсии на эстонском нет, а о цене речи не идёт."
       }
     },
     {
@@ -139,8 +139,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Esimese tunni jooksul ei juhtunud peaaegu midagi.",
-        "ru": "За первый час почти ничего не произошло."
+        "et": "Vestleja ütleb, et lugu venis: esimese tunni jooksul ei juhtunud peaaegu midagi. Näitlejaid ta kiidab ja raamatut nimetab põnevamaks, kuid lõpust ta ei räägi.",
+        "ru": "Собеседник говорит, что сюжет затянут: за первый час почти ничего не произошло. Актёров он хвалит, книгу называет более захватывающей, но о концовке не говорит."
       }
     },
     {
@@ -162,8 +162,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vihma korral mängitakse kultuurimaja saalis.",
-        "ru": "В дождь концерты пройдут в зале дома культуры."
+        "et": "Vihma korral kolivad kontserdid kultuurimaja saali. Ära jäämisest ega edasilükkamisest teates juttu ei ole.",
+        "ru": "В дождь концерты переносятся в зал дома культуры. Об отмене или переносе на другой день в объявлении речи нет."
       }
     },
     {
@@ -172,7 +172,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Raamatu nädala jooksul infoletist ära tooma."
+          "text": "Raamatule nädala jooksul järele minema."
         },
         {
           "id": "b",
@@ -185,8 +185,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Raamatut hoitakse infoleti juures nädal aega, muidu antakse see järgmisele soovijale.",
-        "ru": "Книгу хранят у информационной стойки неделю, иначе её отдадут следующему желающему."
+        "et": "Raamatut hoitakse infoleti juures nädal aega; kui lugeja selle aja jooksul järele ei tule, saab raamatu järgmine soovija. Ettemaksust ega tulekust teatamisest teates juttu ei ole.",
+        "ru": "Книгу хранят у информационной стойки неделю; если читатель за это время не придёт, её получит следующий желающий. О предоплате или предупреждении о приходе в сообщении речи нет."
       }
     }
   ]

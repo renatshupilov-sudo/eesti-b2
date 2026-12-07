@@ -7,8 +7,8 @@
     "ru": "Возврат билетов на концерт"
   },
   "instruction": {
-    "et": "Kuula telefonikõnet piletimüügi klienditeenindusse. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте звонок в службу поддержки продажи билетов. Выберите один правильный ответ на каждый вопрос."
+    "et": "Kuula telefonikõnet piletimüügi klienditeenindusse. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Piletitingimused on väljamõeldud ega ole õigusnõuanne.",
+    "ru": "Прослушайте звонок в службу поддержки билетного сервиса. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Условия продажи билетов вымышлены и не являются юридической консультацией."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-kontserdipiletid.mp3",
@@ -113,17 +113,17 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Marek ei saa kontserdile minna, sest tütar jäi haigeks, ja tahab piletid tagastada.",
-        "ru": "Клиент не может пойти на концерт, потому что заболела дочь, и хочет вернуть билеты."
+        "et": "Klient ütleb, et ta ei saa laupäevasele kontserdile minna, sest tütar jäi haigeks. Kontserdi edasilükkamist nimetab teenindaja ainult raha tagastamise tingimusena ja istekohaga probleemi kliendil ei ole.",
+        "ru": "Клиент говорит, что не может пойти на субботний концерт, потому что заболела дочь. Перенос концерта сотрудница упоминает лишь как условие возврата денег, а проблем с местами у клиента нет."
       }
     },
     {
       "id": "q2",
-      "prompt": "Millal makstakse piletiraha tagasi?",
+      "prompt": "Millal makstakse teenindaja sõnul piletiraha tagasi?",
       "options": [
         {
           "id": "a",
-          "text": "Kui ostja jääb haigeks."
+          "text": "Kui ostja jääb enne kontserti haigeks."
         },
         {
           "id": "b",
@@ -136,13 +136,13 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Raha tagastatakse, kui kontsert jääb ära või lükatakse edasi.",
-        "ru": "Деньги возвращают, если концерт отменён или перенесён."
+        "et": "Teenindaja ütleb, et nende reegli järgi tagastatakse raha ainult siis, kui kontsert jääb ära või lükatakse edasi. Haigus ei ole raha tagastamise põhjus, seepärast pakutakse vahetust. Tähtaeg kaks päeva enne kontserti käib vahetuse, mitte raha tagastamise kohta.",
+        "ru": "Сотрудница говорит, что по их правилам деньги возвращают только при отмене или переносе концерта. Болезнь не является основанием для возврата денег, поэтому предлагают обмен. Срок «за два дня до концерта» относится к обмену, а не к возврату денег."
       }
     },
     {
       "id": "q3",
-      "prompt": "Millal on pileti vahetamine tasuta?",
+      "prompt": "Millise hinnatingimuse korral on pileti vahetamine tasuta?",
       "options": [
         {
           "id": "a",
@@ -159,8 +159,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Uus pilet peab maksma sama palju või vähem.",
-        "ru": "Новый билет должен стоить столько же или меньше."
+        "et": "Vahetus on tasuta, kui uus pilet maksab sama palju või vähem. Lisaks tuleb vahetada hiljemalt kaks päeva enne kontserti ja ainult sama korraldaja ürituse vastu, kuid need ei ole hinnatingimused. Veebruari festivali piletid on kallimad, nii et seal tuleb vahe juurde maksta.",
+        "ru": "Обмен бесплатный, если новый билет стоит столько же или меньше. Кроме того, менять нужно не позже чем за два дня до концерта и только на мероприятие того же организатора, но это не ценовые условия. Билеты на февральский фестиваль дороже, так что там нужно доплатить разницу."
       }
     },
     {
@@ -169,7 +169,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Samas kohas kui praegu."
+          "text": "Samadel kohtadel kui praegu, kolmandas reas."
         },
         {
           "id": "b",
@@ -177,13 +177,13 @@
         },
         {
           "id": "c",
-          "text": "Lavast natuke kaugemal."
+          "text": "Lavast kaugemal kui praegu."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lähimad vabad kohad on seitsmendas reas, praegu on Marekil kohad kolmandas reas.",
-        "ru": "Ближайшие свободные места — в седьмом ряду, сейчас у Марека места в третьем."
+        "et": "Kliendil on praegu kohad kolmandas reas, uued vabad kohad on seitsmendas reas. Esimesed read on välja müüdud, nii et samu kohti ega esimest rida ei saa.",
+        "ru": "Сейчас у клиента места в третьем ряду, а свободные места есть в седьмом. Первые ряды распроданы, поэтому ни тех же мест, ни первого ряда получить нельзя."
       }
     },
     {
@@ -192,11 +192,11 @@
       "options": [
         {
           "id": "a",
-          "text": "See on keelatud."
+          "text": "See on korraldaja reeglite järgi keelatud."
         },
         {
           "id": "b",
-          "text": "Seda tohib teha ilma kasumita."
+          "text": "Palutakse mitte müüa ostuhinnast kallimalt."
         },
         {
           "id": "c",
@@ -205,8 +205,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Teenindaja palub piletit mitte müüa kallimalt, kui selle eest maksti.",
-        "ru": "Сотрудница просит не продавать билет дороже, чем за него заплатили."
+        "et": "Teenindaja ütleb, et piletit võib edasi anda, sest sellele ei ole nime märgitud, ja palub seda mitte müüa kallimalt, kui ise maksti. Keelust ega uue nime märkimisest juttu ei ole.",
+        "ru": "Сотрудница говорит, что билет можно передать, потому что на нём не указано имя, и просит не продавать его дороже, чем заплатили. О запрете или вписывании нового имени речи нет."
       }
     }
   ]
