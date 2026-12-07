@@ -45,8 +45,8 @@
             "rahastada"
           ],
           "explanation": {
-            "et": "Võimalusi uurima tähendab neid välja selgitama. Võimalusi ei saa tellida, ehitada ega rahastada.",
-            "ru": "Võimalusi uurima — изучать возможности; tellima, ehitama, rahastama с «võimalusi» не сочетаются."
+            "et": "Võimalusi uurima tähendab välja selgitama, millised lahendused on olemas. Juhatus tahtis enne konkreetse projekti valimist teada, mis on võimalik. Tellida saab näiteks auditit, ehitada ja rahastada aga konkreetset tööd, mitte veel teadmata võimalusi.",
+            "ru": "Võimalusi uurima — изучать возможности: прежде чем выбрать конкретный проект, правление хотело выяснить, какие варианты есть. Заказать (tellida) можно, например, аудит, а строить (ehitada) и финансировать (rahastada) — конкретную работу, а не ещё не выясненные возможности."
           },
           "references": [
             {
@@ -136,7 +136,7 @@
           ],
           "explanation": {
             "et": "Makset tasuma tähendab seda ära maksma. Makset ei saa koguda, säästa ega kulutada.",
-            "ru": "Makset tasuma — оплатить платёж; koguda, säästa, kulutada с «makset» не сочетаются."
+            "ru": "Makset tasuma — внести платёж. Koguda (собирать), säästa (экономить) и kulutada (тратить) с «makset» в этом значении не сочетаются."
           },
           "references": [
             {
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Iga nädala ajakava pandi trepikojas teadetetahvlile üles, et elanikud teaksid, millal on oodata kõige rohkem müra. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui elanikud olid saanud esitada kõik oma {{g12}}. Järgmisena kavatseb ühistu korda teha ka maja ümbruse ja rajada hoovi jalgrattahoidla.",
+      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Iga nädala ajakava pandi trepikojas teadetetahvlile üles, et elanikud teaksid, millal on oodata kõige rohkem müra. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui kõik elanike {{g12}} olid ära kuulatud. Järgmisena kavatseb ühistu korda teha ka maja ümbruse ja rajada hoovi jalgrattahoidla.",
       "gaps": [
         {
           "id": "g10",
@@ -285,17 +285,17 @@
         {
           "id": "g12",
           "answers": [
-            "küsimused"
+            "mured"
           ],
           "options": [
             "arved",
-            "võlad",
-            "küsimused",
-            "kingitused"
+            "mured",
+            "laenud",
+            "kulud"
           ],
           "explanation": {
-            "et": "Küsimusi esitama on püsiühend ja viitab infokoosolekutele, kus arhitekt ja pangaesindaja vastasid elanike küsimustele. Arveid ja võlgu elanikud koosolekul ei esitanud ning kingitusi ei esitata.",
-            "ru": "Küsimusi esitama — задавать вопросы; это отсылает к информационным собраниям, где архитектор и представитель банка отвечали на вопросы жильцов. Счета и долги жильцы на собрании не представляли, а подарки не «esitatakse»."
+            "et": "Kellegi muresid ära kuulama on püsiühend: juhatus andis elanikele võimaluse oma kartusi välja öelda (vt infokoosolekuid ja pensionäride hirmu suurema makse ees). Arveid, laene ja kulusid saab kontrollida või arutada, aga mitte „ära kuulata“.",
+            "ru": "Muresid ära kuulama — выслушать опасения: правление дало жильцам высказать свои страхи (информационные собрания, опасения пенсионеров насчёт платежа). Счета (arved), кредиты (laenud) и расходы (kulud) можно проверить или обсудить, но не «выслушать»."
           },
           "references": [
             {

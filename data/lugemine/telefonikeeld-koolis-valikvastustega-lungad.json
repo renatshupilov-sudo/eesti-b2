@@ -177,14 +177,14 @@
             "üllatavaid"
           ],
           "options": [
-            "igavaid",
-            "puudulikke",
-            "kahjulikke",
+            "oodatud",
+            "kardetud",
+            "halvemaid",
             "üllatavaid"
           ],
           "explanation": {
-            "et": "„Siiski“ vastandab tulemused esialgsetele muredele: õpilased kurtsid ärevuse üle ja mõni õpetaja kartis, et keeld toob rohkem kahju kui kasu, kuid tulemused olid head. Igavad, puudulikud ja kahjulikud tulemused ei sobi järgneva positiivse kirjeldusega.",
-            "ru": "«Siiski» противопоставляет результаты первоначальным опасениям: ученики жаловались на тревогу, а некоторые учителя боялись, что запрет принесёт больше вреда, чем пользы, но результаты оказались хорошими. Скучные, недостаточные и вредные результаты не подходят к последующему положительному описанию."
+            "et": "„Siiski“ vastandab tulemused esialgsetele muredele: õpilased kurtsid ärevuse üle ja mõni õpetaja kartis, et keeld toob rohkem kahju kui kasu. Tulemused olid aga head, see tähendab üllatavad. Kardetud ja halvemad tulemused on järgneva positiivse kirjeldusega vastuolus, „siiski oodatud“ aga ei sobi, sest paljud ootasid just halba tulemust.",
+            "ru": "«Siiski» противопоставляет результаты первоначальным опасениям: ученики жаловались на тревогу, а некоторые учителя боялись, что запрет принесёт больше вреда, чем пользы. Результаты же оказались хорошими, то есть неожиданными. «Kardetud» (ожидаемые с опаской) и «halvemad» (худшие) противоречат последующему положительному описанию, а «siiski oodatud» не подходит, потому что многие ждали как раз плохого результата."
           },
           "references": [
             {
@@ -222,11 +222,11 @@
             "käest kätte",
             "silmast silma",
             "suust suhu",
-            "päevast päeva"
+            "sõnumite kaudu"
           ],
           "explanation": {
-            "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist, päevast päeva ajalist kordumist.",
-            "ru": "Silmast silma — лично, лицом к лицу."
+            "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist. Sõnumite kaudu suhtlemine on just ekraaniga suhtlemine, millele lause vastandub („ekraanide asemel“).",
+            "ru": "Silmast silma — лично, лицом к лицу. Käest kätte и suust suhu описывают передачу вещи или информации. Общение через сообщения (sõnumite kaudu) — это как раз общение через экран, которому противопоставлено предложение («вместо экранов»)."
           },
           "references": [
             {
@@ -273,8 +273,8 @@
             "arutada"
           ],
           "explanation": {
-            "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema nõuab konstruktsiooni millegi üle; unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
-            "ru": "Reeglit uuesti arutada — снова обсудить правило. Vaidlema требует конструкции millegi üle; unustama (забыть) и vältima (избегать) не подходят по смыслу: школа обещает вернуться к правилу."
+            "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema ei võta selles lauses sihitist: öeldakse „vaielda reegli üle“, mitte „vaielda reeglit“. Unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
+            "ru": "Reeglit uuesti arutada — снова обсудить правило. Глагол vaidlema не принимает здесь прямого дополнения: говорят «vaielda reegli üle» (спорить о правиле), а не «vaielda reeglit». Unustama (забыть) и vältima (избегать) не подходят по смыслу: школа обещает вернуться к правилу."
           },
           "references": [
             {

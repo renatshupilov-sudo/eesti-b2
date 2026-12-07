@@ -204,8 +204,8 @@
             "peidaksid"
           ],
           "explanation": {
-            "et": "Joogipunktis jagatakse jooksjatele vett. Koguma, kuivatama ja peitma ei sobi joogipunkti ülesandega.",
-            "ru": "В пункте питья воду раздают бегунам (jagama). Koguma, kuivatama, peitma не подходят."
+            "et": "Joogipunktides jagatakse jooksjatele vett. Koguksid, kuivataksid ja peidaksid ei kirjelda vee andmist jooksjatele.",
+            "ru": "В пунктах питья воду раздают бегунам (jagama). Koguma (собирать), kuivatama (сушить) и peitma (прятать) не описывают выдачу воды бегунам."
           },
           "references": [
             {
@@ -252,8 +252,8 @@
             "kaotas"
           ],
           "explanation": {
-            "et": "Stardijoonele koguneb palju inimesi. Lahkuma ja eralduma tähendavad vastupidist liikumist, kaotama ei sobi ei vormilt ega sisult.",
-            "ru": "На старт собираются (kogunema). Lahkuma, eralduma — противоположное движение, kaotama не подходит."
+            "et": "Stardijoonele koguneb palju inimesi. Lahkuma ja eralduma tähendavad vastupidist liikumist. Kaotas on küll õige vorm, kuid kaotama vajab sihitist ega väljenda liikumist stardijoonele.",
+            "ru": "На старт собираются (kogunema). Lahkuma и eralduma означают противоположное движение. Kaotas — правильная форма, но kaotama требует дополнения и не выражает движения к старту."
           },
           "references": [
             {
