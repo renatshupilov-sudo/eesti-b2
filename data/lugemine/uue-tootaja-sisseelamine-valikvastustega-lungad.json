@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Et uutel töötajatel oleks lihtsam võõrasse töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib lahenduse leidmiseks juhendajalt {{g3}}.",
+      "text": "Et uutel töötajatel oleks lihtsam võõrasse töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib sobiva töövõtte leidmiseks juhendajalt {{g3}}.",
       "gaps": [
         {
           "id": "g1",
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Pärast katseaja lõppu küsiti uutelt töötajatelt, milline programmi osa aitas neil tööga harjuda ehk millest oli kõige rohkem {{g10}}. Enamik vastanutest hindas võimalust rääkida oma raskustest, ilma et neid oleks kohe halvaks töötajaks peetud. Personalijuhi sõnul ei sobi programm kõigile ühtviisi hästi. Mõni töötaja vajab rohkem aega, teine vähem juhendamist. Seetõttu otsustati lähtuda iga töötaja individuaalsetest {{g11}} ja programmi vastavalt kohandada. Maret leiab, et tal on nüüd piisavalt enesekindlust, et uute ülesannetega iseseisvalt {{g12}}, ilma et ta peaks iga sammu juures abi küsima..",
+      "text": "Pärast katseaja lõppu küsiti uutelt töötajatelt, milline programmi osa aitas neil tööga harjuda ehk millest oli kõige rohkem {{g10}}. Enamik vastanutest hindas võimalust rääkida oma raskustest, ilma et neid oleks kohe halbadeks töötajateks peetud. Personalijuhi sõnul ei sobi programm kõigile ühtviisi hästi. Mõni töötaja vajab rohkem aega, teine vähem juhendamist. Seetõttu otsustati lähtuda iga töötaja individuaalsetest {{g11}} ja programmi vastavalt kohandada. Maret leiab, et tal on nüüd piisavalt enesekindlust, et uute ülesannetega iseseisvalt {{g12}}, ilma et ta peaks iga sammu juures abi küsima.",
       "gaps": [
         {
           "id": "g10",
@@ -291,11 +291,11 @@
             "toime tulla",
             "hiljaks jääda",
             "hätta jääda",
-            "eksperimenteerida"
+            "vastu vaielda"
           ],
           "explanation": {
-            "et": "Millegagi toime tulema tähendab suutma seda teha. Abi küsimise vajadus on vähenenud; hiljaks või hätta jäämine väljendaks raskust, eksperimenteerimine aga katsetamist, mitte tingimata ülesannete täitmist.",
-            "ru": "Millegagi toime tulema — справляться с чем-либо. Потребность в помощи уменьшилась; hiljaks jääma и hätta jääma означают опоздать или оказаться в затруднении, eksperimenteerima — экспериментировать, а не обязательно выполнить задание."
+            "et": "Millegagi toime tulema tähendab suutma seda teha. Abi küsimise vajadus on vähenenud; hiljaks või hätta jäämine väljendaks raskust, vastu vaidlemine aga eriarvamust.",
+            "ru": "Millegagi toime tulema — справляться с чем-либо. Потребность в помощи уменьшилась; hiljaks jääma и hätta jääma означают опоздать или оказаться в затруднении, vastu vaidlema — возражать."
           },
           "references": [
             {
