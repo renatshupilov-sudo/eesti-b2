@@ -1,0 +1,150 @@
+{
+  "id": "keelekohvik-raamatukogus-laused-lunkadesse",
+  "version": 1,
+  "type": "sentence-bank",
+  "title": {
+    "et": "Keelekohvik väikelinna raamatukogus",
+    "ru": "Языковое кафе в библиотеке маленького города"
+  },
+  "instruction": {
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "keeleope",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "t1",
+      "paragraphs": [
+        "Ühe Ida-Virumaa väikelinna raamatukogus alustas eelmisel sügisel keelekohvik, kus eesti keelt õppivad täiskasvanud saavad kord nädalas vestelda emakeelsete kõnelejatega. {{g1}} Raamatukoguhoidja Anu sõnul puudus neil just võimalus kasutada keelt igapäevases ja pingevabas olukorras.",
+        "Esimesele kohtumisele tuli kaksteist õppijat, kuid ainult kaks eesti keelt emakeelena kõnelevat vabatahtlikku. {{g2}} Anu kirjutas üleskutse kohalikku lehte ja rääkis ideest ka gümnaasiumi õpetajatega, kelle kaudu leiti veel kuus vabatahtlikku.",
+        "{{g3}} Mõned parandasid iga viga, teised ei julgenud üldse sekkuda. Seepärast lepiti kokku lihtsad reeglid: vestlus peab jätkuma ka siis, kui keegi eksib, ja parandada võib alles siis, kui mõte on lõpuni öeldud.",
+        "Iga kohtumise jaoks valitakse teema, näiteks perearsti juures käimine või korteri üürimine. {{g4}} Nii jõuavad osalejad sõnavarani, mida nad päriselus kõige rohkem vajavad.",
+        "Kohvikus ei panda hindeid ega tehta teste. {{g5}} Vabatahtlikud on aga märganud, et mitu püsiosalejat räägib nüüd palju vabamalt kui esimesel sügisel.",
+        "Kohvikust on kasu ka vabatahtlikele. {{g6}} Üks gümnaasiumiõpilane tunnistas, et sai alles kohvikus aru, kui keerulised võivad eesti keele käänded olla.",
+        "Kevadel tekkis aga uus mure: ruum hakkas jääma kitsaks. {{g7}} Raamatukogu otsustas seepärast korraldada kaks kohtumist nädalas, et rühmad oleksid väiksemad.",
+        "Linnavalitsus on näidanud üles huvi laiendada ideed ka teistesse raamatukogudesse. {{g8}} Tema hinnangul ei saa keelekohvik asendada keelekursust, kuid aitab õpitut julgemalt kasutama hakata."
+      ],
+      "sentences": [
+        {
+          "id": "x1",
+          "text": "Seetõttu on keeruline mõõta, kui palju osalejate keeleoskus tegelikult paraneb."
+        },
+        {
+          "id": "x2",
+          "text": "Idee tuli lugejatelt, kes olid keelekursuse lõpetanud, kuid tunnistasid, et kardavad ikka eesti keeles rääkida."
+        },
+        {
+          "id": "x3",
+          "text": "Anu suhtub sellesse rõõmuga, kuid hoiatab liigsete ootuste eest."
+        },
+        {
+          "id": "x4",
+          "text": "Mõnel õhtul istus ühe laua taga kümme inimest ja kõik ei saanud sõna."
+        },
+        {
+          "id": "x5",
+          "text": "Teemasid pakuvad välja osalejad ise, lähtudes olukordadest, kus neil on keelega raskusi olnud."
+        },
+        {
+          "id": "x6",
+          "text": "Kursuse lõpus sooritasid kõik osalejad edukalt B1-taseme eksami."
+        },
+        {
+          "id": "x7",
+          "text": "Vestluspartnereid oli seega selgelt liiga vähe."
+        },
+        {
+          "id": "x8",
+          "text": "Peagi selgus, et vabatahtlikud ei teadnud, kuidas vigadesse suhtuda."
+        },
+        {
+          "id": "x9",
+          "text": "Mitu neist ütles, et on hakanud oma emakeelt teise pilguga vaatama."
+        }
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answer": "x2",
+          "explanation": {
+            "et": "„Neil“ järgmises lauses viitab lugejatele, kes kartsid rääkida; lause selgitab, kust idee tuli.",
+            "ru": "«Neil» в следующем предложении — это читатели, которые боялись говорить; предложение объясняет, откуда пришла идея."
+          }
+        },
+        {
+          "id": "g2",
+          "answer": "x7",
+          "explanation": {
+            "et": "Eelnev lause annab arvud (12 õppijat, 2 vabatahtlikku), järgmine kirjeldab, kuidas lisa leiti.",
+            "ru": "Предыдущее предложение даёт цифры (12 учащихся, 2 волонтёра), следующее — как нашли ещё."
+          }
+        },
+        {
+          "id": "g3",
+          "answer": "x8",
+          "explanation": {
+            "et": "Järgmine lause „Mõned parandasid iga viga…“ toob näite sellest probleemist, reeglid on selle lahendus.",
+            "ru": "Следующее «Mõned parandasid iga viga…» иллюстрирует эту проблему, а правила — её решение."
+          }
+        },
+        {
+          "id": "g4",
+          "answer": "x5",
+          "explanation": {
+            "et": "Lause räägib teemade valikust; „Nii jõuavad osalejad sõnavarani, mida nad päriselus vajavad“ on selle tagajärg.",
+            "ru": "Предложение о выборе тем; «Nii jõuavad…» — его следствие."
+          }
+        },
+        {
+          "id": "g5",
+          "answer": "x1",
+          "explanation": {
+            "et": "„Seetõttu“ viitab hinnete ja testide puudumisele; „aga“ järgmises lauses toob vastukaaluks vabatahtlike tähelepanekud.",
+            "ru": "«Seetõttu» отсылает к отсутствию оценок и тестов; «aga» в следующем предложении противопоставляет наблюдения волонтёров."
+          }
+        },
+        {
+          "id": "g6",
+          "answer": "x9",
+          "explanation": {
+            "et": "„Neist“ viitab vabatahtlikele; gümnaasiumiõpilase näide (käänded) kinnitab, et nad vaatavad oma keelt uue pilguga.",
+            "ru": "«Neist» — это волонтёры; пример гимназиста (падежи) подтверждает, что они по-новому смотрят на свой язык."
+          }
+        },
+        {
+          "id": "g7",
+          "answer": "x4",
+          "explanation": {
+            "et": "Lause täpsustab, mida tähendab, et ruum jäi kitsaks; kaks kohtumist nädalas lahendab just selle mure.",
+            "ru": "Предложение уточняет, что значит «стало тесно»; две встречи в неделю решают именно эту проблему."
+          }
+        },
+        {
+          "id": "g8",
+          "answer": "x3",
+          "explanation": {
+            "et": "„Tema hinnangul“ järgmises lauses vajab eelnevat isikut (Anu); hoiatus selgitab, miks kohvik ei asenda kursust.",
+            "ru": "«Tema hinnangul» требует упомянутого перед этим человека (Anu); предупреждение объясняет, почему кафе не заменяет курс."
+          }
+        }
+      ]
+    }
+  ]
+}
