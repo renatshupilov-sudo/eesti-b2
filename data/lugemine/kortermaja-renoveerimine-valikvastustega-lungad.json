@@ -1,0 +1,309 @@
+{
+  "id": "kortermaja-renoveerimine-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kortermaja soojustamine: otsus ühiselt",
+    "ru": "Утепление многоквартирного дома: общее решение"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "elukoht",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühe väikelinna viiekorruselise kortermaja elanikud olid aastaid kurtnud, et talvel on korterites külm, kuid küttearved on sellegipoolest suured. Korteriühistu juhatus otsustas lõpuks {{g1}} maja põhjaliku renoveerimise võimalusi. Esimese sammuna telliti energiaaudit, mille käigus spetsialist mõõtis, kui palju soojust hoonest välja {{g2}}. Auditi tulemused näitasid, et suurem osa kadudest tulenes {{g3}} seintest ja vanadest akendest.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "uurida"
+          ],
+          "options": [
+            "tellida",
+            "uurida",
+            "ehitada",
+            "rahastada"
+          ],
+          "explanation": {
+            "et": "Võimalusi uurima tähendab neid välja selgitama. Võimalusi ei saa tellida, ehitada ega rahastada.",
+            "ru": "Võimalusi uurima — изучать возможности; tellima, ehitama, rahastama с «võimalusi» не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "uurima"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "pääseb"
+          ],
+          "options": [
+            "kasvab",
+            "pääseb",
+            "kukub",
+            "sõidab"
+          ],
+          "explanation": {
+            "et": "Soojus pääseb hoonest välja, kui see liigub läbi seinte või akende õue. Kasvama, kukkuma ja sõitma ei kirjelda soojuse liikumist.",
+            "ru": "Soojus pääseb välja — тепло уходит наружу; kasvama, kukkuma, sõitma не описывают утечку тепла."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja pääsema"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "soojustamata"
+          ],
+          "options": [
+            "värvimata",
+            "lammutamata",
+            "soojustamata",
+            "ehitamata"
+          ],
+          "explanation": {
+            "et": "Soojustamata sein on ilma soojusisolatsioonita ja laseb soojust läbi. Värvimata sein ei mõjuta soojuskadu, lammutamata ja ehitamata ei sobi olemasoleva maja seinte kohta.",
+            "ru": "Soojustamata — неутеплённый; värvimata (неокрашенный) на теплопотери не влияет, lammutamata и ehitamata не подходят по смыслу."
+          },
+          "references": [
+            {
+              "sonaveeb": "soojustama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Renoveerimise hind osutus aga suuremaks, kui paljud olid oodanud. Juhatus pidi seetõttu {{g4}} laenu, mille tagasimaksmiseks tõuseks iga korteri igakuine makse. Osa elanikke, eriti pensionärid, kartsid, et nad ei suuda suuremat makset {{g5}}. Juhatus ei tahtnud otsusega {{g6}} ja korraldas mitu infokoosolekut, kus arhitekt ja pangaesindaja vastasid elanike küsimustele.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "võtma"
+          ],
+          "options": [
+            "andma",
+            "laenama",
+            "võtma",
+            "tasuma"
+          ],
+          "explanation": {
+            "et": "Laenu võtma tähendab pangalt raha laenuks saama; seda tuleb hiljem tagasi maksta. Laenu andma teeb pank, laenu laenama on tautoloogia ja laenu tasuma tähendaks juba võetud laenu maksmist.",
+            "ru": "Laenu võtma — брать кредит; andma — даёт банк, laenama laenu — тавтология, tasuma — погашать уже взятый кредит."
+          },
+          "references": [
+            {
+              "sonaveeb": "laen"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "tasuda"
+          ],
+          "options": [
+            "koguda",
+            "säästa",
+            "tasuda",
+            "kulutada"
+          ],
+          "explanation": {
+            "et": "Makset tasuma tähendab seda ära maksma. Makset ei saa koguda, säästa ega kulutada.",
+            "ru": "Makset tasuma — оплатить платёж; koguda, säästa, kulutada с «makset» не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "tasuma"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "kiirustada"
+          ],
+          "options": [
+            "kiirustada",
+            "võistelda",
+            "kaubelda",
+            "mängida"
+          ],
+          "explanation": {
+            "et": "Otsusega kiirustama tähendab teha otsus liiga kiiresti; infokoosolekud näitavad, et juhatus tahtis anda aega. Võistlema, kauplema ja mängima ei sobi selle tähendusega.",
+            "ru": "Otsusega kiirustama — торопиться с решением; инфособрания показывают, что правление хотело дать время."
+          },
+          "references": [
+            {
+              "sonaveeb": "kiirustama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Koosolekutel selgus, et riik toetab energiatõhususe parandamist, kui hoone vastab teatud {{g7}}. Toetus võis katta kuni kolmandiku kogumaksumusest, mis {{g8}} elanike kartusi märgatavalt. Lõpuks hääletas üldkoosolekul renoveerimise {{g9}} ligi kolm neljandikku korteriomanikest.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "nõuetele"
+          ],
+          "options": [
+            "soovidele",
+            "nõuetele",
+            "harjumustele",
+            "vigadele"
+          ],
+          "explanation": {
+            "et": "Nõuetele vastama tähendab täitma ettenähtud tingimusi, mis on toetuse saamise eeldus. Soovidele, harjumustele ja vigadele vastamine ei ole toetuse tingimus.",
+            "ru": "Nõuetele vastama — соответствовать требованиям (условие поддержки)."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõue"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "vähendas"
+          ],
+          "options": [
+            "suurendas",
+            "jagas",
+            "vähendas",
+            "kordas"
+          ],
+          "explanation": {
+            "et": "Toetus muutis renoveerimise odavamaks ja seetõttu vähendas kartusi. Suurendama on loogiliselt vastupidine, jagama ja kordama ei sobi sõnaga kartusi selles tähenduses.",
+            "ru": "Поддержка удешевила ремонт и уменьшила опасения; suurendama противоречит логике."
+          },
+          "references": [
+            {
+              "sonaveeb": "vähendama"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "poolt"
+          ],
+          "options": [
+            "vastu",
+            "poolt",
+            "kohta",
+            "järgi"
+          ],
+          "explanation": {
+            "et": "Millegi poolt hääletama tähendab toetama; järgmises lõigus ehitustööd algavad, seega enamik toetas. Vastu hääletamise korral töid ei oleks alustatud; kohta ja järgi ei sobi verbiga hääletama.",
+            "ru": "Hääletama poolt — голосовать за; в следующем абзаце работы начинаются, значит большинство поддержало."
+          },
+          "references": [
+            {
+              "sonaveeb": "poolt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui elanikud olid saanud esitada kõik oma {{g12}}.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "planeerida"
+          ],
+          "options": [
+            "unustada",
+            "planeerida",
+            "keelata",
+            "lõpetada"
+          ],
+          "explanation": {
+            "et": "Tööd planeerima päevasele ajale tähendab neid ajakavas päeva peale paigutama. Unustama, keelama ja lõpetama ei sobi sihtkohaga „päevasele ajale“.",
+            "ru": "Tööd planeerima päevasele ajale — запланировать работы на дневное время."
+          },
+          "references": [
+            {
+              "sonaveeb": "planeerima"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "temperatuur"
+          ],
+          "options": [
+            "hind",
+            "müra",
+            "temperatuur",
+            "järjekord"
+          ],
+          "explanation": {
+            "et": "Pärast soojustamist püsis korterites ühtlane temperatuur, mis vastab teksti algusele (talvel oli külm). Hind, müra ja järjekord ei sobi kontekstiga.",
+            "ru": "После утепления в квартирах держалась ровная температура — ответ на проблему холода из начала текста."
+          },
+          "references": [
+            {
+              "sonaveeb": "temperatuur"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "küsimused"
+          ],
+          "options": [
+            "arved",
+            "võlad",
+            "küsimused",
+            "kahtlused"
+          ],
+          "explanation": {
+            "et": "Küsimusi esitama on püsiühend ja viitab infokoosolekutele. Kahtlusi väljendatakse, mitte ei esitata; arveid ja võlgu elanikud koosolekul ei esitanud.",
+            "ru": "Küsimusi esitama — задавать вопросы (инфособрания). Kahtlusi väljendama, а не esitama."
+          },
+          "references": [
+            {
+              "sonaveeb": "esitama"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
