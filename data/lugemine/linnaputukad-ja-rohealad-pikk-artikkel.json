@@ -1,6 +1,6 @@
 {
   "id": "linnaputukad-ja-rohealad-pikk-artikkel",
-  "version": 4,
+  "version": 5,
   "type": "multiple-choice",
   "title": {
     "et": "Linnaputukad ja rohealad (pikk artikkel)",
@@ -33,21 +33,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Haljastusvõtete mõju putukate õitevalikule."
+          "text": "Kuidas rohealade hooldus mõjutab putukate toidutaimede valikut."
         },
         {
           "id": "b",
-          "text": "Kõigi linnas elavate putukaliikide levikut ja arvukust."
+          "text": "Koostada linna putukaliikide levikukaart."
         },
         {
           "id": "c",
-          "text": "Üksnes suuremate linnaparkide putukate arvukust."
+          "text": "Võrrelda suurte parkide putukate arvukust."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: „kas tavapärased haljastusvõtted mõjutavad seda, milliseid õisi putukad külastavad“. Uuriti ka väiksemaid alasid ning kõigi liikide nimekirja koostamine ei olnud eesmärk.",
-        "ru": "Абзац 1: хотели выяснить, влияют ли обычные способы ухода за зелёными зонами на выбор цветов насекомыми. Изучались и небольшие участки, а список всех видов не был целью."
+        "et": "Lõik 1: „kas tavapärased haljastusvõtted mõjutavad seda, milliseid õisi putukad külastavad“. Eesmärk polnud liikide kaardistamine ega suurte parkide omavaheline võrdlus; uuriti ka väiksemaid alasid.",
+        "ru": "Абзац 1: хотели выяснить, влияют ли обычные способы ухода за зелёными зонами на выбор цветов насекомыми. Целью не были картирование видов или сравнение крупных парков между собой; изучались и небольшие участки."
       }
     },
     {
@@ -56,7 +56,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Et ka algajad osalejad määraksid kõik putukad liigini."
+          "text": "Et osalejad määraksid külastajate liigid võimalikult täpselt."
         },
         {
           "id": "b",
@@ -69,8 +69,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: „tähtsam, et kõik järgiksid ühesugust tööjuhendit“. Liigini määramist ei nõutud ning vihmaga vaatlusi ei tehtud.",
-        "ru": "Абзац 2: важнее, чтобы все следовали одинаковой инструкции. Определять каждый вид не требовалось, в дождь наблюдения не проводили."
+        "et": "Lõik 2: „tähtsam, et kõik järgiksid ühesugust tööjuhendit“. Täpset liigini määramist ei nõutud ning vihmaga vaatlusi ei tehtud.",
+        "ru": "Абзац 2: важнее, чтобы все следовали одинаковой инструкции. Точное определение видов не требовалось, в дождь наблюдения не проводили."
       }
     },
     {
@@ -79,21 +79,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Et tõestada väikeste rohealade paremust kõigis ilmastikutingimustes."
+          "text": "Et teha kindlaks, kas väiksemate rohealade eelis suuremate ees tulenes nende pindalast."
         },
         {
           "id": "b",
-          "text": "Et asendada algsed vaatluspaigad uute, suuremate rohealadega."
+          "text": "Et laiendada uuringut uutele, suurematele aladele."
         },
         {
           "id": "c",
-          "text": "Et kontrollida, kas erinevus ei olnud juhuslik."
+          "text": "Et selgitada, kas alade erinevus säilib ka teistsuguse ilmaga."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: „eristada püsivamaid erinevusi olukordadest“, kus tulemust võis mõjutada ilm. Väikese ala üldist paremust Helen ei väitnud ning samu kohti jälgiti uuesti.",
-        "ru": "Абзац 3: отделить устойчивые различия от ситуаций, когда на результат могла повлиять погода. Превосходство малых участков не утверждалось, повторно изучались те же места."
+        "et": "Lõik 3: „eristada püsivamaid erinevusi olukordadest“, kus tulemust võis mõjutada ilm. Eesmärk ei olnud tõestada pindala mõju ega valida uusi kohti, vaid uurida samu kohti uuesti.",
+        "ru": "Абзац 3: отделить устойчивые различия от ситуаций, когда на результат могла повлиять погода. Целью не было доказать влияние площади или выбрать новые места: повторно изучали те же участки."
       }
     },
     {
@@ -102,21 +102,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Et säilitada liikumis- ja mänguvõimalused."
+          "text": "Et elanikel oleks endiselt ruumi kõndimiseks ja mängimiseks."
         },
         {
           "id": "b",
-          "text": "Et samal hooajal saaks katset laiendada kõigile linna rohealadele."
+          "text": "Et vähendada haljasalade hoolduskulusid."
         },
         {
           "id": "c",
-          "text": "Et kogu katseala jääks laste mängimiseks madala muruga kaetuks."
+          "text": "Et takistada kõrgete taimede levikut laste mängualadelt ümbrusse."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 4: kõrgem taimestik jäeti kohtadesse, kus see „igapäevast liikumist ei takista“. Madalat muru vajati mängimiseks, kuid kõikjal seda ei säilitatud ning katset kogu linnale ei laiendatud.",
-        "ru": "Абзац 4: высокую растительность оставили там, где она не препятствует повседневному передвижению. Низкая трава нужна для игр, но не повсюду; эксперимент не распространили на весь город."
+        "et": "Lõik 4: kõrgem taimestik jäeti kohtadesse, kus see „igapäevast liikumist ei takista“. Madalat muru vajati mängimiseks; põhjuseks ei nimetatud hoolduskulusid ega taimede leviku piiramist.",
+        "ru": "Абзац 4: высокую растительность оставили там, где она не препятствует повседневному передвижению. Низкая трава нужна для игр; сокращение расходов и ограничение распространения растений причиной не назывались."
       }
     },
     {
@@ -148,21 +148,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Kogutud andmed näitasid putukate arvukuse vähenemist kogu linnas."
+          "text": "Andmed näitasid putukate arvukuse vähenemist."
         },
         {
           "id": "b",
-          "text": "Loodusring otsustas jätta nii tulemused kui ka tööjuhendi avaldamata."
+          "text": "Vaatlusandmed ei olnud eri osalejate erineva metoodika tõttu võrreldavad."
         },
         {
           "id": "c",
-          "text": "Loendati külastusi, mitte putukaid; valim oli piiratud."
+          "text": "Sama putukat võidi loendada mitu korda ja uuriti vaid osa linnast."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 6: „registreerisid õite külastusi, mitte üksikuid putukaid“; valim ei hõlmanud kogu linna. Tulemused otsustati avaldada koos piirangutega, arvukuse vähenemist ei tuvastatud.",
-        "ru": "Абзац 6: регистрировались посещения цветов, а не отдельные насекомые; выборка не охватывала весь город. Результаты решили опубликовать с описанием ограничений; снижение численности не устанавливалось."
+        "et": "Lõik 6: „registreerisid õite külastusi, mitte üksikuid putukaid“; valim ei hõlmanud kogu linna. Arvukuse vähenemist ei tuvastatud. Lõigus 2 kirjeldatakse ühtset tööjuhendit, seega ei olnud põhjuseks eri osalejate erinev metoodika.",
+        "ru": "Абзац 6: регистрировались посещения цветов, а не отдельные насекомые; выборка не охватывала весь город. Снижение численности не устанавливалось. В абзаце 2 описана единая инструкция, поэтому причиной не были разные методы участников."
       }
     },
     {
@@ -175,7 +175,7 @@
         },
         {
           "id": "b",
-          "text": "Rakendada kõigi linnade rohealadel täpselt samu hooldusvõtteid."
+          "text": "Võtta teiste linnade jaoks eeskujuks katsealadel kasutatud niitmisviis."
         },
         {
           "id": "c",
@@ -184,8 +184,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 7: eeskuju on selles, „kuidas väikesi praktilisi muudatusi uurida“. Ühtset haljastuslahendust ei nõuta ja ühe hooaja kogemusest ei piisa.",
-        "ru": "Абзац 7: пример заключается в том, как исследовать небольшие практические изменения. Единого способа озеленения не требуют, а опыта одного сезона недостаточно."
+        "et": "Lõik 7: eeskuju on selles, „kuidas väikesi praktilisi muudatusi uurida“. Eeskujuks on uurimisviis, mitte konkreetne niitmisviis; ühe hooaja kogemusest ei piisa.",
+        "ru": "Абзац 7: пример заключается в том, как исследовать небольшие практические изменения. Образцом служит метод исследования, а не конкретный способ покоса; опыта одного сезона недостаточно."
       }
     }
   ],

@@ -1,6 +1,6 @@
 {
   "id": "mitmekeelsed-pered-eestis-pikk-artikkel",
-  "version": 3,
+  "version": 4,
   "type": "multiple-choice",
   "title": {
     "et": "Mitmekeelsed pered Eestis (pikk artikkel)",
@@ -33,11 +33,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Kodune sõnavarakontroll meenutas lapsele koolitundi."
+          "text": "Lapsel oli kodus vaja pingevaba suhtlemist, mitte järjekordset teadmiste kontrolli."
         },
         {
           "id": "b",
-          "text": "Õpetaja hinnangul ei vajanud tütre sõnavara enam arendamist."
+          "text": "Õpetaja hinnangul oli tütre sõnavara piisav."
         },
         {
           "id": "c",
@@ -79,7 +79,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ka uus huviring valiti üksnes juhendaja eesti keele oskuse põhjal."
+          "text": "Uue ringi valikul lähtuti juhendaja keeleoskusest."
         },
         {
           "id": "b",
@@ -87,13 +87,13 @@
         },
         {
           "id": "c",
-          "text": "Huvi tegevuse vastu motiveeris poega eesti keelt kasutama."
+          "text": "Huvipakkuvad ülesanded ajendasid poega eesti keeles suhtlema."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: „määrav just lapse huvi tehnika vastu“ ja „tekib tal tegelik vajadus suhelda“. Eelmine ring valiti üksnes juhendaja keeleoskuse põhjal. Suhtlemine on ülesannete lahendamise osa.",
-        "ru": "Абзац 3: «решающее значение имеет интерес ребёнка к технике», возникает «реальная потребность общаться». Только по языковым навыкам преподавателя выбирали предыдущий кружок; общение необходимо для заданий."
+        "et": "Lõik 3: „määrav just lapse huvi tehnika vastu“ ja „tekib tal tegelik vajadus suhelda“. Varasem ring valiti juhendaja keeleoskuse põhjal, robootikaringis oli oluline poja huvi ja koostöö kaaslastega.",
+        "ru": "Абзац 3: решающим был интерес ребёнка к технике, возникла реальная потребность общаться. Прежний кружок выбрали по языку преподавателя, а в робототехнике важны интерес сына и совместная работа."
       }
     },
     {
@@ -102,15 +102,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Projekti mõju ei saanud muudest põhjustest eristada."
+          "text": "Polnud selge, kas muutused tulenesid projektist või muudest teguritest."
         },
         {
           "id": "b",
-          "text": "Enamik liitunud peredest ei jõudnud poole aasta jooksul ühelegi kohtumisele."
+          "text": "Enamik liitunud peredest ei jõudnud ühelegi kohtumisele."
         },
         {
           "id": "c",
-          "text": "Vanematelt ei küsitud kordagi laste koduste suhtlemisharjumuste kohta."
+          "text": "Vanematelt ei küsitud laste koduste suhtlemisharjumuste kohta."
         }
       ],
       "correct": "a",
@@ -125,11 +125,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Soovijatele jagatud vihikud asendati kõigile kohustuslike veebitundidega."
+          "text": "Vihikud asendati kohustuslike veebitundidega."
         },
         {
           "id": "b",
-          "text": "Ajakava muudeti paindlikumaks ja kodutööd vabatahtlikuks."
+          "text": "Peredele anti rohkem vabadust valida kohtumisaega ja koduseid tegevusi."
         },
         {
           "id": "c",
@@ -152,7 +152,7 @@
         },
         {
           "id": "b",
-          "text": "Asendada kõik eestikeelsed kooliteated iga pere kodukeeles teadetega."
+          "text": "Tõlkida kooliteated vene keelde, et laps ei peaks vanemaid abistama."
         },
         {
           "id": "c",
@@ -171,11 +171,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Kohandada keelekasutust lapse vajadustega ja hinnata tema osalemisjulgust."
+          "text": "Muuta pere kokkuleppeid lapse vajaduste järgi ja jälgida tema suhtlemisjulgust."
         },
         {
           "id": "b",
-          "text": "Järgida alguses valitud keelekasutuse mudelit ka siis, kui lapse vajadused muutuvad."
+          "text": "Jääda algse keelekasutuse mudeli juurde."
         },
         {
           "id": "c",
