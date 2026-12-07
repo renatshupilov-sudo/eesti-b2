@@ -7,8 +7,8 @@
     "ru": "Как попасть к семейному врачу"
   },
   "instruction": {
-    "et": "Kuula pereõe infotundi. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте информационное выступление семейной медсестры. Выберите один ответ на каждый вопрос."
+    "et": "Kuula pereõe infotundi. Iga küsimuse kohta vali üks õige vastus. Lühendatud harjutus, mitte täielik eksamiosa. Olukord on väljamõeldud ja hääl sünteetiline; tekst ei kirjelda tegelikke reegleid.",
+    "ru": "Прослушайте информационное выступление семейной медсестры. Выберите один ответ на каждый вопрос. Сокращённое упражнение, а не полная часть экзамена. Ситуация вымышлена, голос синтетический; текст не описывает реальные правила."
   },
   "skill": "kuulamine",
   "topic": "tervis",
@@ -85,18 +85,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Hommikuti telefoni teel."
+          "text": "Võimaluse korral veebis."
         },
         {
           "id": "b",
-          "text": "Võimaluse korral veebis."
+          "text": "Hommikuti telefoni teel."
         },
         {
           "id": "c",
           "text": "Registratuuris kohapeal."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
         "et": "Telefon jääb alles, kuid eelistatud on internet.",
         "ru": "Телефон остаётся, но предпочтителен интернет."
@@ -112,17 +112,17 @@
         },
         {
           "id": "b",
-          "text": "Ägedate kaebuste korral."
+          "text": "Analüüsitulemuste küsimise korral."
         },
         {
           "id": "c",
-          "text": "Analüüsitulemuste küsimise korral."
+          "text": "Ägedate kaebuste korral."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Sõnumeid ei loeta õhtuti ega nädalavahetustel.",
-        "ru": "Сообщения не читают вечером и в выходные."
+        "et": "Ägedate kaebustega ei saa oodata kaks tööpäeva ja sõnumeid ei loeta õhtuti ega nädalavahetustel. Sellisel juhul tuleb helistada pereõele või nõuandeliinile. Retsepti ja analüüside kohta võib kirjutada.",
+        "ru": "При острых жалобах нельзя ждать два рабочих дня, а сообщения не читают вечером и в выходные. В таком случае нужно позвонить медсестре или на линию консультаций. О рецептах и анализах писать можно."
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Õde otsustab, kas on vaja arsti, nõuannet või erakorralist abi.",
-        "ru": "Медсестра решает, нужен ли врач, совет или экстренная помощь."
+        "et": "Pereõde hindab olukorda ja otsustab, kas patsient vajab samal päeval arsti, kas piisab nõuandest või tuleb pöörduda erakorralise meditsiini osakonda. Ta ei saada kõiki kohe EMO-sse.",
+        "ru": "Медсестра оценивает ситуацию и решает, нужен ли врач в тот же день, достаточно ли совета или нужно обратиться в отделение экстренной помощи. Она не отправляет всех сразу в приёмный покой."
       }
     },
     {
@@ -154,21 +154,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Elektronposti teel."
-        },
-        {
-          "id": "b",
           "text": "Telefonikõnega."
         },
         {
-          "id": "c",
+          "id": "b",
           "text": "Postiga."
+        },
+        {
+          "id": "c",
+          "text": "E-posti teel."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
-        "et": "Kutse saadetakse e-kirjaga.",
-        "ru": "Приглашение приходит по электронной почте."
+        "et": "Kutse saadetakse e-kirjaga, seepärast palutakse kontrollida kontaktandmeid.",
+        "ru": "Приглашение присылают по электронной почте, поэтому просят проверить контактные данные."
       }
     },
     {
@@ -177,18 +177,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Keskus on avatud ka nädalavahetusel."
+          "text": "Kolmapäeviti on keskus kauem avatud."
         },
         {
           "id": "b",
-          "text": "Kolmapäeviti on keskus kauem avatud."
+          "text": "Keskus on avatud ka nädalavahetusel."
         },
         {
           "id": "c",
           "text": "Nõuandeliin vastab nüüd ka õhtuti."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
         "et": "Kolmapäeviti on keskus avatud kella seitsmeni.",
         "ru": "По средам центр работает до семи вечера."

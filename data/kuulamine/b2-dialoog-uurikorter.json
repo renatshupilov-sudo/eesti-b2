@@ -7,8 +7,8 @@
     "ru": "Арендатор и владелец квартиры"
   },
   "instruction": {
-    "et": "Kuula telefonivestlust üürniku ja korteriomaniku vahel. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте телефонный разговор арендатора с владельцем квартиры. Выберите один ответ на каждый вопрос."
+    "et": "Kuula telefonivestlust üürniku ja korteriomaniku vahel. Iga küsimuse kohta vali üks õige vastus. Lühendatud harjutus, mitte täielik eksamiosa. Olukord on väljamõeldud ja hääl sünteetiline; tekst ei kirjelda tegelikke reegleid.",
+    "ru": "Прослушайте телефонный разговор арендатора с владельцем квартиры. Выберите один ответ на каждый вопрос. Сокращённое упражнение, а не полная часть экзамена. Ситуация вымышлена, голос синтетический; текст не описывает реальные правила."
   },
   "skill": "kuulamine",
   "topic": "igapaevaelu",
@@ -138,17 +138,17 @@
         },
         {
           "id": "b",
-          "text": "Pärast kella viit või neljapäeval."
+          "text": "Laupäeva hommikul, kui ta on kodus."
         },
         {
           "id": "c",
-          "text": "Laupäeva hommikul, kui ta on kodus."
+          "text": "Pärast kella viit või neljapäeval."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Liisa tahab olla kodus, kui torumees tuleb.",
-        "ru": "Лийза хочет быть дома во время визита сантехника."
+        "et": "Liisa ei taha, et torumees tuleks tema tööajal. Ta pakub aega pärast kella viit või neljapäeval, mil ta teeb kaugtööd ja on terve päeva kodus.",
+        "ru": "Лийза не хочет, чтобы сантехник приходил в её рабочее время. Она предлагает время после пяти или четверг, когда она работает удалённо и весь день дома."
       }
     },
     {
@@ -157,21 +157,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Korteris tehti remont."
+          "text": "Ühistu- ja küttekulud on kasvanud."
         },
         {
           "id": "b",
-          "text": "Ühistu- ja küttekulud on kasvanud."
+          "text": "Korteris tehti remont."
         },
         {
           "id": "c",
           "text": "Naabruses on üürid kõrgemad."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
-        "et": "Remondifondi makse ja küte on kallinenud.",
-        "ru": "Подорожали взнос в ремонтный фонд и отопление."
+        "et": "Omaniku sõnul on remondifondi makse suurenenud ja küte kallinenud. Remondist ega naabruse üürihindadest ta ei räägi.",
+        "ru": "По словам владельца, вырос взнос в ремонтный фонд и подорожало отопление. О ремонте и ценах аренды по соседству он не говорит."
       }
     },
     {
@@ -180,21 +180,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Teavitama üürnikku mitu kuud varem."
+          "text": "Küsima selleks korteriühistu nõusolekut."
         },
         {
           "id": "b",
-          "text": "Küsima selleks korteriühistu nõusolekut."
+          "text": "Teavitama üürnikku mitu kuud varem."
         },
         {
           "id": "c",
           "text": "Tegema korteris remondi."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
-        "et": "Lepingu järgi tuleb teatada kolm kuud ette.",
-        "ru": "По договору нужно предупредить за три месяца."
+        "et": "Lepingu järgi peab omanik üüri tõstmisest teatama vähemalt kolm kuud ette. Ühistu nõusolekut ega remonti selleks vaja ei ole.",
+        "ru": "По договору владелец должен сообщить о повышении арендной платы не менее чем за три месяца. Согласие товарищества и ремонт для этого не нужны."
       }
     },
     {
@@ -216,8 +216,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kevadel lisandub kakskümmend viis eurot, sügisel vaadatakse uuesti.",
-        "ru": "Весной плата вырастет на двадцать пять евро, осенью решат снова."
+        "et": "Kevadel tõuseb üür kahekümne viie euro võrra, see on pool plaanitud viiekümnest eurost. Sügisel vaadatakse olukord uuesti üle.",
+        "ru": "Весной плата вырастет на двадцать пять евро, то есть на половину запланированных пятидесяти. Осенью ситуацию снова обсудят."
       }
     }
   ]
