@@ -1,0 +1,309 @@
+{
+  "id": "uue-tootaja-sisseelamine-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Esimesed kuud uuel töökohal",
+    "ru": "Первые месяцы на новой работе"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored learning text (GPT); independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Et uutel töötajatel oleks lihtsam võõrasse töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib sobiva töövõtte leidmiseks juhendajalt {{g3}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "sisse elada"
+          ],
+          "options": [
+            "läbi elada",
+            "sisse elada",
+            "välja elada",
+            "üle elada"
+          ],
+          "explanation": {
+            "et": "Uude keskkonda sisse elama tähendab sellega kohanema. Läbi elama ja üle elama kirjeldavad millegi kogemist, välja elama aga näiteks tunnete väljendamist; need ei kirjelda siin kohanemist.",
+            "ru": "Sisse elama — освоиться в новой среде. Läbi elama и üle elama означают пережить что-либо, välja elama — например, выплеснуть эмоции; здесь речь об адаптации."
+          },
+          "references": [
+            {
+              "sonaveeb": "sisse elama"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "juhendajaks"
+          ],
+          "options": [
+            "asendajaks",
+            "esindajaks",
+            "hindajaks",
+            "juhendajaks"
+          ],
+          "explanation": {
+            "et": "Järgmine kõrvallause täpsustab kolleegi ülesannet: ta tutvustab töökorraldust ja vastab küsimustele, seega on ta juhendaja. Ta ei asenda ega esinda töötajat ning hindamine pole tema kirjeldatud ülesanne.",
+            "ru": "Следующее придаточное уточняет обязанности коллеги: познакомить с организацией работы и отвечать на вопросы, то есть быть наставником. Он не заменяет и не представляет сотрудника, оценивание не названо его задачей."
+          },
+          "references": [
+            {
+              "sonaveeb": "juhendaja"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "nõu küsida"
+          ],
+          "options": [
+            "nõu küsida",
+            "luba küsida",
+            "andmeid nõuda",
+            "tasu oodata"
+          ],
+          "explanation": {
+            "et": "Juhendaja aitab lahendada töö käigus tekkinud probleeme, seega küsib töötaja temalt nõu. Luba, andmed ja tasu ei ole siin eesmärgiks; kõik variandid võivad seostuda alaltütleva käändega.",
+            "ru": "Наставник помогает решать рабочие проблемы, поэтому у него спрашивают совета. Разрешение, данные и оплата здесь не являются целью; все варианты допускают аблатив."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Maret, kes asus ettevõttes tööle sügisel, tunnistab, et esialgu käisid mõned ülesanded talle {{g4}} jõu. Eriti raske oli harjuda uue arvutiprogrammiga, sest eelmises töökohas kasutati teistsugust süsteemi. Juhendaja ei parandanud vigu tema eest, vaid {{g5}} talle tagasisidet ja palus ülesannet uuesti täita. Iga nädala lõpus arutati, millele tuleks edaspidi rohkem tähelepanu {{g6}}.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "üle"
+          ],
+          "options": [
+            "vastu",
+            "alla",
+            "üle",
+            "mööda"
+          ],
+          "explanation": {
+            "et": "Üle jõu käima tähendab olema kellegi võimete jaoks liiga raske. Järgnev näide arvutiprogrammist kinnitab raskust. Teised kaassõnad seda püsiühendit ei moodusta.",
+            "ru": "Üle jõu käima — быть не по силам. Следующий пример с компьютерной программой подтверждает, что задания были слишком трудными. Остальные предлоги не образуют это устойчивое выражение."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõud"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "andis"
+          ],
+          "options": [
+            "pidas",
+            "andis",
+            "võttis",
+            "tegi"
+          ],
+          "explanation": {
+            "et": "Tagasisidet andma tähendab teisele inimesele tema töö kohta hinnangut või soovitusi jagama. Selles lauses on Maret tagasiside saaja; teised verbid ei väljenda sama tegevust.",
+            "ru": "Tagasisidet andma — давать обратную связь. В этом предложении Марет получает отзывы и рекомендации о своей работе; остальные глаголы не выражают это действие."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagasiside"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "pöörata"
+          ],
+          "options": [
+            "pidada",
+            "mõõta",
+            "säilitada",
+            "pöörata"
+          ],
+          "explanation": {
+            "et": "Millelegi tähelepanu pöörama tähendab millelegi keskenduma. Koos arutatakse, millised teemad vajavad edaspidi suuremat tähelepanu; teised verbid ei anna selles lauses sama tähendust.",
+            "ru": "Millelegi tähelepanu pöörama — уделять чему-либо внимание. Вместе обсуждают, чему в дальнейшем следует уделять больше внимания; другие глаголы не передают этот смысл."
+          },
+          "references": [
+            {
+              "sonaveeb": "tähelepanu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Programmi käigus selgus, et ka juhendajad vajavad tuge. Kuna uus kolleeg ei jõua kõigega kohe kaasa tulla, kulub juhendamisele oodatust rohkem aega. Et juhendamine ei toimuks puhkeaja {{g7}}, vähendati ajutiselt juhendajate muude tööülesannete mahtu. Korraldati ka koolitus, kus nad õppisid selgitama keerulisi töövõtteid nii, et õppija saaks neist {{g8}}. Juhendaja peab oskama ka ise abi {{g9}}, kui tal mõne küsimuse kohta teadmisi napib.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "arvelt"
+          ],
+          "options": [
+            "eel",
+            "nimel",
+            "arvelt",
+            "kaudu"
+          ],
+          "explanation": {
+            "et": "Millegi arvelt tähendab siin, et selleks kulutatakse aega, mis on mõeldud muuks. Muude tööülesannete vähendamine võimaldab juhendada tööajal, mitte puhkeaja arvelt. Eel, nimel ja kaudu seda mõtet ei väljenda.",
+            "ru": "Millegi arvelt — за счёт чего-либо. Сокращение других обязанностей позволяет наставлять в рабочее время, а не за счёт отдыха. Eel (перед), nimel (ради) и kaudu (через) не выражают этот смысл."
+          },
+          "references": [
+            {
+              "sonaveeb": "arvelt"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "aru"
+          ],
+          "options": [
+            "kinni",
+            "lahti",
+            "osa",
+            "aru"
+          ],
+          "explanation": {
+            "et": "Millestki aru saama tähendab midagi mõistma. Lahti saamine tähendaks millestki vabanemist, kinni saamine tabamist ja osa saamine osalemist või kogemist. Siin on eesmärk töövõtete mõistmine.",
+            "ru": "Millestki aru saama — понимать что-либо. Lahti saama — избавиться, kinni saama — поймать, osa saama — приобщиться или испытать что-либо. Здесь цель — понять рабочие приёмы."
+          },
+          "references": [
+            {
+              "sonaveeb": "aru saama"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "paluda"
+          ],
+          "options": [
+            "paluda",
+            "keelata",
+            "osutada",
+            "pakkuda"
+          ],
+          "explanation": {
+            "et": "Juhendajal endal napib teadmisi, mistõttu ta vajab abi teistelt. Abi paluma tähendab abi küsima; osutama ja pakkuma tähendaksid abi andmist, keelama aga abi takistamist.",
+            "ru": "Самому наставнику не хватает знаний, поэтому ему нужна помощь других. Abi paluma — просить о помощи; osutama и pakkuma означают оказывать или предлагать помощь, keelama — запрещать её."
+          },
+          "references": [
+            {
+              "sonaveeb": "paluma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Pärast katseaja lõppu küsiti uutelt töötajatelt, milline programmi osa aitas neil tööga harjuda ehk millest oli kõige rohkem {{g10}}. Enamik vastanutest hindas võimalust rääkida oma raskustest, ilma et neid oleks kohe halbadeks töötajateks peetud. Personalijuhi sõnul ei sobi programm kõigile ühtviisi hästi. Mõni töötaja vajab rohkem aega, teine vähem juhendamist. Seetõttu otsustati lähtuda iga töötaja individuaalsetest {{g11}} ja programmi vastavalt kohandada. Maret leiab, et tal on nüüd piisavalt enesekindlust, et uute ülesannetega iseseisvalt {{g12}}, ilma et ta peaks iga sammu juures abi küsima.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "kasu"
+          ],
+          "options": [
+            "kahju",
+            "vaeva",
+            "kasu",
+            "koormust"
+          ],
+          "explanation": {
+            "et": "Küsimus täpsustab, mis aitas töötajal tööga harjuda, seega küsitakse kasu kohta. Kahju on vastupidine, vaev ja koormus väljendavad pingutust, mitte abi.",
+            "ru": "Вопрос уточняет, что помогло привыкнуть к работе, поэтому речь о пользе. Kahju — вред, vaev и koormus обозначают усилие или нагрузку, а не помощь."
+          },
+          "references": [
+            {
+              "sonaveeb": "kasu"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "vajadustest"
+          ],
+          "options": [
+            "ametikohtadest",
+            "vajadustest",
+            "töötulemustest",
+            "töölepingutest"
+          ],
+          "explanation": {
+            "et": "Eelnevalt võrreldakse seda, kui palju aega ja juhendamist eri inimesed vajavad. Need on individuaalsed vajadused. Ametikohad, töötulemused ega lepingutingimused pole selles lõigus kohandamise alus.",
+            "ru": "Перед этим сравнивается, сколько времени и наставничества нужно разным людям. Это индивидуальные потребности. Должности, результаты работы и трудовые договоры не названы основанием для адаптации программы."
+          },
+          "references": [
+            {
+              "sonaveeb": "vajadus"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "toime tulla"
+          ],
+          "options": [
+            "toime tulla",
+            "hiljaks jääda",
+            "hätta jääda",
+            "vastu vaielda"
+          ],
+          "explanation": {
+            "et": "Millegagi toime tulema tähendab suutma seda teha. Abi küsimise vajadus on vähenenud; hiljaks või hätta jäämine väljendaks raskust, vastu vaidlemine aga eriarvamust.",
+            "ru": "Millegagi toime tulema — справляться с чем-либо. Потребность в помощи уменьшилась; hiljaks jääma и hätta jääma означают опоздать или оказаться в затруднении, vastu vaidlema — возражать."
+          },
+          "references": [
+            {
+              "sonaveeb": "toime tulema"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
