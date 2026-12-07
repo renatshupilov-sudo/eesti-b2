@@ -1,0 +1,449 @@
+{
+  "id": "kultuur-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: kultuur ja kunst",
+    "ru": "Словосочетания B2: культура и искусство"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Debüütromaan {{g1}} sel aastal kirjandusauhinna, mis tõi noorele autorile esimest korda laiema tuntuse.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "pälvis"
+          ],
+          "options": [
+            "omandas",
+            "pälvis",
+            "avaldas",
+            "esitas"
+          ],
+          "explanation": {
+            "et": "Auhinda pälvima tähendab seda tunnustusena saama. Omandama sobib teadmiste või vara kohta, avaldama ja esitama ei tähenda auhinna saamist.",
+            "ru": "Auhinda pälvima — удостоиться награды. Omandama — приобретать (знания, имущество); avaldama и esitama не означают получение награды."
+          },
+          "references": [
+            {
+              "sonaveeb": "pälvima"
+            },
+            {
+              "sonaveeb": "omandama"
+            },
+            {
+              "sonaveeb": "avaldama"
+            },
+            {
+              "sonaveeb": "esitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Külaselts salvestab vanemate inimeste laule ja lugusid, sest soovib kohalikku pärimust tulevastele põlvedele {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "säilitada"
+          ],
+          "options": [
+            "hoiustada",
+            "laenata",
+            "säilitada",
+            "rahastada"
+          ],
+          "explanation": {
+            "et": "Pärimust säilitama tähendab hoolitseda, et see ei kaoks. Hoiustama kasutatakse raha või esemete hoiule andmise kohta; laenama ja rahastama ei sobi kokku sihitisega pärimus ja tulevaste põlvedega.",
+            "ru": "Pärimust säilitama — сохранять наследие. Hoiustama — сдавать на хранение (деньги, вещи); laenama и rahastama здесь по смыслу не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "säilitama"
+            },
+            {
+              "sonaveeb": "hoiustama"
+            },
+            {
+              "sonaveeb": "laenama"
+            },
+            {
+              "sonaveeb": "rahastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Etenduse lõpus tõusis publik püsti ja näitlejad said {{g3}} aplausi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "tormilise"
+          ],
+          "options": [
+            "kõrge",
+            "tormilise",
+            "raske",
+            "sügava"
+          ],
+          "explanation": {
+            "et": "Tormiline aplaus on püsiühend ja tähendab väga elavat, pikka plaksutamist. Kõrge, raske ja sügav ei moodusta sõnaga aplaus loomulikku ühendit.",
+            "ru": "Tormiline aplaus — бурные аплодисменты (устойчивое сочетание). Kõrge, raske, sügav с aplaus не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "tormiline"
+            },
+            {
+              "sonaveeb": "aplaus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Väike kirjastus otsustas noore luuletaja esikkogu {{g4}} anda, kuigi suurt müüki sellelt ei oodatud.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "välja"
+          ],
+          "options": [
+            "üle",
+            "alla",
+            "välja",
+            "kätte"
+          ],
+          "explanation": {
+            "et": "Raamatut välja andma tähendab seda kirjastada. Üle andma ja kätte andma tähendavad üleandmist kellelegi, alla andma loobumist.",
+            "ru": "Välja andma — издавать (книгу). Üle andma, kätte andma — передать кому-то, alla andma — сдаться."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja andma"
+            },
+            {
+              "sonaveeb": "üle andma"
+            },
+            {
+              "sonaveeb": "alla andma"
+            },
+            {
+              "sonaveeb": "kätte andma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Festivali korraldajad {{g5}} kultuurifondilt toetust, kuid otsus selgub alles kevadel.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "taotlesid"
+          ],
+          "options": [
+            "määrasid",
+            "pakkusid",
+            "taotlesid",
+            "laenasid"
+          ],
+          "explanation": {
+            "et": "Toetust taotlema tähendab esitada toetuse saamiseks avaldus; otsuse ootamine näitab, et toetust alles küsitakse. Määrama ja pakkuma teeb toetuse andja, laenama ei sobi toetuse kohta.",
+            "ru": "Toetust taotlema — подавать заявку на грант; решение ещё ожидается. Määrama и pakkuma — действия того, кто выделяет поддержку; laenama — брать в долг."
+          },
+          "references": [
+            {
+              "sonaveeb": "taotlema"
+            },
+            {
+              "sonaveeb": "määrama"
+            },
+            {
+              "sonaveeb": "pakkuma"
+            },
+            {
+              "sonaveeb": "laenama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Tänu uuele tõlkele {{g6}} romaan lõpuks ka Läti lugejateni.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "jõudis"
+          ],
+          "options": [
+            "jõudis",
+            "tuli",
+            "kasvas",
+            "ulatus"
+          ],
+          "explanation": {
+            "et": "Lugejateni jõudma tähendab saada lugejatele kättesaadavaks. Tulema, kasvama ja ulatuma ei moodusta väljendiga lugejateni loomulikku ühendit.",
+            "ru": "Jõudma lugejateni — дойти до читателя. Tulema, kasvama, ulatuma с lugejateni не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõudma"
+            },
+            {
+              "sonaveeb": "ulatuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Kuigi enamik neist elab nüüd linnas, otsustasid küla noored vana jaanitule traditsiooni elus {{g7}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "hoida"
+          ],
+          "options": [
+            "pidada",
+            "jätta",
+            "hoida",
+            "olla"
+          ],
+          "explanation": {
+            "et": "Elus hoidma tähendab tagada, et midagi jätkub. Elus pidama, elus jätma ja elus olema ei moodusta sihitisega traditsioon loomulikku ühendit.",
+            "ru": "Elus hoidma — поддерживать (традицию). Pidama, jätma и olema здесь не образуют естественного сочетания."
+          },
+          "references": [
+            {
+              "sonaveeb": "elus"
+            },
+            {
+              "sonaveeb": "hoidma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Noor tantsija tegi oma {{g8}} rahvusballeti laval juba seitsmeteistkümneaastaselt.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "debüüdi"
+          ],
+          "options": [
+            "debüüdi",
+            "kõne",
+            "lõpu",
+            "alguse"
+          ],
+          "explanation": {
+            "et": "Debüüti tegema tähendab esimest korda avalikult esineda. Alguse tegema ei kasutata isikliku esmaesinemise kohta, kõnet peetakse, lõpp tehakse millelegi.",
+            "ru": "Debüüti tegema — дебютировать. Alguse tegema не говорят о первом выступлении; kõne (речь) произносят — pidama; lõpu tegema — положить конец чему-то."
+          },
+          "references": [
+            {
+              "sonaveeb": "debüüt"
+            },
+            {
+              "sonaveeb": "algus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kunstniku hilisemad maalid on praegu linnagaleriis {{g9}}, enne kui need lähevad välismaale.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "väljas"
+          ],
+          "options": [
+            "ees",
+            "väljas",
+            "sees",
+            "peal"
+          ],
+          "explanation": {
+            "et": "Väljas olema tähendab näitusel eksponeeritud olema. Ees, sees ja peal ei anna sellises kontekstis näitusele viitavat tähendust.",
+            "ru": "Väljas olema — быть выставленным (на выставке). Ees, sees, peal такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "väljas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Uus lavastus leidis kriitikute seas laialdast {{g10}}: sellest kirjutati nii päevalehtedes kui ka kultuuriajakirjades.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "vastukaja"
+          ],
+          "options": [
+            "vastust",
+            "vastuolu",
+            "vastukaja",
+            "vastutust"
+          ],
+          "explanation": {
+            "et": "Vastukaja leidma tähendab tekitada arvamusi ja reaktsioone. Vastust leidma tähendab küsimusele lahenduse leidmist, vastuolu ja vastutus ei sobi siia.",
+            "ru": "Vastukaja leidma — получить отклик, резонанс. Vastust leidma — найти ответ на вопрос; vastuolu (противоречие) и vastutus (ответственность) не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastukaja"
+            },
+            {
+              "sonaveeb": "vastus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kohtumisõhtut kirjanikuga {{g11}} raamatukogu juhataja, kes esitas ka publiku küsimusi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "juhtis"
+          ],
+          "options": [
+            "kandis",
+            "juhtis",
+            "hoidis",
+            "tegi"
+          ],
+          "explanation": {
+            "et": "Õhtut juhtima tähendab olla selle juht ja vestluse suunaja. Kandma, hoidma ja tegema ei moodusta sõnaga õhtu selles tähenduses loomulikku ühendit.",
+            "ru": "Õhtut juhtima — вести вечер. Kandma, hoidma, tegema в этом значении с õhtu не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "juhtima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Lavastuse esietendus {{g12}} järgmise kuu alguses suures saalis.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "toimub"
+          ],
+          "options": [
+            "juhtub",
+            "tekib",
+            "sünnib",
+            "toimub"
+          ],
+          "explanation": {
+            "et": "Etendus või üritus toimub kindlal ajal ja kohas. Juhtuma ja tekkima kasutatakse ootamatute sündmuste või nähtuste kohta, sündima tähendab ilmale tulemist.",
+            "ru": "Мероприятие toimub — проходит, состоится. Juhtuma — случаться, tekkima — возникать, sündima — рождаться."
+          },
+          "references": [
+            {
+              "sonaveeb": "toimuma"
+            },
+            {
+              "sonaveeb": "juhtuma"
+            },
+            {
+              "sonaveeb": "tekkima"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
