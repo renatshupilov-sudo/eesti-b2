@@ -98,8 +98,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Plaanilise aja palutakse broneerida eelkõige internetis. Telefon jääb alles, kuid hommikuti on liinid koormatud; registratuur aitab ainult neid, kellel pole arvutit ega nutitelefoni.",
-        "ru": "Плановый приём просят бронировать прежде всего через интернет. Телефон остаётся, но по утрам линии перегружены; регистратура помогает только тем, у кого нет компьютера или смартфона."
+        "et": "Plaanilise vastuvõtu aeg palutakse broneerida eelkõige internetis. Telefoni teel saab endiselt aega kokku leppida, kuid hommikuti on liinid koormatud; registratuuri töötaja aitab kohapeal neid, kellel pole arvutit ega nutitelefoni.",
+        "ru": "Плановый приём просят бронировать прежде всего через интернет. По телефону записаться по-прежнему можно, но по утрам линии перегружены; сотрудник регистратуры помогает на месте тем, у кого нет компьютера или смартфона."
       }
     },
     {
@@ -121,8 +121,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ägedate kaebustega ei saa oodata kaks tööpäeva ja sõnumeid ei loeta õhtuti ega nädalavahetustel. Sellisel juhul tuleb helistada pereõele või nõuandeliinile. Retsepti ja analüüside kohta võib kirjutada.",
-        "ru": "При острых жалобах нельзя ждать два рабочих дня, а сообщения не читают вечером и в выходные. В таком случае нужно позвонить медсестре или на линию консультаций. О рецептах и анализах писать можно."
+        "et": "Digiregistratuuri sõnumitele vastatakse tavaliselt kahe tööpäeva jooksul ja neid ei loeta õhtuti ega nädalavahetustel, seepärast ei sobi see kanal ägedate kaebuste korral. Siis tuleb helistada pereõele, keskuse suletud ajal nõuandeliinile ja eluohtliku seisundi korral hädaabinumbrile. Retsepti ja analüüside kohta võib kirjutada.",
+        "ru": "На сообщения в цифровой регистратуре обычно отвечают в течение двух рабочих дней, вечером и в выходные их не читают, поэтому при острых жалобах этот канал не подходит. Тогда нужно звонить медсестре, когда центр закрыт — на линию консультаций, а при угрозе жизни — по номеру экстренной помощи. О рецептах и анализах писать можно."
       }
     },
     {
@@ -190,8 +190,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kolmapäeviti on keskus nüüd avatud kella seitsmeni. Nädalavahetuse lahtiolekust ei räägita ja nõuandeliin töötas ööpäev läbi ka varem.",
-        "ru": "По средам центр теперь работает до семи вечера. О работе в выходные не говорится, а линия консультаций и раньше работала круглосуточно."
+        "et": "Kolmapäeviti on keskus nüüd avatud kella seitsmeni. Nädalavahetuse lahtiolekust ei räägita; nõuandeliin töötab ööpäev läbi, kuid selle tööaja muutumisest ei räägita.",
+        "ru": "По средам центр теперь работает до семи вечера. О работе в выходные не говорится; линия консультаций работает круглосуточно, но об изменении её графика не говорится."
       }
     }
   ]

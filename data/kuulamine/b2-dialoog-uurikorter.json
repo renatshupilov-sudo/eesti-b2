@@ -147,8 +147,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Liisa ei taha, et torumees tuleks tema tööajal. Ta pakub aega pärast kella viit või neljapäeval, mil ta teeb kaugtööd ja on terve päeva kodus.",
-        "ru": "Лийза не хочет, чтобы сантехник приходил в её рабочее время. Она предлагает время после пяти или четверг, когда она работает удалённо и весь день дома."
+        "et": "Liisa ei soovi, et torumees tuleks ajal, mil teda pole kodus. Ta pakub aega pärast kella viit või neljapäeval, kui ta teeb kaugtööd ja on terve päeva kodus.",
+        "ru": "Лийза не хочет, чтобы сантехник пришёл, когда её нет дома. Она предлагает время после пяти или четверг, когда она работает удалённо и весь день дома."
       }
     },
     {
@@ -170,8 +170,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Omaniku sõnul on remondifondi makse suurenenud ja küte kallinenud. Remondist ega naabruse üürihindadest ta ei räägi.",
-        "ru": "По словам владельца, вырос взнос в ремонтный фонд и подорожало отопление. О ремонте и ценах аренды по соседству он не говорит."
+        "et": "Omaniku sõnul on remondifondi makse suurenenud ja küte kallinenud. Ta ei nimeta üüritõusu põhjuseks korteri remonti ega naabruse üürihindu.",
+        "ru": "По словам владельца, вырос взнос в ремонтный фонд и подорожало отопление. Ремонт квартиры и цены аренды по соседству он причиной повышения не называет."
       }
     },
     {
@@ -193,8 +193,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lepingu järgi peab omanik üüri tõstmisest teatama vähemalt kolm kuud ette. Ühistu nõusolekut ega remonti selleks vaja ei ole.",
-        "ru": "По договору владелец должен сообщить о повышении арендной платы не менее чем за три месяца. Согласие товарищества и ремонт для этого не нужны."
+        "et": "Lepingu järgi peab omanik üüri tõstmisest teatama vähemalt kolm kuud ette. Ühistu nõusolekut ega remonti tingimusena vestluses ei mainita.",
+        "ru": "По договору владелец должен сообщить о повышении арендной платы не менее чем за три месяца. Согласие товарищества или ремонт как условие в разговоре не упоминаются."
       }
     },
     {
