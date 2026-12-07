@@ -20,7 +20,7 @@
       "paragraphs": [
         "Ühe väikelinna kultuurikeskus otsustas koguda kohalike elanike mälestusi kunagistest töökohtadest. Korraldaja Helen soovis, et valmiv helikogu ei piirduks ettevõtete juhtide jutustustega. {{g1}} Nii jõudis vestlejate hulka näiteks endine pagar, kes ei olnud varem ühelgi avalikul üritusel oma tööst rääkinud.",
         "Esimest vestlust salvestati keskuse fuajees. Alles hiljem, kõrvaklappidega materjali kuulates, sai Helen aru, kui sageli oli ukse avanemise heli jutustaja hääle summutanud. {{g2}} Järgmisel kohtumisel oli kõne juba hästi kuuldav, kuigi kasutati täpselt sama tehnikat.",
-        "Vestlejad meenutasid sageli asju, mille tähendus oli noorematele kuulajatele võõras. Üks mees rääkis näiteks tööpäeva alguses kasutatud märguannetest, kuid ei osanud arvata, et neid tuleks selgitada. {{g3}} Nende abiga sai hiljem avaldamiseks lisada lühikesi märkusi, ilma et oleks tulnud jutustaja enda sõnu ümber teha.",
+        "Vestlejad meenutasid sageli asju, mille tähendus oli noorematele kuulajatele võõras. Üks mees rääkis näiteks tööpäeva alguses kasutatud märguannetest, kuid ei osanud arvata, et neid tuleks selgitada. {{g3}} Saadud vastuste põhjal sai hiljem avaldamiseks lisada lühikesi märkusi, ilma et oleks tulnud jutustaja enda sõnu ümber teha.",
         "Üks naine soovis kohtumise katkestada, kui jutt jõudis kunagise tööõnnetuseni. Helen ei hakanud teda veenma, vaid lõpetas selleks päevaks salvestamise. {{g4}} Vahepeal oli naisel olnud võimalik rahulikult otsustada, millest ta soovib siiski rääkida.",
         "Kui materjali hakati avaldamiseks ette valmistama, tuli otsustada, kuidas aidata kuulajal pikki vestlusi kasutada. Tunniajases jutustuses võis ühe teema leidmiseks kuluda palju aega. {{g5}} Nii sai huviline minna otse teda huvitava osa algusesse, ilma et oleks pidanud ülejäänud juttu kuulama.",
         "Projekti tutvustamiseks kutsuti kohalikud elanikud ühisele kuulamisõhtule. Korraldajad olid valinud katkendid, mis kirjeldasid sarnaseid töösituatsioone eri aastakümnetel. {{g6}} Ootamatu erinevus tekitas arutelu selle üle, kuidas oli muutunud töötaja võimalus oma tööpäeva korraldada.",
@@ -58,7 +58,7 @@
         },
         {
           "id": "x8",
-          "text": "Iga sellise koha kohta pani Helen kirja küsimuse, millele palus pärast salvestamist eraldi vastata."
+          "text": "Helen pani iga sellise märguande kohta kirja küsimuse ja palus jutustajal sellele pärast salvestamist vastata."
         },
         {
           "id": "x9",
@@ -86,8 +86,8 @@
           "id": "g3",
           "answer": "x8",
           "explanation": {
-            "et": "Selgitamata jäänud töövõtted tekitavad vajaduse lisaküsimuste järele; „Nende abiga“ viitab neile küsimustele ja saadud vastustele.",
-            "ru": "Необъяснённые особенности работы требуют дополнительных вопросов; «с их помощью» отсылает к вопросам и полученным ответам."
+            "et": "Töövõtete tähendus vajab täpsustamist. Helen esitab küsimuse, jutustaja vastab sellele ning saadud vastuste põhjal saab koostada lühikesed selgitused. Seos on sisuline ja põhjuslik.",
+            "ru": "Значение рабочих приёмов нужно уточнить. Хелен задаёт вопрос, собеседник отвечает, а на основе полученных ответов можно составить краткие пояснения. Связь смысловая и причинно-следственная."
           }
         },
         {
