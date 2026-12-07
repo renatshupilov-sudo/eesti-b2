@@ -1,0 +1,193 @@
+{
+  "id": "b2-luhitekstid-teated",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Teated ja lühikesed vestlused",
+    "ru": "Объявления и короткие разговоры"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus.",
+    "ru": "Прослушайте пять коротких фрагментов. Выберите один ответ на каждый."
+  },
+  "skill": "kuulamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-teated.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Apteeker",
+      "C": "Sõbranna",
+      "D": "Sõber"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head reisijad! Tallinna rong hilineb umbes kakskümmend minutit, sest raudteel tehakse remonti. Need, kes peavad jõudma lennujaama, võivad sõita jaama eest väljuva asendusbussiga. Rongipiletid kehtivad ka bussis."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere, helistan apteegist teie retsepti pärast. Arsti määratud ravimit meil praegu ei ole, aga saame pakkuda sama toimeainega odavamat ravimit. Kui see teile ei sobi, tellime esialgse ravimi homseks. Palun helistage meile tagasi."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas sa oled uuest jõusaalist midagi kuulnud?"
+      },
+      {
+        "speaker": "D",
+        "text": "Käisin seal eile. Saal on suur ja moodne, aga hommikuti on seal nii palju inimesi, et masinate järele tuleb oodata. Edaspidi lähen pigem lõunaajal."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Homme on Lõuna-Eestis oodata tugevat lumesadu. Teed võivad olla libedad juba hommikul, nii et võimaluse korral tasub sõit edasi lükata. Põhja-Eestis on sadu nõrgem, kuid õhtu poole tuul tugevneb."
+      },
+      {
+        "speaker": "B",
+        "text": "Viies tekst. Head kliendid! Inventuuri tõttu on meie kauplus pühapäeval suletud. Esmaspäeval avame tavalisest tund aega hiljem. Internetipood töötab nagu ikka ja tellimused saab kätte pakiautomaadist."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "b7820cea638046963be30d61e48565d6f7e730d9a5fce3532bffee97b2486cdd",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "c4993c5760111d5975ff838e107a821ddca00c635f868953a3b40b35f1bd5a86",
+    "configSha256": "7e9432a4648ea613f879b75cd7fbcbe99f2bad7747b6921115f1930e2cfa788e"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mida saavad teha need, kes peavad jõudma lennujaama?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Osta jaamast eraldi bussipilet."
+        },
+        {
+          "id": "b",
+          "text": "Kasutada bussis oma rongipiletit."
+        },
+        {
+          "id": "c",
+          "text": "Vahetada rongipilet jaamas bussipileti vastu."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Rongipiletid kehtivad ka asendusbussis.",
+        "ru": "Билеты на поезд действуют и в автобусе."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks apteek helistab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arsti välja kirjutatud retsept on aegunud."
+        },
+        {
+          "id": "b",
+          "text": "Ravim on juba kohale jõudnud."
+        },
+        {
+          "id": "c",
+          "text": "Määratud ravimi asemel pakutakse teist."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Pakutakse sama toimeainega odavamat ravimit.",
+        "ru": "Предлагают более дешёвый препарат с тем же действующим веществом."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks teine vestleja ei taha enam hommikul jõusaali minna?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Siis on seal liiga palju rahvast."
+        },
+        {
+          "id": "b",
+          "text": "Hommikul on saal suletud."
+        },
+        {
+          "id": "c",
+          "text": "Lõunaajal on treeningud odavamad."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Hommikuti tuleb masinate järele oodata.",
+        "ru": "По утрам приходится ждать тренажёров."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida soovitatakse homme Lõuna-Eestis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sõita juba varahommikul, enne lumesadu."
+        },
+        {
+          "id": "b",
+          "text": "Sõita Lõuna-Eesti asemel põhja poole."
+        },
+        {
+          "id": "c",
+          "text": "Võimalusel sõit hilisemaks jätta."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teed võivad olla libedad, sõitu tasub edasi lükata.",
+        "ru": "Дороги могут быть скользкими, поездку лучше отложить."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mis juhtub esmaspäeval?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kauplus on terve päeva suletud."
+        },
+        {
+          "id": "b",
+          "text": "Kauplus avatakse hiljem kui tavaliselt."
+        },
+        {
+          "id": "c",
+          "text": "Internetipood on samuti terve päeva suletud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Esmaspäeval avatakse tund aega hiljem.",
+        "ru": "В понедельник магазин откроется на час позже."
+      }
+    }
+  ]
+}
