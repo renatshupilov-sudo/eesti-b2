@@ -280,7 +280,7 @@
     },
     {
       "id": "i10",
-      "text": "{{g10}} koguti tagasisidet nii töötajatelt kui ka klientidelt.",
+      "text": "Töörühm kogus tagasisidet {{g10}} nii töötajatelt kui ka klientidelt.",
       "grammar": [
         "kaanded"
       ],
