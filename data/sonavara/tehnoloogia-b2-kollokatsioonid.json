@@ -1,6 +1,6 @@
 {
   "id": "tehnoloogia-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: tehnoloogia ja digimaailm",
@@ -97,7 +97,7 @@
     },
     {
       "id": "i3",
-      "text": "Ettevõte otsustas enne tundlike dokumentide saatmist need {{g3}}, nii et nende sisu saaks lugeda dekrüpteerimisvõtme abil.",
+      "text": "Ettevõte otsustas enne tundlike dokumentide saatmist need {{g3}}, et kõrvaline isik ei saaks nende sisu ilma salajase võtmeta lugeda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -189,10 +189,10 @@
             "vormistada",
             "sünkroonida",
             "kustutada",
-            "krüptida"
+            "krüpteerida"
           ],
           "explanation": {
-            "et": "Kalendreid sünkroonima tähendab hoidma eri seadmetes olevad kalendriandmed omavahel kooskõlas. Vormistamine, kustutamine ja krüptimine ei taga muudatuste ülekandumist.",
+            "et": "Kalendreid sünkroonima tähendab hoidma eri seadmetes olevad kalendriandmed omavahel kooskõlas. Vormistamine, kustutamine ja krüpteerimine ei taga muudatuste ülekandumist.",
             "ru": "Kalendreid sünkroonima — синхронизировать календари, поддерживать согласованность данных на устройствах. Оформление, удаление и шифрование не обеспечивают перенос изменений."
           },
           "references": [
@@ -206,7 +206,7 @@
               "sonaveeb": "kustutama"
             },
             {
-              "sonaveeb": "krüptima"
+              "sonaveeb": "krüpteerima"
             }
           ]
         }
@@ -370,7 +370,7 @@
     },
     {
       "id": "i10",
-      "text": "Uus rakendus võimaldab lepingu {{g10}} ilma paberit kasutamata, lisades dokumendile õiguslikult kehtiva elektroonilise allkirja.",
+      "text": "Uus rakendus võimaldab lepingu {{g10}} nii, et osapooled saavad oma nõusolekut õiguslikult siduval viisil kinnitada ka eri riikides viibides, ilma paberit kasutamata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -409,7 +409,7 @@
     },
     {
       "id": "i11",
-      "text": "Kui telefoni kasutamine hakkab segama und ja suhtlemist ning inimene ei suuda kasutusaega piirata, võib ta olla hakanud {{g11}} sõltuma.",
+      "text": "Kui inimene tunneb rahutust kohe, kui tema taskusse mahtuv elektrooniline abivahend pole käepärast, isegi juhul, kui ta kasutab seda tavaliselt võrguühenduseta ja väljalülitatud märguannetega, võib ta olla hakanud {{g11}} sõltuma.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -420,27 +420,27 @@
             "nutiseadmest"
           ],
           "options": [
-            "failivormingust",
-            "andmebaasist",
+            "internetiühendusest",
+            "sotsiaalmeediast",
             "nutiseadmest",
-            "võrguaadressist"
+            "teavitustest"
           ],
           "explanation": {
-            "et": "Nutiseadmest sõltuma kirjeldab siin raskust telefoni kasutamist piirata. Failivorming, andmebaas ja võrguaadress on tehnilised mõisted, mis ei tähista kirjeldatud seadet.",
-            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства; здесь трудно ограничить использование телефона. Формат файла, база данных и сетевой адрес — технические понятия, а не описанное устройство."
+            "et": "Nutiseadmest sõltuma tähendab siin, et seadme puudumine tekitab rahutust. Kirjeldus keskendub füüsilise vahendi kättesaadavusele, mitte internetiühendusele, sotsiaalmeediale ega teavitustele: seadet kasutatakse ka võrguühenduseta ja märguanneteta.",
+            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства. Здесь тревогу вызывает отсутствие самого физического устройства, а не доступа к интернету, социальным сетям или уведомлениям: устройство используют и без подключения к сети и без уведомлений."
           },
           "references": [
             {
-              "sonaveeb": "failivorming"
+              "sonaveeb": "internetiühendus"
             },
             {
-              "sonaveeb": "andmebaas"
+              "sonaveeb": "sotsiaalmeedia"
             },
             {
               "sonaveeb": "nutiseade"
             },
             {
-              "sonaveeb": "võrguaadress"
+              "sonaveeb": "teavitus"
             }
           ]
         }
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Rakendus saadab kasutajale teavituse, kui telefoni aku hakkab {{g12}}, et seade ei lülituks ootamatult välja.",
+      "text": "Rakendus hoiatab kasutajat, kui telefoni aku hakkab {{g12}}: alles on vähe energiat ja seade võib peagi välja lülituda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -459,27 +459,27 @@
             "tühjenema"
           ],
           "options": [
-            "käivituma",
+            "kuumenema",
             "tühjenema",
-            "uuenema",
-            "sünkroonima"
+            "paisuma",
+            "jahtuma"
           ],
           "explanation": {
-            "et": "Aku tühjenema tähendab, et aku laeng väheneb. Käivitumine tähendab töö algust, uuenemine muutumist uuemaks ja sünkroonimine andmete kooskõlla viimist; need ei kirjelda aku laengu vähenemist.",
-            "ru": "Aku tühjenema — аккумулятор разряжается. Запуск означает начало работы, обновление — переход к новому состоянию, синхронизация — согласование данных; они не обозначают уменьшение заряда."
+            "et": "Aku tühjenema tähendab, et aku laeng väheneb. Kuumenemine ja jahtumine kirjeldavad temperatuuri muutumist, paisumine aga mõõtmete suurenemist; hoiatus puudutab siin vähest allesjäänud energiat.",
+            "ru": "Aku tühjenema — аккумулятор разряжается, его заряд уменьшается. Нагревание и охлаждение описывают изменение температуры, вздутие — увеличение размеров; здесь предупреждение относится к малому оставшемуся запасу энергии."
           },
           "references": [
             {
-              "sonaveeb": "käivituma"
-            },
-            {
-              "sonaveeb": "uuenema"
-            },
-            {
-              "sonaveeb": "sünkroonima"
+              "sonaveeb": "kuumenema"
             },
             {
               "sonaveeb": "tühjenema"
+            },
+            {
+              "sonaveeb": "paisuma"
+            },
+            {
+              "sonaveeb": "jahtuma"
             }
           ]
         }
