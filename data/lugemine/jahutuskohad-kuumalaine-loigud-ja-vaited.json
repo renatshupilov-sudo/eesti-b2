@@ -1,0 +1,121 @@
+{
+  "id": "jahutuskohad-kuumalaine-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Kuhu minna, kui väljas on liiga palav?",
+    "ru": "Куда пойти, когда на улице слишком жарко?"
+  },
+  "instruction": {
+    "et": "Loe väiteid ja teksti. Otsusta, millise tekstilõiguga (A–F) iga väide kokku sobib. Ühte lõiku võib valida mitu korda. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте утверждения и текст. Определите, какому абзацу (A–F) соответствует каждое утверждение. Один абзац можно выбрать несколько раз. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "ilm-ja-kliima",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); people, institutions and events invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Jahutuskohad kuumalaine ajal",
+    "paragraphs": [
+      "Möödunud suvel kestis ühes Eesti maakonnalinnas kuumalaine peaaegu kaks nädalat ja õhutemperatuur tõusis mitmel päeval üle kolmekümne kraadi. Linna sotsiaalosakonna juhataja Helen rääkis, et kõige raskem oli üksi elavatel eakatel, kelle korterid asusid vanade majade ülemistel korrustel. Mõni neist ei julgenud kuumuse tõttu nädal aega õue minna ja poest toidu toomiseks tuli paluda naabrite abi.",
+      "Selle kogemuse põhjal otsustas linn tänavu esimest korda avada nn jahutuskohad. Need on konditsioneeriga ruumid raamatukogus, päevakeskuses ja ühes kaubanduskeskuses, kuhu igaüks võib kuumal päeval tasuta tulla, et puhata, vett juua ja jahedas olla. Jahutuskohad avatakse siis, kui ilmateenistus annab välja kuumahoiatuse, ning neid hoitakse lahti õhtul kella üheksani.",
+      "Esimesel nädalal oli külastajaid oodatust vähem. Helen arvab, et paljud ei teadnud teenusest, sest infot jagati peamiselt linna kodulehel ja sotsiaalmeedias, mida eakad kasutavad harva. Seetõttu hakati kuulutusi riputama ka trepikodadesse ja apteekidesse ning perearstid lubasid oma patsientidele jahutuskohtadest rääkida.",
+      "Teisel kuumalainel oli pilt juba hoopis teine. Raamatukogu jahutatud lugemissaalis istus pärastlõunal korraga kuni nelikümmend inimest. Raamatukoguhoidja sõnul tulid paljud alguses ainult jahedusse, kuid hakkasid seejärel ajalehti ja raamatuid lugema ning omavahel vestlema. Mõni külastaja tunnistas, et oli suve jooksul esimest korda kodust kaugemale liikunud.",
+      "Kõik ei olnud siiski lahendusega rahul. Mitu liikumisraskustega elanikku märkis, et kuumaga on neil raske isegi lähimasse jahutuskohta jõuda. Linn kaalub seetõttu järgmiseks suveks transporditeenust, mis tooks soovijad kodust kohale. Lisaks tehti ettepanek, et vabatahtlikud võiksid kuumadel päevadel helistada üksi elavatele eakatele ja küsida, kas neil on kõik korras.",
+      "Kliimaeksperdi hinnangul muutuvad kuumalained Eestis tulevikus sagedasemaks ja pikemaks, nii et jahutuskohad ei ole pelgalt ajutine abinõu. Ta rõhutab aga, et need ei lahenda põhiprobleemi. Pikemas plaanis tuleks tema sõnul istutada linna rohkem puid, rajada varjulisi puhkealasid ning vanade majade renoveerimisel mõelda ka sellele, kuidas korterid suvel liigselt ei kuumeneks."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Infot uue teenuse kohta levitati alguses kanalites, mis ei jõudnud sihtrühmani.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „…infot jagati peamiselt linna kodulehel ja sotsiaalmeedias, mida eakad kasutavad harva.“",
+            "ru": "Абзац C: Информацию сначала распространяли в каналах, которыми пожилые почти не пользуются."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Jahutuskohad töötavad ainult ametliku hoiatuse ajal.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: „Jahutuskohad avatakse siis, kui ilmateenistus annab välja kuumahoiatuse…“",
+            "ru": "Абзац B: Пункты охлаждения открываются, когда синоптики объявляют предупреждение о жаре."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Mõned eakad sõltusid kuumuse ajal teiste abist igapäevastes toimetustes.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: „…poest toidu toomiseks tuli paluda naabrite abi.“",
+            "ru": "Абзац A: Некоторым пожилым приходилось просить соседей принести еду из магазина."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Jahutuskohast sai ka suhtlemise paik.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: „…hakkasid seejärel ajalehti ja raamatuid lugema ning omavahel vestlema.“",
+            "ru": "Абзац D: Люди начали читать и общаться между собой."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Teenus ei ole kõigile ühtviisi kättesaadav.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „…kuumaga on neil raske isegi lähimasse jahutuskohta jõuda.“",
+            "ru": "Абзац E: Людям с ограниченной подвижностью трудно даже добраться до ближайшего пункта."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Eksperdi sõnul tuleb kuumuse vastu võidelda ka linnaruumi ja hoonete kaudu.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: „…istutada linna rohkem puid, rajada varjulisi puhkealasid ning vanade majade renoveerimisel mõelda ka sellele…“",
+            "ru": "Абзац F: Эксперт предлагает сажать деревья, создавать тенистые зоны и учитывать жару при ремонте домов."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Inimestele helistamine võiks aidata märgata, kui keegi vajab abi.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „…vabatahtlikud võiksid kuumadel päevadel helistada üksi elavatele eakatele ja küsida, kas neil on kõik korras.“",
+            "ru": "Абзац E: Волонтёры могли бы звонить одиноким пожилым и спрашивать, всё ли в порядке."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Teavitamise muutmise järel kasvas külastajate arv tunduvalt.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: „Teisel kuumalainel oli pilt juba hoopis teine. … istus pärastlõunal korraga kuni nelikümmend inimest.“",
+            "ru": "Абзац D: Во вторую волну жары картина была совсем другой: до сорока человек одновременно."
+          }
+        }
+      ]
+    }
+  ]
+}
