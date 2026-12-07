@@ -171,7 +171,7 @@
     },
     {
       "id": "i6",
-      "text": "Pere jäi eelmisel nädalal kontserdipiletitest ilma. Ema väljendab tagantjärele täitumata soovi: kui me ometi {{g6}} piletid õigel ajal ostnud!",
+      "text": "Pere jäi eelmisel nädalal kontserdipiletitest ilma. Ema väljendab tingiva kõneviisi minevikus täitumata soovi: kui me ometi {{g6}} piletid õigel ajal ostnud!",
       "grammar": [
         "tingiv-koneviis"
       ],
@@ -231,7 +231,7 @@
     },
     {
       "id": "i8",
-      "text": "Ta uuris hommikul rikutud dokumente otsekui {{g8}} ta neid eile ise, kuigi oli kindlalt teada, et ta polnud siis kontoris.",
+      "text": "Kasuta minevikus toimunud tegevuse kohta tingivat kõneviisi: ta uuris hommikul kahjustatud dokumente, otsekui {{g8}} ta neid eelmisel õhtul ise, kuigi oli kindlalt teada, et ta polnud siis kontoris.",
       "grammar": [
         "tingiv-koneviis"
       ],
