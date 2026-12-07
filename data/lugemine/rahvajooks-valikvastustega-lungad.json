@@ -108,14 +108,14 @@
             "kulus"
           ],
           "options": [
-            "jäi",
+            "kasvas",
             "tuli",
             "kulus",
             "möödus"
           ],
           "explanation": {
-            "et": "Aega kulub millegi peale: planeerimine võttis kõige rohkem aega. Jääma, tulema ja mööduma ei moodusta konstruktsiooniga „millegi peale“ seda tähendust.",
-            "ru": "Aega kulub millegi peale — на что-то уходит время: больше всего времени ушло на планирование трассы. Jääma, tulema и mööduma с „mille peale“ такого значения не дают."
+            "et": "Aega kulub millegi peale: planeerimine võttis kõige rohkem aega. Kasvama, tulema ja mööduma ei moodusta konstruktsiooniga „millegi peale“ seda tähendust.",
+            "ru": "Aega kulub millegi peale — на что-то уходит время: больше всего времени ушло на планирование трассы. Kasvama, tulema и mööduma с „millegi peale“ такого значения не дают."
           },
           "references": [
             {
@@ -183,8 +183,8 @@
             "leidmine"
           ],
           "explanation": {
-            "et": "Vabatahtlik töö on tasuta, seega palkamine ja tasustamine ei sobi. Järgmised laused räägivad, kui palju abilisi oli vaja ja kust nad leiti: probleem oli abiliste leidmine. Kaotamine ei sobi sisuga.",
-            "ru": "Волонтёрская работа бесплатна, поэтому palkamine (наём) и tasustamine (оплата) не подходят. Следующие предложения говорят, сколько помощников было нужно и где их нашли: проблемой был их поиск. Kaotamine (потеря) не подходит по смыслу."
+            "et": "Järgmised laused räägivad, kui palju abilisi oli vaja ja kust nad lõpuks leiti (appi tuli gümnaasium): probleem oli abiliste leidmine. Palkamisest, tasust või kaotamisest tekstis juttu ei ole.",
+            "ru": "Следующие предложения говорят, сколько помощников было нужно и где их в итоге нашли (помогла гимназия): проблемой был их поиск. О найме, оплате или потере в тексте не говорится."
           },
           "references": [
             {

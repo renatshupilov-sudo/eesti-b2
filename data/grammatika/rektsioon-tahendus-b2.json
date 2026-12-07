@@ -191,14 +191,14 @@
             "poja pärast"
           ],
           "options": [
-            "poega",
+            "pojaga",
             "pojale",
             "pojast",
             "poja pärast"
           ],
           "explanation": {
-            "et": "Kartma kellegi pärast tähendab muretsema kellegi turvalisuse pärast: poeg sõidab pimedas üksi koju ja ema ei saa magada. Kartma poega tähendaks, et ema tunneb hirmu poja ees, mida kontekst ei toeta. Pojale ja pojast ei sobi kartma juurde.",
-            "ru": "Kartma kellegi pärast — бояться за кого-то: сын едет один в темноте, и мать не может спать. Kartma poega значило бы, что мать боится самого сына, чего контекст не поддерживает. Pojale и pojast с kartma не употребляются."
+            "et": "Kartma kellegi pärast tähendab muretsema kellegi turvalisuse pärast: poeg sõidab pimedas üksi koju ja ema ei saa magada. (Võrdle: kartma poega tähendaks hirmu poja enda ees.) Pojale, pojast ja pojaga ei sobi kartma juurde.",
+            "ru": "Kartma kellegi pärast — бояться за кого-то: сын едет один в темноте, и мать не может спать. (Сравните: kartma poega — бояться самого сына.) Pojale, pojast и pojaga с kartma не употребляются."
           }
         }
       ]
@@ -222,7 +222,7 @@
             "noorematest vendadest"
           ],
           "explanation": {
-            "et": "Hoolitsema kellegi eest tähendab kellegi eest hoolt kandma, tema eest muretsema; kaassõna eest nõuab omastavat (nooremate vendade eest).",
+            "et": "Hoolitsema kellegi eest tähendab kellegi eest hoolt kandma; kaassõna eest nõuab omastavat (nooremate vendade eest).",
             "ru": "Hoolitsema kellegi eest — заботиться о ком-то (о его нуждах); послелог eest требует генитива (nooremate vendade eest)."
           }
         }
