@@ -48,7 +48,7 @@
       },
       {
         "speaker": "B",
-        "text": "Teine tekst. Tere, helistan linnamuuseumist. Te broneerisite meie juures neljapäevaks ekskursiooni kahekümnele õpilasele. Kahjuks jäi teie soovitud giid haigeks. Võime pakkuda sama ekskursiooni reedel või neljapäeval teise giidiga, kes teeb ekskursiooni ainult inglise keeles. Palun andke teada, kumb variant teile sobib."
+        "text": "Teine tekst. Tere, helistan linnamuuseumist. Te broneerisite meie juures neljapäevaks ekskursiooni kahekümnele õpilasele. Kahjuks jäi teie soovitud giid haigeks. Võime pakkuda sama ekskursiooni reedel või siis neljapäeval, aga teise giidiga, kes räägib ainult inglise keelt. Palun andke teada, kumb variant teile sobib."
       },
       {
         "speaker": "C",
@@ -68,10 +68,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "988722256584ef4f792c76cb95fe35fe719d7ca6660a98a3d0dfc31aae4e1fa1",
+    "scriptSha256": "673259615219ba9e049080bed19ff0243b57f58c2feca149dc4d8697e84c3341",
     "generatedAt": "2026-12-07",
-    "audioSha256": "310af904c34fac2e366b361408b9d14557b412a8a9df03a57060ca9eae865726",
-    "configSha256": "afc64c2e295f18f86deca8f9cd83aaf7b48f5a9212684dc7196cfed4a9bbdc4a"
+    "audioSha256": "6cf0f3ee3f4c1f77b97b2b2bd21b313532c4b89f192e9c0e77106f9dcbb12591",
+    "configSha256": "cd8fc7e1cb9a10351694a4af309c7097030fb35b930d5f0e84693719b0062aa4"
   },
   "items": [
     {
