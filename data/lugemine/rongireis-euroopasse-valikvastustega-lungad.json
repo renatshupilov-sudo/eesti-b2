@@ -129,14 +129,14 @@
             "piletimüügisüsteem"
           ],
           "options": [
-            "sõiduplaanisüsteem",
+            "sõiduplaanide süsteem",
             "piletimüügisüsteem",
-            "rööpmelaiuse standard",
-            "vagunite tüübisüsteem"
+            "rööpmelaius",
+            "vagunipark"
           ],
           "explanation": {
-            "et": "Järeldus „ühtset piletit … osta ei saanud ja iga lõigu eest tuli maksta eraldi“ tuleneb sellest, et igal riigil on oma piletimüügisüsteem. Sõiduplaanid, rööpmelaius ja vagunitüübid on samuti raudteega seotud, kuid ei selgita, miks pileteid ei saanud korraga osta.",
-            "ru": "Вывод „нельзя было купить единый билет, за каждый участок платили отдельно“ объясняется тем, что в каждой стране своя система продажи билетов. Расписания, ширина колеи и типы вагонов тоже относятся к железной дороге, но не объясняют, почему билет нельзя купить сразу."
+            "et": "Järeldus „ühtset piletit … osta ei saanud ja iga lõigu eest tuli maksta eraldi“ tuleneb sellest, et igal riigil on oma piletimüügisüsteem. Sõiduplaanid, rööpmelaius ja vagunipark on samuti raudteega seotud, kuid ei selgita, miks pileteid ei saanud korraga osta.",
+            "ru": "Вывод „нельзя было купить единый билет, за каждый участок платили отдельно“ объясняется тем, что в каждой стране своя система продажи билетов. Расписания, ширина колеи и подвижной состав тоже относятся к железной дороге, но не объясняют, почему билет нельзя купить сразу."
           },
           "references": [
             {
