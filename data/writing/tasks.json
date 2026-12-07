@@ -480,5 +480,93 @@
     "minutes": 45,
     "status": "prototype",
     "note": "AI-authored original task (Claude); human linguistic review pending."
+  },
+  {
+    "id": "kiri-spordikeskusele-hinnatous",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri spordikeskusele kuupileti hinnatõusu asjus",
+      "ru": "Письмо в спортцентр о повышении цены абонемента"
+    },
+    "topic": "sport",
+    "situation": "Käid juba kaks aastat oma kodulähedases spordikeskuses ujumas ja jõusaalis. Keskus teatas, et kuupileti hind tõuseb järgmisest kuust kolmandiku võrra, kuid lahtiolekuajad jäävad samaks ja hommikuti on bassein endiselt rahvast täis. Kirjuta spordikeskuse juhatajale kiri.",
+    "points": [
+      "Kirjelda lühidalt, kuidas ja kui sageli keskust kasutad.",
+      "Selgita, miks hinnatõus sind muretsema paneb.",
+      "Paku välja vähemalt üks lahendus, mis muudaks hinnatõusu klientidele vastuvõetavamaks.",
+      "Küsi, kuidas keskus kavatseb klientide tagasisidet arvestada."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task (Claude); fictional situation; human linguistic review pending."
+  },
+  {
+    "id": "kokkuvote-eesti-keele-oppimise-viisid",
+    "kind": "kokkuvote-arvamus",
+    "title": {
+      "et": "Kuidas täiskasvanud eesti keelt õpivad",
+      "ru": "Как взрослые изучают эстонский язык"
+    },
+    "topic": "keeleope",
+    "situation": "Ühe Eesti linna väljamõeldud küsitluses uuriti eesti keelt õppivatelt täiskasvanutelt, millist õppimisviisi nad peamiselt kasutavad. Tabel võrdleb 2020. ja 2025. aasta tulemusi. Iga vastaja valis ühe peamise viisi. Mõlema aasta vastused annavad kokku 100%. Kirjuta kokkuvõte ja avalda oma arvamust.",
+    "points": [
+      "Too välja, millised õppimisviisid olid kummalgi aastal kõige levinumad.",
+      "Võrdle vähemalt kaht näitajat protsentides ja protsendipunktides.",
+      "Paku võimalikke selgitusi muutustele, kuid ära esita neid tõendatud põhjustena.",
+      "Avalda arvamust, milline õppimisviis või nende kombinatsioon aitab sinu meelest kõige paremini keelt kasutama hakata."
+    ],
+    "data": {
+      "title": "Peamine eesti keele õppimise viis (% vastanutest)",
+      "unit": "%",
+      "series": [
+        "2020",
+        "2025"
+      ],
+      "rows": [
+        {
+          "label": "Keelekursus",
+          "values": [
+            46,
+            34
+          ]
+        },
+        {
+          "label": "Iseseisev õppimine äpi või veebikursusega",
+          "values": [
+            18,
+            29
+          ]
+        },
+        {
+          "label": "Vestlusrühm või keelekohvik",
+          "values": [
+            6,
+            15
+          ]
+        },
+        {
+          "label": "Suhtlemine tööl",
+          "values": [
+            22,
+            16
+          ]
+        },
+        {
+          "label": "Eraõpetaja",
+          "values": [
+            8,
+            6
+          ]
+        }
+      ],
+      "note": "Arvud ja küsitlus on väljamõeldud ning mõeldud ainult harjutamiseks."
+    },
+    "level": "B2",
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task (Claude); human linguistic review pending."
   }
 ]
