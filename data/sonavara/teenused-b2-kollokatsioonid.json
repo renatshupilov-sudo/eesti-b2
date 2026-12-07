@@ -1,0 +1,392 @@
+{
+  "id": "teenused-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: teenused ja asjaajamine",
+    "ru": "Словосочетания B2: услуги и деловые вопросы"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Tegemist on sõnavaratreeninguga, mitte eraldi Harno eksamiülesandega. Olukorrad on väljamõeldud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не отдельное задание экзамена Harno. Ситуации вымышлены."
+  },
+  "skill": "sonavara",
+  "topic": "teenused",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (GPT); independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Kui teenuse hind muutub, kohustub ettevõte lepingu järgi klienti sellest ette {{g1}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "teavitama"
+          ],
+          "options": [
+            "veenduma",
+            "teavitama",
+            "lähtuma",
+            "loobuma"
+          ],
+          "explanation": {
+            "et": "Kedagi millestki teavitama tähendab kellelegi teavet edastama. Veenduma, lähtuma ja loobuma võivad samuti seostuda seestütlevaga, kuid ei väljenda kliendile teabe andmist.",
+            "ru": "Teavitama kedagi millestki — уведомлять кого-либо о чём-либо. Veenduma (убеждаться), lähtuma (исходить) и loobuma (отказываться) тоже сочетаются с элативом, но не означают информирование клиента."
+          },
+          "references": [
+            {
+              "sonaveeb": "teavitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Klienditeenindaja palus mul kirjeldada riket võimalikult täpselt, et tehnik saaks selle põhjuse välja {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "selgitada"
+          ],
+          "options": [
+            "vahetada",
+            "kuulutada",
+            "selgitada",
+            "maksta"
+          ],
+          "explanation": {
+            "et": "Põhjust välja selgitama tähendab kindlaks tegema, miks midagi juhtus. Välja vahetama tähendab asendama, välja kuulutama avalikult teatama ning välja maksma raha üle kandma või kätte andma.",
+            "ru": "Põhjust välja selgitama — выяснить причину. Välja vahetama — заменить, välja kuulutama — объявить, välja maksma — выплатить."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja selgitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Ettevõte saatis kliendile parandatud arve ja palus, et klient kannaks raha üle ainult uue arve alusel ega {{g3}} eelmist arvet.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "tasuks"
+          ],
+          "options": [
+            "tasuks",
+            "esitaks",
+            "koostaks",
+            "väljastaks"
+          ],
+          "explanation": {
+            "et": "Klient peab tasuma õige arve. Arve esitamine, koostamine ja väljastamine on siin arve saatnud ettevõtte tegevused, mitte makse tegemine.",
+            "ru": "Клиент должен оплатить правильный счёт: arvet tasuma. Выставление, составление и выдача счёта здесь относятся к действиям компании, а не к оплате."
+          },
+          "references": [
+            {
+              "sonaveeb": "tasuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kuna vajalik varuosa hilines, palus töökoda kliendilt nõusolekut tööde senist tähtaega nädala võrra {{g4}}, et töö saaks hiljem valmis.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "pikendada"
+          ],
+          "options": [
+            "järgida",
+            "ületada",
+            "kehtestada",
+            "pikendada"
+          ],
+          "explanation": {
+            "et": "Tähtaega pikendama tähendab andma töö lõpetamiseks rohkem aega. Järgima tähendab tähtajast kinni pidama, ületama sellest hilisemaks jääma ja kehtestama uut tähtaega määrama; siin soovitakse olemasolevat tähtaega kokkuleppel muuta.",
+            "ru": "Tähtaega pikendama — продлить срок. Järgima — соблюдать, ületama — выйти за пределы, kehtestama — установить; здесь хотят по согласованию продлить уже установленный срок."
+          },
+          "references": [
+            {
+              "sonaveeb": "pikendama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kuna pooled ei jõudnud hinna suhtes kokkuleppele, leppisid nad kokku uue kohtumise, et läbirääkimisi {{g5}} ja leida mõlemale sobiv lahendus.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "jätkata"
+          ],
+          "options": [
+            "katkestada",
+            "jätkata",
+            "lõpetada",
+            "peatada"
+          ],
+          "explanation": {
+            "et": "Järgmisel päeval soovitakse kokkuleppe otsimist jätkata. Katkestama, lõpetama ja peatama tähendavad tegevuse seisma jätmist, mitte selle edasiviimist.",
+            "ru": "Läbirääkimisi jätkama — продолжить переговоры. Katkestama, lõpetama и peatama означают прервать, закончить или приостановить процесс."
+          },
+          "references": [
+            {
+              "sonaveeb": "jätkama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Teenindaja lubas juhtunu kohta esitatud kaebuse läbi vaadata ning anda kliendile hiljem kirjaliku {{g6}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "vastuse"
+          ],
+          "options": [
+            "taotluse",
+            "avalduse",
+            "tellimuse",
+            "vastuse"
+          ],
+          "explanation": {
+            "et": "Kaebusele antakse vastus: klient saab teada, kuidas ettevõte tema pöördumist käsitleb. Taotlus ja avaldus on pöördumise vormid ning tellimus on ostusoov.",
+            "ru": "На жалобу дают ответ — vastus. Taotlus и avaldus — формы обращения, tellimus — заказ; здесь клиент ожидает реакцию компании."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Pärast kliendi isiku tuvastamist sai teenindaja tema kontaktandmeid süsteemis {{g7}}, et edasised teated jõuaksid uuele aadressile.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "uuendada"
+          ],
+          "options": [
+            "uuendada",
+            "säilitada",
+            "kustutada",
+            "varjata"
+          ],
+          "explanation": {
+            "et": "Andmeid uuendama tähendab vanad andmed ajakohastega asendama. Uuele aadressile teadete saatmiseks ei piisa andmete säilitamisest; kustutamine või varjamine ei anna süsteemile uut aadressi.",
+            "ru": "Andmeid uuendama — обновить данные, заменив старые актуальными. Для отправки на новый адрес недостаточно сохранить, удалить или скрыть прежние данные."
+          },
+          "references": [
+            {
+              "sonaveeb": "uuendama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Et vältida arusaamatusi, palus klient teenusepakkujal saata enne töö alustamist kirjaliku {{g8}} koos tööde ja hindade loeteluga.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "hinnapakkumise"
+          ],
+          "options": [
+            "maksekinnituse",
+            "hinnapakkumise",
+            "saatelehe",
+            "arvekoopia"
+          ],
+          "explanation": {
+            "et": "Hinnapakkumine kirjeldab kavandatavaid töid ja nende hinda enne tellimuse kinnitamist. Maksekinnitus tõendab maksmist, saateleht seostub kauba üleandmisega ning arvekoopia on olemasoleva arve koopia.",
+            "ru": "Hinnapakkumine — ценовое предложение с перечнем предполагаемых работ и цен. Maksekinnitus подтверждает оплату, saateleht сопровождает передачу товара, arvekoopia — копия уже существующего счёта."
+          },
+          "references": [
+            {
+              "sonaveeb": "hinnapakkumine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kliendi sõnul ei vastanud valminud töö kokkulepitud kvaliteedinõuetele, mistõttu palus ta töö uuesti teha ja puudused {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "kõrvaldada"
+          ],
+          "options": [
+            "fikseerida",
+            "kirjeldada",
+            "kõrvaldada",
+            "loetleda"
+          ],
+          "explanation": {
+            "et": "Puudusi kõrvaldama tähendab need parandama või nende põhjuse eemaldama. Fikseerimine, kirjeldamine ja loetlemine annavad puudustest ülevaate, kuid ei tee tööd nõuetekohaseks.",
+            "ru": "Puudusi kõrvaldama — устранить недостатки. Фиксация, описание и перечисление помогают их выявить, но не делают результат соответствующим требованиям."
+          },
+          "references": [
+            {
+              "sonaveeb": "kõrvaldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Teenusepakkuja keeldus lisatöö eest tasu küsimast, sest see kuulus juba algses lepingus kokku lepitud hinna {{g10}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "sisse"
+          ],
+          "options": [
+            "sisse",
+            "peale",
+            "asemele",
+            "kõrvale"
+          ],
+          "explanation": {
+            "et": "Hinna sisse kuuluma tähendab, et teenuse eest ei tule eraldi maksta. Peale, asemele ja kõrvale ei väljenda hinna sees olemist.",
+            "ru": "Hinna sisse kuuluma — входить в стоимость. Peale, asemele и kõrvale не выражают включение в уже согласованную цену."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuuluma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kliendile anti võimalus leping enne uut arveldusperioodi üles {{g11}}, kui ta ei soovinud teenuse kasutamist jätkata.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "öelda"
+          ],
+          "options": [
+            "võtta",
+            "panna",
+            "öelda",
+            "seada"
+          ],
+          "explanation": {
+            "et": "Lepingut üles ütlema tähendab lepingulist suhet lõpetama vastava tahteavaldusega. Üles võtma, panema ja seadma ei väljenda lepingu lõpetamist. Tegemist on väljamõeldud olukorraga, mitte üldise õigusreegliga.",
+            "ru": "Lepingut üles ütlema — расторгнуть договор путём соответствующего уведомления. Üles võtma, panema и seadma не означают прекращение договора. Ситуация вымышленная, не универсальная правовая норма."
+          },
+          "references": [
+            {
+              "sonaveeb": "üles ütlema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Ettevõte otsustas kliendile ekslikult võetud lisatasu tagasi {{g12}} ning saatis talle makse kohta kinnituse.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "maksta"
+          ],
+          "options": [
+            "nõuda",
+            "lükata",
+            "võtta",
+            "maksta"
+          ],
+          "explanation": {
+            "et": "Raha või tasu tagasi maksma tähendab saadud summa maksjale tagastama. Tagasi nõudma tähendab summa tagastamist nõudma; tagasi lükkama keeldumist ning tagasi võtma millegi endale tagasi võtmist.",
+            "ru": "Tasu tagasi maksma — вернуть уплаченную сумму. Tagasi nõudma — потребовать возврата, tagasi lükkama — отклонить, tagasi võtma — забрать обратно."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagasi maksma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
