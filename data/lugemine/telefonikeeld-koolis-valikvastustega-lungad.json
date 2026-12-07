@@ -1,0 +1,309 @@
+{
+  "id": "telefonikeeld-koolis-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kool ilma nutitelefonideta",
+    "ru": "Школа без смартфонов"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "tehnoloogia",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühe väikelinna gümnaasium otsustas eelmisel sügisel {{g1}} nutitelefonide kasutamise tundides. Otsuse {{g2}} oli õpetajate mure: nende sõnul ei suutnud paljud õpilased ühelegi ülesandele kauem kui paar minutit {{g3}}.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "keelata"
+          ],
+          "options": [
+            "soovitada",
+            "keelata",
+            "lubada",
+            "nõuda"
+          ],
+          "explanation": {
+            "et": "Õpetajate mure telefonide pärast näitab, et kasutamine keelati. Soovitada, lubada ja nõuda annaksid vastupidise või ebaloogilise tähenduse.",
+            "ru": "Беспокойство учителей показывает, что использование запретили (keelata). Остальные варианты дают противоположный или нелогичный смысл."
+          },
+          "references": [
+            {
+              "sonaveeb": "keelama"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "taga"
+          ],
+          "options": [
+            "all",
+            "taga",
+            "ees",
+            "peal"
+          ],
+          "explanation": {
+            "et": "Otsuse taga on põhjus, mis selle tingis. Teised kaassõnad seda tähendust ei anna.",
+            "ru": "Otsuse taga — за решением стоит (причина). Другие послелоги этого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "taga"
+            }
+          ]
+        },
+        {
+          "id": "g3",
+          "answers": [
+            "keskenduda"
+          ],
+          "options": [
+            "sattuda",
+            "kuuluda",
+            "keskenduda",
+            "alluda"
+          ],
+          "explanation": {
+            "et": "Ülesandele keskenduma tähendab sellele tähelepanu koondama. Sattuma, kuuluma ja alluma ei sobi tähenduse poolest.",
+            "ru": "Keskenduma — сосредоточиться на задаче. Sattuma, kuuluma, alluma не подходят по смыслу."
+          },
+          "references": [
+            {
+              "sonaveeb": "keskenduma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need {{g4}} alles pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt.",
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "tagasi"
+          ],
+          "options": [
+            "edasi",
+            "ümber",
+            "tagasi",
+            "läbi"
+          ],
+          "explanation": {
+            "et": "Tagasi saama tähendab oma asja uuesti kätte saama. Edasi, ümber ja läbi ei sobi.",
+            "ru": "Tagasi saama — получить обратно."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagasi"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "erandkorras"
+          ],
+          "options": [
+            "tavaliselt",
+            "erandkorras",
+            "sageli",
+            "vabalt"
+          ],
+          "explanation": {
+            "et": "„Ainult“ ja näide (vajadus vanematega ühendust võtta) näitavad, et kasutamine on lubatud vaid erandina.",
+            "ru": "«Ainult» и пример показывают, что пользоваться можно только в виде исключения."
+          },
+          "references": [
+            {
+              "sonaveeb": "erandkorras"
+            }
+          ]
+        },
+        {
+          "id": "g6",
+          "answers": [
+            "kurtsid"
+          ],
+          "options": [
+            "kiitsid",
+            "nõudsid",
+            "kurtsid",
+            "otsustasid"
+          ],
+          "explanation": {
+            "et": "Ärevus on ebameeldiv tunne, mille üle kurdetakse. Kiitma oleks vastuolus, nõudma ja otsustama ei sobi kõrvallausega „et tunnevad end…“.",
+            "ru": "На тревогу жалуются (kurtma). Kiitma противоречит смыслу, nõudma и otsustama не подходят к придаточному."
+          },
+          "references": [
+            {
+              "sonaveeb": "kurtma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Poole aasta pärast tehtud küsitlus näitas siiski {{g7}} tulemusi: ligi kaks kolmandikku õpilastest leidis, et suudab tunnis nüüd paremini kaasa mõelda. Õpetajate sõnul on vahetundides {{g8}} rohkem juttu ja naeru, sest noored suhtlevad ekraanide asemel {{g9}}.",
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "üllatavaid"
+          ],
+          "options": [
+            "igavaid",
+            "üllatavaid",
+            "puudulikke",
+            "kahjulikke"
+          ],
+          "explanation": {
+            "et": "„Siiski“ vastandab tulemused esialgsele ärevusele: tulemused olid ootamatult head. Teised variandid ei sobi järgneva positiivse kirjeldusega.",
+            "ru": "«Siiski» противопоставляет результаты первоначальной тревоге: они оказались неожиданно хорошими."
+          },
+          "references": [
+            {
+              "sonaveeb": "üllatav"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "kuulda"
+          ],
+          "options": [
+            "kuulata",
+            "kuulda",
+            "kuuldud",
+            "kuuldes"
+          ],
+          "explanation": {
+            "et": "Konstruktsioon „on kuulda“ tähendab, et midagi on kuuldav. Teised vormid siia ei sobi.",
+            "ru": "Конструкция «on kuulda» — слышно."
+          },
+          "references": [
+            {
+              "sonaveeb": "kuulma"
+            }
+          ]
+        },
+        {
+          "id": "g9",
+          "answers": [
+            "silmast silma"
+          ],
+          "options": [
+            "käest kätte",
+            "suust suhu",
+            "silmast silma",
+            "päevast päeva"
+          ],
+          "explanation": {
+            "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist, päevast päeva ajalist kordumist.",
+            "ru": "Silmast silma — лично, лицом к лицу."
+          },
+          "references": [
+            {
+              "sonaveeb": "silm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Kõik ei ole uue korraga siiski rahul. Mõned lapsevanemad on {{g10}}, et nad ei saa koolipäeva jooksul oma lapsega kiiresti ühendust. Kool on lubanud reeglit pärast õppeaasta lõppu uuesti {{g11}} ning arvestada ka vanemate {{g12}}.",
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "mures"
+          ],
+          "options": [
+            "rahul",
+            "uhked",
+            "mures",
+            "kursis"
+          ],
+          "explanation": {
+            "et": "Eelnev lause „Kõik ei ole … rahul“ näitab, et vanemad tunnevad muret. Rahul ja uhked oleksid vastuolus, kursis olema ei sobi kõrvallausega.",
+            "ru": "Предыдущее предложение показывает, что родители обеспокоены (mures)."
+          },
+          "references": [
+            {
+              "sonaveeb": "mure"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "arutada"
+          ],
+          "options": [
+            "arutleda",
+            "vaielda",
+            "arutada",
+            "unustada"
+          ],
+          "explanation": {
+            "et": "Reeglit arutama (osastav sihitis). Arutlema ja vaidlema vajavad muud konstruktsiooni (millegi üle), unustama ei sobi tähendusega.",
+            "ru": "Reeglit arutama — обсудить правило. Arutlema и vaidlema требуют другой конструкции (millegi üle)."
+          },
+          "references": [
+            {
+              "sonaveeb": "arutama"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "ettepanekutega"
+          ],
+          "options": [
+            "ettepanekuid",
+            "ettepanekutest",
+            "ettepanekutega",
+            "ettepanekutele"
+          ],
+          "explanation": {
+            "et": "Arvestama nõuab kaasaütlevat: millegagi arvestama.",
+            "ru": "Arvestama управляет совместным падежом: arvestama millegagi."
+          },
+          "references": [
+            {
+              "sonaveeb": "arvestama"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
