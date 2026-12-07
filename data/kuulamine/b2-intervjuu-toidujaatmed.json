@@ -1,6 +1,6 @@
 {
   "id": "b2-intervjuu-toidujaatmed",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Toidujäätmete vähendamine",
@@ -97,11 +97,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Jäätmete eraldi kaalumisest."
+          "text": "Köögi ja taldrikute toiduülejääkide eraldi mõõtmisest."
         },
         {
           "id": "b",
-          "text": "Portsjonite suuruse valiku pakkumisest."
+          "text": "Kahe portsjonisuuruse pakkumisest."
         },
         {
           "id": "c",
@@ -120,15 +120,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Lähtub sama päeva hommikul registreeritud sööjate arvust."
+          "text": "Lähtub hommikul registreeritud sööjate arvust."
         },
         {
           "id": "b",
-          "text": "Saab õpetajatelt eelnevalt teavet."
+          "text": "Saab õpetajatelt infot puudumiste kohta päev varem."
         },
         {
           "id": "c",
-          "text": "Arvestab üksnes eelmise nädala sööjate arvu."
+          "text": "Arvestab üksnes eelmise nädala sööjate arvu ja menüüga."
         }
       ],
       "correct": "b",
@@ -151,7 +151,7 @@
         },
         {
           "id": "c",
-          "text": "Tasuta juurde küsida."
+          "text": "Paluda lisatoitu ilma selle eest maksmata."
         }
       ],
       "correct": "c",
@@ -166,11 +166,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Kahe kuu andmete põhjal."
+          "text": "Kui mõõtmistulemusi oli kogunenud kahe kuu jagu."
         },
         {
           "id": "b",
-          "text": "Esimese nädala mõõtmiste põhjal."
+          "text": "Juba esimese nädala lõpuks."
         },
         {
           "id": "c",
@@ -193,7 +193,7 @@
         },
         {
           "id": "b",
-          "text": "Menüü mitmekesistamiseks."
+          "text": "Uute roogade proovimiseks."
         },
         {
           "id": "c",
