@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Reisija väljub rongist kell 14.10 ja tema järgmine buss väljub kell 15.10; nende kahe sõidu vahel on tunnine {{g1}}.",
+      "text": "Rong jõuab sihtjaama kell 14.10 ja sealt edasi viiva bussi graafikujärgne väljumine on kell 15.10; reisija peab arvestama tunnise {{g1}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -27,13 +27,13 @@
         {
           "id": "g1",
           "answers": [
-            "ümberistumisaeg"
+            "ümberistumisajaga"
           ],
           "options": [
-            "sõiduaeg",
-            "hilinemisaeg",
-            "ümberistumisaeg",
-            "parkimisaeg"
+            "sõiduajaga",
+            "hilinemisajaga",
+            "ümberistumisajaga",
+            "parkimisajaga"
           ],
           "explanation": {
             "et": "Ümberistumisaeg on kahe järjestikuse sõiduki vahel ootamiseks kuluv aeg; sõiduaeg kirjeldab teel olemist.",
@@ -110,7 +110,7 @@
           "options": [
             "ümbersõit",
             "möödasõit",
-            "tagasipööre",
+            "sõidukeeld",
             "ummik"
           ],
           "explanation": {
@@ -128,7 +128,7 @@
               "sonaveeb": "möödasõit"
             },
             {
-              "sonaveeb": "tagasipööre"
+              "sonaveeb": "sõidukeeld"
             }
           ]
         }
@@ -136,7 +136,7 @@
     },
     {
       "id": "i4",
-      "text": "Tänav suleti ehitustööde ajaks. Et juhid saaksid takistusest teise tänava kaudu mööda, tähistati kaartidel ajutine {{g4}}.",
+      "text": "Kui tänav ehitustööde ajaks suleti, paluti juhtidel jälgida ajutisi viitasid ja kasutada {{g4}}, mis võimaldas jõuda sihtkohta suletud lõiku läbimata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -144,12 +144,12 @@
         {
           "id": "g4",
           "answers": [
-            "ümbersõidutee"
+            "ümbersõiduteed"
           ],
           "options": [
             "parkimisala",
-            "ümbersõidutee",
-            "ühissõidukipeatus",
+            "ümbersõiduteed",
+            "ühissõidukipeatust",
             "jalakäijate ala"
           ],
           "explanation": {
@@ -175,7 +175,7 @@
     },
     {
       "id": "i5",
-      "text": "Juht jättis auto kohale, mis oli mõeldud bussiga sõitjate peale- ja mahaminekuks. Sellega ta {{g5}} ühissõiduki juurdepääsu peatusesse.",
+      "text": "Juht jättis auto nii, et buss ei pääsenud reisijate pealevõtmiseks peatusesse. Sellega ta {{g5}} ühissõiduki juurdepääsu.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -253,7 +253,7 @@
     },
     {
       "id": "i7",
-      "text": "Auto möödub jalgratturist. Et sõidukid teineteisele ohtlikult lähedale ei satuks, peab juht nende vahel hoidma piisavat {{g7}}.",
+      "text": "Auto on jalgratturiga kõrvuti ja hakkab temast mööduma. Et vältida kokkupõrget, peab juht nende vahel hoidma piisavat {{g7}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -292,7 +292,7 @@
     },
     {
       "id": "i8",
-      "text": "Enne sõidu alustamist avastas rattur, et tagumine ratas ei peatu enam hoova vajutamisel. Ta otsustas lasta töökojas {{g8}} reguleerida.",
+      "text": "Enne sõidu alustamist avastas rattur, et hoova vajutamisel ei suru klotsid korralikult vastu velge. Ta otsustas lasta töökojas {{g8}} reguleerida.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -331,7 +331,7 @@
     },
     {
       "id": "i9",
-      "text": "Märjal teel läbib auto pärast pedaali vajutamist enne seismajäämist tavalisest pikema maa; pikeneb {{g9}}.",
+      "text": "Märjal teel läbib auto alates aeglustamise algusest kuni seismajäämiseni tavalisest pikema maa; pikeneb {{g9}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -409,7 +409,7 @@
     },
     {
       "id": "i11",
-      "text": "Kõrvalteelt tulnud juht ootas ristmikul, kuni peateel liikunud autod olid möödunud. Ta pidi neile {{g11}}.",
+      "text": "Reguleerimata ristmikul lähenes kõrvalteelt auto. Juht pidi enne ristmiku ületamist ootama, kuni eesõigusega sõidukid olid möödunud, sest ta pidi neile {{g11}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Kui kiirabi lähenes vilkurite ja helisignaaliga, liikusid juhid teeserva poole, et sõiduk saaks nende vahelt läbi. Nad vabastasid {{g12}}.",
+      "text": "Kui kiirabi lähenes vilkurite ja helisignaaliga, liikusid sõiduteel seisvad autod servade poole, et kiirabiauto saaks jätkata takistusteta sõitu. Juhid vabastasid {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
