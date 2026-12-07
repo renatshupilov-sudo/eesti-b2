@@ -45,8 +45,8 @@
             "katkestas"
           ],
           "explanation": {
-            "et": "Kevadel saab suvepuhkust alles kavandada (ette planeerida). Veetma, lõpetama ja katkestama eeldavad, et puhkus juba käib, kuid suvi pole veel alanud.",
-            "ru": "Весной летний отпуск можно только планировать (kavandama). Veetma (проводить), lõpetama (заканчивать) и katkestama (прерывать) предполагают, что отпуск уже идёт, а лето ещё не началось."
+            "et": "Pere alles kavandas puhkust: isa tegi ettepaneku, kuidas seekord reisida, ja piletid osteti hiljem. Veetma, lõpetama ja katkestama eeldaksid, et puhkus juba käib.",
+            "ru": "Семья ещё только планировала отпуск: отец предложил, как ехать на этот раз, а билеты покупали позже. Veetma, lõpetama и katkestama предполагали бы, что отпуск уже идёт."
           },
           "references": [
             {
@@ -87,8 +87,8 @@
             "alla"
           ],
           "explanation": {
-            "et": "Vastu pidama (millele) tähendab millestki rasket läbi tegema, ilma et jõud otsa saaks. Üle, järele ja alla ei moodusta verbiga pidama selles tähenduses ühendit.",
-            "ru": "Vastu pidama (чему-либо) — выдержать что-то трудное. С глаголом pidama в этом значении не сочетаются üle, järele и alla."
+            "et": "Vastu pidama (millele) tähendab raskes olukorras toime tulema või pingutust taluma: lapsed peavad pikale sõidule vastu. Üle, järele ja alla ei anna verbiga pidama seda tähendust.",
+            "ru": "Vastu pidama (чему-либо) — выдержать трудную ситуацию или нагрузку: дети выдержат долгую поездку. Üle, järele и alla с глаголом pidama такого значения не дают."
           },
           "references": [
             {
@@ -126,17 +126,17 @@
         {
           "id": "g5",
           "answers": [
-            "piletimüük"
+            "piletimüügisüsteem"
           ],
           "options": [
-            "sõiduplaan",
-            "piletimüük",
-            "rööpmelaius",
-            "vagunipark"
+            "sõiduplaanisüsteem",
+            "piletimüügisüsteem",
+            "rööpmelaiuse standard",
+            "vagunite tüübisüsteem"
           ],
           "explanation": {
-            "et": "Järeldus „ühtset piletit … osta ei saanud ja iga lõigu eest tuli maksta eraldi“ tuleneb sellest, et igal riigil on oma piletimüük. Sõiduplaan, rööpmelaius ja vagunipark on samuti raudteega seotud, kuid ei selgita, miks pileteid ei saanud korraga osta.",
-            "ru": "Вывод „нельзя было купить единый билет, за каждый участок платили отдельно“ объясняется тем, что в каждой стране своя продажа билетов (piletimüük). Расписание, ширина колеи и подвижной состав тоже относятся к железной дороге, но не объясняют, почему билет нельзя купить сразу."
+            "et": "Järeldus „ühtset piletit … osta ei saanud ja iga lõigu eest tuli maksta eraldi“ tuleneb sellest, et igal riigil on oma piletimüügisüsteem. Sõiduplaanid, rööpmelaius ja vagunitüübid on samuti raudteega seotud, kuid ei selgita, miks pileteid ei saanud korraga osta.",
+            "ru": "Вывод „нельзя было купить единый билет, за каждый участок платили отдельно“ объясняется тем, что в каждой стране своя система продажи билетов. Расписания, ширина колеи и типы вагонов тоже относятся к железной дороге, но не объясняют, почему билет нельзя купить сразу."
           },
           "references": [
             {
@@ -178,13 +178,13 @@
           ],
           "options": [
             "möödus",
-            "kulus",
+            "jooksis",
             "jäi",
             "peatus"
           ],
           "explanation": {
-            "et": "Päev möödub (kulgeb) kuidagi: päev möödus rahulikult. Kuluma vajab laiendit (aeg kulus millegi peale), jääma ja peatuma ei kirjelda aja kulgemist.",
-            "ru": "День проходит (möödub) как-то: päev möödus rahulikult — день прошёл спокойно. Kuluma требует цели (время ушло на что-то), jääma и peatuma не описывают течение времени."
+            "et": "Päev möödus rahulikult: aeg läks rahulikult. Jooksma, jääma ja peatuma ei kirjelda selles lauses päeva kulgemist.",
+            "ru": "Päev möödus rahulikult — день прошёл спокойно. Jooksma (бежать), jääma (оставаться) и peatuma (останавливаться) не описывают здесь, как прошёл день."
           },
           "references": [
             {
@@ -225,8 +225,8 @@
             "vagunit"
           ],
           "explanation": {
-            "et": "Pere jäi ümberistumisest ilma, seega tuli oodata uut rongiühendust. Kõik variandid on osastavas käändes; õiget vastust tuleb valida tähenduse järgi. Peatust, perrooni või vagunit ei oota keegi pärast ümberistumisest ilmajäämist.",
-            "ru": "Семья пропустила пересадку, поэтому пришлось ждать новый поезд (ühendus — железнодорожное сообщение, стыковка). Все варианты в партитиве, выбирать нужно по смыслу: остановку, платформу или вагон после пропущенной пересадки не ждут."
+            "et": "Pere jäi ümberistumisest ilma ja ootas selles olukorras uut rongiühendust, mitte peatust, perrooni ega vagunit. Kõik variandid on osastavas käändes, seega tuleb valida tähenduse järgi.",
+            "ru": "Семья пропустила пересадку и в этой ситуации ждала новый поезд (ühendus), а не остановку, платформу или вагон. Все варианты в партитиве, выбирать нужно по смыслу."
           },
           "references": [
             {
@@ -270,11 +270,11 @@
             "nii et",
             "kuigi",
             "ilma et",
-            "selle asemel et"
+            "niipea kui"
           ],
           "explanation": {
-            "et": "Ilma et + tingiv kõneviis (oleks vaadanud) näitab, et midagi ei toimunud: pere oli koos ja keegi ei vaadanud ekraani. Nii et (tagajärg) ja kuigi (vastandus) annaksid lausele ebaloogilise tähenduse, nagu oleks keegi ekraani vaadanud; selle asemel et ei sobi tähenduselt, sest lause ütleb, et ekraani ei vaadanud keegi.",
-            "ru": "Ilma et + условное наклонение (oleks vaadanud) значит „без того чтобы“: никто не смотрел в экран. Nii et (следствие) и kuigi (уступка) дали бы нелогичный смысл, будто кто-то смотрел в экран; selle asemel et (вместо того чтобы) не подходит по смыслу: в экран не смотрел никто."
+            "et": "Ilma et + tingiv kõneviis (oleks vaadanud) näitab, et midagi ei toimunud: pere oli koos ja keegi ei vaadanud ekraani. Nii et (tagajärg), kuigi (vastandus) ja niipea kui (ajaline järgnevus) annaksid lausele ebaloogilise tähenduse ega sobi siin tingiva kõneviisiga.",
+            "ru": "Ilma et + условное наклонение (oleks vaadanud) значит „без того чтобы“: никто не смотрел в экран. Nii et (следствие), kuigi (уступка) и niipea kui (как только) дали бы нелогичный смысл и не сочетаются здесь с условным наклонением."
           },
           "references": [
             {
