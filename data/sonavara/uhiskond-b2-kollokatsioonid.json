@@ -1,6 +1,6 @@
 {
   "id": "uhiskond-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: ühiskond ja vastutus",
@@ -32,7 +32,7 @@
           "options": [
             "esitada",
             "kohelda",
-            "hüvitada",
+            "rahulduda",
             "jaotada"
           ],
           "explanation": {
@@ -333,7 +333,7 @@
             "tasuda",
             "sooritada",
             "piirata",
-            "sõlmida"
+            "lähtuda"
           ],
           "explanation": {
             "et": "Õigusi piirama tähendab õiguste kasutamise võimalusi vähendama.",

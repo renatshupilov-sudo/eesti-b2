@@ -10,3 +10,17 @@
 Data correction: `des-mata-maks-b2.json` g10–g12 (version 2): lowercased initial letters of all four options and accepted answers after the colon, following the requested mechanical rule; meaning and keys unchanged. Full-sentence option capitalization after a colon is normally legitimate Estonian; this normalization is for consistency with the specified lint rule, not a linguistic correction.
 
 These checks do not prove that a distractor is semantically incorrect or that content meets B2 level. Human review remains necessary.
+
+## Deferred warnings — human review required
+
+Baseline c1ac460 (7 December 2026), measured with the LINT-001 normalized length rule. The following validated content is deliberately unchanged:
+
+| Exercise ID | Warning |
+|---|---|
+| raamatukogu-kui-elutuba-pikk-artikkel | 6/7 correct options strictly longest |
+| kaugtoo-plussid-ja-miinused | 3/5 |
+| b2-intervjuu-paranduskohvik | 3/5 |
+| b2-intervjuu-taiskasvanuteope | 4/5 |
+| b2-luhitekstid-igapaevaelu | 3/5 |
+
+These sets require human review before wording changes. In addition, the draft `b2-luhitekstid-reisimine` (4/5) is deferred because this polish is scoped to the four named non-listening drafts. No scripts or recordings changed.
