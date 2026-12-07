@@ -31,8 +31,8 @@
           ],
           "options": [
             "suurenenud töökoormuse tõttu",
-            "suurenenud töökoormusele tõttu",
-            "suurenenud töökoormusega tõttu"
+            "suurenenud töökoormuse vältel",
+            "suurenenud töökoormuse asemel"
           ],
           "explanation": {
             "et": "Tõttu on tagasõna, mis nõuab omastavas käändes nimisõna: töökoormuse tõttu. See väljendab põhjust. Sõnaveeb: „tõttu“.",
@@ -77,7 +77,7 @@
     },
     {
       "id": "i3",
-      "text": "Taotlus saadeti ametiasutusele {{g3}}, kus sai jälgida menetluse käiku.",
+      "text": "Taotlus saadeti ametiasutusele {{g3}}; menetluse käiku sai hiljem portaalis jälgida.",
       "grammar": [
         "kaanded"
       ],
@@ -89,12 +89,12 @@
           ],
           "options": [
             "veebikeskkonna kaudu",
-            "veebikeskkonnale kaudu",
-            "veebikeskkonnaga kaudu"
+            "veebikeskkonna asemel",
+            "veebikeskkonna tõttu"
           ],
           "explanation": {
-            "et": "Käändsõna kaudu ees on omastavas käändes: veebikeskkonna kaudu. Kaudu väljendab vahendit või teed, mille abil midagi tehakse. Sõnaveeb: „kaudu“.",
-            "ru": "Перед kaudu существительное ставится в генитиве: veebikeskkonna kaudu. Kaudu обозначает средство или канал, посредством которого что-либо выполняется. Sõnaveeb: «kaudu»."
+            "et": "Kaudu on tagasõna ehk kaassõna, mille ees olev nimisõna on omastavas käändes: veebikeskkonna kaudu. See väljendab kanalit või vahendit, mille abil taotlus saadeti. Sõnaveeb: „kaudu“.",
+            "ru": "Kaudu — послелог (kaassõna), перед которым существительное ставится в генитиве: veebikeskkonna kaudu. Он обозначает канал или средство отправки заявления. Sõnaveeb: «kaudu»."
           },
           "references": [
             {
@@ -106,7 +106,7 @@
     },
     {
       "id": "i4",
-      "text": "Välitööd jätkusid {{g4}}, sest meeskond oli graafikust maas.",
+      "text": "Meeskond jätkas välitöid {{g4}}, kuigi ilmateade soovitas töö edasi lükata.",
       "grammar": [
         "kaanded"
       ],
@@ -118,8 +118,8 @@
           ],
           "options": [
             "vaatamata tugevale tuulele",
-            "vaatamata tugeva tuule",
-            "vaatamata tugeva tuulega"
+            "tugeva tuule tõttu",
+            "tugeva tuule asemel"
           ],
           "explanation": {
             "et": "Vaatamata on eessõna, millele järgneb alaleütlev kääne: vaatamata tugevale tuulele. See väljendab takistust, mis ei peata tegevust. Sõnaveeb: „vaatamata“.",
@@ -151,8 +151,8 @@
             "hoolimata pika ooteajaga"
           ],
           "explanation": {
-            "et": "Hoolimata on tagasõna, mis nõuab seestütlevat käänet: ooteajast. See märgib asjaolu, mis ei takistanud kokkuleppele jõudmist. Sõnaveeb: „hoolimata“.",
-            "ru": "Hoolimata — послелог, требующий элатива: ooteajast. Он обозначает обстоятельство, которое не помешало достичь договорённости. Sõnaveeb: «hoolimata»."
+            "et": "Hoolimata on kaassõna, mida saab kasutada nii eessõna kui ka tagasõnana; siin eelneb see nimisõnafraasile. Sellele järgneb seestütlev kääne: pikast ooteajast. Sõnaveeb: „hoolimata“.",
+            "ru": "Hoolimata — служебное слово (kaassõna), которое может стоять как перед именной группой, так и после неё; здесь оно стоит перед ней. Далее употребляется элатив: pikast ooteajast. Sõnaveeb: «hoolimata»."
           },
           "references": [
             {
@@ -164,7 +164,7 @@
     },
     {
       "id": "i6",
-      "text": "Uus töökorraldus jõustub {{g6}}.",
+      "text": "Uus töökorraldus jõustub {{g6}} ning kehtib sellest kuupäevast alates.",
       "grammar": [
         "kaanded"
       ],
@@ -176,8 +176,8 @@
           ],
           "options": [
             "alates järgmisest kuust",
-            "alates järgmisele kuule",
-            "alates järgmise kuuga"
+            "kuni järgmise kuuni",
+            "pärast järgmist kuud"
           ],
           "explanation": {
             "et": "Alates on eessõna, mille järel kasutatakse seestütlevat käänet: järgmisest kuust. See märgib ajavahemiku alguspunkti. Sõnaveeb: „alates“.",
@@ -205,8 +205,8 @@
           ],
           "options": [
             "kuni järgmise reedeni",
-            "kuni järgmise reede",
-            "kuni järgmisel reedel"
+            "alates järgmisest reedest",
+            "pärast järgmist reedet"
           ],
           "explanation": {
             "et": "Ajalise piirini ulatumist väljendav kuni nõuab siin rajavat käänet: reedeni. See näitab, millise ajani tähtaeg kehtib. Sõnaveeb: „kuni“.",
@@ -222,7 +222,7 @@
     },
     {
       "id": "i8",
-      "text": "Toetuse suurus määrati {{g8}} ja taotluses esitatud andmetele.",
+      "text": "Toetuse suurus määrati {{g8}}, võttes aluseks selles sätestatud tingimused.",
       "grammar": [
         "kaanded"
       ],
@@ -234,8 +234,8 @@
           ],
           "options": [
             "vastavalt uuele korrale",
-            "vastavalt uue korra",
-            "vastavalt uue korraga"
+            "uue korra asemel",
+            "uue korra vältel"
           ],
           "explanation": {
             "et": "Vastavalt nõuab alaleütlevat käänet: uuele korrale. See osutab reeglile või alusele, mille järgi otsus tehakse. Sõnaveeb: „vastavalt“.",
@@ -280,7 +280,7 @@
     },
     {
       "id": "i10",
-      "text": "Töörühm kogus tagasisidet {{g10}} nii töötajatelt kui ka klientidelt.",
+      "text": "Töörühm kogus tagasisidet {{g10}} ning võrdles tulemusi projekti alguses, vahekokkuvõttes ja lõpphindamisel.",
       "grammar": [
         "kaanded"
       ],
@@ -309,7 +309,7 @@
     },
     {
       "id": "i11",
-      "text": "Ettevõte tellis vajaliku seadme {{g11}}, sest bussiliiklus oli ajutiselt peatatud.",
+      "text": "Töötajad sõitsid koosolekule {{g11}} rongiga, sest bussiliiklus oli ajutiselt peatatud.",
       "grammar": [
         "kaanded"
       ],
@@ -321,8 +321,8 @@
           ],
           "options": [
             "bussi asemel",
-            "bussile asemel",
-            "bussiga asemel"
+            "bussi kõrval",
+            "bussi järel"
           ],
           "explanation": {
             "et": "Asemel on tagasõna, mille ees kasutatakse omastavat käänet: bussi asemel. See näitab, et üks võimalus asendab teist. Sõnaveeb: „asemel“.",
