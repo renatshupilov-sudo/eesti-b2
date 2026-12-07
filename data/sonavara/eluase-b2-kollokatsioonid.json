@@ -1,0 +1,500 @@
+{
+  "id": "eluase-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: eluase ja elukeskkond",
+    "ru": "Словосочетания B2: жильё и среда проживания"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "elukoht",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "items": [
+    {
+      "id": "i1",
+      "text": "Enne korterisse kolimist otsustasid omanik ja tulevane elanik esimest korda omavahel kirjaliku üürilepingu {{g1}}, et mõlema poole kohustused oleksid selged.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "sõlmida"
+          ],
+          "options": [
+            "pikendada",
+            "lõpetada",
+            "sõlmida",
+            "üles öelda"
+          ],
+          "explanation": {
+            "et": "Üürilepingut sõlmima tähendab uut lepingulist suhet looma; pikendamiseks peaks leping juba kehtima.",
+            "ru": "Üürilepingut sõlmima — заключать договор найма; продлить можно уже действующий договор."
+          },
+          "references": [
+            {
+              "sonaveeb": "sõlmima"
+            },
+            {
+              "sonaveeb": "pikendama"
+            },
+            {
+              "sonaveeb": "lõpetama"
+            },
+            {
+              "sonaveeb": "üles ütlema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Pank nõustus perele maja ostmiseks raha andma tingimusel, et see makstakse kahekümne aasta jooksul koos intressiga tagasi; pere otsustas võtta {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "eluasemelaenu"
+          ],
+          "options": [
+            "eluasemelaenu",
+            "üüritoetust",
+            "tagatisraha",
+            "hooldustasu"
+          ],
+          "explanation": {
+            "et": "Eluasemelaenu võtmine tähendab eluaseme ostmiseks laenuraha saamist; üüritoetus ei ole intressiga tagasimakstav pangalaen.",
+            "ru": "Eluasemelaenu võtma — брать жилищный кредит; пособие на аренду не является банковским кредитом с процентами."
+          },
+          "references": [
+            {
+              "sonaveeb": "eluasemelaen"
+            },
+            {
+              "sonaveeb": "üüritoetus"
+            },
+            {
+              "sonaveeb": "tagatisraha"
+            },
+            {
+              "sonaveeb": "hooldustasu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Omanik ei maksa elanikule kütte eest midagi tagasi: lepingu järgi peab elanik küttekulud oma sissetulekust ise {{g3}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "kandma"
+          ],
+          "options": [
+            "hüvitama",
+            "vähendama",
+            "prognoosima",
+            "kandma"
+          ],
+          "explanation": {
+            "et": "Kulusid kandma tähendab nende eest ise maksma; hüvitamine tähendaks kellegi kantud kulude korvamist.",
+            "ru": "Kulusid kandma — нести расходы; hüvitama означает возмещать понесённые кем-либо затраты."
+          },
+          "references": [
+            {
+              "sonaveeb": "kandma"
+            },
+            {
+              "sonaveeb": "hüvitama"
+            },
+            {
+              "sonaveeb": "vähendama"
+            },
+            {
+              "sonaveeb": "prognoosima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Pere otsustas suvel köögi remondi {{g4}} ja alustab selleks vajalike materjalide hankimisega.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "ette võtta"
+          ],
+          "options": [
+            "lõpule viia",
+            "ette võtta",
+            "pooleli jätta",
+            "tagasi lükata"
+          ],
+          "explanation": {
+            "et": "Remonti ette võtma tähendab remonditöödega alustama; pooleli jätmiseks peaksid tööd juba käima.",
+            "ru": "Remonti ette võtma — взяться за ремонт; оставить его незавершённым можно после начала работ."
+          },
+          "references": [
+            {
+              "sonaveeb": "ette võtma"
+            },
+            {
+              "sonaveeb": "lõpule viima"
+            },
+            {
+              "sonaveeb": "pooleli jätma"
+            },
+            {
+              "sonaveeb": "tagasi lükkama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kui naabrid suudavad erimeelsusi rahulikult lahendada ja üksteisega arvestada, on neil lihtsam omavahel hästi {{g5}} saada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "läbi"
+          ],
+          "options": [
+            "kokku",
+            "läbi",
+            "välja",
+            "maha"
+          ],
+          "explanation": {
+            "et": "Omavahel hästi läbi saama tähendab häid suhteid hoidma; kokku saama kirjeldab kohtumist, mitte suhete kvaliteeti.",
+            "ru": "Omavahel hästi läbi saama — ладить друг с другом; kokku saama описывает встречу, а не качество отношений."
+          },
+          "references": [
+            {
+              "sonaveeb": "läbi saama"
+            },
+            {
+              "sonaveeb": "kokku saama"
+            },
+            {
+              "sonaveeb": "välja saama"
+            },
+            {
+              "sonaveeb": "maha saama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Omanik ei soovi tühjaks jäänud korterit müüa, vaid tahab anda selle teisele perele igakuise tasu eest {{g6}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "üürile"
+          ],
+          "options": [
+            "müügile",
+            "hoiule",
+            "enampakkumisele",
+            "üürile"
+          ],
+          "explanation": {
+            "et": "Korterit üürile andma tähendab lubada teisel seda tasu eest kasutada; müügile andmine tähendaks omandi võõrandamise kavatsust.",
+            "ru": "Korterit üürile andma — сдавать квартиру за плату; müügile andma означает выставлять на продажу."
+          },
+          "references": [
+            {
+              "sonaveeb": "üürile andma"
+            },
+            {
+              "sonaveeb": "müügile andma"
+            },
+            {
+              "sonaveeb": "hoiule andma"
+            },
+            {
+              "sonaveeb": "enampakkumisele andma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Pere soovis, et tulekahju korral korvataks nende varale tekitatud kahju, ning otsis võimalust sõlmida kodu kaitseks sobiv {{g7}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "kindlustusleping"
+          ],
+          "options": [
+            "kindlustusleping",
+            "ostuleping",
+            "üürileping",
+            "hooldusleping"
+          ],
+          "explanation": {
+            "et": "Kindlustusleping näeb ette kokkulepitud kahju hüvitamise; hooldusleping puudutab vara korrashoidu.",
+            "ru": "Kindlustusleping — договор страхования, предусматривающий возмещение ущерба; договор обслуживания касается содержания имущества."
+          },
+          "references": [
+            {
+              "sonaveeb": "kindlustusleping"
+            },
+            {
+              "sonaveeb": "ostuleping"
+            },
+            {
+              "sonaveeb": "üürileping"
+            },
+            {
+              "sonaveeb": "hooldusleping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Et vähendada soojuse kadu läbi välisseinte, otsustas ühistu maja seinad mineraalvillaga {{g8}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "soojustada"
+          ],
+          "options": [
+            "värvida",
+            "krohvida",
+            "soojustada",
+            "puhastada"
+          ],
+          "explanation": {
+            "et": "Seinu soojustama tähendab vähendada nende kaudu toimuvat soojuskadu; krohvimine on pinnatöötlus ega kirjelda mineraalvilla paigaldamist.",
+            "ru": "Seinu soojustama — утеплять стены; оштукатуривание является отделкой, а не укладкой минеральной ваты."
+          },
+          "references": [
+            {
+              "sonaveeb": "soojustama"
+            },
+            {
+              "sonaveeb": "värvima"
+            },
+            {
+              "sonaveeb": "krohvima"
+            },
+            {
+              "sonaveeb": "puhastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Korter anti tagasi kahjustusteta ja endisel elanikul polnud võlgu, seetõttu pidi omanik talle kogu varem makstud tagatisraha {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "tagastama"
+          ],
+          "options": [
+            "kinni pidama",
+            "juurde nõudma",
+            "kulutama",
+            "tagastama"
+          ],
+          "explanation": {
+            "et": "Tagatisraha tagastama tähendab varem saadud summa tagasi maksma; kinni pidama tähendaks selle endale jätmist.",
+            "ru": "Tagatisraha tagastama — возвращать ранее полученный залог; kinni pidama означает удерживать его."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagastama"
+            },
+            {
+              "sonaveeb": "kinni pidama"
+            },
+            {
+              "sonaveeb": "juurde nõudma"
+            },
+            {
+              "sonaveeb": "kulutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Katuses olevast väikesest august tilkus vihmavesi sisse, mistõttu tuli kahjustatud koht {{g10}} nii, et vesi sealt enam läbi ei pääseks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "parandada"
+          ],
+          "options": [
+            "parandada",
+            "värvida",
+            "mõõta",
+            "lammutada"
+          ],
+          "explanation": {
+            "et": "Katust parandama tähendab selle kahjustuse kõrvaldama; värvimine muudab pinda, kuid ei taasta katkise koha veepidavust.",
+            "ru": "Katust parandama — ремонтировать крышу; покраска меняет поверхность, но не восстанавливает герметичность повреждённого участка."
+          },
+          "references": [
+            {
+              "sonaveeb": "parandama"
+            },
+            {
+              "sonaveeb": "värvima"
+            },
+            {
+              "sonaveeb": "mõõtma"
+            },
+            {
+              "sonaveeb": "lammutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kui korteris on niiskus liiga suur, soovitab spetsialist ruume korrapäraselt {{g11}}: avada aknad lühikeseks ajaks pärani, et õhk vahetuks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "tuulutada"
+          ],
+          "options": [
+            "kütta",
+            "jahutada",
+            "tuulutada",
+            "niisutada"
+          ],
+          "explanation": {
+            "et": "Ruume tuulutama tähendab seal õhku vahetama; jahutamine muudab temperatuuri ega tähenda tingimata õhuvahetust.",
+            "ru": "Ruume tuulutama — проветривать помещения; охлаждение меняет температуру, но не обязательно обеспечивает воздухообмен."
+          },
+          "references": [
+            {
+              "sonaveeb": "tuulutama"
+            },
+            {
+              "sonaveeb": "kütma"
+            },
+            {
+              "sonaveeb": "jahutama"
+            },
+            {
+              "sonaveeb": "niisutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Korteri ostja soovis enne tehingut veenduda, et müüjal on õigus vara võõrandada, ning kontrollis kinnistusraamatust, kellele kuulub {{g12}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "omandiõigus"
+          ],
+          "options": [
+            "kasutusluba",
+            "omandiõigus",
+            "ehitusluba",
+            "hoolduskohustus"
+          ],
+          "explanation": {
+            "et": "Omandiõigus kuulub vara omanikule; kasutusluba puudutab ehitise kasutamise lubatavust ega tõenda omanikuks olemist.",
+            "ru": "Omandiõigus — право собственности; разрешение на эксплуатацию касается допустимости использования здания, а не подтверждения собственности."
+          },
+          "references": [
+            {
+              "sonaveeb": "omandiõigus"
+            },
+            {
+              "sonaveeb": "kasutusluba"
+            },
+            {
+              "sonaveeb": "ehitusluba"
+            },
+            {
+              "sonaveeb": "hoolduskohustus"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice; independent linguistic and human review pending."
+  }
+}
