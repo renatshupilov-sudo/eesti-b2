@@ -1,0 +1,500 @@
+{
+  "id": "oigused-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: õigused ja kohustused",
+    "ru": "Словосочетания B2: права и обязанности"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "oigused-ja-kohustused",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Internetist ostes on tarbijal õigus 14 päeva jooksul lepingust {{g1}} ilma põhjust esitamata.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "taganeda"
+          ],
+          "options": [
+            "hoiduda",
+            "taganeda",
+            "keelduda",
+            "pageda"
+          ],
+          "explanation": {
+            "et": "Lepingust taganema tähendab sellest seaduse alusel loobuma. Hoiduma ja keelduma ei seostu lepinguga sel viisil, pagema tähendab ära jooksma.",
+            "ru": "Lepingust taganema — отказаться от договора. Hoiduma (воздерживаться), keelduma (отказываться от чего-то предложенного), pagema (бежать) здесь не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "taganema"
+            },
+            {
+              "sonaveeb": "hoiduma"
+            },
+            {
+              "sonaveeb": "keelduma"
+            },
+            {
+              "sonaveeb": "pagema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Kui palk jääb mitu kuud maksmata, võib töötaja töövaidluskomisjonile {{g2}} nõude.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "esitada"
+          ],
+          "options": [
+            "avaldada",
+            "esitada",
+            "osutada",
+            "kanda"
+          ],
+          "explanation": {
+            "et": "Nõuet esitama on ametlik püsiühend. Avaldama (arvamust), osutama (abi) ja kandma (kulusid) nõudega ei ühildu.",
+            "ru": "Nõuet esitama — предъявить требование. Avaldama, osutama, kandma с nõue не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "esitama"
+            },
+            {
+              "sonaveeb": "avaldama"
+            },
+            {
+              "sonaveeb": "osutama"
+            },
+            {
+              "sonaveeb": "kandma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Uus seadus {{g3}} järgmise aasta 1. jaanuaril, nii et ettevõtetel on aega muudatusteks valmistuda.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "jõustub"
+          ],
+          "options": [
+            "käivitub",
+            "avaneb",
+            "jõustub",
+            "sünnib"
+          ],
+          "explanation": {
+            "et": "Seadus jõustub ehk hakkab kehtima. Käivituma sobib seadme või projekti kohta, avanema ja sündima seadusega ei seostu.",
+            "ru": "Seadus jõustub — закон вступает в силу. Käivituma (запускаться), avanema, sündima не используются с законом."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõustuma"
+            },
+            {
+              "sonaveeb": "käivituma"
+            },
+            {
+              "sonaveeb": "avanema"
+            },
+            {
+              "sonaveeb": "sündima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kiiruse ületamise eest võib politsei rikkujale {{g4}} trahvi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "määrata"
+          ],
+          "options": [
+            "kehtestada",
+            "seada",
+            "määrata",
+            "kanda"
+          ],
+          "explanation": {
+            "et": "Trahvi määrama tähendab konkreetsele inimesele karistust otsustama. Kehtestama sobib reegli või maksu kohta, seadma ja kandma trahviga ei ühildu.",
+            "ru": "Trahvi määrama — назначить штраф. Kehtestama (устанавливать правило), seadma, kandma здесь не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "määrama"
+            },
+            {
+              "sonaveeb": "kehtestama"
+            },
+            {
+              "sonaveeb": "seadma"
+            },
+            {
+              "sonaveeb": "kandma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Kohus {{g5}} süüdistatava õigeks, sest tema süüd ei suudetud tõendada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "mõistis"
+          ],
+          "options": [
+            "pidas",
+            "nimetas",
+            "mõistis",
+            "hindas"
+          ],
+          "explanation": {
+            "et": "Õigeks mõistma on kohtu otsus, millega inimene tunnistatakse süütuks. Pidama, nimetama ja hindama selles ühendis ei esine.",
+            "ru": "Õigeks mõistma — оправдать (в суде). Pidama, nimetama, hindama в этом сочетании не употребляются."
+          },
+          "references": [
+            {
+              "sonaveeb": "mõistma"
+            },
+            {
+              "sonaveeb": "pidama"
+            },
+            {
+              "sonaveeb": "nimetama"
+            },
+            {
+              "sonaveeb": "hindama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Üürileping {{g6}} kaheks aastaks, kuid seda saab pooltevahelisel kokkuleppel pikendada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "sõlmiti"
+          ],
+          "options": [
+            "seoti",
+            "sõlmiti",
+            "ehitati",
+            "pandi"
+          ],
+          "explanation": {
+            "et": "Lepingut sõlmima on kindel püsiühend. Siduma, ehitama ja panema lepinguga ei ühildu.",
+            "ru": "Lepingut sõlmima — заключить договор. Siduma (связывать), ehitama, panema не сочетаются с leping."
+          },
+          "references": [
+            {
+              "sonaveeb": "sõlmima"
+            },
+            {
+              "sonaveeb": "siduma"
+            },
+            {
+              "sonaveeb": "ehitama"
+            },
+            {
+              "sonaveeb": "panema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Oma allkirjaga {{g7}} klient, et on lepingutingimustega tutvunud ja nendega nõus.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "kinnitab"
+          ],
+          "options": [
+            "väidab",
+            "teatab",
+            "kinnitab",
+            "otsustab"
+          ],
+          "explanation": {
+            "et": "Allkirjaga kinnitama tähendab ametlikult tõendama. Väitma ja teatama ei seostu allkirjaga, otsustama ei sobi tähenduse poolest.",
+            "ru": "Allkirjaga kinnitama — подтвердить подписью. Väitma, teatama, otsustama по смыслу не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "kinnitama"
+            },
+            {
+              "sonaveeb": "väitma"
+            },
+            {
+              "sonaveeb": "teatama"
+            },
+            {
+              "sonaveeb": "otsustama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Lihtsustatud aruandlus {{g8}} kasuks eelkõige väikeettevõtetele, kellel pole oma raamatupidajat.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "tuleb"
+          ],
+          "options": [
+            "saab",
+            "jääb",
+            "tuleb",
+            "käib"
+          ],
+          "explanation": {
+            "et": "Kasuks tulema tähendab kellelegi kasulik olema. Saama, jääma ja käima seda ühendit ei moodusta.",
+            "ru": "Kasuks tulema — идти на пользу. С saama, jääma, käima такого сочетания нет."
+          },
+          "references": [
+            {
+              "sonaveeb": "tulema"
+            },
+            {
+              "sonaveeb": "saama"
+            },
+            {
+              "sonaveeb": "jääma"
+            },
+            {
+              "sonaveeb": "käima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Korteriühistu üldkoosolek {{g9}} vastu otsuse remondifondi makse tõstmiseks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "võttis"
+          ],
+          "options": [
+            "andis",
+            "pani",
+            "võttis",
+            "kuulutas"
+          ],
+          "explanation": {
+            "et": "Otsust vastu võtma on koosoleku või kogu ametlik toiming. Vastu andma, vastu panema ja vastu kuulutama otsusega ei sobi.",
+            "ru": "Otsust vastu võtma — принять решение. Andma, panema, kuulutama с vastu здесь не дают нужного значения."
+          },
+          "references": [
+            {
+              "sonaveeb": "võtma"
+            },
+            {
+              "sonaveeb": "andma"
+            },
+            {
+              "sonaveeb": "panema"
+            },
+            {
+              "sonaveeb": "kuulutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Riik peab {{g10}} kõigile lastele võrdse juurdepääsu põhiharidusele, sõltumata nende elukohast.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "tagama"
+          ],
+          "options": [
+            "kandma",
+            "hoidma",
+            "tagama",
+            "pidama"
+          ],
+          "explanation": {
+            "et": "Juurdepääsu tagama tähendab seda kindlustama. Kandma, hoidma ja pidama juurdepääsuga ei ühildu.",
+            "ru": "Обеспечить доступ — juurdepääsu tagama. Kandma, hoidma, pidama здесь не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagama"
+            },
+            {
+              "sonaveeb": "kandma"
+            },
+            {
+              "sonaveeb": "hoidma"
+            },
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kui üürileandja lepingutingimusi {{g11}}, võib üürnik nõuda tekkinud kahju hüvitamist.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "rikub"
+          ],
+          "options": [
+            "murrab",
+            "rikub",
+            "lõhub",
+            "katkestab"
+          ],
+          "explanation": {
+            "et": "Tingimusi rikkuma tähendab neid mitte järgima. Murdma ja lõhkuma kasutatakse esemete kohta; katkestama sobib lepingu, mitte tingimuste kohta.",
+            "ru": "Tingimusi rikkuma — нарушать условия. Murdma, lõhkuma — о предметах; katkestama — прервать (договор), не условия."
+          },
+          "references": [
+            {
+              "sonaveeb": "rikkuma"
+            },
+            {
+              "sonaveeb": "murdma"
+            },
+            {
+              "sonaveeb": "lõhkuma"
+            },
+            {
+              "sonaveeb": "katkestama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Ettevõte {{g12}} suurt kahju, sest tarnija ei täitnud lepingust tulenevaid kohustusi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "kandis"
+          ],
+          "options": [
+            "pidas",
+            "kandis",
+            "hoidis",
+            "viis"
+          ],
+          "explanation": {
+            "et": "Kahju kandma tähendab kahjust osa saama. Pidama, hoidma ja viima kahjuga ei ühildu.",
+            "ru": "Kahju kandma — понести убыток. Pidama, hoidma, viima не сочетаются с kahju."
+          },
+          "references": [
+            {
+              "sonaveeb": "kandma"
+            },
+            {
+              "sonaveeb": "pidama"
+            },
+            {
+              "sonaveeb": "hoidma"
+            },
+            {
+              "sonaveeb": "viima"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
