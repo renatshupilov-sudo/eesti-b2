@@ -58,7 +58,7 @@
     },
     {
       "id": "i2",
-      "text": "Pank nõustus perele maja ostmiseks raha andma tingimusel, et see makstakse kahekümne aasta jooksul koos intressiga tagasi; pere otsustas võtta {{g2}}.",
+      "text": "Pere otsustas maja ostmiseks pangast {{g2}} võtta.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -97,7 +97,7 @@
     },
     {
       "id": "i3",
-      "text": "Omanik ei maksa elanikule kütte eest midagi tagasi: lepingu järgi peab elanik küttekulud oma sissetulekust ise {{g3}}.",
+      "text": "Lepingu järgi peab elanik küttekulud oma sissetulekust ise {{g3}}, tasudes teenusepakkuja arved täies ulatuses.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -108,27 +108,27 @@
             "kandma"
           ],
           "options": [
-            "hüvitama",
-            "vähendama",
-            "prognoosima",
+            "investeerima",
+            "laenama",
+            "arvutama",
             "kandma"
           ],
           "explanation": {
-            "et": "Kulusid kandma tähendab nende eest ise maksma; hüvitamine tähendaks kellegi kantud kulude korvamist.",
-            "ru": "Kulusid kandma — нести расходы; hüvitama означает возмещать понесённые кем-либо затраты."
+            "et": "Küttekulusid kandma tähendab nende eest ise maksma; kulude arvutamine näitab nende suurust, kuid ei tähenda arvete tasumist. Investeeritakse või laenatakse raha, mitte küttekulusid.",
+            "ru": "Küttekulusid kandma — нести расходы на отопление, оплачивать их самостоятельно; расчёт расходов определяет их размер, но не означает оплату счетов. Инвестируют или одалживают деньги, а не расходы на отопление."
           },
           "references": [
             {
               "sonaveeb": "kandma"
             },
             {
-              "sonaveeb": "hüvitama"
+              "sonaveeb": "investeerima"
             },
             {
-              "sonaveeb": "vähendama"
+              "sonaveeb": "laenama"
             },
             {
-              "sonaveeb": "prognoosima"
+              "sonaveeb": "arvutama"
             }
           ]
         }
