@@ -1,0 +1,121 @@
+{
+  "id": "rahatarkus-koolis-loigud-ja-vaited",
+  "version": 1,
+  "type": "paragraph-match",
+  "title": {
+    "et": "Rahatarkus kooli õppekavas",
+    "ru": "Финансовая грамотность в школьной программе"
+  },
+  "instruction": {
+    "et": "Loe väiteid ja teksti. Otsusta, millise tekstilõiguga (A–F) iga väide kokku sobib. Ühte lõiku võib valida mitu korda. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте утверждения и текст. Определите, какому абзацу (A–F) соответствует каждое утверждение. Один абзац можно выбрать несколько раз. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "raha-ja-majandus",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored learning text (Claude); people, institutions and events invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Rahatarkus gümnaasiumis",
+    "paragraphs": [
+      "Ühe gümnaasiumi õpetajad märkasid, et paljud abiturientidest teavad küll, kuidas raha teenida, kuid ei oska seda planeerida. Mitu endist õpilast oli pärast kooli lõpetamist võtnud kiirlaenu, sest neil polnud üüri maksmiseks raha. Seetõttu otsustas kool lisada viimase klassi õppekavasse rahatarkuse valikkursuse.",
+      "Kursust juhendab majandusõpetaja Peeter, kes on varem töötanud pangas. Tema sõnul ei taha ta õpilastele pähe õpetada keerulisi mõisteid, vaid soovib, et nad oskaksid teha igapäevaseid otsuseid. Tundides koostatakse näiteks esimese iseseisva elukuu eelarve ja võrreldakse eri pankade arvelduskontode tasusid.",
+      "Kõige rohkem üllatas õpilasi see, kui palju maksavad väikesed igapäevased kulud. Kui nad kuu aja jooksul kõik oma ostud kirja panid, selgus, et suur osa taskurahast oli kulunud kohvile, suupistetele ja rakenduste tellimustele. Mitu õpilast tunnistas, et polnud seda varem märganud.",
+      "Kursusel räägitakse ka laenudest. Peeter näitab õpilastele, kui palju tuleb kiirlaenu puhul lõpuks tagasi maksta, kui makse hilineb. Tema hinnangul on kõige tähtsam, et noored ei laseks end mõjutada reklaamist, mis lubab raha kiiresti ja ilma lisaküsimusteta.",
+      "Kõik õpilased ei pidanud kursust esialgu vajalikuks. Mõned leidsid, et rahaasjadest peaksid rääkima pigem vanemad, ja kartsid, et tunnid on igavad. Peeter tunnistab, et esimesel aastal oli tal raske leida teemasid, mis noori huvitaksid. Teisel aastal palus ta õpilastel endil pakkuda küsimusi, mida tundides arutada.",
+      "Nüüd kaalub kool rahatarkuse muutmist kõigile kohustuslikuks. Direktor rõhutab siiski, et selleks on vaja rohkem õpetajaid, kes teemat tunnevad. Ta loodab, et koostöö kohalike pankade ja raamatupidamisbüroodega aitaks leida külalisõpetajaid, kes jagaksid oma praktilisi kogemusi."
+    ]
+  },
+  "items": [
+    {
+      "id": "i1",
+      "statements": [
+        {
+          "id": "s1",
+          "text": "Mõned endised õpilased olid sattunud rahaliselt raskesse olukorda.",
+          "paragraph": 1,
+          "explanation": {
+            "et": "Lõik A: „Mitu endist õpilast oli … võtnud kiirlaenu, sest neil polnud üüri maksmiseks raha.“",
+            "ru": "Абзац A: Несколько бывших учеников брали быстрые кредиты, потому что не было денег на аренду."
+          }
+        },
+        {
+          "id": "s2",
+          "text": "Kursuse eesmärk on praktilised oskused, mitte teooria.",
+          "paragraph": 2,
+          "explanation": {
+            "et": "Lõik B: „…ei taha ta õpilastele pähe õpetada keerulisi mõisteid, vaid soovib, et nad oskaksid teha igapäevaseid otsuseid.“",
+            "ru": "Абзац B: Цель — практические решения, а не сложные понятия."
+          }
+        },
+        {
+          "id": "s3",
+          "text": "Õpilased jälgisid mõnda aega oma kulutusi.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „…nad kuu aja jooksul kõik oma ostud kirja panid…“",
+            "ru": "Абзац C: Ученики месяц записывали все свои покупки."
+          }
+        },
+        {
+          "id": "s4",
+          "text": "Õpilased ei olnud teadlikud oma väikeste ostude koondsummast.",
+          "paragraph": 3,
+          "explanation": {
+            "et": "Lõik C: „Mitu õpilast tunnistas, et polnud seda varem märganud.“",
+            "ru": "Абзац C: Несколько учеников признали, что раньше не замечали этого."
+          }
+        },
+        {
+          "id": "s5",
+          "text": "Õpetaja hoiatab kergesti kättesaadava raha eest.",
+          "paragraph": 4,
+          "explanation": {
+            "et": "Lõik D: „…ei laseks end mõjutada reklaamist, mis lubab raha kiiresti ja ilma lisaküsimusteta.“",
+            "ru": "Абзац D: Учитель предостерегает от рекламы лёгких денег."
+          }
+        },
+        {
+          "id": "s6",
+          "text": "Õpetaja hakkas tundide sisu kujundama koos õpilastega.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „Teisel aastal palus ta õpilastel endil pakkuda küsimusi, mida tundides arutada.“",
+            "ru": "Абзац E: На второй год он попросил учеников самих предлагать вопросы."
+          }
+        },
+        {
+          "id": "s7",
+          "text": "Osa õpilasi arvas, et rahaasjad kuuluvad pigem kodu kui kooli teemade hulka.",
+          "paragraph": 5,
+          "explanation": {
+            "et": "Lõik E: „Mõned leidsid, et rahaasjadest peaksid rääkima pigem vanemad…“",
+            "ru": "Абзац E: Некоторые считали, что о деньгах должны говорить скорее родители."
+          }
+        },
+        {
+          "id": "s8",
+          "text": "Kursuse laiendamine sõltub sellest, kas leidub piisavalt pädevaid õpetajaid.",
+          "paragraph": 6,
+          "explanation": {
+            "et": "Lõik F: „…selleks on vaja rohkem õpetajaid, kes teemat tunnevad.“",
+            "ru": "Абзац F: Для расширения курса нужно больше учителей, знающих тему."
+          }
+        }
+      ]
+    }
+  ]
+}
