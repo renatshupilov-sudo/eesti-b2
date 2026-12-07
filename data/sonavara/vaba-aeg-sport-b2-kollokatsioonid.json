@@ -80,8 +80,8 @@
             "sai"
           ],
           "options": [
-            "jäi",
             "sai",
+            "jäi",
             "läks",
             "tegi"
           ],
@@ -120,9 +120,9 @@
           ],
           "options": [
             "ehitas",
-            "püstitas",
             "tõstis",
-            "pani"
+            "pani",
+            "püstitas"
           ],
           "explanation": {
             "et": "Rekordit püstitama on kindel püsiühend. Ehitama, tõstma ja panema rekordiga ei ühildu.",
@@ -159,12 +159,12 @@
           ],
           "options": [
             "viskas",
+            "pani",
             "näitas",
-            "tõstis",
             "kirjutas"
           ],
           "explanation": {
-            "et": "Kaarti näitama: kohtunik näitab mängijale kollast või punast kaarti. Teised verbid kaardiga sel tähendusel ei ühildu.",
+            "et": "Kaarti näitama: kohtunik näitab mängijale kollast või punast kaarti. Viskama, panema ja kirjutama kaardiga selles tähenduses ei seostu.",
             "ru": "Kaarti näitama — показать карточку (о судье)."
           },
           "references": [
@@ -175,7 +175,7 @@
               "sonaveeb": "viskama"
             },
             {
-              "sonaveeb": "tõstma"
+              "sonaveeb": "panema"
             },
             {
               "sonaveeb": "kirjutama"
@@ -236,13 +236,13 @@
             "maandada"
           ],
           "options": [
-            "kustutada",
             "maandada",
-            "langetada",
+            "kustutada",
+            "tõsta",
             "katkestada"
           ],
           "explanation": {
-            "et": "Pingeid maandama tähendab neid vähendama, lõõgastuma. Kustutama, langetama ja katkestama pingetega ei ühildu.",
+            "et": "Pingeid maandama tähendab neid vähendama, lõõgastuma. Tõstma tähendaks vastupidist; kustutama ja katkestama pingetega ei seostu.",
             "ru": "Pingeid maandama — снимать напряжение."
           },
           "references": [
@@ -253,7 +253,7 @@
               "sonaveeb": "kustutama"
             },
             {
-              "sonaveeb": "langetama"
+              "sonaveeb": "tõstma"
             },
             {
               "sonaveeb": "katkestama"
@@ -276,9 +276,9 @@
           ],
           "options": [
             "viis",
-            "pani",
             "kandis",
-            "võttis"
+            "võttis",
+            "pani"
           ],
           "explanation": {
             "et": "Südamele panema tähendab tungivalt soovitama. Südamele võtma tähendab ise millegi pärast muretsema, mitte teistele soovitama.",
@@ -314,14 +314,14 @@
             "veedavad"
           ],
           "options": [
-            "möödavad",
-            "veedavad",
+            "mööduvad",
             "hoiavad",
+            "veedavad",
             "peavad"
           ],
           "explanation": {
-            "et": "Aega veetma tähendab kuskil aega mööda saatma. Hoidma ja pidama ajaga sel tähendusel ei ühildu, möödama ei ole sihiline verb.",
-            "ru": "Aega veetma — проводить время."
+            "et": "Aega veetma: inimene veedab nädalavahetuse kuskil. Mööduma käib aja enda kohta (nädalavahetus möödub), mitte inimese kohta; hoidma ja pidama ajaga selles tähenduses ei seostu.",
+            "ru": "Aega veetma — проводить время: человек проводит выходные где-то. Mööduma говорят о самом времени (выходные проходят), а не о человеке; hoidma и pidama в этом значении со временем не сочетаются."
           },
           "references": [
             {
@@ -332,6 +332,9 @@
             },
             {
               "sonaveeb": "pidama"
+            },
+            {
+              "sonaveeb": "mööduma"
             }
           ]
         }
@@ -389,8 +392,8 @@
             "viiki"
           ],
           "options": [
-            "võitu",
             "viiki",
+            "võitu",
             "kaotust",
             "punkti"
           ],
@@ -419,21 +422,21 @@
             "rajada"
           ],
           "options": [
-            "kaevata",
-            "rajada",
+            "paigaldada",
             "valmistada",
-            "toota"
+            "toota",
+            "rajada"
           ],
           "explanation": {
-            "et": "Rada rajama tähendab seda ehitama või looma. Kaevama, valmistama ja tootma rajaga ei ühildu.",
-            "ru": "Rajama — прокладывать, создавать (тропу)."
+            "et": "Rada rajama tähendab seda ehitama või looma. Paigaldama käib valgustuse, mitte raja kohta; valmistama ja tootma käivad esemete kohta.",
+            "ru": "Rajama — прокладывать, создавать (трассу, дорожку)."
           },
           "references": [
             {
               "sonaveeb": "rajama"
             },
             {
-              "sonaveeb": "kaevama"
+              "sonaveeb": "paigaldama"
             },
             {
               "sonaveeb": "valmistama"
@@ -459,8 +462,8 @@
           ],
           "options": [
             "peab",
-            "hoiab",
             "jääb",
+            "hoiab",
             "saab"
           ],
           "explanation": {

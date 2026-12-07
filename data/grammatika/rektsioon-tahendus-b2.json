@@ -41,8 +41,8 @@
             "uuest juhist"
           ],
           "options": [
-            "uuest juhist",
             "uuele juhile",
+            "uuest juhist",
             "uut juhti",
             "uue juhiga"
           ],
@@ -91,10 +91,10 @@
             "kokkulepitud tähtajast"
           ],
           "options": [
-            "kokkulepitud tähtajast",
             "kokkulepitud tähtajale",
             "kokkulepitud tähtaega",
-            "kokkulepitud tähtajaks"
+            "kokkulepitud tähtajaks",
+            "kokkulepitud tähtajast"
           ],
           "explanation": {
             "et": "Kinni pidama millestki tähendab järgima, täitma: tähtajast kinni pidama (seestütlev).",
@@ -116,9 +116,9 @@
             "uuest juhatajast"
           ],
           "options": [
-            "uuest juhatajast",
             "uut juhatajat",
             "uuele juhatajale",
+            "uuest juhatajast",
             "uue juhatajaga"
           ],
           "explanation": {
@@ -141,14 +141,14 @@
             "naabri koera"
           ],
           "options": [
-            "naabri koera pärast",
+            "naabri koeraga",
             "naabri koera",
             "naabri koerale",
             "naabri koerast"
           ],
           "explanation": {
-            "et": "Kartma keda/mida (osastav) tähendab hirmu tunda. Kartma kellegi pärast tähendaks kellegi pärast muretsemist – haukumine näitab aga, et laps tunneb hirmu.",
-            "ru": "Kartma кого (партитив) — бояться. Kartma kellegi pärast — беспокоиться о ком-то; лай собаки показывает именно страх."
+            "et": "Kartma keda/mida (osastav): laps tunneb hirmu koera ees, sest koer haukus tema peale. Alaleütlev, seestütlev ja kaasaütlev kartma juures ei sobi.",
+            "ru": "Kartma keda/mida (партитив): ребёнок боится собаки, потому что она на него лаяла. Аллатив, элатив и комитатив с kartma не употребляются."
           }
         }
       ]
@@ -166,8 +166,8 @@
             "töötajaid"
           ],
           "options": [
-            "töötajatele",
             "töötajaid",
+            "töötajatele",
             "töötajatega",
             "töötajatest"
           ],
@@ -191,14 +191,14 @@
             "poja pärast"
           ],
           "options": [
-            "poja pärast",
             "poega",
             "pojale",
-            "pojast"
+            "pojast",
+            "poja pärast"
           ],
           "explanation": {
-            "et": "Kartma kellegi pärast tähendab muretsema kellegi heaolu pärast. Kartma poega tähendaks, et ema tunneb hirmu poja ees.",
-            "ru": "Kartma kellegi pärast — переживать за кого-то. Kartma poega — бояться сына."
+            "et": "Kartma kellegi pärast tähendab muretsema kellegi turvalisuse pärast: poeg sõidab pimedas üksi koju ja ema ei saa magada. Kartma poega tähendaks, et ema tunneb hirmu poja ees, mida kontekst ei toeta. Pojale ja pojast ei sobi kartma juurde.",
+            "ru": "Kartma kellegi pärast — бояться за кого-то: сын едет один в темноте, и мать не может спать. Kartma poega значило бы, что мать боится самого сына, чего контекст не поддерживает. Pojale и pojast с kartma не употребляются."
           }
         }
       ]
@@ -216,14 +216,14 @@
             "nooremate vendade"
           ],
           "options": [
-            "nooremate vendade",
             "nooremaid vendi",
             "nooremate vendadega",
+            "nooremate vendade",
             "noorematest vendadest"
           ],
           "explanation": {
-            "et": "Hoolitsema kellegi eest tähendab kellegi eest muretsema, teda hooldama; kaassõna eest nõuab omastavat.",
-            "ru": "Hoolitsema kellegi eest — заботиться о ком-то; послелог eest требует генитива."
+            "et": "Hoolitsema kellegi eest tähendab kellegi eest hoolt kandma, tema eest muretsema; kaassõna eest nõuab omastavat (nooremate vendade eest).",
+            "ru": "Hoolitsema kellegi eest — заботиться о ком-то (о его нуждах); послелог eest требует генитива (nooremate vendade eest)."
           }
         }
       ]
@@ -241,8 +241,8 @@
             "üldkoosoleku"
           ],
           "options": [
-            "üldkoosoleku",
             "üldkoosolekule",
+            "üldkoosoleku",
             "üldkoosolekut",
             "üldkoosolekust"
           ],
@@ -291,14 +291,14 @@
             "jooksuvõistlusest"
           ],
           "options": [
-            "jooksuvõistlusest",
             "jooksuvõistlusel",
             "jooksuvõistlusele",
-            "jooksuvõistlust"
+            "jooksuvõistlust",
+            "jooksuvõistlusest"
           ],
           "explanation": {
             "et": "Osa võtma millestki (seestütlev); sama tähendusega osalema nõuab aga alalütlevat või seesütlevat (osalema võistlusel).",
-            "ru": "Osa võtma чего-либо (elatiiv); синоним osalema требует адессива/инессива (osalema võistlusel)."
+            "ru": "Osa võtma millestki — участвовать в чём-либо; элатив (-st). Синоним osalema требует адессива/инессива (osalema võistlusel)."
           }
         }
       ]
@@ -316,9 +316,9 @@
             "riigieksamiks"
           ],
           "options": [
-            "riigieksamiks",
             "riigieksamist",
             "riigieksamit",
+            "riigieksamiks",
             "riigieksamiga"
           ],
           "explanation": {

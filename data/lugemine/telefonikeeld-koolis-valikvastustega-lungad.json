@@ -60,8 +60,8 @@
             "taga"
           ],
           "options": [
-            "all",
             "taga",
+            "all",
             "ees",
             "peal"
           ],
@@ -83,8 +83,8 @@
           "options": [
             "sattuda",
             "kuuluda",
-            "keskenduda",
-            "alluda"
+            "alluda",
+            "keskenduda"
           ],
           "explanation": {
             "et": "Ülesandele keskenduma tähendab sellele tähelepanu koondama. Sattuma, kuuluma ja alluma ei sobi tähenduse poolest.",
@@ -150,9 +150,9 @@
             "kurtsid"
           ],
           "options": [
+            "kurtsid",
             "kiitsid",
             "nõudsid",
-            "kurtsid",
             "otsustasid"
           ],
           "explanation": {
@@ -178,9 +178,9 @@
           ],
           "options": [
             "igavaid",
-            "üllatavaid",
             "puudulikke",
-            "kahjulikke"
+            "kahjulikke",
+            "üllatavaid"
           ],
           "explanation": {
             "et": "„Siiski“ vastandab tulemused esialgsele ärevusele: tulemused olid ootamatult head. Teised variandid ei sobi järgneva positiivse kirjeldusega.",
@@ -199,8 +199,8 @@
           ],
           "options": [
             "kuulata",
-            "kuulda",
             "kuuldud",
+            "kuulda",
             "kuuldes"
           ],
           "explanation": {
@@ -220,8 +220,8 @@
           ],
           "options": [
             "käest kätte",
-            "suust suhu",
             "silmast silma",
+            "suust suhu",
             "päevast päeva"
           ],
           "explanation": {
@@ -246,9 +246,9 @@
             "mures"
           ],
           "options": [
+            "mures",
             "rahul",
             "uhked",
-            "mures",
             "kursis"
           ],
           "explanation": {
@@ -267,14 +267,14 @@
             "arutada"
           ],
           "options": [
-            "arutleda",
+            "vältida",
             "vaielda",
-            "arutada",
-            "unustada"
+            "unustada",
+            "arutada"
           ],
           "explanation": {
-            "et": "Reeglit arutama (osastav sihitis). Arutlema ja vaidlema vajavad muud konstruktsiooni (millegi üle), unustama ei sobi tähendusega.",
-            "ru": "Reeglit arutama — обсудить правило. Arutlema и vaidlema требуют другой конструкции (millegi üle)."
+            "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema nõuab konstruktsiooni millegi üle; unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
+            "ru": "Reeglit uuesti arutada — снова обсудить правило. Vaidlema требует конструкции millegi üle; unustama (забыть) и vältima (избегать) не подходят по смыслу: школа обещает вернуться к правилу."
           },
           "references": [
             {
@@ -288,14 +288,14 @@
             "ettepanekutega"
           ],
           "options": [
-            "ettepanekuid",
+            "ettepanekuteks",
             "ettepanekutest",
             "ettepanekutega",
             "ettepanekutele"
           ],
           "explanation": {
-            "et": "Arvestama nõuab kaasaütlevat: millegagi arvestama.",
-            "ru": "Arvestama управляет совместным падежом: arvestama millegagi."
+            "et": "Arvestama millegagi (kaasaütlev): arvestada vanemate ettepanekutega. Normikohane on ka arvestama mida (arvestada ettepanekuid), kuid seda vormi variantide hulgas pole. Seestütlev, alaleütlev ja saav ei sobi.",
+            "ru": "Arvestama millegagi (комитатив): учитывать предложения родителей. Норма допускает и arvestama mida (партитив), но такой формы среди вариантов нет. Элатив, аллатив и транслатив не подходят."
           },
           "references": [
             {

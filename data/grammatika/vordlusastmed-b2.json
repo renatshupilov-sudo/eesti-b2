@@ -163,12 +163,12 @@
           "options": [
             "väga",
             "kõige",
-            "üsna",
+            "ülimalt",
             "palju"
           ],
           "explanation": {
-            "et": "Keskvõrret võimendatakse sõnaga palju (palju rahvarohkem). Väga ja üsna sobivad algvõrdega, kõige ülivõrdega.",
-            "ru": "Сравнительную степень усиливают словом palju; väga, üsna — с положительной степенью."
+            "et": "Keskvõrret (rahvarohkem) võimendatakse siin sõnaga palju: tavalisest palju rahvarohkem. Väga ja ülimalt käivad algvõrde juurde, kõige moodustab ülivõrde.",
+            "ru": "Сравнительную степень усиливают словом palju (tavalisest palju rahvarohkem); väga и ülimalt употребляются с положительной степенью, kõige образует превосходную."
           },
           "references": [
             {
@@ -360,7 +360,7 @@
     },
     {
       "id": "i12",
-      "text": "See oli {{g12}} talv, mida ma mäletan: lund oli vaid paar päeva.",
+      "text": "Ükski teine talv, mida ma mäletan, pole olnud nii halb kui see. See oli mu elu {{g12}} talv.",
       "grammar": [
         "vordlusastmed"
       ],
@@ -373,12 +373,12 @@
           "options": [
             "halvem",
             "halvim",
-            "halb",
+            "halvimat",
             "halvemini"
           ],
           "explanation": {
-            "et": "Sisuline võrdlus kõigi mäletatud talvedega nõuab ülivõrret: halvim (= kõige halvem).",
-            "ru": "Сравнение со всеми зимами требует превосходной степени: halvim."
+            "et": "„Mu elu … talv“ ja eelnev lause („ükski teine talv pole olnud nii halb“) nõuavad ülivõrret nimetavas: halvim (= kõige halvem). Halvem vajaks võrdlusalust, halvemini on määrsõna, halvimat on vale kääne.",
+            "ru": "„Mu elu … talv“ и предыдущее предложение требуют превосходной степени в номинативе: halvim (= худшая, самая плохая). Halvem требует базы сравнения, halvemini — наречие, halvimat — неверный падеж."
           },
           "references": [
             {
