@@ -1,0 +1,392 @@
+{
+  "id": "vordlusastmed-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Võrdlusastmed B2",
+    "ru": "Степени сравнения B2"
+  },
+  "instruction": {
+    "et": "Vali lausesse sobiv vorm. Pane tähele, kas võrreldakse kahte asja (keskvõrre) või kõiki (ülivõrre), ja millises käändes on võrdluse alus.",
+    "ru": "Выберите подходящую форму. Обратите внимание, сравниваются ли два предмета (сравнительная степень) или все (превосходная), и в каком падеже стоит база сравнения."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "vordlusastmed"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Mida varem sa eksamiks valmistuma hakkad, {{g1}} vähem on sul viimasel nädalal stressi.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "seda"
+          ],
+          "options": [
+            "see",
+            "nii",
+            "seda",
+            "kui"
+          ],
+          "explanation": {
+            "et": "Paarissidend on „mida … seda“: mida varem, seda vähem. Teised sõnad seda konstruktsiooni ei moodusta.",
+            "ru": "Парный союз «mida … seda» — чем раньше, тем меньше."
+          },
+          "references": [
+            {
+              "sonaveeb": "mida"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Uus korter on vanast {{g2}}, kuid ka märksa kallim.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "suurem"
+          ],
+          "options": [
+            "suurim",
+            "suur",
+            "suurem",
+            "suurema"
+          ],
+          "explanation": {
+            "et": "Seestütlev „vanast“ näitab kahe asja võrdlust, seega on vaja keskvõrret nimetavas käändes: suurem.",
+            "ru": "Исходный падеж «vanast» указывает на сравнение двух предметов: нужна сравнительная степень в именительном падеже."
+          },
+          "references": [
+            {
+              "sonaveeb": "suur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Tallinn on Eesti kõige {{g3}} linn.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "suurem"
+          ],
+          "options": [
+            "suurim",
+            "suurem",
+            "suur",
+            "suurema"
+          ],
+          "explanation": {
+            "et": "„Kõige“ + keskvõrre moodustab ülivõrde: kõige suurem. „Kõige suurim“ on liiane, sest -im juba väljendab ülivõrret.",
+            "ru": "«Kõige» + сравнительная степень = превосходная. «Kõige suurim» — избыточно."
+          },
+          "references": [
+            {
+              "sonaveeb": "suur"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kevad on käes: ilm muutub päev-päevalt {{g4}} soojemaks.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "üha"
+          ],
+          "options": [
+            "kõige",
+            "üha",
+            "väga",
+            "liiga"
+          ],
+          "explanation": {
+            "et": "Üha + keskvõrre väljendab järkjärgulist muutust. Väga ja liiga keskvõrdega ei ühildu, kõige teeks ülivõrde.",
+            "ru": "Üha + сравнительная степень — постепенное изменение («всё теплее»). Väga, liiga не сочетаются со сравнительной степенью."
+          },
+          "references": [
+            {
+              "sonaveeb": "üha"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Reedel oli rong tavalisest {{g5}} rahvarohkem.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "palju"
+          ],
+          "options": [
+            "väga",
+            "kõige",
+            "üsna",
+            "palju"
+          ],
+          "explanation": {
+            "et": "Keskvõrret võimendatakse sõnaga palju (palju rahvarohkem). Väga ja üsna sobivad algvõrdega, kõige ülivõrdega.",
+            "ru": "Сравнительную степень усиливают словом palju; väga, üsna — с положительной степенью."
+          },
+          "references": [
+            {
+              "sonaveeb": "palju"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Ta jookseb kiiremini {{g6}} tema vanem vend.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "kui"
+          ],
+          "options": [
+            "nagu",
+            "kui",
+            "et",
+            "kas"
+          ],
+          "explanation": {
+            "et": "Keskvõrde järel võrreldakse sõnaga kui. Nagu väljendab sarnasust, mitte erinevust.",
+            "ru": "После сравнительной степени — kui («чем»). Nagu выражает сходство."
+          },
+          "references": [
+            {
+              "sonaveeb": "kui"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Lõpueksam osutus {{g7}} raskemaks, nii et paljud ei jõudnud kõiki ülesandeid lahendada.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "oodatust"
+          ],
+          "options": [
+            "oodatud",
+            "oodatust",
+            "oodatule",
+            "oodatut"
+          ],
+          "explanation": {
+            "et": "Keskvõrdega võrreldes kasutatakse seestütlevat: oodatust raskem (= raskem, kui oodati).",
+            "ru": "При сравнительной степени используется исходный падеж: oodatust raskem — тяжелее, чем ожидалось."
+          },
+          "references": [
+            {
+              "sonaveeb": "oodatud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Palun räägi {{g8}} kui eelmisel korral, siis jõuan kaasa kirjutada.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "aeglasemalt"
+          ],
+          "options": [
+            "aeglasem",
+            "aeglaselt",
+            "aeglasemalt",
+            "aeglaseimalt"
+          ],
+          "explanation": {
+            "et": "„Kui eelmisel korral“ nõuab keskvõrret; tegevust iseloomustab määrsõna: aeglasemalt.",
+            "ru": "«Kui eelmisel korral» требует сравнительной степени наречия: aeglasemalt."
+          },
+          "references": [
+            {
+              "sonaveeb": "aeglaselt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kõige {{g9}} jõuab lennujaamast kesklinna trammiga.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "kiiremini"
+          ],
+          "options": [
+            "kiirem",
+            "kiiresti",
+            "kiireim",
+            "kiiremini"
+          ],
+          "explanation": {
+            "et": "Määrsõna ülivõrre: kõige + keskvõrre kiiremini. „Kõige kiiresti“ ja „kõige kiireim“ ei ole normikohased.",
+            "ru": "Превосходная степень наречия: kõige kiiremini."
+          },
+          "references": [
+            {
+              "sonaveeb": "kiiresti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Selle aasta eksamitulemused on {{g10}} paremad.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "varasematest"
+          ],
+          "options": [
+            "varasemad",
+            "varasemate",
+            "varasematest",
+            "varasematele"
+          ],
+          "explanation": {
+            "et": "Võrdluse alus on keskvõrde juures seestütlevas käändes: varasematest paremad.",
+            "ru": "База сравнения при сравнительной степени — в исходном падеже."
+          },
+          "references": [
+            {
+              "sonaveeb": "varasem"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Viimasel kümnendil tõusid hinnad {{g11}} kiiremini kui palgad.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "oluliselt"
+          ],
+          "options": [
+            "oluline",
+            "olulisem",
+            "oluliselt",
+            "olulisim"
+          ],
+          "explanation": {
+            "et": "Keskvõrdelist määrsõna kiiremini täpsustab määrsõna oluliselt. Omadussõnad siin ei sobi.",
+            "ru": "Наречие kiiremini уточняется наречием oluliselt; прилагательные здесь не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "oluliselt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "See oli {{g12}} talv, mida ma mäletan: lund oli vaid paar päeva.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "halvim"
+          ],
+          "options": [
+            "halvem",
+            "halvim",
+            "halb",
+            "halvemini"
+          ],
+          "explanation": {
+            "et": "Sisuline võrdlus kõigi mäletatud talvedega nõuab ülivõrret: halvim (= kõige halvem).",
+            "ru": "Сравнение со всеми зимами требует превосходной степени: halvim."
+          },
+          "references": [
+            {
+              "sonaveeb": "halb"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
