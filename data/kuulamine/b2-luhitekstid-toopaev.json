@@ -7,8 +7,8 @@
     "ru": "Короткие сообщения о работе"
   },
   "instruction": {
-    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord.",
-    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз."
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. Lühendatud harjutus, mitte täielik eksamiosa; olukorrad on väljamõeldud ja hääl on sünteetiline.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Сокращённое упражнение, а не полная часть экзамена; ситуации вымышлены, голос синтетический."
   },
   "skill": "kuulamine",
   "topic": "too-ja-karjaar",
@@ -154,44 +154,44 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui töötaja esitab takso kuludokumendi."
+          "text": "Kui töötaja esitab taksosõidu kohta kuludokumendi."
         },
         {
           "id": "b",
-          "text": "Kui ühistransport ei sobi ja juhiga on varem kokku lepitud."
+          "text": "Kui ühistransport sihtkohta ei jõua ja juhiga on kokku lepitud."
         },
         {
           "id": "c",
-          "text": "Kui rongipilet on kadunud."
+          "text": "Kui rongipilet on kadunud ja uut ei saa enam osta."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vaja on nii sobiva ühistranspordi puudumist kui ka eelnevat kokkulepet.",
-        "ru": "Нужны отсутствие подходящего общественного транспорта и предварительное согласование."
+        "et": "Taksosõitu hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumendi alusel hüvitatakse rongipiletit.",
+        "ru": "Такси оплачивают, только если общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. По документу о расходах возмещают билет на поезд."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mille põhjal valitakse mentorprogrammi osalejad?",
+      "prompt": "Mis järjekorras vaadatakse mentorprogrammi avaldusi?",
       "options": [
         {
           "id": "a",
-          "text": "Avalduste saabumise järjekorra põhjal."
+          "text": "Saabumise järjekorras."
         },
         {
           "id": "b",
-          "text": "Tööstaaži pikkuse põhjal."
+          "text": "Tööstaaži järgi, pikemast alates."
         },
         {
           "id": "c",
-          "text": "Osakonnajuhi soovituse põhjal."
+          "text": "Osakonnajuhi soovituste järgi."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kohtade jagamisel loeb avalduse saabumise aeg.",
-        "ru": "Места распределяют по очередности поступления заявок."
+        "et": "Avaldusi vaadatakse saabumise järjekorras, mitte tööstaaži järgi. Juhi soovitusest tekstis juttu ei ole.",
+        "ru": "Заявки рассматривают в порядке поступления, а не по стажу. О рекомендации руководителя в тексте не говорится."
       }
     }
   ]
