@@ -1,6 +1,6 @@
 {
   "id": "linnamura-ja-helikeskkond-pikk-artikkel",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Linnamüra ja helikeskkond (pikk artikkel)",
@@ -37,7 +37,7 @@
         },
         {
           "id": "b",
-          "text": "Täiendada olemasolevat kaarti kõigi väiksemate linnatänavate mõõtmistulemustega."
+          "text": "Täiendada mürakaarti väikeste tänavate andmetega."
         },
         {
           "id": "c",
@@ -56,7 +56,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Et nad saaksid hiljem iseseisvalt hinnata mõõteseadme näitude usaldusväärsust."
+          "text": "Et vabatahtlikud kontrolliksid seadme täpsust."
         },
         {
           "id": "b",
@@ -79,15 +79,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Ühesugune keskmine müranäit tagab eri paikades sama head puhkamistingimused."
+          "text": "Sama müranäit tagab võrdselt head puhkamistingimused."
         },
         {
           "id": "b",
-          "text": "Inimeste vestlused sobivad igas olukorras puhkamiseks paremini kui liikluse helid."
+          "text": "Vestlused on puhkajatele alati meeldivamad kui liiklusheli."
         },
         {
           "id": "c",
-          "text": "Sobivus sõltub sellest, mida inimene seal teeb ja kuuleb."
+          "text": "Paiga sobivust mõjutavad nii külastaja kavatsused kui ka sealsete helide omadused."
         }
       ],
       "correct": "c",
@@ -106,11 +106,11 @@
         },
         {
           "id": "b",
-          "text": "Et katsetada samal ajal liikluskorralduse muutmise ja pinkide liigutamise mõju."
+          "text": "Et uurida liikluskorralduse ja pinkide liigutamise ühist mõju."
         },
         {
           "id": "c",
-          "text": "Et säilitada istumiskohad kuni tänavaäärse kõrge müratõkke valmimiseni."
+          "text": "Et säilitada istumiskohad müratõkke valmimiseni."
         }
       ],
       "correct": "a",
@@ -148,7 +148,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Puhkepäevadel kogutud vastused osutusid tööpäevade tulemustega võrreldes vastuoluliseks."
+          "text": "Puhkepäevadel kogutud vastused erinesid tööpäevadel saadud hinnangutest."
         },
         {
           "id": "b",
@@ -171,15 +171,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Tehnilisi näite ja inimeste muljeid tuleb käsitleda koos."
+          "text": "Otsuseid tuleks teha, ühendades objektiivsed helitaseme andmed inimeste igapäevaste tähelepanekutega."
         },
         {
           "id": "b",
-          "text": "Kasutajate arvamused peaksid avaliku ruumi planeerimisel asendama mürataseme mõõtmise."
+          "text": "Kasutajate arvamused peaksid asendama mürataseme mõõtmise."
         },
         {
           "id": "c",
-          "text": "Kõigis linna puhkealades tuleks saavutada võimalikult sarnased akustilised tingimused."
+          "text": "Kõigis puhkealades tuleks saavutada sarnased akustilised tingimused."
         }
       ],
       "correct": "a",

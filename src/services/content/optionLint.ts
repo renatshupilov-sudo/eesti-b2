@@ -55,6 +55,7 @@ export function lintOptions(ex: Exercise): { errors: string[]; warnings: string[
     }
   } else if (ex.type === 'multiple-choice') {
     let longest = 0;
+    let shortest = 0;
     for (const item of ex.items) {
       // Existing cross-check also validates option IDs and membership of the key.
       checkDuplicates(item.options.map(o => o.text), item.id);
@@ -63,9 +64,13 @@ export function lintOptions(ex: Exercise): { errors: string[]; warnings: string[
       countWrong(wrong.map(o => o.text));
       const length = (s: string) => Array.from(key(s)).length;
       if (correct && wrong.length && wrong.every(o => length(correct.text) > length(o.text))) longest++;
+      if (correct && wrong.length && wrong.every(o => length(correct.text) < length(o.text))) shortest++;
     }
     if (ex.items.length && longest * 2 >= ex.items.length) {
       warnings.push('correct option is strictly longest in ' + longest + '/' + ex.items.length + ' questions (>=50%)');
+    }
+    if (ex.items.length && shortest * 2 >= ex.items.length) {
+      warnings.push('correct option is strictly shortest in ' + shortest + '/' + ex.items.length + ' questions (>=50%)');
     }
   }
   for (const [option, count] of counts) {
