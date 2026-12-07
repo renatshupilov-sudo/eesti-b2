@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Poole aasta pärast tehtud küsitlus näitas siiski {{g7}} tulemusi: ligi kaks kolmandikku õpilastest leidis, et suudab tunnis nüüd paremini kaasa mõelda. Õpetajate sõnul on vahetundides {{g8}} rohkem juttu ja naeru, sest noored suhtlevad ekraanide asemel {{g9}}. Raamatukoguhoidja märkas, et vahetundides loetakse rohkem ja lauamängud, mis varem riiulil tolmu kogusid, on jälle kasutusel. Mitu õpilast tunnistas, et esimestel nädalatel tundus vahetund igav, kuid hiljem leidsid nad endale muud tegevust.",
+      "text": "Poole aasta pärast tehtud küsitlus näitas siiski {{g7}} tulemusi, mis erinesid isegi reegli pooldajate ootustest: ligi kaks kolmandikku õpilastest leidis, et suudab tunnis nüüd paremini kaasa mõelda. Õpetajate sõnul on vahetundides {{g8}} rohkem juttu ja naeru, sest noored suhtlevad ekraanide asemel {{g9}}. Raamatukoguhoidja märkas, et vahetundides loetakse rohkem ja lauamängud, mis varem riiulil tolmu kogusid, on jälle kasutusel. Mitu õpilast tunnistas, et esimestel nädalatel tundus vahetund igav, kuid hiljem leidsid nad endale muud tegevust.",
       "gaps": [
         {
           "id": "g7",
@@ -183,8 +183,8 @@
             "üllatavaid"
           ],
           "explanation": {
-            "et": "„Siiski“ vastandab tulemused esialgsetele muredele: õpilased kurtsid ärevuse üle ja mõni õpetaja kartis, et keeld toob rohkem kahju kui kasu. Tulemused olid aga head, see tähendab üllatavad. Kardetud ja halvemad tulemused on järgneva positiivse kirjeldusega vastuolus, „siiski oodatud“ aga ei sobi, sest paljud ootasid just halba tulemust.",
-            "ru": "«Siiski» противопоставляет результаты первоначальным опасениям: ученики жаловались на тревогу, а некоторые учителя боялись, что запрет принесёт больше вреда, чем пользы. Результаты же оказались хорошими, то есть неожиданными. «Kardetud» (ожидаемые с опаской) и «halvemad» (худшие) противоречат последующему положительному описанию, а «siiski oodatud» не подходит, потому что многие ждали как раз плохого результата."
+            "et": "Tulemused erinesid isegi reegli pooldajate ootustest ning küsitluse järgi oli keskendumine paranenud. Seetõttu sobib üllatavaid. Oodatud tähendaks ootustele vastavaid tulemusi; kardetud ja halvemaid ei sobi siin kirjeldatud positiivse muutusega.",
+            "ru": "Результаты отличались даже от ожиданий сторонников правила, а по данным опроса способность сосредоточиться улучшилась. Поэтому подходит üllatavaid (неожиданные, удивительные). Oodatud означало бы соответствующие ожиданиям результаты; kardetud (те, которых опасались) и halvemaid (худшие) не подходят к описанному положительному изменению."
           },
           "references": [
             {
