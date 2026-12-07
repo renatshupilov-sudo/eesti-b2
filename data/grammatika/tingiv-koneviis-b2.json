@@ -1,6 +1,6 @@
 {
   "id": "tingiv-koneviis-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Tingiv kõneviis: olevik ja minevik",
@@ -141,7 +141,7 @@
     },
     {
       "id": "i5",
-      "text": "Vabandage, kas te {{g5}} palun praegu akna sulgeda? Mul on siin üsna külm.",
+      "text": "Vabandage, kas te {{g5}} mulle homme dokumentide täitmisel appi tulla, kui teil oleks selleks aega? Ma tean, et teie homne päev on juba kohtumisi täis.",
       "grammar": [
         "tingiv-koneviis"
       ],
@@ -154,12 +154,12 @@
           "options": [
             "saite",
             "saaksite",
-            "saaksin",
-            "saaksid"
+            "oleksite saanud",
+            "olete saanud"
           ],
           "explanation": {
-            "et": "Saaksite on mitmuse teise isiku tingiva kõneviisi vorm, mis pehmendab palvet. Saite viitaks minevikule, kuid palve puudutab praegust hetke; saaksin ja saaksid ei ühildu pöördumisega te.",
-            "ru": "Saaksite — форма второго лица множественного числа условного наклонения, смягчающая просьбу. Saite относится к прошлому, тогда как просьба касается текущего момента; saaksin и saaksid не согласуются с обращением te."
+            "et": "Saaksite väljendab viisakat palvet ja täitumata tingimusest sõltuvat tulevast võimalust. Oleksite saanud viitaks varasemale võimalusele, kuid abi palutakse homseks.",
+            "ru": "Saaksite выражает вежливую просьбу и будущую возможность при условии, которое пока не выполнено. Oleksite saanud относилось бы к прошлой возможности, но помощь нужна завтра."
           },
           "references": [
             {
@@ -231,7 +231,7 @@
     },
     {
       "id": "i8",
-      "text": "Ta uuris hommikul kahjustatud dokumente, otsekui {{g8}} ta neid eelmisel õhtul ise rikkunud, kuigi oli kindlalt teada, et ta polnud siis kontoris.",
+      "text": "Dokumente vaadates käitus ta nii süüdlaslikult, otsekui ta ise need eelmisel õhtul {{g8}}; salvestisest oli aga näha, et süüdi oli teine inimene.",
       "grammar": [
         "tingiv-koneviis"
       ],
@@ -239,17 +239,17 @@
         {
           "id": "g8",
           "answers": [
-            "oleks"
+            "oleks rikkunud"
           ],
           "options": [
-            "oleksime",
-            "oleksin",
-            "oleks",
-            "olete"
+            "rikuks",
+            "rikub",
+            "oleks rikkunud",
+            "rikkuvat"
           ],
           "explanation": {
-            "et": "Otsekui oleks rikkunud väljendab näilist varasemat tegevust. Oleksin sobiks mina-vormiga, mitte alusega ta; eelmisel õhtul määrab võrdluse minevikulise aja.",
-            "ru": "Otsekui oleks rikkunud выражает мнимое предшествующее действие. Oleksin соответствует первому лицу, а не подлежащему ta; eelmisel õhtul задаёт прошедшее время сравнения."
+            "et": "Oleks rikkunud väljendab näilist minevikus toimunud tegevust, mis ei vasta tõenditele. Rikuks viitaks siin oletuslikule praegusele või tulevasele tegevusele, rikkuvat aga vahendatud väitele, mitte tagasivaatavale võrdlusele.",
+            "ru": "Oleks rikkunud выражает мнимое действие в прошлом, противоречащее доказательствам. Rikuks здесь относилось бы к гипотетическому действию сейчас или в будущем, а rikkuvat — к передаче чужого утверждения, а не к сравнению с прошлым."
           },
           "references": [
             {
@@ -367,11 +367,11 @@
             "pole",
             "ei oleks",
             "polnud",
-            "ei olda"
+            "ei olnud"
           ],
           "explanation": {
-            "et": "Ei oleks pääsenud väljendab minevikus täitumata eitavat tulemust. Polnud pääsenud kirjeldaks tegelikku varasemat mittesissepääsemist, kuid inimene pääses sisse.",
-            "ru": "Ei oleks pääsenud выражает несостоявшийся отрицательный результат в прошлом. Polnud pääsenud описывало бы фактическое отсутствие проникновения ранее, но человек проник внутрь."
+            "et": "Ei oleks pääsenud väljendab minevikus täitumata eitavat tulemust. Ei olnud pääsenud ja polnud pääsenud kirjeldaksid tegelikku varasemat mittesissepääsemist, kuid inimene pääses sisse.",
+            "ru": "Ei oleks pääsenud выражает несостоявшийся отрицательный результат в прошлом. Ei olnud pääsenud и polnud pääsenud описывали бы фактическое отсутствие проникновения ранее, но человек проник внутрь."
           },
           "references": [
             {
