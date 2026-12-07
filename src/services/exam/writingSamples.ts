@@ -159,4 +159,27 @@ Kadri Tamm`,
 Võimalik, et iseseisva õppimise populaarsust on suurendanud uued äpid ja veebikursused, mida saab kasutada endale sobival ajal. Vestlusrühmade kasv võib olla seotud sellega, et neid korraldatakse rohkem. Tabel ei näita siiski muutuste tegelikke põhjuseid.
 
 Minu arvates ei piisa keele omandamiseks ühest viisist. Kursus annab vajaliku grammatikaaluse ja äpp aitab sõnavara korrata, kuid rääkima õpib inimene ainult rääkides. Seepärast peaks iga õppija leidma võimaluse vestelda emakeelsete kõnelejatega, näiteks keelekohvikus või töö juures. Kõige tõhusam on minu meelest kursuse ja regulaarse vestluspraktika kombinatsioon.`,
+  'kiri-muuseumile-kulastusinfo': `Lugupeetud muuseumi töötajad!
+
+Soovin järgmisel laupäeval koos oma ema ja tädiga külastada teie uut näitust. Oleme sellest palju kuulnud ning tahaksime muuseumis veeta umbes kaks tundi. Meie jaoks oleks kõige sobivam aeg kella üheteistkümne paiku hommikul.
+
+Kuna mõlemad sugulased on eakad, sooviksin enne külastust täpsustada mõnda asja. Minu tädil on raske trepist käia. Kas näitusesaalidesse pääseb liftiga? Emal on aga keeruline kaua püsti seista. Seetõttu oleks hea teada, kas saalides leidub istumisvõimalusi.
+
+Samuti huvitab meid giidiga ekskursioon. Kas laupäeval toimub eestikeelne ekskursioon, millega saaksime liituda, või tuleb giid eraldi tellida? Palun andke teada, kui palju maksaks ekskursioon kolmele inimesele ning kas piletid tuleb ette osta.
+
+Teen ettepaneku lisada veebilehele eraldi ülevaade ligipääsetavusest, kus oleks kirjas liftide ja istekohtade asukohad, ning avaldada ka ekskursioonide ajad ja hinnad. Nii oleks külastajatel lihtsam oma käiku planeerida.
+
+Oleksin tänulik, kui saaksite vastata enne reedet.
+
+Lugupidamisega
+Mari Saar`,
+  'arutlus-parandamine-voi-asendamine': `Kui kodumasin läheb katki, seisab inimene sageli valiku ees: kas lasta see parandada või osta uus? Minu arvates tasub enne otsustamist kaaluda nii kulusid kui ka keskkonnamõju.
+
+Uue seadme ostmine tundub paljudele mugavam, sest sobiva mudeli saab kiiresti kätte ning sellega kaasneb garantii. Mõnikord tuleb varuosa aga mitu nädalat oodata. Eriti ebamugav on see juhul, kui katki läheb külmkapp või pesumasin.
+
+Parandamisel on siiski mitu eelist. Esiteks võib väikese rikke kõrvaldamine olla uue seadme ostmisest märksa odavam. Teiseks aitab seadme pikem kasutamine vähendada jäätmete hulka ja uute toodete valmistamiseks vajalike materjalide tarbimist. Lisaks toetab kohaliku remonditöökoja kasutamine piirkonna ettevõtlust.
+
+Alati ei ole parandamine siiski parim valik. Kui vana seadme remont maksab peaaegu sama palju kui uus seade, võib asendamine olla rahaliselt mõistlikum. Samuti ei tasu jätkata sellise kodumasina kasutamist, mille ohutust ei ole võimalik pärast remonti tagada. Väga vana ja suure energiakuluga seadme puhul tuleks võrrelda ka edasisi elektriarveid.
+
+Kokkuvõttes soovitan kõigepealt küsida spetsialistilt hinnangut rikke, remondi maksumuse ja seadme eeldatava kasutusea kohta. Otsus ei peaks sõltuma ainult ostuhinnast. Kui parandamine on ohutu, taskukohane ja pikendab seadme eluiga, eelistaksin seda uue seadme ostmisele.`,
 };

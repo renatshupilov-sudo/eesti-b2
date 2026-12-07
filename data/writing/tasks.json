@@ -568,5 +568,47 @@
     "minutes": 45,
     "status": "prototype",
     "note": "AI-authored original task (Claude); human linguistic review pending."
+  },
+  {
+    "id": "kiri-muuseumile-kulastusinfo",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri muuseumile külastusinfo asjus",
+      "ru": "Письмо в музей о порядке посещения"
+    },
+    "topic": "kultuur",
+    "situation": "Soovid koos eakate sugulastega külastada muuseumi uut näitust. Muuseumi veebilehelt ei leia sa piisavalt teavet ligipääsetavuse ega giidiga ekskursioonide kohta. Kirjuta muuseumi külastusteenindusele kiri.",
+    "points": [
+      "Selgita, millal ja kellega soovid muuseumi külastada.",
+      "Kirjelda vähemalt kaht asja, mis võivad teie külastuse keeruliseks muuta.",
+      "Küsi giidiga ekskursiooni korralduse ja hinna kohta.",
+      "Paku välja, millist teavet võiks muuseum oma veebilehel edaspidi avaldada."
+    ],
+    "level": "B2",
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "Original fictional AI-authored task (GPT); independent linguistic and human review pending."
+  },
+  {
+    "id": "arutlus-parandamine-voi-asendamine",
+    "kind": "arutlev-tekst",
+    "title": {
+      "et": "Kas katkiseid kodumasinaid tasub alati parandada?",
+      "ru": "Всегда ли стоит ремонтировать сломанную бытовую технику?"
+    },
+    "topic": "keskkond",
+    "situation": "Kohalikus ajalehes arutatakse, kuidas vähendada kodumasinatest tekkivaid jäätmeid. Mõned inimesed eelistavad katkise seadme parandamist, teised ostavad pigem uue. Kirjuta ajalehele arutlev tekst.",
+    "points": [
+      "Selgita, miks inimesed mõnikord eelistavad uue seadme ostmist.",
+      "Too välja vähemalt kaks vana seadme parandamise eelist.",
+      "Kirjelda vähemalt kaht olukorda, kus parandamine ei pruugi olla mõistlik.",
+      "Esita oma seisukoht ja põhjenda, mille alusel tuleks otsustada."
+    ],
+    "level": "B2",
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "Original fictional AI-authored task (GPT); independent linguistic and human review pending."
   }
 ]
