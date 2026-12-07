@@ -271,17 +271,23 @@
           ],
           "options": [
             "kokku",
-            "alla",
+            "kõrvale",
             "mööda",
             "maha"
           ],
           "explanation": {
-            "et": "Teistest maha jääma tähendab edeneda aeglasemalt kui teised. Pikk puudumine selgitab õppetöös tekkinud vahet.",
-            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет разницу в учебном прогрессе."
+            "et": "Teistest maha jääma tähendab edeneda aeglasemalt kui teised. Pikk puudumine selgitab õppetöös tekkinud vahet. Alla jääma tähendab kellelegi millegi poolest halvemaks osutumist, maha jääma aga siinses kontekstis teistest aeglasemalt edenemist. Kõrvale jääma tähendab millestki eemale või osaluseta jäämist ega väljenda siin õppetöö edenemise vahet.",
+            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет разницу в учебном прогрессе. Alla jääma означает уступать кому-либо по определённому показателю, тогда как maha jääma здесь означает отставать в учебном прогрессе. Kõrvale jääma — оставаться в стороне или не участвовать, а не отставать в продвижении по учебной программе."
           },
           "references": [
             {
               "sonaveeb": "maha jääma"
+            },
+            {
+              "sonaveeb": "alla jääma"
+            },
+            {
+              "sonaveeb": "kõrvale jääma"
             }
           ]
         }
