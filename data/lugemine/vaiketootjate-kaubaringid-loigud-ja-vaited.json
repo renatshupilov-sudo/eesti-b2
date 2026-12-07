@@ -1,6 +1,6 @@
 {
   "id": "vaiketootjate-kaubaringid-loigud-ja-vaited",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-match",
   "title": {
     "et": "Kuidas viia kaup kaugematesse küladesse?",
@@ -18,10 +18,10 @@
     "title": "Ratastel kauplus ühendab külasid",
     "paragraphs": [
       "Ühe piirkonna väiketootjad otsustasid hakata korraldama ühiseid kaubaringe, et viia oma tooted kaugemal elavate klientideni. Esialgu kavandati sõidud selle järgi, kus oli kõige rohkem elanikke. Tellimuste andmeid uurides selgus aga, et rahvarohketes kohtades oli inimestel juba üsna hea valik ostuvõimalusi. Väiksemates külades seevastu leidus inimesi, kes pidid värske toidu saamiseks sõitma kümneid kilomeetreid. Seetõttu valiti peatuskohad selle põhjal, kui keeruline oli kohalikel inimestel seni vajalikku kaupa hankida.",
-      "Esimestel nädalatel võtsid tootjad autosse kaasa enam-vähem sama koguse kaupa nagu tavaliselt turule minnes. Õhtuks jäi aga osa kiiresti riknevaid tooteid müümata. Korraldajad võtsid kasutusele süsteemi, mille kaudu sai ostja soovitud kauba juba eelmisel päeval kirja panna. Nii oli enne väljasõitu teada, kui palju oli vaja kaasa võtta näiteks piimatooteid ja leiba. Autosse jäeti siiski veidi lisaruumi neile mõeldud kaubale, kes eelistasid teha valiku kohapeal.",
+      "Esimestel nädalatel võtsid tootjad autosse kaasa enam-vähem sama koguse kaupa nagu tavaliselt turule minnes. Õhtuks jäi aga osa kiiresti riknevaid tooteid müümata. Korraldajad võtsid kasutusele süsteemi, mille kaudu sai ostja soovitud kauba juba eelmisel päeval kirja panna. Nii oli enne väljasõitu teada, kui palju oli vaja kaasa võtta näiteks piimatooteid ja leiba. Autosse jäeti siiski veidi lisaruumi kaubale nende jaoks, kes eelistasid valiku teha kohapeal.",
       "Mõned talunikud kahtlesid, kas ühise sõiduki kasutamine on neile rahaliselt kasulik. Ühel tootjal oli vaja kaasa panna mitu suurt kasti, teisel mahtus kogu kaup väikesesse jahutuskotti. Esialgu jagati sõiduga seotud väljaminekud võrdselt, kuid selline kord tekitas rahulolematust. Edaspidi sõltus iga tootja makstav summa sellest, kui suure osa sõiduki kaubaruumist tema tooted enda alla võtsid. Uue korra järgi ei pidanud väiksema kaubakogusega osalejad teiste vedu samal määral rahastama.",
       "Ühes peatuspaigas märgati, et müügi ajal kogunes auto juurde inimesi, kes ei ostnudki midagi. Nad kasutasid võimalust tuttavatega kokku saada ja uudiseid vahetada. Sellest tähelepanekust lähtudes pani külaselts lähedusse mõned pingid ning leppis kokku, et halva ilmaga võib kasutada rahvamaja eesruumi. Külaseltsi hinnangul oli kaubaringist saanud muu hulgas põhjus kodust välja tulla. Seda väärtust ei saanud aga hinnata müüdud kauba koguse järgi.",
-      "Suvel tuli ette olukordi, kus auto hilines tehnilise rikke või teetööde tõttu. Korraldajad avaldasid muudatused oma veebilehel, ent kõigil klientidel polnud võimalik neid teateid õigel ajal lugeda. Külaseltside abiga koostati nimekiri inimestest, kes soovisid viivituse korral telefonikõnet. Neile ei tehtud uue teavitamisviisi kasutamist kohustuslikuks. Igaüks sai valida endale sobiva kanali ning inimestel polnud enam vaja määramata ajaks tee äärde ootama jääda.",
+      "Suvel tuli ette olukordi, kus auto hilines tehnilise rikke või teetööde tõttu. Korraldajad avaldasid muudatused oma veebilehel, ent kõigil klientidel polnud võimalik neid teateid õigel ajal lugeda. Külaseltside abiga koostati nimekiri inimestest, kes soovisid viivituse korral telefonikõnet. Kedagi ei kohustatud uut teavitamisviisi kasutama. Igaüks sai valida endale sobiva kanali ning inimestel polnud enam vaja määramata ajaks tee äärde ootama jääda.",
       "Hooaja lõpus arutasid tootjad, kas oleks mõistlik sõita edaspidi suurema autoga ja lisada marsruudile uusi kohti. Nad leidsid siiski, et enne laienemist tuleb välja selgitada, kas praegust teenust suudetakse ka talvel korrapäraselt pakkuda. Kogemusi oli seni saadud peamiselt soojal aastaajal, mil teedel liikumine oli lihtsam. Otsus uute piirkondade lisamise kohta lükati kevadesse, et see põhineks ka keerulisemates oludes kogutud andmetel."
     ]
   },
@@ -88,8 +88,8 @@
           "text": "Arvestati ka klientidega, kes ei soovinud oma ostu ette planeerida.",
           "paragraph": 2,
           "explanation": {
-            "et": "Lõik B: „Autosse jäeti siiski veidi lisaruumi neile mõeldud kaubale, kes eelistasid teha valiku kohapeal.“ Osa tooteid võeti kaasa ilma varasema tellimuseta.",
-            "ru": "Абзац B: «Autosse jäeti siiski veidi lisaruumi neile mõeldud kaubale, kes eelistasid teha valiku kohapeal.» Часть товаров брали без предварительного заказа."
+            "et": "Lõik B: „Autosse jäeti siiski veidi lisaruumi kaubale nende jaoks, kes eelistasid valiku teha kohapeal.“ Osa tooteid võeti kaasa ilma varasema tellimuseta.",
+            "ru": "Абзац B: «Autosse jäeti siiski veidi lisaruumi kaubale nende jaoks, kes eelistasid valiku teha kohapeal.» Часть товаров брали без предварительного заказа."
           }
         },
         {
