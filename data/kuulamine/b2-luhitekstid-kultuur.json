@@ -1,0 +1,193 @@
+{
+  "id": "b2-luhitekstid-kultuur",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Teated kultuurielust",
+    "ru": "Объявления о культурной жизни"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus.",
+    "ru": "Прослушайте пять коротких фрагментов. Выберите один правильный ответ к каждому фрагменту."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-kultuur.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Teenindaja",
+      "C": "Sõbranna",
+      "D": "Sõber"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head külalised! Etendus algab viie minuti pärast. Palume telefonid välja lülitada ja mitte pildistada. Vaheajal on teisel korrusel avatud kohvik. Etenduse ajal hilinejaid saali ei lasta. Nad pääsevad oma kohale alles vaheajal."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere, helistan linnamuuseumist. Te broneerisite meie juures neljapäevaks ekskursiooni kahekümnele õpilasele. Kahjuks jäi teie soovitud giid haigeks. Võime pakkuda sama ekskursiooni reedel või neljapäeval teise giidiga, kes teeb ekskursiooni ainult inglise keeles. Palun andke teada, kumb variant teile sobib."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas sa käisid eile seda uut eesti filmi vaatamas?"
+      },
+      {
+        "speaker": "D",
+        "text": "Käisin küll. Näitlejad olid suurepärased, aga lugu venis. Esimese tunni jooksul ei juhtunud peaaegu midagi. Raamat, mille põhjal film tehti, oli palju põnevam."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Laupäeval toimub vanalinnas tänavamuusikapäev. Kõik kontserdid on tasuta ja esinejad mängivad väljakutel keskpäevast südaööni. Vihma korral kolivad kontserdid kultuurimaja saali, kuhu mahub kuni kolmsada inimest."
+      },
+      {
+        "speaker": "B",
+        "text": "Viies tekst. Hea lugeja! Teie tellitud raamat on saabunud. Hoiame seda infoleti juures nädal aega. Kui te selle aja jooksul raamatule järele ei tule, anname selle järgmisele soovijale."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "988722256584ef4f792c76cb95fe35fe719d7ca6660a98a3d0dfc31aae4e1fa1",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "310af904c34fac2e366b361408b9d14557b412a8a9df03a57060ca9eae865726",
+    "configSha256": "afc64c2e295f18f86deca8f9cd83aaf7b48f5a9212684dc7196cfed4a9bbdc4a"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis juhtub nendega, kes jäävad etendusele hiljaks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad saavad raha tagasi või pileti mõnele teisele etendusele."
+        },
+        {
+          "id": "b",
+          "text": "Nad peavad ootama vaheajani."
+        },
+        {
+          "id": "c",
+          "text": "Nad istuvad tagumises reas."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Hilinejad pääsevad saali alles vaheajal.",
+        "ru": "Опоздавших пускают в зал только в антракте."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida pakub muuseum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ekskursiooni teisel päeval või teise giidiga."
+        },
+        {
+          "id": "b",
+          "text": "Eestikeelset ekskursiooni neljapäeval teise giidiga."
+        },
+        {
+          "id": "c",
+          "text": "Soodsamat piletihinda."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ekskursioon võib toimuda reedel või neljapäeval ingliskeelse giidiga.",
+        "ru": "Экскурсия может пройти в пятницу или в четверг с англоязычным гидом."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis teisele vestlejale filmis ei meeldinud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Näitlejate mäng."
+        },
+        {
+          "id": "b",
+          "text": "Aeglane tegevus."
+        },
+        {
+          "id": "c",
+          "text": "Raamatust erinev lõpp."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Esimese tunni jooksul ei juhtunud peaaegu midagi.",
+        "ru": "За первый час почти ничего не произошло."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mis saab tänavamuusikapäeval vihma korral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kontserdid jäävad ära."
+        },
+        {
+          "id": "b",
+          "text": "Kontserdid viiakse siseruumidesse."
+        },
+        {
+          "id": "c",
+          "text": "Kontserdid lükatakse edasi järgmisele nädalavahetusele."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vihma korral mängitakse kultuurimaja saalis.",
+        "ru": "В дождь концерты пройдут в зале дома культуры."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida peab lugeja tegema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raamatu nädala jooksul infoletist ära tooma."
+        },
+        {
+          "id": "b",
+          "text": "Raamatukogule teatama, millal ta raamatule järele tuleb."
+        },
+        {
+          "id": "c",
+          "text": "Tellimuse eest ette maksma."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Raamatut hoitakse infoleti juures nädal aega, muidu antakse see järgmisele soovijale.",
+        "ru": "Книгу хранят у информационной стойки неделю, иначе её отдадут следующему желающему."
+      }
+    }
+  ]
+}
