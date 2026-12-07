@@ -46,7 +46,7 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: „Eriti raske oli olukord eakatel, kellel polnud autot.“ Bussiühendus oli hõre juba varem; noorte lahkumist tekst ei maini.",
+        "et": "Lõik 1: „Eriti raske oli olukord eakatel, kellel polnud autot.“ Tekst ütleb, et bussiühendus oli hõre, kuid mitte seda, et bussiliine muudeti harvemaks; noorte perede lahkumist tekst ei maini.",
         "ru": "Абзац 1: тяжелее всего пришлось пожилым без машины. Автобус и раньше ходил редко; об отъезде молодых семей в тексте нет."
       }
     },
@@ -93,7 +93,7 @@
       "correct": "b",
       "explanation": {
         "et": "Lõik 3: juhatus keskendus sellele, mida suured kauplused ei paku – kohalikud tooted ja postipakkide vastuvõtt. Hinnatõusu ega ühiseid sisseoste tekst ei maini.",
-        "ru": "Абзац 3: магазин сделал ставку на местные продукты и приём посылок."
+        "ru": "Абзац 3: магазин сделал ставку на то, чего нет в больших магазинах: местные продукты и приём посылок. О повышении цен и совместных закупках с соседним магазином в тексте нет."
       }
     },
     {
@@ -139,7 +139,7 @@
       "correct": "a",
       "explanation": {
         "et": "Lõik 5: lahtiolekuaeg nihutati hilisemaks ja hakati tellitud kaupa koju viima. Õhtust aega ei lühendatud ja lisaosamaksu ei küsitud.",
-        "ru": "Абзац 5: часы работы сдвинули на вечер и начали доставку на дом."
+        "ru": "Абзац 5: часы работы сдвинули на более позднее время и начали раз в неделю доставлять заказанные товары на дом. Вечерние часы не сокращали, дополнительного паевого взноса не просили."
       }
     },
     {

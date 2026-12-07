@@ -47,21 +47,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Nad saatsid eakatele võltsitud pangaarveid posti teel."
+          "text": "Nad saatsid eakatele posti teel võltsitud pangaarveid ja meeldetuletusi."
         },
         {
           "id": "b",
-          "text": "Nad esinesid ametiisikutena ja nõudsid kiiret tegutsemist."
+          "text": "Nad esinesid usaldusväärse asutuse töötajatena ja kiirustasid inimesi."
         },
         {
           "id": "c",
-          "text": "Nad pakkusid eakatele kõrge intressiga investeeringuid."
+          "text": "Nad pakkusid eakatele kõrge intressiga investeeringuid ja kiiret tulu."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 1: petturid esinesid „pangatöötaja või politseinikuna“ ja väitsid, et raha „tuleb kiiresti“ üle kanda. Posti ega investeeringuid tekst ei maini.",
-        "ru": "Абзац 1: мошенники представлялись сотрудниками банка или полиции и торопили. О почте и инвестициях речь не идёт."
+        "et": "Lõik 1: petturid esinesid „pangatöötajate või politseinikena“ ja väitsid, et raha „tuleb kiiresti“ turvalisele kontole üle kanda. Posti ega investeeringuid tekst ei maini.",
+        "ru": "Абзац 1: мошенники представлялись сотрудниками банка или полиции и утверждали, что деньги нужно срочно перевести на «безопасный» счёт. О почте и инвестициях речь не идёт."
       }
     },
     {
@@ -84,7 +84,7 @@
       "correct": "a",
       "explanation": {
         "et": "Lõik 2: „pank ega politsei ei küsi kunagi telefoni teel paroole ega palu raha üle kanda“.",
-        "ru": "Абзац 2: банк и полиция никогда не спрашивают пароли по телефону."
+        "ru": "Абзац 2: банк и полиция никогда не спрашивают пароли по телефону и не просят перевести деньги."
       }
     },
     {
@@ -162,7 +162,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Õnnestunud pettuste arv on hakanud jälle kasvama."
+          "text": "Registreeritud õnnestunud petukõnede arv on jälle kasvama hakanud."
         },
         {
           "id": "b",
@@ -175,8 +175,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 6: petturid „muudavad pidevalt oma võtteid“ ja esinevad nüüd lähedasena. Pettuste arv on hoopis vähenenud.",
-        "ru": "Абзац 6: мошенники постоянно меняют приёмы. Число удачных мошенничеств, наоборот, сократилось."
+        "et": "Lõik 6: petturid „muudavad pidevalt oma võtteid“ ja esinevad nüüd sageli lähedasena. Registreeritud õnnestunud petukõnede arv on hoopis vähenenud.",
+        "ru": "Абзац 6: мошенники постоянно меняют приёмы и теперь часто выдают себя за близких. Число зарегистрированных удачных мошеннических звонков, наоборот, сократилось."
       }
     },
     {
