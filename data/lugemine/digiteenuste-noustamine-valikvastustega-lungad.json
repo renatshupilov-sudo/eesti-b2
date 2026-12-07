@@ -91,8 +91,8 @@
             "selgitada"
           ],
           "explanation": {
-            "et": "Välja selgitama tähendab uurimisega teada saama; eesmärk oli tuvastada tegelikud abivajadused, mitte neid oletada või teatavaks teha.",
-            "ru": "Välja selgitama — выяснить посредством исследования; нужно установить реальные потребности, а не предполагать или объявлять их."
+            "et": "Välja selgitama tähendab uurimisega teada saama. Seniste pöördumiste põhjal tuvastati abivajadus; välja jätma, jagama ega kuulutama ei väljenda seda uurimistegevust.",
+            "ru": "Välja selgitama — выяснить посредством исследования. По прежним обращениям определяют потребность в помощи; välja jätma, jagama и kuulutama такого исследования не обозначают."
           },
           "references": [
             {
@@ -104,7 +104,7 @@
     },
     {
       "id": "p2",
-      "text": "Nõustajad märkasid peagi, et inimesed oskavad sageli juhiseid järgida, kuid jäävad hätta ootamatute teadetega. Üks osaleja oli näiteks kindel, et süsteem oli tema avalduse tagasi lükanud, {{g4}} mingit tagasilükkamise teadet ei olnud: ekraanil paluti hoopis lisada puuduv fail. Teine kartis, et tema pangakaart võidakse sulgeda, kui ta kahtlasele e-kirjale ei vasta. Seetõttu pöörati koolitusel erilist {{g5}} sellele, kuidas eristada ametlikke teateid petukirjadest. Õppijatele näidati ka, kuidas kontrollida veebilehe aadressi ja milliste tunnuste põhjal võib kahtlustada pettust. Harjutamiseks kasutati väljamõeldud näiteid, et osalejad ei peaks oma isikuandmeid teistele {{g6}}.",
+      "text": "Nõustajad märkasid peagi, et inimesed oskavad sageli juhiseid järgida, kuid jäävad hätta ootamatute teadetega. Üks osaleja oli näiteks veendunud, et süsteem oli tema avalduse tagasi lükanud, {{g4}} nõustaja oli talle juba selgitanud, et ekraanil paluti vaid lisada puuduv fail. Teine kartis, et tema pangakaart võidakse sulgeda, kui ta kahtlasele e-kirjale ei vasta. Seetõttu pöörati koolitusel erilist {{g5}} sellele, kuidas eristada ametlikke teateid petukirjadest. Õppijatele näidati ka, kuidas kontrollida veebilehe aadressi ja milliste tunnuste põhjal võib kahtlustada pettust. Harjutamiseks kasutati väljamõeldud näiteid, et osalejad ei peaks oma isikuandmeid teistele {{g6}}.",
       "gaps": [
         {
           "id": "g4",
@@ -118,8 +118,8 @@
             "kuni"
           ],
           "explanation": {
-            "et": "Kuigi seob vastandlikud asjaolud: osaleja uskus, et avaldus lükati tagasi, tegelikult küsiti lisafaili.",
-            "ru": "Kuigi — хотя; соединяет противоположные обстоятельства: участник считал заявление отклонённым, а система лишь запросила файл."
+            "et": "Kuigi väljendab mööndust: osaleja jäi oma eksliku arvamuse juurde hoolimata nõustaja selgitusest. Põhjuslikku ega ajalist seost siin ei väljendata.",
+            "ru": "Kuigi — хотя, уступительный союз: участник сохранил ошибочное мнение вопреки объяснению консультанта. Здесь не причинная и не временная связь."
           },
           "references": [
             {
@@ -157,7 +157,7 @@
             "taotlema",
             "säilitama",
             "avaldama",
-            "koguma"
+            "võltsima"
           ],
           "explanation": {
             "et": "Andmeid teistele avaldama tähendab neid teistele teatavaks tegema. Väljamõeldud näited võimaldavad seda vältida.",
@@ -250,7 +250,7 @@
             "mistõttu"
           ],
           "options": [
-            "ehkki",
+            "otsekui",
             "kuni",
             "mistõttu",
             "nagu"
