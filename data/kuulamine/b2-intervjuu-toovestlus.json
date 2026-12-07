@@ -3,12 +3,12 @@
   "version": 1,
   "type": "multiple-choice",
   "title": {
-    "et": "Tööintervjuu laos",
-    "ru": "Собеседование на складе"
+    "et": "Tööintervjuu laotöökohale",
+    "ru": "Собеседование на работу на складе"
   },
   "instruction": {
-    "et": "Kuula tööintervjuud. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте собеседование при приёме на работу. Выберите один ответ на каждый вопрос."
+    "et": "Kuula tööintervjuud. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте собеседование при приёме на работу. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "too-ja-karjaar",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions/explanations revised after GPT audit 2026-12-07; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-toovestlus.mp3",
@@ -112,13 +112,13 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ettevõte kasvab ja kasutab uusi tehnoloogiaid, seepärast tahab ta just seal areneda.",
-        "ru": "Компания растёт и использует новые технологии, поэтому он хочет развиваться именно там."
+        "et": "Ott ütleb, et ettevõte kasvab ja kasutab uusi tehnoloogiaid, seepärast tahab ta just seal areneda. Palgast ta ei räägi ja ta ei ütle, et praegune tööandja lõpetaks tegevuse.",
+        "ru": "Отт говорит, что компания растёт и использует новые технологии, поэтому он хочет развиваться именно там. О зарплате он не говорит и не сообщает, что нынешний работодатель закрывается."
       }
     },
     {
       "id": "q2",
-      "prompt": "Mis oli vahetuse juhina alguses kõige raskem?",
+      "prompt": "Mis oli Otile vahetuse juhina alguses kõige raskem?",
       "options": [
         {
           "id": "a",
@@ -135,13 +135,13 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ta pidi andma korraldusi endistele kolleegidele.",
-        "ru": "Ему пришлось руководить бывшими коллегами."
+        "et": "Kõige raskem oli juhtida endisi kolleege, kellega ta oli varem koos lõunat söönud. Uue laosüsteemi õppimist ega töötajate leidmist ta raskusena ei maini.",
+        "ru": "Труднее всего было руководить бывшими коллегами, с которыми он раньше вместе обедал. Ни освоение новой складской системы, ни поиск работников он трудностью не называет."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mida teeb Ott, kui töötaja teeb tööd halvasti?",
+      "prompt": "Mida teeb Ott kõigepealt, kui töötaja teeb tööd halvasti?",
       "options": [
         {
           "id": "a",
@@ -158,8 +158,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kõigepealt püüab ta põhjusest aru saada.",
-        "ru": "Сначала он пытается понять причину."
+        "et": "Ott ütleb, et kõigepealt püüab ta aru saada, mis on põhjus (näiteks töötaja, kes vajas prille). Ülemusele teatamisest ega kirjalikust hoiatusest ta ei räägi.",
+        "ru": "Отт говорит, что сначала пытается понять причину (пример с работником, которому нужны были очки). О сообщении начальнику или письменном предупреждении он не говорит."
       }
     },
     {
@@ -168,21 +168,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta käib siis koolis."
+          "text": "Ta õpib siis kutsekoolis logistikat."
         },
         {
           "id": "b",
-          "text": "Ta hoiab siis lapsi."
+          "text": "Ta annab siis kutsekoolis tunde."
         },
         {
           "id": "c",
-          "text": "Ta töötab siis mujal."
+          "text": "Ta teeb siis praeguses laos lisavahetusi."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Laupäeviti õpib ta kutsekoolis logistikat.",
-        "ru": "По субботам он изучает логистику в профессиональном училище."
+        "et": "Ott ütleb, et laupäeviti õpib ta kutsekoolis logistikat. Ta on seal õppija, mitte õpetaja, ja lisavahetustest praeguses laos ta ei räägi.",
+        "ru": "Отт говорит, что по субботам изучает логистику в профессиональном училище. Он там учится, а не преподаёт, и о дополнительных сменах на нынешнем складе не говорит."
       }
     },
     {
@@ -195,7 +195,7 @@
         },
         {
           "id": "b",
-          "text": "Kas keegi juhendab teda alguses."
+          "text": "Kas keegi juhendab teda katseajal."
         },
         {
           "id": "c",
@@ -204,8 +204,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ta küsib, kas tal on katseajal mentor.",
-        "ru": "Он спрашивает, будет ли у него наставник на время испытательного срока."
+        "et": "Ott küsib, kas tal on kahekuulise katseaja jooksul mentor. Tööandja vastab, et kogenud kolleeg juhendab uut töötajat esimesel kuul, mitte kogu katseaja jooksul. Palga ega tööle asumise aja kohta Ott ei küsi.",
+        "ru": "Отт спрашивает, будет ли у него наставник во время двухмесячного испытательного срока. Работодатель отвечает, что опытный коллега наставляет нового работника в первый месяц, а не весь испытательный срок. О зарплате и дате начала работы Отт не спрашивает."
       }
     }
   ]

@@ -7,8 +7,8 @@
     "ru": "Перед походом по болоту"
   },
   "instruction": {
-    "et": "Kuula, mida matkajuht enne rabamatka räägib. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте инструктаж гида перед походом по болоту. Выберите один ответ на каждый вопрос."
+    "et": "Kuula, mida matkajuht enne rabamatka räägib. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте инструктаж гида перед походом по болоту. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "keskkond",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions/explanations revised after GPT audit 2026-12-07; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-rabamatk.mp3",
@@ -81,7 +81,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Väikeste rühmadena."
+          "text": "Kahekesi kõrvuti."
         },
         {
           "id": "b",
@@ -94,8 +94,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Laudtee on kitsas, seepärast tuleb liikuda ühes reas.",
-        "ru": "Настил узкий, поэтому нужно идти друг за другом."
+        "et": "Laudtee on kitsas, seepärast palub matkajuht liikuda ühes reas. Kõrvuti kõndimine on sellega vastuolus ja kiirustada ta ei palu: ta soovitab hoopis vahel seisma jääda.",
+        "ru": "Настил узкий, поэтому гид просит идти друг за другом. Идти рядом вдвоём противоречит этому, а торопиться гид не просит: наоборот, советует иногда останавливаться."
       }
     },
     {
@@ -117,13 +117,13 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Sambla all võib olla mitu meetrit vett.",
-        "ru": "Под мхом может быть несколько метров воды."
+        "et": "Matkajuht ütleb, et sammal võib paista kindla maana, aga selle all võib olla mitu meetrit vett. Lilli ta mainib ainult kui põhjust, miks keegi võiks tahta laudteelt maha astuda; pesitsevatest lindudest ta ei räägi.",
+        "ru": "Гид говорит, что мох может выглядеть как твёрдая земля, но под ним бывает несколько метров воды. Цветы упоминаются лишь как то, ради чего кто-то захочет сойти с настила; о гнездящихся птицах речи нет."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mida on vaatetornist selge ilmaga näha?",
+      "prompt": "Mis on vaatetornist selge ilmaga näha?",
       "options": [
         {
           "id": "a",
@@ -131,17 +131,17 @@
         },
         {
           "id": "b",
-          "text": "Järve, kus rändlinnud puhkavad."
+          "text": "Järv, kus rändlinnud puhkavad."
         },
         {
           "id": "c",
-          "text": "Metsa, kus elavad põdrad."
+          "text": "Mets, kus elavad põdrad."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Sügisel peatuvad järvel rändlinnud.",
-        "ru": "Осенью на озере останавливаются перелётные птицы."
+        "et": "Tornist on selge ilmaga näha järv, kus sügisel peatuvad rändlinnud. Lindude kohta öeldakse, et nad peatuvad seal sügisel, mitte et neid oleks praegu näha. Küla ega metsa matkajuht ei maini.",
+        "ru": "Из башни в ясную погоду видно озеро, где осенью останавливаются перелётные птицы. О птицах сказано, что они бывают там осенью, а не что их видно сейчас. Деревню и лес гид не упоминает."
       }
     },
     {
@@ -150,44 +150,44 @@
       "options": [
         {
           "id": "a",
-          "text": "Need toovad loomi kohale."
+          "text": "Need toovad kohale loomi ja nende tühjendamine on keeruline."
         },
         {
           "id": "b",
-          "text": "Külastajaid on liiga vähe."
+          "text": "Külastajaid on liiga vähe, et prügikaste tasuks tühjendada."
         },
         {
           "id": "c",
-          "text": "Need rikuvad vaadet."
+          "text": "Need rikuvad rabavaadet ja lagunevad niiskuses kiiresti."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Prügikastid meelitavad ligi loomi ja neid on ka raske tühjendada.",
-        "ru": "Мусорные баки привлекают животных, к тому же их трудно опорожнять."
+        "et": "Matkajuht nimetab kaks põhjust: prügikastid meelitavad ligi loomi ja neid on raske tühjendada. Külastajate arvust, vaatest ega niiskusest ta ei räägi.",
+        "ru": "Гид называет две причины: мусорные баки привлекают животных, а сами баки трудно опорожнять. О числе посетителей, виде на болото или сырости речи нет."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mida tuleb teha, kui keegi tunneb end halvasti?",
+      "prompt": "Kellele tuleb matkajuhi sõnul halvast enesetundest kohe teada anda?",
       "options": [
         {
           "id": "a",
-          "text": "Helistada hädaabinumbril."
+          "text": "Külastuskeskusele."
         },
         {
           "id": "b",
-          "text": "Öelda sellest matkajuhile."
+          "text": "Matkajuhile endale."
         },
         {
           "id": "c",
-          "text": "Minna tagasi parklasse."
+          "text": "Lähimale kaasmatkajale."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tuleb kohe matkajuhile teada anda, tal on raadiosaatja ja esmaabipakk.",
-        "ru": "Нужно сразу сообщить гиду: у него есть рация и аптечка."
+        "et": "Matkajuht palub, et talle endale antaks kohe teada: rajal on telefonilevi kehv, aga temal on raadiosaatja ja esmaabipakk. Külastuskeskusest ega kaasmatkajatest selles seoses juttu ei ole.",
+        "ru": "Гид просит сразу сообщить именно ему: связь на тропе плохая, а у гида есть рация и аптечка. О центре для посетителей или других участниках похода в этой связи речи нет."
       }
     }
   ]
