@@ -1,6 +1,6 @@
 {
   "id": "linnaputukad-ja-rohealad-pikk-artikkel",
-  "version": 3,
+  "version": 4,
   "type": "multiple-choice",
   "title": {
     "et": "Linnaputukad ja rohealad (pikk artikkel)",
@@ -60,7 +60,7 @@
         },
         {
           "id": "b",
-          "text": "Et kõik järgiksid sama tööjuhendit."
+          "text": "Et andmeid koguks igaüks ühtemoodi."
         },
         {
           "id": "c",
@@ -87,7 +87,7 @@
         },
         {
           "id": "c",
-          "text": "Et eristada püsivaid erinevusi ajutistest."
+          "text": "Et kontrollida, kas erinevus ei olnud juhuslik."
         }
       ],
       "correct": "c",
@@ -129,7 +129,7 @@
         },
         {
           "id": "b",
-          "text": "Millised taimed parajasti õitsevad."
+          "text": "Milliste taimede õied on vaatluse ajal avatud."
         },
         {
           "id": "c",
