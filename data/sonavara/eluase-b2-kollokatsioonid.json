@@ -136,7 +136,7 @@
     },
     {
       "id": "i4",
-      "text": "Pere otsustas suvel köögi remondi {{g4}} ja alustab selleks vajalike materjalide hankimisega.",
+      "text": "Pere otsustas suvel köögi remondi {{g4}}: seni polnud seal remonditöid tehtud, kuid nüüd alustati vajalike materjalide hankimisega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -292,7 +292,7 @@
     },
     {
       "id": "i8",
-      "text": "Et vähendada soojuse kadu läbi välisseinte, otsustas ühistu maja seinad mineraalvillaga {{g8}}.",
+      "text": "Et talvel kuluks hoone kütmiseks vähem energiat, otsustas ühistu maja välisseinad mineraalvillaga {{g8}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Korteri ostja soovis enne tehingut veenduda, et müüjal on õigus vara võõrandada, ning kontrollis kinnistusraamatust, kellele kuulub {{g12}}.",
+      "text": "Korteri ostja soovis enne tehingut veenduda, et müüjal on õigus vara võõrandada, ning kontrollis kinnistusraamatust, kellele kuulub korteri {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -462,7 +462,7 @@
             "kasutusluba",
             "omandiõigus",
             "ehitusluba",
-            "hoolduskohustus"
+            "ehituskeeld"
           ],
           "explanation": {
             "et": "Omandiõigus kuulub vara omanikule; kasutusluba puudutab ehitise kasutamise lubatavust ega tõenda omanikuks olemist.",
@@ -479,7 +479,7 @@
               "sonaveeb": "ehitusluba"
             },
             {
-              "sonaveeb": "hoolduskohustus"
+              "sonaveeb": "ehituskeeld"
             }
           ]
         }
