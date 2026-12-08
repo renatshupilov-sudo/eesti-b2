@@ -1,0 +1,309 @@
+{
+  "id": "orienteerumine-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Orienteerumise pereõhtud",
+    "ru": "Семейные вечера ориентирования"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "sport",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Ühes Lõuna-Eesti vallas tegutsev orienteerumisklubi korraldab igal kolmapäeval pereõhtuid, kus nii lapsed kui ka vanavanemad õpivad kaardi ja kompassi {{g1}} metsas õiget teed leidma. Rajad on eri pikkusega: lühim on mõeldud algajatele ja kulgeb mööda laiu metsateid, pikim viib aga läbi soode ja tiheda kuusiku. Kontrollpunktid on metsas tähistatud lippudega, mida on lihtne märgata. Osalustasu ei ole, sest klubi tegevust {{g2}} vald ja kohalikud ettevõtjad.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "abil"
+          ],
+          "options": [
+            "asemel",
+            "abil",
+            "juures",
+            "pärast"
+          ],
+          "explanation": {
+            "et": "Kaardi ja kompassi abil = neid vahendina kasutades. Orienteerumises kasutatakse just kaarti ja kompassi, seega „asemel“ on sisuga vastuolus; „juures“ ja „pärast“ ei ütle, millega teed leitakse.",
+            "ru": "Kaardi ja kompassi abil — с помощью карты и компаса. В ориентировании пользуются именно ими, поэтому «asemel» (вместо) противоречит смыслу; «juures» (возле) и «pärast» (здесь: из-за) не говорят, чем находят дорогу."
+          },
+          "references": [
+            {
+              "sonaveeb": "abil"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "toetavad"
+          ],
+          "options": [
+            "takistavad",
+            "uurivad",
+            "toetavad",
+            "kritiseerivad"
+          ],
+          "explanation": {
+            "et": "Osalustasu ei ole, sest vald ja ettevõtjad katavad kulud: tegevust toetama. Takistama, uurima ja kritiseerima ei seleta, miks osalemine on tasuta.",
+            "ru": "Участие бесплатно, потому что волость и предприниматели покрывают расходы: tegevust toetama (поддерживать). Takistama (мешать), uurima (изучать) и kritiseerima (критиковать) не объясняют, почему участие бесплатное."
+          },
+          "references": [
+            {
+              "sonaveeb": "toetama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid on teekond küll {{g4}}, kuid seal on lihtsam joosta ja seetõttu jõuab jooksja sageli kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad lapsed, kes on paar korda kaasas käinud, sageli vähem vigu kui täiskasvanud, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "rõhutab"
+          ],
+          "options": [
+            "eitab",
+            "rõhutab",
+            "kahtleb",
+            "unustab"
+          ],
+          "explanation": {
+            "et": "Järgmised laused põhjendavad treeneri väidet (jooksja peab pidevalt otsustama), seega ta rõhutab seda. Eitama ja kahtlema oleksid põhjendusega vastuolus, unustama ei sobi väite esitamiseks.",
+            "ru": "Следующие предложения обосновывают слова тренера (бегун должен постоянно принимать решения), значит, она это подчёркивает (rõhutab). Eitama (отрицать) и kahtlema (сомневаться) противоречат обоснованию, unustama (забывать) не вводит утверждение."
+          },
+          "references": [
+            {
+              "sonaveeb": "rõhutama"
+            }
+          ]
+        },
+        {
+          "id": "g4",
+          "answers": [
+            "pikem"
+          ],
+          "options": [
+            "lühem",
+            "pikem",
+            "laugem",
+            "sirgem"
+          ],
+          "explanation": {
+            "et": "Teekond mööda teid on pikem kui otse läbi metsa; „küll …, aga …“ seob puuduse ja eelise: pikem, aga lihtsam ja kiirem. Lühem, laugem ja sirgem on eelised, nii et vastandus „küll …, aga …“ kaoks.",
+            "ru": "Путь по дорогам длиннее пути напрямик через лес; «küll …, aga …» связывает недостаток и преимущество: длиннее, но проще и быстрее. Lühem (короче), laugem (более пологий) и sirgem (прямее) — преимущества, и противопоставление «küll …, aga …» пропало бы."
+          },
+          "references": [
+            {
+              "sonaveeb": "pikk"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "loevad"
+          ],
+          "options": [
+            "kannavad",
+            "peidavad",
+            "loevad",
+            "värvivad"
+          ],
+          "explanation": {
+            "et": "Vähem vigu tehakse siis, kui kaarti hoolikalt loetakse. Kandma, peitma ja värvima ei seleta, miks lapsed vähem eksivad: vigu aitab vältida kaardi lugemine.",
+            "ru": "Меньше ошибок, когда карту внимательно читают (loevad). Kandma (носить), peitma (прятать) и värvima (раскрашивать) не объясняют, почему дети реже ошибаются: ошибок помогает избежать чтение карты."
+          },
+          "references": [
+            {
+              "sonaveeb": "lugema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Algus ei olnud lihtne. Esimesel hooajal käis pereõhtutel vaid paar peret ja mitu last {{g6}} metsas ära, sest nad ei osanud kaarti maastikuga võrrelda. Seepärast hakkas klubi enne iga starti {{g7}} lühikest õpetust: kümne minutiga selgitatakse, kuidas kompassi kasutada ja mida tähendavad kaardi värvid. Lisaks saab iga algaja endale kaasa kogenud {{g8}}, kes jookseb esimesel korral tema kõrval.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "eksis"
+          ],
+          "options": [
+            "jooksis",
+            "väsis",
+            "eksis",
+            "puhkas"
+          ],
+          "explanation": {
+            "et": "Põhjus „ei osanud kaarti maastikuga võrrelda“ viib ära eksimiseni: eksis ära. Ära jooksma, ära väsima ja ära puhkama on grammatiliselt võimalikud, aga see põhjus ei seleta neid.",
+            "ru": "Причина «не умели сопоставить карту с местностью» ведёт к тому, что дети заблудились: eksis ära. Ära jooksma (убежать), ära väsima (устать), ära puhkama (отдохнуть) грамматически возможны, но эта причина их не объясняет."
+          },
+          "references": [
+            {
+              "sonaveeb": "eksima"
+            }
+          ]
+        },
+        {
+          "id": "g7",
+          "answers": [
+            "andma"
+          ],
+          "options": [
+            "vältima",
+            "andma",
+            "keelama",
+            "kartma"
+          ],
+          "explanation": {
+            "et": "Järgmine lause kirjeldab õpetust, mida antakse enne starti (kümne minutiga selgitatakse …). Vältima, keelama ja kartma on sellega vastuolus. Hakkama + ma-tegevusnimi: hakkas andma.",
+            "ru": "Следующее предложение описывает инструктаж перед стартом (за десять минут объясняют …), значит, его стали давать (andma). Vältima (избегать), keelama (запрещать) и kartma (бояться) противоречат этому. Hakkama + ma-инфинитив: hakkas andma."
+          },
+          "references": [
+            {
+              "sonaveeb": "andma"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "saatja"
+          ],
+          "options": [
+            "vastase",
+            "kohtuniku",
+            "saatja",
+            "pealtvaataja"
+          ],
+          "explanation": {
+            "et": "Kogenud inimene, kes jookseb algaja kõrval, on tema saatja. „Sai endale kaasa kogenud …“ viitab abilisele; vastane, kohtunik ja pealtvaataja ei ole algaja kaaslased ega juhendajad.",
+            "ru": "Опытный человек, который бежит рядом с новичком, — его сопровождающий (saatja). «Sai endale kaasa kogenud …» указывает на помощника; соперник (vastane), судья (kohtunik) и зритель (pealtvaataja) не спутники и не наставники новичка."
+          },
+          "references": [
+            {
+              "sonaveeb": "saatja"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Nüüd {{g9}} pereõhtutel igal nädalal üle saja inimese. Möödunud suvel võitis klubi noor sportlane Liisa Rand maakonna meistrivõistlustel pronksmedali, kuigi kolm aastat tagasi ei osanud ta veel kompassi {{g10}}. Treener loodab, et klubi {{g11}} järgmisel talvel ka suusaorienteerumise rajad. Raha selleks on olemas, kuid puudu on vabatahtlikest, kes oleksid valmis radu {{g12}}.",
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "osaleb"
+          ],
+          "options": [
+            "puudub",
+            "osaleb",
+            "töötab",
+            "kaebab"
+          ],
+          "explanation": {
+            "et": "„Nüüd“ vastandab praegust olukorda algusega, kui käis vaid paar peret: nüüd osaleb üle saja inimese. Puuduma ja kaebama ei sobi kasvu kirjeldamiseks, töötama on vastuolus viimase lausega, kus öeldakse, et vabatahtlikke on puudu.",
+            "ru": "«Nüüd» противопоставляет нынешнее положение началу, когда ходили лишь несколько семей: теперь участвуют (osaleb) более ста человек. Puuduma (отсутствовать) и kaebama (жаловаться) не описывают рост, töötama (работать) противоречит последнему предложению: добровольцев не хватает."
+          },
+          "references": [
+            {
+              "sonaveeb": "osalema"
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "answers": [
+            "kasutada"
+          ],
+          "options": [
+            "kaotada",
+            "osta",
+            "kasutada",
+            "peita"
+          ],
+          "explanation": {
+            "et": "„Kuigi“ vastandab medalit sellega, et kolm aastat tagasi ei osanud ta kompassi kasutada. Kaotama, ostma ja peitma ei loo medaliga loogilist vastandust.",
+            "ru": "«Kuigi» противопоставляет медаль тому, что три года назад она не умела пользоваться компасом (kasutada). Kaotama (терять), ostma (покупать) и peitma (прятать) не создают логического противопоставления."
+          },
+          "references": [
+            {
+              "sonaveeb": "kasutama"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "avab"
+          ],
+          "options": [
+            "sulgeb",
+            "avab",
+            "kaotab",
+            "keelab"
+          ],
+          "explanation": {
+            "et": "Treener loodab, et klubi hakkab pakkuma ka uusi radu: avab. Sulgema, kaotama ja keelama ei ole lootuse sisuks loogilised ning on vastuolus järgmise lausega, kus räägitakse radade hooldajatest.",
+            "ru": "Тренер надеется, что клуб откроет (avab) и новые трассы. Sulgema (закрывать), kaotama (терять) и keelama (запрещать) нелогичны как надежда и противоречат следующему предложению о тех, кто ухаживает за трассами."
+          },
+          "references": [
+            {
+              "sonaveeb": "avama"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "hooldama"
+          ],
+          "options": [
+            "kasutama",
+            "läbima",
+            "hooldama",
+            "vaatama"
+          ],
+          "explanation": {
+            "et": "Vabatahtlikke on vaja radade korrashoiuks: valmis radu hooldama. Radade kasutajatest ja läbijatest puudust ei ole (pereõhtutel osaleb üle saja inimese), vaatama ei ole vabatahtliku töö.",
+            "ru": "Добровольцы нужны, чтобы содержать трассы в порядке: valmis radu hooldama. В тех, кто пользуется трассами и проходит их (kasutama, läbima), недостатка нет: на семейные вечера приходят более ста человек; vaatama (смотреть) — не работа добровольца."
+          },
+          "references": [
+            {
+              "sonaveeb": "hooldama"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
