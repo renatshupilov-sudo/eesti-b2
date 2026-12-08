@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-kultuur.mp3",
@@ -71,7 +71,10 @@
     "scriptSha256": "673259615219ba9e049080bed19ff0243b57f58c2feca149dc4d8697e84c3341",
     "generatedAt": "2026-12-07",
     "audioSha256": "6cf0f3ee3f4c1f77b97b2b2bd21b313532c4b89f192e9c0e77106f9dcbb12591",
-    "configSha256": "cd8fc7e1cb9a10351694a4af309c7097030fb35b930d5f0e84693719b0062aa4"
+    "configSha256": "cd8fc7e1cb9a10351694a4af309c7097030fb35b930d5f0e84693719b0062aa4",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "6cf0f3ee3f4c1f77b97b2b2bd21b313532c4b89f192e9c0e77106f9dcbb12591"
   },
   "items": [
     {

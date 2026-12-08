@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-kontserdipiletid.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "20260f83e63c28d51eac190e907776bb203aae50e186ad12b1d20b19f0985874",
     "generatedAt": "2026-12-07",
     "audioSha256": "802a281bb6e8e213241e36a91f3ccf9b8238eda5cea74b602e406643ec2c4dc8",
-    "configSha256": "9937c50cbe47ca1c1eda0b6f92c131de49107fb06f921066c21343842178c656"
+    "configSha256": "9937c50cbe47ca1c1eda0b6f92c131de49107fb06f921066c21343842178c656",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "802a281bb6e8e213241e36a91f3ccf9b8238eda5cea74b602e406643ec2c4dc8"
   },
   "items": [
     {
