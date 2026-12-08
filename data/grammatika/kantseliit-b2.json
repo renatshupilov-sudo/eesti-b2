@@ -33,10 +33,10 @@
             "korraldada elanikele kirjandusõhtu"
           ],
           "options": [
-            "korraldada elanikele kirjandusõhtu",
             "viia läbi elanikele mõeldud kirjandusõhtu",
             "teostada elanikele mõeldud kirjandusõhtu korraldamine",
-            "realiseerida kirjandusõhtu korraldamise plaan"
+            "realiseerida kirjandusõhtu korraldamise plaan",
+            "korraldada elanikele kirjandusõhtu"
           ],
           "explanation": {
             "et": "Korraldada nimetab tegevuse siin kõige lühemalt ja täpsemalt. Ka läbi viima võib olla sobiv väljend, kuid antud lauses on korraldada elanikele kirjandusõhtu ökonoomsem. Teised variandid sisaldavad tarbetuid nimisõnatarindeid.",
@@ -123,10 +123,10 @@
             "Juht kinnitas uue töögraafiku"
           ],
           "options": [
+            "Juht kinnitas uue töögraafiku",
             "Juhi poolt kinnitati uus töögraafik",
             "Uus töögraafik sai juhi poolt kinnitatud",
-            "Juht teostas uue töögraafiku kinnitamise",
-            "Juht kinnitas uue töögraafiku"
+            "Juht teostas uue töögraafiku kinnitamise"
           ],
           "explanation": {
             "et": "Kui tegija on teada, on isikuline lause selgem: juht kinnitas uue töögraafiku. Umbisikulises variandis on täissihitis nimetavas (uus töögraafik); poolt-tarind ja tegevusnimisõnaga üldverb muudavad teksti raskepäraseks.",
@@ -153,9 +153,9 @@
             "Komisjon arutas elanike ettepanekuid"
           ],
           "options": [
-            "Komisjon arutas elanike ettepanekuid",
             "Komisjoni poolt arutati elanike ettepanekuid",
             "Elanike ettepanekud olid komisjoni poolt arutusel",
+            "Komisjon arutas elanike ettepanekuid",
             "Komisjon viis läbi elanike ettepanekute arutelu"
           ],
           "explanation": {
@@ -183,8 +183,8 @@
             "See"
           ],
           "options": [
-            "Antud",
             "See",
+            "Antud",
             "Kõnealune",
             "Eespool nimetatud"
           ],
@@ -214,8 +214,8 @@
           ],
           "options": [
             "e-posti kasutamise teel",
-            "elektroonilise postiteenuse vahendusel",
             "e-postiga",
+            "elektroonilise postiteenuse vahendusel",
             "elektroonilise postisüsteemi kaudu edastamise teel"
           ],
           "explanation": {
@@ -273,8 +273,8 @@
             "kontrollima avariiväljapääse"
           ],
           "options": [
-            "kontrollima avariiväljapääse",
             "teostama avariiväljapääsude kontrolli",
+            "kontrollima avariiväljapääse",
             "viima läbi avariiväljapääsude kontrolli",
             "tegema avariiväljapääsude kontrollimise toiminguid"
           ],
@@ -304,9 +304,9 @@
           ],
           "options": [
             "aruande parandamist teostada",
-            "aruannet parandada",
             "aruande parandamist läbi viia",
-            "aruande parandamisega seotud tegevusi teha"
+            "aruande parandamisega seotud tegevusi teha",
+            "aruannet parandada"
           ],
           "explanation": {
             "et": "Mine-nimisõna ja üldverbi ahela asemel kasuta sisulist da-tegevusnime. Et väljendab siin eesmärki, mille tegevus on aruande parandamine.",
@@ -333,9 +333,9 @@
             "katust remontida"
           ],
           "options": [
+            "katust remontida",
             "katuse remontimist teostada",
             "katuse remontimist läbi viia",
-            "katust remontida",
             "katuse remontimisega seotud töid teostada"
           ],
           "explanation": {
@@ -365,8 +365,8 @@
           "options": [
             "läbi",
             "vahendusel",
-            "täitmise teel",
-            "kaudu"
+            "kaudu",
+            "täitmise teel"
           ],
           "explanation": {
             "et": "Suhtluskanalit väljendab loomulikult omastav koos kaassõnaga kaudu. Läbi asemel on siin selgem kaudu; vahendusel ja täitmise teel väljendavad lihtsat kanalit raskepärasemalt.",
