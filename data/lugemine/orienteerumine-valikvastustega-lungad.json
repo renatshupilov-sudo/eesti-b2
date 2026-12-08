@@ -1,6 +1,6 @@
 {
   "id": "orienteerumine-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Orienteerumise pereõhtud",
@@ -79,7 +79,7 @@
     },
     {
       "id": "p2",
-      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid on teekond küll {{g4}}, kuid seal on lihtsam joosta ja seetõttu jõuab jooksja sageli kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad lapsed, kes on paar korda kaasas käinud, sageli vähem vigu kui täiskasvanud, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
+      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid kulgeb teekond sageli ringiga ja on seetõttu {{g4}}, kuid seal on lihtsam joosta ja seetõttu jõuab jooksja sageli kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad mõned lapsed pärast paari pereõhtut vähem vigu kui esimesel korral, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
       "gaps": [
         {
           "id": "g3",
@@ -110,12 +110,12 @@
           "options": [
             "lühem",
             "pikem",
-            "laugem",
+            "tasasem",
             "sirgem"
           ],
           "explanation": {
-            "et": "Teekond mööda teid on pikem kui otse läbi metsa; „küll …, aga …“ seob puuduse ja eelise: pikem, aga lihtsam ja kiirem. Lühem, laugem ja sirgem on eelised, nii et vastandus „küll …, aga …“ kaoks.",
-            "ru": "Путь по дорогам длиннее пути напрямик через лес; «küll …, aga …» связывает недостаток и преимущество: длиннее, но проще и быстрее. Lühem (короче), laugem (более пологий) и sirgem (прямее) — преимущества, и противопоставление «küll …, aga …» пропало бы."
+            "et": "Ringiga kulgemine tähendab siin, et läbitakse pikem vahemaa kui otse minnes. Lihtsam maastik võib siiski võimaldada kiiremini kohale jõuda. Tasasem ja sirgem ei väljenda vahemaa suurenemist.",
+            "ru": "Обходной путь здесь означает большее расстояние, чем путь напрямик. Более удобная местность всё же может позволить добраться быстрее. Tasasem и sirgem описывают форму пути, а не увеличение расстояния."
           },
           "references": [
             {
@@ -148,7 +148,7 @@
     },
     {
       "id": "p3",
-      "text": "Algus ei olnud lihtne. Esimesel hooajal käis pereõhtutel vaid paar peret ja mitu last {{g6}} metsas ära, sest nad ei osanud kaarti maastikuga võrrelda. Seepärast hakkas klubi enne iga starti {{g7}} lühikesi juhiseid: kümne minutiga selgitatakse, kuidas kompassi kasutada ja mida tähendavad kaardi värvid. Lisaks saab iga algaja endale kaasa kogenud {{g8}}, kes jookseb esimesel korral tema kõrval.",
+      "text": "Algus ei olnud lihtne. Esimesel hooajal käis pereõhtutel vaid paar peret ja mitu last {{g6}} metsas ära, sest nad ei leidnud kaardi abil järgmist kontrollpunkti. Seepärast hakkas klubi enne iga starti {{g7}} lühikesi juhiseid: kümne minutiga selgitatakse, kuidas kompassi kasutada ja mida tähendavad kaardi värvid. Lisaks saab iga algaja endale kaasa kogenud {{g8}}, kes jookseb esimesel korral tema kõrval.",
       "gaps": [
         {
           "id": "g6",
@@ -162,8 +162,8 @@
             "puhkas"
           ],
           "explanation": {
-            "et": "Põhjus „ei osanud kaarti maastikuga võrrelda“ viib ära eksimiseni: eksis ära. Ära jooksma, ära väsima ja ära puhkama on grammatiliselt võimalikud, aga see põhjus ei seleta neid.",
-            "ru": "Причина «не умели сопоставить карту с местностью» ведёт к тому, что дети заблудились: eksis ära. Ära jooksma (убежать), ära väsima (устать), ära puhkama (отдохнуть) грамматически возможны, но эта причина их не объясняет."
+            "et": "Ära eksima tähendab õiget teed kaotama. Järgmise kontrollpunkti leidmata jäämine seletab eksimist. Ära jooksma, ära väsima ja ära puhkama tähendavad muud tegevust või seisundit.",
+            "ru": "Ära eksima — заблудиться. Дети не смогли найти следующий контрольный пункт по карте. Остальные сочетания означают убежать, устать и отдохнуть."
           },
           "references": [
             {
@@ -217,7 +217,7 @@
     },
     {
       "id": "p4",
-      "text": "Nüüd {{g9}} pereõhtutel igal nädalal üle saja inimese. Möödunud suvel võitis klubi noor sportlane Liisa Rand maakonna meistrivõistlustel pronksmedali, kuigi kolm aastat tagasi ei osanud ta veel kompassi {{g10}}. Treener loodab, et klubi {{g11}} järgmisel talvel ka suusaorienteerumise rajad. Raha selleks on olemas, kuid puudu on vabatahtlikest, kes oleksid valmis radu {{g12}}, st talvel radu sisse sõitma ja tähiseid parandama.",
+      "text": "Nüüd {{g9}} pereõhtutel igal nädalal üle saja inimese. Möödunud suvel võitis klubi noor sportlane Liisa Rand maakonna meistrivõistlustel pronksmedali, kuigi kolm aastat tagasi ei osanud ta veel kompassi {{g10}}. Treener loodab, et klubi {{g11}} järgmisel talvel ka suusaorienteerumise rajad. Raha selleks on olemas, kuid puudu on vabatahtlikest, kes oleksid valmis radu {{g12}}, st talvel suusaradu ette valmistama ja tähiseid parandama.",
       "gaps": [
         {
           "id": "g9",
@@ -231,8 +231,8 @@
             "kaebab"
           ],
           "explanation": {
-            "et": "„Nüüd“ vastandab praegust olukorda algusega, kui käis vaid paar peret: nüüd osaleb üle saja inimese. Puuduma ja kaebama ei sobi kasvu kirjeldamiseks, töötama on vastuolus viimase lausega, kus öeldakse, et vabatahtlikke on puudu.",
-            "ru": "«Nüüd» противопоставляет нынешнее положение началу, когда ходили лишь несколько семей: теперь участвуют (osaleb) более ста человек. Puuduma (отсутствовать) и kaebama (жаловаться) не описывают рост, töötama (работать) противоречит последнему предложению: добровольцев не хватает."
+            "et": "Pereõhtutel osalema tähendab neist osa võtma. Arv üle saja näitab osalejate arvu kasvu. Puuduma, töötama ja kaebama ei väljenda üritusest osavõttu.",
+            "ru": "Pereõhtutel osalema — участвовать в семейных вечерах. Число более ста отражает рост посещаемости. Puuduma, töötama и kaebama означают другие действия."
           },
           "references": [
             {
