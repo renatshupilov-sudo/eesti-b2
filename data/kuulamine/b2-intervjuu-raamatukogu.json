@@ -113,8 +113,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Laenutusi on vähem, aga külastajaid on viimase viie aastaga juurde tulnud.",
-        "ru": "Выдач стало меньше, а посетителей за пять лет прибавилось."
+        "et": "Kadri sõnul on laenutusi vähemaks jäänud, külastajaid aga viimase viie aastaga juurde tulnud. Seega ei ole vähenenud nii külastajad kui ka laenutused ega ole laenutusi rohkem.",
+        "ru": "По словам Кадри, книг стали брать меньше, а посетителей за пять лет прибавилось. Значит, неверно, что сократилось и то и другое, и что книг берут больше."
       }
     },
     {
@@ -123,21 +123,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Nad saavad seal abi arvuti kasutamisel."
+          "text": "Et lugeda lehti ja saada abi arvutiga."
         },
         {
           "id": "b",
-          "text": "Nad osalevad keelekohvikus."
+          "text": "Et osaleda keelekohvikus."
         },
         {
           "id": "c",
-          "text": "Nad ootavad lapselapsi trennist."
+          "text": "Et oodata lapselapsi trennist."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Eakad loevad ajalehti ja küsivad arvutiabi, sest paljud asjad tuleb ajada internetis.",
-        "ru": "Пожилые читают газеты и просят помочь с компьютером."
+        "et": "Hommikuti käivad eakad ajalehti lugemas ja arvutiabi küsimas. Keelekohvik on õhtuti ja trenni algust ootavad koolilapsed, mitte eakad.",
+        "ru": "По утрам пожилые люди приходят читать газеты и просить помощи с компьютером. Языковое кафе бывает вечером, а начала тренировки ждут школьники, а не пожилые."
       }
     },
     {
@@ -159,8 +159,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Teisel korrusel on vaikne lugemissaal, all võib rääkida.",
-        "ru": "На втором этаже тихий читальный зал, внизу можно разговаривать."
+        "et": "Teisel korrusel on eraldi vaikne lugemissaal, all aga avatud ruum, kus võib rääkida ja kohvi juua. Rääkida võib mitte ainult õhtuti ja kohvi joomine ei ole keelatud.",
+        "ru": "На втором этаже есть отдельный тихий читальный зал, а внизу открытое пространство, где можно разговаривать и пить кофе. Разговаривать можно не только вечером, а кофе пить не запрещено."
       }
     },
     {
@@ -182,8 +182,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lugejatelt küsitakse, mida nad tahaksid lugeda, ja ostetakse seda, mida loetakse.",
-        "ru": "Читателей спрашивают, что они хотят читать, и покупают то, что читают."
+        "et": "Kadri sõnul küsitakse lugejatelt sageli, mida nad tahaksid lugeda, ja ostetakse seda, mida tõesti loetakse. Eelarve väheneb, kuid odavamate raamatute ostmisest ega müügiedetabelist ta ei räägi.",
+        "ru": "По словам Кадри, у читателей часто спрашивают, что они хотели бы читать, и покупают то, что действительно читают. Бюджет небольшой, но о покупке более дешёвых книг или о списках бестселлеров она не говорит."
       }
     },
     {
@@ -192,21 +192,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Kõigile lugejatele, kes on end registreerinud."
+          "text": "Kõigile lugejatele, kes on raamatukogus end registreerinud."
         },
         {
           "id": "b",
-          "text": "Lugejatele, kes maksavad selle eest lisatasu."
+          "text": "Lugejatele, kes maksavad koju toomise eest lisatasu."
         },
         {
           "id": "c",
-          "text": "Haigetele lugejatele, kellel pole internetti."
+          "text": "Tervise tõttu kodus olijatele, kellel pole internetti."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Vabatahtlik viib raamatud koju neile, kes ei saa tulla ja kellel internetti pole.",
-        "ru": "Волонтёр привозит книги тем, кто не может прийти и у кого нет интернета."
+        "et": "Vabatahtlik viib raamatud koju inimesele, kes ei saa tervise tõttu ise kohale tulla ja kellel pole internetti. See teenus ei ole mõeldud kõigile registreeritud lugejatele ja lisatasust juttu ei ole.",
+        "ru": "Волонтёр приносит книги домой человеку, который по состоянию здоровья не может прийти сам и у которого нет интернета. Эта услуга не для всех зарегистрированных читателей, а о доплате речи нет."
       }
     }
   ]
