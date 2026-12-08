@@ -18,7 +18,8 @@
     "narration:apply": "vite-node tools/tts/apply-audio.ts",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "exam:readiness": "vite-node scripts/exam-readiness.ts"
   },
   "dependencies": {
     "react": "^19.3.1",
