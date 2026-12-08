@@ -31,10 +31,10 @@
   "passage": {
     "title": "Nõudebuss vallas",
     "paragraphs": [
-      "Ühes Lõuna-Eesti vallas sõitis aastaid tühjalt ringi suur liinibuss, mille peatustes ootas päeva jooksul harva rohkem kui paar inimest. Vallavalitsuse transpordispetsialist Kadri arvutas välja, et ühe sõitja vedamine läks vallale maksma peaaegu sama palju kui taksosõit. Samal ajal kurtsid eakad elanikud, et buss ei sõida siis, kui neil on vaja arsti juurde või poodi minna. Nii tekkis mõte asendada osa liine nõudebussiga, mis väljub ainult siis, kui keegi on sõidu eelnevalt tellinud.",
-      "Uue süsteemi järgi tuleb sõit broneerida hiljemalt eelmisel õhtul kas telefoni teel või veebis. Väike kaheksakohaline buss kogub sõitjad kokku nende kodu lähedalt ja viib nad valla keskusse, kust saab edasi minna maakonnaliiniga. Kadri sõnul oli kõige keerulisem leida sobiv tarkvara, mis oskaks tellimused ühte marsruuti siduda. Esimesed nädalad koostas dispetšer graafiku hoopis käsitsi paberil, sest programm pakkus välja teekondi, mis olid kohalikele teedele liiga pikad.",
+      "Ühes Lõuna-Eesti vallas sõitis aastaid väheste sõitjatega ringi suur liinibuss, mille peatustes ootas päeva jooksul harva rohkem kui paar inimest. Vallavalitsuse transpordispetsialist Kadri arvutas välja, et ühe sõitja vedamine läks vallale maksma peaaegu sama palju kui taksosõit. Samal ajal kurtsid eakad elanikud, et buss ei sõida siis, kui neil on vaja arsti juurde või poodi minna. Nii tekkis mõte asendada osa liine nõudebussiga, mis väljub ainult siis, kui keegi on sõidu eelnevalt tellinud.",
+      "Uue süsteemi järgi tuleb sõit broneerida hiljemalt eelmisel õhtul kas telefoni teel või veebis. Väike kaheksakohaline buss kogub sõitjad kokku nende kodu lähedalt ja viib nad valla keskusse, kust saab edasi minna maakonnaliiniga. Kadri sõnul oli kõige keerulisem leida sobiv tarkvara, mis oskaks tellimused ühte marsruuti siduda. Esimesed nädalad koostas dispetšer graafiku hoopis käsitsi paberil, sest programm pakkus välja sõiduteid, mille läbimiseks kuluks kohalikel teedel liiga palju aega.",
       "Alguses suhtusid paljud elanikud muudatusse umbusklikult. Külakoosolekul küsiti, mis saab neist, kes ei oska arvutit kasutada, ning kardeti, et vald tahab lihtsalt raha kokku hoida ja teenus kaob peagi sootuks. Vallavanem lubas, et telefoni teel saab sõitu tellida ka edaspidi ja et katseaja tulemusi arutatakse elanikega enne lõpliku otsuse tegemist. Mõni pensionär tunnistas hiljem, et esimest korda helistas ta dispetšerile ainult uudishimust, et näha, kas buss tõesti kohale tuleb.",
-      "Juba esimese poolaasta järel selgus, et sõitjaid on rohkem kui vanal liinil. Paljud, kes olid varem pidanud naabrilt küüti paluma, julgesid nüüd ise asju ajama minna. Bussijuht Toomas märkis, et sõit on muutunud vestluspaigaks: inimesed, kes elavad paari kilomeetri kaugusel, kuid polnud aastaid kohtunud, ajavad teel juttu. Kõigile kõik siiski ei meeldinud. Hommikuti, kui sõitjaid oli palju, kulus bussil kõiki kokku korjates nii kaua aega, et mõni jõudis tööle hiljem kui varem.",
+      "Juba esimese poolaasta järel selgus, et sõitjaid on rohkem kui vanal liinil. Paljud, kes olid varem pidanud naabrilt küüti paluma, julgesid nüüd ise asju ajama minna. Bussijuht Toomas märkis, et sõit on muutunud vestluspaigaks: inimesed, kes elavad paari kilomeetri kaugusel, kuid polnud aastaid kohtunud, ajavad teel juttu. Kõik ei olnud siiski uue teenusega rahul. Hommikuti, kui sõitjaid oli palju, kulus bussil kõiki kokku korjates nii kaua aega, et mõni jõudis tööle hiljem kui varem.",
       "Selle probleemi lahendamiseks muudeti teisel aastal korraldust. Tööpäeva hommikuti sõidab nüüd jälle tavaline liinibuss kindla sõiduplaani järgi, kuna siis on sõitjate arv piisavalt suur. Nõudebuss teenindab päeval ja õhtul, kui inimesed liiguvad hajusamalt. Lisaks hakati koolivaheajal pakkuma lastele huviringidesse sõitu, mida varem polnud üldse võimalik korraldada. Vallavalitsuse hinnangul on segasüsteem kallim kui ainult nõudebuss, kuid see vastab elanike vajadustele paremini.",
       "Naabervallad on katset huviga jälginud ja kaks neist plaanib lähiaastatel sarnast teenust. Kadri hoiatab aga, et ühe valla lahendust ei saa teise lihtsalt üle kanda. Tema sõnul sõltub edu sellest, kui tihedalt inimesed elavad ja kas teed on aastaringselt sõidetavad. Talvel, kui kruusateed on lumised, on väikebussil raske graafikust kinni pidada. Ta soovitab enne otsustamist küsitleda elanikke ning käivitada teenus esmalt ühes piirkonnas, et vead tuleksid ilmsiks väiksemas mastaabis."
     ]
@@ -45,7 +45,7 @@
       "statements": [
         {
           "id": "s1",
-          "text": "Algse liini ülalpidamine oli ühe sõitja kohta ebamõistlikult kallis.",
+          "text": "Vana bussiliini kulu ühe sõitja kohta oli võrreldav taksosõiduga.",
           "paragraph": 1,
           "explanation": {
             "et": "Lõik A: „…ühe sõitja vedamine läks vallale maksma peaaegu sama palju kui taksosõit.“",
@@ -57,8 +57,8 @@
           "text": "Tehnilise lahenduse puudujääkide tõttu tuli algul ajakava koostada ilma arvutita.",
           "paragraph": 2,
           "explanation": {
-            "et": "Lõik B: „Esimesed nädalad koostas dispetšer graafiku hoopis käsitsi paberil, sest programm pakkus välja teekondi, mis olid … liiga pikad.“",
-            "ru": "Абзац B: Программа предлагала слишком длинные маршруты, поэтому график сначала составляли вручную."
+            "et": "Lõik B: „Esimesed nädalad koostas dispetšer graafiku hoopis käsitsi paberil, sest programm pakkus välja sõiduteid, mille läbimiseks kuluks kohalikel teedel liiga palju aega.“",
+            "ru": "Абзац B: программа предлагала маршруты, на прохождение которых по местным дорогам ушло бы слишком много времени, поэтому график сначала составляли вручную."
           }
         },
         {
@@ -72,7 +72,7 @@
         },
         {
           "id": "s4",
-          "text": "Elanikele lubati, et nende arvamust võetakse enne lõplikku otsust arvesse.",
+          "text": "Elanikele lubati, et enne lõplikku otsust arutatakse nendega katseaja tulemusi.",
           "paragraph": 3,
           "explanation": {
             "et": "Lõik C: „…katseaja tulemusi arutatakse elanikega enne lõpliku otsuse tegemist.“",
@@ -94,12 +94,12 @@
           "paragraph": 4,
           "explanation": {
             "et": "Lõik D: „Hommikuti … kulus bussil kõiki kokku korjates nii kaua aega, et mõni jõudis tööle hiljem kui varem.“",
-            "ru": "Абзац D: Утром сбор пассажиров занимал столько времени, что некоторые опаздывали на работу."
+            "ru": "Абзац D: утром сбор пассажиров занимал столько времени, что некоторые добирались до работы позже, чем раньше."
           }
         },
         {
           "id": "s7",
-          "text": "Valitud lahendus ei ole kõige odavam, kuid sobib inimestele paremini.",
+          "text": "Odavama variandi asemel valiti elanike vajadustele paremini vastav korraldus.",
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: „…segasüsteem kallim kui ainult nõudebuss, kuid see vastab elanike vajadustele paremini.“",
