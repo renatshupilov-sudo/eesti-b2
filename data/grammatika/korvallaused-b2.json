@@ -1,14 +1,14 @@
 {
   "id": "korvallaused-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
-    "et": "Siirdelaused: kes, mis, kus, kust, kuhu",
+    "et": "Relatiivlaused: kes, mis, kus, kust, kuhu",
     "ru": "Относительные придаточные: kes, mis, kus, kust, kuhu"
   },
   "instruction": {
-    "et": "Vali sobiv asesõna. Selle kuju oleneb rollist kõrvallauses: alus, sihitis, omaja, koht, suund või lähtekoht, verbi või kaassõna nõue. Põhjasõna kääne asesõna vormi ei mõjuta.",
-    "ru": "Выберите подходящее местоимение. Его форма зависит от роли в придаточном: подлежащее, дополнение, обладатель, место, направление или исходная точка, управление глагола или послелога. Падеж определяемого слова не важен."
+    "et": "Vali sobiv siduv asesõna või määrsõna. Selle vorm sõltub rollist kõrvallauses, näiteks alusest, sihitisest, kuuluvusest, kohast, suunast või verbi või kaassõna rektsioonist. Põhjasõna kääne ei määra siin vastust. See on grammatika treening.",
+    "ru": "Выберите подходящее относительное местоимение или наречие. Форма зависит от роли в придаточном: подлежащее, дополнение, принадлежность, место, направление или управление глагола либо предлога/послелога. Падеж определяемого слова здесь не определяет ответ. Это тренировка грамматики."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -43,11 +43,11 @@
           "options": [
             "kellest",
             "kellelt",
-            "kellele",
-            "kellel"
+            "kellel",
+            "kellele"
           ],
           "explanation": {
-            "et": "Lootma kellele/millele (siin: toetuma). Siirdelause asesõna kääne ei sõltu põhjasõna käändest, vaid kõrvallause verbist: ma lootsin kolleegile → kolleeg, kellele ma lootsin.",
+            "et": "Lootma kellele/millele (siin: toetuma). Relatiivlause asesõna kääne ei sõltu põhjasõna käändest, vaid kõrvallause verbist: ma lootsin kolleegile → kolleeg, kellele ma lootsin.",
             "ru": "Lootma kellele — полагаться на кого-то. Относительное местоимение ставится в том падеже, которого требует глагол придаточного: lootsin kolleegile → kellele."
           },
           "references": [
@@ -102,8 +102,8 @@
           ],
           "options": [
             "kus",
-            "kust",
             "kuhu",
+            "kust",
             "milles"
           ],
           "explanation": {
@@ -120,7 +120,7 @@
     },
     {
       "id": "i4",
-      "text": "Elanikud, {{g4}} pole oma autot, sõltuvad täielikult bussiliiklusest.",
+      "text": "Elanikud, {{g4}} pole oma autot, kasutavad sageli bussiliiklust.",
       "grammar": [
         "korvallaused"
       ],
@@ -131,8 +131,8 @@
             "kellel"
           ],
           "options": [
-            "kes",
             "kellel",
+            "kes",
             "kelle",
             "kellelt"
           ],
@@ -150,7 +150,7 @@
     },
     {
       "id": "i5",
-      "text": "Uuring, {{g5}} tulemused eile avaldati, näitab, et noored loevad üha vähem raamatuid.",
+      "text": "Uuring, {{g5}} tulemused eile avaldati, käsitleb noorte lugemisharjumusi.",
       "grammar": [
         "korvallaused"
       ],
@@ -191,8 +191,8 @@
             "kellelt"
           ],
           "options": [
-            "kellele",
             "kellelt",
+            "kellele",
             "kellest",
             "kelle"
           ],
@@ -251,10 +251,10 @@
             "kuhu"
           ],
           "options": [
-            "kuhu",
             "kus",
             "kust",
-            "millel"
+            "millel",
+            "kuhu"
           ],
           "explanation": {
             "et": "Kandideerima kuhu/millele: ta kandideeris sellesse firmasse → firma, kuhu ta kandideeris. „Millele“ käib ametikoha kohta (kandideeris ametikohale), „kuhu“ asutuse kohta.",
@@ -282,13 +282,13 @@
           ],
           "options": [
             "kes",
-            "kelle",
             "keda",
+            "kelle",
             "kellele"
           ],
           "explanation": {
-            "et": "Austama nõuab osastavat sihitist: õpilased austasid õpetajat → õpetaja, keda õpilased austasid. Kes oleks alus, aga alus on siin „õpilased“.",
-            "ru": "Austama требует партитива: austasid õpetajat → keda. Kes был бы подлежащим, но подлежащее — õpilased."
+            "et": "Austama võtab selles kestvat suhtumist väljendavas lauses osastavas käändes sihitise: õpilased austasid õpetajat → õpetaja, keda õpilased austasid. Alus on õpilased, mitte asesõna kes.",
+            "ru": "В этом предложении austama обозначает длительное отношение и сочетается с дополнением в партитиве: austasid õpetajat → keda. Подлежащее — õpilased, а не kes."
           },
           "references": [
             {
@@ -300,7 +300,7 @@
     },
     {
       "id": "i10",
-      "text": "Rong jäi tund aega hiljaks, {{g10}} keegi rahul ei olnud.",
+      "text": "Rong hilines tund aega, {{g10}} keegi rahul ei olnud.",
       "grammar": [
         "korvallaused"
       ],
@@ -312,9 +312,9 @@
           ],
           "options": [
             "mis",
-            "millega",
             "millest",
-            "millele"
+            "millele",
+            "millega"
           ],
           "explanation": {
             "et": "Rahul olema millega: keegi ei olnud hilinemisega rahul. Siin viitab „millega“ kogu eelnevale lausele. Kogu lausele viidates kasutatakse mis-asesõna vorme, mitte kes-vorme.",
@@ -341,8 +341,8 @@
             "kellega"
           ],
           "options": [
-            "kellele",
             "kellega",
+            "kellele",
             "kellelt",
             "kellest"
           ],
@@ -375,13 +375,13 @@
           ],
           "options": [
             "kes",
-            "keda",
             "kellele",
+            "keda",
             "kellel"
           ],
           "explanation": {
-            "et": "Huvitama nõuab osastavat: kursus huvitab neid → need, keda kursus huvitab. Alus on siin „kursus“, mitte asesõna.",
-            "ru": "Huvitama требует партитива: kursus huvitab neid → keda. Подлежащее здесь kursus, а не местоимение."
+            "et": "Huvitama võtab siin osastavas käändes sihitise: kursus huvitab neid → need, keda kursus huvitab. Alus on kursus; kellele ja kellel ei sobi selle verbi sihitise vormiks.",
+            "ru": "Здесь huvitama сочетается с дополнением в партитиве: kursus huvitab neid → need, keda kursus huvitab. Подлежащее — kursus; kellele и kellel не подходят в роли дополнения этого глагола."
           },
           "references": [
             {
