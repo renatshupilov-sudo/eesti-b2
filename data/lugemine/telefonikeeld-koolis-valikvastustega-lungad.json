@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühe väikelinna gümnaasium otsustas eelmisel sügisel {{g1}} nutitelefonide kasutamise tundides. Otsuse {{g2}} oli õpetajate mure: nende sõnul ei suutnud paljud õpilased ühelegi ülesandele kauem kui paar minutit {{g3}}.",
+      "text": "Ühe väikelinna gümnaasium otsustas eelmisel sügisel {{g1}} nutitelefonide kasutamise tundides. Otsuse {{g2}} oli õpetajate mure: nende sõnul ei suutnud paljud õpilased ühelegi ülesandele kauem kui paar minutit {{g3}}. Pidevad teavitused katkestasid tööd ka siis, kui telefon lebas laual ekraaniga allapoole. Enne otsuse tegemist peeti nõu õpilasesinduse ja hoolekoguga, kuid üksmeelt ei saavutatud.",
       "gaps": [
         {
           "id": "g1",
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need {{g4}} alles pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt.",
+      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need {{g4}} alles pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt. Isegi mõni õpetaja kartis, et keeld tekitab rohkem pahameelt kui kasu ja õpilased hakkavad reeglit salaja rikkuma.",
       "gaps": [
         {
           "id": "g4",
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Poole aasta pärast tehtud küsitlus näitas siiski {{g7}} tulemusi: ligi kaks kolmandikku õpilastest leidis, et suudab tunnis nüüd paremini kaasa mõelda. Õpetajate sõnul on vahetundides {{g8}} rohkem juttu ja naeru, sest noored suhtlevad ekraanide asemel {{g9}}.",
+      "text": "Poole aasta pärast tehtud küsitlus näitas siiski {{g7}} tulemusi, mis erinesid isegi reegli pooldajate ootustest: ligi kaks kolmandikku õpilastest leidis, et suudab tunnis nüüd paremini kaasa mõelda. Õpetajate sõnul on vahetundides {{g8}} rohkem juttu ja naeru, sest noored suhtlevad ekraanide asemel {{g9}}. Raamatukoguhoidja märkas, et vahetundides loetakse rohkem ja lauamängud, mis varem riiulil tolmu kogusid, on jälle kasutusel. Mitu õpilast tunnistas, et esimestel nädalatel tundus vahetund igav, kuid hiljem leidsid nad endale muud tegevust.",
       "gaps": [
         {
           "id": "g7",
@@ -177,14 +177,14 @@
             "üllatavaid"
           ],
           "options": [
-            "igavaid",
-            "puudulikke",
-            "kahjulikke",
+            "oodatud",
+            "kardetud",
+            "halvemaid",
             "üllatavaid"
           ],
           "explanation": {
-            "et": "„Siiski“ vastandab tulemused esialgsele ärevusele: tulemused olid ootamatult head. Teised variandid ei sobi järgneva positiivse kirjeldusega.",
-            "ru": "«Siiski» противопоставляет результаты первоначальной тревоге: они оказались неожиданно хорошими."
+            "et": "Tulemused erinesid isegi reegli pooldajate ootustest ning küsitluse järgi oli keskendumine paranenud. Seetõttu sobib üllatavaid. Oodatud tähendaks ootustele vastavaid tulemusi; kardetud ja halvemaid ei sobi siin kirjeldatud positiivse muutusega.",
+            "ru": "Результаты отличались даже от ожиданий сторонников правила, а по данным опроса способность сосредоточиться улучшилась. Поэтому подходит üllatavaid (неожиданные, удивительные). Oodatud означало бы соответствующие ожиданиям результаты; kardetud (те, которых опасались) и halvemaid (худшие) не подходят к описанному положительному изменению."
           },
           "references": [
             {
@@ -222,11 +222,11 @@
             "käest kätte",
             "silmast silma",
             "suust suhu",
-            "päevast päeva"
+            "sõnumite kaudu"
           ],
           "explanation": {
-            "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist, päevast päeva ajalist kordumist.",
-            "ru": "Silmast silma — лично, лицом к лицу."
+            "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist. Sõnumite kaudu suhtlemine on just ekraaniga suhtlemine, millele lause vastandub („ekraanide asemel“).",
+            "ru": "Silmast silma — лично, лицом к лицу. Käest kätte и suust suhu описывают передачу вещи или информации. Общение через сообщения (sõnumite kaudu) — это как раз общение через экран, которому противопоставлено предложение («вместо экранов»)."
           },
           "references": [
             {
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Kõik ei ole uue korraga siiski rahul. Mõned lapsevanemad on {{g10}}, et nad ei saa koolipäeva jooksul oma lapsega kiiresti ühendust. Kool on lubanud reeglit pärast õppeaasta lõppu uuesti {{g11}} ning arvestada ka vanemate {{g12}}.",
+      "text": "Kõik ei ole uue korraga siiski rahul. Mõned lapsevanemad on {{g10}}, et nad ei saa koolipäeva jooksul oma lapsega kiiresti ühendust. Kooli sekretäri kaudu on see küll võimalik, kuid võtab aega. Kool on lubanud reeglit pärast õppeaasta lõppu uuesti {{g11}} ning arvestada ka vanemate {{g12}}. Lõplik otsus tehakse alles siis, kui on ära kuulatud nii õpilased, õpetajad kui ka lapsevanemad.",
       "gaps": [
         {
           "id": "g10",
@@ -273,8 +273,8 @@
             "arutada"
           ],
           "explanation": {
-            "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema nõuab konstruktsiooni millegi üle; unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
-            "ru": "Reeglit uuesti arutada — снова обсудить правило. Vaidlema требует конструкции millegi üle; unustama (забыть) и vältima (избегать) не подходят по смыслу: школа обещает вернуться к правилу."
+            "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema ei võta selles lauses sihitist: öeldakse „vaielda reegli üle“, mitte „vaielda reeglit“. Unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
+            "ru": "Reeglit uuesti arutada — снова обсудить правило. Глагол vaidlema не принимает здесь прямого дополнения: говорят «vaielda reegli üle» (спорить о правиле), а не «vaielda reeglit». Unustama (забыть) и vältima (избегать) не подходят по смыслу: школа обещает вернуться к правилу."
           },
           "references": [
             {
