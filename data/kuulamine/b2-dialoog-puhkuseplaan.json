@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-puhkuseplaan.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "055b32db240b6d7ff21253bd70f8be1f6adb306ca70ac76b12dc75e56aa37c85",
     "generatedAt": "2026-12-08",
     "audioSha256": "08e0403e11dcf90f5783ab25c727fe26c9213d99be34437e613ba82b665d80b5",
-    "configSha256": "615bf8657dc2a94828c71c430a4ae9f5796da13e9bfbcf39d88cc38f3e4a0be6"
+    "configSha256": "615bf8657dc2a94828c71c430a4ae9f5796da13e9bfbcf39d88cc38f3e4a0be6",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "08e0403e11dcf90f5783ab25c727fe26c9213d99be34437e613ba82b665d80b5"
   },
   "items": [
     {

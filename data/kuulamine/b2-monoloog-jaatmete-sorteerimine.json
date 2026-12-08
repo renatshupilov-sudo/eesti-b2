@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-jaatmete-sorteerimine.mp3",
@@ -69,7 +69,10 @@
     "scriptSha256": "7bcb57015f4677ed43afa6e9cb42e3b8485b1c6d8b720cdcf97aac0e7d73c8fd",
     "generatedAt": "2026-12-08",
     "audioSha256": "d99f1678280c69bbc1782744f57ce0d683fecd4e2279ae7941bc6c564891f23f",
-    "configSha256": "60812cf95e7875b6df73bf6339e37fd30da52f5763b31d5a0bf0b0c81a7d18f1"
+    "configSha256": "60812cf95e7875b6df73bf6339e37fd30da52f5763b31d5a0bf0b0c81a7d18f1",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "d99f1678280c69bbc1782744f57ce0d683fecd4e2279ae7941bc6c564891f23f"
   },
   "items": [
     {
