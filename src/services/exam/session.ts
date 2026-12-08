@@ -22,7 +22,11 @@ function canonical(value: unknown): string {
   return JSON.stringify(value) ?? 'null';
 }
 function taskRevision(e: Exercise): string {
-  const text = canonical(e);
+  // Reviewer metadata can change without altering the task a learner sees.
+  const text = canonical({ ...e, review: undefined,
+    synthAudio: e.synthAudio ? { ...e.synthAudio, listenedBy: undefined,
+      listenedAt: undefined, listenedAudioSha256: undefined } : undefined,
+  });
   let hash = 2166136261;
   for (let i = 0; i < text.length; i++) hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
   return `${e.version}:${text.length}:${(hash >>> 0).toString(16)}`;
