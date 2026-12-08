@@ -1,0 +1,401 @@
+{
+  "id": "toitumine-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: toit ja toitumine",
+    "ru": "Словосочетания B2: еда и питание"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "toitumine",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Arst soovitas tal vähendada soola {{g1}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "tarbimist"
+          ],
+          "options": [
+            "tootmist",
+            "tarbimist",
+            "varumist",
+            "kulutamist"
+          ],
+          "explanation": {
+            "et": "Soola, suhkru või alkoholi tarbimist vähendama on kindel ühend. Tootmine ja varumine käivad tootja või hoidja kohta, soola kulutamine tähendab köögis kuluvat kogust, mitte toitumist.",
+            "ru": "Tarbimist vähendama — сократить потребление (соли, сахара). Tootmine, varumine — о производстве и запасах, kulutama — о деньгах и силах."
+          },
+          "references": [
+            {
+              "sonaveeb": "tarbimine"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Paljud inimesed {{g2}} dieeti, et kaalu langetada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "peavad"
+          ],
+          "options": [
+            "hoiavad",
+            "kannavad",
+            "peavad",
+            "seavad"
+          ],
+          "explanation": {
+            "et": "Dieeti pidama on kindel ühend (nagu ka paastu pidama). „Dieeti hoidma“ on venepärane viga; õige on „dieedist kinni hoidma“. Kandma ja seadma dieediga ei sobi.",
+            "ru": "Dieeti pidama — сидеть на диете. «Dieeti hoidma» — калька с русского «держать диету»; правильно «dieedist kinni hoidma». Kandma и seadma здесь не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "dieet"
+            },
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Ta võttis kolme kuuga kümme kilo {{g3}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "alla"
+          ],
+          "options": [
+            "alla",
+            "ära",
+            "välja",
+            "üle"
+          ],
+          "explanation": {
+            "et": "Kaalust alla võtma (ka kilosid alla võtma) = kaalu vähendama. Ära, välja ja üle seda tähendust ei anna.",
+            "ru": "Alla võtma (kilo) — похудеть, сбросить вес. Ära, välja, üle такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "alla võtma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Ma pole täna veel midagi söönud, mul on kõht {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "tühi"
+          ],
+          "options": [
+            "vaba",
+            "tühi",
+            "lahti",
+            "täis"
+          ],
+          "explanation": {
+            "et": "Kõht on tühi = on nälg. „Kõht on lahti“ tähendab kõhulahtisust, „kõht on täis“ on vastupidine olukord, „vaba“ kõhu kohta ei sobi.",
+            "ru": "Kõht on tühi — хочется есть. «Kõht on lahti» — понос, «kõht on täis» — наоборот, сыт; vaba о животе не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "kõht"
+            },
+            {
+              "sonaveeb": "tühi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Ettekandja võttis meilt {{g5}} vastu ja tõi peagi joogid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "tellimuse"
+          ],
+          "options": [
+            "retsepti",
+            "söögiisu",
+            "tellimuse",
+            "maitse"
+          ],
+          "explanation": {
+            "et": "Tellimust vastu võtma on kindel ühend. Retsept, söögiisu ja maitse ei sobi siin kontekstis „vastu võtma“ juurde.",
+            "ru": "Tellimust vastu võtma — принять заказ. Retsept, söögiisu, maitse в этом контексте с vastu võtma не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "tellimus"
+            },
+            {
+              "sonaveeb": "vastu võtma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Söögi {{g6}} tuleb käed korralikult puhtaks pesta.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "eel"
+          ],
+          "options": [
+            "eel",
+            "taga",
+            "vastu",
+            "peal"
+          ],
+          "explanation": {
+            "et": "Söögi eel = enne sööki. „Vastu“ võib küll aega väljendada (hommiku vastu), kuid „söögi vastu“ ei tähenda „enne sööki“; taga ja peal väljendavad kohta.",
+            "ru": "Söögi eel — перед едой. Vastu может выражать время (hommiku vastu — под утро), но «söögi vastu» не значит «перед едой»; taga и peal выражают место."
+          },
+          "references": [
+            {
+              "sonaveeb": "eel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Supp on liiga {{g7}}, lisa natuke vett.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "soolane"
+          ],
+          "options": [
+            "soolane",
+            "lahja",
+            "vedel",
+            "maitsetu"
+          ],
+          "explanation": {
+            "et": "Vett lisatakse siis, kui supp on liiga soolane. Lahja, vedela või maitsetu supi puhul vesi ei aita, vaid teeb asja hullemaks.",
+            "ru": "Воду добавляют, когда суп слишком солёный. Lahja, vedel, maitsetu — вода только ухудшит."
+          },
+          "references": [
+            {
+              "sonaveeb": "soolane"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Lapsed peaksid iga päev {{g8}} piisavalt puu- ja köögivilju.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "saama"
+          ],
+          "options": [
+            "andma",
+            "saama",
+            "pakkuma",
+            "tooma"
+          ],
+          "explanation": {
+            "et": "Saama = (toiduga) kätte saama, sööma. Andma, pakkuma ja tooma eeldavad, et tegija on keegi teine (vanemad annavad lastele).",
+            "ru": "Saama — получать (с едой). Andma, pakkuma, tooma предполагают другого исполнителя (родители дают детям)."
+          },
+          "references": [
+            {
+              "sonaveeb": "saama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Tal on pähklite vastu {{g9}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "allergia"
+          ],
+          "options": [
+            "allergiline",
+            "allergia",
+            "allergiat",
+            "allergiaga"
+          ],
+          "explanation": {
+            "et": "Jaatavas omamislauses on loendatav alus nimetavas: tal on allergia. Eitavas lauses oleks osastav (tal ei ole allergiat). Allergiline on omadussõna: ta on allergiline.",
+            "ru": "В утвердительной конструкции обладания исчисляемое подлежащее в номинативе: tal on allergia. В отрицании — партитив (tal ei ole allergiat). Allergiline — прилагательное: ta on allergiline."
+          },
+          "references": [
+            {
+              "sonaveeb": "allergia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Liiga rasvane toit {{g10}} tervisele halvasti.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "mõjub"
+          ],
+          "options": [
+            "teeb",
+            "mõjub",
+            "annab",
+            "käib"
+          ],
+          "explanation": {
+            "et": "Millelegi halvasti mõjuma on kindel ühend. Tegema nõuaks nimisõna (teeb tervisele kahju), andma ei sobi; „närvidele käima“ on olemas, aga „tervisele halvasti käima“ ei ole.",
+            "ru": "Mõjuma halvasti — плохо влиять. Tegema требует существительного (teeb kahju), andma не подходит; «närvidele käima» существует, но «tervisele halvasti käima» — нет."
+          },
+          "references": [
+            {
+              "sonaveeb": "mõjuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Lõunaks pakub kohvik soodsat {{g11}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "päevapraadi"
+          ],
+          "options": [
+            "päevakava",
+            "päevapraadi",
+            "päevakorda",
+            "päevaraha"
+          ],
+          "explanation": {
+            "et": "Päevapraad on päeva soodne põhiroog. Päevakava, päevakord ja päevaraha ei ole toidud.",
+            "ru": "Päevapraad — блюдо дня. Päevakava, päevakord, päevaraha — не еда."
+          },
+          "references": [
+            {
+              "sonaveeb": "päevapraad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Pärast pühi otsustasin magusast mõneks ajaks {{g12}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "loobuda"
+          ],
+          "options": [
+            "lahkuda",
+            "pageda",
+            "loobuda",
+            "minna"
+          ],
+          "explanation": {
+            "et": "Millestki loobuma = sellest edaspidi keelduma. Lahkuma, pagema ja minema tähendavad siin liikumist, mitte keeldumist.",
+            "ru": "Loobuma (millestki) — отказаться от чего-то. Lahkuma, pagema, minema здесь означают перемещение, а не отказ."
+          },
+          "references": [
+            {
+              "sonaveeb": "loobuma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
