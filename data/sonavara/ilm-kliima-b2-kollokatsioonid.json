@@ -90,7 +90,7 @@
     },
     {
       "id": "i3",
-      "text": "Vaatluste käigus mõõdeti iga kuu jooksul sadanud vee kogust millimeetrites. Uurijad võrdlesid eri kuude sademete {{g3}}.",
+      "text": "Vaatluste käigus mõõdeti iga kuu jooksul sadanud vee kogust millimeetrites. Et teha kindlaks, kummal kuul sadas rohkem, võrdlesid uurijad kahe kuu sademete {{g3}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -107,7 +107,7 @@
             "hulka"
           ],
           "explanation": {
-            "et": "Sademete hulk näitab sadanud vee kogust ja seda väljendatakse millimeetrites. Kestus näitab, kui kaua sadas, sagedus kui tihti, ja jaotus kirjeldab sademete paiknemist ajas või ruumis. Siin võrreldakse mõõdetud koguseid.",
+            "et": "Sademete hulk näitab sadanud vee kogust ja seda väljendatakse millimeetrites. Kestus näitab, kui kaua sadas, sagedus kui tihti, ja jaotus kirjeldab sademete paiknemist ajas või ruumis. Siin võrreldakse konkreetselt kahe kuu koguseid, et teada, kummal kuul sadas rohkem.",
             "ru": "Sademete hulk — количество осадков в миллиметрах. Kestus — продолжительность, sagedus — частота, jaotus — распределение. Здесь сравнивают измеренное количество осадков."
           },
           "references": [
@@ -246,7 +246,7 @@
     },
     {
       "id": "i8",
-      "text": "Ilm muutus ootamatult ja väljas kavandatud üritust ei saanud samal päeval korraldada. Korraldajad ei tühistanud seda, vaid lükkasid ürituse nädala võrra {{g8}}.",
+      "text": "Ilm muutus ootamatult ja väljas kavandatud üritust ei saanud samal päeval korraldada. Korraldajad määrasid uue kuupäeva nädal hilisemaks: nad lükkasid ürituse nädala võrra {{g8}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -293,7 +293,7 @@
             "langusena"
           ],
           "explanation": {
-            "et": "Kõikumine tähendab korduvat muutumist eri suundades. Püsivus tähendaks vähest muutust, tõus ja langus kirjeldaksid muutumist ühes kindlas suunas. Siin liikus temperatuur korduvalt nii üles kui ka alla.",
+            "et": "Kõikumine tähendab korduvat muutumist eri suundades. Püsivus tähendaks vähest muutust, tõus ja langus kirjeldaksid muutumist ühes kindlas suunas. Siin temperatuur kord tõusis, kord langes.",
             "ru": "Kõikumine — колебание, повторяющиеся изменения в разных направлениях. Püsivus — стабильность, tõus — повышение, langus — снижение. Здесь температура неоднократно менялась в обе стороны."
           },
           "references": [
