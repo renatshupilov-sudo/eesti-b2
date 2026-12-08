@@ -25,7 +25,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending. GPT context revision; independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude). GPT context revision; Claude B2 fixes after audit (second key i11, B1 items i3/i4/i10/i12 replaced, distractors, tags). Independent linguistic and human review pending."
   },
   "items": [
     {
@@ -44,11 +44,11 @@
             "teadmiseks",
             "arvele",
             "kasutusele",
-            "käsile"
+            "tagasi"
           ],
           "explanation": {
-            "et": "Meetmeid kasutusele võtma tähendab neid rakendama hakkama. Arvele võtma tähendab registreerima, teadmiseks võtma teavet vastu võtma ning käsile võtma mingi töö või probleemiga tegelema hakkama. Siin räägitakse konkreetsete meetmete rakendamisest.",
-            "ru": "Meetmeid kasutusele võtma — начать применять меры. Arvele võtma — зарегистрировать, teadmiseks võtma — принять к сведению, käsile võtma — взяться за работу или проблему. Здесь речь о введении конкретных мер."
+            "et": "Meetmeid kasutusele võtma tähendab nende rakendamise alustamist. Arvele võtma tähendab registreerimist, teadmiseks võtma teabe vastuvõtmist ja tagasi võtma juba tehtud otsuse või lubaduse tühistamist. Siin hakatakse paberil olevaid meetmeid päriselt rakendama.",
+            "ru": "Meetmeid kasutusele võtma — начать применять меры. Arvele võtma — поставить на учёт, teadmiseks võtma — принять к сведению, tagasi võtma — отозвать уже принятое решение или обещание. Здесь меры, существовавшие на бумаге, начинают применять на деле."
           },
           "references": [
             {
@@ -60,10 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Pärast ruumide ümberehitamist tuleb vanas ohutusjuhendis muuta ruumide kirjeldusi ja lisada puuduvaid juhiseid, et dokument vastaks praegusele olukorrale. Juhend tuleb seega {{g2}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Pärast ümberehitust ei vasta hoone ohutusjuhend enam tegelikkusele, seega tuleb see {{g2}}.",
       "gaps": [
         {
           "id": "g2",
@@ -77,8 +74,8 @@
             "lühendada"
           ],
           "explanation": {
-            "et": "Ajakohastama tähendab midagi praegustele oludele vastavaks muutma. Tühistamine lõpetaks juhiste kehtivuse, salastamine piiraks juurdepääsu ja lühendamine muudaks teksti lühemaks. Uute ruumide tõttu tuleb juhiste sisu üle vaadata ja ajakohastada.",
-            "ru": "Ajakohastama — обновить, привести в соответствие с нынешними условиями. Tühistama — отменить, salastama — засекретить, lühendama — сократить. После перестройки нужно привести содержание инструкций в соответствие с новой обстановкой."
+            "et": "Ajakohastama tähendab millegi praegustele oludele vastavaks muutmist. Tühistamine lõpetaks juhendi kehtivuse, salastamine piiraks juurdepääsu ja lühendamine muudaks teksti lühemaks. Pärast ümberehitust peab juhend kirjeldama hoonet sellisena, nagu see praegu on.",
+            "ru": "Ajakohastama — обновить, привести в соответствие с нынешними условиями. Tühistama — отменить, salastama — засекретить, lühendama — сократить. После перестройки инструкция должна описывать здание таким, какое оно сейчас."
           },
           "references": [
             {
@@ -90,29 +87,29 @@
     },
     {
       "id": "i3",
-      "text": "Kohalik asutus saatis elanikele tormi eel teate, et juhtida nende tähelepanu võimalikule ohule. Teatega sooviti elanikke tormi eest {{g3}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Et ühe serveriruumi rike ei hävitaks kõiki andmeid, hoiab ettevõte varukoopiaid kolmes eri asukohas. Nii {{g3}} ta riske.",
       "gaps": [
         {
           "id": "g3",
           "answers": [
-            "hoiatada"
+            "hajutab"
           ],
           "options": [
-            "vabastada",
-            "tänada",
-            "süüdistada",
-            "hoiatada"
+            "hajutab",
+            "hindab",
+            "kaardistab",
+            "eirab"
           ],
           "explanation": {
-            "et": "Kedagi millegi eest hoiatama tähendab võimalikust ohust ette teada andma. Tänama tähendab väljendada tänu, süüdistama seostada kedagi süüteo või veaga ja vabastama kedagi kohustusest või piirangust vabaks laskma. Teate eesmärk oli hoiatada ohu eest.",
-            "ru": "Hoiatama kedagi millegi eest — предупредить кого-либо об опасности. Tänama — благодарить, süüdistama — обвинять, vabastama — освобождать. Цель сообщения — заранее обратить внимание на опасность."
+            "et": "Riske hajutama tähendab nende jaotamist mitme koha või võimaluse vahel, et üks rike ei tabaks kõike. Riske hinnatakse ja kaardistatakse siis, kui neid uuritakse ja kirja pannakse; eiramine tähendab, et nendega ei arvestata. Varukoopiate hoidmine eri kohtades on riski jaotamine.",
+            "ru": "Riske hajutama — распределять риски, чтобы один сбой не затронул всё. Hindama — оценивать, kaardistama — составлять карту, перечень рисков, eirama — игнорировать. Хранение резервных копий в разных местах — это распределение риска."
           },
           "references": [
             {
-              "sonaveeb": "hoiatama"
+              "sonaveeb": "hajutama"
+            },
+            {
+              "sonaveeb": "risk"
             }
           ]
         }
@@ -120,7 +117,7 @@
     },
     {
       "id": "i4",
-      "text": "Pärast tööõnnetust koguti asjaolude kohta teavet, et selgitada välja, miks see juhtus. Uurimise eesmärk oli kindlaks teha õnnetuse {{g4}}.",
+      "text": "Pärast tööõnnetust moodustati komisjon, mille ülesanne oli õnnetuse asjaolud välja {{g4}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -128,21 +125,24 @@
         {
           "id": "g4",
           "answers": [
-            "põhjus"
+            "selgitada"
           ],
           "options": [
-            "tagajärg",
-            "põhjus",
-            "ulatus",
-            "kestus"
+            "selgitada",
+            "mõelda",
+            "jätta",
+            "anda"
           ],
           "explanation": {
-            "et": "Põhjus selgitab, miks midagi juhtus. Tagajärg on see, mis juhtunu tõttu tekkis; ulatus näitab, kui laialdane oli mõju, ning kestus näitab, kui kaua miski kestis. Küsimus „miks?“ suunab põhjuse juurde.",
-            "ru": "Põhjus — причина, ответ на вопрос «почему?». Tagajärg — последствие, ulatus — масштаб, kestus — продолжительность. Здесь выясняют, почему произошло происшествие."
+            "et": "Asjaolusid välja selgitama tähendab uurides kindlaks tegemist, mis ja kuidas juhtus. Välja mõtlema tähendab millegi leiutamist, välja jätma millegi kõrvale jätmist või nimetamata jätmist ja välja andma näiteks raamatu avaldamist või dokumendi väljastamist. Komisjon peab juhtunu uurima.",
+            "ru": "Asjaolusid välja selgitama — выяснить обстоятельства. Välja mõtlema — придумать, välja jätma — опустить, исключить, välja andma — издать, выдать (книгу, документ). Комиссия должна расследовать произошедшее."
           },
           "references": [
             {
-              "sonaveeb": "põhjus"
+              "sonaveeb": "välja selgitama"
+            },
+            {
+              "sonaveeb": "asjaolu"
             }
           ]
         }
@@ -151,9 +151,6 @@
     {
       "id": "i5",
       "text": "Õppuse käigus märgati väljapääsu ees takistust. Vastutav töötaja lasi selle eemaldada, et hoida evakuatsioonitee {{g5}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
       "gaps": [
         {
           "id": "g5",
@@ -167,7 +164,7 @@
             "hõivatuna"
           ],
           "explanation": {
-            "et": "Teed vabana hoidma tähendab tagama, et seal pole liikumist takistavaid esemeid. Suletuna, varjatuna ja hõivatuna hoidmine kirjeldaks teistsugust olukorda. Takistus eemaldati just selleks, et liikumistee jääks vabaks.",
+            "et": "Teed vabana hoidma tähendab, et seal ei ole liikumist takistavaid esemeid. Suletuna, varjatuna ja hõivatuna hoidmine kirjeldaks teistsugust olukorda. Takistus eemaldati just selleks, et liikumistee jääks vabaks.",
             "ru": "Teed vabana hoidma — держать проход свободным. Suletuna — закрытым, varjatuna — скрытым, hõivatuna — занятым. Препятствие убрали, чтобы проход оставался свободным."
           },
           "references": [
@@ -180,7 +177,7 @@
     },
     {
       "id": "i6",
-      "text": "Väljamõeldud juhtumis esinesid telefonipetturid pangatöötajatena. Nende eesmärk oli inimese usaldust kuritarvitades temalt isikuandmeid välja {{g6}}.",
+      "text": "Telefonipetturid esinesid pangatöötajatena. Nende eesmärk oli inimese usaldust kuritarvitades temalt isikuandmeid välja {{g6}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -197,7 +194,7 @@
             "jagada"
           ],
           "explanation": {
-            "et": "Välja meelitama tähendab kelleltki kavaluse või pettusega midagi kätte saama. Välja kuulutama tähendab avalikult teatama, välja sorteerima valiku tegemist ning välja jagama teistele andmist. Siin püütakse andmeid pettusega saada.",
+            "et": "Välja meelitama tähendab millegi kättesaamist kelleltki kavaluse või pettusega. Välja kuulutama tähendab avalikku teatamist, välja sorteerima valiku tegemist ning välja jagama teistele andmist. Siin püütakse andmeid pettusega saada.",
             "ru": "Välja meelitama — выманить обманом. Välja kuulutama — объявить, välja sorteerima — отобрать при сортировке, välja jagama — раздать. В данном случае данные пытаются получить обманным путём."
           },
           "references": [
@@ -213,10 +210,7 @@
     },
     {
       "id": "i7",
-      "text": "Koosolekul arutati, kuidas vältida sarnaseid juhtumeid tulevikus. Osalejad soovisid võimalikke probleeme {{g7}}, mitte alles pärast juhtunut nende tagajärgedega tegeleda.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Koosolekul arutati, kuidas edaspidi turvaintsidente vältida. Osalejad soovisid võimalikke probleeme {{g7}}, mitte alles pärast nende tekkimist tagajärgedega tegeleda.",
       "gaps": [
         {
           "id": "g7",
@@ -227,11 +221,11 @@
             "fikseerida",
             "ennetada",
             "kirjeldada",
-            "hinnata"
+            "eirata"
           ],
           "explanation": {
-            "et": "Ennetama tähendab tegutsema selleks, et soovimatut sündmust ära hoida. Fikseerimine tähendab kirja panemist, kirjeldamine tunnuste esitamist ning hindamine olukorra kohta hinnangu andmist. Need tegevused ei väljenda iseenesest juhtumi ärahoidmist.",
-            "ru": "Ennetama — предотвращать. Fikseerima — фиксировать, kirjeldama — описывать, hindama — оценивать. Сами по себе эти действия не означают предотвращения происшествия."
+            "et": "Ennetama tähendab tegutsemist selleks, et soovimatu sündmus üldse ei juhtuks. Fikseerimine tähendab kirja panemist, kirjeldamine tunnuste esitamist ja eiramine tähelepanuta jätmist. Ükski neist ei hoia probleemi ära.",
+            "ru": "Ennetama — предотвращать. Fikseerima — фиксировать, kirjeldama — описывать, eirama — игнорировать. Ни одно из этих действий не предотвращает проблему."
           },
           "references": [
             {
@@ -243,7 +237,7 @@
     },
     {
       "id": "i8",
-      "text": "Elanik nägi trepikojas lõhutud ust. Ta ei olnud selle eest vastutav, kuid soovis, et korteriühistu juhatus juhtunust teada saaks. Ta otsustas lõhutud uksest juhatusele {{g8}} anda.",
+      "text": "Elanik nägi trepikojas lõhutud ust ja otsustas sellest korteriühistu juhatusele {{g8}} anda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -260,7 +254,7 @@
             "teada"
           ],
           "explanation": {
-            "et": "Millestki kellelegi teada andma tähendab sellest teatama. Nõu andma tähendab kellelegi soovitusi jagama, järele andma tähendab näiteks loobuma vastupanust ja alla andma alistuma. Elanik teavitab juhatust lõhutud uksest, mitte ei anna soovitusi.",
+            "et": "Millestki kellelegi teada andma tähendab sellest teatamist. Nõu andma tähendab soovituste jagamist, järele andma näiteks vastupanust loobumist ja alla andma alistumist. Elanik teavitab juhatust lõhutud uksest, mitte ei anna soovitusi.",
             "ru": "Teada andma millestki kellelegi — сообщить кому-либо о чём-либо. Nõu andma — давать советы, järele andma — уступать, alla andma — сдаваться. Житель сообщает правлению о повреждённой двери, а не даёт совет."
           },
           "references": [
@@ -273,10 +267,7 @@
     },
     {
       "id": "i9",
-      "text": "Töötajad märkasid, et üks vana seade oli rikkis. Enne selle asendamist pandi probleem kirja, et seadme seisukord oleks dokumentides {{g9}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Tuletõrjeõppusel selgus, et üks suitsuandur oli rikkis. Enne selle asendamist pandi probleem kirja, et anduri seisukord oleks hoolduspäevikus {{g9}}.",
       "gaps": [
         {
           "id": "g9",
@@ -287,11 +278,11 @@
             "varjatud",
             "kustutatud",
             "kajastatud",
-            "ümber lükatud"
+            "unustatud"
           ],
           "explanation": {
-            "et": "Kajastama tähendab siin olukorda dokumentides kirjeldama. Kustutamine eemaldaks teabe, varjamine peidaks selle ning ümberlükkamine näitaks, et mingi väide ei pea paika. Töötajad panid tähelepaneku kirja, et see oleks dokumentides näha.",
-            "ru": "Kajastatud — отражённый в документах. Kustutatud — удалённый, varjatud — скрытый, ümber lükatud — опровергнутый. Сведения о неисправности внесли в документы."
+            "et": "Kajastama tähendab siin olukorra kirjeldamist dokumendis. Kustutamine eemaldaks teabe, varjamine peidaks selle ja unustamine tähendaks, et see läheb meelest. Rike pandi kirja, et see oleks hoolduspäevikus näha.",
+            "ru": "Kajastatud — отражённый (в документе). Kustutatud — удалённый, varjatud — скрытый, unustatud — забытый. Неисправность записали, чтобы она была видна в журнале обслуживания."
           },
           "references": [
             {
@@ -303,32 +294,29 @@
     },
     {
       "id": "i10",
-      "text": "Ürituse korraldajad vaatasid enne avamist üle võimalikud ohud ja leidsid koha, kus inimesed võisid komistada. Nad muutsid ruumipaigutust, et õnnetuse riski {{g10}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Ürituse korraldajad vaatasid enne avamist üle võimalikud ohud ja leidsid koha, kus inimesed võiksid komistada. Nad muutsid ruumipaigutust, et õnnetuse riski {{g10}}.",
       "gaps": [
         {
           "id": "g10",
           "answers": [
-            "vähendada"
+            "maandada"
           ],
           "options": [
-            "suurendada",
-            "vähendada",
-            "säilitada",
-            "põhjendada"
+            "maandada",
+            "kaardistada",
+            "hinnata",
+            "jagada"
           ],
           "explanation": {
-            "et": "Riski vähendama tähendab siin õnnetuse tõenäosust väiksemaks muutma. Suurendama on vastupidine tegevus, säilitama jätaks riski samaks ja põhjendama selgitaks selle olemasolu. Paigutust muudeti ohutuse parandamiseks.",
-            "ru": "Riski vähendama — снизить риск, здесь уменьшить вероятность происшествия. Suurendama — увеличить, säilitama — сохранить, põhjendama — обосновать. Планировку изменили ради безопасности."
+            "et": "Riski maandama tähendab ohu tõenäosuse või mõju vähendamist. Riske kaardistatakse ja hinnatakse siis, kui neid alles otsitakse ja võrreldakse; korraldajad olid ohukoha juba leidnud. Riski jagama tähendab selle osalist üleandmist teisele (nt kindlustusele); ruumipaigutuse muutmine riski ei jaga. Ruumipaigutuse muutmine vähendab komistamise ohtu.",
+            "ru": "Riski maandama — снижать риск, смягчать его. Kaardistama и hindama — выявлять и оценивать риски; организаторы уже нашли опасное место. Riski jagama — частично передать риск другому (например, страховщику); перестановка этого не делает. Изменение расстановки снижает опасность споткнуться."
           },
           "references": [
             {
-              "sonaveeb": "risk"
+              "sonaveeb": "maandama"
             },
             {
-              "sonaveeb": "vähendama"
+              "sonaveeb": "risk"
             }
           ]
         }
@@ -336,7 +324,7 @@
     },
     {
       "id": "i11",
-      "text": "Pärast õppust ei piirdunud korraldaja osalejate arvamuste kogumisega. Ta kasutas neid järgmise õppuse kavandamisel ehk võttis saadud tagasisidet {{g11}}.",
+      "text": "Pärast õppust ei piirdunud korraldaja osalejate arvamuste kogumisega, vaid võttis saadud tagasiside järgmise õppuse kavandamisel {{g11}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -348,13 +336,13 @@
           ],
           "options": [
             "vastu",
-            "ette",
-            "kaasa",
+            "tagasi",
+            "maha",
             "arvesse"
           ],
           "explanation": {
-            "et": "Arvesse võtma tähendab saadud teavet otsustamisel kasutama. Vastu võtma võib tähendada teabe vastuvõtmist, ette võtma millegi tegemise alustamist ja kaasa võtma millegi endaga viimist. Siin on arvamused juba kogutud ja nende põhjal tehakse järgmine plaan.",
-            "ru": "Arvesse võtma — учитывать при принятии решений. Vastu võtma — принять, ette võtma — предпринять, kaasa võtma — взять с собой. Отзывы уже собраны; на их основе составляют следующий план."
+            "et": "Arvesse võtma tähendab saadud teabe kasutamist otsustamisel. Vastu võtma tähendab teabe kättesaamist, mis oli juba toimunud; tagasi võtma tähendab öeldu või antu tühistamist ja maha võtma millegi äravõtmist (nt mütsi) või vähendamist (nt hinda). Tagasisidet kasutati järgmise õppuse kavandamisel.",
+            "ru": "Arvesse võtma — учитывать. Vastu võtma — принимать (отзывы уже были собраны), tagasi võtma — забрать назад, отозвать, maha võtma — снять, сбавить. Отзывы использовали при планировании следующих учений."
           },
           "references": [
             {
@@ -366,29 +354,29 @@
     },
     {
       "id": "i12",
-      "text": "Tormi ajal katkes küla elektrivarustus. Kui parandustööd lõpetati, õnnestus elektriühendus uuesti {{g12}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Et pikk elektrikatkestus ei jätaks hooldekodu ilma soojata, paigaldati sinna generaator, mis {{g12}} varustuskindluse.",
       "gaps": [
         {
           "id": "g12",
           "answers": [
-            "taastada"
+            "tagab"
           ],
           "options": [
-            "taastada",
-            "katkestada",
-            "piirata",
-            "takistada"
+            "tagab",
+            "tõendab",
+            "kinnitab",
+            "kontrollib"
           ],
           "explanation": {
-            "et": "Ühendust taastama tähendab selle uuesti toimima panema pärast katkestust. Katkestama tähendaks ühendust lõpetama, piirama selle ulatust vähendama ja takistama selle toimimist segama. Parandustööde järel sai küla taas elektrit.",
-            "ru": "Ühendust taastama — восстановить соединение или снабжение. Katkestama — прервать, piirama — ограничить, takistama — препятствовать. После ремонта электроснабжение возобновилось."
+            "et": "Varustuskindlust tagama tähendab hoolitsemist selle eest, et elektri- või muu vajalik varustus ei katkeks. Tõendama tähendab millegi õigsuse näitamist, kinnitama heakskiitmist või õigeks tunnistamist ja kontrollima ülevaatamist. Generaator hoiab elektri olemas ka katkestuse ajal.",
+            "ru": "Varustuskindlust tagama — обеспечивать надёжность снабжения. Tõendama — доказывать, kinnitama — подтверждать, утверждать, kontrollima — проверять. Генератор сохраняет электричество и во время отключения."
           },
           "references": [
             {
-              "sonaveeb": "taastama"
+              "sonaveeb": "varustuskindlus"
+            },
+            {
+              "sonaveeb": "tagama"
             }
           ]
         }
