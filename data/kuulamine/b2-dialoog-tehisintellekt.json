@@ -109,8 +109,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kristel andis märkmed tehisintellektile ja sai paari minutiga mustandi.",
-        "ru": "Кристель передала свои заметки ИИ и за пару минут получила черновик."
+        "et": "Kristel andis programmile oma märkmed ja palus neist teksti teha; mustand oli paari minutiga valmis. Kolleegi abist ega eelmise kuu aruandest juttu ei ole.",
+        "ru": "Кристель дала программе свои заметки и попросила сделать из них текст; черновик был готов за пару минут. О помощи коллеги или прошломесячном отчёте речи нет."
       }
     },
     {
@@ -132,31 +132,31 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ta luges kõik läbi ja leidis kaks vale arvu ning ühe sobimatu lõigu.",
-        "ru": "Она всё перечитала и нашла две неверные цифры и абзац не по теме."
+        "et": "Kristel luges mustandi hoolega läbi ja leidis kaks valet arvu ning lõigu, mis ei puudutanud tema osakonda. Ülemusele ta seda kohe ei saatnud ja kolleegile andmisest juttu ei ole.",
+        "ru": "Кристель внимательно прочитала черновик и нашла две неверные цифры и абзац, не касающийся её отдела. Начальнику сразу она его не отправила, а о том, чтобы дать его коллеге, речи нет."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mis teeb Andresele muret?",
+      "prompt": "Mis teeb Andresele andmete puhul muret?",
       "options": [
         {
           "id": "a",
-          "text": "Programm võib aruannete vormistamisel aeglaseks jääda."
+          "text": "Andmed võivad programmis kaduma minna."
         },
         {
           "id": "b",
-          "text": "Programm võib firmale kalliks minna."
+          "text": "Andmete sisestamine võtab liiga palju aega."
         },
         {
           "id": "c",
-          "text": "Klientide andmed võivad lekkida."
+          "text": "Klientide nimed võivad sattuda valedesse kätesse."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Andres küsib, kuhu andmed lähevad, sest aruannetes on klientide nimed ja need ei tohi võõrastele kätte sattuda.",
-        "ru": "Андрес спрашивает, куда уходят данные, ведь в отчётах есть имена клиентов."
+        "et": "Andres küsib, kuhu andmed lähevad, sest aruannetes on klientide nimed. Kristeli sõnul jäävad firmas heakskiidetud programmi kasutamisel andmed ettevõtte serverisse, kuid nimed võtab ta igaks juhuks välja. Andmete kadumisest ega sisestamise ajast juttu ei ole.",
+        "ru": "Андрес спрашивает, куда уходят данные, ведь в отчётах имена клиентов. По словам Кристель, при работе с одобренной в их фирме программой данные остаются на сервере компании, но имена она на всякий случай удаляет. О потере данных или времени на их ввод речи нет."
       }
     },
     {
@@ -165,7 +165,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta tegeleb rohkem inimeste ja lahendustega."
+          "text": "Ta suhtleb rohkem klientidega ja otsib lahendusi."
         },
         {
           "id": "b",
@@ -178,8 +178,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ta räägib rohkem klientidega ja mõtleb välja lahendusi, vormistamise teeb masin.",
-        "ru": "Она больше общается с клиентами и ищет решения, оформление делает программа."
+        "et": "Kristel ütleb, et räägib nüüd rohkem klientidega ja mõtleb välja lahendusi, igava vormistamise teeb masin. Väiksemast töökoormusest või vabast ajast ta ei räägi ja et ta peamiselt vigu parandaks, ta ei ütle.",
+        "ru": "Кристель говорит, что теперь больше общается с клиентами и придумывает решения, а скучное оформление делает машина. О меньшей нагрузке или свободном времени она не говорит и не утверждает, что в основном исправляет ошибки."
       }
     },
     {
@@ -188,7 +188,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Minna koos Kristeliga koolitusele."
+          "text": "Oodata, kuni teised programmi proovivad."
         },
         {
           "id": "b",
@@ -196,13 +196,13 @@
         },
         {
           "id": "c",
-          "text": "Oodata, kuni teised programmi proovivad."
+          "text": "Minna koos Kristeliga koolitusele."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
-        "et": "Kristel kutsub ta reedesele koolitusele ja Andres paneb end kirja.",
-        "ru": "Кристель зовёт его на обучение в пятницу, и Андрес сразу записывается."
+        "et": "Andres otsustab minna reedel koos Kristeliga koolitusele ja paneb end kohe kirja. Andmetest räägitakse koolitusel; eraldi küsida või teisi oodata ta ei kavatse.",
+        "ru": "Андрес решает пойти в пятницу вместе с Кристель на обучение и сразу записывается. О данных расскажут на обучении; отдельно спрашивать или ждать других он не собирается."
       }
     }
   ]

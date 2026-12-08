@@ -7,8 +7,8 @@
     "ru": "Куда уходят деньги?"
   },
   "instruction": {
-    "et": "Kuula finantsnõustaja nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте советы финансового консультанта. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "et": "Kuula finantsnõustaja nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Nõustaja soovitused on harjutuse sisu, mitte isiklik finantsnõuanne.",
+    "ru": "Прослушайте советы финансового консультанта. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Советы консультанта — содержание упражнения, а не личная финансовая консультация."
   },
   "skill": "kuulamine",
   "topic": "raha-ja-majandus",
@@ -87,8 +87,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Esimene samm on kirjutada ühe kuu jooksul üles kõik kulud.",
-        "ru": "Первый шаг — в течение месяца записывать все расходы, даже самые мелкие."
+        "et": "Nõustaja soovitab esimese sammuna kirjutada ühe kuu jooksul üles kõik kulud. Säästukontost räägib ta alles lõpus ja kõigist tellimustest loobuda ta ei soovita, vaid mainib tellimusi, mida keegi enam ei kasuta.",
+        "ru": "Первым шагом консультант советует записывать все расходы в течение месяца. О сберегательном счёте он говорит только в конце, а отказаться от всех подписок не советует, лишь упоминает подписки, которыми никто не пользуется."
       }
     },
     {
@@ -101,7 +101,7 @@
         },
         {
           "id": "b",
-          "text": "Toidu ja transpordi kuludest."
+          "text": "Toidu- ja transpordikuludest."
         },
         {
           "id": "c",
@@ -110,8 +110,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kokkuhoidu tasub alustada kuludest, ilma milleta saab hakkama.",
-        "ru": "Экономить стоит начинать с расходов, без которых можно обойтись."
+        "et": "Kokkuhoidu tasub alustada teisest rühmast ehk kuludest, ilma milleta saab vajaduse korral hakkama. Toit, transport, üür ja laenumakse on nõustaja sõnul kohustuslikud kulud.",
+        "ru": "Экономить стоит начинать со второй группы, то есть с расходов, без которых при необходимости можно обойтись. Еда, транспорт, аренда и платёж по кредиту, по словам консультанта, обязательные расходы."
       }
     },
     {
@@ -124,7 +124,7 @@
         },
         {
           "id": "b",
-          "text": "Et raskel ajal ei peaks laenu võtma."
+          "text": "Et ootamatu kulu korral ei peaks kohe laenu võtma."
         },
         {
           "id": "c",
@@ -133,8 +133,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kui auto läheb katki või keegi jääb töötuks, ei pea kohe laenu võtma.",
-        "ru": "Если сломается машина или кто-то потеряет работу, не придётся сразу брать кредит."
+        "et": "Nõustaja sõnul ei pea puhvri olemasolul kohe laenu võtma, kui näiteks auto läheb katki või keegi jääb töötuks. Puhkusereisist ega laenu kiiremast tagasimaksmisest ta ei räägi.",
+        "ru": "По словам консультанта, при наличии запаса не придётся сразу брать кредит, если, например, сломается машина или кто-то останется без работы. Об отпуске или досрочном погашении кредита он не говорит."
       }
     },
     {
@@ -156,8 +156,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kiirlaenude intressid on kõrged ja võlg võib kiiresti kasvada.",
-        "ru": "Проценты по быстрым кредитам очень высокие, и долг может быстро вырасти."
+        "et": "Nõustaja hoiatab, et kiirlaenude intressid on väga kõrged ja võlg võib kiiresti kasvada. Ta ei nimeta neid heaks lahenduseks ja ütleb, et neid on lihtne saada.",
+        "ru": "Консультант предупреждает, что проценты по быстрым кредитам очень высокие и долг может быстро расти. Хорошим решением он их не называет и говорит, что получить их легко."
       }
     },
     {
@@ -170,17 +170,17 @@
         },
         {
           "id": "b",
-          "text": "Seada sisse automaatne ülekanne kohe pärast palga laekumist."
+          "text": "Panna kõrvale raha, mis kuu lõpus üle jääb."
         },
         {
           "id": "c",
-          "text": "Panna kõrvale see raha, mis kuu lõpus üle jääb."
+          "text": "Kanda osa palgast kohe automaatselt säästudesse."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Püsikorraldus kannab palgapäeval osa rahast kohe säästukontole – mida ei näe, seda ei kuluta.",
-        "ru": "Постоянное платёжное поручение в день зарплаты сразу переводит часть денег на сберегательный счёт: чего не видишь, того не тратишь."
+        "et": "Nõustaja soovitab teha püsikorralduse, mis kannab palgapäeval osa rahast kohe säästukontole. Kuu lõpus ülejäävast rahast ega sularahast kodus ta ei räägi.",
+        "ru": "Консультант советует настроить постоянное поручение, которое в день зарплаты сразу переводит часть денег на сберегательный счёт. Об остатке денег в конце месяца или наличных дома он не говорит."
       }
     }
   ]
