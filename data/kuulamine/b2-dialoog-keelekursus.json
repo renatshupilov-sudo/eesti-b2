@@ -109,8 +109,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ta kardab koosolekul vigu teha ega julge rääkida.",
-        "ru": "Она боится ошибиться на совещании и не решается говорить."
+        "et": "Svetlana saab tööl aru peaaegu kõigest ja B1-eksam on tal tehtud, kuid koosolekul ei julge ta rääkida, sest kardab vigu teha.",
+        "ru": "Светлана понимает на работе почти всё, экзамен B1 у неё сдан, но на совещании она не решается говорить, потому что боится ошибиться."
       }
     },
     {
@@ -132,8 +132,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Järgmine registreerimine on alles märtsis ja ta ei taha nii kaua oodata.",
-        "ru": "Следующая запись только в марте."
+        "et": "Svetlana ütleb, et järgmine registreerimine on alles märtsis ja ta ei taha nii kaua oodata. Algajatest ega töötutest vestluses juttu ei ole: Marko ütleb vaid, et riik pakub kursusi tööealistele ja kohad saavad kiiresti täis.",
+        "ru": "Светлана говорит, что следующая запись только в марте и так долго ждать она не хочет. О начинающих или безработных речи нет: Марко говорит только, что государство предлагает курсы людям трудоспособного возраста и места быстро заканчиваются."
       }
     },
     {
@@ -155,8 +155,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Tööandja võib kursuse kinni maksta, kui keelt on tööks vaja.",
-        "ru": "Работодатель может оплатить курс, если язык нужен для работы."
+        "et": "Marko soovitab küsida, kas tööandja võiks kursuse eest maksta: tema firmas maksti kolleegi kursus kinni, kui too näitas, et vajab keelt tööks. See ei tähenda, et Svetlana tööandja peab nii tegema. Laenust ega odavamast koolist Marko ei räägi.",
+        "ru": "Марко советует спросить, не оплатит ли курс работодатель: в его фирме курс коллеги оплатили, когда тот показал, что язык нужен ему для работы. Это не значит, что работодатель Светланы обязан так сделать. О кредите или более дешёвой школе Марко не говорит."
       }
     },
     {
@@ -178,8 +178,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Loomade varjupaigas pidi ta rääkima ainult eesti keelt.",
-        "ru": "В приюте для животных ему приходилось говорить только по-эстонски."
+        "et": "Marko õppis kõige rohkem loomade varjupaigas vabatahtlikuna: seal ei räägitud temaga vene ega inglise keeles, nii et ta pidi eesti keeles hakkama saama. Tasulisest kursusest ta enda kohta ei räägi ja koor on Svetlana idee.",
+        "ru": "Больше всего Марко выучил, работая волонтёром в приюте для животных: там с ним не говорили ни по-русски, ни по-английски, и ему приходилось справляться по-эстонски. О платном курсе для себя он не говорит, а хор — идея Светланы."
       }
     },
     {
@@ -201,8 +201,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ta räägib ülemusega kursuse eest maksmisest ja otsib koori.",
-        "ru": "Она поговорит с начальником об оплате курса и поищет хор."
+        "et": "Svetlana otsustab rääkida homme ülemusega kursuse eest maksmisest ja otsida endale koori. Märtsini ta oodata ei taha ja varjupaik oli Marko enda kogemus.",
+        "ru": "Светлана решает завтра поговорить с начальником об оплате курса и найти себе хор. Ждать до марта она не хочет, а приют — это личный опыт Марко."
       }
     }
   ]

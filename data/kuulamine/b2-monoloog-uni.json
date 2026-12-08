@@ -7,8 +7,8 @@
     "ru": "Как лучше спать?"
   },
   "instruction": {
-    "et": "Kuula unearsti nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте советы врача-сомнолога. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "et": "Kuula unearsti nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Arsti nõuanded on harjutuse sisu, mitte isiklik meditsiiniline nõuanne.",
+    "ru": "Прослушайте советы врача-сомнолога. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Советы врача — содержание упражнения на понимание, а не личная медицинская консультация."
   },
   "skill": "kuulamine",
   "topic": "tervis",
@@ -86,18 +86,18 @@
         },
         {
           "id": "c",
-          "text": "Ta on päeval pidevalt väsinud."
+          "text": "Tal on päeval pidevalt uni peal."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Pidev unisus päeval on märk unepuudusest.",
-        "ru": "Постоянная сонливость днём — признак недосыпа."
+        "et": "Arsti sõnul magab inimene tõenäoliselt liiga vähe, kui tal on ärkamiseks vaja mitut äratuskella ja ta on päeval pidevalt unine. Unenägudest arst ei räägi ja ilma äratuskellata ärkamist ta unepuuduse märgina ei nimeta.",
+        "ru": "По словам врача, человек, вероятно, спит слишком мало, если ему нужно несколько будильников и днём он постоянно сонный. О сновидениях врач не говорит, а пробуждение без будильника признаком недосыпа не называет."
       }
     },
     {
       "id": "q2",
-      "prompt": "Miks ei tasu nädalavahetusel kaua magada?",
+      "prompt": "Mida ütleb arst nädalavahetusel lõunani magamise kohta?",
       "options": [
         {
           "id": "a",
@@ -114,17 +114,17 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Pühapäeva õhtul on raske uinuda ja esmaspäev algab raskelt.",
-        "ru": "В воскресенье вечером трудно уснуть, а понедельник начинается тяжело."
+        "et": "Arsti sõnul on pärast lõunani magamist pühapäeva õhtul raske uinuda ja esmaspäeva hommik on veelgi raskem ehk unerütm läheb sassi. Päeva lühenemisest ega peavalust ta ei räägi.",
+        "ru": "По словам врача, если спать до обеда, в воскресенье вечером трудно уснуть, а утро понедельника ещё тяжелее, то есть ритм сна сбивается. О том, что день становится короче, или о головной боли он не говорит."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mida soovitatakse teha tund enne magamaminekut?",
+      "prompt": "Mida soovitab arst teha vähemalt tund enne magamaminekut?",
       "options": [
         {
           "id": "a",
-          "text": "Panna ekraanid kõrvale."
+          "text": "Panna ekraaniga seadmed kõrvale."
         },
         {
           "id": "b",
@@ -137,8 +137,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ekraanide sinine valgus annab ajule märku, et on päev.",
-        "ru": "Синий свет экранов сигнализирует мозгу, что ещё день."
+        "et": "Arst soovitab panna telefon ja arvuti ära vähemalt tund enne magamaminekut, sest ekraanide sinine valgus annab ajule märku, et on veel päev. Trennist ega soojast piimast ta ei räägi.",
+        "ru": "Врач советует убрать телефон и компьютер как минимум за час до сна, потому что синий свет экранов сигнализирует мозгу, что ещё день. О тренировке или тёплом молоке он не говорит."
       }
     },
     {
@@ -160,13 +160,13 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Alkoholi mõjul on uni katkendlik ja pinnapealne.",
-        "ru": "Под действием алкоголя сон прерывистый и поверхностный."
+        "et": "Arsti sõnul jääb inimene alkoholi mõjul küll kiiremini magama, kuid uni on katkendlik ja pinnapealne. Kiirem uinumine ei tähenda paremat und, seega on valed nii väide, et vein parandab und, kui ka see, et alkohol und ei mõjuta.",
+        "ru": "По словам врача, под действием алкоголя человек засыпает быстрее, но сон прерывистый и поверхностный. Быстрое засыпание не означает лучший сон, поэтому неверны и утверждение, что вино улучшает сон, и то, что алкоголь на сон не влияет."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mida teha, kui uni ei tule?",
+      "prompt": "Mida soovitab arst teha, kui poole tunni jooksul ei õnnestu uinuda?",
       "options": [
         {
           "id": "a",
@@ -174,7 +174,7 @@
         },
         {
           "id": "b",
-          "text": "Jääda voodisse ja oodata rahulikult, kuni uni tuleb."
+          "text": "Jääda voodisse ja oodata, kuni uni tuleb."
         },
         {
           "id": "c",
@@ -183,8 +183,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kui pool tundi und ei tule, tuleb tõusta, minna teise tuppa ja teha midagi rahulikku.",
-        "ru": "Если сон не приходит полчаса, нужно встать, перейти в другую комнату и заняться чем-то спокойным."
+        "et": "Arst soovitab tõusta, minna teise tuppa ja teha midagi rahulikku, näiteks lugeda paberraamatut. Voodisse lamama jääda ta ei soovita ja unerohust arst ei räägi.",
+        "ru": "Врач советует встать, перейти в другую комнату и заняться чем-то спокойным, например почитать бумажную книгу. Оставаться лежать в постели он не советует, а о снотворном в этой лекции речи нет."
       }
     }
   ]
