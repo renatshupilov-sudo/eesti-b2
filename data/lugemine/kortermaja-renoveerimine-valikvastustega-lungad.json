@@ -1,6 +1,6 @@
 {
   "id": "kortermaja-renoveerimine-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kortermaja soojustamine: otsus ühiselt",
@@ -87,8 +87,8 @@
             "ehitamata"
           ],
           "explanation": {
-            "et": "Soojustamata sein on ilma soojusisolatsioonita ja laseb soojust läbi. Värvimata sein ei mõjuta soojuskadu, lammutamata ja ehitamata ei sobi olemasoleva maja seinte kohta.",
-            "ru": "Soojustamata — неутеплённый; värvimata (неокрашенный) на теплопотери не влияет, lammutamata и ehitamata не подходят по смыслу."
+            "et": "Soojustamata sein on ilma soojusisolatsioonita. Auditis kirjeldatud soojuskadu seostatakse siin isolatsiooni puudumise ja vanade akendega; värvimata ei tähenda soojustamata, lammutamata ja ehitamata ei väljenda seda puudust.",
+            "ru": "Soojustamata — неутеплённый. В описанном аудите потери связаны с отсутствием утепления и старыми окнами; värvimata означает неокрашенный, lammutamata — неснесённый, ehitamata — непостроенный."
           },
           "references": [
             {
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Renoveerimise hind osutus aga suuremaks, kui paljud olid oodanud. Juhatus pidi seetõttu {{g4}} laenu, mille tagasimaksmiseks tõuseks iga korteri igakuine makse. Osa elanikke, eriti pensionärid, kartsid, et nad ei suuda suuremat makset {{g5}}. Juhatus ei tahtnud otsusega {{g6}} ja korraldas mitu infokoosolekut, kus arhitekt ja pangaesindaja vastasid elanike küsimustele.",
+      "text": "Renoveerimise hind osutus aga suuremaks, kui paljud olid oodanud. Renoveerimise rahastamiseks tuleks ühistul seetõttu {{g4}} laenu, mille tagasimaksmine suurendaks iga korteri igakuist makset. Osa elanikke, eriti pensionärid, kartsid, et nad ei suuda suuremat makset {{g5}}. Juhatus ei tahtnud otsusega {{g6}} ja korraldas mitu infokoosolekut, kus arhitekt ja pangaesindaja vastasid elanike küsimustele.",
       "gaps": [
         {
           "id": "g4",
@@ -109,13 +109,13 @@
           ],
           "options": [
             "andma",
-            "laenama",
+            "pikendama",
             "võtma",
             "tasuma"
           ],
           "explanation": {
-            "et": "Laenu võtma tähendab pangalt raha laenuks saama; seda tuleb hiljem tagasi maksta. Laenu andma teeb pank, laenu laenama on tautoloogia ja laenu tasuma tähendaks juba võetud laenu maksmist.",
-            "ru": "Laenu võtma — брать кредит; andma — даёт банк, laenama laenu — тавтология, tasuma — погашать уже взятый кредит."
+            "et": "Laenu võtma tähendab raha laenuks saama. Andma tähendaks laenu väljastamist, pikendama juba olemasoleva laenu tähtaja muutmist ning tasuma selle tagasimaksmist. Siin on alles vaja rahastust leida.",
+            "ru": "Laenu võtma — брать кредит. Andma — выдавать кредит, pikendama — продлевать уже существующий кредит, tasuma — погашать его. Здесь финансирование ещё нужно найти."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Koosolekutel selgus, et riik toetab energiatõhususe parandamist, kui hoone vastab teatud {{g7}}. Toetus võis katta kuni kolmandiku kogumaksumusest. Võimalus toetust saada {{g8}} elanike kartusi märgatavalt. Lõpuks hääletas üldkoosolekul renoveerimise {{g9}} ligi kolm neljandikku korteriomanikest. Toetuse taotlemisel aitas ühistut energiaaudiitor, sest dokumente oli palju ja tähtaeg lühike.",
+      "text": "Koosolekutel selgus, et kavandatud toetusmeetme järgi võis ühistu saada abi, kui hoone vastas teatud {{g7}}. Toetus võis katta kuni kolmandiku kogumaksumusest. Võimalus toetust saada {{g8}} elanike kartusi märgatavalt. Lõpuks hääletas üldkoosolekul renoveerimise {{g9}} ligi kolm neljandikku korteriomanikest. Toetuse taotlemisel aitas ühistut energiaaudiitor, sest dokumente oli palju ja tähtaeg lühike.",
       "gaps": [
         {
           "id": "g7",
@@ -204,8 +204,8 @@
             "kordas"
           ],
           "explanation": {
-            "et": "Toetus muutis renoveerimise odavamaks ja seetõttu vähendas kartusi. Suurendama on loogiliselt vastupidine, jagama ja kordama ei sobi sõnaga kartusi selles tähenduses.",
-            "ru": "Поддержка удешевила ремонт и уменьшила опасения; suurendama противоречит логике."
+            "et": "Võimalik toetus tähendas väiksemat laenuvajadust, mistõttu vähenesid elanike kartused. Suurendama väljendab vastupidist; jagama tähendaks teistega jagamist ja kordama sama uuesti väljendamist.",
+            "ru": "Возможная субсидия означала меньшую потребность в кредите, поэтому опасения уменьшились. Suurendama — увеличивать, jagama — делиться, kordama — повторять; эти значения здесь не подходят."
           },
           "references": [
             {
@@ -238,7 +238,7 @@
     },
     {
       "id": "p4",
-      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Iga nädala ajakava pandi trepikojas teadetetahvlile üles, et elanikud teaksid, millal on oodata kõige rohkem müra. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui kõik elanike {{g12}} olid ära kuulatud. Järgmisena kavatseb ühistu korda teha ka maja ümbruse ja rajada hoovi jalgrattahoidla.",
+      "text": "Ehitustööd algasid järgmisel kevadel ja kestsid peaaegu kaks aastat. Elanikud pidid sel ajal taluma müra ja tolmu, kuid ehitaja püüdis kõige mürarikkamad tööd {{g10}} päevasele ajale. Iga nädala ajakava pandi trepikojas teadetetahvlile üles, et elanikud teaksid, millal on oodata kõige rohkem müra. Esimesel talvel pärast renoveerimist olid küttearved ligikaudu poole võrra väiksemad ning korterites püsis ühtlane {{g11}}. Juhatuse esimehe sõnul oli kõige olulisem see, et otsus tehti alles siis, kui kõik elanike {{g12}} olid ära kuulatud. Järgmisena kavatseb ühistu korda teha ka maja ümbruse ja rajada hoovi jalgrattahoidla.",
       "gaps": [
         {
           "id": "g10",
@@ -299,7 +299,10 @@
           },
           "references": [
             {
-              "sonaveeb": "esitama"
+              "sonaveeb": "mure"
+            },
+            {
+              "sonaveeb": "ära kuulama"
             }
           ]
         }
