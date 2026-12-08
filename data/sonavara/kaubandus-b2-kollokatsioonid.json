@@ -1,0 +1,395 @@
+{
+  "id": "kaubandus-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: kaubandus ja ostlemine",
+    "ru": "Словосочетания B2: торговля и покупки"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "kaubandus",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Tarbijal on õigus e-poest ostetud kaup 14 päeva jooksul pärast kättesaamist põhjust nimetamata {{g1}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "tagastada"
+          ],
+          "options": [
+            "taastada",
+            "tagastada",
+            "tagada",
+            "tõestada"
+          ],
+          "explanation": {
+            "et": "Kaupa tagastama = müüjale tagasi andma (e-ostu puhul on tarbijal 14-päevane taganemisõigus). Taastama tähendab endisel kujul tagasi toomist, tagama kindlustamist, tõestama väite kinnitamist.",
+            "ru": "Kaupa tagastama — вернуть товар (при покупке в интернете у потребителя есть 14 дней на отказ от договора). Taastama — восстанавливать, tagama — обеспечивать, tõestama — доказывать."
+          },
+          "references": [
+            {
+              "sonaveeb": "tagastama"
+            },
+            {
+              "sonaveeb": "tagama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Poes on praegu suur {{g2}}: kõik talveriided on poole hinnaga.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "allahindlus"
+          ],
+          "options": [
+            "allakäik",
+            "allahindlus",
+            "alandus",
+            "allkiri"
+          ],
+          "explanation": {
+            "et": "Allahindlus = müügikampaania, kus hinnad on alandatud. Alandus võib küll tähendada ka hinna alandamist (hinnaalandus), aga müügikampaania kohta öeldakse allahindlus; allakäik on halvenemine, allkiri on nimi dokumendil.",
+            "ru": "Allahindlus — распродажа, скидки. Alandus тоже может означать снижение (hinnaalandus), но о распродаже говорят allahindlus; allakäik — упадок, allkiri — подпись."
+          },
+          "references": [
+            {
+              "sonaveeb": "allahindlus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Klient {{g3}} ostu eest pangakaardiga.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "tasus"
+          ],
+          "options": [
+            "kulutas",
+            "hindas",
+            "tasus",
+            "kandis"
+          ],
+          "explanation": {
+            "et": "Millegi eest tasuma = maksma. Kulutama, hindama ja kandma ei anna „eest“-konstruktsiooniga maksmise tähendust.",
+            "ru": "Tasuma (millegi eest) — платить. Kulutama, hindama, kandma с «eest» значения оплаты не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "tasuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Tootel on kaheaastane {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "garantii"
+          ],
+          "options": [
+            "kviitung",
+            "pakend",
+            "kassa",
+            "garantii"
+          ],
+          "explanation": {
+            "et": "Garantii = müüja või tootja kohustus vigane toode parandada või asendada; sellel on kestus. Kviitung, pakend ja kassa ei ole „kaheaastased“.",
+            "ru": "Garantii — гарантия (с указанием срока). Kviitung (чек), pakend (упаковка), kassa (касса) не бывают «двухлетними»."
+          },
+          "references": [
+            {
+              "sonaveeb": "garantii"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Hindade tõusu tõttu on inimeste {{g5}} vähenenud.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "ostujõud"
+          ],
+          "options": [
+            "ostujõud",
+            "ostukeskus",
+            "ostutšekk",
+            "ostunimekiri"
+          ],
+          "explanation": {
+            "et": "Ostujõud = see, kui palju saab oma rahaga osta. Ostukeskus, ostutšekk ja ostunimekiri ei vähene hindade tõusu tõttu.",
+            "ru": "Ostujõud — покупательная способность. Ostukeskus, ostutšekk, ostunimekiri от роста цен не уменьшаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "ostujõud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Pood pakub üle 50-euroste ostude puhul tasuta {{g6}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "kojuvedu"
+          ],
+          "options": [
+            "kojuveos",
+            "kojuvedu",
+            "kojuveoga",
+            "kojuveost"
+          ],
+          "explanation": {
+            "et": "Üldist või püsivat teenust esitatakse pakkuma juures tavaliselt osastavaga: pakub tasuta kojuvedu. Kojuveos, kojuveoga ja kojuveost ei sobi sihitiseks.",
+            "ru": "Об общей или постоянной услуге с pakkuma обычно говорят в партитиве: pakub tasuta kojuvedu. Kojuveos, kojuveoga, kojuveost не могут быть дополнением."
+          },
+          "references": [
+            {
+              "sonaveeb": "pakkuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Klienditeenindaja võttis kaebuse {{g7}} ja lubas probleemi lahendada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "vastu"
+          ],
+          "options": [
+            "maha",
+            "vastu",
+            "välja",
+            "alla"
+          ],
+          "explanation": {
+            "et": "Kaebust vastu võtma on kindel ühend. Maha võtma tähendaks kaebuse tagasivõtmist (seda teeb kaebaja, mitte teenindaja); välja ja alla ei anna siin sobivat tähendust.",
+            "ru": "Kaebust vastu võtma — принять жалобу. Maha võtma — отозвать жалобу (это делает заявитель, а не сотрудник); välja и alla здесь не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastu võtma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "E-poes saab tellimuse {{g8}} seni, kuni kaupa pole veel välja saadetud.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "tühistada"
+          ],
+          "options": [
+            "tühjendada",
+            "tühistada",
+            "loobuda",
+            "keelduda"
+          ],
+          "explanation": {
+            "et": "Tellimust tühistama = kehtetuks muutma. Loobuma ja keelduma nõuavad seestütlevat (tellimusest loobuda), tühjendama käib anuma kohta.",
+            "ru": "Tellimust tühistama — отменить заказ. Loobuma и keelduma требуют элатива (tellimusest loobuda), tühjendama — опорожнять ёмкость."
+          },
+          "references": [
+            {
+              "sonaveeb": "tühistama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Turul saab müüjaga hinna üle {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "kaubelda"
+          ],
+          "options": [
+            "kaubitseda",
+            "kaubelda",
+            "kaevata",
+            "kasvatada"
+          ],
+          "explanation": {
+            "et": "Hinna üle kauplema = hinda alla saada püüdma (ka tingima). Kaubitsema tähendab (pisi)kaupa müümist, tingimise tähendust tal ei ole; kaevama ja kasvatama ei sobi.",
+            "ru": "Kauplema (hinna üle) — торговаться. Kaubitsema — приторговывать, значения «торговаться» у него нет; kaevama и kasvatama не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "kauplema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Kauplus on pühapäeviti {{g10}} kella kümnest kuueni.",
+      "grammar": [
+        "kesksonad"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "avatud"
+          ],
+          "options": [
+            "avanenud",
+            "avav",
+            "avatud",
+            "avama"
+          ],
+          "explanation": {
+            "et": "Lahtiolekust räägitakse tud-kesksõnaga: pood on avatud. Avanenud tähendab iseeneslikku avanemist, avav on tegev kesksõna, avama on tegevusnimi.",
+            "ru": "О режиме работы говорят с причастием на -tud: pood on avatud. Avanenud — открывшийся сам, avav — действительное причастие, avama — ma-инфинитив."
+          },
+          "references": [
+            {
+              "sonaveeb": "avatud"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Ostukorvi {{g11}} tõusis eelmisel aastal kümme protsenti.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "hind"
+          ],
+          "options": [
+            "hinda",
+            "hind",
+            "hinnaga",
+            "hinnas"
+          ],
+          "explanation": {
+            "et": "Lause alus on nimetavas: ostukorvi hind tõusis.",
+            "ru": "Подлежащее стоит в номинативе: ostukorvi hind tõusis."
+          },
+          "references": [
+            {
+              "sonaveeb": "hind"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kliendikaardiga saab kõigilt toodetelt kümme protsenti {{g12}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "soodustust"
+          ],
+          "options": [
+            "soodustus",
+            "soodustust",
+            "soodustusega",
+            "soodustuseks"
+          ],
+          "explanation": {
+            "et": "Hulgaväljendi (kümme protsenti) järel on ainesõna osastavas, nagu kilo suhkrut: kümme protsenti soodustust.",
+            "ru": "После количественного выражения существительное в партитиве: kümme protsenti soodustust."
+          },
+          "references": [
+            {
+              "sonaveeb": "soodustus"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
