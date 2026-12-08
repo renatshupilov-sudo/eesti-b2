@@ -30,9 +30,9 @@
             "tehes"
           ],
           "options": [
-            "tehes",
             "tegemata",
             "tegemaks",
+            "tehes",
             "tehtud"
           ],
           "explanation": {
@@ -60,8 +60,8 @@
             "võrreldes"
           ],
           "options": [
-            "võrdlemata",
             "võrreldes",
+            "võrdlemata",
             "võrdlemaks",
             "võrreldud"
           ],
@@ -92,8 +92,8 @@
           "options": [
             "kasutamata",
             "kasutamaks",
-            "kasutades",
-            "kasutatud"
+            "kasutatud",
+            "kasutades"
           ],
           "explanation": {
             "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid. des-vorm väljendab siin selgitamise viisi. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
@@ -121,9 +121,9 @@
           ],
           "options": [
             "kontrollides",
+            "kontrollimata",
             "kontrollimaks",
-            "kontrollitud",
-            "kontrollimata"
+            "kontrollitud"
           ],
           "explanation": {
             "et": "Fakte kontrollimata = ilma et toimetaja oleks fakte kontrollinud. Vajalik tegevus jäi tegemata. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
@@ -150,8 +150,8 @@
             "küsimata"
           ],
           "options": [
-            "küsimata",
             "küsides",
+            "küsimata",
             "küsimaks",
             "küsitud"
           ],
@@ -181,9 +181,9 @@
           ],
           "options": [
             "arvestades",
-            "arvestamata",
             "arvestamaks",
-            "arvestatud"
+            "arvestatud",
+            "arvestamata"
           ],
           "explanation": {
             "et": "Kuludega arvestamata = ilma et komisjon oleks kuludega arvestanud. Puudujääk on selle tagajärg. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
@@ -210,9 +210,9 @@
             "Säästmaks"
           ],
           "options": [
+            "Säästmaks",
             "Säästes",
             "Säästmata",
-            "Säästmaks",
             "Säästetud"
           ],
           "explanation": {
@@ -242,8 +242,8 @@
           "options": [
             "Vähendades",
             "Vähendamata",
-            "Vähendatud",
-            "Vähendamaks"
+            "Vähendamaks",
+            "Vähendatud"
           ],
           "explanation": {
             "et": "Vähendamaks liikluskoormust = selleks, et linn vähendaks liikluskoormust. Uus liin on kavandatud vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et liikluskoormust vähendada“ või „liikluskoormuse vähendamiseks“. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
@@ -270,10 +270,10 @@
             "Tagamaks"
           ],
           "options": [
-            "Tagamaks",
             "Tagades",
             "Tagamata",
-            "Tagatud"
+            "Tagatud",
+            "Tagamaks"
           ],
           "explanation": {
             "et": "Tagamaks väljendab eesmärki: kool kavatseb avada digikeskkonna selleks, et kõigil õpilastel oleks võrdne juurdepääs õppematerjalidele. Tagades kirjeldaks viisi või samaaegset tegevust, tagamata tegemata tegevust ning tagatud on tud-kesksõna. Vabamas tekstis sobib ka „et tagada võrdne juurdepääs“.",
@@ -301,8 +301,8 @@
           ],
           "options": [
             "aruannet lugedes ilmnes arvutusviga.",
-            "aruannet lugedes märkas analüütik arvutusviga.",
             "aruannet lugedes osutus arvutus valeks.",
+            "aruannet lugedes märkas analüütik arvutusviga.",
             "aruannet lugedes tekkis arvutusviga."
           ],
           "explanation": {
@@ -331,8 +331,8 @@
           ],
           "options": [
             "muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
-            "muuseumi külastades avanes uus näitus.",
             "muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
+            "muuseumi külastades avanes uus näitus.",
             "muuseumi külastades jäi näituseuks suletuks."
           ],
           "explanation": {
@@ -360,10 +360,10 @@
             "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
           ],
           "options": [
+            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada.",
             "eelarvet koostades selgus rahapuudus.",
             "eelarvet koostades kasvasid hinnad.",
-            "eelarvet koostades muutus projekti tähtaeg.",
-            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
+            "eelarvet koostades muutus projekti tähtaeg."
           ],
           "explanation": {
             "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit.",
