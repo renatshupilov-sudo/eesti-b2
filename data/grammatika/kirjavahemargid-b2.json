@@ -1,0 +1,368 @@
+{
+  "id": "kirjavahemargid-b2",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Koma: kõrvallaused ja sidesõnad",
+    "ru": "Запятая: придаточные и союзы"
+  },
+  "instruction": {
+    "et": "Vali lause, milles komad on õigesti. Laused erinevad ainult komade poolest.",
+    "ru": "Выберите предложение с правильными запятыми. Предложения отличаются только запятыми."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "kirjavahemargid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma ei teadnud et koosolek oli edasi lükatud, ja jõudsin kohale liiga vara."
+        },
+        {
+          "id": "b",
+          "text": "Ma ei teadnud, et koosolek oli edasi lükatud ja jõudsin kohale liiga vara."
+        },
+        {
+          "id": "c",
+          "text": "Ma ei teadnud, et koosolek oli edasi lükatud, ja jõudsin kohale liiga vara."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kõrvallause eraldatakse mõlemalt poolt. Kui pealause jätkub pärast kõrvallauset sidesõnaga „ja“, pannakse kõrvallause lõppu koma ka „ja“ ette. Sama kehtib „ning“, „ega“ ja „või“ puhul.",
+        "ru": "Придаточное выделяется с обеих сторон. Если главное продолжается после придаточного союзом «ja», запятая в конце придаточного ставится и перед «ja». То же верно для «ning», «ega» и «või»."
+      },
+      "references": [
+        {
+          "sonaveeb": "koma"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vihma sadas terve päeva ja matk jäi ära."
+        },
+        {
+          "id": "b",
+          "text": "Vihma sadas terve päeva, ja matk jäi ära."
+        },
+        {
+          "id": "c",
+          "text": "Vihma sadas, terve päeva ja matk jäi ära."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kaht osalauset ühendava „ja“ ette koma ei panda. Koma tuleb sinna ainult siis, kui see lõpetab vahele jääva kõrvallause või lisandi (vrd esimene ülesanne).",
+        "ru": "Перед «ja», соединяющим две части сложносочинённого предложения, запятая не ставится. Она нужна, только если закрывает стоящее перед «ja» придаточное или приложение (ср. первое задание)."
+      },
+      "references": [
+        {
+          "sonaveeb": "ja"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eksam oli raskem kui ma arvasin."
+        },
+        {
+          "id": "b",
+          "text": "Eksam oli raskem, kui ma arvasin."
+        },
+        {
+          "id": "c",
+          "text": "Eksam oli, raskem kui ma arvasin."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kui võrdluses on „kui“ järel öeldis (arvasin), on see kõrvallause ja selle ette käib koma.",
+        "ru": "Если в сравнении после «kui» есть сказуемое (arvasin), это придаточное, и перед ним ставится запятая."
+      },
+      "references": [
+        {
+          "sonaveeb": "kui"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tänavune talv oli palju soojem, kui mullune."
+        },
+        {
+          "id": "b",
+          "text": "Tänavune talv oli palju soojem kui mullune."
+        },
+        {
+          "id": "c",
+          "text": "Tänavune talv oli, palju soojem kui mullune."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Võrdluses ilma öeldiseta (soojem kui mullune) „kui“ ette koma ei panda.",
+        "ru": "В сравнении без сказуемого (soojem kui mullune) запятая перед «kui» не ставится."
+      },
+      "references": [
+        {
+          "sonaveeb": "kui"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raamat, mille sa mulle laenasid oli väga põnev."
+        },
+        {
+          "id": "b",
+          "text": "Raamat mille sa mulle laenasid, oli väga põnev."
+        },
+        {
+          "id": "c",
+          "text": "Raamat, mille sa mulle laenasid, oli väga põnev."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lause keskele paigutatud kõrvallause eraldatakse komadega mõlemalt poolt.",
+        "ru": "Придаточное в середине предложения выделяется запятыми с обеих сторон."
+      },
+      "references": [
+        {
+          "sonaveeb": "koma"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta ei tulnud mitte bussiga, vaid rongiga."
+        },
+        {
+          "id": "b",
+          "text": "Ta ei tulnud mitte bussiga vaid rongiga."
+        },
+        {
+          "id": "c",
+          "text": "Ta ei tulnud mitte, bussiga vaid rongiga."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Vastandava sidesõna (aga, kuid, ent, vaid) ette pannakse koma ka siis, kui see ühendab lauseliikmeid.",
+        "ru": "Перед противительным союзом (aga, kuid, ent, vaid) ставится запятая, даже если он соединяет члены предложения."
+      },
+      "references": [
+        {
+          "sonaveeb": "vaid"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõik läks nii nagu me olime plaaninud."
+        },
+        {
+          "id": "b",
+          "text": "Kõik läks nii, nagu me olime plaaninud."
+        },
+        {
+          "id": "c",
+          "text": "Kõik läks nii nagu, me olime plaaninud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kui nagu-tarindis on öeldis (olime plaaninud), on see kõrvallause ja selle ette käib koma. Pealause sõna „nii“ jääb koma ette.",
+        "ru": "Если в конструкции с nagu есть сказуемое (olime plaaninud), это придаточное, и перед ним нужна запятая. Слово «nii» из главного предложения остаётся перед запятой."
+      },
+      "references": [
+        {
+          "sonaveeb": "nagu"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta lubas, et helistab, ja saadab dokumendid."
+        },
+        {
+          "id": "b",
+          "text": "Ta lubas et helistab ja saadab dokumendid."
+        },
+        {
+          "id": "c",
+          "text": "Ta lubas, et helistab ja saadab dokumendid."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "„Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda. Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“",
+        "ru": "Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна. Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.»"
+      },
+      "references": [
+        {
+          "sonaveeb": "ja"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tartu, Eesti vanim ülikoolilinn, asub Emajõe ääres."
+        },
+        {
+          "id": "b",
+          "text": "Tartu, Eesti vanim ülikoolilinn asub Emajõe ääres."
+        },
+        {
+          "id": "c",
+          "text": "Tartu Eesti vanim ülikoolilinn, asub Emajõe ääres."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Nimisõna järel olev lisand (Eesti vanim ülikoolilinn) eraldatakse lause keskel komadega mõlemalt poolt.",
+        "ru": "Приложение после существительного (Eesti vanim ülikoolilinn) в середине предложения выделяется запятыми с обеих сторон."
+      },
+      "references": [
+        {
+          "sonaveeb": "lisand"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta läks varakult magama et hommikul puhanuna tööle minna."
+        },
+        {
+          "id": "b",
+          "text": "Ta läks varakult magama, et hommikul puhanuna tööle minna."
+        },
+        {
+          "id": "c",
+          "text": "Ta läks varakult, magama et hommikul puhanuna tööle minna."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "„Et“ ette pannakse koma ka siis, kui sellele järgneb da-tegevusnimi (et … minna).",
+        "ru": "Перед «et» ставится запятая и тогда, когда за ним следует da-инфинитив (et … minna)."
+      },
+      "references": [
+        {
+          "sonaveeb": "et"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kursus sobib nii algajatele, kui ka edasijõudnutele."
+        },
+        {
+          "id": "b",
+          "text": "Kursus sobib, nii algajatele kui ka edasijõudnutele."
+        },
+        {
+          "id": "c",
+          "text": "Kursus sobib nii algajatele kui ka edasijõudnutele."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Paarissidesõna „nii … kui ka“ ühendab lauseliikmeid ja koma selle osade vahele ei panda.",
+        "ru": "Парный союз «nii … kui ka» соединяет члены предложения, запятая между его частями не ставится."
+      },
+      "references": [
+        {
+          "sonaveeb": "kui"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "prompt": "Millises lauses on komad õigesti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arve saab tasuda kas sularahas või pangakaardiga."
+        },
+        {
+          "id": "b",
+          "text": "Arve saab tasuda kas sularahas, või pangakaardiga."
+        },
+        {
+          "id": "c",
+          "text": "Arve saab tasuda kas sularahas või, pangakaardiga."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Paarissidesõna „kas … või“ ühendab siin lauseliikmeid, seega koma ei panda.",
+        "ru": "Парный союз «kas … või» здесь соединяет члены предложения, поэтому запятая не ставится."
+      },
+      "references": [
+        {
+          "sonaveeb": "või"
+        }
+      ]
+    }
+  ]
+}
