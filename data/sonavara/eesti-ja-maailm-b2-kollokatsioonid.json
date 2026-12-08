@@ -1,0 +1,398 @@
+{
+  "id": "eesti-ja-maailm-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: Eesti ja maailm",
+    "ru": "Словосочетания B2: Эстония и мир"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "eesti-ja-maailm",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Eesti {{g1}} Euroopa Liiduga 2004. aastal.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "ühines"
+          ],
+          "options": [
+            "ühendas",
+            "ühines",
+            "ühtlustas",
+            "ühildus"
+          ],
+          "explanation": {
+            "et": "Millegagi ühinema = liikmeks astuma, liituma. Ühendama nõuab sihitist (ühendas kaks osa), ühtlustama tähendab ühesuguseks tegemist, ühilduma sobivust (ühildub süsteemiga).",
+            "ru": "Ühinema (с чем-то) — присоединиться, вступить. Ühendama — соединять (требует дополнения), ühtlustama — унифицировать, ühilduma — быть совместимым."
+          },
+          "references": [
+            {
+              "sonaveeb": "ühinema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Naaberriigid {{g2}} piiriülese koostöö lepingu.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "sõlmisid"
+          ],
+          "options": [
+            "sidusid",
+            "köitsid",
+            "sõlmisid",
+            "panid"
+          ],
+          "explanation": {
+            "et": "Lepingut sõlmima = lepingu ametlikult kokku leppima ja allkirjastama. Siduma = nööriga kinni panema (ülekantult ka „end lepinguga siduma“), köitma = raamatut või tähelepanu köitma; lepingut nendega ei sõlmita ja lepingut panema ei öelda.",
+            "ru": "Lepingut sõlmima — заключить договор. Siduma (связывать) и köitma (переплетать) в прямом значении относятся к верёвке или книге; договор ими не заключают, а «lepingut panema» не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "sõlmima"
+            },
+            {
+              "sonaveeb": "leping"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Teise maailmasõja ajal läksid kümned tuhanded eestlased {{g3}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "pagulusse"
+          ],
+          "options": [
+            "paguluses",
+            "pagulusse",
+            "pagulusest",
+            "pagulust"
+          ],
+          "explanation": {
+            "et": "Kuhu? – pagulusse minema (sisseütlev). Paguluses elama (kus?), pagulusest naasma (kust?).",
+            "ru": "Куда? — pagulusse minema (иллатив): уехать в эмиграцию (изгнание). Paguluses elama (где?), pagulusest naasma (откуда?)."
+          },
+          "references": [
+            {
+              "sonaveeb": "pagulus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Välismaal elavad Eesti kodanikud saavad Riigikogu valimistel hääletada välisesinduses, {{g4}} teel või elektrooniliselt.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "posti"
+          ],
+          "options": [
+            "ümbriku",
+            "posti",
+            "paki",
+            "saadetise"
+          ],
+          "explanation": {
+            "et": "Posti teel = postiga saates. Ümbriku, paki ja saadetise teel ei ole püsiväljendid.",
+            "ru": "Posti teel — по почте. Ümbriku, paki и saadetise teel устойчивыми выражениями не являются."
+          },
+          "references": [
+            {
+              "sonaveeb": "post"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Uued sanktsioonid {{g5}} jõusse eelmisel kuul.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "astusid"
+          ],
+          "options": [
+            "läksid",
+            "tulid",
+            "said",
+            "astusid"
+          ],
+          "explanation": {
+            "et": "Jõusse astuma = kehtima hakkama (ka jõustuma). Jõusse minema, tulema ja saama ei ole normikohased ühendid.",
+            "ru": "Jõusse astuma — вступить в силу (также jõustuma). Minema, tulema и saama с «jõusse» в норме не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "jõud"
+            },
+            {
+              "sonaveeb": "jõustuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Eesti on alates 1991. aastast ÜRO {{g6}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "liikmesriik"
+          ],
+          "options": [
+            "liitriik",
+            "liikmesriik",
+            "osariik",
+            "emariik"
+          ],
+          "explanation": {
+            "et": "Liikmesriik = organisatsiooni liikmeks olev riik. Liitriik on föderatsioon, osariik föderatsiooni osa (nt USA osariik), emariik on riik oma kolooniate suhtes.",
+            "ru": "Liikmesriik — государство-член. Liitriik — федерация, osariik — штат (часть федерации), emariik — метрополия."
+          },
+          "references": [
+            {
+              "sonaveeb": "liikmesriik"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Eestisse tagasipöördujatele {{g7}} riik tasuta keelekursusi ja nõustamist.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "pakub"
+          ],
+          "options": [
+            "maksab",
+            "pakub",
+            "laenab",
+            "müüb"
+          ],
+          "explanation": {
+            "et": "Kursusi pakkuma = võimaldama. Tasuta kursusi ei saa müüa ega laenata; maksma vajaks teist ehitust (maksab kursuste eest).",
+            "ru": "Kursusi pakkuma — предлагать курсы. Бесплатные курсы нельзя продать (müüma) или дать взаймы (laenama); maksma требует другой конструкции (maksab kursuste eest)."
+          },
+          "references": [
+            {
+              "sonaveeb": "pakkuma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Eesti iseseisvus kuulutati {{g8}} 24. veebruaril 1918.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "välja"
+          ],
+          "options": [
+            "üles",
+            "välja",
+            "ette",
+            "läbi"
+          ],
+          "explanation": {
+            "et": "Iseseisvust välja kuulutama = ametlikult teatama. Üles kuulutama ei ole selles tähenduses kasutusel, ette kuulutama tulevikku ennustama, läbi kuulutama ei ole kasutusel.",
+            "ru": "Välja kuulutama — провозгласить. Üles kuulutama в этом значении не употребляется, ette kuulutama — предсказывать, läbi kuulutama не употребляется."
+          },
+          "references": [
+            {
+              "sonaveeb": "välja kuulutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kui kolmanda riigi kodanik soovib Eestis pikemat aega elada ja töötada, peab ta taotlema {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "elamisluba"
+          ],
+          "options": [
+            "elukohta",
+            "elamisluba",
+            "kodakondsust",
+            "viisavabadust"
+          ],
+          "explanation": {
+            "et": "Elamisluba = luba riigis elada, seda taotletakse (EL-i kodanikul on elamisõigus ja ta registreerib elukoha). Elukohta ei taotleta, see registreeritakse; kodakondsust saab taotleda alles pärast pikemat seaduslikku elamist; viisavabadus on riikidevaheline kokkulepe, mitte isiklik taotlus.",
+            "ru": "Elamisluba taotlema — ходатайствовать о виде на жительство. Место жительства (elukoht) регистрируют, а не запрашивают; о гражданстве (kodakondsus) можно ходатайствовать лишь после долгого законного проживания; безвизовый режим (viisavabadus) — договорённость между государствами, а не личное ходатайство."
+          },
+          "references": [
+            {
+              "sonaveeb": "elamisluba"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Pärast taasiseseisvumist {{g10}} diplomaatilised suhted paljude riikidega.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "taastati"
+          ],
+          "options": [
+            "tagastati",
+            "taastati",
+            "taasesitati",
+            "ehitati"
+          ],
+          "explanation": {
+            "et": "Suhteid taastama = uuesti looma. Tagastama tähendab tagasi andmist, taasesitama uuesti esitamist (nt laulu), diplomaatilisi suhteid ei ehitata, neid luuakse või taastatakse.",
+            "ru": "Suhteid taastama — восстановить отношения. Tagastama — возвращать (вещь), taasesitama — воспроизводить (запись), исполнять повторно, ehitama — строить; дипломатические отношения не строят, их устанавливают или восстанавливают."
+          },
+          "references": [
+            {
+              "sonaveeb": "taastama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "E-residendina saab välismaalane Eestis ettevõtte {{g11}} ka siia elama tulemata.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "asutada"
+          ],
+          "options": [
+            "asutada",
+            "asetada",
+            "asendada",
+            "avastada"
+          ],
+          "explanation": {
+            "et": "Ettevõtet asutama = looma. Asetama tähendab kuhugi panemist, asendama millegi vastu vahetamist, avastama leidmist.",
+            "ru": "Ettevõtet asutama — основать фирму. Asetama — ставить, класть, asendama — заменять, avastama — открывать (находить)."
+          },
+          "references": [
+            {
+              "sonaveeb": "asutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kui pass välismaal kaob, tuleb pöörduda Eesti {{g12}} poole.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "saatkonna"
+          ],
+          "options": [
+            "saali",
+            "saatja",
+            "saatkonna",
+            "saatuse"
+          ],
+          "explanation": {
+            "et": "Saatkond = riigi esindus välisriigis (konsulaarabi). Saal, saatja ja saatus ei ole asutused, mille poole kadunud passi puhul pöörduda.",
+            "ru": "Saatkond — посольство. Saal (зал), saatja (отправитель) и saatus (судьба) — не учреждения, куда обращаются при утере паспорта."
+          },
+          "references": [
+            {
+              "sonaveeb": "saatkond"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
