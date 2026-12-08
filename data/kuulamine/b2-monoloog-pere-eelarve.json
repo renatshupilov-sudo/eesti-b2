@@ -1,0 +1,187 @@
+{
+  "id": "b2-monoloog-pere-eelarve",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuhu kaob raha?",
+    "ru": "Куда уходят деньги?"
+  },
+  "instruction": {
+    "et": "Kuula finantsnõustaja nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте советы финансового консультанта. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "raha-ja-majandus",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-pere-eelarve.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Albert"
+    },
+    "speakerNames": {
+      "A": "Finantsnõustaja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere! Olen finantsnõustaja ja räägin täna sellest, kuidas pere raha paremini planeerida. Paljud ütlevad mulle, et nad ei saa aru, kuhu raha kuu lõpuks kaob."
+      },
+      {
+        "speaker": "A",
+        "text": "Esimene samm on lihtne: kirjutage ühe kuu jooksul üles kõik oma kulud, ka kõige väiksemad. Enamik inimesi on tulemust nähes üllatunud. Kohvikust kaasa ostetud kohv, väikesed ostud internetis ja tellimused, mida keegi enam ei kasuta, annavad kokku päris suure summa."
+      },
+      {
+        "speaker": "A",
+        "text": "Teiseks soovitan jagada kulud kahte rühma. Esimesse lähevad kohustuslikud kulud: üür või laenumakse, elekter, toit ja transport. Teise läheb kõik see, ilma milleta saab vajaduse korral hakkama. Kokkuhoidu tasub alustada just teisest rühmast."
+      },
+      {
+        "speaker": "A",
+        "text": "Väga tähtis on ka rahaline puhver. Igal perel peaks olema kõrvale pandud vähemalt kolme kuu kulude jagu raha. Kui auto läheb katki või keegi jääb töötuks, ei pea siis kohe laenu võtma."
+      },
+      {
+        "speaker": "A",
+        "text": "Hoiduge eriti kiirlaenudest. Neid on lihtne saada, kuid intressid on väga kõrged ja võlg võib kiiresti kasvada. Kui teil on mitu laenu korraga, rääkige oma pangaga. Sageli saab need ühendada üheks ja maksta igal kuul vähem."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja lõpuks: säästa on lihtsam, kui see toimub automaatselt. Tehke püsikorraldus, mis kannab palgapäeval osa rahast kohe säästukontole. Mida te ei näe, seda te ka ei kuluta."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "32f50608d77d0e258cba8188c47060c4d3a529192a03949208cca8d4dfb47acc",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "6b71914b5ace3f3f12f9d2bcc069bddcd3908d05a7445fce7d6591ef6dded0cf",
+    "configSha256": "7f89848f31bc0ee906483d27c5425edcbd8d7f4216bc76b7af37e09fd01c18b9"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mida soovitab nõustaja kõigepealt teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Avada uus säästukonto."
+        },
+        {
+          "id": "b",
+          "text": "Panna kuu aja kulud kirja."
+        },
+        {
+          "id": "c",
+          "text": "Loobuda kõigist tellimustest."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Esimene samm on kirjutada ühe kuu jooksul üles kõik kulud.",
+        "ru": "Первый шаг — в течение месяца записывать все расходы, даже самые мелкие."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Millest tasub kokkuhoidu alustada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kuludest, millest saab loobuda."
+        },
+        {
+          "id": "b",
+          "text": "Toidu ja transpordi kuludest."
+        },
+        {
+          "id": "c",
+          "text": "Üüri või laenumakse vähendamisest."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kokkuhoidu tasub alustada kuludest, ilma milleta saab hakkama.",
+        "ru": "Экономить стоит начинать с расходов, без которых можно обойтись."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Milleks on vaja rahalist puhvrit?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et sõita igal aastal perega puhkusele."
+        },
+        {
+          "id": "b",
+          "text": "Et raskel ajal ei peaks laenu võtma."
+        },
+        {
+          "id": "c",
+          "text": "Et maksta olemasolevat laenu kiiremini tagasi."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kui auto läheb katki või keegi jääb töötuks, ei pea kohe laenu võtma.",
+        "ru": "Если сломается машина или кто-то потеряет работу, не придётся сразу брать кредит."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida ütleb nõustaja kiirlaenude kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Need on hea lahendus ajutise rahapuuduse korral."
+        },
+        {
+          "id": "b",
+          "text": "Neid on tavalisel inimesel väga raske saada."
+        },
+        {
+          "id": "c",
+          "text": "Need võivad osutuda väga kalliks."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kiirlaenude intressid on kõrged ja võlg võib kiiresti kasvada.",
+        "ru": "Проценты по быстрым кредитам очень высокие, и долг может быстро вырасти."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida soovitab nõustaja, et säästa oleks lihtsam?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoida säästud sularahana kodus kapis."
+        },
+        {
+          "id": "b",
+          "text": "Seada sisse automaatne ülekanne kohe pärast palga laekumist."
+        },
+        {
+          "id": "c",
+          "text": "Panna kõrvale see raha, mis kuu lõpus üle jääb."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Püsikorraldus kannab palgapäeval osa rahast kohe säästukontole – mida ei näe, seda ei kuluta.",
+        "ru": "Постоянное платёжное поручение в день зарплаты сразу переводит часть денег на сберегательный счёт: чего не видишь, того не тратишь."
+      }
+    }
+  ]
+}
