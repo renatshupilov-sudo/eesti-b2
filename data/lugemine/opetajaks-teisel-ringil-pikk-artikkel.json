@@ -1,10 +1,10 @@
 {
   "id": "opetajaks-teisel-ringil-pikk-artikkel",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Õpetajaks teisel ringil",
-    "ru": "Учитель со второй попытки"
+    "ru": "Путь в учителя после другой профессии"
   },
   "instruction": {
     "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
@@ -35,8 +35,8 @@
       "Üks kahest kohe alustanust on 46-aastane Margus Tamm, kes on kakskümmend aastat projekteerinud tööstusseadmeid. Tema sõnul ei olnud otsus lihtne. „Olin kaua mõelnud, et tahaksin oma teadmisi edasi anda, aga kartsin, et noored ei kuula mind. Tööl tean täpselt, mida teen, klassi ees pidin aga kõike otsast peale õppima,“ tunnistab ta. Esimestel nädalatel kulus tal ühe tunni ettevalmistamiseks kolm-neli tundi. Ka praegu kardab ta mõnikord, et ei oska vastata õpilaste ootamatutele küsimustele, kuid on õppinud ausalt ütlema, et vaatab asja järele.",
       "Kool ei jätnud uusi õpetajaid üksi. Igaühele määrati kogenud kolleeg, kes käis esimesel poolaastal tema tundides ja arutas pärast, mis õnnestus ja mis mitte. Lisaks osalevad nad ülikooli täienduskoolitusel, kus õpitakse tunni ülesehitust, hindamist ja klassi juhtimist. Koolitus toimub peamiselt veebis ja õhtuti, et seda saaks töö kõrvalt läbida. Direktori sõnul on just mentorlus kõige olulisem: „Oma ainet nad tunnevad. Puudu on oskus seletada nii, et ka see õpilane, kellel on füüsikaga raskusi, asjast aru saaks.“",
       "Õpilased suhtusid uutesse õpetajatesse algul ettevaatlikult. Üheteistkümnenda klassi õpilane Liisa ütleb, et esimestes tundides oli tunda, et õpetaja on närvis. „Ta rääkis väga kiiresti ja kasutas sõnu, mida keegi ei teadnud. Aga kui ta näitas pilte tehasest, kus ta oli töötanud, ja selgitas, milleks valemeid päriselt vaja on, hakkas tund mulle huvi pakkuma,“ meenutab ta. Tema arvates on suurim muutus see, et füüsika ei tundu enam ainult raamatutarkusena. Mõni klassikaaslane on tema sõnul hakanud isegi inseneriõpinguid kaaluma.",
-      "Päris valutult see siiski ei ole läinud. Ettevõttele tähendab inseneri osaline äraolek, et tema tööd peavad tegema teised. Tegevjuht Tiit Saar möönab, et kevadel, kui tellimusi oli palju, tekkis pinge ja teised insenerid pidid tegema ületunde. „Lubasime koolile, et meie inimesed on teisipäeviti ja neljapäeviti tundides, ja sellest lubadusest peame kinni. Seepärast tuli mõne kliendiga tähtajad uuesti kokku leppida,“ selgitab ta. Saar peab seda siiski mõistlikuks hinnaks, sest ettevõte vajab tulevikus ise noori insenere.",
-      "Kõik haridusvaldkonna asjatundjad ei ole niisugusest lahendusest vaimustuses. Ülikooli didaktikalektor Anu Kivi hoiatab, et lühike koolitus ei asenda õpetajakoolitust. „Kui inimene õpetab kaks tundi nädalas ja tal on kõrval kogenud mentor, võib see hästi toimida. Probleem tekib siis, kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata,“ ütleb ta. Ta lisab, et õpetaja töö ei piirdu tundidega: vaja on suhelda lastevanematega, koostada hindamisülesandeid ja tegeleda õpilastega, kellel on õpiraskused. Tema hinnangul peaks iga teiselt erialalt tulnud õpetaja mõne aasta jooksul omandama ka pedagoogilise kvalifikatsiooni.",
+      "Päris valutult see siiski ei ole läinud. Ettevõtte jaoks tähendab inseneri osaline äraolek seda, et osa tema ülesannetest tuleb jagada kolleegide vahel. Tegevjuht Tiit Saar möönab, et kevadel, kui tellimusi oli palju, tekkis pinge ja teised insenerid pidid tegema ületunde. „Lubasime koolile, et meie inimesed on teisipäeviti ja neljapäeviti tundides, ja sellest lubadusest peame kinni. Seepärast tuli mõne kliendiga tähtajad uuesti kokku leppida,“ selgitab ta. Saar peab seda siiski mõistlikuks hinnaks, sest ettevõte vajab tulevikus ise noori insenere.",
+      "Kõik haridusvaldkonna asjatundjad ei ole niisugusest lahendusest vaimustuses. Ülikooli didaktikalektor Anu Kivi hoiatab, et lühike koolitus ei asenda õpetajakoolitust. „Kui inimene õpetab kaks tundi nädalas ja tal on kõrval kogenud mentor, võib see hästi toimida. Probleem tekib siis, kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata,“ ütleb ta. Ta lisab, et õpetaja töö ei piirdu tundidega: vaja on suhelda lapsevanematega, koostada hindamisülesandeid ja tegeleda õpilastega, kellel on õpiraskused. Tema hinnangul peaks iga teiselt erialalt tulnud õpetaja mõne aasta jooksul omandama ka pedagoogilise kvalifikatsiooni.",
       "Järvemäe gümnaasiumis loodetakse järgmisest sügisest pakkuda samal viisil ka keemia- ja programmeerimistunde. Programmeerimistundide jaoks on kool pidanud läbirääkimisi ühe kohaliku tarkvarafirmaga. Margus Tamm ei ole veel otsustanud, kas ta jääb kooli pikemaks ajaks. „Kui keegi oleks mulle aasta tagasi öelnud, et ootan teisipäeva hommikut rohkem kui koosolekuid kontoris, oleksin naernud,“ ütleb ta. Esialgu on ta kokku leppinud, et õpetab vähemalt veel ühe õppeaasta."
     ]
   },
@@ -97,7 +97,7 @@
         },
         {
           "id": "b",
-          "text": "Seda, et kogenud kolleeg toetaks neid tundide juures."
+          "text": "Seda, et kogenud kolleeg aitaks neil õpetamisoskusi arendada."
         },
         {
           "id": "c",
@@ -106,8 +106,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 3: direktori sõnul on „just mentorlus kõige olulisem“, oma ainet nad juba tunnevad. Koolitus toimub peamiselt veebis ja õhtuti.",
-        "ru": "Абзац 3: по словам директора, важнее всего наставничество; предмет они уже знают. Обучение проходит в основном онлайн и по вечерам."
+        "et": "Lõik 3: direktori sõnul on kõige tähtsam mentorlus, sest uued õpetajad tunnevad oma ainet, kuid vajavad abi selle selgitamisel. Täienduskoolitus toimub peamiselt veebis ja õhtuti.",
+        "ru": "Абзац 3: директор считает важнейшим наставничество, поскольку новые учителя знают предмет, но нуждаются в помощи с методикой объяснения. Обучение проходит преимущественно онлайн и по вечерам."
       }
     },
     {
@@ -116,7 +116,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Õpetaja hakkas rääkima aeglasemalt ja lihtsamate sõnadega."
+          "text": "Õpetaja andis õpilastele senisest vähem teooriaülesandeid."
         },
         {
           "id": "b",
@@ -162,7 +162,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Et koolid võivad niiviisi õpetajapuuduse probleemi näiliselt lahendada."
+          "text": "Et ajutisest lahendusest võib saada viis õpetajapuuduse varjamiseks."
         },
         {
           "id": "b",
@@ -176,7 +176,7 @@
       "correct": "a",
       "explanation": {
         "et": "Lõik 6: probleem tekib, „kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata“. Ülikooli võimekusest ta ei räägi ning paar tundi nädalas õpetamine võib tema sõnul hästi toimida, kui kõrval on kogenud mentor.",
-        "ru": "Абзац 6: проблема возникает, если таким решением дёшево прикрывают нехватку учителей. О возможностях университета она не говорит, а преподавание пару часов в неделю, по её словам, может себя оправдать, если рядом опытный наставник."
+        "ru": "Абзац 6: проблема возникает, если временное решение используют для сокрытия нехватки учителей. О возможностях университета она не говорит; преподавание несколько часов в неделю с наставником может работать."
       }
     },
     {
