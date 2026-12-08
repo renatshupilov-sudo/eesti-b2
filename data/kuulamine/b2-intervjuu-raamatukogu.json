@@ -7,8 +7,8 @@
     "ru": "Библиотека, где не тихо"
   },
   "instruction": {
-    "et": "Kuula raadiointervjuud raamatukogu juhatajaga. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте радиоинтервью с заведующей библиотекой. Выберите один ответ на каждый вопрос."
+    "et": "Kuula raadiointervjuud raamatukogu juhatajaga. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте радиоинтервью с заведующей библиотекой. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -123,7 +123,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Nad saavad seal arvutikasutamisel abi."
+          "text": "Nad saavad seal abi arvuti kasutamisel."
         },
         {
           "id": "b",
@@ -146,11 +146,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Rääkida tohib ainult õhtuti."
+          "text": "Rääkida tohib ainult õhtustel üritustel."
         },
         {
           "id": "b",
-          "text": "Kohvi joomine on keelatud."
+          "text": "Kohvijoomine on keelatud."
         },
         {
           "id": "c",
@@ -173,7 +173,7 @@
         },
         {
           "id": "b",
-          "text": "Ostab peamiselt odavamaid raamatuid."
+          "text": "Ostab väikese eelarve tõttu odavamaid raamatuid."
         },
         {
           "id": "c",
@@ -200,7 +200,7 @@
         },
         {
           "id": "c",
-          "text": "Lugejatele, kes ei saa ise tulla ja kellel pole internetti."
+          "text": "Haigetele lugejatele, kellel pole internetti."
         }
       ],
       "correct": "c",
