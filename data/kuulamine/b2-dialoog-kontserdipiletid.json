@@ -1,0 +1,216 @@
+{
+  "id": "b2-dialoog-kontserdipiletid",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kontserdipiletite tagastamine",
+    "ru": "Возврат билетов на концерт"
+  },
+  "instruction": {
+    "et": "Kuula telefonikõnet piletimüügi klienditeenindusse. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Piletitingimused on väljamõeldud ega ole õigusnõuanne.",
+    "ru": "Прослушайте звонок в службу поддержки билетного сервиса. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Условия продажи билетов вымышлены и не являются юридической консультацией."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-kontserdipiletid.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Klienditeenindaja",
+      "B": "Marek"
+    },
+    "script": [
+      {
+        "speaker": "B",
+        "text": "Tere! Ostsin teie veebilehelt kaks piletit laupäevasele kontserdile, aga nüüd selgus, et ma ei saa minna. Kas piletid saab tagastada?"
+      },
+      {
+        "speaker": "A",
+        "text": "Tere! Kahjuks on meil reegel, et piletiraha makstakse tagasi ainult siis, kui kontsert jääb ära või lükatakse edasi. Muudel juhtudel me raha ei tagasta."
+      },
+      {
+        "speaker": "B",
+        "text": "Seda ma kartsin. Aga mu tütar jäi haigeks ja ma ei saa teda üksi jätta. Kas mingit võimalust tõesti ei ole?"
+      },
+      {
+        "speaker": "A",
+        "text": "Mul on kahju, et nii läks. Üks võimalus siiski on: kuni kaks päeva enne kontserti saab piletid vahetada sama korraldaja mõne teise ürituse piletite vastu. Vahetus on tasuta, kui uus pilet maksab sama palju või vähem."
+      },
+      {
+        "speaker": "B",
+        "text": "Huvitav. Milliseid üritusi lähiajal tuleb?"
+      },
+      {
+        "speaker": "A",
+        "text": "Järgmisel kuul esineb sama orkester uue kavaga ja veebruaris on kammermuusikafestival. Festivali piletid on küll pisut kallimad, nii et siis tuleks vahe juurde maksta."
+      },
+      {
+        "speaker": "B",
+        "text": "Orkestri kontsert sobiks mulle hästi. Kas istekohad jäävad samaks? Mul on praegu kohad kolmandas reas keskel."
+      },
+      {
+        "speaker": "A",
+        "text": "Kahjuks mitte päris. Esimesed read on juba välja müüdud, lähimad vabad kohad on seitsmendas reas. Hind on aga sama."
+      },
+      {
+        "speaker": "B",
+        "text": "Seitsmes rida ei ole ka halb. Teine võimalus oleks muidugi piletid sõbrale edasi müüa. Kas see on lubatud?"
+      },
+      {
+        "speaker": "A",
+        "text": "Jah, pileti võib edasi anda, sest sellele ei ole nime märgitud. Palume ainult, et te ei müüks seda kallimalt, kui ise maksite. Ja olge ettevaatlik: internetis on palju petiseid, nii et kõige kindlam on müüa tuttavale."
+      },
+      {
+        "speaker": "B",
+        "text": "Selge. Küsin kõigepealt sõpradelt ja kui keegi ei taha, helistan teile vahetuse pärast tagasi. Aitäh abi eest!"
+      },
+      {
+        "speaker": "A",
+        "text": "Pole tänu väärt. Soovin teie tütrele kiiret paranemist!"
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "20260f83e63c28d51eac190e907776bb203aae50e186ad12b1d20b19f0985874",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "802a281bb6e8e213241e36a91f3ccf9b8238eda5cea74b602e406643ec2c4dc8",
+    "configSha256": "9937c50cbe47ca1c1eda0b6f92c131de49107fb06f921066c21343842178c656",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "802a281bb6e8e213241e36a91f3ccf9b8238eda5cea74b602e406643ec2c4dc8"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks klient helistab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tal tuli kontserdist loobuda."
+        },
+        {
+          "id": "b",
+          "text": "Kontsert on edasi lükatud."
+        },
+        {
+          "id": "c",
+          "text": "Tal on vale istekoht."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Klient ütleb, et ta ei saa laupäevasele kontserdile minna, sest tütar jäi haigeks. Kontserdi edasilükkamist nimetab teenindaja ainult raha tagastamise tingimusena ja istekohaga probleemi kliendil ei ole.",
+        "ru": "Клиент говорит, что не может пойти на субботний концерт, потому что заболела дочь. Перенос концерта сотрудница упоминает лишь как условие возврата денег, а проблем с местами у клиента нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Millal makstakse teenindaja sõnul piletiraha tagasi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui ostja jääb enne kontserti haigeks."
+        },
+        {
+          "id": "b",
+          "text": "Kui kontsert ei toimu plaanitud ajal."
+        },
+        {
+          "id": "c",
+          "text": "Kui pilet tagastatakse varakult."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Teenindaja ütleb, et nende reegli järgi tagastatakse raha ainult siis, kui kontsert jääb ära või lükatakse edasi. Haigus ei ole raha tagastamise põhjus, seepärast pakutakse vahetust. Tähtaeg kaks päeva enne kontserti käib vahetuse, mitte raha tagastamise kohta.",
+        "ru": "Сотрудница говорит, что по их правилам деньги возвращают только при отмене или переносе концерта. Болезнь не является основанием для возврата денег, поэтому предлагают обмен. Срок «за два дня до концерта» относится к обмену, а не к возврату денег."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Millise hinnatingimuse korral on pileti vahetamine tasuta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui uus pilet ei ole kallim."
+        },
+        {
+          "id": "b",
+          "text": "Kui vahetus tehakse samal nädalal."
+        },
+        {
+          "id": "c",
+          "text": "Kui uus üritus on veebruaris."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Vahetus on tasuta, kui uus pilet maksab sama palju või vähem. Lisaks tuleb vahetada hiljemalt kaks päeva enne kontserti ja ainult sama korraldaja ürituse vastu, kuid need ei ole hinnatingimused. Veebruari festivali piletid on kallimad, nii et seal tuleb vahe juurde maksta.",
+        "ru": "Обмен бесплатный, если новый билет стоит столько же или меньше. Кроме того, менять нужно не позже чем за два дня до концерта и только на мероприятие того же организатора, но это не ценовые условия. Билеты на февральский фестиваль дороже, так что там нужно доплатить разницу."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kus oleksid kliendi uued kohad?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Samadel kohtadel kui praegu, kolmandas reas."
+        },
+        {
+          "id": "b",
+          "text": "Päris esimeses reas."
+        },
+        {
+          "id": "c",
+          "text": "Lavast kaugemal kui praegu."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kliendil on praegu kohad kolmandas reas, uued vabad kohad on seitsmendas reas. Esimesed read on välja müüdud, nii et samu kohti ega esimest rida ei saa.",
+        "ru": "Сейчас у клиента места в третьем ряду, а свободные места есть в седьмом. Первые ряды распроданы, поэтому ни тех же мест, ни первого ряда получить нельзя."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida ütleb teenindaja piletite edasimüügi kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "See on korraldaja reeglite järgi keelatud."
+        },
+        {
+          "id": "b",
+          "text": "Palutakse mitte müüa ostuhinnast kallimalt."
+        },
+        {
+          "id": "c",
+          "text": "Selleks tuleb piletile uus nimi märkida."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Teenindaja ütleb, et piletit võib edasi anda, sest sellele ei ole nime märgitud, ja palub seda mitte müüa kallimalt, kui ise maksti. Keelust ega uue nime märkimisest juttu ei ole.",
+        "ru": "Сотрудница говорит, что билет можно передать, потому что на нём не указано имя, и просит не продавать его дороже, чем заплатили. О запрете или вписывании нового имени речи нет."
+      }
+    }
+  ]
+}

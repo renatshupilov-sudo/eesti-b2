@@ -1,0 +1,196 @@
+{
+  "id": "b2-luhitekstid-kultuur",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Lühitekstid kultuurielust",
+    "ru": "Короткие тексты о культурной жизни"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте пять коротких фрагментов. Выберите один правильный ответ к каждому фрагменту. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending (also check that the re-recorded parts are intelligible); independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-kultuur.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert",
+      "C": "Mari",
+      "D": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Teenindaja",
+      "C": "Sõbranna",
+      "D": "Sõber"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head külalised! Etendus algab viie minuti pärast. Palume telefonid välja lülitada ja mitte pildistada. Vaheajal on teisel korrusel avatud kohvik. Etenduse ajal hilinejaid saali ei lasta. Nad pääsevad oma kohale alles vaheajal."
+      },
+      {
+        "speaker": "B",
+        "text": "Teine tekst. Tere, helistan linnamuuseumist. Te broneerisite meie juures neljapäevaks ekskursiooni kahekümnele õpilasele. Kahjuks jäi teie soovitud giid haigeks. Võime pakkuda sama ekskursiooni reedel või siis neljapäeval, aga teise giidiga, kes räägib ainult inglise keelt. Palun andke teada, kumb variant teile sobib."
+      },
+      {
+        "speaker": "C",
+        "text": "Kolmas tekst. Kas sa käisid eile seda uut eesti filmi vaatamas?"
+      },
+      {
+        "speaker": "D",
+        "text": "Käisin küll. Näitlejad olid suurepärased, aga lugu venis. Esimese tunni jooksul ei juhtunud peaaegu midagi. Raamat, mille põhjal film tehti, oli palju põnevam."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst. Laupäeval toimub vanalinnas tänavamuusikapäev. Kõik kontserdid on tasuta ja esinejad mängivad väljakutel keskpäevast südaööni. Vihma korral kolivad kontserdid kultuurimaja saali, kuhu mahub kuni kolmsada inimest."
+      },
+      {
+        "speaker": "B",
+        "text": "Viies tekst. Hea lugeja! Teie tellitud raamat on saabunud. Hoiame seda infoleti juures nädal aega. Kui te selle aja jooksul raamatule järele ei tule, anname selle järgmisele soovijale."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "673259615219ba9e049080bed19ff0243b57f58c2feca149dc4d8697e84c3341",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "6cf0f3ee3f4c1f77b97b2b2bd21b313532c4b89f192e9c0e77106f9dcbb12591",
+    "configSha256": "cd8fc7e1cb9a10351694a4af309c7097030fb35b930d5f0e84693719b0062aa4",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "6cf0f3ee3f4c1f77b97b2b2bd21b313532c4b89f192e9c0e77106f9dcbb12591"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis juhtub nendega, kes jäävad etendusele hiljaks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad saavad raha tagasi või pileti mõnele teisele etendusele."
+        },
+        {
+          "id": "b",
+          "text": "Nad peavad ootama vaheajani."
+        },
+        {
+          "id": "c",
+          "text": "Nad istuvad tagumises reas."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Hilinejad pääsevad oma kohale alles vaheajal. Raha tagastamisest, teisest etendusest ega tagumisest reast teates juttu ei ole.",
+        "ru": "Опоздавшие попадают на свои места только в антракте. О возврате денег, другом спектакле или заднем ряду в объявлении речи нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida pakub muuseum?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ekskursiooni teisel päeval või teise giidiga."
+        },
+        {
+          "id": "b",
+          "text": "Eestikeelset ekskursiooni neljapäeval teise giidiga."
+        },
+        {
+          "id": "c",
+          "text": "Soodsamat piletihinda."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Muuseum pakub kaht võimalust: sama ekskursiooni reedel või neljapäeval teise giidiga, kes räägib ainult inglise keelt. Neljapäeval eestikeelset ekskursiooni seega ei ole ja hinnast juttu ei ole.",
+        "ru": "Музей предлагает два варианта: ту же экскурсию в пятницу или в четверг с другим гидом, который говорит только по-английски. Значит, в четверг экскурсии на эстонском нет, а о цене речи не идёт."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis teisele vestlejale filmis ei meeldinud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Näitlejate mäng."
+        },
+        {
+          "id": "b",
+          "text": "Aeglane tegevus."
+        },
+        {
+          "id": "c",
+          "text": "Raamatust erinev lõpp."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vestleja ütleb, et lugu venis: esimese tunni jooksul ei juhtunud peaaegu midagi. Näitlejaid ta kiidab ja raamatut nimetab põnevamaks, kuid lõpust ta ei räägi.",
+        "ru": "Собеседник говорит, что сюжет затянут: за первый час почти ничего не произошло. Актёров он хвалит, книгу называет более захватывающей, но о концовке не говорит."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mis saab tänavamuusikapäeval vihma korral?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kontserdid jäävad ära."
+        },
+        {
+          "id": "b",
+          "text": "Kontserdid viiakse siseruumidesse."
+        },
+        {
+          "id": "c",
+          "text": "Kontserdid lükatakse edasi järgmisele nädalavahetusele."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vihma korral kolivad kontserdid kultuurimaja saali. Ära jäämisest ega edasilükkamisest teates juttu ei ole.",
+        "ru": "В дождь концерты переносятся в зал дома культуры. Об отмене или переносе на другой день в объявлении речи нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida peab lugeja tegema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Raamatule nädala jooksul järele minema."
+        },
+        {
+          "id": "b",
+          "text": "Raamatukogule teatama, millal ta raamatule järele tuleb."
+        },
+        {
+          "id": "c",
+          "text": "Tellimuse eest ette maksma."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Raamatut hoitakse infoleti juures nädal aega; kui lugeja selle aja jooksul järele ei tule, saab raamatu järgmine soovija. Ettemaksust ega tulekust teatamisest teates juttu ei ole.",
+        "ru": "Книгу хранят у информационной стойки неделю; если читатель за это время не придёт, её получит следующий желающий. О предоплате или предупреждении о приходе в сообщении речи нет."
+      }
+    }
+  ]
+}
