@@ -1,0 +1,368 @@
+{
+  "id": "oigekiri-b2",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Õigekiri: kokku-, lahku- ja sidekriipsuga kirjutamine",
+    "ru": "Орфография: слитное, раздельное и дефисное написание"
+  },
+  "instruction": {
+    "et": "Vali lause, mis on õigesti kirjutatud. Laused erinevad ainult ühe sõna või väljendi kirjapildi poolest.",
+    "ru": "Выберите правильно написанное предложение. Предложения отличаются написанием только одного слова или выражения."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "oigekiri"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naabrid aitavad alati teine teist."
+        },
+        {
+          "id": "b",
+          "text": "Naabrid aitavad alati teineteist."
+        },
+        {
+          "id": "c",
+          "text": "Naabrid aitavad alati teine-teist."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Vastastikune asesõna „teineteise“ (teineteist, teineteisele) kirjutatakse kokku.",
+        "ru": "Взаимное местоимение «teineteise» (teineteist, teineteisele) пишется слитно."
+      },
+      "references": [
+        {
+          "sonaveeb": "teineteise"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pealeselle on korteri hind liiga kõrge."
+        },
+        {
+          "id": "b",
+          "text": "Peale-selle on korteri hind liiga kõrge."
+        },
+        {
+          "id": "c",
+          "text": "Peale selle on korteri hind liiga kõrge."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Väljend „peale selle“ (= lisaks) kirjutatakse lahku.",
+        "ru": "Выражение «peale selle» (= кроме того) пишется раздельно."
+      },
+      "references": [
+        {
+          "sonaveeb": "peale"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Me sõidame jaani päeval alati maale."
+        },
+        {
+          "id": "b",
+          "text": "Me sõidame jaanipäeval alati maale."
+        },
+        {
+          "id": "c",
+          "text": "Me sõidame jaani-päeval alati maale."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ühesõnalised tähtpäevanimetused on liitsõnad ja kirjutatakse kokku ning väikese tähega: jaanipäev, emadepäev, iseseisvuspäev.",
+        "ru": "Однословные названия праздников — сложные слова, пишутся слитно и со строчной буквы: jaanipäev, emadepäev, iseseisvuspäev."
+      },
+      "references": [
+        {
+          "sonaveeb": "jaanipäev"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma käin igapäev enne tööd jooksmas."
+        },
+        {
+          "id": "b",
+          "text": "Ma käin iga päev enne tööd jooksmas."
+        },
+        {
+          "id": "c",
+          "text": "Ma käin iga-päev enne tööd jooksmas."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ajamäärus „iga päev“ kirjutatakse lahku. Kokku kirjutatakse omadussõna „igapäevane“. Nimisõnana (argipäeva tähenduses) on olemas ka „igapäev“: igapäeva mured.",
+        "ru": "Обстоятельство «iga päev» пишется раздельно. Слитно пишется прилагательное «igapäevane». Как существительное (будни) существует и «igapäev»: igapäeva mured."
+      },
+      "references": [
+        {
+          "sonaveeb": "iga"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta otsustas peolt varem äraminna."
+        },
+        {
+          "id": "b",
+          "text": "Ta otsustas peolt varem ära-minna."
+        },
+        {
+          "id": "c",
+          "text": "Ta otsustas peolt varem ära minna."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Ühendverbi osad kirjutatakse lahku: ära minema, alla kirjutama, läbi viima. Tuletised ja täiendina kasutatud kesksõnad kirjutatakse aga kokku: äraminek, läbiviidud uuring.",
+        "ru": "Части составного глагола пишутся раздельно: ära minema, alla kirjutama, läbi viima. Но производные и причастия в роли определения пишутся слитно: äraminek, läbiviidud uuring."
+      },
+      "references": [
+        {
+          "sonaveeb": "ära"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lepingule tuleb hiljemalt reedeks alla kirjutada."
+        },
+        {
+          "id": "b",
+          "text": "Lepingule tuleb hiljemalt reedeks allakirjutada."
+        },
+        {
+          "id": "c",
+          "text": "Lepingule tuleb hiljemalt reedeks alla-kirjutada."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ühendverb „alla kirjutama“ kirjutatakse lahku ja ilma sidekriipsuta; see nõuab alaleütlevat (lepingule alla kirjutama). Kokku kirjutatakse tuletis „allakirjutamine“ ja nimisõna „allkiri“.",
+        "ru": "Составной глагол «alla kirjutama» пишется раздельно и без дефиса; он требует аллатива (lepingule alla kirjutama). Слитно пишутся производное «allakirjutamine» и существительное «allkiri»."
+      },
+      "references": [
+        {
+          "sonaveeb": "alla kirjutama"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ühis transpordipilet on tänavu kallim."
+        },
+        {
+          "id": "b",
+          "text": "Ühistranspordipilet on tänavu kallim."
+        },
+        {
+          "id": "c",
+          "text": "Ühis-transpordipilet on tänavu kallim."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "„Ühistransport“ ja sellest tehtud „ühistranspordipilet“ on liitsõnad ja kirjutatakse kokku, ilma sidekriipsuta.",
+        "ru": "«Ühistransport» и «ühistranspordipilet» — сложные слова, пишутся слитно, без дефиса."
+      },
+      "references": [
+        {
+          "sonaveeb": "ühistransport"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõik töötajad, kaasa arvatud direktor, osalesid koolitusel."
+        },
+        {
+          "id": "b",
+          "text": "Kõik töötajad, kaasaarvatud direktor, osalesid koolitusel."
+        },
+        {
+          "id": "c",
+          "text": "Kõik töötajad, kaasa-arvatud direktor, osalesid koolitusel."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Väljend „kaasa arvatud“ kirjutatakse lahku.",
+        "ru": "Выражение «kaasa arvatud» (включая) пишется раздельно."
+      },
+      "references": [
+        {
+          "sonaveeb": "kaasa"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mulle on üks kõik, millise variandi sa valid."
+        },
+        {
+          "id": "b",
+          "text": "Mulle on ükskõik, millise variandi sa valid."
+        },
+        {
+          "id": "c",
+          "text": "Mulle on üks-kõik, millise variandi sa valid."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "„Ükskõik“ kirjutatakse kokku nii tähenduses „vahet pole“ kui ka ühendites ükskõik kes, ükskõik mis.",
+        "ru": "«Ükskõik» пишется слитно и в значении «всё равно», и в сочетаниях ükskõik kes, ükskõik mis."
+      },
+      "references": [
+        {
+          "sonaveeb": "ükskõik"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kolm veerand tundi hiljem saabus lõpuks buss."
+        },
+        {
+          "id": "b",
+          "text": "Kolm-veerand tundi hiljem saabus lõpuks buss."
+        },
+        {
+          "id": "c",
+          "text": "Kolmveerand tundi hiljem saabus lõpuks buss."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "„Kolmveerand“ on liitsõna ja kirjutatakse kokku. Aga: kolm veerandit (osastav) kirjutatakse lahku.",
+        "ru": "«Kolmveerand» (три четверти) — сложное слово, пишется слитно. Но: kolm veerandit (партитив) пишется раздельно."
+      },
+      "references": [
+        {
+          "sonaveeb": "kolmveerand"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kohtusime üleeelmisel nädalal kontserdil."
+        },
+        {
+          "id": "b",
+          "text": "Kohtusime üle eelmisel nädalal kontserdil."
+        },
+        {
+          "id": "c",
+          "text": "Kohtusime üle-eelmisel nädalal kontserdil."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kui liitsõna osade piirile satub kolm ühesugust tähte (üle + eelmine → e-ee), pannakse sidekriips: üle-eelmine, jää-äär, maa-amet.",
+        "ru": "Если на стыке частей сложного слова оказываются три одинаковые буквы (üle + eelmine → e-ee), ставится дефис: üle-eelmine, jää-äär, maa-amet."
+      },
+      "references": [
+        {
+          "sonaveeb": "üle-eelmine"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "prompt": "Millises lauses on õigekiri õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rong jõudis kohale poole teise tunni pärast."
+        },
+        {
+          "id": "b",
+          "text": "Rong jõudis kohale pooleteise tunni pärast."
+        },
+        {
+          "id": "c",
+          "text": "Rong jõudis kohale poole-teise tunni pärast."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Arvsõna „poolteist“ (käänates pooleteise) kirjutatakse kokku.",
+        "ru": "Числительное «poolteist» (в родительном падеже — pooleteise) пишется слитно."
+      },
+      "references": [
+        {
+          "sonaveeb": "poolteist"
+        }
+      ]
+    }
+  ]
+}
