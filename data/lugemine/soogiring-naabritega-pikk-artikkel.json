@@ -1,0 +1,206 @@
+{
+  "id": "soogiring-naabritega-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Söögiring naabritega",
+    "ru": "Соседский ужин по очереди"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите на каждый вопрос один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный искусственным интеллектом. Люди, учреждения и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "toitumine",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Söögiring naabritega",
+    "paragraphs": [
+      "Kui Kadri Sepp kaks aastat tagasi Tartu lähedale uude ridaelamurajooni kolis, avastas ta peagi, et tema naabrid on samas olukorras nagu tema: mõlemad vanemad käivad tööl, lapsed on väikesed ja õhtul kella kuueks on kõigil kõht tühi. Laste viimine trenni ja huviringidesse võttis õhtuti niigi palju aega. „Me ostsime peaaegu iga päev poest valmistoitu või tellisime pitsat. See oli kallis ja pärast oli tunne, et oleme jälle midagi valesti teinud,“ meenutab ta. Kui naabrid ühel õhtul hoovis juttu ajasid, tekkis neil idee, mida nad nüüd söögiringiks nimetavad.",
+      "Söögiringi põhimõte on lihtne. Neli peret valmistavad kordamööda õhtusöögi kõigile. Iga pere keedab kord nädalas suure poti toitu ja viib selle teistele karpides koju. Toidukarbid on kõigil ühesugused, et neid oleks lihtne tagasi anda. Reedeti söögiringi ei ole, sest siis tahavad pered süüa omaette või külas käia. Ülejäänud kolmel söögiringi päeval ei pea pere ise süüa tegema. Kadri sõnul kulub tal oma päeval kokkamiseks umbes kaks tundi, ent see on tunduvalt vähem kui see aeg, mis kulus varem nelja õhtu peale kokku.",
+      "Kõige rohkem vaidlesid naabrid alguses menüü üle. Ühes peres ei söö keegi kala, teises on lapsel piimatalumatus ja kolmandas eelistatakse taimetoitu. Lõpuks lepiti kokku mõnes reeglis: iga toit peab sobima kõigile lastele, liha pakutakse eraldi karbis ja koostisosad kirjutatakse karbi kaanele. Kui keegi tahab uut rooga proovida, küsib ta enne teistelt arvamust. Ühises sõnumigrupis saab kõiges kiiresti kokku leppida.",
+      "Rahaasjad otsustati hoida võimalikult lihtsana. Iga pere maksab ise oma toiduainete eest ja keegi ei arvuta, kas üks pott tuli teisest kallim. „Mõnel nädalal teeb keegi lihtsa supi, teisel nädalal ahjuroa. Lõpuks tuleb kõik tasa,“ ütleb naaber Andres Kuusk. Tema hinnangul kulub perel nüüd toidule umbes viiendiku võrra vähem raha kui varem, sest valmistoitu ostetakse harva ja toiduaineid ostetakse kindla plaani järgi, nii et vähem läheb raisku.",
+      "Toitumisnõustaja Maarja Org peab niisugust kokkulepet heaks mõtteks, kuid hoiatab ka liigsete ootuste eest. „Kodune toit ei ole automaatselt tervislikum. Kui iga pere toob söögiringi oma lemmikroa, võib nädala menüü kujuneda väga rasvaseks ja köögiviljavaene,“ selgitab ta. Ta soovitab kokku leppida vähemalt mõnes põhimõttes, näiteks selles, et igas toidus oleks köögivilju ja et praetud toitu ei pakutaks mitu päeva järjest. Org lisab, et lastele on kasulik näha, et toitu ei osteta ainult poest, vaid tehakse ka kodus.",
+      "Söögiringil on olnud ka mõju, mida keegi ei osanud oodata. Lapsed, kes varem keeldusid uusi toite proovimast, söövad naabri tehtud hautist sageli meelsamini kui kodus valmistatud sarnast toitu. Kadri arvab, et põhjus on lihtne: teise pere toit tundub huvitavam. Näiteks hakkas tema pojale läätsesupp maitsema alles siis, kui seda tegi naabrimees. Ka täiskasvanute suhted on muutunud. Varem tervitasid naabrid üksteist ainult parklas, nüüd korraldatakse suviti ühiseid grilliõhtuid ja hoitakse vajadusel üksteise lapsi.",
+      "Kõik ei ole siiski olnud lihtne. Kui üks pere sügisel nädalaks haigeks jäi, tuli teistel selle pere toidupäev üle võtta ja ühel õhtul jäi söök sootuks tegemata. Nüüd on ringil varuplaan: igaühe sügavkülmas on paar karpi toitu just selliseks juhuks. Andres Kuusk ütleb, et kõige olulisem on mitte võtta söögiringi kohustusena. „Kui see muutub stressiks, siis on mõte kadunud. Meie eesmärk oli õhtuti rohkem aega perele leida, mitte endale uut tööd juurde teha,“ lisab ta."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis ajendas naabreid söögiringi looma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad tahtsid oma lastele õpetada, kuidas ise süüa teha."
+        },
+        {
+          "id": "b",
+          "text": "Valmistoit oli kallis ja õhtuti nappis aega."
+        },
+        {
+          "id": "c",
+          "text": "Lähedal polnud sobivat toidupoodi ega head restorani."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 1: valmistoidu ostmine ja pitsa tellimine oli „kallis“ ning laste trenni viimine võttis õhtuti niigi palju aega. Laste õpetamisest ega poe puudumisest tekst ei räägi.",
+        "ru": "Абзац 1: покупать готовую еду и заказывать пиццу было дорого, а вечерами и так не хватало времени из-за поездок с детьми на тренировки. Об обучении детей или отсутствии магазина в тексте ничего не сказано."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas söögiring nädala jooksul toimib?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iga pere teeb ühel tööpäeval kõigile õhtusöögi."
+        },
+        {
+          "id": "b",
+          "text": "Pered söövad viiel õhtul nädalas ühe laua taga."
+        },
+        {
+          "id": "c",
+          "text": "Reedel valmistatakse ühiselt suur pidusöök."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 2: neli peret teevad süüa kordamööda ja igaüks keedab ühe korra nädalas, toit viiakse karpides koju. Reedeti söögiringi ei ole ja söögiringi raames ühe laua taga ei sööda, toit viiakse koju.",
+        "ru": "Абзац 2: четыре семьи готовят по очереди, каждая раз в неделю, еду развозят по домам в контейнерах. По пятницам ужинов по очереди нет, а в рамках кружка за одним столом не едят: еду развозят по домам."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuidas lahendati erinevate toitumisharjumuste probleem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Iga pere võib tuua toidu, mis talle endale meeldib."
+        },
+        {
+          "id": "b",
+          "text": "Kehtestati ühised nõuded, mis arvestavad kõigi vajadustega."
+        },
+        {
+          "id": "c",
+          "text": "Iga pere hakkas tegema kahte eri rooga."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 3: lepiti kokku reeglites (toit sobib kõigile lastele, liha eraldi karbis, koostisosad kaanel). Uue roa puhul küsitakse teistelt enne arvamust. Kahe eri roa tegemisest tekst ei räägi: liha pannakse lihtsalt eraldi karpi.",
+        "ru": "Абзац 3: договорились о правилах (еда подходит всем детям, мясо в отдельном контейнере, состав на крышке). Перед новым блюдом спрашивают мнение других. О том, что каждая семья готовит два разных блюда, не говорится: мясо просто кладут в отдельный контейнер."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks on Andres Kuuse hinnangul pere toidukulud vähenenud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naabrid jagavad toiduainete arved omavahel võrdselt."
+        },
+        {
+          "id": "b",
+          "text": "Ühiselt ostetakse toidukaupu hulgimüügist."
+        },
+        {
+          "id": "c",
+          "text": "Valmistoidu ostmine on vähenenud ja raisku läheb vähem."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 4: kulud on väiksemad, sest valmistoitu ostetakse harva ja „vähem läheb raisku“. Iga pere maksab oma toiduainete eest ise ja hulgimüüki tekst ei maini.",
+        "ru": "Абзац 4: расходы меньше, потому что готовую еду покупают редко, а продукты закупают по плану, и меньше пропадает. Каждая семья сама платит за свои продукты, об оптовых закупках не говорится."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida soovitab toitumisnõustaja Maarja Org?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seada menüüle mõned ühised nõuded, et see oleks tasakaalus."
+        },
+        {
+          "id": "b",
+          "text": "Loobuda praetud toidust ja pakkuda peamiselt köögiviljaroogasid."
+        },
+        {
+          "id": "c",
+          "text": "Lasta iga nädala menüü koostada spetsialistil."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 5: ta soovitab kokku leppida „vähemalt mõnes põhimõttes“, nt köögiviljad igas toidus ja mitte mitu praetud toitu järjest. Ta ei keela praetud toitu täielikult ega soovita spetsialisti.",
+        "ru": "Абзац 5: она советует договориться хотя бы о нескольких принципах, например, чтобы в каждом блюде были овощи и чтобы жареное не подавали несколько дней подряд. Полностью отказываться от жареного или звать специалиста она не советует."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Mis on üks söögiringi ootamatu tulemus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lapsed on nõus naabri toitu kergemini proovima."
+        },
+        {
+          "id": "b",
+          "text": "Pered on hakanud koos nädalavahetustel reisimas käima."
+        },
+        {
+          "id": "c",
+          "text": "Lapsed tahavad nüüd ise süüa teha."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 6: lapsed söövad naabri tehtud toitu „sageli meelsamini“ kui kodus tehtud sarnast toitu. Ühistest grilliõhtutest räägitakse, reisidest ega laste kokkamisest mitte.",
+        "ru": "Абзац 6: дети часто охотнее едят блюдо, приготовленное соседями, чем похожее домашнее. Упоминаются совместные вечера с грилем, но не поездки и не то, что дети сами хотят готовить."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Mida rõhutab Andres Kuusk artikli lõpus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Haigestumise korral tuleb söögiring ajutiselt peatada."
+        },
+        {
+          "id": "b",
+          "text": "Söögiring ei tohiks muutuda koormavaks kohustuseks."
+        },
+        {
+          "id": "c",
+          "text": "Igal perel peaks olema oma päeval abiline."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 7: kõige olulisem on „mitte võtta söögiringi kohustusena“, sest eesmärk oli leida rohkem aega perele. Haiguse puhul ringi ei peatata, vaid kasutatakse sügavkülma varutoitu.",
+        "ru": "Абзац 7: самое важное — не воспринимать кружок как обязанность, ведь цель была освободить время для семьи. При болезни кружок не останавливают, а используют запасы из морозилки."
+      }
+    }
+  ]
+}
