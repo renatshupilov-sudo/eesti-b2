@@ -39,3 +39,46 @@ test('manual submission also reveals examples without scoring', async ({ page })
   await expect(page.getByTestId('writing-exam-complete')).toBeVisible();
   await expect(page.getByTestId('exam-writing-sample')).toHaveCount(2);
 });
+
+test('incompatible writing draft survives cancellation and a failed replacement write', async ({ page }) => {
+  await page.goto('./#/eksam/kirjutamine');
+  const key = 'eesti-b2:exam-writing:v1';
+  await page.getByRole('button', { name: 'Alusta eksamit' }).click();
+  await page.getByTestId('exam-writing-text').first().fill('Minu alles hoitav mustand.');
+  const raw = await page.evaluate(k => {
+    const data = JSON.parse(localStorage.getItem(k)!);
+    data.taskRevisions[0] = 'incompatible-revision';
+    const old = JSON.stringify(data);
+    localStorage.setItem(k, old);
+    return old;
+  }, key);
+  await page.reload();
+  const start = page.getByRole('button', { name: 'Alusta eksamit' });
+  await expect(page.getByText(/Salvestatud kirjutamiskatset ei saa taastada/)).toBeVisible();
+  page.once('dialog', dialog => dialog.dismiss());
+  await start.click();
+  expect(await page.evaluate(k => localStorage.getItem(k), key)).toBe(raw);
+  await expect(page.getByTestId('exam-timer')).toHaveCount(0);
+  await page.evaluate(k => {
+    const original = Storage.prototype.setItem;
+    Storage.prototype.setItem = function(name, value) {
+      if (name === k) throw new DOMException('Test quota failure', 'QuotaExceededError');
+      original.call(this, name, value);
+    };
+  }, key);
+  page.once('dialog', dialog => dialog.accept());
+  await start.click();
+  await expect(page.getByText(/Salvestatud kirjutamiskatset ei saa taastada/)).toBeVisible();
+  await expect(page.getByText('Eksami salvestamine ebaõnnestus või ülesanded puuduvad.')).toBeVisible();
+  await expect(page.getByTestId('exam-timer')).toHaveCount(0);
+  expect(await page.evaluate(k => localStorage.getItem(k), key)).toBe(raw);
+  expect(await page.evaluate(old => Array.from({ length: localStorage.length }, (_, i) => localStorage.key(i))
+    .some(k => k !== null && k.includes(':exam-kirjutamine') && localStorage.getItem(k) === old), raw)).toBe(true);
+  await page.reload();
+  page.once('dialog', dialog => dialog.accept());
+  await page.getByRole('button', { name: 'Alusta eksamit' }).click();
+  await expect(page.getByTestId('exam-timer')).toBeVisible();
+  expect(await page.evaluate(k => localStorage.getItem(k), key)).not.toBe(raw);
+  expect(await page.evaluate(old => Array.from({ length: localStorage.length }, (_, i) => localStorage.key(i))
+    .some(k => k !== null && k.includes(':exam-kirjutamine') && localStorage.getItem(k) === old), raw)).toBe(true);
+});
