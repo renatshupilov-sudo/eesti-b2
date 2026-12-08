@@ -146,7 +146,7 @@ Olen teie keskuse püsiklient juba kaks aastat. Käin tavaliselt kolm korda näd
 
 Sain hiljuti teada, et kuupileti hind tõuseb järgmisest kuust kolmandiku võrra. Mõistan, et kulud on kasvanud, kuid teenus ise ei parane. Hommikuti on basseinis endiselt nii palju inimesi, et rajal on raske ujuda, ja lahtiolekuajad jäävad samaks.
 
-Teen ettepaneku pakkuda soodsamat päevapiletit neile, kes saavad trenni teha väiksema koormusega kellaaegadel. See jaotaks külastajad päeva peale ühtlasemalt ja vähendaks hommikust tunglemist. Samuti võiks püsiklientidele kehtida väiksem hinnatõus. Pikemas plaanis aitaks olukorda ka basseini varasem avamine hommikul.
+Teen ettepaneku pakkuda soodsamat kuupiletit neile, kes käivad trennis väiksema külastatavusega kellaaegadel. See jaotaks külastajad päeva jooksul ühtlasemalt ja vähendaks hommikust tunglemist. Samuti võiks püsiklientidele kehtida väiksem hinnatõus. Pikemas plaanis aitaks olukorda ka basseini varasem avamine hommikul.
 
 Kuidas kavatsete klientide arvamust arvesse võtta? Kas korraldate näiteks küsitluse või avaliku kohtumise? Olen meelsasti valmis oma kogemust jagama.
 
@@ -154,11 +154,11 @@ Lugupidamisega
 Kadri Tamm`,
   'kokkuvote-eesti-keele-oppimise-viisid': `Tabel võrdleb, millist peamist viisi kasutasid täiskasvanud eesti keele õppimiseks 2020. ja 2025. aastal. Mõlemal aastal oli kõige levinum keelekursus, kuid selle osakaal on viie aastaga märgatavalt vähenenud.
 
-2020. aastal õppis kursusel 46 protsenti vastanutest, 2025. aastal aga 34 protsenti, mis teeb vahe 12 protsendipunkti. Samal ajal kasvas iseseisva õppimise osakaal 18 protsendilt 29 protsendile. Vestlusrühmade ja keelekohvikute kasutajate osakaal suurenes 6 protsendilt 15 protsendile ehk üle kahe korra. Suhtlemine tööl, mis oli 2020. aastal teine levinum viis, langes 22 protsendilt 16 protsendile.
+2020. aastal õppis kursusel 46 protsenti vastanutest, 2025. aastal aga 34 protsenti, mis teeb vahe 12 protsendipunkti. Samal ajal suurenes iseseisva õppimise osakaal 11 protsendipunkti, 18 protsendilt 29 protsendile. Vestlusrühmade ja keelekohvikute kasutajate osakaal suurenes 6 protsendilt 15 protsendile ehk üle kahe korra. Suhtlemine tööl, mis oli 2020. aastal teine levinum viis, langes 22 protsendilt 16 protsendile.
 
 Võimalik, et iseseisva õppimise populaarsust on suurendanud uued äpid ja veebikursused, mida saab kasutada endale sobival ajal. Vestlusrühmade kasv võib olla seotud sellega, et neid korraldatakse rohkem. Tabel ei näita siiski muutuste tegelikke põhjuseid.
 
-Minu arvates ei piisa keele omandamiseks ühest viisist. Kursus annab vajaliku grammatikaaluse ja äpp aitab sõnavara korrata, kuid rääkima õpib inimene ainult rääkides. Seepärast peaks iga õppija leidma võimaluse vestelda emakeelsete kõnelejatega, näiteks keelekohvikus või töö juures. Kõige tõhusam on minu meelest kursuse ja regulaarse vestluspraktika kombinatsioon.`,
+Minu arvates ei piisa keele omandamiseks ühest viisist. Kursus annab vajalikud grammatika põhialused ja äpp aitab sõnavara korrata, kuid rääkima õpib inimene ainult rääkides. Seepärast peaks iga õppija leidma võimaluse vestelda emakeelsete kõnelejatega, näiteks keelekohvikus või töö juures. Kõige tõhusam on minu meelest kursuse ja regulaarse vestluspraktika kombinatsioon.`,
   'kiri-muuseumile-kulastusinfo': `Lugupeetud muuseumi töötajad!
 
 Soovin järgmisel laupäeval koos oma ema ja tädiga külastada teie uut näitust. Oleme sellest palju kuulnud ning tahaksime muuseumis veeta umbes kaks tundi. Meie jaoks oleks kõige sobivam aeg kella üheteistkümne paiku hommikul.
