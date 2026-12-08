@@ -1,0 +1,194 @@
+{
+  "id": "b2-monoloog-uni",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuidas paremini magada?",
+    "ru": "Как лучше спать?"
+  },
+  "instruction": {
+    "et": "Kuula unearsti nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Arsti nõuanded on harjutuse sisu, mitte isiklik meditsiiniline nõuanne.",
+    "ru": "Прослушайте советы врача-сомнолога. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Советы врача — содержание упражнения на понимание, а не личная медицинская консультация."
+  },
+  "skill": "kuulamine",
+  "topic": "tervis",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-uni.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari"
+    },
+    "speakerNames": {
+      "A": "Unearst"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere! Olen unearst ja räägin täna sellest, miks nii paljud täiskasvanud magavad halvasti ja mida saab ise ära teha, enne kui arsti poole pöörduda."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõigepealt: täiskasvanu vajab enamasti seitse kuni üheksa tundi und. Kui teil on hommikul ärkamiseks vaja mitut äratuskella ja olete päeval pidevalt unine, magate tõenäoliselt liiga vähe, isegi kui teile tundub, et olete sellega harjunud."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõige olulisem on regulaarsus. Minge magama ja tõuske üles enam-vähem samal ajal, ka nädalavahetustel. Kui nädalavahetusel magate lõunani, on pühapäeva õhtul raske uinuda ja esmaspäeva hommik on veelgi raskem."
+      },
+      {
+        "speaker": "A",
+        "text": "Teine tähtis asi on valgus. Ekraanide sinine valgus annab ajule märku, et on veel päev. Seepärast soovitan panna telefon ja arvuti ära vähemalt tund enne magamaminekut. Hommikul tasub aga minna võimalikult varsti päevavalguse kätte."
+      },
+      {
+        "speaker": "A",
+        "text": "Paljud arvavad, et klaas veini aitab paremini magada. Tegelikult jääb inimene alkoholi mõjul küll kiiremini magama, kuid uni on katkendlik ja pinnapealne. Kohvi ei soovita ma juua pärast kella kahte päeval, sest selle mõju kestab kauem, kui arvatakse."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui te pool tundi pärast voodisse minekut ikka magama ei jää, ärge lamage ega vahtige lakke. Tõuske üles, minge teise tuppa ja tehke midagi rahulikku, näiteks lugege paberraamatut. Tagasi voodisse minge alles siis, kui tunnete end unisena."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui need nõuanded mõne nädala jooksul ei aita või kui lähedased ütlevad, et te norskate valjult ja teie hingamine vahepeal seiskub, minge kindlasti perearsti juurde. Unehäireid saab ravida, nii et pole mõtet neid aastaid taluda."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "2ed9773d48336e89eaebbfc2b625f55e935ad7bac7aff2c6942cbc4fcf9e5bd0",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "c866741b7dece26f8ec286e9c26ea5abb537cde91248293304703add075656b3",
+    "configSha256": "607f5816552c80718925ada34e0dfd626c6480329628b591123274eb4a4e25b7",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "c866741b7dece26f8ec286e9c26ea5abb537cde91248293304703add075656b3"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis võib näidata, et inimene magab liiga vähe?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta näeb palju unenägusid."
+        },
+        {
+          "id": "b",
+          "text": "Ta ärkab hommikul ilma äratuskellata."
+        },
+        {
+          "id": "c",
+          "text": "Tal on päeval pidevalt uni peal."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Arsti sõnul magab inimene tõenäoliselt liiga vähe, kui tal on ärkamiseks vaja mitut äratuskella ja ta on päeval pidevalt unine. Unenägudest arst ei räägi ja ilma äratuskellata ärkamist ta unepuuduse märgina ei nimeta.",
+        "ru": "По словам врача, человек, вероятно, спит слишком мало, если ему нужно несколько будильников и днём он постоянно сонный. О сновидениях врач не говорит, а пробуждение без будильника признаком недосыпа не называет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida ütleb arst nädalavahetusel lõunani magamise kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Siis jääb päev lühikeseks."
+        },
+        {
+          "id": "b",
+          "text": "Unerütm läheb siis sassi."
+        },
+        {
+          "id": "c",
+          "text": "Pikk uni teeb pea valutama."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Arsti sõnul on pärast lõunani magamist pühapäeva õhtul raske uinuda ja esmaspäeva hommik on veelgi raskem ehk unerütm läheb sassi. Päeva lühenemisest ega peavalust ta ei räägi.",
+        "ru": "По словам врача, если спать до обеда, в воскресенье вечером трудно уснуть, а утро понедельника ещё тяжелее, то есть ритм сна сбивается. О том, что день становится короче, или о головной боли он не говорит."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida soovitab arst teha vähemalt tund enne magamaminekut?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Panna ekraaniga seadmed kõrvale."
+        },
+        {
+          "id": "b",
+          "text": "Teha kerget trenni."
+        },
+        {
+          "id": "c",
+          "text": "Juua sooja piima."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Arst soovitab panna telefon ja arvuti ära vähemalt tund enne magamaminekut, sest ekraanide sinine valgus annab ajule märku, et on veel päev. Trennist ega soojast piimast ta ei räägi.",
+        "ru": "Врач советует убрать телефон и компьютер как минимум за час до сна, потому что синий свет экранов сигнализирует мозгу, что ещё день. О тренировке или тёплом молоке он не говорит."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida ütleb arst alkoholi kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Klaas veini parandab und."
+        },
+        {
+          "id": "b",
+          "text": "Alkohol und ei mõjuta."
+        },
+        {
+          "id": "c",
+          "text": "Alkohol teeb une halvemaks."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Arsti sõnul jääb inimene alkoholi mõjul küll kiiremini magama, kuid uni on katkendlik ja pinnapealne. Kiirem uinumine ei tähenda paremat und, seega on valed nii väide, et vein parandab und, kui ka see, et alkohol und ei mõjuta.",
+        "ru": "По словам врача, под действием алкоголя человек засыпает быстрее, но сон прерывистый и поверхностный. Быстрое засыпание не означает лучший сон, поэтому неверны и утверждение, что вино улучшает сон, и то, что алкоголь на сон не влияет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida soovitab arst teha, kui poole tunni jooksul ei õnnestu uinuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tõusta ja tegeleda millegi rahulikuga."
+        },
+        {
+          "id": "b",
+          "text": "Jääda voodisse ja oodata, kuni uni tuleb."
+        },
+        {
+          "id": "c",
+          "text": "Võtta unerohtu ja proovida uuesti."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Arst soovitab tõusta, minna teise tuppa ja teha midagi rahulikku, näiteks lugeda paberraamatut. Voodisse lamama jääda ta ei soovita ja unerohust arst ei räägi.",
+        "ru": "Врач советует встать, перейти в другую комнату и заняться чем-то спокойным, например почитать бумажную книгу. Оставаться лежать в постели он не советует, а о снотворном в этой лекции речи нет."
+      }
+    }
+  ]
+}
