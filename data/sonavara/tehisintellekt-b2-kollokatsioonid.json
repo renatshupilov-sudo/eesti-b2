@@ -197,27 +197,27 @@
             "taastoota"
           ],
           "options": [
-            "kirjutada",
-            "tõlkida",
+            "taastada",
             "taastoota",
-            "maksta"
+            "toota",
+            "salvestada"
           ],
           "explanation": {
-            "et": "Eelarvamusi taastootma tähendab neid uuesti esile tooma ja kinnistama. Teised verbid ei sobi tähenduse poolest.",
-            "ru": "Taastootma — воспроизводить (предубеждения)."
+            "et": "Eelarvamusi taastootma tähendab neid uuesti esile tooma ja kinnistama. Taastama tähendab kadunud või hävinud asja tagasi toomist. Tootma tähendab millegi uue valmistamist, aga asesõna „neid“ viitab andmetes juba olevatele eelarvamustele. Salvestama tähendab andmete talletamist: eelarvamusi ei salvestata otsustesse, otsused hoopis peegeldavad neid.",
+            "ru": "Taastootma (eelarvamusi) — воспроизводить предубеждения. Taastama — восстанавливать утраченное; tootma — производить новое, а «neid» указывает на уже существующие предубеждения; salvestama — сохранять данные, по смыслу не подходит."
           },
           "references": [
             {
               "sonaveeb": "taastootma"
             },
             {
-              "sonaveeb": "kirjutama"
+              "sonaveeb": "taastama"
             },
             {
-              "sonaveeb": "tõlkima"
+              "sonaveeb": "tootma"
             },
             {
-              "sonaveeb": "maksma"
+              "sonaveeb": "salvestama"
             }
           ]
         }
@@ -392,27 +392,27 @@
             "kehtestanud"
           ],
           "options": [
-            "ehitanud",
-            "tootnud",
+            "kehtinud",
+            "järginud",
             "kehtestanud",
-            "istutanud"
+            "sõlminud"
           ],
           "explanation": {
-            "et": "Reegleid kehtestama tähendab neid ametlikult jõustama. Ehitama, tootma ja istutama reeglitega ei ühildu.",
-            "ru": "Reegleid kehtestama — устанавливать правила."
+            "et": "Reegleid kehtestama tähendab neid ametlikult kehtima panema. Kehtima ei võta sihitist (reeglid kehtivad). Järgima nõuaks osastavat sihitist (järginud rangeid reegleid) ega seo laiendit „kasutamisele“. Sõlmima käib lepingu või kokkuleppe, mitte reeglite kohta.",
+            "ru": "Reegleid kehtestama — устанавливать правила. Kehtima не принимает дополнения (правила действуют); järgima требует партитива и не сочетается с «kasutamisele»; sõlmima говорят о договоре или соглашении, а не о правилах."
           },
           "references": [
             {
               "sonaveeb": "kehtestama"
             },
             {
-              "sonaveeb": "ehitama"
+              "sonaveeb": "kehtima"
             },
             {
-              "sonaveeb": "tootma"
+              "sonaveeb": "järgima"
             },
             {
-              "sonaveeb": "istutama"
+              "sonaveeb": "sõlmima"
             }
           ]
         }
@@ -420,7 +420,7 @@
     },
     {
       "id": "i11",
-      "text": "Tehisintellekt suudab sekunditega {{g11}} andmehulki, mille läbivaatamiseks kuluks inimesel kuid.",
+      "text": "Tehisintellekt suudab sekunditega {{g11}} andmehulki, mille läbivaatamiseks kuluks inimesel mitu kuud.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -433,12 +433,12 @@
           "options": [
             "töötada",
             "töödelda",
-            "harida",
-            "küpsetada"
+            "taotleda",
+            "tühistada"
           ],
           "explanation": {
-            "et": "Andmeid töötlema (osastava sihitisega). Töötama vajab kaasaütlevat (andmetega töötama), harima ja küpsetama ei sobi.",
-            "ru": "Andmeid töötlema — обрабатывать данные. Töötama требует совместного падежа."
+            "et": "Andmeid töötlema (osastava sihitisega). Töötama ilma partiklita sihitist ei võta (andmetega töötama); partikliga „läbi töötama“ lauses ei ole. Taotlema tähendab näiteks toetuse või loa saamiseks avalduse esitamist, tühistama näiteks otsuse või broneeringu kehtetuks muutmist.",
+            "ru": "Andmeid töötlema — обрабатывать данные. Töötama без частицы не принимает дополнения (andmetega töötama), а частицы «läbi» в предложении нет. Taotlema — ходатайствовать (о пособии, разрешении), tühistama — отменять (решение, бронь)."
           },
           "references": [
             {
@@ -448,10 +448,10 @@
               "sonaveeb": "töötama"
             },
             {
-              "sonaveeb": "harima"
+              "sonaveeb": "taotlema"
             },
             {
-              "sonaveeb": "küpsetama"
+              "sonaveeb": "tühistama"
             }
           ]
         }
