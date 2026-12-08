@@ -148,6 +148,8 @@ describe('exam content revision guard', () => {
     const changedPool = exercises.map(e => e.id === task.id ? changed : e);
     expect(examResults({ ...restored, tasks: [changed, ...restored.tasks.slice(1)] }).filter(result => result.status === 'correct')).toHaveLength(0);
     expect(load(localStorage, 2000, 'lugemine', changedPool)).toBeNull();
+    const reviewedPool = exercises.map(e => e.id === task.id ? { ...e, review: { ...e.review, note: 'New independent review note.' } } : e);
+    expect(load(localStorage, 2000, 'lugemine', reviewedPool)?.answers[key]).toBe(item.correct);
     expect(load(localStorage, 2000, 'lugemine', exercises.map(e => e.id === task.id ? { ...e, version: e.version + 1 } : e))).toBeNull();
     expect(localStorage.getItem(SESSION_KEY)).toBe(raw);
     expect(load(localStorage, 2000)?.answers[key]).toBe(item.correct);
