@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Independent review of revised questions pending. Owner listening attestation retained for the unchanged recording."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Independent review of revised questions pending. Owner listening attestation retained for the unchanged recording. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-nutitelefon.mp3",
@@ -71,7 +71,7 @@
     "audioSha256": "984e5fbdfbf8bf9c3917c15c000e3537931d294ae0993546340a3031f2092053",
     "configSha256": "32f601ea84f1e1d7941566e6afc5d114f5b568d5a572015f4bced1a10616af2f",
     "listenedBy": "Renat",
-    "listenedAt": "2026-12-07",
+    "listenedAt": "2026-12-08",
     "listenedAudioSha256": "984e5fbdfbf8bf9c3917c15c000e3537931d294ae0993546340a3031f2092053"
   },
   "items": [

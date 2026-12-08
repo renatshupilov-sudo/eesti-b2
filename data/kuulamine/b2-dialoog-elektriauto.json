@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Independent review of revised questions pending. Human listening of the current recording pending."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Independent review of revised questions pending. Human listening of the current recording pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-elektriauto.mp3",
@@ -87,7 +87,10 @@
     "scriptSha256": "995008a2ef15ef048995c2c5a53556c5fb119eee0e887e918186178d01dba4ad",
     "generatedAt": "2026-12-07",
     "audioSha256": "6fae16f907672c6c99b2cee54c3dc539c380401f33d5ffd2e0bbc3596ac1b095",
-    "configSha256": "1f0bcf48f7b560094f33d0c7721df6348a5aaeed622f9aa00abdbf589ef80059"
+    "configSha256": "1f0bcf48f7b560094f33d0c7721df6348a5aaeed622f9aa00abdbf589ef80059",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "6fae16f907672c6c99b2cee54c3dc539c380401f33d5ffd2e0bbc3596ac1b095"
   },
   "items": [
     {
