@@ -1,0 +1,206 @@
+{
+  "id": "talvine-rattatee-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Rattaga ka talvel",
+    "ru": "На велосипеде и зимой"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите на каждый вопрос один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный искусственным интеллектом. Люди, учреждения и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Rattaga ka talvel",
+    "paragraphs": [
+      "Veel viis aastat tagasi oli Vesioja linnas talvel jalgratast näha harva. Talvel sõitsid rattaga peamiselt need, kellel muud valikut polnud. Kui lumi maha tuli, jäid rattateed sageli nädalateks lumest puhastamata ja paljudes kohtades kuhjati sõiduteedelt lükatud lumi just neile. Linnavalitsuse liikluskorraldaja Kristjan Mägi meenutab, et kaebusi ei tulnud peaaegu üldse. „Me tõlgendasime seda nii, et talvel ei vaja keegi rattateid. Hiljem saime aru, et inimesed olid lihtsalt lootuse kaotanud,“ ütleb ta.",
+      "Muutus algas ühest küsitlusest, millele vastas ligi kaks tuhat inimest. Linn uuris elanikelt, miks nad talvel sõidavad autoga või bussiga, kuigi suvel liiguvad rattaga. Kõige sagedamini nimetati mitte külma, vaid libedust ja lumevalle ristmikel. Paljud vastajad kirjutasid, et oleksid valmis sõitma ka miinuskraadidega, kui teekate oleks ohutu. Selle põhjal otsustati katsetada uut korda: kolme peamise rattatee puhastamine muudeti sama tähtsaks kui sõiduteede puhastamine.",
+      "Katseaasta reeglid olid lihtsad. Rattateid hakkas puhastama sama firma, mis hoolitses ka sõiduteede eest, nii et uut hanget ei korraldatud. Peamised rattateed pidid olema lumest puhastatud hommikul kella seitsmeks, enne kui inimesed tööle ja kooli lähevad. Libeduse vastu kasutati soola asemel peent killustikku, sest linna hinnangul kahjustab sool jalgrattaid ja haljastust. Lisaks pandi rattateede äärde sildid telefoninumbriga, millele sai teatada puhastamata lõigust. Hiljem loodi ka veebikaart, kus oli näha, millised lõigud on juba puhastatud. Esimesel talvel tuli üle kahesaja teate ja enamik neist puudutas ristmikke.",
+      "Tulemused üllatasid ka korraldajaid. Loendurite andmetel sõitis peamistel rattateedel jaanuaris umbes kolmandik suvisest ratturite hulgast, kuigi varem oli see olnud vaid mõni protsent. Samal ajal lühenesid hommikused ummikud kesklinna sissesõiduteedel, kuid Mägi ei julge väita, et põhjus oli just rattasõit. Ta rõhutab, et talvine ratturite arv ei jõua kunagi suvise tasemeni ja see polnudki eesmärk. „Me ei taha kedagi sundida. Tahame, et rattaga sõitmine oleks talvel üks võimalus, mitte julgustükk,“ selgitab ta.",
+      "Kõigile ei ole uus kord meeldinud. Osa autojuhte leiab, et linn kulutab raha väheste ratturite peale, samal ajal kui kõrvaltänavad jäävad pärast tuisku sageli pooleks päevaks lumme. Linnavalitsuse andmetel moodustab rattateede hooldus talvise teehoolduse eelarvest siiski alla kümnendiku. Mõni autojuht on kurtnud ka selle üle, et killustik lendab rattateelt sõiduteele ja kriimustab autosid. Mägi tunnistab, et kõrvaltänavate olukord on tõepoolest probleem: „See on õigustatud kriitika ja sellega tuleb tegeleda eraldi, mitte ratturite arvelt.“",
+      "Üks talvistest ratturitest on 58-aastane raamatupidaja Ülle Saar, kelle kodust tööle on neli kilomeetrit. Esimesel talvel ostis ta naastrehvid alles pärast seda, kui oli kaks korda kukkunud. „Nüüd ei kujuta ma ettegi, et peaksin hommikul bussipeatuses külmetama. Rattaga jõuan kiiremini kohale ja tuju on parem,“ räägib ta. Kõige raskemad on tema sõnul hommikud pärast jäätuvat vihma, kui ka hooldatud tee on libe nagu klaas. Algajatel soovitab Saar alustada lühematest sõitudest ja valida esialgu teed, mida hooldatakse kõige paremini.",
+      "Pärast kolme talve on katsest saanud linnas tavaline kord ja mitu naaberomavalitsust on juba uurinud, kuidas seda korraldati. Järgmise sammuna kavatsetakse rattateedega ühendada ka kaks uut elurajooni, kust praegu pääseb kesklinna ainult mööda tiheda liiklusega maanteed. Ehitustööd peaksid algama järgmisel suvel. Mägi lisab, et suurim õppetund ei olnud tehniline. „Me eeldasime, et teame, mida inimesed vajavad. Tegelikult tuli neilt lihtsalt küsida ja siis tähelepanelikult kuulata,“ ütleb ta."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas tõlgendas linnavalitsus alguses seda, et kaebusi ei tulnud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seda peeti märgiks, et talvistele rattateedele pole nõudlust."
+        },
+        {
+          "id": "b",
+          "text": "Arvati, et elanikud on lume koristamisega üldiselt rahul."
+        },
+        {
+          "id": "c",
+          "text": "Arvati, et inimesed eelistavad talvel sõita linnaliinibussiga."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 1: „Me tõlgendasime seda nii, et talvel ei vaja keegi rattateid.“ Rahulolu ega bussi eelistamist tekst sel puhul ei maini. Alles hiljem mõisteti, et inimesed olid lootuse kaotanud.",
+        "ru": "Абзац 1: сначала решили, что зимой велодорожки никому не нужны. Об удовлетворённости уборкой или о предпочтении автобуса не говорится. Лишь позже поняли, что люди потеряли надежду."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida nimetati küsitluses kõige sagedamini talvise rattasõidu takistuseks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Külm ilm ja hommikune pimedus."
+        },
+        {
+          "id": "b",
+          "text": "Libe teekate ja ristmikele kuhjatud lumi."
+        },
+        {
+          "id": "c",
+          "text": "See, et töökohtades polnud rataste hoidmiseks kohta."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 2: kõige sagedamini nimetati „mitte külma, vaid libedust ja lumevalle ristmikel“. Pimedust ega rataste hoidmist tekst ei maini.",
+        "ru": "Абзац 2: чаще всего называли не холод, а гололёд и снежные валы на перекрёстках. О темноте и хранении велосипедов в тексте ничего не сказано."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks kasutati libeduse vastu soola asemel killustikku?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sest killustik on soolast tunduvalt odavam."
+        },
+        {
+          "id": "b",
+          "text": "Sest sool ei toimi suure pakasega."
+        },
+        {
+          "id": "c",
+          "text": "Sest sool tekitab linna arvates kahju ratastele ja taimedele."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 3: killustikku kasutati, „sest linna hinnangul kahjustab sool jalgrattaid ja haljastust“. Hinda ega pakast tekst põhjusena ei nimeta.",
+        "ru": "Абзац 3: щебень использовали, потому что, по оценке города, соль портит велосипеды и зелёные насаждения. Цена и мороз как причина не названы."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Millist eesmärki rõhutab Kristjan Mägi?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eesmärk on, et talvel sõidaks rattaga sama palju inimesi kui suvel."
+        },
+        {
+          "id": "b",
+          "text": "Rattaga sõitmine peaks talvel olema valik, mitte vapruse proov."
+        },
+        {
+          "id": "c",
+          "text": "Linn kavatseb talvel autoga sõitmist kesklinnas piirata."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 4: „Tahame, et rattaga sõitmine oleks talvel üks võimalus, mitte julgustükk.“ Suvise arvuni jõudmine ei olnud eesmärk ja kedagi sundida ei taheta.",
+        "ru": "Абзац 4: езда на велосипеде зимой должна быть возможностью, а не подвигом. Цели сравняться с летним показателем не было, и никого принуждать не хотят."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuidas suhtub Mägi kriitikasse kõrvaltänavate hoolduse kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta peab seda alusetuks, sest rattateede hooldus maksab vähe."
+        },
+        {
+          "id": "b",
+          "text": "Ta nõustub, et kõrvaltänavate hooldusele tuleb leida eraldi lahendus."
+        },
+        {
+          "id": "c",
+          "text": "Ta lubab kõrvaltänavate jaoks võtta raha rattateede hooldusest."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 5: Mägi peab kõrvaltänavate kriitikat õigustatuks ja ütleb, et sellega tuleb tegeleda „eraldi, mitte ratturite arvelt“. Seega ta ei pea seda alusetuks ega võta raha rattateedelt.",
+        "ru": "Абзац 5: Мяги считает критику по поводу боковых улиц справедливой и говорит, что заниматься этим нужно отдельно, а не за счёт велосипедистов. Поэтому он не считает её необоснованной и не предлагает брать деньги из содержания велодорожек."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Mida saame teada Ülle Saare esimese talve kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naastrehvid hankis ta alles pärast kahte kukkumist."
+        },
+        {
+          "id": "b",
+          "text": "Algul sõitis ta ainult lühikesi vahemaid."
+        },
+        {
+          "id": "c",
+          "text": "Halva ilmaga läks ta tihti tööle bussiga."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 6: ta ostis naastrehvid „alles pärast seda, kui oli kaks korda kukkunud“. Lühematest sõitudest alustamine on tema soovitus algajatele, mitte tema enda kogemus. Bussi mainib ta ainult praeguse olukorra kohta. Et ta esimesel talvel bussiga käis, tekst ei ütle.",
+        "ru": "Абзац 6: шипованные шины она купила лишь после двух падений. Начинать с коротких поездок она советует новичкам, но не говорит, что сама так начинала. Автобус она упоминает только говоря о настоящем; о поездках на автобусе в первую зиму в тексте не сказано."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Mida peab Mägi katse kõige olulisemaks õppetunniks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Uute elurajoonide ühendamine on tehniliselt keeruline."
+        },
+        {
+          "id": "b",
+          "text": "Killustik sobib libeduse vastu paremini kui sool."
+        },
+        {
+          "id": "c",
+          "text": "Elanike vajaduste kohta tuleb küsida neilt endilt."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 7: suurim õppetund ei olnud tehniline: „tuli neilt lihtsalt küsida ja siis tähelepanelikult kuulata“. Elurajoonide ühendamine on järgmine samm ja killustik on tehniline lahendus.",
+        "ru": "Абзац 7: главный урок был не техническим: нужно было просто спросить жителей и внимательно выслушать. Подключение районов — следующий шаг, а щебень — техническое решение."
+      }
+    }
+  ]
+}
