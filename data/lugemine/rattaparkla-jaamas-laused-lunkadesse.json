@@ -1,6 +1,6 @@
 {
   "id": "rattaparkla-jaamas-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Jalgrattaga rongijaama",
@@ -38,7 +38,7 @@
         "Parkla avamise järel tuli välja üks ootamatu puudus: õhtuti oli raske leida oma ratast, sest kõik hoidjad nägid ühesugused välja. {{g4}} Nüüd saab inimene näiteks meelde jätta, et jättis ratta sinisele alale, ega pea enam kogu parklat läbi käima.",
         "Lisaks paigaldati parklasse pump ja mõned tööriistad, et enne rongile minekut saaks väiksemaid rikkeid parandada. {{g5}} Kokkuleppe kohaselt käib selle töökoja töötaja kord nädalas tööriistu kontrollimas ja vahetab vajaduse korral katkised osad välja.",
         "Kolme kuu möödudes korraldati parklas küsitlus. Enamik vastanutest leidis, et rattaga jaama sõitmine on muutunud mugavamaks. {{g6}} Hiljem küsiti parkla kasutajatelt ka seda, kuidas nad enne parkla rajamist jaama jõudsid.",
-        "Talvel osutus parkla kasutamine keerulisemaks, sest lumekoristusmasin ei mahtunud rattahoidjate vahele. {{g7}} Nüüd saab masin põhiliselt liikumisteelt lume ära lükata ning ka talvel sõitvad ratturid pääsevad oma rataste juurde. Kevadel paigutatakse hoidjad taas endistele kohtadele.",
+        "Talvel osutus parkla kasutamine keerulisemaks, sest lumekoristusmasin ei mahtunud rattahoidjate vahele. {{g7}} Nüüd saab masin peamiselt liikumisteelt lume ära lükata ning ka talvel sõitvad ratturid pääsevad oma rataste juurde. Kevadel paigutatakse hoidjad taas endistele kohtadele.",
         "Linnavalitsus kaalub nüüd rattaparklate rajamist ka bussipeatuste juurde. {{g8}} Tema sõnul tuleks enne ehitamist uurida iga peatuse kasutajate vajadusi, mitte lähtuda ainult raudteejaama juures kogutud andmetest."
       ],
       "sentences": [
@@ -56,7 +56,7 @@
         },
         {
           "id": "x4",
-          "text": "Linna kodulehel avati nimekiri inimestele, kes sooviksid uut rattaparklat regulaarselt kasutada."
+          "text": "Linna kodulehel sai anda teada soovist uut rattaparklat kasutada."
         },
         {
           "id": "x5",
@@ -84,8 +84,8 @@
           "id": "g1",
           "answer": "x4",
           "explanation": {
-            "et": "Linn kogub nimekirja abil andmeid võimalike kasutajate kohta. Järgmises lauses lisandub küsimus kasutamise sageduse kohta; pelgalt nimekiri ei näita, kui palju kohti iga päev vajatakse.",
-            "ru": "Город собирает сведения о потенциальных пользователях с помощью списка. Далее уточняется частота использования: сам по себе список не показывает, сколько мест требуется ежедневно."
+            "et": "Linn kogub veebis andmeid võimalikest kasutajatest. Järgnev küsimus kasutamise sageduse kohta täpsustab, kui palju parkimiskohti tegelikult vajatakse.",
+            "ru": "Город собирает через сайт сведения о потенциальных пользователях. Следующий вопрос о частоте использования уточняет реальную потребность в парковочных местах."
           }
         },
         {
@@ -108,8 +108,8 @@
           "id": "g4",
           "answer": "x1",
           "explanation": {
-            "et": "Eelmises lauses kirjeldatakse ühesuguste hoidjate tõttu tekkinud probleemi. Järgmises lauses mainitud sinine ala on näide värvidega tähistamisest. Jalgrattaklubi liikmete kutsumine avamisele seda seost ei loo. Lause x9 ei sobi ka teistesse lünkadesse: avamisele kutsutud klubi liikmed ei selgita ühtegi järgnevat otsust, mõõtmist ega uurimisküsimust.",
-            "ru": "В предыдущем предложении описана проблема одинаковых стоек. Упомянутая далее синяя зона — пример цветовой маркировки. Приглашение членов велоклуба на открытие такой связи не создаёт. Предложение x9 не подходит и к другим пропускам: приглашённые на открытие члены клуба не объясняют ни последующие решения, ни замеры, ни исследовательский вопрос."
+            "et": "Eelmises lauses kirjeldatakse ühesuguste hoidjate tõttu tekkinud probleemi. Järgmises lauses mainitud sinine ala on näide värvidega tähistamisest. Jalgrattaklubi liikmete kutsumine avamisele seda seost ei loo. Avamisele kutsumise lause ei sobi ka teistesse lünkadesse: avamisele kutsutud klubi liikmed ei selgita ühtegi järgnevat otsust, mõõtmist ega uurimisküsimust.",
+            "ru": "В предыдущем предложении описана проблема одинаковых стоек. Упомянутая далее синяя зона — пример цветовой маркировки. Приглашение членов велоклуба на открытие такой связи не создаёт. Предложение о приглашении на открытие не подходит и к другим пропускам: приглашённые на открытие члены клуба не объясняют ни последующие решения, ни замеры, ни исследовательский вопрос."
           }
         },
         {
@@ -140,8 +140,8 @@
           "id": "g8",
           "answer": "x3",
           "explanation": {
-            "et": "Liiklusspetsialist Kärt Männik on järgmises lauses sõna „tema“ vaste. Jutt käib uutest bussipeatuste parklatest. Lause x2 käsitleb perede rataste mõõtmist enne jaama parkla ehitamist, mida vajab lünk 3; see ei anna põhjendust edasiste plaanidega mitte kiirustada.",
-            "ru": "Специалист по дорожному движению Кярт Мянник — лицо, к которому относится слово «tema» далее. Речь идёт о новых парковках у автобусных остановок. Предложение x2 о замерах велосипедов перед строительством парковки у станции необходимо для пропуска 3 и не объясняет, почему не стоит торопиться с дальнейшими планами."
+            "et": "Liiklusspetsialist Kärt Männik on järgmises lauses sõna „tema“ vaste. Jutt käib uutest bussipeatuste parklatest. Rataste mõõtmise lause käsitleb perede rataste mõõtmist enne jaama parkla ehitamist, mida vajab lünk 3; see ei anna põhjendust edasiste plaanidega mitte kiirustada.",
+            "ru": "Специалист по дорожному движению Кярт Мянник — лицо, к которому относится слово «tema» далее. Речь идёт о новых парковках у автобусных остановок. Предложение о замерах о замерах велосипедов перед строительством парковки у станции необходимо для пропуска 3 и не объясняет, почему не стоит торопиться с дальнейшими планами."
           }
         }
       ]
