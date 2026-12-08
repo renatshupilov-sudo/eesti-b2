@@ -290,12 +290,12 @@
           "options": [
             "kinnitada",
             "säilitada",
-            "taluda",
+            "jagada",
             "pakkuda"
           ],
           "explanation": {
-            "et": "Suhet säilitama = suhet alles hoidma. Kinnitama, taluma ja pakkuma ei sobi suhtega selles tähenduses.",
-            "ru": "Suhet säilitama — сохранять отношения. Kinnitama, taluma, pakkuma в этом значении не подходят."
+            "et": "Suhet säilitama = suhet alles hoidma. Suhet kinnitama, jagama ja pakkuma ei tähenda suhte alleshoidmist.",
+            "ru": "Suhet säilitama — сохранять отношения. Kinnitama, jagama и pakkuma в сочетании со словом suhe не означают «сохранять»."
           },
           "references": [
             {

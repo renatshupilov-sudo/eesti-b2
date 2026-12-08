@@ -75,8 +75,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kaht osalauset ühendava „ja“ ette koma ei panda. Koma tuleb sinna ainult siis, kui see lõpetab vahele jääva kõrvallause või lisandi (vrd esimene ülesanne).",
-        "ru": "Перед «ja», соединяющим две части сложносочинённого предложения, запятая не ставится. Она нужна, только если закрывает стоящее перед «ja» придаточное или приложение (ср. первое задание)."
+        "et": "Kaht osalauset ühendava „ja“ ette tavaliselt koma ei panda. Koma võib „ja“ ette sattuda näiteks siis, kui see lõpetab vahele jääva kõrvallause või lisandi (vrd esimene ülesanne). Selles lauses seda ei ole.",
+        "ru": "Перед «ja», соединяющим две части сложносочинённого предложения, запятая обычно не ставится. Она может оказаться перед «ja», например, если закрывает стоящее перед ним придаточное или приложение (ср. первое задание). В этом предложении такого нет."
       },
       "references": [
         {
@@ -226,11 +226,11 @@
     },
     {
       "id": "q8",
-      "prompt": "Millises lauses on komad õigesti?",
+      "prompt": "Millises lauses on komad õigesti? Kontekst: ta lubas mõlemat – helistada ja dokumendid saata.",
       "options": [
         {
           "id": "a",
-          "text": "Ta lubas, et helistab, ja saadab dokumendid."
+          "text": "Ta lubas, et helistab, ja et saadab dokumendid."
         },
         {
           "id": "b",
@@ -243,8 +243,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "„Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda. Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“",
-        "ru": "Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна. Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.»"
+        "et": "Kontekstis öeldakse, et lubadus käis mõlema tegevuse kohta. „Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda. Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“ Ka samaliigilisi et-lauseid ühendava „ja“ ette koma ei panda (…, et helistab ja et saadab …).",
+        "ru": "В контексте сказано, что обещание касалось обоих действий. Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна. Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.» Перед «ja», соединяющим однородные придаточные с et, запятая тоже не ставится (…, et helistab ja et saadab …)."
       },
       "references": [
         {

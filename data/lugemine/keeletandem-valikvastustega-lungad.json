@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Tartu linnaraamatukogus käivitus sügisel keeletandemite programm, mille eesmärk on viia kokku inimesi, kes soovivad teineteiselt keelt {{g1}}. Eesti keele õppija kohtub kord nädalas eestlasega, kes omakorda tahab harjutada mõnda võõrkeelt. Pool kohtumisest {{g2}} eesti keeles, teine pool keeles, mida eestlane ise õpib. Osalejate seas on nii üliõpilasi ja välismaalt tööle tulnud spetsialiste kui ka pensionäre, kes tahavad oma vene või saksa keele oskust värskendada.",
+      "text": "Ühes Tartu raamatukogus käivitus sügisel keeletandemite programm, mille eesmärk on viia kokku inimesi, kes soovivad teineteiselt keelt {{g1}}. Eesti keele õppija kohtub kord nädalas eestlasega, kes omakorda tahab harjutada mõnda võõrkeelt. Kohtumised on vestlused: pool ajast {{g2}} eesti keeles, teine pool keeles, mida eestlane ise õpib. Osalejate seas on nii üliõpilasi ja välismaalt tööle tulnud spetsialiste kui ka pensionäre, kes tahavad oma vene või saksa keele oskust värskendada.",
       "gaps": [
         {
           "id": "g1",
@@ -66,8 +66,8 @@
             "kirjutatakse"
           ],
           "explanation": {
-            "et": "Kohtumisel vesteldakse (hiljem tekstis: vestlus hakkas jooksma), seega räägitakse. Kohtumise põhisisu on vestlus (mõlemad peavad saama rääkida; vestlus hakkas jooksma). Õpetatakse on vastuolus teise lõiguga, eesti keeles ei saa vaikida ja kirjutamisest tekstis juttu ei ole.",
-            "ru": "На встречах разговаривают (дальше в тексте: vestlus hakkas jooksma), поэтому räägitakse. Суть встреч — разговор (оба должны говорить; vestlus hakkas jooksma). Õpetatakse противоречит второму абзацу, молчать «по-эстонски» нельзя, о письме в тексте речи нет."
+            "et": "Kohtumised on vestlused, seega räägitakse pool ajast eesti keeles. Õpetatakse on vastuolus teise lõiguga (tandem ei ole keeletund), vaikitakse ei sobi vestlusega ja kirjutamisest tekstis juttu ei ole.",
+            "ru": "Встречи — это беседы (vestlused), поэтому половину времени говорят (räägitakse) по-эстонски. Õpetatakse противоречит второму абзацу (тандем — не урок), vaikitakse (молчат) не сочетается с беседой, о письме в тексте речи нет."
           },
           "references": [
             {
@@ -79,7 +79,7 @@
     },
     {
       "id": "p2",
-      "text": "Programmi algataja, raamatukoguhoidja Kaja Mets {{g3}} idee Soomest, kus sarnased programmid toimivad juba aastaid. Tema sõnul ei meenuta tandem {{g4}} keeletundi: grammatikat ei seletata ja vigu parandatakse ainult siis, kui partner seda ise {{g5}}. Oluline on, et mõlemad saaksid rääkida ja et kumbki ei tunneks end õpetajana. Paari sobivuse üle otsustavad osalejad ise pärast kahte esimest kohtumist.",
+      "text": "Programmi algataja, raamatukoguhoidja Kaja Mets, {{g3}} idee Soomest, kus sarnased programmid toimivad juba aastaid. Tema sõnul ei meenuta tandem {{g4}} keeletundi: grammatikat ei seletata ja vigu parandatakse ainult siis, kui partner seda ise {{g5}}. Oluline on, et mõlemad saaksid rääkida ja et kumbki ei tunneks end õpetajana. Paari sobivuse üle otsustavad osalejad ise pärast kahte esimest kohtumist.",
       "gaps": [
         {
           "id": "g3",
@@ -94,7 +94,7 @@
           ],
           "explanation": {
             "et": "Idee tooma (kust) = mujalt üle võtma. Seestütlev „Soomest“ näitab, kust idee pärit on, ja sobib verbiga tooma; „pakkus idee Soomest“ ei ole loomulik, müüma ei sobi sisuliselt ja keelama on vastuolus sellega, et ta programmi algatas.",
-            "ru": "Idee tooma (откуда) — привезти, перенять идею. Pakkuma и müüma означали бы, что Кая отдала идею другим; keelama противоречит тому, что она начала программу."
+            "ru": "Idee tooma (откуда) — перенять идею из другого места. Элатив «Soomest» показывает, откуда идея, и сочетается с глаголом tooma; «pakkus idee Soomest» звучит неестественно, müüma не подходит по смыслу, keelama противоречит тому, что она начала программу."
           },
           "references": [
             {
@@ -148,7 +148,7 @@
     },
     {
       "id": "p3",
-      "text": "Kõik ei läinud kohe libedalt. Esimestel kohtumistel valitses sageli {{g6}} vaikus, sest partnerid ei teadnud, millest rääkida. Seepärast koostas Kaja {{g7}} teemade loendi, millest paarid said endale sobiva teema valida. Hiljem vajati seda loendit üha {{g8}}, sest vestlus hakkas iseenesest jooksma ja jutuainet leidus ka ilma selleta. Mõni paar hakkas kohtuma hoopis kohvikus või jalutuskäigul linnas.",
+      "text": "Kõik ei läinud kohe libedalt. Esimestel kohtumistel valitses sageli {{g6}} vaikus, sest partnerid ei teadnud, millest rääkida, ja tundsid end ebamugavalt. Seepärast koostas Kaja {{g7}} teemade loendi, millest paarid said endale sobiva teema valida. Hiljem vajati seda loendit üha {{g8}}, sest vestlus hakkas iseenesest jooksma ja jutuainet leidus ka ilma selleta. Mõni paar hakkas kohtuma hoopis kohvikus või jalutuskäigul linnas.",
       "gaps": [
         {
           "id": "g6",
@@ -162,8 +162,8 @@
             "rahulik"
           ],
           "explanation": {
-            "et": "Kõik ei läinud libedalt ja partnerid ei teadnud, millest rääkida, seega oli vaikus kohmetu (ebamugav). Mõnus, hubane ja rahulik vaikus oleks selle kontekstiga vastuolus.",
-            "ru": "Всё шло не гладко, партнёры не знали, о чём говорить, поэтому молчание было неловким (kohmetu). Mõnus (приятное), hubane (уютное), rahulik (спокойное) противоречат контексту."
+            "et": "Partnerid ei teadnud, millest rääkida, ja tundsid end ebamugavalt, seega oli vaikus kohmetu. Mõnus, hubane ja rahulik vaikus oleks sellega vastuolus.",
+            "ru": "Партнёры не знали, о чём говорить, и чувствовали себя неловко, поэтому молчание было неловким (kohmetu). Mõnus (приятное), hubane (уютное), rahulik (спокойное) этому противоречат."
           },
           "references": [
             {

@@ -148,7 +148,7 @@
     },
     {
       "id": "p3",
-      "text": "Algus ei olnud lihtne. Esimesel hooajal käis pereõhtutel vaid paar peret ja mitu last {{g6}} metsas ära, sest nad ei osanud kaarti maastikuga võrrelda. Seepärast hakkas klubi enne iga starti {{g7}} lühikest õpetust: kümne minutiga selgitatakse, kuidas kompassi kasutada ja mida tähendavad kaardi värvid. Lisaks saab iga algaja endale kaasa kogenud {{g8}}, kes jookseb esimesel korral tema kõrval.",
+      "text": "Algus ei olnud lihtne. Esimesel hooajal käis pereõhtutel vaid paar peret ja mitu last {{g6}} metsas ära, sest nad ei osanud kaarti maastikuga võrrelda. Seepärast hakkas klubi enne iga starti {{g7}} lühikesi juhiseid: kümne minutiga selgitatakse, kuidas kompassi kasutada ja mida tähendavad kaardi värvid. Lisaks saab iga algaja endale kaasa kogenud {{g8}}, kes jookseb esimesel korral tema kõrval.",
       "gaps": [
         {
           "id": "g6",
@@ -174,21 +174,21 @@
         {
           "id": "g7",
           "answers": [
-            "andma"
+            "jagama"
           ],
           "options": [
             "vältima",
-            "andma",
+            "jagama",
             "keelama",
             "kartma"
           ],
           "explanation": {
-            "et": "Järgmine lause kirjeldab õpetust, mida antakse enne starti (kümne minutiga selgitatakse …). Vältima, keelama ja kartma on sellega vastuolus. Hakkama + ma-tegevusnimi: hakkas andma.",
-            "ru": "Следующее предложение описывает инструктаж перед стартом (за десять минут объясняют …), значит, его стали давать (andma). Vältima (избегать), keelama (запрещать) и kartma (бояться) противоречат этому. Hakkama + ma-инфинитив: hakkas andma."
+            "et": "Juhiseid jagama = juhiseid andma. Järgmine lause kirjeldab juhendamist enne starti (kümne minutiga selgitatakse …). Vältima, keelama ja kartma on sellega vastuolus. Hakkama + ma-tegevusnimi: hakkas jagama.",
+            "ru": "Juhiseid jagama — давать указания. Следующее предложение описывает инструктаж перед стартом (за десять минут объясняют …). Vältima (избегать), keelama (запрещать) и kartma (бояться) этому противоречат. Hakkama + ma-инфинитив: hakkas jagama."
           },
           "references": [
             {
-              "sonaveeb": "andma"
+              "sonaveeb": "jagama"
             }
           ]
         },
@@ -217,7 +217,7 @@
     },
     {
       "id": "p4",
-      "text": "Nüüd {{g9}} pereõhtutel igal nädalal üle saja inimese. Möödunud suvel võitis klubi noor sportlane Liisa Rand maakonna meistrivõistlustel pronksmedali, kuigi kolm aastat tagasi ei osanud ta veel kompassi {{g10}}. Treener loodab, et klubi {{g11}} järgmisel talvel ka suusaorienteerumise rajad. Raha selleks on olemas, kuid puudu on vabatahtlikest, kes oleksid valmis radu {{g12}}.",
+      "text": "Nüüd {{g9}} pereõhtutel igal nädalal üle saja inimese. Möödunud suvel võitis klubi noor sportlane Liisa Rand maakonna meistrivõistlustel pronksmedali, kuigi kolm aastat tagasi ei osanud ta veel kompassi {{g10}}. Treener loodab, et klubi {{g11}} järgmisel talvel ka suusaorienteerumise rajad. Raha selleks on olemas, kuid puudu on vabatahtlikest, kes oleksid valmis radu {{g12}}, st talvel radu sisse sõitma ja tähiseid parandama.",
       "gaps": [
         {
           "id": "g9",
@@ -294,8 +294,8 @@
             "vaatama"
           ],
           "explanation": {
-            "et": "Vabatahtlikke on vaja radade korrashoiuks: valmis radu hooldama. Radade kasutajatest ja läbijatest puudust ei ole (pereõhtutel osaleb üle saja inimese), vaatama ei ole vabatahtliku töö.",
-            "ru": "Добровольцы нужны, чтобы содержать трассы в порядке: valmis radu hooldama. В тех, кто пользуется трассами и проходит их (kasutama, läbima), недостатка нет: на семейные вечера приходят более ста человек; vaatama (смотреть) — не работа добровольца."
+            "et": "Pärast lünka on öeldud, mida vabatahtlikud teeksid: radu sisse sõitma ja tähiseid parandama – see on radade hooldamine. Radu kasutama, läbima ja vaatama ei ole seesama töö.",
+            "ru": "После пропуска сказано, что делали бы добровольцы: прокладывать трассы и чинить знаки — это содержание трасс (hooldama). Kasutama, läbima и vaatama — не эта работа."
           },
           "references": [
             {

@@ -167,14 +167,14 @@
             "kontrollitakse"
           ],
           "options": [
-            "kaalutakse",
+            "laaditakse",
             "kontrollitakse",
             "juhitakse",
             "korraldatakse"
           ],
           "explanation": {
-            "et": "Pagasit kontrollima on turvakontrolli kohta kindel ühend. Pagasit kaalutakse lennufirma kaalupiirangu, mitte turvalisuse pärast; juhtima ja korraldama ei sobi pagasi kohta.",
-            "ru": "Pagasit kontrollima — досматривать багаж. Взвешивают багаж (kaaluma) из-за ограничения веса, а не ради безопасности; juhtima и korraldama со словом pagas не сочетаются."
+            "et": "Pagasit kontrollima on turvakontrolli kohta kindel ühend. Pagasit laaditakse lennukisse, kuid see ei ole turvameede; juhtima ja korraldama ei sobi pagasi kohta.",
+            "ru": "Pagasit kontrollima — досматривать багаж. Багаж загружают (laaditakse) в самолёт, но это не мера безопасности; juhtima и korraldama со словом pagas не сочетаются."
           },
           "references": [
             {
@@ -186,7 +186,7 @@
     },
     {
       "id": "i6",
-      "text": "Petturid püüavad inimestelt pangaandmeid välja {{g6}}.",
+      "text": "Pangatöötajaks esinevad telefonipetturid püüavad inimestelt pangaandmeid välja {{g6}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -200,11 +200,11 @@
             "kutsuda",
             "saata",
             "meelitada",
-            "tõmmata"
+            "panna"
           ],
           "explanation": {
-            "et": "Välja meelitama = kavalusega kelleltki midagi kätte saama. Välja kutsuma, välja saatma ja välja tõmbama ei tähenda kavalusega kättesaamist.",
-            "ru": "Välja meelitama — выманить хитростью. Välja kutsuma, välja saatma, välja tõmbama не означают «получить хитростью»."
+            "et": "Välja meelitama = kavalusega kelleltki midagi kätte saama; petturid esinevad pangatöötajana. Välja kutsuma, välja saatma ja välja panema ei tähenda kavalusega kättesaamist.",
+            "ru": "Välja meelitama — выманить хитростью; мошенники выдают себя за сотрудников банка. Välja kutsuma, välja saatma, välja panema не означают «получить хитростью»."
           },
           "references": [
             {
