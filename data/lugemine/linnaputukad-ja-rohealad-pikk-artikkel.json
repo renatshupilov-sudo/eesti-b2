@@ -1,6 +1,6 @@
 {
   "id": "linnaputukad-ja-rohealad-pikk-artikkel",
-  "version": 5,
+  "version": 6,
   "type": "multiple-choice",
   "title": {
     "et": "Linnaputukad ja rohealad (pikk artikkel)",
@@ -17,13 +17,13 @@
   "passage": {
     "title": "Mida räägivad putukad linna rohealadest?",
     "paragraphs": [
-      "Kui ühe Eesti väikelinna loodusringi liikmed hakkasid kevadel uurima, milliseid putukaid nad oma koduümbruses kohtavad, ootasid nad esialgu üsna ühesuguseid tulemusi. Linnas oli küll mitu parki, kuid enamik majadevahelisi murualasid nägi välja sarnane. Loodusringi juhendaja, bioloog Helen Kask, soovitas siiski vaadelda ka väiksemaid kohti, mida tavaliselt looduse uurimiseks sobivaks ei peeta. Nii valiti parkide kõrval välja mõned bussipeatuste ümbrused, kooliõued ja kortermajade vahelised rohealad. Projekti eesmärk ei olnud koostada linna kõigi putukaliikide nimekirja. Pigem taheti teada saada, kas tavapärased haljastusvõtted mõjutavad seda, milliseid õisi putukad külastavad. Selleks keskenduti eelkõige õitel toituvatele putukatele, mitte kõigile piirkonnas elavatele liikidele. Osalejad said ise valida kodu lähedal asuva vaatluskoha.",
-      "Vaatluste korraldamisel tekkis kohe küsimus, kuidas muuta eri inimeste kogutud andmed omavahel võrreldavaks. Helen palus igal osalejal jälgida ühes kohas õitsevaid taimi viieteistkümne minuti jooksul ning märkida üles kõik putukate külastused. Vihmase ilmaga vaatlusi ei tehtud, sest siis võis putukate vähene aktiivsus tulemust märgatavalt mõjutada. Samuti tuli üles kirjutada kellaaeg ja õitsevate taimede ligikaudne arv. Osalejatel polnud vaja tunda iga putukaliiki nimepidi: piisavaks peeti näiteks mesilaste, kimalaste ja liblikate eristamist. Kui putukat ei õnnestunud määrata, võis selle märkida tundmatu putukana. Heleni sõnul oli tähtsam, et kõik järgiksid ühesugust tööjuhendit, kui et mõni kogenud loodushuviline koostaks eriti üksikasjaliku loetelu, mida teiste tulemustega võrrelda ei saaks.",
-      "Suve alguseks oli loodusring kogunud andmeid 28 vaatluskoha kohta. Üks üllatav tulemus puudutas väikest haljasala kohaliku spordihoone kõrval. Seal märgati ühe vaatluskorra jooksul rohkem õisi külastavaid putukaid kui mõnes palju suuremas pargis. Haljasala polnud kaetud üksnes madala muruga, vaid seal kasvasid eri ajal õitsevad taimed. Helen hoiatas siiski, et üksikute vaatluste põhjal ei tohi teha järeldust, et väike roheala on alati suurest parem. Suur tähtsus on nii taimede koosseisul kui ka ilmastikul ning ümbruskonnas leiduvatel sobivatel elupaikadel. Seetõttu otsustati samu kohti eri nädalatel uuesti jälgida. Kordusvaatlused pidid aitama eristada püsivamaid erinevusi olukordadest, kus putukaid oli tavalisest rohkem näiteks üksnes soodsa ilma tõttu.",
-      "Vaatlusandmete põhjal pakkus linnavalitsuse haljastusspetsialist Rasmus Põld välja võimaluse muuta mõne muruala hooldust. Esialgu kaalus ta kogu valitud ala niitmise lõpetamist, kuid vestlused elanike ja loodusringi liikmetega näitasid, et see polnud parim lahendus. Mõne roheala kaudu kulgesid jalakäijate harjumuspärased liikumisteed ning laste mängimiseks vajati endiselt madala muruga kohti. Seepärast otsustati katsealadel jätta kõrgema taimestikuga osad sinna, kus need igapäevast liikumist ei takista. Nende vahele kavandati niidetud rajad. Rasmuse hinnangul võimaldas selline lahendus võrrelda erinevaid hooldusviise, ilma et elanikud oleksid pidanud loobuma neile olulistest tegevustest. Ta rõhutas ka, et katse tulemuste põhjal ei kavandata esialgu muudatusi kõigil linna rohealadel.",
-      "Katse käigus ilmnes aga, et üksnes putukate külastuste arvu jälgimine ei anna piisavalt teavet taimede kohta. Loodusringi liige Merle Oja märkas, et mõnel alal kogunes suur osa putukatest ühe ja sama taimeliigi õitele. Kui selle taime õitsemine lõppes, vähenes seal putukate külastuste arv. Teises kohas, kus eri taimed õitsesid üksteise järel, püsis toiduvalik kauem mitmekesine. Seetõttu täiendati vaatluslehte: edaspidi tuli märkida, millised taimed parajasti õitsevad. Merle hinnangul ei peaks haljastuse edukust hindama ainult selle järgi, kui palju õisi on näha ühel suvepäeval. Olulisem on mõista, kas putukatele leidub sobivat toitu kogu aktiivse hooaja vältel. See küsimus muutus ka järgmise aasta hoolduskava koostamisel keskseks.",
-      "Sügisel tutvustas loodusring oma tulemusi avalikul kohtumisel. Mõned kuulajad soovisid kohe teada, kui palju oli putukate arv linnas projekti jooksul kasvanud. Helen selgitas, et sellist hinnangut ei saa kogutud andmete põhjal anda. Osalejad registreerisid õite külastusi, mitte üksikuid putukaid: sama kimalane võis jõuda ühe vaatluskorra jooksul mitmele õiele. Pealegi polnud vaatluskohtade valik juhuslik ega hõlmanud kogu linna. Andmed aitasid siiski märgata erinevusi uuritud alade vahel ja kavandada järgmisi vaatlusi. Kasvuprotsendi asemel otsustati avaldada tööjuhend ja tulemused koos piirangute kirjeldusega. Nii said teised loodushuvilised aru, mida projekt tegelikult mõõtis ning milliste küsimuste uurimiseks oleks vaja teistsugust meetodit.",
-      "Järgmisel kevadel soovib loodusring kaasata ka inimesi, kes pole varem loodust süstemaatiliselt jälginud. Selleks valmistatakse ette lühikesed õppekäigud, kus harjutatakse putukarühmade eristamist ja vaatluslehe täitmist. Helen ei eelda, et kõigist osalejatest saaksid bioloogid. Tema arvates on projekti üks tähtsamaid tulemusi hoopis see, kui linnaelanik õpib oma igapäevast ümbrust tähelepanelikumalt vaatama ja oskab esitada põhjendatud küsimusi. Samal ajal peab linn jätkama hooldusviiside võrdlemist, sest ühe hooaja kogemusest ei piisa pikaajaliste otsuste tegemiseks. Loodusringi ja linnavalitsuse koostöö võiks Heleni sõnul olla eeskujuks eelkõige selles, kuidas väikesi praktilisi muudatusi uurida, mitte selles, et kõik linnad peaksid valima täpselt ühesuguse haljastuslahenduse."
+      "Kui ühe Eesti väikelinna loodusringi liikmed hakkasid kevadel uurima, milliseid putukaid nad koduümbruses kohtavad, ootasid nad üsna ühesuguseid tulemusi. Linnas oli küll mitu parki, kuid enamik majadevahelisi murualasid nägi välja sarnane. Loodusringi juhendaja, bioloog Helen Kask, soovitas vaadelda ka väiksemaid kohti, näiteks bussipeatuste ümbrust, kooliõuesid ja kortermajade vahelisi rohealasid. Eesmärk polnud koostada kõigi putukaliikide nimekirja. Pigem taheti teada, kas tavapärased haljastusvõtted mõjutavad seda, milliseid õisi putukad külastavad. Osalejad said valida kodu lähedal asuva vaatluskoha.",
+      "Vaatluste korraldamisel tekkis küsimus, kuidas muuta kogutud andmed võrreldavaks. Helen palus igal osalejal jälgida ühes kohas õitsevaid taimi viieteistkümne minuti jooksul ning märkida üles putukate külastused. Vihmaga vaatlusi ei tehtud, sest putukate aktiivsus võis olla tavalisest väiksem. Samuti tuli üles kirjutada kellaaeg ja õitsevate taimede ligikaudne arv. Iga liiki polnud vaja tunda: eristada võis näiteks meemesilasi, kimalasi ja liblikaid. Määramata jäänud putukas märgiti tundmatuna. Heleni sõnul oli tähtsam ühtse tööjuhendi järgimine kui üksikasjalik loetelu, mida teiste tulemustega võrrelda ei saaks.",
+      "Suve alguseks oli kogutud andmeid 28 vaatluskoha kohta. Väikesel haljasalal spordihoone kõrval märgati ühe vaatluskorra jooksul rohkem õisi külastavaid putukaid kui mõnes suuremas pargis. Seal kasvasid eri ajal õitsevad taimed. Helen hoiatas, et sellest ei tohi järeldada, nagu oleks väike roheala alati suurest parem. Tulemusi mõjutavad taimede koosseis, ilm ja ümbruskonnas leiduvad elupaigad. Seetõttu otsustati samu kohti eri nädalatel uuesti jälgida. Kordusvaatlused pidid aitama eristada püsivamaid erinevusi olukordadest, kus putukaid oli rohkem näiteks soodsa ilma tõttu.",
+      "Andmete põhjal pakkus haljastusspetsialist Rasmus Põld välja võimaluse muuta mõne muruala hooldust. Esialgu kaalus ta kogu valitud ala niitmise lõpetamist, kuid elanikud juhtisid tähelepanu oma vajadustele. Mõne roheala kaudu kulgesid harjumuspärased liikumisteed ning laste mängimiseks vajati madala muruga kohti. Seepärast jäeti kõrgema taimestikuga osad sinna, kus need igapäevast liikumist ei takista. Nende vahele kavandati niidetud rajad. Nii sai võrrelda hooldusviise, ilma et elanikud pidanuks loobuma olulistest tegevustest. Esialgu ei kavandatud muudatusi kõigil linna rohealadel.",
+      "Katse käigus ilmnes, et üksnes putukate külastuste arv ei anna piisavalt teavet taimede kohta. Loodusringi liige Merle Oja märkas, et mõnel alal kogunes suur osa putukatest ühe taimeliigi õitele. Kui õitsemine lõppes, vähenes seal külastuste arv. Teises kohas, kus taimed õitsesid üksteise järel, püsis toiduvalik kauem mitmekesine. Seetõttu täiendati vaatluslehte: edaspidi tuli märkida, millised taimed parajasti õitsevad. Merle hinnangul ei peaks haljastuse edukust hindama ainult ühe suvepäeva õite põhjal, vaid arvestama toidu kättesaadavust kogu aktiivse hooaja vältel.",
+      "Sügisel tutvustas loodusring tulemusi avalikul kohtumisel. Mõned kuulajad soovisid teada, kui palju putukate arv linnas kasvas. Helen selgitas, et kogutud andmed sellist hinnangut ei võimalda. Osalejad registreerisid õite külastusi, mitte üksikuid putukaid: sama kimalane võis jõuda mitmele õiele. Pealegi polnud vaatluskohtade valik juhuslik ega hõlmanud kogu linna. Kasvuprotsendi asemel avaldati tööjuhend ja tulemused koos piirangute kirjeldusega. Nii sai aru, mida projekt tegelikult mõõtis ning milliste küsimuste uurimiseks oleks vaja teistsugust meetodit.",
+      "Järgmisel kevadel soovib loodusring kaasata inimesi, kes pole varem loodust süstemaatiliselt jälginud. Õppekäikudel harjutatakse putukarühmade eristamist ja vaatluslehe täitmist. Heleni arvates on oluline, et elanik õpiks oma ümbrust tähelepanelikumalt vaatama ja oskaks esitada põhjendatud küsimusi. Samal ajal peab linn hooldusviise edasi võrdlema, sest ühe hooaja kogemusest ei piisa pikaajalisteks otsusteks. Projekt võiks teistele linnadele olla eeskujuks eelkõige selles, kuidas väikesi praktilisi muudatusi uurida, mitte selles, et kõik peaksid valima ühesuguse haljastuslahenduse."
     ]
   },
   "items": [
@@ -46,8 +46,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: „kas tavapärased haljastusvõtted mõjutavad seda, milliseid õisi putukad külastavad“. Eesmärk polnud liikide kaardistamine ega suurte parkide omavaheline võrdlus; uuriti ka väiksemaid alasid.",
-        "ru": "Абзац 1: хотели выяснить, влияют ли обычные способы ухода за зелёными зонами на выбор цветов насекомыми. Целью не были картирование видов или сравнение крупных парков между собой; изучались и небольшие участки."
+        "et": "Lõik 1: uuriti haljastusvõtete mõju sellele, milliseid õisi putukad külastavad. Liigikaarti ei koostatud ega piirdutud suurte parkidega.",
+        "ru": "Абзац 1: исследовали, как уход за зелёными зонами влияет на выбор цветков насекомыми. Карту видов не составляли и крупными парками не ограничивались."
       }
     },
     {
@@ -56,7 +56,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Et osalejad määraksid külastajate liigid võimalikult täpselt."
+          "text": "Et osalejad määraksid putukaliigid võimalikult täpselt."
         },
         {
           "id": "b",
@@ -69,8 +69,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: „tähtsam, et kõik järgiksid ühesugust tööjuhendit“. Täpset liigini määramist ei nõutud ning vihmaga vaatlusi ei tehtud.",
-        "ru": "Абзац 2: важнее, чтобы все следовали одинаковой инструкции. Точное определение видов не требовалось, в дождь наблюдения не проводили."
+        "et": "Lõik 2: tähtis oli ühtse tööjuhendi järgimine. Täpset liigini määramist ei nõutud ning vihmaga vaatlusi ei tehtud.",
+        "ru": "Абзац 2: важно было соблюдать единую инструкцию. Точно определять каждый вид не требовалось; в дождь наблюдения не проводили."
       }
     },
     {
@@ -87,13 +87,13 @@
         },
         {
           "id": "c",
-          "text": "Et selgitada, kas alade erinevus säilib ka teistsuguse ilmaga."
+          "text": "Et eristada püsivamaid erinevusi ajutistest kõikumistest."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: „eristada püsivamaid erinevusi olukordadest“, kus tulemust võis mõjutada ilm. Eesmärk ei olnud tõestada pindala mõju ega valida uusi kohti, vaid uurida samu kohti uuesti.",
-        "ru": "Абзац 3: отделить устойчивые различия от ситуаций, когда на результат могла повлиять погода. Целью не было доказать влияние площади или выбрать новые места: повторно изучали те же участки."
+        "et": "Lõik 3: kordusvaatlused pidid eristama püsivamaid erinevusi ajutistest, näiteks ilmast tingitud kõikumistest. Ei tõestatud pindala mõju ega laiendatud vaatlusi uutele aladele.",
+        "ru": "Абзац 3: повторные наблюдения позволяли отличить устойчивые различия от временных колебаний, например связанных с погодой. Не доказывали влияние площади и не расширяли исследование на новые участки."
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 4: kõrgem taimestik jäeti kohtadesse, kus see „igapäevast liikumist ei takista“. Madalat muru vajati mängimiseks; põhjuseks ei nimetatud hoolduskulusid ega taimede leviku piiramist.",
-        "ru": "Абзац 4: высокую растительность оставили там, где она не препятствует повседневному передвижению. Низкая трава нужна для игр; сокращение расходов и ограничение распространения растений причиной не назывались."
+        "et": "Lõik 4: säilitati jalakäijate rajad ja laste mängualad. Hoolduskulude vähendamist ega taimede leviku piiramist põhjusena ei nimetata.",
+        "ru": "Абзац 4: сохранили пешеходные дорожки и места для детских игр. Экономия средств или ограничение распространения растений причиной не названы."
       }
     },
     {
@@ -138,8 +138,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 5: „edaspidi tuli märkida, millised taimed parajasti õitsevad“. Eesmärk oli mõista toidu kättesaadavust hooaja jooksul, mitte putukate koguarvu või niidetud pindala mõõta.",
-        "ru": "Абзац 5: впредь требовалось отмечать, какие растения в данный момент цветут. Цель — понять доступность пищи в течение сезона, а не измерять общую численность насекомых или площадь покоса."
+        "et": "Lõik 5: edaspidi märgiti, millised taimed parajasti õitsevad. Eesmärk oli mõista toidu kättesaadavust hooaja jooksul, mitte mõõta putukate koguarvu või niidetud pindala.",
+        "ru": "Абзац 5: стали отмечать, какие растения в данный момент цветут. Целью было понять доступность пищи в течение сезона, а не измерять общую численность насекомых или площадь покоса."
       }
     },
     {
@@ -156,13 +156,13 @@
         },
         {
           "id": "c",
-          "text": "Sama putukat võidi loendada mitu korda ja uuriti vaid osa linnast."
+          "text": "Loendati õiekülastusi ja vaatluskohtade valik ei esindanud kogu linna."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 6: „registreerisid õite külastusi, mitte üksikuid putukaid“; valim ei hõlmanud kogu linna. Arvukuse vähenemist ei tuvastatud. Lõigus 2 kirjeldatakse ühtset tööjuhendit, seega ei olnud põhjuseks eri osalejate erinev metoodika.",
-        "ru": "Абзац 6: регистрировались посещения цветов, а не отдельные насекомые; выборка не охватывала весь город. Снижение численности не устанавливалось. В абзаце 2 описана единая инструкция, поэтому причиной не были разные методы участников."
+        "et": "Lõik 6: üks putukas võis külastada mitut õit ning vaatluskohtade valik ei esindanud kogu linna. Arvukuse vähenemist ei tuvastatud; erinev metoodika ei olnud nimetatud piirang.",
+        "ru": "Абзац 6: одно насекомое могло посетить несколько цветков, а выбор участков не представлял весь город. Снижения численности не установили; разные методики не названы ограничением."
       }
     },
     {
@@ -184,8 +184,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 7: eeskuju on selles, „kuidas väikesi praktilisi muudatusi uurida“. Eeskujuks on uurimisviis, mitte konkreetne niitmisviis; ühe hooaja kogemusest ei piisa.",
-        "ru": "Абзац 7: пример заключается в том, как исследовать небольшие практические изменения. Образцом служит метод исследования, а не конкретный способ покоса; опыта одного сезона недостаточно."
+        "et": "Lõik 7: eeskujuks on väikeste muudatuste uurimisviis, mitte konkreetne niitmisviis. Ühe hooaja kogemusest ei piisa.",
+        "ru": "Абзац 7: образцом служит способ изучения небольших изменений, а не конкретный способ покоса. Опыта одного сезона недостаточно."
       }
     }
   ],
