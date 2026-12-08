@@ -1,14 +1,14 @@
 {
   "id": "b2-monoloog-perearstikeskus",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Kuidas pääseda perearsti juurde",
     "ru": "Как попасть к семейному врачу"
   },
   "instruction": {
-    "et": "Kuula pereõe infotundi. Iga küsimuse kohta vali üks õige vastus. Lühendatud harjutus, mitte täielik eksamiosa. Olukord on väljamõeldud ja hääl sünteetiline; tekst ei kirjelda tegelikke reegleid.",
-    "ru": "Прослушайте информационное выступление семейной медсестры. Выберите один ответ на каждый вопрос. Сокращённое упражнение, а не полная часть экзамена. Ситуация вымышлена, голос синтетический; текст не описывает реальные правила."
+    "et": "Kuula pereõe infotundi kaks korda ja vali iga küsimuse puhul üks õige vastus. See on lühendatud, väljamõeldud harjutus sünteeshäälega. Kirjeldatud kord ei ole tegelik ravijuhis ega kehti kõigi perearstikeskuste kohta.",
+    "ru": "Прослушайте выступление семейной медсестры дважды и выберите один правильный ответ на каждый вопрос. Это сокращённое вымышленное упражнение с синтетическим голосом. Описанный порядок не является медицинской инструкцией и не относится ко всем центрам семейной медицины."
   },
   "skill": "kuulamine",
   "topic": "tervis",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. GPT question/instruction-only revision; prior audio listening record unchanged; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-perearstikeskus.mp3",
@@ -81,22 +81,22 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Kuidas palutakse uuest aastast plaanilisi vastuvõtuaegu broneerida?",
+      "prompt": "Kuidas palutakse kirjeldatud keskuses plaanilisi vastuvõtuaegu uuest aastast broneerida?",
       "options": [
         {
           "id": "a",
-          "text": "Võimaluse korral veebis."
+          "text": "Hommikuti telefoni teel."
         },
         {
           "id": "b",
-          "text": "Hommikuti telefoni teel."
+          "text": "Võimaluse korral veebis."
         },
         {
           "id": "c",
           "text": "Registratuuris kohapeal."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
         "et": "Plaanilise vastuvõtu aeg palutakse broneerida eelkõige internetis. Telefoni teel saab endiselt aega kokku leppida, kuid hommikuti on liinid koormatud; registratuuri töötaja aitab kohapeal neid, kellel pole arvutit ega nutitelefoni.",
         "ru": "Плановый приём просят бронировать прежде всего через интернет. По телефону записаться по-прежнему можно, но по утрам линии перегружены; сотрудник регистратуры помогает на месте тем, у кого нет компьютера или смартфона."
@@ -108,7 +108,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui soovite retsepti pikendada."
+          "text": "Kui teil on ägedad kaebused, mis vajavad kiiret hindamist."
         },
         {
           "id": "b",
@@ -116,18 +116,18 @@
         },
         {
           "id": "c",
-          "text": "Kui vajate kiiresti abi."
+          "text": "Kui soovite retsepti pikendada."
         }
       ],
-      "correct": "c",
+      "correct": "a",
       "explanation": {
-        "et": "Digiregistratuuri sõnumitele vastatakse tavaliselt kahe tööpäeva jooksul ja neid ei loeta õhtuti ega nädalavahetustel, seepärast ei sobi see kanal ägedate kaebuste korral. Siis tuleb helistada pereõele, keskuse suletud ajal nõuandeliinile ja eluohtliku seisundi korral hädaabinumbrile. Retsepti ja analüüside kohta võib kirjutada.",
-        "ru": "На сообщения в цифровой регистратуре обычно отвечают в течение двух рабочих дней, вечером и в выходные их не читают, поэтому при острых жалобах этот канал не подходит. Тогда нужно звонить медсестре, когда центр закрыт — на линию консультаций, а при угрозе жизни — по номеру экстренной помощи. О рецептах и анализах писать можно."
+        "et": "Pereõde ütleb, et sõnumeid ei loeta õhtuti ega nädalavahetustel ja tavaliselt vastatakse kahe tööpäeva jooksul. Seetõttu ei sobi see kanal kiire abi saamiseks. Eluohtliku seisundi korral tuleb helistada hädaabinumbril, mitte oodata vastust. Retsepti ja analüüside kohta võib kirjeldatud keskuses kirjutada.",
+        "ru": "Медсестра объясняет, что сообщения не читают вечером и в выходные, а обычно отвечают в течение двух рабочих дней. Поэтому этот канал не подходит для получения срочной помощи. При угрозе жизни нужно звонить в экстренную службу, а не ждать ответа. В описанном центре о рецептах и анализах можно написать."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mida teeb pereõde äkilise tervisemure korral?",
+      "prompt": "Mida teeb pereõde, kui patsient pöördub tema poole äkilise tervisemurega?",
       "options": [
         {
           "id": "a",
@@ -135,17 +135,17 @@
         },
         {
           "id": "b",
-          "text": "Selgitab välja, millist abi patsient vajab."
+          "text": "Broneerib aja järgmiseks nädalaks."
         },
         {
           "id": "c",
-          "text": "Broneerib aja järgmiseks nädalaks."
+          "text": "Selgitab välja, millist abi patsient vajab."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Pereõde hindab olukorda ja otsustab, kas patsient vajab samal päeval arsti, kas piisab nõuandest või tuleb pöörduda erakorralise meditsiini osakonda. Ta ei saada kõiki kohe EMO-sse.",
-        "ru": "Медсестра оценивает ситуацию и решает, нужен ли врач в тот же день, достаточно ли совета или нужно обратиться в отделение экстренной медицины. Она не отправляет всех сразу в отделение экстренной медицины."
+        "et": "Pereõde hindab olukorda ja otsustab, kas patsient vajab samal päeval arsti, kas piisab nõuandest või tuleb pöörduda erakorralise meditsiini osakonda. Ta ei saada kõiki kohe EMO-sse. Järgmiseks nädalaks aja broneerimist ei nimetata.",
+        "ru": "Медсестра оценивает ситуацию и решает, нужен ли врач в тот же день, достаточно ли совета или нужно обратиться в отделение экстренной медицины. Она не отправляет всех сразу в отделение экстренной медицины. О записи на следующую неделю не говорится."
       }
     },
     {
@@ -158,17 +158,17 @@
         },
         {
           "id": "b",
-          "text": "Postiga."
+          "text": "E-posti teel."
         },
         {
           "id": "c",
-          "text": "E-posti teel."
+          "text": "Tavaposti teel."
         }
       ],
-      "correct": "c",
+      "correct": "b",
       "explanation": {
-        "et": "Kutse saadetakse e-kirjaga, seepärast palutakse kontrollida kontaktandmeid.",
-        "ru": "Приглашение присылают по электронной почте, поэтому просят проверить контактные данные."
+        "et": "Kutse saadetakse e-kirjaga, seepärast palutakse kontrollida kontaktandmeid. Telefonikõnet ega tavakirja ei nimetata.",
+        "ru": "Приглашение присылают по электронной почте, поэтому просят проверить контактные данные. Звонок или обычное письмо не упоминаются."
       }
     },
     {
@@ -191,7 +191,7 @@
       "correct": "a",
       "explanation": {
         "et": "Kolmapäeviti on keskus nüüd avatud kella seitsmeni. Nädalavahetuse lahtiolekust ei räägita; nõuandeliin töötab ööpäev läbi, kuid selle tööaja muutumisest ei räägita.",
-        "ru": "По средам центр теперь работает до семи вечера. О работе в выходные не говорится; линия консультаций работает круглосуточно, но об изменении её графика не говорится."
+        "ru": "По средам центр теперь работает до семи вечера. Работа в выходные не упоминается. Линия консультаций работает круглосуточно, но изменение её графика не описано."
       }
     }
   ]
