@@ -1,14 +1,14 @@
 {
   "id": "sidesonad-b2-2",
-  "version": 3,
+  "version": 4,
   "type": "dropdown",
   "title": {
     "et": "Sidesõnad ja lauseühendus II",
     "ru": "Союзы и связь частей предложения II"
   },
   "instruction": {
-    "et": "Vali neljast variandist üks, mis sobib nii osalausete tähendussuhte kui ka lauseehitusega.",
-    "ru": "Выберите один из четырёх вариантов, подходящий и по смысловой связи частей предложения, и по синтаксису."
+    "et": "Vali neljast variandist sidend, mis väljendab sulgudes nimetatud tähendussuhet ja sobib lauseehitusega. See on grammatika treening.",
+    "ru": "Выберите из четырёх вариантов связующее слово или выражение, которое передаёт указанную в скобках смысловую связь и подходит по синтаксису. Это тренировка грамматики."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -20,7 +20,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "{{g1}} rongiliiklus oli tormi tõttu peatatud, pidime koosolekule sõitmiseks bussi valima.",
+      "text": "(põhjus) {{g1}} rongiliiklus oli tormi tõttu peatatud, pidime koosolekule sõitmiseks bussi valima.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -32,9 +32,9 @@
             "Kuna"
           ],
           "options": [
-            "Kuna",
             "Selleks et",
             "Nii et",
+            "Kuna",
             "Sest"
           ],
           "explanation": {
@@ -51,7 +51,7 @@
     },
     {
       "id": "i2",
-      "text": "Arhiiv ei olnud pühapäeval avatud; {{g2}} lükkas uurija oma külastuse esmaspäevale.",
+      "text": "(tagajärg) Arhiiv ei olnud pühapäeval avatud; {{g2}} lükkas uurija oma külastuse esmaspäevale.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -63,14 +63,14 @@
             "seetõttu"
           ],
           "options": [
-            "sest",
             "seetõttu",
+            "sest",
             "ehkki",
             "eeldusel et"
           ],
           "explanation": {
-            "et": "Seetõttu on siduv määrsõna, mis väljendab eelneva asjaolu tagajärge. Semikoolon eraldab kaks iseseisvat osalauset; seetõttu järel on siin öeldis lükkas enne alust uurija. Teised variandid alustavad kõrvallauset.",
-            "ru": "Seetõttu — поэтому, связующее наречие. Точка с запятой разделяет самостоятельные части; здесь после наречия сказуемое lükkas предшествует подлежащему uurija. Остальные варианты вводят придаточное."
+            "et": "Seetõttu seob kaks iseseisvat osalauset põhjus-tagajärg suhtega. Teised variandid väljendavad põhjust (sest), mööndust (ehkki) või tingimust (eeldusel et), mitte siin nõutud tagajärge.",
+            "ru": "Seetõttu связывает две самостоятельные части причинно-следственной связью. Sest выражает причину, ehkki — уступку, eeldusel et — условие, а не требуемое следствие."
           },
           "references": [
             {
@@ -82,7 +82,7 @@
     },
     {
       "id": "i3",
-      "text": "{{g3}} näituse eelarve oli väga väike, õnnestus korraldajatel siiski kõik kavandatud tööd lõpetada.",
+      "text": "(mööndus) {{g3}} näituse eelarve oli väga väike, õnnestus korraldajatel siiski kõik kavandatud tööd lõpetada.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -96,8 +96,8 @@
           "options": [
             "Seetõttu",
             "Mistõttu",
-            "Ehkki",
-            "Seega"
+            "Seega",
+            "Ehkki"
           ],
           "explanation": {
             "et": "Ehkki (= kuigi) alustab möönduskõrvallauset: väike eelarve ei takistanud tööde lõpetamist. Siiski rõhutab ootusele vastupidist tulemust. Seetõttu ja seega on siduvad määrsõnad, mistõttu viitab eelnevale põhjusele.",
@@ -113,7 +113,7 @@
     },
     {
       "id": "i4",
-      "text": "Uue tarkvara hind ületas ettevõtte eelarvet; {{g4}} otsustas juht selle kasutusele võtta.",
+      "text": "(mööndus) Uue tarkvara hind ületas ettevõtte eelarvet; {{g4}} otsustas juht selle kasutusele võtta.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -126,9 +126,9 @@
           ],
           "options": [
             "seega",
+            "sellest hoolimata",
             "järelikult",
-            "juhul kui",
-            "sellest hoolimata"
+            "juhul kui"
           ],
           "explanation": {
             "et": "Sellest hoolimata väljendab takistusest hoolimata tehtud otsust. Seega ja järelikult väljendavad järeldust, mitte mööndust; juhul kui alustab tingimuskõrvallauset, mitte iseseisvat osalauset pärast semikoolonit.",
@@ -144,7 +144,7 @@
     },
     {
       "id": "i5",
-      "text": "{{g5}} ühistu esitab nõutud dokumendid enne tähtaja lõppu, saab ta remonditoetust taotleda.",
+      "text": "(tingimus) {{g5}} ühistu esitab nõutud dokumendid enne tähtaja lõppu, saab ta osaleda kirjeldatud konkursil.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -156,14 +156,14 @@
             "Juhul kui"
           ],
           "options": [
-            "Juhul kui",
             "Vaatamata sellele et",
+            "Juhul kui",
             "Mistõttu",
             "Seevastu"
           ],
           "explanation": {
-            "et": "Juhul kui alustab tingimuskõrvallauset: toetust saab taotleda dokumentide õigeaegsel esitamisel. Vaatamata sellele et väljendab mööndust, mistõttu vajab eelnevat põhjust ja seevastu on vastandav määrsõna.",
-            "ru": "Juhul kui вводит условие подачи документов в срок. Vaatamata sellele et выражает уступку, mistõttu требует предшествующей причины, seevastu — противительное наречие."
+            "et": "Juhul kui alustab tingimuskõrvallauset: konkursil osalemine sõltub kirjeldatud olukorras dokumentide õigeaegsest esitamisest. Vaatamata sellele et väljendab mööndust, mistõttu viitab tagajärjele ning seevastu vastandab.",
+            "ru": "Juhul kui вводит условие: в описанной ситуации участие в конкурсе зависит от своевременной подачи документов. Vaatamata sellele et выражает уступку, mistõttu — следствие, seevastu — противопоставление."
           },
           "references": [
             {
@@ -175,7 +175,7 @@
     },
     {
       "id": "i6",
-      "text": "{{g6}} rada on ohutu ja korraldajad on saanud vajaliku loa, võib matk toimuda ka jaheda ilmaga.",
+      "text": "(tingimus) {{g6}} rada on ohutu ja korraldajad on saanud vajaliku loa, võib matk toimuda ka jaheda ilmaga.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -188,9 +188,9 @@
           ],
           "options": [
             "Niisiis",
-            "Eeldusel et",
             "Ometi",
-            "Seevastu"
+            "Seevastu",
+            "Eeldusel et"
           ],
           "explanation": {
             "et": "Eeldusel et alustab tingimuskõrvallauset. Ohutu rada ja luba on matka toimumise eeldused. Niisiis, ometi ja seevastu on määrsõnad, mis ei alusta siin tingimuskõrvallauset.",
@@ -206,7 +206,7 @@
     },
     {
       "id": "i7",
-      "text": "Esimene uurimisrühm keskendus kulude vähendamisele; {{g7}} uuris teine rühm võimalusi teenuse kvaliteedi parandamiseks.",
+      "text": "(vastandus) Esimene uurimisrühm keskendus kulude vähendamisele; {{g7}} uuris teine rühm võimalusi teenuse kvaliteedi parandamiseks.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -218,9 +218,9 @@
             "seevastu"
           ],
           "options": [
+            "seevastu",
             "kuigi",
             "kuna",
-            "seevastu",
             "järelikult"
           ],
           "explanation": {
@@ -237,7 +237,7 @@
     },
     {
       "id": "i8",
-      "text": "Paberajaleht ilmub vaid kord nädalas, {{g8}} veebiväljaanne uueneb iga päev.",
+      "text": "(vastandus) Paberajaleht ilmub vaid kord nädalas, {{g8}} veebiväljaanne uueneb iga päev.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -251,8 +251,8 @@
           "options": [
             "enne kui",
             "tingimusel et",
-            "nii et",
-            "ent"
+            "ent",
+            "nii et"
           ],
           "explanation": {
             "et": "Ent on vastandav rinnastav sidesõna, mis kõrvutab paber- ja veebiväljaande ilmumissagedust. Enne kui väljendab ajalist järgnevust, tingimusel et tingimust ja nii et tagajärge, mitte kõrvutust.",
@@ -268,7 +268,7 @@
     },
     {
       "id": "i9",
-      "text": "Raamatukogu pikendas lahtiolekuaega, {{g9}} võimaldada vahetustega töötavatel inimestel samuti raamatuid laenata.",
+      "text": "(eesmärk) Raamatukogu pikendas lahtiolekuaega, {{g9}} võimaldada vahetustega töötavatel inimestel samuti raamatuid laenata.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -280,10 +280,10 @@
             "et"
           ],
           "options": [
-            "et",
             "ehkki",
             "kuigi",
-            "samal ajal kui"
+            "samal ajal kui",
+            "et"
           ],
           "explanation": {
             "et": "Et koos da-tegevusnimega võimaldada väljendab eesmärki. Ehkki, kuigi ja samal ajal kui ei saa siin alustada sellist eesmärki väljendavat da-tegevusnimetarindit.",
@@ -299,7 +299,7 @@
     },
     {
       "id": "i10",
-      "text": "{{g10}} kõik osalejad saaksid oma küsimused esitada, jäeti seminari lõppu pool tundi aruteluks.",
+      "text": "(eesmärk) {{g10}} kõik osalejad saaksid oma küsimused esitada, jäeti seminari lõppu pool tundi aruteluks.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -312,8 +312,8 @@
           ],
           "options": [
             "Seepärast",
-            "Selleks et",
             "Samas",
+            "Selleks et",
             "Vastasel juhul"
           ],
           "explanation": {
@@ -330,7 +330,7 @@
     },
     {
       "id": "i11",
-      "text": "Serveri varukoopia oli rikutud, {{g11}} ei õnnestunud kadunud faile tavapärasel viisil taastada.",
+      "text": "(tagajärg) Serveri varukoopia oli rikutud, {{g11}} ei õnnestunud kadunud faile tavapärasel viisil taastada.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -343,8 +343,8 @@
           ],
           "options": [
             "ilma et",
-            "enne kui",
             "mistõttu",
+            "enne kui",
             "juhul kui"
           ],
           "explanation": {
@@ -361,7 +361,7 @@
     },
     {
       "id": "i12",
-      "text": "Korraldaja avas saali lisaukse, {{g12}} pääsesid ka ratastooliga külastajad takistusteta sisse.",
+      "text": "(tagajärg) Korraldaja avas saali lisaukse, {{g12}} pääsesid ka ratastooliga külastajad takistusteta sisse.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -373,10 +373,10 @@
             "nii et"
           ],
           "options": [
+            "nii et",
             "kuna",
             "olgugi et",
-            "tingimusel et",
-            "nii et"
+            "tingimusel et"
           ],
           "explanation": {
             "et": "Nii et alustab tagajärjekõrvallauset: lisaukse avamise tulemusel pääsesid külastajad sisse. Kuna pööraks põhjuse ja tagajärje ümber; olgugi et väljendab mööndust, tingimusel et tingimust.",
