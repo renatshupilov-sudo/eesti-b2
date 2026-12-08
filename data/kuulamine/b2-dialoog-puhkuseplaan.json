@@ -7,8 +7,8 @@
     "ru": "Кто отдыхает в июле?"
   },
   "instruction": {
-    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте разговор двух коллег. Выберите один ответ на каждый вопрос."
+    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте разговор двух коллег. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "too-ja-karjaar",
@@ -159,8 +159,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Augusti alguses on reis soodsam, sest puhkuste kõrghooaeg on siis läbi.",
-        "ru": "Пик сезона отпусков тогда уже пройдёт."
+        "et": "Augusti alguses on reis soodsam, sest reisifirmal on siis sooduspakkumine.",
+        "ru": "В начале августа поездка дешевле, потому что у турфирмы тогда спецпредложение."
       }
     },
     {
@@ -177,7 +177,7 @@
         },
         {
           "id": "c",
-          "text": "Koostada Taavi eest igakuine aruanne."
+          "text": "Teha augustis Taavi eest kuu aruanne."
         }
       ],
       "correct": "c",
@@ -196,7 +196,7 @@
         },
         {
           "id": "b",
-          "text": "Saadavad juhatajale kirja."
+          "text": "Saadavad juhatajale ühise kirja."
         },
         {
           "id": "c",
