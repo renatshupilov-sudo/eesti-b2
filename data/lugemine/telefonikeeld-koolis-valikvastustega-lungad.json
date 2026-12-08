@@ -40,8 +40,8 @@
           ],
           "options": [
             "soovitada",
-            "keelata",
             "lubada",
+            "keelata",
             "nõuda"
           ],
           "explanation": {
@@ -109,8 +109,8 @@
           ],
           "options": [
             "edasi",
-            "ümber",
             "tagasi",
+            "ümber",
             "läbi"
           ],
           "explanation": {
@@ -150,10 +150,10 @@
             "kurtsid"
           ],
           "options": [
-            "kurtsid",
             "kiitsid",
             "nõudsid",
-            "otsustasid"
+            "otsustasid",
+            "kurtsid"
           ],
           "explanation": {
             "et": "Kurtma tähendab rääkima sellest, mis häirib. Kiitma tähendaks heakskiitu, nõudma millegi taotlemist ja otsustama otsusele jõudmist; ärevuse kirjeldamiseks sobib siin kurtma.",
@@ -177,10 +177,10 @@
             "üllatavaid"
           ],
           "options": [
+            "üllatavaid",
             "ootuspäraseid",
             "korduvaid",
-            "tavapäraseid",
-            "üllatavaid"
+            "tavapäraseid"
           ],
           "explanation": {
             "et": "Tulemused erinesid ootustest, mistõttu sobib üllatavaid. Ootuspärased ja tavapärased tulemused vastaksid ootustele või tavapärasele olukorrale; korduvad tulemused eeldaksid korduvat mõõtmist.",
@@ -220,9 +220,9 @@
           ],
           "options": [
             "käest kätte",
-            "silmast silma",
             "suust suhu",
-            "sõnumite kaudu"
+            "sõnumite kaudu",
+            "silmast silma"
           ],
           "explanation": {
             "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist. Sõnumite kaudu suhtlemine on just ekraaniga suhtlemine, millele lause vastandub („ekraanide asemel“).",
@@ -246,9 +246,9 @@
             "mures"
           ],
           "options": [
-            "mures",
             "rahul",
             "uhked",
+            "mures",
             "kursis"
           ],
           "explanation": {
@@ -268,9 +268,9 @@
           ],
           "options": [
             "vältida",
+            "arutada",
             "vaielda",
-            "unustada",
-            "arutada"
+            "unustada"
           ],
           "explanation": {
             "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema ei võta selles lauses sihitist: öeldakse „vaielda reegli üle“, mitte „vaielda reeglit“. Unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
@@ -288,9 +288,9 @@
             "ettepanekutega"
           ],
           "options": [
+            "ettepanekutega",
             "ettepanekuteks",
             "ettepanekutest",
-            "ettepanekutega",
             "ettepanekutele"
           ],
           "explanation": {
