@@ -1,0 +1,224 @@
+{
+  "id": "b2-dialoog-kolimine",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Pere kolib Tartusse",
+    "ru": "Семья переезжает в Тарту"
+  },
+  "instruction": {
+    "et": "Kuula kahe tuttava vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте разговор двух знакомых. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending; independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-kolimine.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Anu",
+      "B": "Rasmus"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Rasmus, kuulsin, et kolite perega Tartusse. Kas see on tõsi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, mu naine sai Tartu ülikoolis teaduri koha ja otsustasime, et kolime kõik koos. Lepingu järgi peab ta tööle asuma märtsi alguses."
+      },
+      {
+        "speaker": "A",
+        "text": "Nii kiiresti! Kas korter on juba olemas?"
+      },
+      {
+        "speaker": "B",
+        "text": "Veel mitte. Vaatasime eelmisel nädalavahetusel kolme korterit. Esimene oli ilus, aga asus kesklinnast liiga kaugel ja lastel oleks olnud kooliteel kaks bussivahetust. Teine oli mõnusas kohas, aga nii pime, et isegi päeval tuli lambid põlema panna."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja kolmas?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kolmas oli peaaegu ideaalne: suur, valgusküllane ja kooli lähedal. Aga omanik tahtis kolme kuu üüri ette ja lisaks veel suurt tagatisraha. Nii suurt summat meil praegu korraga välja käia ei ole."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas olete mõelnud, et võiksite alguses üürida midagi lühemaks ajaks ja otsida rahulikult edasi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Just nii plaanimegi. Naise töökoht pakub esimeseks pooleks aastaks külalisteadlaste korterit. See on küll väike, aga annab meile aega."
+      },
+      {
+        "speaker": "A",
+        "text": "Aga lapsed? Kooli vahetamine keset õppeaastat on ju raske."
+      },
+      {
+        "speaker": "B",
+        "text": "Selle pärast muretsen kõige rohkem. Vanem poeg on kuueteistkümneaastane ja oli alguses väga pahane, sest kõik sõbrad jäävad Tallinna. Nüüd on ta veidi leebunud, sest sai teada, et Tartus on hea korvpalliklubi. Noorem tütar on kaheksane ja tema jaoks on kolimine lihtsalt seiklus."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja sina ise? Sinu töö on ju Tallinnas."
+      },
+      {
+        "speaker": "B",
+        "text": "Ülemus lubas, et võin enamasti kaugtööd teha ja Tallinnas käia ainult kord nädalas. Rongiga kulub sinna umbes kaks tundi, nii et saan sõidu ajal ka töötada."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõlab, nagu oleksite kõik läbi mõelnud. Kui vajate kolimisel abikätt, andke teada!"
+      },
+      {
+        "speaker": "B",
+        "text": "Aitäh, kindlasti annan teada!"
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "c681b3a90a22b192d547b99229f9dde3d7d9eaa1a90592d8367b8ff2a0ebf564",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "e6eb2bc54e6367a92f83a33d90918501c6b5d085b4efd630ffab8bbd5f97e738",
+    "configSha256": "e52161d2a0817708eb8a1b59bc33a8ae686f01c961093cac604ff8d3304fa023",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "e6eb2bc54e6367a92f83a33d90918501c6b5d085b4efd630ffab8bbd5f97e738"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks Rasmuse pere Tartusse kolib?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lapsed tahavad seal kooli minna."
+        },
+        {
+          "id": "b",
+          "text": "Rasmuse abikaasa sai seal uue töö."
+        },
+        {
+          "id": "c",
+          "text": "Tartus on korterid tunduvalt odavamad."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Rasmuse naine sai Tartu ülikoolis teaduri koha. Laste soovist või korterite hindadest kolimise põhjusena juttu ei ole; poeg oli kolimise pärast hoopis pahane.",
+        "ru": "Жена Расмуса получила должность исследователя в Тартуском университете. О желании детей или ценах на квартиры как причине переезда речи нет; сын, наоборот, был недоволен переездом."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis oli kolmanda korteriga probleem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sealt oleks lastel olnud kooliteel kaks bussivahetust."
+        },
+        {
+          "id": "b",
+          "text": "See oli liiga pime."
+        },
+        {
+          "id": "c",
+          "text": "Alguses tuleks maksta suur summa."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kolmas korter oli suur, valgusküllane ja kooli lähedal, kuid omanik tahtis kolme kuu üüri ette ja suurt tagatisraha. Ebamugav koolitee oli esimese ja pimedus teise korteri probleem.",
+        "ru": "Третья квартира была большой, светлой и рядом со школой, но владелец хотел плату за три месяца вперёд и большой залог. Неудобная дорога в школу была проблемой первой квартиры, а темнота — второй."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Kus kavatseb pere alguses elada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Korteris, mida ülikool pakub."
+        },
+        {
+          "id": "b",
+          "text": "Kolmandas korteris, mis asub kooli lähedal."
+        },
+        {
+          "id": "c",
+          "text": "Esimeses vaadatud korteris."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Pere plaanib esimese poolaasta elada külalisteadlaste korteris, mida pakub naise töökoht ehk ülikool. Kolmanda korteri puhul oleks tulnud korraga maksta liiga suur summa ja esimene asus kesklinnast liiga kaugel.",
+        "ru": "Семья планирует первые полгода жить в квартире для приглашённых учёных, которую предоставляет место работы жены, то есть университет. За третью квартиру нужно было сразу заплатить слишком большую сумму, а первая была слишком далеко от центра."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas poeg praegu kolimisse suhtub?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta on sama pahane kui alguses."
+        },
+        {
+          "id": "b",
+          "text": "Ta ootab kolimist väga."
+        },
+        {
+          "id": "c",
+          "text": "Ta on kolimise mõttega paremini leppinud."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Alguses oli poeg väga pahane, aga nüüd on ta veidi leebunud, sest Tartus on hea korvpalliklubi. Seega ei ole ta enam nii pahane kui alguses, kuid kolimist väga ootama ta ka ei hakanud; seikluseks peab seda tütar.",
+        "ru": "Сначала сын был очень недоволен, но теперь немного смягчился, потому что в Тарту есть хороший баскетбольный клуб. Значит, он уже не так сердит, но и с нетерпением переезда не ждёт; приключением переезд считает дочь."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuidas Rasmus oma töö korraldab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta teeb suurema osa tööst kaugtööna."
+        },
+        {
+          "id": "b",
+          "text": "Ta otsib Tartus uut tööd."
+        },
+        {
+          "id": "c",
+          "text": "Ta sõidab iga päev Tallinna."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ülemus lubas, et Rasmus võib enamasti kaugtööd teha ja Tallinnas käia ainult kord nädalas. Iga päev ta Tallinna ei sõida ja uut tööd ta ei otsi.",
+        "ru": "Начальник разрешил Расмусу в основном работать удалённо и ездить в Таллинн только раз в неделю. Каждый день он в Таллинн не ездит и новую работу не ищет."
+      }
+    }
+  ]
+}

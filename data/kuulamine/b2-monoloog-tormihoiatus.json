@@ -1,0 +1,194 @@
+{
+  "id": "b2-monoloog-tormihoiatus",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuidas valmistuda tormiks",
+    "ru": "Как подготовиться к шторму"
+  },
+  "instruction": {
+    "et": "Kuula päästeteenistuse spetsialisti nõuandeid. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Ilmaprognoos on väljamõeldud ja see ei ole päris tormihoiatus.",
+    "ru": "Прослушайте советы специалиста спасательной службы. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Прогноз погоды вымышлен, это не настоящее штормовое предупреждение."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Script corrected 2026-12-08 (3 l water per person per day per olevalmis.ee/elektrikatkestus; closing line) and re-recorded on the PC (kuulamine-rerecord-3.zip). Human listening of the new audio pending; independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-tormihoiatus.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta"
+    },
+    "speakerNames": {
+      "A": "Päästeteenistuse spetsialist"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere! Töötan päästeteenistuses ennetustöö spetsialistina ja räägin täna sellest, kuidas tormiks ja pikemaks elektrikatkestuseks valmistuda."
+      },
+      {
+        "speaker": "A",
+        "text": "Ilmateenistus lubab nädalavahetuseks tugevat tormi. Tuul võib murda puid elektriliinidele ja maapiirkondades võib elekter mitu päeva ära olla. Linnas taastatakse elekter tavaliselt kiiremini, kuid ka seal tasub valmis olla."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõige tähtsam on, et kodus oleks vähemalt nädala jagu toitu ja joogivett. Valige toiduaineid, mida ei pea külmkapis hoidma ega kuumutama, näiteks konserve, leiba ja pähkleid. Joogivett varuge vähemalt kolm liitrit inimese kohta ööpäevas."
+      },
+      {
+        "speaker": "A",
+        "text": "Elektrikatkestuse ajal läheb sageli nõrgaks ka mobiilside, sest sidemastide akud tühjenevad. Laadige telefonid ja akupangad enne tormi täis. Kodus tasub hoida patareidega töötavat raadiot, millest saab kuulata ametlikke teateid."
+      },
+      {
+        "speaker": "A",
+        "text": "Tormi ajal püsige toas ning ärge minge metsa ega puude alla jalutama. Kui näete mahakukkunud elektriliini, ärge minge selle lähedale ja helistage kohe hädaabinumbril üks-üks-kaks. Ka maas lebav juhe võib olla pinge all."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui kütate ahju või kaminat, veenduge, et korsten on puhas, ja ärge sulgege siibrit liiga vara. Igal talvel saab mitu inimest vingumürgituse just siis, kui elekter on ära ja inimesed kütavad tavalisest rohkem."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja lõpuks: mõelge oma naabritele. Kui teie kõrval elab eakas või üksi elav inimene, astuge läbi ja küsige, kas tal on kõik vajalik olemas. Kriisis on väga oluline, et inimesed hooliksid üksteisest."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "a53931d70c4b912c6d1a1916c62b555d3a476f2b035a78a622a3c23d6153a5f0",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "12f4a301b4217f11ec08d5bc952570bbf5674e0c26d823ba5affa8080fe334a0",
+    "configSha256": "2e4034971356462c9d5cca64c63d9c299be886673894f929122c10dec2e0f0ee",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "12f4a301b4217f11ec08d5bc952570bbf5674e0c26d823ba5affa8080fe334a0"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks võib spetsialisti sõnul tormi ajal elekter ära minna?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kukkuvad puud kahjustavad liine."
+        },
+        {
+          "id": "b",
+          "text": "Elektrijaamad lülitatakse välja."
+        },
+        {
+          "id": "c",
+          "text": "Elektrivõrk on üle koormatud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Spetsialist ütleb, et tuul võib murda puid elektriliinidele. Elektrijaamade väljalülitamisest ega võrgu ülekoormusest ta ei räägi.",
+        "ru": "Специалист говорит, что ветер может повалить деревья на линии электропередачи. Об отключении электростанций или перегрузке сети речи нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Milliseid toiduaineid soovitatakse varuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Värsket liha ja kala, mida saab sügavkülmas hoida."
+        },
+        {
+          "id": "b",
+          "text": "Toitu, mida tuleb enne söömist kuumutada."
+        },
+        {
+          "id": "c",
+          "text": "Toitu, mis ei vaja külmikut ega kuumutamist."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Soovitatakse toitu, mida ei pea külmkapis hoidma ega kuumutama, näiteks konserve, leiba ja pähkleid. Värske liha ja kala vajavad külma. Toit, mida tuleb kuumutada, ilma elektrita ei sobi.",
+        "ru": "Советуют продукты, которые не нужно хранить в холодильнике или разогревать, например консервы, хлеб и орехи. Свежему мясу и рыбе нужен холод, а еда, которую надо разогревать, без электричества не подходит."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks võib elektrikatkestuse ajal mobiilside halveneda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Liiga palju inimesi helistab korraga."
+        },
+        {
+          "id": "b",
+          "text": "Sidemastide varutoide saab otsa."
+        },
+        {
+          "id": "c",
+          "text": "Tugev tuul murrab sidemaste."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Spetsialist ütleb, et elektrikatkestuse ajal tühjenevad sidemastide akud. Sellest, et liiga palju inimesi helistab või tuul murrab maste, ta ei räägi.",
+        "ru": "Специалист говорит, что во время отключения электричества разряжаются аккумуляторы вышек связи. О том, что звонит слишком много людей или ветер ломает вышки, речи нет."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida tuleb teha, kui näete maas elektriliini?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoiduda eemale ja kutsuda abi."
+        },
+        {
+          "id": "b",
+          "text": "Lükata see teelt kõrvale."
+        },
+        {
+          "id": "c",
+          "text": "Oodata, kuni elekter tagasi tuleb."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Mahakukkunud elektriliini lähedale minna ei tohi, sest ka maas lebav juhe võib olla pinge all. Tuleb kohe helistada hädaabinumbril 112. Juhet teelt lükata ega lihtsalt elektri tagasitulekut oodata ei tohi.",
+        "ru": "К упавшей линии электропередачи подходить нельзя: даже лежащий на земле провод может быть под напряжением. Нужно сразу позвонить по номеру 112. Отодвигать провод или просто ждать, пока дадут свет, нельзя."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Millises olukorras hoiatab spetsialist vingumürgituse ohu eest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui soojal ajal köetakse ahju tavalisest harvem."
+        },
+        {
+          "id": "b",
+          "text": "Kui korsten on just puhastatud."
+        },
+        {
+          "id": "c",
+          "text": "Kui elektrita päevadel rohkem köetakse."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Spetsialist ütleb, et igal talvel saab mitu inimest vingumürgituse just siis, kui elekter on ära ja inimesed kütavad tavalisest rohkem. Puhas korsten on hoopis ohutuse tingimus ja harvemast kütmisest ta ei räägi.",
+        "ru": "Специалист говорит, что каждую зиму несколько человек отравляются угарным газом именно тогда, когда нет электричества и люди топят больше обычного. Чистый дымоход, наоборот, условие безопасности, а о более редкой топке речи нет."
+      }
+    }
+  ]
+}
