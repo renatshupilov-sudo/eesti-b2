@@ -1,0 +1,232 @@
+{
+  "id": "b2-intervjuu-keelekohvik",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Keelekohvik raamatukogus",
+    "ru": "Языковое кафе в библиотеке"
+  },
+  "instruction": {
+    "et": "Kuula raadiointervjuud keelekohviku korraldajaga. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте радиоинтервью с организатором языкового кафе. Выберите один ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Human listening and independent review of revised questions pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-keelekohvik.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Toomas"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast saatesse. Täna on stuudios Toomas, kes korraldab Tartus keelekohvikut. Toomas, mis see keelekohvik õigupoolest on?"
+      },
+      {
+        "speaker": "B",
+        "text": "Tere! Keelekohvik on kohtumine, kus eesti keele õppijad saavad rääkida inimestega, kelle emakeel on eesti keel. Me ei pea tunde ega pane hindeid. Istume laudade taga, joome teed ja räägime sellest, mis parasjagu huvitab."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas see mõte üldse tekkis?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mitu aastat tagasi õppisin ise soome keelt. Kursusel sain grammatika selgeks, aga rääkida ma ei julgenud. Alles siis, kui hakkasin käima ühes Helsingi vestlusringis, kadus hirm ära. Mõtlesin, et ka Tartus võiks midagi sellist olla."
+      },
+      {
+        "speaker": "A",
+        "text": "Kes teie juures käivad?"
+      },
+      {
+        "speaker": "B",
+        "text": "Väga erinevad inimesed. On üliõpilasi, kes tulid siia vahetusaastaks, on peresid, kes kolisid Eestisse töö pärast, ja on ka neid, kes on siin elanud kogu elu, aga pole kunagi julgenud eesti keeles rääkida. Kõige rohkem üllatas mind see, et vabatahtlikke tuleb peaaegu sama palju kui õppijaid."
+      },
+      {
+        "speaker": "A",
+        "text": "Miks nad tulevad? Neil pole ju vaja keelt õppida."
+      },
+      {
+        "speaker": "B",
+        "text": "Paljud ütlevad, et neile meeldib uusi inimesi tundma õppida. Mõni on pensionil ja tunneb, et saab niimoodi kasulik olla. Üks õpetaja tunnistas, et alles keelekohvikus sai ta aru, kui raske on eesti keel neile, kes seda täiskasvanuna õpivad."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas kohtumistel on mingid reeglid?"
+      },
+      {
+        "speaker": "B",
+        "text": "Neid on ainult kaks. Esiteks räägime ainult eesti keeles, isegi kui vestluskaaslane oskab vene või inglise keelt. Teiseks ei paranda me iga viga. Kui mõte on arusaadav, laseme inimesel rääkida. Pidev parandamine võtab julguse ära."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas ka algaja võib tulla?"
+      },
+      {
+        "speaker": "B",
+        "text": "Võib küll, aga päris algajal on raske. Soovitame tulla siis, kui oskate end lihtsate lausetega tutvustada. Algajatele on meil eraldi laud, kus räägitakse aeglasemalt ja kasutatakse rohkem pilte."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas osalemine maksab midagi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei maksa. Raamatukogu annab meile ruumi tasuta kasutada ja tee eest maksab linn. Palume ainult end ette kirja panna, sest laudu on vähe ja tahame, et iga laua taga oleks vähemalt üks vabatahtlik."
+      },
+      {
+        "speaker": "A",
+        "text": "Mis teile praegu kõige rohkem muret teeb?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kevadel ja sügisel on huvilisi palju, aga suvel käib inimesi palju vähem. Tahaksime suvel proovida kohtumisi õues, näiteks pargis piknikuna. Vaatame, kas inimesed tulevad."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "8e624381fc8731b7fcb6df184f48c57aee25d727783a75941ee97b06cffbe2f2",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "3d4ba8e7d9d4a4075267f021de7b4556fa6284cde5979850f73b20ef41e1c00c",
+    "configSha256": "38d67b5ccba378088c175fd8817fa83312b3dc526843fd9d6e15a4ef0e402081",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "3d4ba8e7d9d4a4075267f021de7b4556fa6284cde5979850f73b20ef41e1c00c"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis andis Toomasele mõtte keelekohvik luua?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Soome keele kursus, kus ta õppis."
+        },
+        {
+          "id": "b",
+          "text": "Kogemus Helsingi vestlusringis."
+        },
+        {
+          "id": "c",
+          "text": "Ülikooli palve luua uus kursus."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Soome keele kursusel õppis Toomas grammatikat, kuid vestlusringis sai ta rääkimisjulgust. Just selle kogemuse põhjal tekkis mõte korraldada Tartus sarnaseid kohtumisi. Ülikooli palvet ei mainita.",
+        "ru": "На курсе финского языка Тоомас освоил грамматику, но уверенность в разговоре приобрёл в разговорном клубе. Именно этот опыт подсказал ему идею подобных встреч в Тарту. О просьбе университета не говорится."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis Toomast kõige rohkem üllatas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Abistajaid on peaaegu sama palju kui õppijaid."
+        },
+        {
+          "id": "b",
+          "text": "Enamik osalejaid on Tartu üliõpilased."
+        },
+        {
+          "id": "c",
+          "text": "Õppijaid tuleb palju rohkem, kui oodati."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Toomast üllatas õppijate ja vabatahtlike arvu suhe. Ta nimetab eri taustaga osalejaid, kuid ei väida, et enamik on üliõpilased või et õppijaid tuli oodatust rohkem.",
+        "ru": "Тоомаса удивило соотношение числа учащихся и волонтёров. Он упоминает людей с разным жизненным опытом, но не говорит, что большинство — студенты или что учащихся оказалось больше ожидаемого."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuidas suhtutakse kohtumistel vigadesse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Õppijad parandavad üksteise vigu."
+        },
+        {
+          "id": "b",
+          "text": "Vead kirjutatakse üles ja arutatakse lõpus läbi."
+        },
+        {
+          "id": "c",
+          "text": "Kõiki vigu ei parandata, kui jutust saab aru."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Kui õppija mõte on arusaadav, lastakse tal rääkida, et säiliks julgus. Vestluses ei nõuta üksteise vigade parandamist ega räägita vigade nimekirjast.",
+        "ru": "Если мысль учащегося понятна, ему дают говорить, чтобы сохранить уверенность. В интервью не требуется исправлять ошибки друг друга и не упоминается список ошибок."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida peab osaleja enne tulekut tegema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maksma osalustasu."
+        },
+        {
+          "id": "b",
+          "text": "End kirja panema."
+        },
+        {
+          "id": "c",
+          "text": "Tegema keeletesti."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Laudu on vähe ja iga laua taha soovitakse vabatahtlikku, mistõttu palutakse osalejatel registreeruda. Osalemine on tasuta ning keeletesti ei nõuta.",
+        "ru": "Столов мало, и за каждым хотят разместить волонтёра, поэтому участников просят зарегистрироваться. Участие бесплатное, языковой тест не требуется."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida tahetakse suvel proovida?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kohtuda väljas."
+        },
+        {
+          "id": "b",
+          "text": "Kolida teise raamatukokku."
+        },
+        {
+          "id": "c",
+          "text": "Jätta kohtumised ära."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Suvel on osalejaid vähem. Toomas tahab proovida õues kohtumist, näiteks piknikku pargis, mitte vahetada raamatukogu või kohtumised ära jätta.",
+        "ru": "Летом участников меньше. Тоомас хочет попробовать встречи на открытом воздухе, например пикник в парке, а не менять библиотеку или отменять встречи."
+      }
+    }
+  ]
+}
