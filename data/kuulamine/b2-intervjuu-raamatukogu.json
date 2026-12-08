@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-raamatukogu.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "4e264127617243b9f68998ba14473c4b91fe5481793793cc0da9706ef5e032d0",
     "generatedAt": "2026-12-08",
     "audioSha256": "5f0fbecf5db241e37c0d84cc7bcfaa6298b0231ed5dc71422b664afb32fc5572",
-    "configSha256": "00cab2dab12ed57d206ff547a6f70ac51daa01c9a93aa388f73a26ed7078b46b"
+    "configSha256": "00cab2dab12ed57d206ff547a6f70ac51daa01c9a93aa388f73a26ed7078b46b",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "5f0fbecf5db241e37c0d84cc7bcfaa6298b0231ed5dc71422b664afb32fc5572"
   },
   "items": [
     {
