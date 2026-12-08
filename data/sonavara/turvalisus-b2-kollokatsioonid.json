@@ -254,14 +254,14 @@
             "teada"
           ],
           "options": [
-            "aru",
+            "nõu",
             "alla",
             "järele",
             "teada"
           ],
           "explanation": {
-            "et": "Millestki kellelegi teada andma tähendab sellest teatama. Aru andma tähendab oma tegevuse või vastutuse kohta selgitusi esitama; järele andma tähendab näiteks loobuma vastupanust ja alla andma tähendab alistuma. Elanik annab juhatusele teavet nähtu kohta.",
-            "ru": "Teada andma millestki kellelegi — сообщить кому-либо о чём-либо. Aru andma — отчитываться, järele andma — уступать, alla andma — сдаваться. Житель сообщает правлению о том, что увидел."
+            "et": "Millestki kellelegi teada andma tähendab sellest teatama. Nõu andma tähendab kellelegi soovitusi jagama, järele andma tähendab näiteks loobuma vastupanust ja alla andma alistuma. Elanik teavitab juhatust lõhutud uksest, mitte ei anna soovitusi.",
+            "ru": "Teada andma millestki kellelegi — сообщить кому-либо о чём-либо. Nõu andma — давать советы, järele andma — уступать, alla andma — сдаваться. Житель сообщает правлению о повреждённой двери, а не даёт совет."
           },
           "references": [
             {
