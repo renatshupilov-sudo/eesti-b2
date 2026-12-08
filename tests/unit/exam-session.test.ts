@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { exercises } from '../../src/services/content';
+import { examResults } from '../../src/services/exam/history';
 import { preserveUnrestorableSession, answer, assemble, eligibleReading, DURATION_MS, LISTENING_DURATION_MS, SESSION_KEY, isExpired, load, remainingMs, save, start, submit } from '../../src/services/exam/session';
 
 describe('reading exam session', () => {
@@ -132,16 +133,24 @@ describe('exam session storage validation', () => {
 describe('exam content revision guard', () => {
   it('refuses to regrade a saved attempt against changed keys or a changed version', () => {
     const s = start(exercises, 1000);
-    save(answer(s, 'q1', 'a', 1500));
-    const raw = localStorage.getItem(SESSION_KEY)!;
-    expect(JSON.parse(raw).taskRevisions).toHaveLength(4);
     const task = s.tasks[0]!;
     if (task.type !== 'multiple-choice') throw new Error('fixture');
+    const item = task.items[0]!;
+    // Match the exact answer-key namespace used by ExamPage and examResults.
+    const key = task.id + '/' + item.id;
+    save(answer(s, key, item.correct, 1500));
+    const raw = localStorage.getItem(SESSION_KEY)!;
+    expect(JSON.parse(raw).taskRevisions).toHaveLength(4);
+    const restored = load(localStorage, 2000)!;
+    expect(restored.answers[key]).toBe(item.correct);
+    expect(examResults(restored).filter(result => result.status === 'correct')).toHaveLength(1);
     const changed = { ...task, items: task.items.map((q, i) => i === 0 ? { ...q, correct: q.options.find(o => o.id !== q.correct)!.id } : q) };
-    expect(load(localStorage, 2000, 'lugemine', exercises.map(e => e.id === task.id ? changed : e))).toBeNull();
+    const changedPool = exercises.map(e => e.id === task.id ? changed : e);
+    expect(examResults({ ...restored, tasks: [changed, ...restored.tasks.slice(1)] }).filter(result => result.status === 'correct')).toHaveLength(0);
+    expect(load(localStorage, 2000, 'lugemine', changedPool)).toBeNull();
     expect(load(localStorage, 2000, 'lugemine', exercises.map(e => e.id === task.id ? { ...e, version: e.version + 1 } : e))).toBeNull();
     expect(localStorage.getItem(SESSION_KEY)).toBe(raw);
-    expect(load(localStorage, 2000)?.answers.q1).toBe('a');
+    expect(load(localStorage, 2000)?.answers[key]).toBe(item.correct);
   });
   it('retains the exact old record in recovery storage before replacement', () => {
     const raw = 'old incompatible raw attempt';
