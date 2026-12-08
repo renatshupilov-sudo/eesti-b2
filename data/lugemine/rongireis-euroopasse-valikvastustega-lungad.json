@@ -1,6 +1,6 @@
 {
   "id": "rongireis-euroopasse-valikvastustega-lungad",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Perega rongiga läbi Euroopa",
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Igal riigil on oma {{g5}}, mistõttu ühtset piletit kogu teekonnale osta ei saanud ja iga lõigu eest tuli maksta eraldi. Mõne lõigu piletid tulid müügile alles kaks kuud enne sõitu, teised olid saadaval juba pool aastat varem. Viimaks otsis Andrus abi ühest reisifoorumist, kus kogenud rongireisijad {{g6}}, millises järjekorras pileteid broneerida ja millistes jaamades tasub ümberistumiseks rohkem aega jätta.",
+      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Pere valitud rongifirmadel olid erinevad {{g5}}, mistõttu ei õnnestunud neil kogu teekonda ühe ostuga broneerida. Mõne lõigu piletid tulid müügile alles kaks kuud enne sõitu, teised olid saadaval juba pool aastat varem. Viimaks otsis Andrus abi ühest reisifoorumist, kus kogenud rongireisijad {{g6}}, millises järjekorras pileteid broneerida ja millistes jaamades tasub ümberistumiseks rohkem aega jätta.",
       "gaps": [
         {
           "id": "g4",
@@ -114,8 +114,8 @@
             "märksa"
           ],
           "explanation": {
-            "et": "Keskvõrde (keerulisemaks) ees kasutatakse sõnu märksa, palju, tunduvalt. Väga ja eriti käivad algvõrde ette (väga keeruline), kõige moodustab ülivõrde.",
-            "ru": "Перед сравнительной степенью (keerulisemaks) употребляются märksa, palju, tunduvalt („гораздо“). Väga и eriti ставятся перед положительной степенью (väga keeruline), kõige образует превосходную."
+            "et": "Märksa rõhutab keskvõrdes väljendatud erinevust: märksa keerulisemaks kui arvati. Kõige keerulisemaks on ülivõrre, väga ja eriti ei ole siin loomulikud võrdluse võimendajad.",
+            "ru": "Märksa усиливает различие в сравнительной степени: значительно сложнее, чем предполагали. Kõige keerulisemaks — превосходная степень, väga и eriti здесь неестественны как усилители сравнения."
           },
           "references": [
             {
@@ -126,17 +126,17 @@
         {
           "id": "g5",
           "answers": [
-            "piletimüügisüsteem"
+            "piletimüügisüsteemid"
           ],
           "options": [
-            "sõiduplaanide süsteem",
-            "piletimüügisüsteem",
-            "rööpmelaius",
-            "vagunipark"
+            "sõiduplaanid",
+            "piletimüügisüsteemid",
+            "rööpmelaiused",
+            "vagunipargid"
           ],
           "explanation": {
-            "et": "Järeldus „ühtset piletit … osta ei saanud ja iga lõigu eest tuli maksta eraldi“ tuleneb sellest, et igal riigil on oma piletimüügisüsteem. Sõiduplaanid, rööpmelaius ja vagunipark on samuti raudteega seotud, kuid ei selgita, miks pileteid ei saanud korraga osta.",
-            "ru": "Вывод „нельзя было купить единый билет, за каждый участок платили отдельно“ объясняется тем, что в каждой стране своя система продажи билетов. Расписания, ширина колеи и подвижной состав тоже относятся к железной дороге, но не объясняют, почему билет нельзя купить сразу."
+            "et": "Piletimüügisüsteemid on seotud piletite ostmise ja broneerimisega. Sõiduplaanid, rööpmelaiused ja vagunipargid kirjeldavad teisi raudteeliikluse aspekte; neist üksi ei järeldu, miks ostu eraldi teha tuli.",
+            "ru": "Piletimüügisüsteemid — системы продажи билетов, связанные с покупкой и бронированием. Расписания, ширина колеи и парки вагонов описывают другие стороны железнодорожного сообщения."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Reisi esimene päev {{g7}} rahulikult: lapsed vaatasid aknast metsi ja põlde, lugesid ja mängisid lauamänge. Teisel päeval {{g8}} rong aga tehnilise rikke tõttu peaaegu kolm tundi. Pere jäi ümberistumiseks plaanitud rongist maha ja pidi jaamas hilisõhtuni uut {{g9}} ootama. Kristiina meenutab, et just siis oli tal kõige raskem kannatlikuks jääda, sest väsinud lapsed hakkasid omavahel tülitsema.",
+      "text": "Reisi esimene päev {{g7}} rahulikult: lapsed vaatasid aknast metsi ja põlde, lugesid ja mängisid lauamänge. Teisel päeval {{g8}} rong aga tehnilise rikke tõttu peaaegu kolm tundi. Pere jäi ümberistumiseks plaanitud rongist maha ja pidi jaamas hilisõhtuni järgmist sobivat {{g9}} ootama. Kristiina meenutab, et just siis oli tal kõige raskem kannatlikuks jääda, sest väsinud lapsed hakkasid omavahel tülitsema.",
       "gaps": [
         {
           "id": "g7",
@@ -219,14 +219,14 @@
             "ühendust"
           ],
           "options": [
-            "peatust",
             "ühendust",
+            "peatust",
             "perrooni",
             "vagunit"
           ],
           "explanation": {
-            "et": "Pere jäi ümberistumisest ilma ja ootas selles olukorras uut rongiühendust, mitte peatust, perrooni ega vagunit. Kõik variandid on osastavas käändes, seega tuleb valida tähenduse järgi.",
-            "ru": "Семья пропустила пересадку и в этой ситуации ждала новый поезд (ühendus), а не остановку, платформу или вагон. Все варианты в партитиве, выбирать нужно по смыслу."
+            "et": "Ühendus tähendab siin võimalust rongiga sihtkohta jõuda; pere jäi ühest rongist maha ja ootas järgmist sobivat ühendust. Teised sõnad ei tähenda reisivõimalust.",
+            "ru": "Rongiühendus — железнодорожное сообщение, возможность доехать поездом. Семья пропустила поезд и ждала следующего подходящего рейса. Остальные варианты не обозначают транспортное сообщение."
           },
           "references": [
             {
@@ -273,8 +273,8 @@
             "niipea kui"
           ],
           "explanation": {
-            "et": "Ilma et + tingiv kõneviis (oleks vaadanud) näitab, et midagi ei toimunud: pere oli koos ja keegi ei vaadanud ekraani. Nii et (tagajärg), kuigi (vastandus) ja niipea kui (ajaline järgnevus) annaksid lausele ebaloogilise tähenduse ega sobi siin tingiva kõneviisiga.",
-            "ru": "Ilma et + условное наклонение (oleks vaadanud) значит „без того чтобы“: никто не смотрел в экран. Nii et (следствие), kuigi (уступка) и niipea kui (как только) дали бы нелогичный смысл и не сочетаются здесь с условным наклонением."
+            "et": "Ilma et koos vormiga oleks vaadanud väljendab siin tegevust, mida ei toimunud. Nii et väljendaks tagajärge, kuigi mööndust ja niipea kui ajalist seost, mitte ekraani vaatamise puudumist.",
+            "ru": "Ilma et вместе с oleks vaadanud выражает действие, которого не было. Nii et — следствие, kuigi — уступка, niipea kui — временная связь, а не отсутствие действия."
           },
           "references": [
             {
