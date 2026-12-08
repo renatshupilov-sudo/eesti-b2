@@ -59,9 +59,14 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
         if (!window.confirm(t.exam.recoverConfirm)) return;
         preserveUnrestorableSession(localStorage, mode, BACKUP_KEY);
       }
+      // Commit the new attempt before exposing it in the UI. A failed storage write
+      // must not replace the visible/retryable previous attempt.
+      save(s);
+      current.current = s;
+      setSession(s);
       setUnrestorable(false);
       setNow(s.startedAt);
-      persist(s);
+      setFailed(false);
     } catch {
       setFailed(true);
     }
