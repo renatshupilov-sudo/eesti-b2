@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-teenused.mp3",
@@ -95,7 +95,10 @@
     "scriptSha256": "0f8b46f3cca5425e0eecd68bd4ae1d1543bd65d52d659d7e8781d33d84b1af62",
     "generatedAt": "2026-12-08",
     "audioSha256": "ab962c1525a59b714707454f17e7ce78d6fdcdfb43a36f3d268b7ac3aee735ee",
-    "configSha256": "85d2193401117bfbe530c3810f28db853decfd752bfc893ee64cafba7537a6e9"
+    "configSha256": "85d2193401117bfbe530c3810f28db853decfd752bfc893ee64cafba7537a6e9",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "ab962c1525a59b714707454f17e7ce78d6fdcdfb43a36f3d268b7ac3aee735ee"
   },
   "items": [
     {
