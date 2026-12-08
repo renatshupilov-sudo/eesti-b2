@@ -1,14 +1,14 @@
 {
   "id": "des-mata-maks-b2",
-  "version": 3,
+  "version": 4,
   "type": "dropdown",
   "title": {
     "et": "des-vorm, -mata ja -maks",
     "ru": "Формы des, mata и maks"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv tegusõnavorm. Kolmes viimases ülesandes vali lause, milles des-tarindi ja pealause tegija on sama ning pealauses nimetatud.",
-    "ru": "Выберите форму глагола по смыслу. В трёх последних заданиях выберите предложение, в котором исполнитель действия des-оборота совпадает с явно названным исполнителем главного предложения."
+    "et": "Vali tegusõnavorm, mis väljendab sulgudes nimetatud tähendust. Kolmes viimases ülesandes vali lause, milles des-tarindi ja pealause tegija on sama ning pealauses nimetatud. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите глагольную форму, передающую указанное в скобках значение. В трёх последних заданиях выберите предложение, в котором исполнитель действия des-оборота совпадает с явно названным исполнителем главного предложения. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "haridus",
@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi.",
+      "text": "(samaaegne tegevus) Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -36,8 +36,8 @@
             "tehtud"
           ],
           "explanation": {
-            "et": "Rühmatööd tehes = kui üliõpilased tegid rühmatööd. Kogemusi jagati töö käigus.",
-            "ru": "Rühmatööd tehes = когда студенты выполняли групповую работу. Действия происходили одновременно."
+            "et": "Rühmatööd tehes = kui üliõpilased tegid rühmatööd. Kogemusi jagati töö käigus. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Rühmatööd tehes = когда студенты выполняли групповую работу. Действия происходили одновременно. Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Eri allikatest pärit andmeid {{g2}} märkas uurija nende vahel olulist vastuolu.",
+      "text": "(samaaegne tegevus) Eri allikatest pärit andmeid {{g2}} märkas uurija nende vahel olulist vastuolu.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -66,8 +66,8 @@
             "võrreldud"
           ],
           "explanation": {
-            "et": "Võrreldes andmeid = kui uurija võrdles andmeid. Vastuolu ilmnes võrdlemise käigus.",
-            "ru": "Võrreldes andmeid = когда исследователь сравнивал данные. Противоречие обнаружилось при сравнении."
+            "et": "Võrreldes andmeid = kui uurija võrdles andmeid. Vastuolu ilmnes võrdlemise käigus. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Võrreldes andmeid = когда исследователь сравнивал данные. Противоречие обнаружилось при сравнении. Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -79,7 +79,7 @@
     },
     {
       "id": "i3",
-      "text": "Õpetaja selgitas keerulist mõistet, {{g3}} igapäevaelust pärit näiteid.",
+      "text": "(tegevuse viis) Õpetaja selgitas keerulist mõistet, {{g3}} igapäevaelust pärit näiteid.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -96,8 +96,8 @@
             "kasutatud"
           ],
           "explanation": {
-            "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid. des-vorm väljendab siin selgitamise viisi.",
-            "ru": "Учитель объяснял сложное понятие, используя примеры из жизни; des-форма показывает способ действия."
+            "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid. des-vorm väljendab siin selgitamise viisi. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Учитель объяснял сложное понятие, используя примеры из жизни; des-форма показывает способ действия. Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Toimetaja avaldas artikli fakte {{g4}}, mistõttu tuli hiljem mitu väidet parandada.",
+      "text": "(tegemata tegevus) Toimetaja avaldas artikli selles esitatud fakte {{g4}}, mistõttu tuli hiljem mitu väidet parandada.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -126,8 +126,8 @@
             "kontrollimata"
           ],
           "explanation": {
-            "et": "Fakte kontrollimata = ilma et toimetaja oleks fakte kontrollinud. Vajalik tegevus jäi tegemata.",
-            "ru": "Fakte kontrollimata = без того, чтобы редактор проверил факты. Необходимое действие не было выполнено."
+            "et": "Fakte kontrollimata = ilma et toimetaja oleks fakte kontrollinud. Vajalik tegevus jäi tegemata. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Fakte kontrollimata = без того, чтобы редактор проверил факты. Необходимое действие не было выполнено. Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "Juht muutis töökorraldust töötajate arvamust {{g5}}, mistõttu tundsid töötajad end kõrvalejäetuna.",
+      "text": "(tegemata tegevus) Juht muutis töökorraldust töötajate arvamust {{g5}}, mistõttu tundsid töötajad end kõrvalejäetuna.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -156,8 +156,8 @@
             "küsitud"
           ],
           "explanation": {
-            "et": "Arvamust küsimata = ilma et juht oleks töötajate arvamust küsinud.",
-            "ru": "Arvamust küsimata = без того, чтобы руководитель спросил мнение работников."
+            "et": "Arvamust küsimata = ilma et juht oleks töötajate arvamust küsinud. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Arvamust küsimata = без того, чтобы руководитель спросил мнение работников. Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Komisjon koostas eelarve kasvavate hoolduskuludega {{g6}} ning raha ei jätkunud aasta lõpuni.",
+      "text": "(tegemata tegevus) Komisjon koostas eelarve kasvavate hoolduskuludega {{g6}} ning raha ei jätkunud aasta lõpuni.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -186,8 +186,8 @@
             "arvestatud"
           ],
           "explanation": {
-            "et": "Kuludega arvestamata = ilma et komisjon oleks kuludega arvestanud. Puudujääk on selle tagajärg.",
-            "ru": "Kuludega arvestamata = без учёта расходов, то есть комиссия их не учла. Это привело к нехватке средств."
+            "et": "Kuludega arvestamata = ilma et komisjon oleks kuludega arvestanud. Puudujääk on selle tagajärg. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Kuludega arvestamata = без учёта расходов, то есть комиссия их не учла. Это привело к нехватке средств. Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebi teel.",
+      "text": "(eesmärk) {{g7}} aega otsustas komisjon pidada koosoleku veebi teel.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -216,8 +216,8 @@
             "Säästetud"
           ],
           "explanation": {
-            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“.",
-            "ru": "Säästmaks aega = чтобы комиссия сэкономила время. Форма maks выражает цель решения. Форма -maks характерна для книжной речи; в разговоре естественнее «et aega säästa» или «aja säästmiseks» (чтобы сэкономить время)."
+            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Säästmaks aega = чтобы комиссия сэкономила время. Форма maks выражает цель решения. Форма -maks характерна для книжной речи; в разговоре естественнее «et aega säästa» или «aja säästmiseks» (чтобы сэкономить время). Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "{{g8}} liikluskoormust kavandab linn uut ühistranspordiliini.",
+      "text": "(eesmärk) {{g8}} liikluskoormust kavandab linn uut ühistranspordiliini.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -246,8 +246,8 @@
             "Vähendamaks"
           ],
           "explanation": {
-            "et": "Vähendamaks liikluskoormust = selleks, et linn vähendaks liikluskoormust. Uus liin on kavandatud vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et liikluskoormust vähendada“ või „liikluskoormuse vähendamiseks“.",
-            "ru": "Vähendamaks liikluskoormust = чтобы город снизил транспортную нагрузку. Новый маршрут — средство достижения цели. Форма -maks характерна для книжной речи; в разговоре естественнее «et liikluskoormust vähendada» или «liikluskoormuse vähendamiseks» (чтобы снизить транспортную нагрузку)."
+            "et": "Vähendamaks liikluskoormust = selleks, et linn vähendaks liikluskoormust. Uus liin on kavandatud vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et liikluskoormust vähendada“ või „liikluskoormuse vähendamiseks“. Valikul tuleb lähtuda etteantud tähendusest: des-vorm väljendab siin aega või viisi, mata-vorm tegemata tegevust ja maks-vorm eesmärki.",
+            "ru": "Vähendamaks liikluskoormust = чтобы город снизил транспортную нагрузку. Новый маршрут — средство достижения цели. Форма -maks характерна для книжной речи; в разговоре естественнее «et liikluskoormust vähendada» или «liikluskoormuse vähendamiseks» (чтобы снизить транспортную нагрузку). Выбор определяется заданным значением: des здесь обозначает время или способ действия, mata — невыполненное действие, maks — цель."
           },
           "references": [
             {
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "{{g9}} kõigile õppematerjalidele võrdset juurdepääsu kavatseb kool avada tasuta digikeskkonna.",
+      "text": "(eesmärk) {{g9}} kõigile õpilastele võrdset juurdepääsu õppematerjalidele kavatseb kool avada tasuta digikeskkonna.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -276,8 +276,8 @@
             "Tagatud"
           ],
           "explanation": {
-            "et": "Tagamaks võrdset juurdepääsu = selleks, et kool tagaks kõigile õppematerjalidele võrdse juurdepääsu. Digikeskkonna avamine on vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et tagada võrdne juurdepääs“ või „võrdse juurdepääsu tagamiseks“.",
-            "ru": "Tagamaks võrdset juurdepääsu = чтобы школа обеспечила равный доступ ко всем учебным материалам. Открытие цифровой среды — средство достижения цели. Форма -maks характерна для книжной речи; в разговоре естественнее «et tagada võrdne juurdepääs» или «võrdse juurdepääsu tagamiseks» (чтобы обеспечить равный доступ)."
+            "et": "Tagamaks väljendab eesmärki: kool kavatseb avada digikeskkonna selleks, et kõigil õpilastel oleks võrdne juurdepääs õppematerjalidele. Tagades kirjeldaks viisi või samaaegset tegevust, tagamata tegemata tegevust ning tagatud on tud-kesksõna. Vabamas tekstis sobib ka „et tagada võrdne juurdepääs“.",
+            "ru": "Tagamaks выражает цель: школа собирается открыть цифровую среду, чтобы у всех учеников был равный доступ к материалам. Tagades обозначало бы способ или одновременное действие, tagamata — невыполненное действие, tagatud — причастие на -tud. В менее официальном тексте подходит и et tagada võrdne juurdepääs."
           },
           "references": [
             {
