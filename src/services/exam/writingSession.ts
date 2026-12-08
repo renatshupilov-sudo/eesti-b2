@@ -36,7 +36,8 @@ function eligibleWriting(kind: string, index: number): boolean {
 }
 // Writing tasks are small: store exact normalized content rather than a lossy hash.
 function revision(task: WritingTask): string {
-  return JSON.stringify(writingTaskSchema.parse(task));
+  // Review notes are not learner-visible task content.
+  return JSON.stringify({ ...writingTaskSchema.parse(task), note: undefined, status: undefined });
 }
 export function startWriting(now = Date.now(), previous: readonly string[] = [], history: readonly ExamExposure[] = [], seed = now % 2147483647): WritingSession {
   const exposures = withPrevious(history, previous, now);
