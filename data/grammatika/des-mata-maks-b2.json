@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "(samaaegne tegevus) Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi.",
+      "text": "Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi. (samaaegne tegevus)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "(samaaegne tegevus) Eri allikatest pärit andmeid {{g2}} märkas uurija nende vahel olulist vastuolu.",
+      "text": "Eri allikatest pärit andmeid {{g2}} märkas uurija nende vahel olulist vastuolu. (samaaegne tegevus)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "i3",
-      "text": "(tegevuse viis) Õpetaja selgitas keerulist mõistet, {{g3}} igapäevaelust pärit näiteid.",
+      "text": "Õpetaja selgitas keerulist mõistet, {{g3}} igapäevaelust pärit näiteid. (tegevuse viis)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "(tegemata tegevus) Toimetaja avaldas artikli selles esitatud fakte {{g4}}, mistõttu tuli hiljem mitu väidet parandada.",
+      "text": "Toimetaja avaldas artikli selles esitatud fakte {{g4}}, mistõttu tuli hiljem mitu väidet parandada. (tegemata tegevus)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "(tegemata tegevus) Juht muutis töökorraldust töötajate arvamust {{g5}}, mistõttu tundsid töötajad end kõrvalejäetuna.",
+      "text": "Juht muutis töökorraldust töötajate arvamust {{g5}}, mistõttu tundsid töötajad end kõrvalejäetuna. (tegemata tegevus)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "(tegemata tegevus) Komisjon koostas eelarve kasvavate hoolduskuludega {{g6}} ning raha ei jätkunud aasta lõpuni.",
+      "text": "Komisjon koostas eelarve kasvavate hoolduskuludega {{g6}} ning raha ei jätkunud aasta lõpuni. (tegemata tegevus)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "(eesmärk) {{g7}} aega otsustas komisjon pidada koosoleku veebi teel.",
+      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebi teel. (eesmärk)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "(eesmärk) {{g8}} liikluskoormust kavandab linn uut ühistranspordiliini.",
+      "text": "{{g8}} liikluskoormust kavandab linn uut ühistranspordiliini. (eesmärk)",
       "grammar": [
         "des-mata-maks"
       ],
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "(eesmärk) {{g9}} kõigile õpilastele võrdset juurdepääsu õppematerjalidele kavatseb kool avada tasuta digikeskkonna.",
+      "text": "{{g9}} kõigile õpilastele võrdset juurdepääsu õppematerjalidele kavatseb kool avada tasuta digikeskkonna. (eesmärk)",
       "grammar": [
         "des-mata-maks"
       ],
