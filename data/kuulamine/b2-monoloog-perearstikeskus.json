@@ -89,14 +89,14 @@
         },
         {
           "id": "b",
-          "text": "Võimaluse korral veebis."
+          "text": "Registratuuris kohapeal."
         },
         {
           "id": "c",
-          "text": "Registratuuris kohapeal."
+          "text": "Võimaluse korral veebis."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
         "et": "Plaanilise vastuvõtu aeg palutakse broneerida eelkõige internetis. Telefoni teel saab endiselt aega kokku leppida, kuid hommikuti on liinid koormatud; registratuuri töötaja aitab kohapeal neid, kellel pole arvutit ega nutitelefoni.",
         "ru": "Плановый приём просят бронировать прежде всего через интернет. По телефону записаться по-прежнему можно, но по утрам линии перегружены; сотрудник регистратуры помогает на месте тем, у кого нет компьютера или смартфона."
@@ -108,18 +108,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui teil on ägedad kaebused, mis vajavad kiiret hindamist."
+          "text": "Kui küsite analüüside tulemusi."
         },
         {
           "id": "b",
-          "text": "Kui küsite analüüside tulemusi."
+          "text": "Kui teil on ägedad kaebused, mis vajavad kiiret hindamist."
         },
         {
           "id": "c",
           "text": "Kui soovite retsepti pikendada."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
         "et": "Pereõde ütleb, et sõnumeid ei loeta õhtuti ega nädalavahetustel ja tavaliselt vastatakse kahe tööpäeva jooksul. Seetõttu ei sobi see kanal kiire abi saamiseks. Eluohtliku seisundi korral tuleb helistada hädaabinumbril, mitte oodata vastust. Retsepti ja analüüside kohta võib kirjeldatud keskuses kirjutada.",
         "ru": "Медсестра объясняет, что сообщения не читают вечером и в выходные, а обычно отвечают в течение двух рабочих дней. Поэтому этот канал не подходит для получения срочной помощи. При угрозе жизни нужно звонить в экстренную службу, а не ждать ответа. В описанном центре о рецептах и анализах можно написать."
@@ -131,7 +131,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Saadab patsiendi kohe erakorralise meditsiini osakonda."
+          "text": "Selgitab välja, millist abi patsient vajab."
         },
         {
           "id": "b",
@@ -139,10 +139,10 @@
         },
         {
           "id": "c",
-          "text": "Selgitab välja, millist abi patsient vajab."
+          "text": "Saadab patsiendi kohe erakorralise meditsiini osakonda."
         }
       ],
-      "correct": "c",
+      "correct": "a",
       "explanation": {
         "et": "Pereõde hindab olukorda ja otsustab, kas patsient vajab samal päeval arsti, kas piisab nõuandest või tuleb pöörduda erakorralise meditsiini osakonda. Ta ei saada kõiki kohe EMO-sse. Järgmiseks nädalaks aja broneerimist ei nimetata.",
         "ru": "Медсестра оценивает ситуацию и решает, нужен ли врач в тот же день, достаточно ли совета или нужно обратиться в отделение экстренной медицины. Она не отправляет всех сразу в отделение экстренной медицины. О записи на следующую неделю не говорится."
@@ -158,14 +158,14 @@
         },
         {
           "id": "b",
-          "text": "E-posti teel."
+          "text": "Tavaposti teel."
         },
         {
           "id": "c",
-          "text": "Tavaposti teel."
+          "text": "E-posti teel."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
         "et": "Kutse saadetakse e-kirjaga, seepärast palutakse kontrollida kontaktandmeid. Telefonikõnet ega tavakirja ei nimetata.",
         "ru": "Приглашение присылают по электронной почте, поэтому просят проверить контактные данные. Звонок или обычное письмо не упоминаются."
@@ -177,18 +177,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Kolmapäeviti on keskus kauem avatud."
+          "text": "Keskus on avatud ka nädalavahetusel."
         },
         {
           "id": "b",
-          "text": "Keskus on avatud ka nädalavahetusel."
+          "text": "Kolmapäeviti on keskus kauem avatud."
         },
         {
           "id": "c",
           "text": "Nõuandeliin vastab nüüd ka õhtuti."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
         "et": "Kolmapäeviti on keskus nüüd avatud kella seitsmeni. Nädalavahetuse lahtiolekust ei räägita; nõuandeliin töötab ööpäev läbi, kuid selle tööaja muutumisest ei räägita.",
         "ru": "По средам центр теперь работает до семи вечера. Работа в выходные не упоминается. Линия консультаций работает круглосуточно, но изменение её графика не описано."
