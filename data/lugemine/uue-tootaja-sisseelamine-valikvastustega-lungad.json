@@ -1,6 +1,6 @@
 {
   "id": "uue-tootaja-sisseelamine-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Esimesed kuud uuel töökohal",
@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Et uutel töötajatel oleks lihtsam võõrasse töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib sobiva töövõtte leidmiseks juhendajalt {{g3}}.",
+      "text": "Et uutel töötajatel oleks lihtsam uude töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib sobiva töövõtte leidmiseks juhendajalt {{g3}}.",
       "gaps": [
         {
           "id": "g1",
@@ -82,13 +82,13 @@
           ],
           "options": [
             "nõu küsida",
-            "luba küsida",
-            "andmeid nõuda",
-            "tasu oodata"
+            "tasu nõuda",
+            "töökohta taotleda",
+            "andmeid varjata"
           ],
           "explanation": {
-            "et": "Juhendaja aitab lahendada töö käigus tekkinud probleeme, seega küsib töötaja temalt nõu. Luba, andmed ja tasu ei ole siin eesmärgiks; kõik variandid võivad seostuda alaltütleva käändega.",
-            "ru": "Наставник помогает решать рабочие проблемы, поэтому у него спрашивают совета. Разрешение, данные и оплата здесь не являются целью; все варианты допускают аблатив."
+            "et": "Sobiva töövõtte leidmiseks küsitakse juhendajalt nõu. Tasu nõudmine, töökoha taotlemine ega andmete varjamine ei aita siin töövõtet valida.",
+            "ru": "Чтобы подобрать подходящий рабочий приём, у наставника спрашивают совета. Требование оплаты, заявление на должность и сокрытие данных не помогают выбрать приём."
           },
           "references": [
             {
@@ -273,8 +273,8 @@
             "töölepingutest"
           ],
           "explanation": {
-            "et": "Eelnevalt võrreldakse seda, kui palju aega ja juhendamist eri inimesed vajavad. Need on individuaalsed vajadused. Ametikohad, töötulemused ega lepingutingimused pole selles lõigus kohandamise alus.",
-            "ru": "Перед этим сравнивается, сколько времени и наставничества нужно разным людям. Это индивидуальные потребности. Должности, результаты работы и трудовые договоры не названы основанием для адаптации программы."
+            "et": "Lähtuma millest? Seestütlev: vajadustest. Eelnevalt kirjeldatud aja ja juhendamise vajadus on programmi kohandamise alus. Ametikohti, töötulemusi ega lepinguid alusena ei nimetata.",
+            "ru": "Lähtuma millest? — исходить из чего-либо; элатив vajadustest. В основе адаптации программы лежит описанная потребность во времени и наставничестве, а не должности, результаты работы или договоры."
           },
           "references": [
             {
