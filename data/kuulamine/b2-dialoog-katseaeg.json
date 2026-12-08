@@ -7,8 +7,8 @@
     "ru": "Можно ли уйти на испытательном сроке?"
   },
   "instruction": {
-    "et": "Kuula kahe sõbra vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте разговор двух друзей. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "et": "Kuula kahe sõbra vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Jaani selgitused on harjutuse sisu, mitte juriidiline nõuanne.",
+    "ru": "Прослушайте разговор двух друзей. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Объяснения Яана — содержание упражнения, а не юридическая консультация."
   },
   "skill": "kuulamine",
   "topic": "oigused-ja-kohustused",
@@ -60,7 +60,7 @@
       },
       {
         "speaker": "B",
-        "text": "See teeb asja lihtsamaks. Katseajal võib kumbki pool lepingu üles öelda ja ette tuleb teatada ainult viisteist kalendripäeva. Pärast katseaega pead teatama kolmkümmend kalendripäeva ette."
+        "text": "See teeb asja lihtsamaks. Katseajal pead lepingu ülesütlemisest ette teatama vähemalt viisteist kalendripäeva. Pärast katseaega peab töötaja tähtajatu lepingu ülesütlemisest teatama vähemalt kolmkümmend kalendripäeva ette."
       },
       {
         "speaker": "A",
@@ -68,7 +68,7 @@
       },
       {
         "speaker": "B",
-        "text": "Kui sa ise lahkud, siis ei pea. Avalduse peaksid aga esitama kirjalikult või e-kirjaga, et sul jääks tõend alles. Suulisest jutust ei piisa."
+        "text": "Katseajal ei pea töötaja lepingu ülesütlemist põhjendama. Avalduse peaksid aga esitama kirjalikult või e-kirjaga, et sul jääks tõend alles. Suulisest jutust ei piisa."
       },
       {
         "speaker": "A",
@@ -76,7 +76,7 @@
       },
       {
         "speaker": "B",
-        "text": "Loomulikult, see on tavaline tööaeg. Ja kui sul on kasutamata puhkusepäevi, peab tööandja need lõpparvega välja maksma."
+        "text": "Loomulikult, see on tavaline tööaeg. Kasutamata ja aegumata põhipuhkuse peab tööandja aga lepingu lõppemisel rahas hüvitama."
       },
       {
         "speaker": "A",
@@ -92,10 +92,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "e46f7576f200ec2d8afe96e932a6922be294fdf6b1f5becaf4ac97683e81075f",
+    "scriptSha256": "acf0c5b66f12adb42b22bcfedf8c43b1b3436e20a1441c6d5c142da6bbba8114",
     "generatedAt": "2026-12-08",
-    "audioSha256": "a97d11a49837cb0ab54921bd98c732f6678b342c707be8d4999444e98466a63c",
-    "configSha256": "051be920211c3c201664fe17afc428c231eb601f270b48cce104f03ad38c562f"
+    "audioSha256": "dd1784cfac078fab634e61e492c549cc05aa588f9a5715ff4460c0961242cdd9",
+    "configSha256": "3e2a8272df45f619fd0480d3fd304b4becbf8db6b949a472ebfbb2334c35e275"
   },
   "items": [
     {
@@ -117,31 +117,31 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Talle lubati kontoritööd, aga ta peab pool päeva laos kaste tõstma.",
-        "ru": "Ей обещали офисную работу, а полдня приходится таскать коробки на складе."
+        "et": "Olgale lubati kontoritööd, aga pool päeva peab ta laos kaste tõstma. Sellest, et palk oleks lubatust väiksem või tööpäevad pikemad, ta ei räägi.",
+        "ru": "Ольге обещали офисную работу, а полдня ей приходится таскать коробки на складе. О том, что зарплата меньше обещанной или рабочий день длиннее, она не говорит."
       }
     },
     {
       "id": "q2",
-      "prompt": "Kui kaua peab Olga katseajal ette teatama?",
+      "prompt": "Kui palju peab Olga Jaani sõnul katseajal vähemalt ette teatama?",
       "options": [
         {
           "id": "a",
-          "text": "Umbes kaks nädalat."
+          "text": "15 kalendripäeva."
         },
         {
           "id": "b",
-          "text": "Vähemalt terve kalendrikuu."
+          "text": "30 kalendripäeva."
         },
         {
           "id": "c",
-          "text": "Neli täit kuud."
+          "text": "Täpselt üks nädal."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Katseajal tuleb lepingu ülesütlemisest teatada vähemalt viisteist kalendripäeva ette.",
-        "ru": "На испытательном сроке предупредить нужно за пятнадцать календарных дней."
+        "et": "Jaani sõnul tuleb katseajal lepingu ülesütlemisest ette teatada vähemalt viisteist kalendripäeva. Kolmkümmend kalendripäeva kehtib pärast katseaega ja nädalast juttu ei ole.",
+        "ru": "По словам Яана, на испытательном сроке о расторжении договора нужно предупредить минимум за пятнадцать календарных дней. Тридцать календарных дней действуют после испытательного срока, а о неделе речи нет."
       }
     },
     {
@@ -150,7 +150,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Kirjalikus vormis, nt e-postiga."
+          "text": "Kirjalikult, näiteks e-kirjaga."
         },
         {
           "id": "b",
@@ -163,8 +163,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Avaldus tuleb esitada kirjalikult, näiteks e-kirjaga, sest suulisest jutust ei piisa.",
-        "ru": "Заявление нужно подать в письменном виде, например по электронной почте, чтобы осталось подтверждение: устной договорённости недостаточно."
+        "et": "Jaan soovitab esitada avalduse kirjalikult või e-kirjaga, et tõend jääks alles; suulisest jutust ei piisa. Põhjendama ei pea töötaja ülesütlemist katseajal Jaani sõnul üldse.",
+        "ru": "Яан советует подать заявление письменно или по электронной почте, чтобы осталось подтверждение; устного разговора недостаточно. Обосновывать расторжение на испытательном сроке работнику, по словам Яана, не нужно."
       }
     },
     {
@@ -177,7 +177,7 @@
         },
         {
           "id": "b",
-          "text": "See hüvitatakse rahas."
+          "text": "Tööandja hüvitab selle rahas."
         },
         {
           "id": "c",
@@ -186,8 +186,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kui tööleping lõpeb, peab tööandja kasutamata puhkuse lõpparvega rahas hüvitama.",
-        "ru": "При увольнении работодатель должен при окончательном расчёте выплатить компенсацию за неиспользованный отпуск."
+        "et": "Jaani sõnul hüvitab tööandja kasutamata ja aegumata põhipuhkuse lepingu lõppemisel rahas. Seega see kaotsi ei lähe; uude töökohta kaasaviimisest juttu ei ole.",
+        "ru": "По словам Яана, неиспользованный и неистёкший основной отпуск работодатель при прекращении договора компенсирует деньгами. Значит, он не пропадает; о переносе на новое место работы речи нет."
       }
     },
     {
@@ -209,8 +209,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ta räägib homme ülemusega ja otsustab alles siis.",
-        "ru": "Она завтра поговорит с начальником и только потом решит."
+        "et": "Olga räägib homme ülemusega ja otsustab alles siis. Kohe lahkuda ta ei kavatse ja katseaja lõpuni ootamisest ta ei räägi.",
+        "ru": "Ольга завтра поговорит с начальником и только потом решит. Уходить сразу она не собирается, а об ожидании конца испытательного срока не говорит."
       }
     }
   ]
