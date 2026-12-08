@@ -113,8 +113,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Poest ostetud seebid ärritasid poja nahka.",
-        "ru": "Магазинное мыло раздражало кожу сына."
+        "et": "Liis hakkas seepi tegema, sest poest ostetud seebid tegid poja tundliku naha punaseks. Raha teenimisest alguses juttu ei ole ja sõbrad hakkasid seepi küsima alles siis, kui esimene seep oli juba tehtud.",
+        "ru": "Лиис начала делать мыло, потому что от магазинного мыла чувствительная кожа сына краснела. О заработке вначале речи нет, а друзья стали просить мыло только после того, как первое мыло уже было сделано."
       }
     },
     {
@@ -123,7 +123,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui ta sai pangast oma ettevõtte jaoks laenu."
+          "text": "Kui pank andis talle ettevõtte alustamiseks laenu."
         },
         {
           "id": "b",
@@ -131,13 +131,13 @@
         },
         {
           "id": "c",
-          "text": "Kui ta ei tulnud tellimustega enam toime."
+          "text": "Kui ta ei jõudnud töö kõrvalt tellimusi täita."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ta ei jõudnud enam tellimusi pärast tööd täita.",
-        "ru": "Она больше не успевала выполнять заказы после работы."
+        "et": "Liis lahkus töölt, kui tellimusi tuli nii palju, et ta ei jõudnud neid õhtuti pärast tööd täita. Ta kasutas sääste ja abikaasa toetust; pangalaenust ega koondamisest ta ei räägi.",
+        "ru": "Лиис ушла с работы, когда заказов стало так много, что она не успевала выполнять их вечерами после работы. Она опиралась на сбережения и поддержку мужа; о банковском кредите или сокращении она не говорит."
       }
     },
     {
@@ -159,8 +159,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kosmeetikale kehtivad ranged nõuded ja nende täitmiseks kulus peaaegu pool aastat.",
-        "ru": "К косметике предъявляются строгие требования, на это ушло почти полгода."
+        "et": "Liisi sõnul oli alguses kõige raskem paberimajandus: kosmeetikale kehtivad ranged nõuded ja nende täitmiseks kulus peaaegu pool aastat. Kliente leiab ta sotsiaalmeedia ja laatade kaudu, tootmisruumi otsib ta alles nüüd.",
+        "ru": "По словам Лиис, вначале труднее всего была бумажная работа: к косметике предъявляются строгие требования, и на их выполнение ушло почти полгода. Клиентов она находит через соцсети и ярмарки, а производственное помещение ищет только сейчас."
       }
     },
     {
@@ -182,8 +182,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ta näitab sotsiaalmeedias, kuidas seepi tehakse.",
-        "ru": "Она показывает в соцсетях, как делается мыло."
+        "et": "Liis näitab sotsiaalmeedias, kuidas seepi tehakse. Reklaamile ta palju raha ei kuluta ja poodide kaudu müümisest ta ei räägi; lisaks käib ta laatadel.",
+        "ru": "Лиис показывает в соцсетях, как делается мыло. На рекламу она много денег не тратит, о продаже через магазины не говорит; кроме того, она ездит на ярмарки."
       }
     },
     {
@@ -192,21 +192,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta eelistab rahulikku kasvu."
+          "text": "Ta eelistab ettevõtte järkjärgulist arengut."
         },
         {
           "id": "b",
-          "text": "Pank ei annaks talle laenu."
+          "text": "Ta kardab, et pank ei annaks talle laenu."
         },
         {
           "id": "c",
-          "text": "Tal pole suuremat ruumi vaja."
+          "text": "Tal ei ole praegu suuremat tootmisruumi vaja."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ta tahab kasvada aeglaselt ja kindlalt ega taha iga kuu laenu pärast muretseda.",
-        "ru": "Она хочет расти медленно и надёжно."
+        "et": "Liis tahab kasvada aeglaselt ja kindlalt, sest suure laenu korral peaks ta iga kuu muretsema. Suuremat ruumi on tal vaja, kuid ta ei kiirusta; pangast keeldumisest ta ei räägi.",
+        "ru": "Лиис хочет расти медленно и надёжно, потому что с большим кредитом ей пришлось бы каждый месяц беспокоиться о платежах. Помещение побольше ей нужно, но она не спешит; об отказе банка она не говорит."
       }
     }
   ]

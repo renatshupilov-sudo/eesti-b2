@@ -92,7 +92,7 @@
         },
         {
           "id": "b",
-          "text": "Need viiakse minema."
+          "text": "Need veetakse tasu eest ära."
         },
         {
           "id": "c",
@@ -101,31 +101,31 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Autod veetakse ära omaniku kulul.",
-        "ru": "Машины эвакуируют за счёт владельца."
+        "et": "Teate järgi veetakse autod, mis on esmaspäeva hommikul veel Pärna tänaval, omaniku kulul ära. Hoiatusest teates juttu ei ole ja tänavale jääda ei saa, sest parkimine on keelatud.",
+        "ru": "По объявлению машины, которые в понедельник утром ещё стоят на улице Пярна, эвакуируют за счёт владельца. О предупреждении речи нет, а оставаться на улице нельзя, потому что парковка запрещена."
       }
     },
     {
       "id": "q2",
-      "prompt": "Mida peavad tegema reisijad, kes tahavad Raekoja platsile sõita?",
+      "prompt": "Kuidas saavad bussi number viis reisijad teate järgi Raekoja platsile?",
       "options": [
         {
           "id": "a",
-          "text": "Läbima viimase lõigu jalgsi."
+          "text": "Turu tänava peatusest jalgsi."
         },
         {
           "id": "b",
-          "text": "Sõitma teise bussiga."
+          "text": "Teise bussiliiniga otse platsile."
         },
         {
           "id": "c",
-          "text": "Ootama remondi lõppu."
+          "text": "Alles pärast silla remondi lõppu."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Buss ei peatu platsil, lähimast peatusest tuleb minna jalgsi.",
-        "ru": "Ближайшая остановка на улице Туру, оттуда пешком."
+        "et": "Buss number viis ei peatu Raekoja platsil. Lähim peatus on Turu tänaval, kust on platsini mõneminutiline jalutuskäik. Teistest liinidest teates juttu ei ole ja platsile saab ka remondi ajal.",
+        "ru": "Автобус номер пять не останавливается на Ратушной площади. Ближайшая остановка на улице Туру, оттуда до площади несколько минут пешком. О других маршрутах в объявлении не говорится, и попасть на площадь можно и во время ремонта."
       }
     },
     {
@@ -147,8 +147,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Arst tahab kolme kuu pärast vererõhku uuesti mõõta.",
-        "ru": "Врач хочет через три месяца снова измерить давление."
+        "et": "Helistaja ütleb, et tulemused on valmis ja kõik näitajad on korras. Kõrgest vererõhust juttu ei ole: arst soovib vererõhku kolme kuu pärast lihtsalt uuesti mõõta.",
+        "ru": "Звонящая говорит, что результаты готовы и все показатели в норме. О высоком давлении речи нет: врач просто хочет через три месяца снова измерить давление."
       }
     },
     {
@@ -170,13 +170,13 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Naabrinaise poeg pidas sünnipäeva.",
-        "ru": "Сын соседки праздновал день рождения."
+        "et": "Naabrinaine selgitab, et tema poeg pidas sünnipäeva, kui ta ise oli tööl, ja siis kõlas valju muusika. Remondist ega pilliharjutamisest juttu ei ole.",
+        "ru": "Соседка объясняет, что её сын праздновал день рождения, пока она была на работе, и тогда звучала громкая музыка. О ремонте или игре на инструменте речи нет."
       }
     },
     {
       "id": "q5",
-      "prompt": "Kes tohivad varahommikul basseini kasutada?",
+      "prompt": "Kes tohivad basseini kasutada hommikul kella kuuest kaheksani?",
       "options": [
         {
           "id": "a",
@@ -193,8 +193,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kella kuuest kaheksani on bassein ainult rajaujujatele.",
-        "ru": "С шести до восьми бассейн только для плавания по дорожкам."
+        "et": "Teate järgi on bassein kella kuuest kaheksani ainult rajaujujatele. Lastega peresid oodatakse päeval ja õhtul. Saunad uuendati, kuid nende kasutamise aega teates ei nimetata.",
+        "ru": "По объявлению с шести до восьми бассейн только для плавания по дорожкам. Семьи с детьми ждут днём и вечером. Сауны обновили, но время их работы в объявлении не названо."
       }
     }
   ]
