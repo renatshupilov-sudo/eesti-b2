@@ -123,21 +123,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta vaheldas kohe jooksmist ja kõndimist."
+          "text": "Ta vaheldas algusest peale jooksmist ja kõndimist."
         },
         {
           "id": "b",
-          "text": "Ta käis jooksuklubis iga päev treenimas."
+          "text": "Ta käis jooksuklubis treenimas."
         },
         {
           "id": "c",
-          "text": "Ta käis õhtuti pool tundi kõndimas."
+          "text": "Ta käis õhtuti pool tundi ümber järve jalutamas."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Jaan alustas õhtustest jalutuskäikudest ümber järve. Jooksmist ja kõndimist hakkas ta vaheldama hiljem; igapäevast klubitreeningut ta ei kirjelda.",
-        "ru": "Яан начал с вечерних прогулок вокруг озера. Чередовать бег и ходьбу он начал позже; о ежедневных тренировках в клубе не говорится."
+        "et": "Jaan alustas õhtustest jalutuskäikudest ümber järve. Jooksmist ja kõndimist hakkas ta vaheldama hiljem; klubitreeninguid sel perioodil ta ei kirjelda.",
+        "ru": "Яан начал с вечерних прогулок вокруг озера. Чередовать бег и ходьбу он начал позже; о тренировках в клубе в этот период не говорится."
       }
     },
     {
@@ -146,7 +146,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Treener jälgis iga tema iseseisvat treeningut."
+          "text": "Treener jälgis tema iseseisvaid treeninguid."
         },
         {
           "id": "b",
@@ -154,7 +154,7 @@
         },
         {
           "id": "c",
-          "text": "Klubi pakkus talle võimalust võistlustel osaleda."
+          "text": "Klubi pakkus võimalust võistelda."
         }
       ],
       "correct": "b",
@@ -196,17 +196,17 @@
         },
         {
           "id": "b",
-          "text": "Valida treeningute jaoks iga päev erinev seltskond."
+          "text": "Valida treeninguteks võimalikult suur seltskond."
         },
         {
           "id": "c",
-          "text": "Võrrelda oma praegust taset varasemaga."
+          "text": "Võrrelda oma praegust jooksutaset varasemaga."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Jaan soovitab jälgida enda arengut võrreldes kuu aja taguse tasemega, mitte teiste jooksjate tulemusi. Seltskonna leidmist ta soovitab, kuid ei räägi selle igapäevasest vahetamisest.",
-        "ru": "Яан советует следить за собственным прогрессом по сравнению с уровнем месяц назад, а не за результатами других бегунов. Он рекомендует найти компанию, но не предлагает менять её каждый день."
+        "et": "Jaan soovitab jälgida enda arengut võrreldes kuu aja taguse tasemega, mitte teiste jooksjate tulemusi. Seltskonna leidmist ta soovitab, kuid ei soovita tingimata suurt seltskonda.",
+        "ru": "Яан советует следить за собственным прогрессом по сравнению с уровнем месяц назад, а не за результатами других бегунов. Он рекомендует найти компанию, но не советует искать обязательно большую компанию."
       }
     }
   ]
