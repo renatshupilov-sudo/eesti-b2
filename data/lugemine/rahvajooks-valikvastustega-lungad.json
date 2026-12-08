@@ -1,10 +1,10 @@
 {
   "id": "rahvajooks-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Esimene rahvajooks väikelinnas",
-    "ru": "Первый народный забег в маленьком городе"
+    "ru": "Первый массовый забег в небольшом городе"
   },
   "instruction": {
     "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühe väikelinna spordiklubi otsustas eelmisel kevadel {{g1}} linna esimese rahvajooksu, mis oleks mõeldud nii kogenud jooksjatele kui ka algajatele. Klubi juhataja Liis oli ise maratone jooksnud mitmes Euroopa linnas ja soovis, et ka kodulinnas toimuks midagi sarnast. Ta tunnistas, et alguses {{g2}} meeskonnal kogemusi suurürituste korraldamisel. Seetõttu küsiti nõu naaberlinna kolleegidelt, kellel oli sarnase võistluse korraldamisest juba kümne aasta {{g3}}. Kolleegid jagasid meelsasti oma ajakavasid ja kontrollnimekirju ning rääkisid ka vigadest, mida nad ise esimestel aastatel olid teinud.",
+      "text": "Ühe väikelinna spordiklubi otsustas eelmisel kevadel {{g1}} linna esimese rahvajooksu, mis oleks mõeldud nii kogenud jooksjatele kui ka algajatele. Klubi juhataja Liis oli ise maratone jooksnud mitmes Euroopa linnas ja soovis, et ka kodulinnas toimuks midagi sarnast. Ta tunnistas, et alguses {{g2}} meeskonnal kogemusi suurürituste korraldamisel. Seetõttu küsiti nõu naaberlinna kolleegidelt, kellel oli sarnaste võistluste korraldamisel juba kümneaastane {{g3}}. Kolleegid jagasid meelsasti oma ajakavasid ja kontrollnimekirju ning rääkisid ka vigadest, mida nad ise esimestel aastatel olid teinud.",
       "gaps": [
         {
           "id": "g1",
@@ -87,8 +87,8 @@
             "kogemus"
           ],
           "explanation": {
-            "et": "Kümne aasta kogemus tähendab, et naabrid olid võistlust juba kaua korraldanud ja oskasid nõu anda. Harjumus, kohustus ja ülesanne ei selgita, miks neilt nõu küsiti.",
-            "ru": "Kümne aasta kogemus — десятилетний опыт, поэтому у соседей и спросили совета. Остальные варианты этого не объясняют."
+            "et": "Kümneaastane kogemus tähendab, et naabrid olid võistlusi kaua korraldanud. Harjumus, kohustus ja ülesanne ei anna siin edasi omandatud teadmisi ega oskusi.",
+            "ru": "Kümneaastane kogemus — десятилетний опыт проведения соревнований. Привычка, обязанность и задача не обозначают приобретённые знания и навыки."
           },
           "references": [
             {
@@ -129,14 +129,14 @@
             "jääks"
           ],
           "options": [
-            "käiks",
+            "seisaks",
             "jääks",
-            "läheks",
+            "pääseks",
             "saaks"
           ],
           "explanation": {
-            "et": "Kellelegi jalgu jääma on püsiväljend: segama, ees olema. Teiste verbidega seda väljendit ei ole.",
-            "ru": "Kellelegi jalgu jääma — путаться под ногами, мешать. С другими глаголами такого выражения нет."
+            "et": "Kellelegi jalgu jääma tähendab kedagi segama või tal ees olema. Seisma, pääsema ja saama ei moodusta selles lauses sama tähendusega ühendit.",
+            "ru": "Kellelegi jalgu jääma — мешать, путаться под ногами. Seisma, pääsema и saama здесь не образуют сочетания с таким значением."
           },
           "references": [
             {
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}. Kõigile abilistele korraldati enne võistlust lühike koolitus, kus selgitati, kuidas käituda, kui mõni jooksja peaks end rajal halvasti tundma.",
+      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}. Kõigile abilistele korraldati enne võistlust lühike koolitus, kus selgitati, kuidas kelle poole abi saamiseks pöörduda, kui mõni jooksja peaks end rajal halvasti tundma.",
       "gaps": [
         {
           "id": "g7",
