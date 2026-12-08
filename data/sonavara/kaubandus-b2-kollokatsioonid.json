@@ -30,7 +30,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Tarbijal on õigus e-poest ostetud kaup 14 päeva jooksul pärast kättesaamist põhjust nimetamata {{g1}}.",
+      "text": "Selle e-poe tagastustingimuste järgi võib ostja kauba 14 päeva jooksul pärast kättesaamist põhjust nimetamata {{g1}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -47,8 +47,8 @@
             "tõestada"
           ],
           "explanation": {
-            "et": "Kaupa tagastama = müüjale tagasi andma (e-ostu puhul on tarbijal 14-päevane taganemisõigus). Taastama tähendab endisel kujul tagasi toomist, tagama kindlustamist, tõestama väite kinnitamist.",
-            "ru": "Kaupa tagastama — вернуть товар (при покупке в интернете у потребителя есть 14 дней на отказ от договора). Taastama — восстанавливать, tagama — обеспечивать, tõestama — доказывать."
+            "et": "Kaupa tagastama = müüjale tagasi andma (siin selle e-poe tingimuste järgi; seaduses on taganemisõigusel ka erandeid). Taastama tähendab endisel kujul tagasi toomist, tagama kindlustamist, tõestama väite kinnitamist.",
+            "ru": "Kaupa tagastama — вернуть товар (здесь по условиям этого интернет-магазина; у права на отказ по закону есть исключения). Taastama — восстанавливать, tagama — обеспечивать, tõestama — доказывать."
           },
           "references": [
             {
@@ -123,7 +123,7 @@
     },
     {
       "id": "i4",
-      "text": "Tootel on kaheaastane {{g4}}.",
+      "text": "Sellel tootel on kaheaastane {{g4}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -243,7 +243,7 @@
     },
     {
       "id": "i8",
-      "text": "E-poes saab tellimuse {{g8}} seni, kuni kaupa pole veel välja saadetud.",
+      "text": "Selles e-poes saab tellimuse {{g8}} seni, kuni kaupa pole veel välja saadetud.",
       "grammar": [
         "pusiuhendid"
       ],

@@ -459,7 +459,7 @@
     },
     {
       "id": "i12",
-      "text": "Valeinfo levitamiseks kasutatakse üha sagedamini tehisintellekti abil loodud {{g12}}, milles tuntud inimesed ütlevad asju, mida nad tegelikult kunagi öelnud ei ole.",
+      "text": "Videot, milles tuntud inimene ütleb tehisintellekti abil asju, mida ta pole kunagi öelnud, ja mis näeb välja nagu ehtne salvestis, nimetatakse {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -467,17 +467,17 @@
         {
           "id": "g12",
           "answers": [
-            "võltsvideoid"
+            "võltsvideoks"
           ],
           "options": [
-            "õppevideoid",
-            "võltsvideoid",
-            "reisivideoid",
-            "muusikavideoid"
+            "otseülekandeks",
+            "võltsvideoks",
+            "videoblogiks",
+            "reklaamklipiks"
           ],
           "explanation": {
-            "et": "Võltsvideo on video, mis on tehtud ehtsa salvestise moodi, kuigi selle sisu on välja mõeldud. Lause lõpp ütleb, et tuntud inimeste sõnad on väljamõeldud, nii et sobib ainult võltsvideo. Õppe-, reisi- ja muusikavideo nimetavad video teemat või otstarvet, mitte seda, et sisu on võltsitud.",
-            "ru": "Võltsvideo — поддельное видео: оно выглядит как настоящая запись, но содержание выдумано (сюда относятся и дипфейки). Из конца предложения ясно, что слова известных людей выдуманы, поэтому подходит только võltsvideo. Õppe-, reisi-, muusikavideo называют тему или назначение видео, а не подделку."
+            "et": "Lause on määratlus: video, milles kõne on võltsitud, kuid mis näib ehtne, on võltsvideo. Sellist tehisintellektiga loodud võltsingut nimetatakse ka süvavõltsinguks. Otseülekanne on sündmuse edastamine selle toimumise ajal, videoblogi on isiklik videopäevik ja reklaamklipp lühike reklaamvideo. Ükski neist nimetustest ei tähenda võltsitud sisu.",
+            "ru": "Предложение — определение: видео, в котором речь подделана, но которое выглядит как настоящая запись, называется võltsvideo. Такую подделку, созданную ИИ, называют также süvavõltsing («дипфейк»). Otseülekanne — прямая трансляция, videoblogi — видеоблог, reklaamklipp — рекламный ролик. Ни одно из этих названий не означает поддельное содержание."
           },
           "references": [
             {

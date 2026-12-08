@@ -215,8 +215,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kaudküsimus algab sõnaga „kas“ (…, kas ta tuleb) ja eitussõna on tegusõna ees (ma ei tea).",
-        "ru": "Косвенный вопрос начинается с «kas» (…, kas ta tuleb), а отрицание стоит перед глаголом (ma ei tea)."
+        "et": "Kaudne jah-ei-küsimus algab sõnaga „kas“ (…, kas ta tuleb); muu kaudküsimus algab küsisõnaga (…, millal ta tuleb). Eitussõna on tegusõna ees (ma ei tea).",
+        "ru": "Косвенный общий вопрос (да/нет) начинается с «kas» (…, kas ta tuleb); косвенный вопрос с вопросительным словом начинается с него (…, millal ta tuleb). Отрицание стоит перед глаголом (ma ei tea)."
       },
       "references": [
         {
@@ -262,7 +262,7 @@
         },
         {
           "id": "b",
-          "text": "Koosolek mitte ei toimu esmaspäeval, vaid teisipäeval."
+          "text": "Koosolek ei toimu esmaspäeval mitte, vaid teisipäeval."
         },
         {
           "id": "c",
@@ -342,21 +342,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Tallinnas elab üle 400 000 inimese."
+          "text": "Meie külas elab üle 400 inimese."
         },
         {
           "id": "b",
-          "text": "Tallinnas inimese elab üle 400 000."
+          "text": "Meie külas inimese elab üle 400."
         },
         {
           "id": "c",
-          "text": "Üle Tallinnas elab 400 000 inimese."
+          "text": "Üle meie külas elab 400 inimese."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "See on olemasolulause: alus (üle 400 000 inimese) on tavaliselt tegusõna järel. „Üle“ on siin eessõna ja seisab arvu ees.",
-        "ru": "Это бытийное предложение: подлежащее (üle 400 000 inimese) обычно стоит после глагола. «Üle» здесь предлог и стоит перед числом."
+        "et": "See on olemasolulause: alus (üle 400 inimese) on tavaliselt tegusõna järel. „Üle“ on siin eessõna ja seisab arvu ees.",
+        "ru": "Это бытийное предложение: подлежащее (üle 400 inimese) обычно стоит после глагола. «Üle» здесь предлог и стоит перед числом."
       },
       "references": [
         {

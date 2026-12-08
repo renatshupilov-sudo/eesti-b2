@@ -159,8 +159,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ühendverbi osad kirjutatakse lahku: ära minema, alla kirjutama, läbi viima. Tuletised ja täiendina kasutatud kesksõnad kirjutatakse aga kokku: äraminek, läbiviidud uuring.",
-        "ru": "Части составного глагола пишутся раздельно: ära minema, alla kirjutama, läbi viima. Но производные и причастия в роли определения пишутся слитно: äraminek, läbiviidud uuring."
+        "et": "Ühendverbi pöördelised vormid ja da-/ma-tegevusnimi kirjutatakse lahku: ära minna, alla kirjutada, läbi viia. Nimisõnaline tuletis on kokku (äraminek). Täiendina kasutatud kesksõnade ja mine-tuletiste puhul lubab norm sageli mõlemat (läbi viidud ~ läbiviidud uuring, alla kukkumine ~ allakukkumine).",
+        "ru": "Личные формы составного глагола и инфинитивы на -da/-ma пишутся раздельно: ära minna, alla kirjutada, läbi viia. Производное существительное пишется слитно (äraminek). Для причастий в роли определения и существительных на -mine норма часто допускает оба варианта (läbi viidud ~ läbiviidud uuring, alla kukkumine ~ allakukkumine)."
       },
       "references": [
         {
@@ -187,8 +187,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ühendverb „alla kirjutama“ kirjutatakse lahku ja ilma sidekriipsuta; see nõuab alaleütlevat (lepingule alla kirjutama). Kokku kirjutatakse tuletis „allakirjutamine“ ja nimisõna „allkiri“.",
-        "ru": "Составной глагол «alla kirjutama» пишется раздельно и без дефиса; он требует аллатива (lepingule alla kirjutama). Слитно пишутся производное «allakirjutamine» и существительное «allkiri»."
+        "et": "Ühendverb „alla kirjutama“ kirjutatakse da-tegevusnimes lahku ja ilma sidekriipsuta; see nõuab alaleütlevat (lepingule alla kirjutada). Mine-tuletist võib kirjutada mõlemat moodi (alla kirjutamine ~ allakirjutamine), nimisõna „allkiri“ on alati kokku.",
+        "ru": "Составной глагол «alla kirjutama» в инфинитиве на -da пишется раздельно и без дефиса; он требует аллатива (lepingule alla kirjutada). Отглагольное существительное на -mine допускается в обоих вариантах (alla kirjutamine ~ allakirjutamine), существительное «allkiri» всегда слитно."
       },
       "references": [
         {
@@ -314,25 +314,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Kohtusime üleeelmisel nädalal kontserdil."
+          "text": "Tema 5aastane poeg käib lasteaias."
         },
         {
           "id": "b",
-          "text": "Kohtusime üle eelmisel nädalal kontserdil."
+          "text": "Tema 5 aastane poeg käib lasteaias."
         },
         {
           "id": "c",
-          "text": "Kohtusime üle-eelmisel nädalal kontserdil."
+          "text": "Tema 5-aastane poeg käib lasteaias."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kui liitsõna osade piirile satub kolm ühesugust tähte (üle + eelmine → e-ee), pannakse sidekriips: üle-eelmine, jää-äär, maa-amet.",
-        "ru": "Если на стыке частей сложного слова оказываются три одинаковые буквы (üle + eelmine → e-ee), ставится дефис: üle-eelmine, jää-äär, maa-amet."
+        "et": "Kui liitsõna esiosa on numbriga kirjutatud, pannakse numbri ja sõna vahele sidekriips: 5-aastane, 3-toaline, 10-protsendiline. Sõnaga kirjutades on see üks sõna: viieaastane.",
+        "ru": "Если первая часть сложного слова записана цифрой, между цифрой и словом ставится дефис: 5-aastane, 3-toaline, 10-protsendiline. Словами это одно слово: viieaastane."
       },
       "references": [
         {
-          "sonaveeb": "üle-eelmine"
+          "sonaveeb": "aastane"
         }
       ]
     },

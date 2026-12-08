@@ -123,7 +123,7 @@
     },
     {
       "id": "i4",
-      "text": "Välismaal elavad Eesti kodanikud saavad Riigikogu valimistel hääletada välisesinduses, {{g4}} teel või elektrooniliselt.",
+      "text": "Kuna sugulane elab välismaal, saatis ta meile allkirjastatud volikirja {{g4}} teel.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -164,14 +164,14 @@
             "astusid"
           ],
           "options": [
-            "läksid",
-            "tulid",
-            "said",
+            "võtsid",
+            "pidasid",
+            "viisid",
             "astusid"
           ],
           "explanation": {
-            "et": "Jõusse astuma = kehtima hakkama (ka jõustuma). Jõusse minema, tulema ja saama ei ole normikohased ühendid.",
-            "ru": "Jõusse astuma — вступить в силу (также jõustuma). Minema, tulema и saama с «jõusse» в норме не сочетаются."
+            "et": "Jõusse astuma = kehtima hakkama (ka jõustuma). Lauses hakkavad sanktsioonid ise kehtima. Ühendid „jõusse võtma“, „jõusse pidama“ ja „jõusse viima“ ei ole tavakeeles kasutusel. Kui keegi paneb midagi kehtima, öeldakse jõustama: valitsus jõustas sanktsioonid.",
+            "ru": "Jõusse astuma — вступить в силу (также jõustuma). В предложении санкции сами начинают действовать. Сочетания «jõusse võtma», «jõusse pidama» и «jõusse viima» в обычном языке не используются. Если кто-то вводит что-то в действие, говорят jõustama: valitsus jõustas sanktsioonid."
           },
           "references": [
             {
@@ -216,7 +216,7 @@
     },
     {
       "id": "i7",
-      "text": "Eestisse tagasipöördujatele {{g7}} riik tasuta keelekursusi ja nõustamist.",
+      "text": "Tagasipöördujate programmi raames {{g7}} vald tasuta keelekursusi ja nõustamist.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -276,7 +276,7 @@
     },
     {
       "id": "i9",
-      "text": "Kui kolmanda riigi kodanik soovib Eestis pikemat aega elada ja töötada, peab ta taotlema {{g9}}.",
+      "text": "Lõuna-Aafrikast pärit Thabo plaanib Eestisse elama ja tööle asuda, seepärast esitas ta taotluse {{g9}} saamiseks.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -284,17 +284,17 @@
         {
           "id": "g9",
           "answers": [
-            "elamisluba"
+            "elamisloa"
           ],
           "options": [
-            "elukohta",
-            "elamisluba",
-            "kodakondsust",
-            "viisavabadust"
+            "elukoha",
+            "elamisloa",
+            "kodakondsuse",
+            "viisavabaduse"
           ],
           "explanation": {
-            "et": "Elamisluba = luba riigis elada, seda taotletakse (EL-i kodanikul on elamisõigus ja ta registreerib elukoha). Elukohta ei taotleta, see registreeritakse; kodakondsust saab taotleda alles pärast pikemat seaduslikku elamist; viisavabadus on riikidevaheline kokkulepe, mitte isiklik taotlus.",
-            "ru": "Elamisluba taotlema — ходатайствовать о виде на жительство. Место жительства (elukoht) регистрируют, а не запрашивают; о гражданстве (kodakondsus) можно ходатайствовать лишь после долгого законного проживания; безвизовый режим (viisavabadus) — договорённость между государствами, а не личное ходатайство."
+            "et": "Elamisluba = luba riigis elada; selle saamiseks esitatakse taotlus. Elukoht registreeritakse, kodakondsust saab taotleda alles pärast pikemat seaduslikku elamist ja viisavabadus on riikidevaheline kokkulepe, mitte isiklik luba.",
+            "ru": "Elamisluba — вид на жительство; для его получения подают ходатайство. Место жительства (elukoht) регистрируют, о гражданстве (kodakondsus) ходатайствуют лишь после долгого законного проживания, а безвизовый режим (viisavabadus) — договорённость между государствами, а не личное разрешение."
           },
           "references": [
             {
