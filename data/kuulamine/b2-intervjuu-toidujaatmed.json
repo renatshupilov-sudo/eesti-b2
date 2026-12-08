@@ -1,14 +1,14 @@
 {
   "id": "b2-intervjuu-toidujaatmed",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Toidujäätmete vähendamine",
     "ru": "Сокращение пищевых отходов"
   },
   "instruction": {
-    "et": "Kuula intervjuud ja vali iga küsimuse puhul üks õige vastus. Harjutamisel kuula kaks korda.",
-    "ru": "Прослушайте интервью и выберите по одному правильному ответу. Для тренировки слушайте дважды."
+    "et": "Kuula intervjuud kaks korda ja vali iga küsimuse puhul üks õige vastus. See on väljamõeldud, sünteeshäälega lühendatud harjutus, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте интервью дважды и выберите по одному правильному ответу. Это сокращённое вымышленное упражнение с синтетическими голосами, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "haridus",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-toidujaatmed.mp3",
@@ -103,7 +103,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Köögi ja taldrikute toiduülejääkide eraldi mõõtmisest."
+          "text": "Köögijäätmete ja taldrikujäätmete eraldi kaalumisest."
         },
         {
           "id": "b",
@@ -116,8 +116,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Alguses kaaluti köögi- ja taldrikujäätmeid eraldi, et leida peamine raiskamise põhjus.",
-        "ru": "Сначала отдельно взвешивали кухонные отходы и остатки с тарелок, чтобы определить основную причину потерь."
+        "et": "Kõigepealt kaaluti jäätmeid eraldi, et selgitada välja, millises etapis läheb kõige rohkem toitu raisku. Portsjonite valik ja sööjate arvu täpsem planeerimine tulid hiljem.",
+        "ru": "Сначала отдельно взвешивали кухонные отходы и остатки с тарелок, чтобы определить, на каком этапе теряется больше всего еды. Выбор порций и уточнение числа посетителей появились позже."
       }
     },
     {
@@ -139,8 +139,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Õpetajad annavad suurematest puudumistest teada eelmisel päeval; varasemaid andmeid kasutatakse lisaks.",
-        "ru": "Учителя сообщают о массовом отсутствии накануне; предыдущие данные используются дополнительно."
+        "et": "Õpetajad annavad väljasõitudest ja muudest suurematest puudumistest teada eelmisel päeval. Lisaks võrreldakse sama nädalapäeva varasemaid andmeid, mitte ainult eelmise päeva menüüd. Registreeritud õpilaste arv oli varasem lähtepunkt.",
+        "ru": "Учителя накануне сообщают об экскурсиях и других случаях отсутствия многих учеников. Дополнительно сравнивают прежние данные за тот же день недели, а не только вчерашнее меню. Ранее ориентировались на число зарегистрированных учеников."
       }
     },
     {
@@ -162,8 +162,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Väiksema portsjoni valinud õpilane võib hiljem tasuta toitu juurde küsida.",
-        "ru": "Ученик, выбравший меньшую порцию, может бесплатно попросить добавку."
+        "et": "Väiksema portsjoni valinud õpilane võib hiljem tasuta juurde küsida. Järgmise päeva lõunasöögi või uue tellimuse kohta sellist tingimust ei nimetata.",
+        "ru": "Ученик, выбравший меньшую порцию, может бесплатно попросить добавку позже. Условия о следующем обеде или новом заказе нет."
       }
     },
     {
@@ -185,8 +185,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Esimese nädala menüü erines tavalisest; püsivamat langust näitasid alles kahe kuu andmed.",
-        "ru": "Меню первой недели отличалось от обычного; устойчивое снижение показали только данные за два месяца."
+        "et": "Püsivamat langust näitasid alles kahe kuu andmed. Esimese nädala menüü erines tavalisest ja mõne nädala järel muutus tavaliseks juurde küsimine, mitte mõõdetud jäätmete püsiv vähenemine.",
+        "ru": "Более устойчивое снижение показали данные за два месяца. Меню первой недели отличалось от обычного, а через несколько недель привычным стало просить добавку — это не показатель устойчивого снижения отходов."
       }
     },
     {
@@ -208,8 +208,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Säästetud raha eest ostetakse näiteks hooajalisi köögivilju ja katsetatakse uusi retsepte.",
-        "ru": "На сэкономленные деньги покупают сезонные овощи и пробуют новые рецепты."
+        "et": "Kokkuhoitud raha kasutatakse menüü mitmekesistamiseks, näiteks hooajaliste köögiviljade ostmiseks ja uute retseptide proovimiseks. Hinna alandamist ega mõõtevahendite ostmist ei nimetata.",
+        "ru": "Сэкономленные средства направляют на разнообразие меню, например покупку сезонных овощей и новые рецепты. Снижение цены и покупка измерительных приборов не названы."
       }
     }
   ]
