@@ -212,6 +212,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
             {t.writing.resetProtected}
           </button>
         )}
+        <p className="text-sm text-slate-600 dark:text-slate-400">{t.writing.aiPromptNote}</p>
         <div className="flex flex-wrap gap-2">
           <button type="button" onClick={copy} disabled={!text} className="min-h-11 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50">
             {copied ? t.writing.copied : t.writing.copy}
@@ -223,7 +224,6 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
             {confirmClear ? t.writing.clearConfirm : t.writing.clear}
           </button>
         </div>
-        <p className="text-sm text-slate-600 dark:text-slate-400">{t.writing.aiPromptNote}</p>
       </Card>
 
       <Card className="space-y-3" data-testid="writing-autocheck">
