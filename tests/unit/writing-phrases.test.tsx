@@ -36,6 +36,8 @@ describe('writing stage 3: phrase bank and sample comparison', () => {
       </AppStateProvider>,
     );
     expect(screen.getByTestId('phrase-lugupidamisega').getAttribute('data-used')).toBe('false');
+    expect(screen.getByText(/See ei kinnita, et väljendit on õigesti kasutatud/)).toBeInTheDocument();
+    expect(screen.getByText(/eemalda isikuandmed/)).toBeInTheDocument();
     fireEvent.change(screen.getByTestId('writing-text'), { target: { value: 'Lugupeetud juhatus!\n\nPöördun teie poole parkimise pärast.\n\nLugupidamisega\nMari' } });
     expect(screen.getByTestId('phrase-lugupidamisega').getAttribute('data-used')).toBe('true');
     expect(screen.getByTestId('writing-sample-compare').textContent).toMatch(/Näidistekstis on \d+ sõna/);
