@@ -173,17 +173,17 @@
             "Seetõttu"
           ],
           "options": [
-            "Seevastu",
-            "Sellest hoolimata",
+            "Teisisõnu",
+            "Vastasel juhul",
             "Seetõttu",
-            "Vastupidi"
+            "Näiteks"
           ],
           "grammar": [
             "sidesonad"
           ],
           "explanation": {
-            "et": "Seetõttu väljendab põhjuslikku seost: hiline soodustus ei jõudnud paljude ostjateni, mistõttu alustati varem.",
-            "ru": "Seetõttu — поэтому: поздняя скидка не охватывала многих покупателей, вследствие чего её стали вводить раньше."
+            "et": "Seetõttu seob varasema allahindluse otsuse põhjusega: hilise soodustuse ajaks olid paljud ostud juba tehtud. Teisisõnu eeldaks sama mõtte ümbersõnastamist, vastasel juhul viitaks täitmata tingimusele ja näiteks juhataks sisse näite, mitte otsuse põhjuse.",
+            "ru": "Seetõttu — поэтому: к моменту поздней скидки многие покупки уже были сделаны, и скидку решили вводить раньше. Teisisõnu означает переформулировку, vastasel juhul — иначе, при невыполнении условия, näiteks вводит пример, а не причину решения."
           }
         },
         {
