@@ -30,7 +30,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Keelemudelit {{g1}} suurte tekstikogude peal, et see õpiks sõnade vahelisi seoseid.",
+      "text": "Keelemudelit {{g1}} suurte tekstikogude põhjal, et see õpiks sõnadevahelisi seoseid.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -47,8 +47,8 @@
             "kasvatatakse"
           ],
           "explanation": {
-            "et": "Mudelit treenima on erialane püsiühend. Harjutama ja õppima kasutatakse inimese kohta, kasvatama taime või lapse kohta.",
-            "ru": "Mudelit treenima — обучать модель. Harjutama, õppima — о человеке, kasvatama — о растении или ребёнке."
+            "et": "Mudelit treenima on erialane püsiühend. „Keelemudelit õpitakse“ tähendaks, et inimesed õpivad mudelit (tundma), õpib aga mudel ise. Harjutama ei moodusta mudeliga erialast ühendit ja kasvatama käib näiteks taime või lapse kohta.",
+            "ru": "Mudelit treenima — обучать модель (термин). «Keelemudelit õpitakse» означало бы, что люди изучают модель, а учится сама модель. Harjutama с моделью термина не образует, kasvatama — например, о растении или ребёнке."
           },
           "references": [
             {
@@ -125,8 +125,8 @@
             "kandma"
           ],
           "explanation": {
-            "et": "Nõusolekut andma on kindel püsiühend. Tegema, võtma ja kandma nõusolekuga ei ühildu.",
-            "ru": "Nõusolekut andma — дать согласие."
+            "et": "Nõusolekut andma on püsiühend. Võtma tähendaks nõusoleku saamist (patsiendilt võetakse nõusolek), mitte andmist; tegema ja kandma ei sobi.",
+            "ru": "Nõusolekut andma — дать согласие. Võtma означало бы получить согласие (у пациента берут согласие), а не дать его; tegema и kandma не подходят."
           },
           "references": [
             {
@@ -276,13 +276,13 @@
           ],
           "options": [
             "pani",
-            "tõi",
+            "pidas",
             "võttis",
-            "andis"
+            "tegi"
           ],
           "explanation": {
-            "et": "Kasutusele võtma tähendab kasutama hakkama. Panema, tooma ja andma seda ühendit ei moodusta.",
-            "ru": "Kasutusele võtma — внедрить, начать использовать."
+            "et": "Kasutusele võtma tähendab kasutama hakkama. Panema, pidama ja tegema seda ühendit ei moodusta.",
+            "ru": "Kasutusele võtma — внедрить, начать использовать. Panema, pidama, tegema такого сочетания не образуют."
           },
           "references": [
             {
@@ -292,10 +292,10 @@
               "sonaveeb": "panema"
             },
             {
-              "sonaveeb": "tooma"
+              "sonaveeb": "pidama"
             },
             {
-              "sonaveeb": "andma"
+              "sonaveeb": "tegema"
             }
           ]
         }
@@ -320,8 +320,8 @@
             "kirjutanud"
           ],
           "explanation": {
-            "et": "Hirmu tekitama on püsiühend. Valmistama, ehitama ja kirjutama hirmuga ei ühildu.",
-            "ru": "Hirmu tekitama — вызывать страх."
+            "et": "Hirmu tekitama on püsiühend. Valmistama sobib küll mõne tundesõnaga (nt muret valmistama), kuid mitte sõnaga hirm; ehitama ja kirjutama ei sobi.",
+            "ru": "Hirmu tekitama — вызывать страх. Valmistama сочетается с некоторыми словами чувств (muret valmistama — доставлять беспокойство), но не с hirm; ehitama и kirjutama не подходят."
           },
           "references": [
             {
@@ -342,7 +342,7 @@
     },
     {
       "id": "i9",
-      "text": "Kunstnike hinnangul {{g9}} arendajad autoriõigust, kui kasutasid mudeli treenimiseks nende töid ilma loata.",
+      "text": "Kunstnike hinnangul {{g9}} arendajad autoriõigust, kui kasutasid mudeli treenimiseks kunstnike töid ilma loata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -353,21 +353,21 @@
             "rikkusid"
           ],
           "options": [
-            "murdsid",
+            "vigastasid",
             "rikkusid",
             "lõhkusid",
             "kaotasid"
           ],
           "explanation": {
-            "et": "Autoriõigust rikkuma tähendab seda mitte järgima. Murdma ja lõhkuma sobivad esemete kohta, kaotama ei anna õiget tähendust.",
-            "ru": "Autoriõigust rikkuma — нарушать авторское право."
+            "et": "Autoriõigust rikkuma tähendab seda mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist, kaotama annab teise tähenduse.",
+            "ru": "Autoriõigust rikkuma — нарушать авторское право. Vigastama и lõhkuma — прежде всего физически повреждать, ломать; kaotama даёт другое значение (терять)."
           },
           "references": [
             {
               "sonaveeb": "rikkuma"
             },
             {
-              "sonaveeb": "murdma"
+              "sonaveeb": "vigastama"
             },
             {
               "sonaveeb": "lõhkuma"

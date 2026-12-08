@@ -30,7 +30,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Internetist ostes on tarbijal õigus 14 päeva jooksul lepingust {{g1}} ilma põhjust esitamata.",
+      "text": "Selle e-poe tingimuste järgi on ostjal õigus 14 päeva jooksul lepingust {{g1}} ilma põhjust esitamata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -47,8 +47,8 @@
             "pageda"
           ],
           "explanation": {
-            "et": "Lepingust taganema tähendab sellest seaduse alusel loobuma. Hoiduma ja keelduma ei seostu lepinguga sel viisil, pagema tähendab ära jooksma.",
-            "ru": "Lepingust taganema — отказаться от договора. Hoiduma (воздерживаться), keelduma (отказываться от чего-то предложенного), pagema (бежать) здесь не подходят."
+            "et": "Lepingust taganema tähendab sõlmitud lepingust ühepoolselt loobuma (siin e-poe tingimustes ette nähtud korras). Hoiduma ja keelduma ei seostu lepinguga sel viisil, pagema tähendab ära jooksma.",
+            "ru": "Lepingust taganema — отступиться от заключённого договора (здесь в порядке, предусмотренном условиями интернет-магазина). Hoiduma (воздерживаться), keelduma (отказываться от чего-то предложенного), pagema (бежать) здесь не подходят."
           },
           "references": [
             {
@@ -125,8 +125,8 @@
             "sünnib"
           ],
           "explanation": {
-            "et": "Seadus jõustub ehk hakkab kehtima. Käivituma sobib seadme või projekti kohta, avanema ja sündima seadusega ei seostu.",
-            "ru": "Seadus jõustub — закон вступает в силу. Käivituma (запускаться), avanema, sündima не используются с законом."
+            "et": "Seadus jõustub ehk hakkab kehtima. Käivituma sobib seadme või projekti kohta. Sündima võib seaduse kohta tähendada selle valmimist või vastuvõtmist, mitte kehtima hakkamist; avanema seadusega ei seostu.",
+            "ru": "Seadus jõustub — закон вступает в силу. Käivituma — о приборе или проекте. Sündima о законе может означать его создание или принятие, но не вступление в силу; avanema с законом не сочетается."
           },
           "references": [
             {
@@ -276,13 +276,13 @@
           ],
           "options": [
             "väidab",
-            "teatab",
+            "kahtleb",
             "kinnitab",
             "otsustab"
           ],
           "explanation": {
-            "et": "Allkirjaga kinnitama tähendab ametlikult tõendama. Väitma ja teatama ei seostu allkirjaga, otsustama ei sobi tähenduse poolest.",
-            "ru": "Allkirjaga kinnitama — подтвердить подписью. Väitma, teatama, otsustama по смыслу не подходят."
+            "et": "Allkirjaga kinnitama tähendab ametlikult tõendama. Väitma ei ole allkirja kohta tavapärane, kahtlema ja otsustama on lause mõttega vastuolus.",
+            "ru": "Allkirjaga kinnitama — подтвердить подписью. Väitma с подписью обычно не употребляется, а kahtlema (сомневаться) и otsustama противоречат смыслу предложения."
           },
           "references": [
             {
@@ -292,7 +292,7 @@
               "sonaveeb": "väitma"
             },
             {
-              "sonaveeb": "teatama"
+              "sonaveeb": "kahtlema"
             },
             {
               "sonaveeb": "otsustama"
@@ -431,21 +431,21 @@
             "rikub"
           ],
           "options": [
-            "murrab",
+            "vigastab",
             "rikub",
             "lõhub",
             "katkestab"
           ],
           "explanation": {
-            "et": "Tingimusi rikkuma tähendab neid mitte järgima. Murdma ja lõhkuma kasutatakse esemete kohta; katkestama sobib lepingu, mitte tingimuste kohta.",
-            "ru": "Tingimusi rikkuma — нарушать условия. Murdma, lõhkuma — о предметах; katkestama — прервать (договор), не условия."
+            "et": "Lepingutingimusi rikkuma tähendab neid mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist; katkestama sobib lepingu, mitte tingimuste kohta.",
+            "ru": "Tingimusi rikkuma — нарушать условия. Vigastama и lõhkuma — прежде всего физически повреждать, ломать; katkestama — прервать (договор), не условия."
           },
           "references": [
             {
               "sonaveeb": "rikkuma"
             },
             {
-              "sonaveeb": "murdma"
+              "sonaveeb": "vigastama"
             },
             {
               "sonaveeb": "lõhkuma"
@@ -476,7 +476,7 @@
             "viis"
           ],
           "explanation": {
-            "et": "Kahju kandma tähendab kahjust osa saama. Pidama, hoidma ja viima kahjuga ei ühildu.",
+            "et": "Kahju kandma tähendab rahalist või muud kahju saama. Pidama, hoidma ja viima kahjuga ei ühildu.",
             "ru": "Kahju kandma — понести убыток. Pidama, hoidma, viima не сочетаются с kahju."
           },
           "references": [

@@ -125,8 +125,8 @@
             "sügava"
           ],
           "explanation": {
-            "et": "Tormiline aplaus on püsiühend ja tähendab väga elavat, pikka plaksutamist. Kõrge, raske ja sügav ei moodusta sõnaga aplaus loomulikku ühendit.",
-            "ru": "Tormiline aplaus — бурные аплодисменты (устойчивое сочетание). Kõrge, raske, sügav с aplaus не сочетаются."
+            "et": "Tormiline aplaus on püsiühend ja tähendab väga elavat, vaimustunud plaksutamist. Kõrge, raske ja sügav ei moodusta sõnaga aplaus loomulikku ühendit.",
+            "ru": "Tormiline aplaus — бурные, восторженные аплодисменты (устойчивое сочетание). Kõrge, raske, sügav с aplaus не сочетаются."
           },
           "references": [
             {
@@ -180,7 +180,7 @@
     },
     {
       "id": "i5",
-      "text": "Festivali korraldajad {{g5}} kultuurifondilt toetust, kuid otsus selgub alles kevadel.",
+      "text": "Festivali korraldajad {{g5}} kultuurifondilt toetust, kuid otsus tehakse teatavaks alles kevadel.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -231,17 +231,20 @@
           ],
           "options": [
             "jõudis",
-            "tuli",
+            "tõusis",
             "kasvas",
             "ulatus"
           ],
           "explanation": {
-            "et": "Lugejateni jõudma tähendab saada lugejatele kättesaadavaks. Tulema, kasvama ja ulatuma ei moodusta väljendiga lugejateni loomulikku ühendit.",
-            "ru": "Jõudma lugejateni — дойти до читателя. Tulema, kasvama, ulatuma с lugejateni не сочетаются."
+            "et": "Lugejateni jõudma tähendab muutuda lugejatele kättesaadavaks. Tõusma ja kasvama ei moodusta väljendiga lugejateni ühendit; ulatuma näitab eelkõige piiri või ulatust (vesi ulatus põlvini, hinnad ulatuvad 100 euroni), teose levimise kohta seda ei kasutata.",
+            "ru": "Jõudma lugejateni — дойти до читателя. Tõusma и kasvama с lugejateni не сочетаются; ulatuma — достигать какого-то предела (вода доходила до колен); о распространении книги так не говорят."
           },
           "references": [
             {
               "sonaveeb": "jõudma"
+            },
+            {
+              "sonaveeb": "tõusma"
             },
             {
               "sonaveeb": "ulatuma"
@@ -252,7 +255,7 @@
     },
     {
       "id": "i7",
-      "text": "Kuigi enamik neist elab nüüd linnas, otsustasid küla noored vana jaanitule traditsiooni elus {{g7}}.",
+      "text": "Kuigi enamik küla noortest elab nüüd linnas, otsustasid nad vana jaanitule traditsiooni elus {{g7}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -331,16 +334,19 @@
           "options": [
             "ees",
             "väljas",
-            "sees",
+            "vastu",
             "peal"
           ],
           "explanation": {
-            "et": "Väljas olema tähendab näitusel eksponeeritud olema. Ees, sees ja peal ei anna sellises kontekstis näitusele viitavat tähendust.",
-            "ru": "Väljas olema — быть выставленным (на выставке). Ees, sees, peal такого значения не дают."
+            "et": "Väljas olema tähendab siin näitusel eksponeeritud olema. Ees, vastu ja peal võivad olla ka määrsõnad (uks on ees, ta on vastu, kaas on peal), kuid ei tähenda näitusel eksponeeritud olemist.",
+            "ru": "Väljas olema — быть выставленным (на выставке). Ees, vastu, peal тоже могут быть наречиями (ta on vastu — он против), но значения «выставлен» не дают."
           },
           "references": [
             {
               "sonaveeb": "väljas"
+            },
+            {
+              "sonaveeb": "vastu"
             }
           ]
         }
