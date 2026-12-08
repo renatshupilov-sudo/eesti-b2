@@ -1,6 +1,6 @@
 {
   "id": "rattateed-linnaliikumine-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Rattateed ja linnaliikumine",
@@ -38,7 +38,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühes Eesti väikelinnas otsustati rajada jalgrattatee, mis ühendaks raudteejaama elurajoonidega. Esialgu kavatses linnavalitsus keskenduda üksnes {{g1}} pikkusele, kuid kui elanikega kohtuti, selgus, et tähtsam on selle terviklikkus. Kui rattur peab iga paarisaja meetri järel autode vahele sõitma, ei pruugi ta ennast turvaliselt tunda. Seetõttu otsustati enne ehituse algust {{g2}} kindlaks kohad, kus eri liiklejate teed ristuvad. Planeerija Liisi sõnul tuli eriti hoolikalt läbi mõelda koolide ümbrus, sest lapsed ei oska liikluses alati ohte õigesti hinnata. Linn pidi lahenduste valikul arvestama ka {{g3}}, kellel on vaja pääseda bussipeatustesse. Ühes kohas muudeti seetõttu rattatee asukohta, et peatuse ja kõnnitee vahele jääks piisavalt ruumi.",
+      "text": "Ühes Eesti väikelinnas otsustati rajada jalgrattatee, mis ühendaks raudteejaama elurajoonidega. Esialgu kavatses linnavalitsus keskenduda üksnes {{g1}} pikkusele, kuid kui elanikega kohtuti, selgus, et tähtsam on katkematu ühendus. Kui rattur peab iga paarisaja meetri järel autode vahele sõitma, ei pruugi ta ennast turvaliselt tunda. Seetõttu otsustati enne ehituse algust {{g2}} kindlaks kohad, kus eri liiklejate teed ristuvad. Planeerija Liisi sõnul tuli eriti hoolikalt läbi mõelda koolide ümbrus, sest lapsed ei oska liikluses alati ohte õigesti hinnata. Linn pidi lahenduste valikul arvestama ka {{g3}}, kellel on vaja pääseda bussipeatustesse. Ühes kohas muudeti seetõttu rattatee asukohta, et peatuse ja kõnnitee vahele jääks piisavalt ruumi.",
       "gaps": [
         {
           "id": "g1",
@@ -135,8 +135,8 @@
           ],
           "grammar": [],
           "explanation": {
-            "et": "Ettepanekuid esitama tähendab lahendusi või muudatusi välja pakkuma. Siin soovitakse ettevõtjate arvamust kavandi kohta.",
-            "ru": "Esitama ettepanekuid — вносить предложения. Здесь предприниматели могут предложить изменения проекта."
+            "et": "Esitada oma ettepanekud tähendab siin teha kavandi kohta konkreetsed muudatusettepanekud. Ettepanekud on mitmuse nimetavas (täissihitis); tagajärjed, tunnistused ja tulemused ei tähenda kavandatud muudatusi.",
+            "ru": "Esitada oma ettepanekud — представить свои предложения по проекту. Ettepanekud — форма именительного множественного числа полного дополнения; остальные слова не обозначают предлагаемые изменения."
           }
         },
         {
@@ -225,7 +225,7 @@
     },
     {
       "id": "p4",
-      "text": "Liisi hinnangul ei piisa sellest, kui rattateed hooldatakse {{g10}}. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Praegu tehakse suuremaid hooldustöid üksnes kord aastas suvise suurpuhastuse ajal. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte suruda kõigile {{g12}} ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
+      "text": "Liisi hinnangul tuleb rattateed hooldada sagedamini kui seni, sest praegu hooldatakse seda liiga {{g10}}. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Praegu tehakse suuremaid hooldustöid üksnes kord aastas suvise suurpuhastuse ajal. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte suruda kõigile {{g12}} ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
       "gaps": [
         {
           "id": "g10",
@@ -233,15 +233,15 @@
             "harva"
           ],
           "options": [
-            "igapäevaselt",
+            "korrapäraselt",
             "harva",
-            "iganädalaselt",
-            "igakuiselt"
+            "põhjalikult",
+            "hoolikalt"
           ],
           "grammar": [],
           "explanation": {
-            "et": "Harva tähendab väikese sagedusega. Kord aastas ei ole iga päev, nädal ega kuu.",
-            "ru": "Harva — редко. Раз в год — не ежедневно, не еженедельно и не ежемесячно."
+            "et": "Liiga harva tähendab, et hoolduskordade vahele jääb liiga pikk aeg. Järgnev lause kord aastas tehtavatest töödest põhjendab sagedasemat hooldust. Ülejäänud variandid kirjeldavad korrapärasust või töö kvaliteeti.",
+            "ru": "Liiga harva — слишком редко: между работами проходит слишком много времени. Далее упоминаются работы раз в год. Остальные варианты описывают регулярность или качество ухода."
           }
         },
         {
