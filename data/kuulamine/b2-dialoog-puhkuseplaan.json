@@ -113,8 +113,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Õde abiellub juuli keskel Saaremaal.",
-        "ru": "Сестра выходит замуж в середине июля на Сааремаа."
+        "et": "Kristiina ütleb, et tema õde abiellub juuli keskel Saaremaal. Laager algab Taavi lastel ja välismaale sõitmisest Kristiina ei räägi.",
+        "ru": "Кристийна говорит, что её сестра выходит замуж в середине июля на Сааремаа. Лагерь начинается у детей Таави, а о поездке за границу Кристийна не говорит."
       }
     },
     {
@@ -123,26 +123,26 @@
       "options": [
         {
           "id": "a",
-          "text": "Osakonna reegel."
+          "text": "Osakonnas kehtiv puhkusereegel."
         },
         {
           "id": "b",
-          "text": "Suur töökoormus juulis."
+          "text": "Juuliks kavandatud lisatööd."
         },
         {
           "id": "c",
-          "text": "Juhataja enda puhkus."
+          "text": "Juhataja juba kinnitatud puhkus."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Osakonnast tohib korraga puhata ainult üks inimene.",
-        "ru": "Из отдела одновременно может отдыхать только один человек."
+        "et": "Juhataja sõnul tohib osakonnast korraga puhata ainult üks inimene. Juuli lisatöödest ega juhataja enda puhkusest vestluses juttu ei ole.",
+        "ru": "По словам начальника, из отдела одновременно может отдыхать только один человек. О дополнительной работе в июле или об отпуске самого начальника в разговоре речи нет."
       }
     },
     {
       "id": "q3",
-      "prompt": "Miks võiks Taavi reis augustis isegi parem olla?",
+      "prompt": "Millist eelist näeb Taavi augustis reisimises?",
       "options": [
         {
           "id": "a",
@@ -159,8 +159,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Augusti alguses on reis soodsam, sest reisifirmal on siis sooduspakkumine.",
-        "ru": "В начале августа поездка дешевле, потому что у турфирмы тогда спецпредложение."
+        "et": "Taavi ütleb, et augusti alguses oleks reis isegi soodsam, sest reisifirmal on siis sooduspakkumine. Laager algab juuli teisel poolel, augustis aga võiksid lapsed olla vanaema juures, mitte laagris. Naise puhkusest ta ei räägi.",
+        "ru": "Таави говорит, что в начале августа поездка была бы даже дешевле, потому что у турфирмы тогда спецпредложение. Лагерь начинается во второй половине июля, а в августе дети могли бы побыть у бабушки, а не в лагере. Об отпуске жены он не говорит."
       }
     },
     {
@@ -169,21 +169,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Teha Taavi eest eelarve."
+          "text": "Koostada Taavi eest augusti eelarve."
         },
         {
           "id": "b",
-          "text": "Võtta üle Taavi juulikuu tööd."
+          "text": "Võtta juulis üle Taavi pooleliolevad tööd."
         },
         {
           "id": "c",
-          "text": "Teha augustis Taavi eest kuu aruanne."
+          "text": "Teha Taavi eest augustis kuuaruanne."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Ta teeb Taavi eest augustis kuuaruande.",
-        "ru": "Она сделает за Таави месячный отчёт в августе."
+        "et": "Kristiina pakub, et teeb Taavi eest augustis kuuaruande. Eelarve tuleb tal endal koostada, see ei ole vastutasu Taavile. Taavi pooleliolevaid töid ta üle võtta ei paku: pooleli võib jääda hoopis tema enda eelarve, mille jaoks ta on valmis õhtuti kauem tööl olema.",
+        "ru": "Кристийна предлагает сделать за Таави месячный отчёт в августе. Бюджет ей нужно составить самой, это не услуга для Таави. Брать на себя незаконченные дела Таави она не предлагает: незаконченным может остаться её собственный бюджет, ради которого она готова задерживаться на работе по вечерам."
       }
     },
     {
@@ -205,8 +205,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Nad lähevad koos juhataja juurde.",
-        "ru": "Они вместе пойдут к начальнику."
+        "et": "Taavi ütleb: kui naine on nõus, lähevad nad koos juhataja juurde. Kokkulepe sõltub veel naise vastusest. Ühisest kirjast juttu ei ole ja augustis puhkaks ainult Taavi.",
+        "ru": "Таави говорит: если жена согласится, они вместе пойдут к начальнику. Договорённость ещё зависит от ответа жены. Об общем письме речи нет, а в августе отдыхал бы только Таави."
       }
     }
   ]

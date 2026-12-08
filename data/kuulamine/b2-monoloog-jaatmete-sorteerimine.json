@@ -82,7 +82,7 @@
         },
         {
           "id": "b",
-          "text": "Pakendeid saab sorteerida kodu juures."
+          "text": "Pakendeid saab sorteerida kortermaja juures."
         },
         {
           "id": "c",
@@ -91,8 +91,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Iga kortermaja juurde tulevad pakendi- ja paberikonteinerid.",
-        "ru": "У каждого многоквартирного дома появятся контейнеры для упаковки и бумаги."
+        "et": "Selle väljamõeldud teate järgi tulevad iga kortermaja juurde pakendi- ja paberikonteinerid, nii et pakendeid saab sorteerida oma maja juures. Prügivedu tervikuna tasuta ei muutu: pakendite vedu jääb tasuta, segaolmejäätmete vedu aga läheb kallimaks. Avalike kogumispunktide sulgemisest teates juttu ei ole.",
+        "ru": "По этому вымышленному объявлению у каждого многоквартирного дома появятся контейнеры для упаковки и бумаги, так что упаковку можно сортировать у своего дома. Весь вывоз мусора бесплатным не станет: вывоз упаковки остаётся бесплатным, а вывоз смешанных отходов дорожает. О закрытии общественных пунктов сбора в объявлении не говорится."
       }
     },
     {
@@ -114,8 +114,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Mida rohkem sorteerida, seda väiksem on arve: segaolmejäätmete vedu läheb kallimaks, pakendite vedu jääb tasuta.",
-        "ru": "Чем больше сортируешь, тем меньше счёт: вывоз смешанных отходов дорожает, а вывоз упаковки остаётся бесплатным."
+        "et": "Teate järgi läheb segaolmejäätmete vedu kallimaks, pakendite vedu jääb aga tasuta. Seega vähendab arvet hoolikam sorteerimine. Pakendeid pesta ei ole vaja. Jäätmejaama soovitatakse viia ainult värvid; et prügi ise jäätmejaama viimine arvet vähendaks, teates ei öelda.",
+        "ru": "По объявлению вывоз смешанных отходов дорожает, а вывоз упаковки остаётся бесплатным. Поэтому счёт уменьшает более тщательная сортировка. Мыть упаковку не нужно. В пункт приёма отходов (jäätmejaam) советуют отвозить только краски; о том, что это уменьшает счёт, не говорится."
       }
     },
     {
@@ -137,8 +137,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Topsi võib lusikaga tühjaks kraapida, pesta pole vaja.",
-        "ru": "Упаковка должна быть пустой, но мыть её не нужно."
+        "et": "Teate järgi peab pakend olema tühi, aga pesta seda ei ole vaja: topsi võib lusikaga puhtaks kraapida. Kuuma veega pesemine kulutab asjatult vett ja energiat. Tops on pakend, seega segaprügi hulka seda ei soovitata.",
+        "ru": "По объявлению упаковка должна быть пустой, но мыть её не обязательно: стаканчик можно вычистить ложкой. Мытьё горячей водой зря тратит воду и энергию. Стаканчик — упаковка, поэтому выбрасывать его в смешанные отходы не советуют."
       }
     },
     {
@@ -160,8 +160,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Talvel tühjendatakse konteinerit iga kahe nädala tagant.",
-        "ru": "Зимой контейнер опорожняют раз в две недели."
+        "et": "Teate järgi tühjendatakse biojäätmete konteinerit suvel kord nädalas, talvel aga iga kahe nädala tagant ehk üle nädala. Kord nädalas tühjendatakse konteinerit suvel, kord kuus tühjendamisest juttu ei ole.",
+        "ru": "По объявлению контейнер для биоотходов летом опорожняют раз в неделю, а зимой раз в две недели, то есть через неделю. Раз в неделю — это летом, раз в месяц не упоминается."
       }
     },
     {
@@ -174,17 +174,17 @@
         },
         {
           "id": "b",
-          "text": "Biojäätmete hulka."
+          "text": "Biojäätmete konteinerisse."
         },
         {
           "id": "c",
-          "text": "Spetsiaalsesse kogumiskasti."
+          "text": "Kaupluse kogumiskasti."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Patareid viiakse poodides olevatesse kogumiskastidesse.",
-        "ru": "Батарейки сдают в специальные ящики для сбора в магазинах."
+        "et": "Teate järgi viiakse patareid poodides olevatesse kogumiskastidesse. Patareisid ei tohi panna ühtegi tavalisse konteinerisse, seega ei sobi pakendi- ega biojäätmete konteiner.",
+        "ru": "По объявлению батарейки сдают в ящики для сбора в магазинах. Их нельзя класть ни в один обычный контейнер, поэтому не подходят ни контейнер для упаковки, ни контейнер для биоотходов."
       }
     }
   ]
