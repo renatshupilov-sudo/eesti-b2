@@ -1,6 +1,6 @@
 {
   "id": "reisimine-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: reisimine",
@@ -25,12 +25,12 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending. GPT context and explanation revision; independent linguistic and human review pending."
   },
   "items": [
     {
       "id": "i1",
-      "text": "Esimene lend hilines ja me jäime jätkulennust {{g1}}.",
+      "text": "Esimese lennu hilinemise tõttu jõudsime järgmise lennu värava juurde alles pärast pardalemineku lõppu ja jäime jätkulennust {{g1}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -47,8 +47,8 @@
             "järele"
           ],
           "explanation": {
-            "et": "Millestki maha jääma = mitte õigel ajal kohale jõudma (lennust, rongist, bussist). Alla, üle ja järele seda tähendust ei anna.",
-            "ru": "Maha jääma (lennust, rongist) — опоздать на рейс, поезд. Alla, üle, järele такого значения не дают."
+            "et": "Jätkulennust maha jääma tähendab, et ei jõuta õigel ajal järgmisele lennule. Alla jääma väljendab näiteks kaotust või võrdluses nõrgemaks osutumist, üle jääma tähendab alles jäämist ning järele jääma võib tähendada millegi säilimist. Siin oli probleem õigeks ajaks väravasse jõudmises.",
+            "ru": "Jätkulennust maha jääma — не успеть на стыковочный рейс. Alla jääma может означать проиграть или уступать в сравнении, üle jääma и järele jääma — остаться, сохраниться. Здесь речь о том, что пассажиры не успели к выходу на посадку."
           },
           "references": [
             {
@@ -60,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Suvel tasub hotellituba aegsasti {{g2}}.",
+      "text": "Lennupiletid maksid sada eurot vähem kui teise firma omad, kuid pagasi lisatasud olid täpselt sada eurot. Need {{g2}} esialgse kokkuhoiu.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -68,21 +68,24 @@
         {
           "id": "g2",
           "answers": [
-            "broneerida"
+            "nullisid"
           ],
           "options": [
-            "laenata",
-            "laenutada",
-            "broneerida",
-            "kirjutada"
+            "kahekordistasid",
+            "säilitasid",
+            "nullisid",
+            "suurendasid"
           ],
           "explanation": {
-            "et": "Tuba, lauda või piletit broneerima = ette kinni panema. Laenama, laenutama ja kirjutama ei sobi broneerimise tähenduses.",
-            "ru": "Broneerima — бронировать номер, столик, билет. Laenama, laenutama, kirjutama в значении «бронировать» не подходят."
+            "et": "Nullima tähendab siin millegi mõju või tulemuse nullini viimist. Kui lisakulu võrdub kokku hoitud summaga, ei jää säästu alles. Kahekordistama ja suurendama annaksid suurema kokkuhoiu, säilitama jätaks selle alles.",
+            "ru": "Nullima здесь означает свести результат к нулю. Доплата равна сэкономленной сумме, поэтому экономии не осталось. Kahekordistama и suurendama означали бы увеличение экономии, säilitama — её сохранение."
           },
           "references": [
             {
-              "sonaveeb": "broneerima"
+              "sonaveeb": "nullima"
+            },
+            {
+              "sonaveeb": "kokkuhoid"
             }
           ]
         }
@@ -90,7 +93,7 @@
     },
     {
       "id": "i3",
-      "text": "Kohvri kaal ületas lubatud {{g3}} ja pidin juurde maksma.",
+      "text": "Lennufirma lubas äraantava pagasi kaaluks kõige rohkem 20 kilo. Minu kohver kaalus 23 kilo, seega ületas selle kaal lubatud {{g3}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -107,12 +110,15 @@
             "joone"
           ],
           "explanation": {
-            "et": "Lubatud piiri ületama on kindel ühend. Äär ja serv tähistavad eseme või ala välimist osa, joon on kriips; lubatud määra tähenduses neid ei kasutata.",
-            "ru": "Lubatud piiri ületama — превысить допустимый предел. Äär и serv — край предмета или участка, joon — линия; в значении «допустимая норма» они не употребляются."
+            "et": "Piiri ületama tähendab siin lubatud määra ületamist. Äär ja serv viitavad tavaliselt eseme või ala äärele; joone ületamine võib tähendada füüsilise või kujundliku joone ületamist. Kaalupiirangu puhul on siin loomulik ühend lubatud piiri ületama.",
+            "ru": "Piiri ületama здесь — превысить допустимую норму. Äär и serv обычно обозначают край предмета или участка, joone ületamine — пересечение линии в прямом или переносном смысле. Для ограничения веса естественно употребить lubatud piiri ületama."
           },
           "references": [
             {
               "sonaveeb": "piir"
+            },
+            {
+              "sonaveeb": "ületama"
             }
           ]
         }
@@ -120,7 +126,7 @@
     },
     {
       "id": "i4",
-      "text": "Reisikindlustus {{g4}} ka ootamatud ravikulud välismaal.",
+      "text": "Meie väljamõeldud reisikindlustuse tingimuste järgi ei pea reisija teatud ootamatuid ravikulusid ise tasuma: need {{g4}} kindlustusandja.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -131,18 +137,21 @@
             "katab"
           ],
           "options": [
-            "kaitseb",
-            "katab",
-            "täidab",
-            "peidab"
+            "hindab",
+            "kirjeldab",
+            "vähendab",
+            "katab"
           ],
           "explanation": {
-            "et": "Kulusid katma = nende eest maksma. Kaitsma nõuab „millegi eest“ (kaitseb kulude eest), täissihitisega „kaitseb ravikulud“ on vale; täitma ja peitma ei sobi.",
-            "ru": "Kulusid katma — покрывать расходы. Kaitsma требует конструкции «millegi eest» (kaitseb kulude eest); täitma, peitma не подходят."
+            "et": "Kulusid katma tähendab nende eest maksma või nende rahastamise tagamist. Hindama tähendab suuruse või põhjendatuse üle otsustama, vähendama tähendab kulusid väiksemaks tegema ning kirjeldama tähendab nende kohta teavet andma. Need tegevused ei väljenda iseenesest tasumist. Tingimused on harjutuseks välja mõeldud.",
+            "ru": "Kulusid katma — покрывать расходы. Hindama — оценивать, vähendama — сокращать, kirjeldama — описывать. Ни одно из этих трёх действий само по себе не означает оплату. Условия страхования в примере вымышлены."
           },
           "references": [
             {
               "sonaveeb": "katma"
+            },
+            {
+              "sonaveeb": "kindlustusandja"
             }
           ]
         }
@@ -150,7 +159,7 @@
     },
     {
       "id": "i5",
-      "text": "Me {{g5}} öö Riias ja jätkasime hommikul teekonda Varssavisse.",
+      "text": "Reisikorraldaja muutis meie väljumiskuupäeva. Klienditeenindaja ülesanne oli väljastada uue kuupäevaga piletid ehk vanad piletid ümber {{g5}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -158,21 +167,21 @@
         {
           "id": "g5",
           "answers": [
-            "veetsime"
+            "vormistada"
           ],
           "options": [
-            "kasutasime",
-            "tegime",
-            "veetsime",
-            "pidasime"
+            "arvestada",
+            "jutustada",
+            "vormistada",
+            "hinnata"
           ],
           "explanation": {
-            "et": "Aega veetma (öö, päeva, puhkuse) on kindel ühend. Kasutama, tegema ja pidama ei sobi öö kohta selles tähenduses.",
-            "ru": "Aega veetma — проводить время (ночь, день, отпуск). Kasutama, tegema, pidama в этом значении с öö не сочетаются."
+            "et": "Piletit ümber vormistama tähendab siin pileti vormistamist uute andmetega. Ümber arvestama käib arvutuse muutmise kohta, ümber jutustama tähendab oma sõnadega edasi rääkima ja ümber hindama tähendab hinnangut muutma. Selles olukorras tuleb väljastada uute andmetega piletid.",
+            "ru": "Piletit ümber vormistama — переоформить билет с новыми данными. Ümber arvestama — пересчитать, ümber jutustama — пересказать, ümber hindama — переоценить. Здесь нужно оформить билеты с новой датой."
           },
           "references": [
             {
-              "sonaveeb": "veetma"
+              "sonaveeb": "vormistama"
             }
           ]
         }
@@ -180,7 +189,7 @@
     },
     {
       "id": "i6",
-      "text": "Rong väljub kolmandalt {{g6}}.",
+      "text": "Meie rong hilineb sageli. Jätame järgmise rongi peale ümberistumiseks sõiduplaani vähemalt pooletunnise {{g6}}, et väike hilinemine kogu reisi ei rikuks.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -188,21 +197,24 @@
         {
           "id": "g6",
           "answers": [
-            "perroonilt"
+            "ajavaru"
           ],
           "options": [
-            "raudteelt",
-            "rööpalt",
-            "ooteplatsilt",
-            "perroonilt"
+            "ajavaru",
+            "ajagraafiku",
+            "ajavööndi",
+            "ajapiirangu"
           ],
           "explanation": {
-            "et": "Perroon (ka platvorm) on koht, kust reisijad rongi astuvad. Raudtee on rööbastee, rööbas üks raudteerelss, ooteplats käib bussi või auto kohta.",
-            "ru": "Perroon (также platvorm) — платформа для посадки в поезд. Raudtee — железная дорога, rööbas — рельс, ooteplats — площадка ожидания (для автобуса, машины)."
+            "et": "Ajavaru on lisaks arvestatud aeg, mida saab kasutada ootamatuse korral. Ajapiirang seab aja ülempiiri, ajagraafik on tegevuste ajakava ning ajavöönd on ühesuguse kohaliku kellaajaga piirkond. Siin on vaja varuaega, mitte uut graafikut ega piirangut.",
+            "ru": "Ajavaru — запас времени на непредвиденные обстоятельства. Ajapiirang — ограничение времени, ajagraafik — расписание, ajavöönd — часовой пояс. Для пересадки нужен именно запас времени."
           },
           "references": [
             {
-              "sonaveeb": "perroon"
+              "sonaveeb": "ajavaru"
+            },
+            {
+              "sonaveeb": "varu"
             }
           ]
         }
@@ -210,7 +222,7 @@
     },
     {
       "id": "i7",
-      "text": "Piiril tuleb {{g7}} kehtiv isikut tõendav dokument.",
+      "text": "Piiripunktis palus ametnik reisijal isikut tõendava dokumendi {{g7}}, et kontrollida, kas piletile märgitud nimi vastab dokumendil olevale nimele.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -221,14 +233,14 @@
             "esitada"
           ],
           "options": [
-            "esitada",
-            "tõestada",
-            "pakkuda",
-            "avaldada"
+            "tõlkida",
+            "kirjeldada",
+            "allkirjastada",
+            "esitada"
           ],
           "explanation": {
-            "et": "Dokumenti esitama = ametnikule ette näitama või üle andma. Tõestama käib väite kohta, pakkuma ja avaldama ei sobi dokumendi ettenäitamise kohta.",
-            "ru": "Dokumenti esitama — предъявить документ. Tõestama относится к утверждению; pakkuma, avaldama не подходят."
+            "et": "Dokumenti esitama tähendab selle kontrollimiseks ette näitamist või üleandmist. Kirjeldamine ei anna ametnikule dokumenti, allkirjastamine lisab allkirja ning tõlkimine annab teksti edasi teises keeles. Siin palub ametnik näha olemasolevat dokumenti.",
+            "ru": "Dokumenti esitama — предъявить документ для проверки. Kirjeldada — описать, allkirjastada — подписать, tõlkida — перевести. Здесь сотрудник хочет проверить уже имеющийся документ."
           },
           "references": [
             {
@@ -240,7 +252,7 @@
     },
     {
       "id": "i8",
-      "text": "Viimasel hetkel {{g8}} lennufirma lennu tormi tõttu ära.",
+      "text": "Lennufirma teatas, et torm ei võimalda lennukil ohutult startida. Seetõttu {{g8}} ta selle lennu ära ja pakkus reisijatele teist väljumisaega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -257,8 +269,8 @@
             "pani"
           ],
           "explanation": {
-            "et": "Ära jätma = tühistama. Ära võtma tähendab kelleltki midagi võtma või eemaldama; ära tooma ja ära panema on muu tähendusega.",
-            "ru": "Ära jätma — отменить. Ära võtma — отнять или убрать; ära tooma и ära panema означают другое."
+            "et": "Lendu ära jätma tähendab plaanitud lennu tühistamist. Ära võtma tähendab näiteks eemaldamist, ära tooma kohale toomist ja ära panema millegi paigutamist. Uue väljumisaja pakkumine näitab, et kavandatud lend ei toimu.",
+            "ru": "Lendu ära jätma — отменить запланированный рейс. Ära võtma — забрать или убрать, ära tooma — привезти, ära panema — убрать на место. Предложение другого времени вылета указывает на отмену рейса."
           },
           "references": [
             {
@@ -270,7 +282,7 @@
     },
     {
       "id": "i9",
-      "text": "Matkajad panid telgi järve kaldale {{g9}}.",
+      "text": "Kuna matkarada oli üleujutuse tõttu suletud, tuli esialgsest marsruudist {{g9}} ja otsida sihtkohta jõudmiseks teine tee.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -278,21 +290,24 @@
         {
           "id": "g9",
           "answers": [
-            "üles"
+            "loobuda"
           ],
           "options": [
-            "välja",
-            "sisse",
-            "üles",
-            "ette"
+            "loobuda",
+            "kinni pidada",
+            "lähtuda",
+            "aru saada"
           ],
           "explanation": {
-            "et": "Telki üles panema = telki püstitama. Välja panema, sisse panema ja ette panema on olemas, kuid telgi püstitamise kohta neid ei kasutata.",
-            "ru": "Telki üles panema — поставить палатку. Välja panema, sisse panema, ette panema существуют, но о палатке так не говорят."
+            "et": "Loobuma millestki tähendab, et otsustatakse millestki ära öelda või seda enam mitte kasutada. Siin jäetakse algne plaan kõrvale. Lähtuma tähendab võtta midagi aluseks, kinni pidama järgima ja aru saama mõistma. Suletud rada ja vajadus leida teine tee viitavad algsest marsruudist loobumisele.",
+            "ru": "Loobuma millestki — отказаться от чего-либо, здесь от первоначального маршрута. Lähtuma — исходить из чего-либо, kinni pidama — придерживаться, aru saama — понимать. Закрытая тропа и необходимость искать другой путь указывают на отказ от исходного маршрута."
           },
           "references": [
             {
-              "sonaveeb": "üles panema"
+              "sonaveeb": "loobuma"
+            },
+            {
+              "sonaveeb": "marsruut"
             }
           ]
         }
@@ -300,7 +315,7 @@
     },
     {
       "id": "i10",
-      "text": "Pärast pikka lendu andis {{g10}} veel mitu päeva tunda.",
+      "text": "Kui jõudsime pärast mitut ajavööndit ületanud lendu kohale, oli meil kohaliku aja järgi öösel uni läinud. {{g10}} andis veel mitu päeva tunda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -308,17 +323,17 @@
         {
           "id": "g10",
           "answers": [
-            "ajavahe"
+            "Ajavahe"
           ],
           "options": [
-            "ajakava",
-            "ajavaru",
-            "ajavahe",
-            "ajalugu"
+            "Ajakava",
+            "Ajavaru",
+            "Ajalugu",
+            "Ajavahe"
           ],
           "explanation": {
-            "et": "Ajavahe on kellaaegade erinevus eri ajavööndites; „ajavahe andis tunda“ = väsimus ja unehäired pärast lendu. Ajakava, ajavaru ja ajalugu ei sobi.",
-            "ru": "Ajavahe — разница во времени между часовыми поясами; «ajavahe andis tunda» — усталость и проблемы со сном после перелёта. Ajakava, ajavaru, ajalugu не подходят."
+            "et": "Ajavahe on eri kohtade kohaliku kellaaja erinevus; see võib mõjutada unerütmi. Ajakava kirjeldab tegevuste aega, ajavaru on lisaaeg ja ajalugu käsitleb minevikku. Lause alguses on kõigi variantide algustäht suur.",
+            "ru": "Ajavahe — разница во времени между местами, которая может влиять на режим сна. Ajakava — расписание, ajavaru — запас времени, ajalugu — история. Все варианты начинаются с заглавной буквы, поскольку пропуск стоит в начале предложения."
           },
           "references": [
             {
@@ -330,7 +345,7 @@
     },
     {
       "id": "i11",
-      "text": "Ostsime kohe {{g11}} pileti, et me ei peaks tagasisõidu eest eraldi maksma.",
+      "text": "Me ei teadnud veel, millal saame puhkuselt tagasi tulla. Seepärast jätsime tagasisõidu kuupäeva esialgu {{g11}} ja ostsime pileti vaid ühes suunas.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -338,21 +353,24 @@
         {
           "id": "g11",
           "answers": [
-            "edasi-tagasi"
+            "lahtiseks"
           ],
           "options": [
-            "sinna-tänna",
-            "siia-sinna",
-            "edasi-tagasi",
-            "üles-alla"
+            "kindlaks",
+            "kehtivaks",
+            "lahtiseks",
+            "lõplikuks"
           ],
           "explanation": {
-            "et": "Edasi-tagasi pilet kehtib nii sinna- kui ka tagasisõidul. Ülejäänud paarid piletiga ühendit ei moodusta.",
-            "ru": "Edasi-tagasi pilet — билет туда и обратно. Остальные пары с pilet не сочетаются."
+            "et": "Kuupäeva lahtiseks jätma tähendab, et seda ei ole veel lõplikult otsustatud. Kindlaks või lõplikuks jätmine viitaks juba määratud kuupäevale; kehtivaks jätmine tähendaks olemasoleva otsuse jõusse jätmist. Siin tagasisõidu kuupäev pole teada.",
+            "ru": "Kuupäeva lahtiseks jätma — пока не определять окончательную дату. Kindlaks или lõplikuks указывали бы на уже установленную дату, kehtivaks — на сохранение действующего решения. Здесь дата возвращения ещё неизвестна."
           },
           "references": [
             {
-              "sonaveeb": "edasi-tagasi"
+              "sonaveeb": "lahtine"
+            },
+            {
+              "sonaveeb": "jätma"
             }
           ]
         }
@@ -360,30 +378,29 @@
     },
     {
       "id": "i12",
-      "text": "Kohalikud elanikud olid turistide vastu väga {{g12}}.",
+      "text": "Mõni reisirühma liige ei suuda pikalt jalgsi käia. Seetõttu tuleb päevakava nende vajadustega {{g12}}: näiteks lühendada jalutuskäike ja lisada puhkepause.",
       "grammar": [
-        "pusiuhendid",
-        "kaanded"
+        "pusiuhendid"
       ],
       "gaps": [
         {
           "id": "g12",
           "answers": [
-            "külalislahked"
+            "kohandada"
           ],
           "options": [
-            "külalislahke",
-            "külalislahked",
-            "külalislahkete",
-            "külalislahkust"
+            "võrrelda",
+            "kohandada",
+            "põhjendada",
+            "asendada"
           ],
           "explanation": {
-            "et": "Öeldistäide ühildub alusega arvus: elanikud olid külalislahked (mitmuse nimetav).",
-            "ru": "Именная часть сказуемого согласуется с подлежащим в числе: elanikud olid külalislahked (номинатив мн. ч.)."
+            "et": "Kohandama tähendab midagi olukorrale või vajadustele sobivaks muutma. Võrdlema tähendab sarnasusi ja erinevusi leidma, põhjendama põhjusi selgitama ning asendama midagi teisega vahetama. Jalutuskäikude lühendamine ja pauside lisamine on kava muutmine rühma vajaduste järgi.",
+            "ru": "Kohandama — приспосабливать к обстоятельствам или потребностям. Võrdlema — сравнивать, põhjendama — обосновывать, asendama — заменять. Сокращение прогулок и добавление пауз означает адаптацию плана к потребностям группы."
           },
           "references": [
             {
-              "sonaveeb": "külalislahke"
+              "sonaveeb": "kohandama"
             }
           ]
         }
