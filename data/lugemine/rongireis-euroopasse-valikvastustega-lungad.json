@@ -219,14 +219,14 @@
             "ühendust"
           ],
           "options": [
-            "ühendust",
             "peatust",
+            "ühendust",
             "perrooni",
             "vagunit"
           ],
           "explanation": {
             "et": "Ühendus tähendab siin võimalust rongiga sihtkohta jõuda; pere jäi ühest rongist maha ja ootas järgmist sobivat ühendust. Teised sõnad ei tähenda reisivõimalust.",
-            "ru": "Rongiühendus — железнодорожное сообщение, возможность доехать поездом. Семья пропустила поезд и ждала следующего подходящего рейса. Остальные варианты не обозначают транспортное сообщение."
+            "ru": "В этом контексте ühendus — транспортное сообщение, возможность доехать поездом. Семья пропустила поезд и ждала следующего подходящего рейса. Остальные варианты не обозначают такое сообщение."
           },
           "references": [
             {
