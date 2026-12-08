@@ -3,6 +3,7 @@ import { gapIdsInText } from '../../engine/gapText';
 import { normalizeAnswer, sentenceKey } from '../../engine/normalize';
 import { recordingBindingErrors } from './narration';
 import { lintOptions } from './optionLint';
+import { lintQuality } from './qualityLint';
 
 export interface ValidationIssue {
   file: string;
@@ -294,6 +295,7 @@ export function validateContent(
 
     for (const message of crossCheckExercise(ex, tax)) issues.push({ file, message });
     for (const message of lintOptions(ex).warnings) warnings.push({ file, message });
+    for (const message of lintQuality(ex)) warnings.push({ file, message });
     exercises.push(ex);
   }
   return { exercises: exercises.filter((e) => !duplicateIds.has(e.id)), topics, grammar, issues, warnings };
