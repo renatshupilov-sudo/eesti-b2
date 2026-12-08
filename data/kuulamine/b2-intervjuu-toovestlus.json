@@ -1,0 +1,212 @@
+{
+  "id": "b2-intervjuu-toovestlus",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Tööintervjuu laotöökohale",
+    "ru": "Собеседование на работу на складе"
+  },
+  "instruction": {
+    "et": "Kuula tööintervjuud. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте собеседование при приёме на работу. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions/explanations revised after GPT audit 2026-12-07; independent re-review pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-toovestlus.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Personalijuht",
+      "B": "Ott"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere, Ott! Aitäh, et tulite. Palun rääkige alustuseks natuke endast ja sellest, miks meie ettevõttesse kandideerisite."
+      },
+      {
+        "speaker": "B",
+        "text": "Tere! Olen viimased neli aastat töötanud ühe ehitusfirma laos, alguses laotöötajana ja hiljem vahetuse juhina. Mulle meeldib, et laos on kõik näha: kui töö on hästi korraldatud, liigub kaup kiiresti ja kõik on rahul. Teie ettevõte kasvab ja kasutab uusi tehnoloogiaid, seepärast tahaksin just siin edasi areneda."
+      },
+      {
+        "speaker": "A",
+        "text": "Te mainisite vahetuse juhtimist. Mitu inimest teie alluvuses oli ja mis oli selles töös kõige raskem?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mul oli kaksteist alluvat. Kõige raskem oli alguses see, et pidin juhtima endisi kolleege, kellega olime varem koos lõunat söönud ja nalja visanud. Mõnel oli raske sellega harjuda, et nüüd annan korraldusi mina. Rääkisin igaühega eraldi ja leppisime kokku, et töö juures on reeglid kõigile samad."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas te käitute, kui keegi meeskonnast ei tee oma tööd korralikult?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kõigepealt püüan aru saada, mis on põhjus. Sageli ei ole asi laiskuses: inimene ei ole saanud piisavalt juhendamist või on tal kodus raske aeg. Üks noor töötaja tegi tellimusi komplekteerides pidevalt vigu. Selgus, et ta ei näinud hästi väikest kirja. Kui ta sai prillid, kadusid ka vead."
+      },
+      {
+        "speaker": "A",
+        "text": "Meie laos töötatakse kolmes vahetuses, ka öösel ja nädalavahetustel. Kas see sobib teile?"
+      },
+      {
+        "speaker": "B",
+        "text": "Öövahetused sobivad, olen neid ka varem teinud. Nädalavahetuste kohta pean ausalt ütlema, et laupäeviti õpin kutsekoolis logistikat. Pühapäeviti saan töötada, aga laupäevad tahaksin kevadeni vabaks jätta."
+      },
+      {
+        "speaker": "A",
+        "text": "Selge, seda on hea teada. Me toetame oma töötajate õpinguid, nii et selles saame kindlasti kokku leppida. Kas teil on meile küsimusi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, üks küsimus. Kuulutuses oli kirjas, et alguses on kahekuuline katseaeg. Kas mul on selle aja jooksul ka mentor, kelle käest saan nõu küsida?"
+      },
+      {
+        "speaker": "A",
+        "text": "Jah, iga uus töötaja saab esimeseks kuuks juhendajaks kogenud kolleegi, kes tutvustab süsteeme ja tööohutuse nõudeid. Anname oma otsusest teada järgmise nädala jooksul."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "02b22cf642ca6755bbb024e2a51fadc0e171c90365cdfccad45a347a557f1ed7",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "d051b72de6077ac7d3aa95279ff68be17b48e6a084435e0b06fd501f83c8ee8d",
+    "configSha256": "6609f7adeaf7edf814d3e03371820c748fb705b22731f2e7c640c26b06896aad",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "d051b72de6077ac7d3aa95279ff68be17b48e6a084435e0b06fd501f83c8ee8d"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks Ott sellesse ettevõttesse kandideerib?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta tahab saada senisest suuremat palka."
+        },
+        {
+          "id": "b",
+          "text": "Tema praegune tööandja lõpetab tegevuse."
+        },
+        {
+          "id": "c",
+          "text": "Ta näeb seal häid arenguvõimalusi."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Ott ütleb, et ettevõte kasvab ja kasutab uusi tehnoloogiaid, seepärast tahab ta just seal areneda. Palgast ta ei räägi ja ta ei ütle, et praegune tööandja lõpetaks tegevuse.",
+        "ru": "Отт говорит, что компания растёт и использует новые технологии, поэтому он хочет развиваться именно там. О зарплате он не говорит и не сообщает, что нынешний работодатель закрывается."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis oli Otile vahetuse juhina alguses kõige raskem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Juhtida endiseid töökaaslasi."
+        },
+        {
+          "id": "b",
+          "text": "Õppida uut laosüsteemi."
+        },
+        {
+          "id": "c",
+          "text": "Leida piisavalt töötajaid."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kõige raskem oli juhtida endisi kolleege, kellega ta oli varem koos lõunat söönud. Uue laosüsteemi õppimist ega töötajate leidmist ta raskusena ei maini.",
+        "ru": "Труднее всего было руководить бывшими коллегами, с которыми он раньше вместе обедал. Ни освоение новой складской системы, ни поиск работников он трудностью не называет."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida teeb Ott kõigepealt, kui töötaja teeb tööd halvasti?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teatab sellest kohe oma otsesele ülemusele."
+        },
+        {
+          "id": "b",
+          "text": "Selgitab välja, miks see juhtub."
+        },
+        {
+          "id": "c",
+          "text": "Annab talle kirjaliku hoiatuse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ott ütleb, et kõigepealt püüab ta aru saada, mis on põhjus (näiteks töötaja, kes vajas prille). Ülemusele teatamisest ega kirjalikust hoiatusest ta ei räägi.",
+        "ru": "Отт говорит, что сначала пытается понять причину (пример с работником, которому нужны были очки). О сообщении начальнику или письменном предупреждении он не говорит."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks soovib Ott laupäevad kevadeni vabaks jätta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta õpib siis kutsekoolis logistikat."
+        },
+        {
+          "id": "b",
+          "text": "Ta annab siis kutsekoolis tunde."
+        },
+        {
+          "id": "c",
+          "text": "Ta teeb siis praeguses laos lisavahetusi."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ott ütleb, et laupäeviti õpib ta kutsekoolis logistikat. Ta on seal õppija, mitte õpetaja, ja lisavahetustest praeguses laos ta ei räägi.",
+        "ru": "Отт говорит, что по субботам изучает логистику в профессиональном училище. Он там учится, а не преподаёт, и о дополнительных сменах на нынешнем складе не говорит."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida küsib Ott intervjuu lõpus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui suur on palk katseajal."
+        },
+        {
+          "id": "b",
+          "text": "Kas keegi juhendab teda katseajal."
+        },
+        {
+          "id": "c",
+          "text": "Millal ta saab tööd alustada."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ott küsib, kas tal on kahekuulise katseaja jooksul mentor. Tööandja vastab, et kogenud kolleeg juhendab uut töötajat esimesel kuul, mitte kogu katseaja jooksul. Palga ega tööle asumise aja kohta Ott ei küsi.",
+        "ru": "Отт спрашивает, будет ли у него наставник во время двухмесячного испытательного срока. Работодатель отвечает, что опытный коллега наставляет нового работника в первый месяц, а не весь испытательный срок. О зарплате и дате начала работы Отт не спрашивает."
+      }
+    }
+  ]
+}

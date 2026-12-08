@@ -1,0 +1,194 @@
+{
+  "id": "b2-monoloog-rabamatk",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Enne rabamatka",
+    "ru": "Перед походом по болоту"
+  },
+  "instruction": {
+    "et": "Kuula, mida matkajuht enne rabamatka räägib. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте инструктаж гида перед походом по болоту. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions/explanations revised after GPT audit 2026-12-07; independent re-review pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-rabamatk.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari"
+    },
+    "speakerNames": {
+      "A": "Matkajuht"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere hommikust ja tere tulemast rahvusparki! Olen teie matkajuht ja töötan siin looduskaitsjana. Enne kui rajale läheme, räägin lühidalt, mida tasub teada."
+      },
+      {
+        "speaker": "A",
+        "text": "Täna läbime umbes seitsmekilomeetrise ringi. Suurem osa rajast kulgeb mööda laudteed üle raba. Laudtee on kitsas, nii et palun liikuge ühes reas ja laske vastutulijatel mööda minna. Kui soovite pildistada, astuge selleks laudtee laiemasse kohta."
+      },
+      {
+        "speaker": "A",
+        "text": "Rabas ei ole kõik nii, nagu paistab. Mõnes kohas näeb sammal välja nagu kindel maa, aga selle all võib olla mitu meetrit vett. Seepärast palun ärge astuge laudteelt maha, isegi kui näete lähedal ilusat lille või marju."
+      },
+      {
+        "speaker": "A",
+        "text": "Matka keskel jõuame vaatetornini. Sealt avaneb vaade kogu rabale ja selge ilmaga on näha ka järv, kus sügisel peatuvad rändlinnud. Torni tohib korraga minna kuni kümme inimest, nii et vahel tuleb natuke oodata."
+      },
+      {
+        "speaker": "A",
+        "text": "Paljud küsivad, miks rahvuspargis ei ole prügikaste. Põhjus on lihtne: prügikastid meelitavad ligi loomi ja neid on raske tühjendada. Seepärast palume kogu oma prügi endaga kaasa viia. Ka õunasüda ei kuulu rappa, sest see ei ole siinse looduse osa."
+      },
+      {
+        "speaker": "A",
+        "text": "Telefonilevi on rajal kehv. Kui keegi peaks end halvasti tundma, andke mulle kohe teada. Mul on kaasas raadiosaatja ja esmaabipakk."
+      },
+      {
+        "speaker": "A",
+        "text": "Matk kestab umbes kolm tundi. Kui olete valmis, hakkame minema. Ja jääge vahel ka lihtsalt seisma ja kuulake: sellist vaikust nagu rabas ei koge te linnas kunagi."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "d6a3c2269c1fe50956fea9dcab0c92353221dd2ada4997fd3edc20a4d68194d9",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "c292ba436b3921a162aeae32e268a3a6c6c6d8aff2626093409d7400ff0ca231",
+    "configSha256": "b92604f4e5c700580b885fd9db6cbb91c252f952f7262b7ab1209b7e10d9705e",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-07",
+    "listenedAudioSha256": "c292ba436b3921a162aeae32e268a3a6c6c6d8aff2626093409d7400ff0ca231"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas palutakse laudteel liikuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kahekesi kõrvuti."
+        },
+        {
+          "id": "b",
+          "text": "Üksteise järel."
+        },
+        {
+          "id": "c",
+          "text": "Võimalikult kiiresti."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Laudtee on kitsas, seepärast palub matkajuht liikuda ühes reas. Kõrvuti kõndimine on sellega vastuolus ja kiirustada ta ei palu: ta soovitab hoopis vahel seisma jääda.",
+        "ru": "Настил узкий, поэтому гид просит идти друг за другом. Идти рядом вдвоём противоречит этому, а торопиться гид не просит: наоборот, советует иногда останавливаться."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks ei tohi laudteelt maha astuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seal kasvavad haruldased lilled."
+        },
+        {
+          "id": "b",
+          "text": "Seal pesitsevad linnud."
+        },
+        {
+          "id": "c",
+          "text": "Maapind võib olla petlik."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Matkajuht ütleb, et sammal võib paista kindla maana, aga selle all võib olla mitu meetrit vett. Lilli ta mainib ainult kui põhjust, miks keegi võiks tahta laudteelt maha astuda; pesitsevatest lindudest ta ei räägi.",
+        "ru": "Гид говорит, что мох может выглядеть как твёрдая земля, но под ним бывает несколько метров воды. Цветы упоминаются лишь как то, ради чего кто-то захочет сойти с настила; о гнездящихся птицах речи нет."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis on vaatetornist selge ilmaga näha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Küla, kus on vana kirik."
+        },
+        {
+          "id": "b",
+          "text": "Järv, kus rändlinnud puhkavad."
+        },
+        {
+          "id": "c",
+          "text": "Mets, kus elavad põdrad."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tornist on selge ilmaga näha järv, kus sügisel peatuvad rändlinnud. Lindude kohta öeldakse, et nad peatuvad seal sügisel, mitte et neid oleks praegu näha. Küla ega metsa matkajuht ei maini.",
+        "ru": "Из башни в ясную погоду видно озеро, где осенью останавливаются перелётные птицы. О птицах сказано, что они бывают там осенью, а не что их видно сейчас. Деревню и лес гид не упоминает."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks ei ole rahvuspargis prügikaste?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Need toovad kohale loomi ja nende tühjendamine on keeruline."
+        },
+        {
+          "id": "b",
+          "text": "Külastajaid on liiga vähe, et prügikaste tasuks tühjendada."
+        },
+        {
+          "id": "c",
+          "text": "Need rikuvad rabavaadet ja lagunevad niiskuses kiiresti."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Matkajuht nimetab kaks põhjust: prügikastid meelitavad ligi loomi ja neid on raske tühjendada. Külastajate arvust, vaatest ega niiskusest ta ei räägi.",
+        "ru": "Гид называет две причины: мусорные баки привлекают животных, а сами баки трудно опорожнять. О числе посетителей, виде на болото или сырости речи нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kellele tuleb matkajuhi sõnul halvast enesetundest kohe teada anda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Külastuskeskusele."
+        },
+        {
+          "id": "b",
+          "text": "Matkajuhile endale."
+        },
+        {
+          "id": "c",
+          "text": "Lähimale kaasmatkajale."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Matkajuht palub, et talle endale antaks kohe teada: rajal on telefonilevi kehv, aga temal on raadiosaatja ja esmaabipakk. Külastuskeskusest ega kaasmatkajatest selles seoses juttu ei ole.",
+        "ru": "Гид просит сразу сообщить именно ему: связь на тропе плохая, а у гида есть рация и аптечка. О центре для посетителей или других участниках похода в этой связи речи нет."
+      }
+    }
+  ]
+}
