@@ -40,9 +40,9 @@
           ],
           "options": [
             "läbi elada",
-            "sisse elada",
             "välja elada",
-            "üle elada"
+            "üle elada",
+            "sisse elada"
           ],
           "explanation": {
             "et": "Uude keskkonda sisse elama tähendab sellega kohanema. Läbi elama ja üle elama kirjeldavad millegi kogemist, välja elama aga näiteks tunnete väljendamist; need ei kirjelda siin kohanemist.",
@@ -61,9 +61,9 @@
           ],
           "options": [
             "asendajaks",
+            "juhendajaks",
             "esindajaks",
-            "hindajaks",
-            "juhendajaks"
+            "hindajaks"
           ],
           "explanation": {
             "et": "Järgmine kõrvallause täpsustab kolleegi ülesannet: ta tutvustab töökorraldust ja vastab küsimustele, seega on ta juhendaja. Ta ei asenda ega esinda töötajat ning hindamine pole tema kirjeldatud ülesanne.",
@@ -81,9 +81,9 @@
             "nõu küsida"
           ],
           "options": [
-            "nõu küsida",
             "tasu nõuda",
             "töökohta taotleda",
+            "nõu küsida",
             "andmeid varjata"
           ],
           "explanation": {
@@ -108,9 +108,9 @@
             "üle"
           ],
           "options": [
+            "üle",
             "vastu",
             "alla",
-            "üle",
             "mööda"
           ],
           "explanation": {
@@ -130,8 +130,8 @@
           ],
           "options": [
             "pidas",
-            "andis",
             "võttis",
+            "andis",
             "tegi"
           ],
           "explanation": {
@@ -150,10 +150,10 @@
             "pöörata"
           ],
           "options": [
+            "pöörata",
             "pidada",
             "mõõta",
-            "säilitada",
-            "pöörata"
+            "säilitada"
           ],
           "explanation": {
             "et": "Millelegi tähelepanu pöörama tähendab millelegi keskenduma. Koos arutatakse, millised teemad vajavad edaspidi suuremat tähelepanu; teised verbid ei anna selles lauses sama tähendust.",
@@ -178,8 +178,8 @@
           ],
           "options": [
             "eel",
-            "nimel",
             "arvelt",
+            "nimel",
             "kaudu"
           ],
           "explanation": {
@@ -219,8 +219,8 @@
             "paluda"
           ],
           "options": [
-            "paluda",
             "keelata",
+            "paluda",
             "osutada",
             "pakkuda"
           ],
@@ -248,8 +248,8 @@
           "options": [
             "kahju",
             "vaeva",
-            "kasu",
-            "koormust"
+            "koormust",
+            "kasu"
           ],
           "explanation": {
             "et": "Küsimus täpsustab, mis aitas töötajal tööga harjuda, seega küsitakse kasu kohta. Kahju on vastupidine, vaev ja koormus väljendavad pingutust, mitte abi.",
@@ -267,8 +267,8 @@
             "vajadustest"
           ],
           "options": [
-            "ametikohtadest",
             "vajadustest",
+            "ametikohtadest",
             "töötulemustest",
             "töölepingutest"
           ],
@@ -288,9 +288,9 @@
             "toime tulla"
           ],
           "options": [
-            "toime tulla",
             "hiljaks jääda",
             "hätta jääda",
+            "toime tulla",
             "vastu vaielda"
           ],
           "explanation": {
