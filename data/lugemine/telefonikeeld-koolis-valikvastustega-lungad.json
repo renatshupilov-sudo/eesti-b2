@@ -1,6 +1,6 @@
 {
   "id": "telefonikeeld-koolis-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kool ilma nutitelefonideta",
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need {{g4}} alles pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt. Isegi mõni õpetaja kartis, et keeld tekitab rohkem pahameelt kui kasu ja õpilased hakkavad reeglit salaja rikkuma.",
+      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need tavaliselt {{g4}} pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt. Isegi mõni õpetaja kartis, et keeld tekitab rohkem pahameelt kui kasu ja õpilased hakkavad reeglit salaja rikkuma.",
       "gaps": [
         {
           "id": "g4",
@@ -156,8 +156,8 @@
             "otsustasid"
           ],
           "explanation": {
-            "et": "Ärevus on ebameeldiv tunne, mille üle kurdetakse. Kiitma oleks vastuolus, nõudma ja otsustama ei sobi kõrvallausega „et tunnevad end…“.",
-            "ru": "На тревогу жалуются (kurtma). Kiitma противоречит смыслу, nõudma и otsustama не подходят к придаточному."
+            "et": "Kurtma tähendab rääkima sellest, mis häirib. Kiitma tähendaks heakskiitu, nõudma millegi taotlemist ja otsustama otsusele jõudmist; ärevuse kirjeldamiseks sobib siin kurtma.",
+            "ru": "Kurtma — жаловаться на то, что беспокоит. Kiitma — хвалить, nõudma — требовать, otsustama — решать; здесь сообщают о тревоге."
           },
           "references": [
             {
@@ -177,14 +177,14 @@
             "üllatavaid"
           ],
           "options": [
-            "oodatud",
-            "kardetud",
-            "halvemaid",
+            "ootuspäraseid",
+            "korduvaid",
+            "tavapäraseid",
             "üllatavaid"
           ],
           "explanation": {
-            "et": "Tulemused erinesid isegi reegli pooldajate ootustest ning küsitluse järgi oli keskendumine paranenud. Seetõttu sobib üllatavaid. Oodatud tähendaks ootustele vastavaid tulemusi; kardetud ja halvemaid ei sobi siin kirjeldatud positiivse muutusega.",
-            "ru": "Результаты отличались даже от ожиданий сторонников правила, а по данным опроса способность сосредоточиться улучшилась. Поэтому подходит üllatavaid (неожиданные, удивительные). Oodatud означало бы соответствующие ожиданиям результаты; kardetud (те, которых опасались) и halvemaid (худшие) не подходят к описанному положительному изменению."
+            "et": "Tulemused erinesid ootustest, mistõttu sobib üllatavaid. Ootuspärased ja tavapärased tulemused vastaksid ootustele või tavapärasele olukorrale; korduvad tulemused eeldaksid korduvat mõõtmist.",
+            "ru": "Опрошенные сообщили о том, что им стало легче следить за уроком; результаты отличались от ожиданий, поэтому подходит üllatavaid — неожиданные. Ootuspärased и tavapärased означают ожидаемые и обычные результаты, korduvad — повторяющиеся."
           },
           "references": [
             {
