@@ -1,0 +1,395 @@
+{
+  "id": "ilm-kliima-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: ilm ja kliima",
+    "ru": "Словосочетания B2: погода и климат"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "ilm-ja-kliima",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Ilmateade {{g1}} homseks tugevat tuult ja vihma.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "lubab"
+          ],
+          "options": [
+            "hoiatab",
+            "lubab",
+            "soovib",
+            "kardab"
+          ],
+          "explanation": {
+            "et": "Ilmateade lubab (= ennustab) midagi: siin osastava sihitisega (tugevat tuult). Hoiatama nõuab „millegi eest“; soovima ja kartma ei sobi ilmateate kohta.",
+            "ru": "Ilmateade lubab — прогноз обещает (с партитивом). Hoiatama требует «millegi eest»; soovima и kartma о прогнозе не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "lubama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Öösel langeb temperatuur alla {{g2}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "nulli"
+          ],
+          "options": [
+            "nullist",
+            "nulli",
+            "nullil",
+            "null"
+          ],
+          "explanation": {
+            "et": "Eessõna „alla“ nõuab omastavat: alla nulli. Nullini langema oleks ilma „alla“-ta (langeb nullini).",
+            "ru": "Предлог «alla» требует генитива: alla nulli. Nullini — без «alla» (langeb nullini)."
+          },
+          "references": [
+            {
+              "sonaveeb": "null"
+            },
+            {
+              "sonaveeb": "alla"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Väljas sajab {{g3}}, nii et võta vihmavari kaasa.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "vihma"
+          ],
+          "options": [
+            "vihmale",
+            "vihma",
+            "vihmast",
+            "vihmaga"
+          ],
+          "explanation": {
+            "et": "Lauses „Väljas sajab …“ on sademe nimetus osastavas: sajab vihma, lund, rahet. (Kui sade on lause alguses alus, on see nimetavas: vihm sajab.)",
+            "ru": "В предложении «Väljas sajab …» осадки стоят в партитиве: sajab vihma, lund, rahet. (Если осадки — подлежащее в начале, то номинатив: vihm sajab.)"
+          },
+          "references": [
+            {
+              "sonaveeb": "sadama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kliimamuutuste tõttu {{g4}} meretase aasta-aastalt.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "tõuseb"
+          ],
+          "options": [
+            "kõrgub",
+            "tõuseb",
+            "ärkab",
+            "lendab"
+          ],
+          "explanation": {
+            "et": "Meretase tõuseb on kindel ühend. Kõrguma tähendab kõrgel olemist (mäed kõrguvad); ärkama ja lendama ei sobi meretaseme kohta.",
+            "ru": "Meretase tõuseb — уровень моря поднимается. Kõrguma — возвышаться (mäed kõrguvad); ärkama и lendama об уровне моря не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "tõusma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Pikk põud {{g5}} põllumeestele suurt kahju.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "tekitas"
+          ],
+          "options": [
+            "kandis",
+            "tekitas",
+            "sai",
+            "võttis"
+          ],
+          "explanation": {
+            "et": "Kahju tekitama (kellele) = kahjustama. Kahju kandma tähendab ise kahju saamist (põllumehed kandsid kahju), saama ja võtma ei sobi.",
+            "ru": "Kahju tekitama — причинять ущерб. Kahju kandma — самому нести ущерб (põllumehed kandsid kahju); saama, võtma не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "kahju"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Tugev lumesadu muutis teed raskesti {{g6}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "läbitavaks"
+          ],
+          "options": [
+            "läbitav",
+            "läbitavana",
+            "läbitavaks",
+            "läbitava"
+          ],
+          "explanation": {
+            "et": "Muutma (milliseks?) nõuab saavat: muutis teed raskesti läbitavaks.",
+            "ru": "Muutma (каким?) требует транслатива: muutis teed raskesti läbitavaks."
+          },
+          "references": [
+            {
+              "sonaveeb": "muutma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Iga inimene saab oma ökoloogilist {{g7}} vähendada.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "jalajälge"
+          ],
+          "options": [
+            "käejälge",
+            "jalajälge",
+            "sõrmejälge",
+            "rada"
+          ],
+          "explanation": {
+            "et": "Ökoloogiline jalajälg (ka süsinikujalajälg) on inimese tegevuse mõju keskkonnale. Sõrmejälg on muu mõiste; käejälg tähendab keskkonnaalases keeles hoopis positiivset mõju, mida ei vähendata; rada ei sobi.",
+            "ru": "Ökoloogiline jalajälg — экологический след (также süsinikujalajälg — углеродный след). Sõrmejälg — отпечаток пальца; käejälg — положительное влияние, его не сокращают; rada не подходит."
+          },
+          "references": [
+            {
+              "sonaveeb": "jalajälg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Õhtupoole tõmbus taevas {{g8}}.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "pilve"
+          ],
+          "options": [
+            "pilvi",
+            "pilve",
+            "pilvel",
+            "pilvest"
+          ],
+          "explanation": {
+            "et": "Taevas tõmbub pilve (lühike sisseütlev) on kindel väljend. Osastav (pilvi), alalütlev (pilvel) ja seestütlev (pilvest) ei vasta küsimusele „kuhu?“.",
+            "ru": "Taevas tõmbus pilve — небо затянуло тучами (краткий иллатив). Партитив, адессив и элатив не отвечают на вопрос «куда?»."
+          },
+          "references": [
+            {
+              "sonaveeb": "pilv"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Termomeeter {{g9}} hommikul miinus kakskümmend kraadi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "näitas"
+          ],
+          "options": [
+            "ütles",
+            "rääkis",
+            "näitas",
+            "kirjutas"
+          ],
+          "explanation": {
+            "et": "Mõõteriist näitab temperatuuri. Ütlema, rääkima ja kirjutama käivad inimese või teabeallika kohta (raadio ütles, ajaleht kirjutas), mitte mõõteriista kohta.",
+            "ru": "Прибор näitab — показывает. Ütlema, rääkima, kirjutama говорят о человеке или источнике информации (raadio ütles), а не о приборе."
+          },
+          "references": [
+            {
+              "sonaveeb": "näitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Paksu udu tõttu oli {{g10}} väga halb.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "nähtavus"
+          ],
+          "options": [
+            "nägemus",
+            "nähtus",
+            "nähtavus",
+            "näitus"
+          ],
+          "explanation": {
+            "et": "Nähtavus = kui kaugele on näha. Nägemus on ettekujutus või visioon, nähtus on ilming või protsess, näitus on väljapanek.",
+            "ru": "Nähtavus — видимость. Nägemus — видение, представление; nähtus — явление; näitus — выставка."
+          },
+          "references": [
+            {
+              "sonaveeb": "nähtavus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Kevadise suurvee ajal {{g11}} jõgi üle kallaste.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "tõusis"
+          ],
+          "options": [
+            "tõusis",
+            "hüppas",
+            "ronis",
+            "lendas"
+          ],
+          "explanation": {
+            "et": "Jõgi tõuseb üle kallaste = veetase ületab kaldad (sama tähendusega ka „jõgi astus üle kallaste“). Hüppama, ronima ja lendama ei sobi veetaseme kohta.",
+            "ru": "Jõgi tõuseb üle kallaste — река выходит из берегов (также «jõgi astus üle kallaste»). Hüppama, ronima, lendama об уровне воды не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "tõusma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Talvel tuleb riietuda ilma {{g12}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "järgi"
+          ],
+          "options": [
+            "vastu",
+            "järgi",
+            "poolt",
+            "kaudu"
+          ],
+          "explanation": {
+            "et": "Ilma järgi riietuma = ilmale sobivalt. Ilma vastu, ilma poolt ja ilma kaudu ei anna seda tähendust.",
+            "ru": "Ilma järgi riietuma — одеваться по погоде. Ilma vastu, ilma poolt, ilma kaudu такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "järgi"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
