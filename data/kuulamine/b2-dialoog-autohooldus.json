@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-autohooldus.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "9da083830a49116b3b3cb9609cbdc35c8efb1a255bc6a084ebbdcff5676b0ea8",
     "generatedAt": "2026-12-08",
     "audioSha256": "3b6d82765724e7ea0ca30a0f640512dea195f90b5aa263cf13bfbd47be542bfc",
-    "configSha256": "c09ba2d95d57c418e20c47e4f21fcc79c152a24b5841cf17f8ecf8b27679b97a"
+    "configSha256": "c09ba2d95d57c418e20c47e4f21fcc79c152a24b5841cf17f8ecf8b27679b97a",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "3b6d82765724e7ea0ca30a0f640512dea195f90b5aa263cf13bfbd47be542bfc"
   },
   "items": [
     {

@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-vabaohumuuseum.mp3",
@@ -69,7 +69,10 @@
     "scriptSha256": "1539d45f059eb6e6d8d738e976e7624c6d3b8676c6cf3fce4bf5424da3d6dc3c",
     "generatedAt": "2026-12-08",
     "audioSha256": "1f05bd838bc56539904ecb41144719467f95540ee50f49c94a70794e1005940b",
-    "configSha256": "0aef534bb7c7791cb438f92c0f1092ccf057bfa5b76b51642d5513ae3cfac0d2"
+    "configSha256": "0aef534bb7c7791cb438f92c0f1092ccf057bfa5b76b51642d5513ae3cfac0d2",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "1f05bd838bc56539904ecb41144719467f95540ee50f49c94a70794e1005940b"
   },
   "items": [
     {
