@@ -125,11 +125,11 @@
         },
         {
           "id": "s2",
-          "text": "Muuseum ostis kõik väljapandavad esemed erakogudest.",
+          "text": "Enamik väljapanekust pärineb muuseumi püsikogust.",
           "answer": false,
           "explanation": {
-            "et": "Enamik esemeid on perede käest laenatud, mitte ostetud.",
-            "ru": "Большинство предметов взято на время у семей, а не куплено."
+            "et": "Kuraatori sõnul laenavad enamiku esemetest kohalikud pered. Tegemist ei ole peamiselt muuseumi enda püsikoguga.",
+            "ru": "По словам куратора, большинство экспонатов предоставляют на время местные семьи, а не постоянная коллекция музея."
           }
         },
         {
@@ -143,20 +143,20 @@
         },
         {
           "id": "s4",
-          "text": "Näitus keskendub peamiselt tuntud kunstnike saavutustele.",
-          "answer": false,
+          "text": "Näitus tutvustab eelkõige kohalike elanike igapäevaelu.",
+          "answer": true,
           "explanation": {
-            "et": "Keskmes on kohalike inimeste igapäevaelu.",
-            "ru": "Главная тема — повседневная жизнь местных жителей."
+            "et": "Kuraator rõhutab, et näituse keskmes on igapäevaelu: töö, vaba aeg ja inimeste suhted, mitte kuulsuste saavutused.",
+            "ru": "Куратор подчёркивает, что выставка посвящена повседневной жизни: работе, досугу и общению людей, а не достижениям знаменитостей."
           }
         },
         {
           "id": "s5",
-          "text": "Intervjuukatkendeid kasutatakse inimeste loal.",
-          "answer": true,
+          "text": "Muuseum võib intervjuukatkendeid kasutada ilma jutustajate nõusolekuta.",
+          "answer": false,
           "explanation": {
-            "et": "Kasutatakse ainult neid mälestusi, mille avaldamiseks anti luba.",
-            "ru": "Используются только фрагменты с разрешения участников."
+            "et": "Näitusele valiti ainult need intervjuukatkendid, mille kasutamiseks inimesed loa andsid.",
+            "ru": "Для выставки выбрали только те фрагменты интервью, на использование которых участники дали разрешение."
           }
         },
         {
