@@ -80,7 +80,7 @@
       },
       {
         "speaker": "B",
-        "text": "Loomulikult, saadan selle kohe meiliga. Ja muide, kuna teie auto oli just meil hoolduses, saate klotsidelt kümme protsenti soodsamalt."
+        "text": "Loomulikult, saadan selle kohe meiliga. Ja muide, kuna teie auto oli just meil hoolduses, saate klotsid kümme protsenti soodsamalt."
       },
       {
         "speaker": "A",
@@ -88,7 +88,7 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "4a8017318d1202a8b021ded8e87fb04ae7610a82249599c8c6dddc8f237c21e0",
+    "scriptSha256": "8c859c7bc47814c6d6a20525c0ee12d789ed3ac956b95c59dcc64012b067ab1a",
     "generatedAt": "2026-12-08",
     "audioSha256": "6f27c420762c643419dbef8391d124965df92c1df0a4297625957443412b4f63",
     "configSha256": "172821528d3bd4427d46a894436efb13e2aebfee22bf32dffd6eb272244da9d0"
