@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice by Claude (PC); GPT question/explanation revision. Independent review and human listening pending."
+    "note": "Original fictional practice by Claude (PC); GPT question/explanation revision. Independent review and human listening pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-telefonipettused.mp3",
@@ -69,7 +69,10 @@
     "scriptSha256": "5e369f97ea52c4eeed0698351dd2a949a5457a88a8efb51e4906447fbd99435c",
     "generatedAt": "2026-12-07",
     "audioSha256": "d45fd6a7843ca7d70f1ad8d70da59b1f7d5737cad0c875110e7c30689b414db2",
-    "configSha256": "1e91ffde3e4a352741cf93bbe51a80e2d18ee402d43de6fad97dbcfe1c0902be"
+    "configSha256": "1e91ffde3e4a352741cf93bbe51a80e2d18ee402d43de6fad97dbcfe1c0902be",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "d45fd6a7843ca7d70f1ad8d70da59b1f7d5737cad0c875110e7c30689b414db2"
   },
   "items": [
     {

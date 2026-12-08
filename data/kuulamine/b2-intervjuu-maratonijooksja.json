@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice by Claude (PC); GPT question/explanation revision. Independent review and human listening pending."
+    "note": "Original fictional practice by Claude (PC); GPT question/explanation revision. Independent review and human listening pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-maratonijooksja.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "34cf73f627ba4c458cd1b39308c3129a18dcfd69721134da8e6c881bcfef4a92",
     "generatedAt": "2026-12-07",
     "audioSha256": "47bb565e60e6bef4d61730c942fc1acb741a68d3f8142a25e582fefaf22eb804",
-    "configSha256": "05905c5904b08e320ae6362a372a3fc50600d39c9438b1f3806326914945c597"
+    "configSha256": "05905c5904b08e320ae6362a372a3fc50600d39c9438b1f3806326914945c597",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "47bb565e60e6bef4d61730c942fc1acb741a68d3f8142a25e582fefaf22eb804"
   },
   "items": [
     {
