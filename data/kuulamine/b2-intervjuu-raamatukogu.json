@@ -1,0 +1,213 @@
+{
+  "id": "b2-intervjuu-raamatukogu",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Raamatukogu, kus ei ole vaikne",
+    "ru": "Библиотека, где не тихо"
+  },
+  "instruction": {
+    "et": "Kuula raadiointervjuud raamatukogu juhatajaga. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте радиоинтервью с заведующей библиотекой. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-raamatukogu.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Kalev",
+      "B": "Vesta"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Kadri"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Stuudios on Kadri, kes juhib juba kümme aastat ühte väikelinna raamatukogu. Kadri, paljud arvavad, et paberraamatute aeg on läbi. Kas raamatukogusid on üldse veel vaja?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mina arvan, et praegu isegi rohkem kui varem. Laenutusi on tõesti vähemaks jäänud, aga külastajaid on meil viimase viie aastaga hoopis juurde tulnud. Inimesed ei tule enam ainult raamatu järele."
+      },
+      {
+        "speaker": "A",
+        "text": "Miks nad siis tulevad?"
+      },
+      {
+        "speaker": "B",
+        "text": "Väga erinevatel põhjustel. Hommikuti käivad eakad ajalehti lugemas ja arvutiabi küsimas, sest paljud asjad tuleb nüüd internetis ära ajada. Pärastlõunal tulevad koolilapsed, kes ootavad siin trenni algust. Ja õhtuti on meil keelekohvik ja lauamänguõhtud."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas raamatukogus ei peaks siis olema vaikne?"
+      },
+      {
+        "speaker": "B",
+        "text": "Enam mitte tingimata. Meil on teisel korrusel eraldi vaikne lugemissaal neile, kes tahavad rahus õppida. All on aga avatud ruum, kus võib rääkida ja isegi kohvi juua. Alguses mõned püsilugejad pahandasid, aga nüüd on nad sellega harjunud."
+      },
+      {
+        "speaker": "A",
+        "text": "Mis on teie töös kõige raskem?"
+      },
+      {
+        "speaker": "B",
+        "text": "Raha. Uute raamatute ostmiseks on eelarve igal aastal pisut väiksem, raamatud aga lähevad aina kallimaks. Seepärast küsime lugejatelt sageli, mida nad tahaksid lugeda, ja ostame pigem seda, mida tõesti loetakse."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja e-raamatud? Kas need ei ole teile konkurendid?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, pigem abilised. Meie lugejad saavad e-raamatuid laenutada samamoodi nagu paberraamatuid. Eriti meeldib see neile, kes ei saa tervise tõttu ise kohale tulla. Kui sellisel inimesel internetti pole, viib meie vabatahtlik raamatud talle koju."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida soovitaksite inimesele, kes pole aastaid raamatukogus käinud?"
+      },
+      {
+        "speaker": "B",
+        "text": "Tulge lihtsalt uudistama. Lugejaks registreerimine on tasuta ja võtab viis minutit. Kui te ei tea, mida lugeda, küsige meilt. Raamatu soovitamine on meie töö kõige toredam osa."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "4e264127617243b9f68998ba14473c4b91fe5481793793cc0da9706ef5e032d0",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "5f0fbecf5db241e37c0d84cc7bcfaa6298b0231ed5dc71422b664afb32fc5572",
+    "configSha256": "00cab2dab12ed57d206ff547a6f70ac51daa01c9a93aa388f73a26ed7078b46b"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis on Kadri raamatukogus viimastel aastatel muutunud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Laenutusi on rohkem, külastajaid vähem."
+        },
+        {
+          "id": "b",
+          "text": "Külastajaid on rohkem, laenutusi vähem."
+        },
+        {
+          "id": "c",
+          "text": "Nii külastajaid kui ka laenutusi on vähem."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Laenutusi on vähem, aga külastajaid on viimase viie aastaga juurde tulnud.",
+        "ru": "Выдач стало меньше, а посетителей за пять лет прибавилось."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks käivad eakad hommikuti raamatukogus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad saavad seal arvutikasutamisel abi."
+        },
+        {
+          "id": "b",
+          "text": "Nad osalevad keelekohvikus."
+        },
+        {
+          "id": "c",
+          "text": "Nad ootavad lapselapsi trennist."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Eakad loevad ajalehti ja küsivad arvutiabi, sest paljud asjad tuleb ajada internetis.",
+        "ru": "Пожилые читают газеты и просят помочь с компьютером."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuidas on lahendatud vaikuse küsimus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Rääkida tohib ainult õhtuti."
+        },
+        {
+          "id": "b",
+          "text": "Kohvi joomine on keelatud."
+        },
+        {
+          "id": "c",
+          "text": "Vaikseks lugemiseks on eraldi saal."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teisel korrusel on vaikne lugemissaal, all võib rääkida.",
+        "ru": "На втором этаже тихий читальный зал, внизу можно разговаривать."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas valib raamatukogu uusi raamatuid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arvestab sellega, mida lugejad soovivad."
+        },
+        {
+          "id": "b",
+          "text": "Ostab peamiselt odavamaid raamatuid."
+        },
+        {
+          "id": "c",
+          "text": "Valib raamatuid müügiedetabeli järgi."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lugejatelt küsitakse, mida nad tahaksid lugeda, ja ostetakse seda, mida loetakse.",
+        "ru": "Читателей спрашивают, что они хотят читать, и покупают то, что читают."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kellele viiakse raamatud koju?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõigile lugejatele, kes on end registreerinud."
+        },
+        {
+          "id": "b",
+          "text": "Lugejatele, kes maksavad selle eest lisatasu."
+        },
+        {
+          "id": "c",
+          "text": "Lugejatele, kes ei saa ise tulla ja kellel pole internetti."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Vabatahtlik viib raamatud koju neile, kes ei saa tulla ja kellel internetti pole.",
+        "ru": "Волонтёр привозит книги тем, кто не может прийти и у кого нет интернета."
+      }
+    }
+  ]
+}
