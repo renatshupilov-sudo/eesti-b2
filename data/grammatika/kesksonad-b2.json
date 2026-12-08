@@ -1,14 +1,14 @@
 {
   "id": "kesksonad-b2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kesksõnad: -v, -tav, -nud ja -tud",
     "ru": "Причастия: -v, -tav, -nud и -tud"
   },
   "instruction": {
-    "et": "Vali nimisõna täiendiks sobiv kesksõna. Mõtle, kes tegutseb ja kas tegevus toimub praegu või on juba toimunud. Selgituses näed ka vastavat kõrvallauset.",
-    "ru": "Выберите причастие в роли определения. Учитывайте, кто выполняет действие и происходит ли оно сейчас или уже произошло. В объяснении приведено соответствующее придаточное предложение."
+    "et": "Vali nimisõna täiendiks sobiv kesksõna. Mõtle, kes tegutseb ning kas kontekstis rõhutatakse käimasolevat, korduvat või lõpetatud tegevust. Selgituses näed vastavat kõrvallauset. See on grammatika treening.",
+    "ru": "Выберите причастие в роли определения. Учитывайте, кто выполняет действие и подчёркивается ли в контексте продолжающееся, повторяющееся или завершённое действие. В объяснении приведено соответствующее придаточное. Это тренировка грамматики."
   },
   "skill": "grammatika",
   "topic": "haridus",
@@ -30,8 +30,8 @@
             "toetav"
           ],
           "options": [
-            "toetav",
             "toetatav",
+            "toetav",
             "toetanud",
             "toetatud"
           ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Projekti igapäevast tööd {{g2}} spetsialist vastutab ka meeskonna tööjaotuse eest.",
+      "text": "Praegu projekti igapäevast tööd {{g2}} spetsialist vastutab ka meeskonna tööjaotuse eest.",
       "grammar": [
         "kesksonad"
       ],
@@ -61,9 +61,9 @@
           ],
           "options": [
             "juhitav",
-            "juhtiv",
             "juhtinud",
-            "juhitud"
+            "juhitud",
+            "juhtiv"
           ],
           "explanation": {
             "et": "Juhtiv spetsialist = spetsialist, kes juhib projekti igapäevast tööd. Juhtimine on tema ülesanne, mitte lõpetatud tegevus; -v.",
@@ -90,9 +90,9 @@
             "korraldav"
           ],
           "options": [
+            "korraldav",
             "korraldatav",
             "korraldanud",
-            "korraldav",
             "korraldatud"
           ],
           "explanation": {
@@ -122,12 +122,12 @@
           "options": [
             "arutava",
             "arutanud",
-            "arutatud",
-            "arutatava"
+            "arutatava",
+            "arutatud"
           ],
           "explanation": {
-            "et": "Arutatav eelnõu = eelnõu, mida praegu arutatakse. Siin on eelnõu omastavas käändes: arutatava eelnõu lõplikku sõnastust. -v ja -tav kesksõna ühildub nimisõnaga, -nud ja -tud ei ühildu.",
-            "ru": "Arutatav eelnõu — законопроект, который сейчас обсуждают. Здесь eelnõu стоит в родительном падеже: arutatava eelnõu lõplikku sõnastust. Причастия на -v и -tav согласуются с существительным, а формы на -nud и -tud не согласуются."
+            "et": "Arutatav eelnõu = eelnõu, mida praegu arutatakse. Siin on eelnõu omastavas käändes: arutatava eelnõu lõplikku sõnastust. Selles omastavas käändes ühildub -v- või -tav-kesksõna nimisõnaga. Täiendina kasutatav -nud- või -tud-kesksõna ei käändu.",
+            "ru": "Arutatav eelnõu — законопроект, который сейчас обсуждают. Здесь eelnõu стоит в родительном падеже: arutatava eelnõu lõplikku sõnastust. В данном генитиве причастия на -v и -tav согласуются с существительным. Причастия на -nud и -tud в роли определения не склоняются."
           },
           "references": [
             {
@@ -156,8 +156,8 @@
             "hinnatud"
           ],
           "explanation": {
-            "et": "Hinnatav taotlus = taotlus, mida parajasti hinnatakse. Kaassõna kohta nõuab siin omastavat: hinnatava taotluse kohta. -v ja -tav kesksõna ühildub nimisõnaga, -nud ja -tud ei ühildu.",
-            "ru": "Hinnatav taotlus — заявка, которую сейчас оценивают. Послелог kohta требует родительного падежа: hinnatava taotluse kohta. Причастия на -v и -tav согласуются с существительным, а формы на -nud и -tud не согласуются."
+            "et": "Hinnatav taotlus = taotlus, mida parajasti hinnatakse. Kaassõna kohta nõuab siin omastavat: hinnatava taotluse kohta. Selles omastavas käändes ühildub -v- või -tav-kesksõna nimisõnaga. Täiendina kasutatav -nud- või -tud-kesksõna ei käändu.",
+            "ru": "Hinnatav taotlus — заявка, которую сейчас оценивают. Послелог kohta требует родительного падежа: hinnatava taotluse kohta. В данном генитиве причастия на -v и -tav согласуются с существительным. Причастия на -nud и -tud в роли определения не склоняются."
           },
           "references": [
             {
@@ -212,8 +212,8 @@
           "options": [
             "läbiv",
             "läbitav",
-            "läbinud",
-            "läbitud"
+            "läbitud",
+            "läbinud"
           ],
           "explanation": {
             "et": "Koolituse läbinud töötaja = töötaja, kes läbis koolituse. Tunnistus tõendab, et töötaja on koolituse lõpetanud; -nud.",
@@ -242,8 +242,8 @@
           "options": [
             "lõpetav",
             "lõpetatav",
-            "lõpetatud",
-            "lõpetanud"
+            "lõpetanud",
+            "lõpetatud"
           ],
           "explanation": {
             "et": "Lõpetanud noor = noor, kes eelmisel aastal kutsekooli lõpetas. Noor ise lõpetas kooli; -nud.",
@@ -270,9 +270,9 @@
             "saavutanud"
           ],
           "options": [
-            "saavutanud",
             "saavutavad",
             "saavutatavad",
+            "saavutanud",
             "saavutatud"
           ],
           "explanation": {
@@ -289,7 +289,7 @@
     },
     {
       "id": "i10",
-      "text": "Mullu Riigikogus lõplikult {{g10}} seadus kehtib tänaseni.",
+      "text": "Mullu Riigikogus lõplikult {{g10}} seadust käsitleti tänasel seminaril.",
       "grammar": [
         "kesksonad"
       ],
@@ -300,14 +300,14 @@
             "vastu võetud"
           ],
           "options": [
-            "vastu võttev",
             "vastu võetud",
+            "vastu võttev",
             "vastu võetav",
             "vastu võtnud"
           ],
           "explanation": {
-            "et": "Vastu võetud seadus = seadus, mis võeti mullu vastu. Umbisikulise tegumoe mineviku kesksõna -tud.",
-            "ru": "Vastu võetud seadus — закон, который приняли в прошлом году. Пассивное причастие прошедшего времени."
+            "et": "Vastu võetud seadus = seadus, mis võeti mullu vastu. Umbisikulise tegumoe mineviku kesksõna ei käändu ka siis, kui nimisõna on osastavas: vastu võetud seadust.",
+            "ru": "Vastu võetud seadus — закон, который приняли в прошлом году. Причастие прошедшего времени безличного залога не склоняется и при существительном в партитиве: vastu võetud seadust."
           },
           "references": [
             {
@@ -331,8 +331,8 @@
           ],
           "options": [
             "kinnitav",
-            "kinnitatav",
             "kinnitatud",
+            "kinnitatav",
             "kinnitanud"
           ],
           "explanation": {
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Teadusajakirjas {{g12}} uurimistulemused on lugejatele vabalt kättesaadavad ja neile saab viidata ajakirja artikli kaudu.",
+      "text": "Eelmisel kuul teadusajakirjas {{g12}} uurimistulemused on nüüd lugejatele vabalt kättesaadavad.",
       "grammar": [
         "kesksonad"
       ],
