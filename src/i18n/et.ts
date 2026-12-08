@@ -188,6 +188,7 @@ export const et = {
       summary: 'Vihjeid: {n}',
       pointsTitle: 'Ülesande punktid (märksõnade järgi)',
       pointOk: 'märksõnad leitud',
+      pointUnknown: 'selle punkti märksõnu pole määratud, kontrolli ise',
       pointMissing: 'märksõnu ei leitud: kontrolli, kas oled selle punkti käsitlenud',
       figuresOk: 'Tabeli arve tekstis: {mentioned}.',
       figuresBad: 'Tabeli arve on tekstis vähe ({mentioned}). Too välja täpsed arvud (protsendid ja protsendipunktid).',
@@ -203,9 +204,9 @@ export const et = {
         'short-sentences': 'Lausete keskmine pikkus on {avg} sõna.',
         connectors: 'Sidendeid: {n} ({list}).',
         repetition: 'Silmatorkavaid kordusi ei leitud.',
-        commas: 'Puuduvat koma sidesõna ees ei leitud.',
+        commas: 'Levinud sidesõnade (et, sest, kes, mis, kas, nii et jt) eest puuduvat koma ei leitud. See ei tõenda, et kirjavahemärgid on õiged.',
         kantseliit: 'Kantseliiti ei leitud.',
-        percent: 'Protsendi ja protsendipunkti segiajamist ei leitud.',
+        percent: 'Väljendit „… % võrra“ ei leitud.',
       },
       bad: {
         paragraphs: 'Sisulisi lõike on {n}. Jaota tekst vähemalt kolmeks lõiguks (tühi rida lõikude vahel).',
@@ -220,7 +221,7 @@ export const et = {
         repetition: 'Neid sõnu kordad sageli. Kaalu sünonüüme või asesõnu:',
         commas: 'Võimalik puuduv koma sidesõna ees ({n}). Kõrvallause eraldatakse komaga (nt „Arvan, et …“):',
         kantseliit: 'Kantseliit või tõlkekeel. Ütle lihtsamalt (nt läbi viima → korraldama, omama → olema):',
-        percent: 'Osakaalude vahet väljendatakse protsendipunktides (54%-lt 46%-le = 8 protsendipunkti võrra). Kontrolli:',
+        percent: 'Kontrolli: kas mõtled osakaalude vahet? Siis on õige protsendipunkt (54%-lt 46%-le = 8 protsendipunkti võrra). Suhteline muutus („kasvas 20% võrra“) võib olla õige:',
       },
     },
     criteria: {

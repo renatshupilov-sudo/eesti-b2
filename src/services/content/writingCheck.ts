@@ -51,7 +51,7 @@ const words = (s: string) => s.split(/\s+/).filter((t) => /[\p{L}\p{N}]/u.test(t
 const lines = (text: string) => text.split('\n').map((l) => l.trim()).filter(Boolean);
 
 const GREETING = /^(tere|lugupeetud|austatud|hea|head|kallis|kallid|armas|armsad|tervist|tervitus)\b/iu;
-const CLOSING = /^(lugupidamisega|parimate soovidega|parimat|tervitades|tervitustega|sõbralikult|kõike head|kõike paremat|kallistades|kallistan|kallistused|kallistusi|ilusat päeva|soojade tervitustega|tänades|ootan|ootame|kohtumiseni|head aega)\b/iu;
+const CLOSING = /^(lugupidamisega|parimate soovidega|parimat|tervitades|tervitustega|sõbralikult|kõike head|kõike paremat|kallistades|kallistan|kallistused|kallistusi|ilusat päeva|soojade tervitustega|tänades|kohtumiseni|head aega|(ootan|ootame)(\s+\p{L}+){0,3}\s+(vastust|vastuseid|kohtumist|tagasisidet|kirja)[.!]?$)/iu;
 
 /** Second-person singular pronouns; "sinna" (there) is not one of them. */
 const SINA = /(?<![\p{L}])(sa|sina|sul|sinul|sinu|sind|sulle|sinule|sinuga|sinult|sinust|sinus|sinusse)(?![\p{L}])/giu;
@@ -73,7 +73,8 @@ const STOP = new Set([
   'seetõttu', 'samas', 'lisaks', 'siiski', 'protsenti', 'protsendini', 'protsendile', 'protsendilt', 'protsendipunkti', 'aastal',
 ]);
 
-const NO_COMMA_BEFORE = new Set(['nii', 'selleks', 'sellepärast', 'seepärast', 'ilma', 'enne', 'kuni', 'otsekui', 'justkui', 'mitte', 'ja', 'ega', 'või', 'ehk', 'ning', 'aga', 'kuid', 'just', 'isegi', 'eriti', 'ainult', 'vaid', 'ka', 'kas', 'see', 'mis', 'kes']);
+const NO_COMMA_BEFORE = new Set(['nii', 'selleks', 'sellepärast', 'seepärast', 'ilma', 'enne', 'kuni', 'otsekui', 'justkui', 'mitte', 'ja', 'ega', 'või', 'ehk', 'ning', 'aga', 'kuid', 'just', 'isegi', 'eriti', 'ainult', 'vaid', 'ka', 'kas', 'mis', 'kes']);
+const ASK_VERB = /^(tea|küsi|uuri|mõtle|mõtlen|kaalu|otsusta|vaata|kontrolli|selgita|ütle|huvita|pole kindel|kahtle)/u;
 const SUBORDINATORS = new Set(['et', 'sest', 'kuid', 'mis', 'mida', 'mille', 'millest', 'milles', 'millele', 'kes', 'keda', 'kelle', 'kellele', 'kuna', 'kuigi', 'kus', 'kuhu', 'kust', 'millal', 'miks', 'kuidas', 'mistõttu', 'kas']);
 
 const KANTSELIIT: { re: RegExp; label: string }[] = [
@@ -105,10 +106,13 @@ export function findMissingCommas(text: string): string[] {
     re.lastIndex = m.index + m[1]!.length;
     if (!SUBORDINATORS.has(word) || NO_COMMA_BEFORE.has(prev)) continue;
     if (word === 'kuid' && prev === 'mitte') continue;
-    // "kas … või" (either … or) takes no comma before "kas"
-    if (word === 'kas' && / või /.test(flat.slice(m.index, m.index + 80))) continue;
+    // "kas … või" (either … or) takes no comma before "kas", but an indirect question
+    // after a verb of knowing/asking does ("Ma ei tea, kas tulla või jääda")
+    if (word === 'kas' && / või /.test(flat.slice(m.index, m.index + 80)) && !ASK_VERB.test(prev)) continue;
     out.push(quoteAround(flat, m.index, m[0].length));
   }
+  // "nii et" (so that) takes a comma before "nii": "Sadas vihma, nii et jäime koju."
+  for (const n of flat.matchAll(/(?<=[\p{L}\p{N}])\s+nii\s+et\b/giu)) out.push(quoteAround(flat, n.index ?? 0, n[0].length));
   return out;
 }
 
@@ -188,8 +192,9 @@ const normalise = (text: string) => ' ' + text.toLowerCase().replace(/[„“"()
 const hasWordStart = (hay: string, stem: string) => new RegExp('(?<![\\p{L}])' + stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'u').test(hay);
 
 export interface TaskCheck {
-  /** One entry per task point, in order: does the answer contain any keyword for it? */
-  points: boolean[];
+  /** One entry per task point, in order: does the answer contain any keyword for it?
+   * null = no keywords configured for this point, so nothing was checked. */
+  points: (boolean | null)[];
   /** Summary tasks: how many different figures from the table the answer mentions. */
   figures?: { mentioned: number; total: number; ok: boolean };
   /** Summary tasks: table columns (e.g. years) not named in the answer. */
@@ -200,23 +205,23 @@ export function runTaskChecks(task: WritingTask, text: string): TaskCheck {
   const hay = normalise(text);
   const points = task.points.map((_, i) => {
     const keys = task.pointKeys?.[i];
-    return keys ? keys.some((k) => hasWordStart(hay, k)) : true;
+    return keys ? keys.some((k) => hasWordStart(hay, k)) : null;
   });
   const out: TaskCheck = { points };
   if (task.data) {
     const values = [...new Set(task.data.rows.flatMap((r) => r.values))];
-    const mentioned = values.filter((v) => {
-      const digits = String(v).replace('.', ',');
-      if (new RegExp(`(?<![\\d,])${digits.replace(',', '[,.]')}(?![\\d])`).test(text)) return true;
-      return (NUMBER_WORDS[v] ?? []).some((w) => hasWordStart(hay, w));
-    }).length;
+    // whole numeric tokens only: "54.7" is 54.7, not 54 and 7; "12016" is not 2016
+    const nums = new Set([...text.matchAll(/(?<![\d,.])\d+(?:[,.]\d+)?(?![\d])/g)].map((m) => Number(m[0].replace(',', '.'))));
+    // whole number words only: "viiskümmend" is not "viis"
+    const wordsIn = new Set(hay.split(/[^\p{L}]+/u).filter(Boolean));
+    const mentioned = values.filter((v) => nums.has(v) || (NUMBER_WORDS[v] ?? []).some((w) => wordsIn.has(w))).length;
     const need = Math.min(4, values.length);
     out.figures = { mentioned, total: values.length, ok: mentioned >= need };
     // when the columns are years, the first and last year of the period should be named
     // (other columns, e.g. age groups, are often paraphrased: "noorim vanuserühm")
     const ser = task.data.series;
     const ends = ser.every((x) => /^\d{4}$/.test(x)) ? [...new Set([ser[0]!, ser[ser.length - 1]!])] : [];
-    out.missingSeries = ends.filter((y) => !text.includes(y));
+    out.missingSeries = ends.filter((y) => !new RegExp(`(?<![\\d])${y}(?![\\d])`).test(text));
   }
   return out;
 }

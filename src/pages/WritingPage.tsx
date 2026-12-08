@@ -71,7 +71,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
     setChecks(runWritingChecks(task.kind, text, [task.title.et, task.situation, ...task.points].join(' ')));
     setTaskCheck(runTaskChecks(task, text));
   };
-  const taskHints = taskCheck ? taskCheck.points.filter((x) => !x).length + (taskCheck.figures && !taskCheck.figures.ok ? 1 : 0) + (taskCheck.missingSeries?.length ? 1 : 0) : 0;
+  const taskHints = taskCheck ? taskCheck.points.filter((x) => x === false).length + (taskCheck.figures && !taskCheck.figures.ok ? 1 : 0) + (taskCheck.missingSeries?.length ? 1 : 0) : 0;
   const first = useRef(true);
 
   useEffect(() => {
@@ -117,6 +117,8 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
     first.current = true;
     setText('');
     setChecked([]);
+    setChecks(null);
+    setTaskCheck(null);
     setSaveOk(null);
     setConfirmClear(false);
   };
@@ -241,8 +243,8 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
                 <ol className="mt-1 space-y-1">
                   {task.points.map((p, i) => (
                     <li key={p} className="flex gap-2" data-testid={`autocheck-point-${i + 1}`} data-ok={taskCheck.points[i]}>
-                      <span aria-hidden="true" className={taskCheck.points[i] ? 'text-green-700 dark:text-green-400' : 'text-amber-700 dark:text-amber-400'}>{taskCheck.points[i] ? '✓' : '!'}</span>
-                      <span><span lang="et">{i + 1}. {p}</span> <span className="text-sm text-slate-600 dark:text-slate-400">({taskCheck.points[i] ? t.writing.autoCheck.pointOk : t.writing.autoCheck.pointMissing})</span></span>
+                      <span aria-hidden="true" className={taskCheck.points[i] === null ? 'text-slate-500' : taskCheck.points[i] ? 'text-green-700 dark:text-green-400' : 'text-amber-700 dark:text-amber-400'}>{taskCheck.points[i] === null ? '·' : taskCheck.points[i] ? '✓' : '!'}</span>
+                      <span><span lang="et">{i + 1}. {p}</span> <span className="text-sm text-slate-600 dark:text-slate-400">({taskCheck.points[i] === null ? t.writing.autoCheck.pointUnknown : taskCheck.points[i] ? t.writing.autoCheck.pointOk : t.writing.autoCheck.pointMissing})</span></span>
                     </li>
                   ))}
                 </ol>
