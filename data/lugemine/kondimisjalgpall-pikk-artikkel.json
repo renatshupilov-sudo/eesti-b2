@@ -1,0 +1,206 @@
+{
+  "id": "kondimisjalgpall-pikk-artikkel",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Jalgpall ilma jooksmata",
+    "ru": "Футбол без бега"
+  },
+  "instruction": {
+    "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
+    "ru": "Прочитайте статью и выберите на каждый вопрос один правильный ответ (A, B или C). Это вымышленный учебный текст, созданный искусственным интеллектом. Люди, учреждения и результаты вымышлены."
+  },
+  "skill": "lugemine",
+  "topic": "sport",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending."
+  },
+  "passage": {
+    "title": "Jalgpall ilma jooksmata",
+    "paragraphs": [
+      "Neljapäeva hommikul kell kümme on Kivimäe spordihoones kuulda naeru ja palli tümpsu. Väljakul liigub kaks võistkonda, kuid keegi ei jookse. Siin mängitakse kõndimisjalgpalli: mängija peab kogu aeg ühe jalaga maad puudutama, kehalist kontakti ei lubata ja palli ei tohi tõsta üle puusa kõrguse. Mängu juhib kohtunik, kes vilistab iga kord, kui keegi jooksma hakkab. Mängijate keskmine vanus on üle kuuekümne, vanim osaleja on 81-aastane endine raamatupidaja, kes ütleb, et pole kunagi varem ühtegi meeskonnaspordiala harrastanud.",
+      "Rühma algatas kaks aastat tagasi praegu 67-aastane Toomas Ilmet, kes mängis nooruses jalgpalli maakonna võistkonnas. Pärast põlveoperatsiooni keelas arst tal joosta ja ta arvas, et jalgpallil on nüüd lõplikult kriips peal. Kui ta luges ajakirjast, et mõnes riigis mängitakse jalgpalli kõndides, otsustas ta seda ise proovida. Esimesse trenni tuli neli inimest, nüüd on nimekirjas üle kolmekümne mängija ning trennid toimuvad kaks korda nädalas. Neid juhendab vabatahtlikuna pensionile jäänud kehalise kasvatuse õpetaja.",
+      "Mitte kõik ei olnud kohe veendunud, et kõndides mängimine on päris sport. Mitmed endised jalgpallurid tulid esimesse trenni pigem uudishimust ja olid kindlad, et see on liiga aeglane. „Arvasin, et jalutan pool tundi palliga ja lähen koju,“ meenutab 72-aastane Rein Kask. „Tegelikult olin esimese trenni lõpuks läbimärg. Kui joosta ei tohi, tuleb rohkem mõelda: kuhu liikuda, kellele palli sööta ja millal vastase teele astuda.“",
+      "Linna perearstikeskuse füsioterapeut Kerli Maasik ütleb, et tema patsientide hulgas on mitu kõndimisjalgpallurit ja nende tervisenäitajad on paranenud. Ta rõhutab siiski, et tegemist ei ole imerohuga. Kahe aasta jooksul on rühmas olnud üks tõsisem vigastus: mängija komistas ja murdis randme. „Kõndimisjalgpall on hea võimalus liikuda, sest koormus on mõõdukas ja põlvedele väiksem kui tavalises jalgpallis. Kuid ka siin juhtub kukkumisi ja venitusi. Inimene, kellel on südamehaigus või tasakaaluhäired, peaks enne alustamist arstiga nõu pidama,“ selgitab ta.",
+      "Mängijate sõnul ei ole aga kõige tähtsam füüsiline koormus, vaid seltskond. Pärast trenni jäädakse sageli spordihoone kohvikusse juttu ajama ja paljud on leidnud rühmast uusi sõpru. Mõni toob kohvikusse kaasa omaküpsetatud kooki. Rein Kask tunnistab, et pärast abikaasa surma ei tahtnud ta aasta otsa kodust välja minna. „Siin ootavad mind inimesed. Kui ma ühel neljapäeval ei tule, helistab keegi ja küsib, mis lahti on. See on mulle tähtsam kui ükski värav,“ ütleb ta.",
+      "Rühma kasvuga on tekkinud ka probleeme. Spordihoone saal on hommikuti hõivatud ka koolide kehalise kasvatuse tundidega, nii et kõndimisjalgpallurid saavad kasutada ainult poolt väljakut. Sel talvel küsis rühm linnalt lisaaega, kuid vastus oli eitav. Linnavalitsuse spordinõuniku sõnul tuleb arvestada kõigi vanuserühmadega ja saali hommikune aeg on juba täielikult jaotatud. Ta pakkus rühmale õhtust aega, kuid enamik mängijaid ei taha pimedal ajal kodust väljuda. Mõned on seepärast proovinud laupäeviti pargis mängida, kuid talvel tuleb see libeduse ja külma tõttu sageli ära jätta.",
+      "Toomas Ilmet loodab, et saaliaja küsimus lahendatakse järgmiseks talveks. Kevadel saab rühm jälle õues mängida. Ta tahaks rühmaga osaleda ka naaberriigi veteranide turniiril, kuid ütleb, et võistlemine ei ole eesmärk. „Kui keegi tuleb siia selleks, et võita, on ta vales kohas. Siia tullakse selleks, et liikuda, naerda ja tunda end jälle meeskonna osana,“ ütleb ta. Järgmisena kavatseb ta kutsuda trenni ka noori, et vanad ja noored saaksid ühes võistkonnas mängida."
+    ]
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis eristab kõndimisjalgpalli tavalisest jalgpallist?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Väljakul on korraga vähem mängijaid kui tavaliselt."
+        },
+        {
+          "id": "b",
+          "text": "Mängijad ei tohi joosta ega üksteisega kokku põrgata."
+        },
+        {
+          "id": "c",
+          "text": "Mängu kestus on piiratud poole tunniga ja vaheaega pole."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 1: üks jalg peab olema kogu aeg maas (st joosta ei saa) ja kehalist kontakti ei lubata. Mängijate arvu ega mängu kestust tekst ei maini; „pool tundi“ on lõigus 3 Rein Kase ootus, mitte reegel.",
+        "ru": "Абзац 1: одна нога всегда должна касаться земли (то есть бегать нельзя), и физический контакт запрещён. О числе игроков и длительности игры не сказано; «полчаса» в абзаце 3 — ожидание Рейна Каска, а не правило."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks hakkas Toomas Ilmet kõndimisjalgpalli vastu huvi tundma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arst soovitas tal pärast operatsiooni seda ala proovida."
+        },
+        {
+          "id": "b",
+          "text": "Ta nägi mängu esimest korda välismaal reisil olles."
+        },
+        {
+          "id": "c",
+          "text": "Ta ei tohtinud enam joosta, kuid tahtis jalgpalli juurde naasta."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Lõik 2: pärast põlveoperatsiooni keelas arst tal joosta ja kui ta luges ajakirjast kõndimisjalgpallist, otsustas ta seda proovida. Arst ala ei soovitanud ja mängust sai ta teada ajakirjast, mitte reisilt.",
+        "ru": "Абзац 2: после операции на колене врач запретил ему бегать; прочитав в журнале об игре шагом, он решил попробовать. Врач этот вид спорта не советовал, а узнал он о нём из журнала, а не в поездке."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida avastas Rein Kask esimeses trennis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mäng oli oodatust palju väsitavam ja nõudis mõtlemist."
+        },
+        {
+          "id": "b",
+          "text": "Endised jalgpallurid said mängus kergesti teistest üle."
+        },
+        {
+          "id": "c",
+          "text": "Kõndides mängimine sobib vaid neile, kes pole varem palli mänginud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 3: ta oli trenni lõpuks „läbimärg“ ja ütleb, et kui joosta ei tohi, tuleb rohkem mõelda. Endiste mängijate eelisest või algajatele sobivusest ta ei räägi.",
+        "ru": "Абзац 3: к концу тренировки он был весь мокрый и говорит, что, если бегать нельзя, приходится больше думать. О преимуществе бывших футболистов или о том, что игра подходит только новичкам, он не говорит."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida soovitab füsioterapeut Kerli Maasik?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõndimisjalgpall sobib kõigile, sest vigastusi seal praktiliselt ei juhtu."
+        },
+        {
+          "id": "b",
+          "text": "Teatud terviseprobleemidega inimesed peaksid enne alustamist arstiga nõu pidama."
+        },
+        {
+          "id": "c",
+          "text": "Tavaline jalgpall on põlvedele ohutum kui kõndimisjalgpall."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 4: südamehaiguse või tasakaaluhäirega inimene „peaks enne alustamist arstiga nõu pidama“. A on vale, sest ka siin juhtub kukkumisi ja venitusi. C on vale, sest põlvede koormus on väiksem kui tavalises jalgpallis.",
+        "ru": "Абзац 4: человеку с болезнью сердца или нарушениями равновесия стоит перед началом посоветоваться с врачом. Падения и растяжения бывают и здесь, а нагрузка на колени меньше, чем в обычном футболе."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Miks on rühm Rein Kasele eriti oluline?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pärast lähedase kaotust aitas see tal taas inimestega suhelda."
+        },
+        {
+          "id": "b",
+          "text": "Ta loodab rühmas lüüa võimalikult palju väravaid."
+        },
+        {
+          "id": "c",
+          "text": "Spordihoone kohvikus saab ta pärast trenni tasuta lõunat süüa."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Lõik 5: pärast abikaasa surma ei tahtnud ta kodust välja minna, nüüd ootavad teda rühmas inimesed ja see on talle „tähtsam kui ükski värav“. Lõunast tekst ei räägi: kohvikusse tuuakse vaid omaküpsetatud kooki.",
+        "ru": "Абзац 5: после смерти жены он не хотел выходить из дома, а теперь в группе его ждут люди, и это для него важнее любого гола. Об обеде в тексте ничего нет: в кафе приносят только домашний пирог."
+      }
+    },
+    {
+      "id": "q6",
+      "prompt": "Miks ei sobi linna pakutud lahendus enamikule mängijatest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Õhtuse aja eest tuleks maksta suuremat renti."
+        },
+        {
+          "id": "b",
+          "text": "Neile ei meeldi pärast pimeda tulekut väljas käia."
+        },
+        {
+          "id": "c",
+          "text": "Õhtuti on saal liiga täis noori sportlasi."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 6: linn pakkus õhtust aega, „kuid enamik mängijaid ei taha pimedal ajal kodust väljuda“. Renti ega õhtust rahvarohkust tekst ei maini.",
+        "ru": "Абзац 6: город предложил вечернее время, но большинство игроков не хотят выходить из дома в темноте. Об аренде или о переполненном вечером зале не говорится."
+      }
+    },
+    {
+      "id": "q7",
+      "prompt": "Mida peab Toomas Ilmet rühma puhul kõige tähtsamaks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Võimalust osaleda välisturniiril ja seda võita."
+        },
+        {
+          "id": "b",
+          "text": "Liikumist, rõõmu ja kokkukuuluvustunnet."
+        },
+        {
+          "id": "c",
+          "text": "Seda, et rühma jääksid ainult eakad mängijad."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Lõik 7: siia tullakse, „et liikuda, naerda ja tunda end jälle meeskonna osana“; võistlemine ei ole eesmärk. Ta tahab trenni kutsuda ka noori.",
+        "ru": "Абзац 7: сюда приходят, чтобы двигаться, смеяться и снова чувствовать себя частью команды; соревнование — не цель. Он хочет пригласить на тренировки и молодёжь."
+      }
+    }
+  ]
+}
