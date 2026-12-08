@@ -182,4 +182,27 @@ Parandamisel on siiski mitu eelist. Esiteks võib väikese rikke kõrvaldamine o
 Alati ei ole parandamine siiski parim valik. Kui vana seadme remont maksab peaaegu sama palju kui uus seade, võib asendamine olla rahaliselt mõistlikum. Samuti ei tasu jätkata sellise kodumasina kasutamist, mille ohutust ei ole võimalik pärast remonti tagada. Väga vana ja suure energiakuluga seadme puhul tuleks võrrelda ka edasisi elektriarveid.
 
 Kokkuvõttes soovitan kõigepealt küsida spetsialistilt hinnangut rikke, remondi maksumuse ja seadme eeldatava kasutusea kohta. Otsus ei peaks sõltuma ainult ostuhinnast. Kui parandamine on ohutu, taskukohane ja pikendab seadme eluiga, eelistaksin seda uue seadme ostmisele.`,
+  'kiri-perearstikeskusele-registreerimine': `Lugupeetud perearstikeskuse juhataja!
+
+Minu ema ja mina oleme teie keskuse patsiendid ning kirjutan seoses vastuvõtuaja broneerimise uue korraga. Alates novembrist tuleb aeg kinni panna enamasti internetis, kuid telefonitsi saab seda teha vaid kahe tunni jooksul päevas.
+
+Selline kord on paljudele eakatele patsientidele väga keeruline. Minu 82-aastane ema ei kasuta arvutit ega nutitelefoni. Eelmisel nädalal püüdsin talle kolm päeva järjest telefoni teel aega saada, kuid liin oli pidevalt kinni. Seetõttu jäi tal vererõhu järjekordne kontroll ära. Ka mitu meie maja eakat elanikku on kurtnud samade raskuste üle.
+
+Esiteks võiks telefon olla avatud nii hommikul kui ka pärastlõunal. Teise lahendusena võiksite lubada aega broneerida ka kohapeal registratuuris, näiteks kindlatel kellaaegadel. Samuti võiks keskus ise helistada patsientidele, kes peavad regulaarselt kontrollis käima.
+
+Palun andke mulle kahe nädala jooksul teada, kas keskus kavatseb registreerimiskorda muuta. Palun selgitage ka, kuidas mu ema saab seni arsti juurde aja kinni panna.
+
+Lugupidamisega
+Kati Lepik`,
+  'arutlus-tehisintellekt-kodutoodes': `Vestlusrobot kui õppimise abiline
+
+Tehisintellekt on kiiresti jõudnud ka koolidesse. Õpetajad ja lapsevanemad vaidlevad selle üle, kas õpilastel tuleks lubada kodutöödes vestlusroboteid kasutada.
+
+Kasutamise poolt räägib esiteks see, et tehisintellekt võib olla hea abiline. Õpilane saab küsida selgitust teema kohta, millest ta tunnis aru ei saanud, ja lahendada harjutusi omas tempos. Nii saab ka nõrgem õpilane vajaduse korral kohe abi. Teiseks peavad noored tulevikus tööl niikuinii selliseid tööriistu kasutama, seega oleks mõistlik neid juba koolis kasutama õppida.
+
+Samas on kasutamisel ka tõsiseid ohte. Kui õpilane laseb vestlusrobotil kogu töö ära teha, ei õpi ta ise mõtlema ega kirjutama. Lisaks võivad vestlusrobotid esitada valeandmeid, mida noor ei oska alati kontrollida. Samuti ei ole kõigil peredel võimalik maksta tasuliste tööriistade eest. See võib suurendada ebavõrdsust.
+
+Kasutamist saaks minu arvates suunata selgete reeglitega. Õpetaja võiks kindlaks määrata, millistes ülesannetes on tehisintellekt lubatud, ja paluda õpilasel märkida, kuidas ta seda kasutas. Osa töid võiks teha tunnis ilma arvutita, et näha õpilase tegelikku oskust.
+
+Kokkuvõttes arvan, et keelamine ei ole lahendus, sest tehnoloogia on juba igapäevaelu osa. Palju olulisem on õpetada noori seda vastutustundlikult ja kriitiliselt kasutama.`,
 };
