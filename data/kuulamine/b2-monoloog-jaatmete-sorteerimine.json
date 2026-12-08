@@ -1,0 +1,191 @@
+{
+  "id": "b2-monoloog-jaatmete-sorteerimine",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Mis muutub prügiveos?",
+    "ru": "Что меняется в вывозе мусора"
+  },
+  "instruction": {
+    "et": "Kuula linnavalitsuse töötaja teadet elanikele. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте сообщение сотрудника городской управы для жителей. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-jaatmete-sorteerimine.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Linnavalitsuse töötaja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Head elanikud! Töötan linnavalitsuse keskkonnaosakonnas ja räägin täna, mis muutub prügiveos alates järgmisest aastast."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõige suurem muutus on see, et pakendite ja paberi jaoks tulevad iga kortermaja juurde eraldi konteinerid. Seni tuli pakendid viia avalikesse kogumispunktidesse, mis olid sageli üle ääre täis. Nüüd saab neid sorteerida otse oma maja juures."
+      },
+      {
+        "speaker": "A",
+        "text": "Sorteerimine muutub ka rahaliselt kasulikuks. Segaolmejäätmete vedu läheb kallimaks, pakendite vedu jääb aga tasuta. Mida rohkem te sorteerite, seda väiksem on teie prügiarve."
+      },
+      {
+        "speaker": "A",
+        "text": "Paljud küsivad, kas pakendeid peab enne äraviskamist pesema. Ei pea, aga need peaksid olema tühjad. Jogurtitopsi võite lihtsalt lusikaga puhtaks kraapida. Pesemine kulutab vett ja energiat ning see ei ole keskkonnale hea."
+      },
+      {
+        "speaker": "A",
+        "text": "Ka toidujäätmed tuleb edaspidi eraldi koguda. Biojäätmete konteinerit tühjendatakse suvel kord nädalas ja talvel iga kahe nädala tagant. Kui teil on eramaja ja aed, võite toidujäätmed ka ise kompostida, aga sellest tuleb linnale teada anda."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida aga ei tohi kindlasti panna ühtegi tavalisse konteinerisse? Patareisid, ravimeid ja värve. Need viige jäätmejaama või poodides olevatesse kogumiskastidesse."
+      },
+      {
+        "speaker": "A",
+        "text": "Täpsema info leiate linna kodulehelt. Kui teil on küsimusi, võtke ühendust oma korteriühistu või meie osakonnaga."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "05448cc5b1a945ed1ec7cbbaf9ec944532ba43dd1680cae9ee82e952acf9b090",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "6306a77c6168d216eb9dc8b65256b36c114ec53d62aa05c9d5ee7912869eb57c",
+    "configSha256": "5e1fd925b35f6821766ece74eb6deb4d47138df0884035da7f1784de6bb938c9"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis on uue korra kõige suurem muutus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prügivedu muutub tasuta."
+        },
+        {
+          "id": "b",
+          "text": "Pakendeid saab sorteerida kodu juures."
+        },
+        {
+          "id": "c",
+          "text": "Avalikud kogumispunktid suletakse."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Iga kortermaja juurde tulevad pakendi- ja paberikonteinerid.",
+        "ru": "У каждого многоквартирного дома появятся контейнеры для упаковки и бумаги."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas saab elanik oma prügiarvet vähendada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vedades prügi ise jäätmejaama."
+        },
+        {
+          "id": "b",
+          "text": "Pestes pakendid enne äraviskamist."
+        },
+        {
+          "id": "c",
+          "text": "Sorteerides jäätmeid hoolikamalt."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Mida rohkem sorteerida, seda väiksem on arve: segaolmejäätmete vedu läheb kallimaks, pakendite vedu jääb tasuta.",
+        "ru": "Вывоз смешанных отходов дорожает, вывоз упаковки бесплатный."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida soovitatakse jogurtitopsiga teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tühjendada see enne äraviskamist."
+        },
+        {
+          "id": "b",
+          "text": "Pesta see kuuma veega."
+        },
+        {
+          "id": "c",
+          "text": "Visata see segaprügi hulka."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Topsi võib lusikaga tühjaks kraapida, pesta pole vaja.",
+        "ru": "Упаковка должна быть пустой, но мыть её не нужно."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kui tihti tühjendatakse biojäätmete konteinerit talvel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kord nädalas."
+        },
+        {
+          "id": "b",
+          "text": "Üle nädala."
+        },
+        {
+          "id": "c",
+          "text": "Kord kuus."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Talvel tühjendatakse konteinerit iga kahe nädala tagant.",
+        "ru": "Зимой контейнер опорожняют раз в две недели."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuhu tuleb viia vanad patareid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pakendikonteinerisse."
+        },
+        {
+          "id": "b",
+          "text": "Biojäätmete hulka."
+        },
+        {
+          "id": "c",
+          "text": "Spetsiaalsesse kogumiskasti."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Patareid viiakse jäätmejaama või kaupluste kogumiskastidesse.",
+        "ru": "Батарейки сдают на станцию отходов или в ящики в магазинах."
+      }
+    }
+  ]
+}

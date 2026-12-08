@@ -1,0 +1,213 @@
+{
+  "id": "b2-dialoog-puhkuseplaan",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kes puhkab juulis?",
+    "ru": "Кто отдыхает в июле?"
+  },
+  "instruction": {
+    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте разговор двух коллег. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-puhkuseplaan.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Kristiina",
+      "B": "Taavi"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Taavi, kas sul on hetk aega? Tahtsin suvepuhkuse asjus rääkida."
+      },
+      {
+        "speaker": "B",
+        "text": "Muidugi. Kas sa oled juba otsustanud, millal puhkad?"
+      },
+      {
+        "speaker": "A",
+        "text": "Peaaegu. Mu õde abiellub juuli keskel Saaremaal ja tahaksin pärast pulmi sinna kaheks nädalaks jääda. Aga juhataja ütles, et meie osakonnast ei tohi korraga puhata rohkem kui üks inimene."
+      },
+      {
+        "speaker": "B",
+        "text": "Jah, see reegel kehtib juba mitu aastat. Mina plaanisin puhata juuli teisel poolel, sest lastel algab siis laager ja saame naisega kahekesi reisida."
+      },
+      {
+        "speaker": "A",
+        "text": "Just seda ma kartsingi. Kas sul oleks väga keeruline puhkust paari nädala võrra edasi lükata?"
+      },
+      {
+        "speaker": "B",
+        "text": "Laagri aega ma muuta ei saa, aga lapsed võivad augustis paar nädalat vanaema juures olla. Ja reisi pole me veel broneerinud. Augusti alguses oleks isegi soodsam, sest puhkuste kõrghooaeg on siis juba läbi. Pean muidugi naisega rääkima."
+      },
+      {
+        "speaker": "A",
+        "text": "See oleks suurepärane. Vastutasuks võin sinu eest augustis kuuaruande teha. Sa ju ütlesid, et see võtab alati palju aega."
+      },
+      {
+        "speaker": "B",
+        "text": "Oi, see on sinust väga kena! Aga kas sa jõuad? Augustis tuleb ju ka eelarve koostada."
+      },
+      {
+        "speaker": "A",
+        "text": "Eelarvega saan enamasti juba juulis valmis. Ja kui midagi jääb pooleli, võin paaril õhtul kauem tööle jääda."
+      },
+      {
+        "speaker": "B",
+        "text": "Hea küll. Teeme nii: ma räägin täna õhtul naisega ja annan homme hommikul teada. Kui ta on nõus, läheme koos juhataja juurde. Siis ta näeb, et oleme omavahel kokku leppinud."
+      },
+      {
+        "speaker": "A",
+        "text": "Väga hea mõte. Aitäh, Taavi, sa päästsid mu suve!"
+      },
+      {
+        "speaker": "B",
+        "text": "Ära enne tänu ütle, kui naine on nõus!"
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "03d89a4740d163cfd906428878860831b2609b9abe000b51efd2b5d8883bf62a",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "e6b81d46fe8cf39e739d6eea442dcb5c4dbaca1ca49e62a9993e4d5c4e2baff4",
+    "configSha256": "7e531b716fb08b499b0f420dbef3bd8e544354322941a7731f066ce0e029080c"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks vajab Kristiina puhkust juuli keskel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tema lastel algab siis laager."
+        },
+        {
+          "id": "b",
+          "text": "Ta sõidab siis välismaale."
+        },
+        {
+          "id": "c",
+          "text": "Tal on siis õe pulm."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Õde abiellub juuli keskel Saaremaal.",
+        "ru": "Сестра выходит замуж в середине июля на Сааремаа."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mis takistab neid korraga puhkamast?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Osakonna reegel."
+        },
+        {
+          "id": "b",
+          "text": "Suur töökoormus juulis."
+        },
+        {
+          "id": "c",
+          "text": "Juhataja enda puhkus."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Osakonnast tohib korraga puhata ainult üks inimene.",
+        "ru": "Из отдела одновременно может отдыхать только один человек."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks võiks Taavi reis augustis isegi parem olla?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lapsed on siis laagris."
+        },
+        {
+          "id": "b",
+          "text": "Reis tuleks siis odavam."
+        },
+        {
+          "id": "c",
+          "text": "Naisel on siis puhkus."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Augusti alguses on reis soodsam, sest puhkuste kõrghooaeg on siis läbi.",
+        "ru": "Пик сезона отпусков тогда уже пройдёт."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida pakub Kristiina vastutasuks?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teha Taavi eest eelarve."
+        },
+        {
+          "id": "b",
+          "text": "Võtta üle Taavi juulikuu tööd."
+        },
+        {
+          "id": "c",
+          "text": "Koostada Taavi eest igakuine aruanne."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Ta teeb Taavi eest augustis kuuaruande.",
+        "ru": "Она сделает за Таави месячный отчёт в августе."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida nad teevad, kui Taavi naine on nõus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lähevad kahekesi juhataja jutule."
+        },
+        {
+          "id": "b",
+          "text": "Saadavad juhatajale kirja."
+        },
+        {
+          "id": "c",
+          "text": "Puhkavad mõlemad augustis."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Nad lähevad koos juhataja juurde.",
+        "ru": "Они вместе пойдут к начальнику."
+      }
+    }
+  ]
+}
