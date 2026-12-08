@@ -1,6 +1,6 @@
 {
   "id": "parandustootoad-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Parandustöötoad",
@@ -29,13 +29,13 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "validated",
-    "note": "AI-authored original text; ChatGPT linguistic audit pending; human linguistic review pending."
+    "status": "draft",
+    "note": "Proposed revision of previously validated exercise; independent linguistic and human review pending. No change to main until approved."
   },
   "items": [
     {
       "id": "p1",
-      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} vana triikraud või rebenenud jope prügikasti visata, proovitakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus. Osalemise eest ei pea maksma, {{g2}} annetusi võetakse siiski hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
+      "text": "Viimastel aastatel on mitmes Eesti linnas hakatud korraldama parandustöötubasid, kuhu inimesed saavad tuua katkised asjad. Idee on lihtne: {{g1}} katkine ese prügikasti visata, püütakse see koos vabatahtlikega korda teha. Töötoad on avatud kord kuus. Osalemise eest ei pea maksma, {{g2}} annetusi võetakse siiski hea meelega vastu. Teave töötubade kohta levib peamiselt sotsiaalmeedias ja raamatukogu teadetetahvlil.",
       "gaps": [
         {
           "id": "g1",
@@ -68,8 +68,8 @@
             "kuigi"
           ],
           "explanation": {
-            "et": "Laused on vastanduses (seda toetab ka „siiski“): maksma ei pea, aga annetusi võetakse vastu. „Kuigi“ + kindla kõneviisi vorm (võetakse) on õige. „Ilma et“ nõuaks tingivat kõneviisi (võetaks), „selle asemel et“ väljendaks ühe tegevuse asendamist teisega, „nagu“ väljendab võrdlust.",
-            "ru": "Части противопоставлены (это подчёркивает и «siiski»): платить не нужно, но пожертвования принимают. «Kuigi» + изъявительное наклонение (võetakse) — верно. «Ilma et» требует условного наклонения (võetaks), «selle asemel et» выражало бы замену одного действия другим, «nagu» выражает сравнение."
+            "et": "Kuigi väljendab mööndust: osalemine on tasuta, kuid annetusi võetakse vastu. Ilma et väljendaks toimumata tegevust, selle asemel et asendust, nagu võrdlust. Siin kirjeldatakse tegelikku olukorda kindlas kõneviisis.",
+            "ru": "Kuigi — хотя: участие бесплатное, но пожертвования принимают. Ilma et обозначало бы несовершённое действие, selle asemel et — замену действия, nagu — сравнение. Здесь описана реальная ситуация в изъявительном наклонении."
           },
           "grammar": [
             "sidesonad"
@@ -79,7 +79,7 @@
     },
     {
       "id": "p2",
-      "text": "Töötubades tegutsevad inimesed, kes {{g3}} oma oskusi teistega jagada. Nende seas on pensionil elektrikuid, õmblejaid ja ka noori, kes on õppinud telefone parandama. Üks vabatahtlikest, endine raadiomehaanik, ütleb, et talle meeldib {{g4}} ainult asju parandada, vaid ka seletada, kuidas need töötavad. Tema sõnul lahkuvad paljud külastajad töötoast märksa {{g5}}, sest nad on näinud, et seadme sisemuses pole midagi müstilist.",
+      "text": "Töötubades tegutsevad inimesed, kes {{g3}} oma oskusi teistega jagada. Nende seas on pensionil elektrikuid, õmblejaid ja ka noori, kes on õppinud telefone parandama. Üks vabatahtlikest, endine raadiomehaanik, ütleb, et talle meeldib {{g4}} ainult asju parandada, vaid ka seletada, kuidas need töötavad. Tema sõnul lahkuvad paljud külastajad töötoast märksa {{g5}}, sest nad on õppinud mõne lihtsa rikke põhjust mõistma.",
       "gaps": [
         {
           "id": "g3",
@@ -196,7 +196,7 @@
     },
     {
       "id": "p4",
-      "text": "Seetõttu {{g9}} töötubade korraldajad seadusemuudatusi, mis kohustaksid tootjaid pakkuma varuosi pikema aja jooksul. Euroopa Liidus on osa selliseid nõudeid juba {{g10}}. Senikaua jätkavad vabatahtlikud oma tööd, sest iga parandatud ese tähendab vähem prügi ning {{g11}} tarbimist. Mõni endine külastaja on hakanud ka ise vabatahtlikuna kaasa lööma. Järgmine töötuba {{g12}} kuu viimasel laupäeval linnaraamatukogus.",
+      "text": "Seetõttu {{g9}} töötubade korraldajad seadusemuudatusi, mis kohustaksid tootjaid pakkuma varuosi pikema aja jooksul. Korraldajad jälgivad huviga, millised uued parandamist toetavad nõuded on juba {{g10}} ja milliseid alles arutatakse. Senikaua jätkavad vabatahtlikud oma tööd, sest iga uuesti kasutusele võetud ese võib aidata vähendada jäätmete hulka ning soodustada {{g11}} tarbimist. Mõni endine külastaja on hakanud ka ise vabatahtlikuna kaasa lööma. Järgmine töötuba {{g12}} kuu viimasel laupäeval linnaraamatukogus.",
       "gaps": [
         {
           "id": "g9",
@@ -210,8 +210,8 @@
             "toetavad"
           ],
           "explanation": {
-            "et": "Lause vajab öeldist ja sihitist: korraldajad toetavad muudatusi. „Toetuma“ nõuab alaleütlevat (millele), teised vormid ei ole öeldised.",
-            "ru": "Нужно сказуемое с дополнением: toetavad muudatusi (поддерживают изменения). «Toetuma» требует аллатива (millele)."
+            "et": "Toetama tähendab siin muudatustega nõus olema ja nende elluviimist pooldama. Muudatusi on osastavas; toetuma nõuaks alaleütlevat (muudatustele). Toetama ja toetades ei saa siin olla isikuline öeldis.",
+            "ru": "Toetama — поддерживать изменения. Muudatusi стоит в партитиве, а toetuma потребовало бы аллатива muudatustele. Toetama и toetades не являются здесь личным сказуемым."
           }
         },
         {
@@ -245,8 +245,8 @@
             "säästlikumalt"
           ],
           "explanation": {
-            "et": "Selles lauses on sihitis „tarbimist“ osastavas (nagu ka „vähem prügi“ on hulga väljendus). Omadussõna ühildub: säästlikumat tarbimist.",
-            "ru": "Здесь дополнение «tarbimist» стоит в партитиве; прилагательное согласуется: säästlikumat tarbimist."
+            "et": "Soodustada mida? Säästlikumat tarbimist. Omadussõna on koos nimisõnaga osastavas, sest tegemist on üldise jätkuva tegevusega.",
+            "ru": "Soodustada mida? — способствовать чему? Säästlikumat tarbimist. Прилагательное согласуется с существительным в партитиве, речь об общей продолжающейся деятельности."
           },
           "grammar": [
             "osastav"
