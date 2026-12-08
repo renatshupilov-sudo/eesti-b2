@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Human listening and independent review of revised questions pending."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Human listening and independent review of revised questions pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-keelekohvik.mp3",
@@ -107,7 +107,10 @@
     "scriptSha256": "8e624381fc8731b7fcb6df184f48c57aee25d727783a75941ee97b06cffbe2f2",
     "generatedAt": "2026-12-07",
     "audioSha256": "3d4ba8e7d9d4a4075267f021de7b4556fa6284cde5979850f73b20ef41e1c00c",
-    "configSha256": "38d67b5ccba378088c175fd8817fa83312b3dc526843fd9d6e15a4ef0e402081"
+    "configSha256": "38d67b5ccba378088c175fd8817fa83312b3dc526843fd9d6e15a4ef0e402081",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "3d4ba8e7d9d4a4075267f021de7b4556fa6284cde5979850f73b20ef41e1c00c"
   },
   "items": [
     {

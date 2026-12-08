@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Human listening and independent review of revised questions pending."
+    "note": "Original fictional practice written by Claude (PC); GPT question/explanation revision. Human listening and independent review of revised questions pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-teated.mp3",
@@ -71,7 +71,10 @@
     "scriptSha256": "b7820cea638046963be30d61e48565d6f7e730d9a5fce3532bffee97b2486cdd",
     "generatedAt": "2026-12-07",
     "audioSha256": "c4993c5760111d5975ff838e107a821ddca00c635f868953a3b40b35f1bd5a86",
-    "configSha256": "7e9432a4648ea613f879b75cd7fbcbe99f2bad7747b6921115f1930e2cfa788e"
+    "configSha256": "7e9432a4648ea613f879b75cd7fbcbe99f2bad7747b6921115f1930e2cfa788e",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "c4993c5760111d5975ff838e107a821ddca00c635f868953a3b40b35f1bd5a86"
   },
   "items": [
     {
