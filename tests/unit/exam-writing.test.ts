@@ -127,6 +127,7 @@ describe('writing task revision guard', () => {
       expect(loadWriting(localStorage, 2000, pool)).toBeNull();
       expect(localStorage.getItem(WRITING_SESSION_KEY)).toBe(raw);
     }
+    expect(loadWriting(localStorage, 2000, writingTasks.map(task => task.id === id ? { ...task, note: 'New independent review note.' } : task))?.drafts[id]).toBe('Minu mustand.');
     expect(loadWriting(localStorage, 2000)?.drafts[id]).toBe('Minu mustand.');
     const preview = prepareImport(serializeBackup(snapshot()));
     expect(preview.entries[WRITING_SESSION_KEY]).toBe(raw);
