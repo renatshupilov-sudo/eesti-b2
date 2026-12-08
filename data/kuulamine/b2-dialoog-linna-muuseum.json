@@ -125,7 +125,7 @@
         },
         {
           "id": "s2",
-          "text": "Enamik väljapanekust pärineb muuseumi püsikogust.",
+          "text": "Enamik näitusel olevatest esemetest pärineb muuseumi püsikogust.",
           "answer": false,
           "explanation": {
             "et": "Kuraatori sõnul laenavad enamiku esemetest kohalikud pered. Tegemist ei ole peamiselt muuseumi enda püsikoguga.",
@@ -152,7 +152,7 @@
         },
         {
           "id": "s5",
-          "text": "Muuseum võib intervjuukatkendeid kasutada ilma jutustajate nõusolekuta.",
+          "text": "Näitusel kasutatakse ka intervjuukatkendeid, mille avaldamiseks pole luba antud.",
           "answer": false,
           "explanation": {
             "et": "Näitusele valiti ainult need intervjuukatkendid, mille kasutamiseks inimesed loa andsid.",
