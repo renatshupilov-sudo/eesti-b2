@@ -459,7 +459,7 @@
     },
     {
       "id": "i12",
-      "text": "Valeinfo levitamiseks kasutatakse üha sagedamini tehisintellekti abil loodud {{g12}}, mis näivad ehtsad.",
+      "text": "Valeinfo levitamiseks kasutatakse üha sagedamini tehisintellekti abil loodud {{g12}}, milles tuntud inimesed ütlevad asju, mida nad tegelikult kunagi öelnud ei ole.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -476,12 +476,15 @@
             "muusikavideoid"
           ],
           "explanation": {
-            "et": "Valeinfo ja „näivad ehtsad“ viitavad võltsitud videotele. Teised videoliigid ei ole seotud valeinfoga.",
-            "ru": "Võltsvideo — поддельное видео (дипфейк)."
+            "et": "Võltsvideo on video, mis on tehtud ehtsa salvestise moodi, kuigi selle sisu on välja mõeldud. Lause lõpp ütleb, et tuntud inimeste sõnad on väljamõeldud, nii et sobib ainult võltsvideo. Õppe-, reisi- ja muusikavideo nimetavad video teemat või otstarvet, mitte seda, et sisu on võltsitud.",
+            "ru": "Võltsvideo — поддельное видео: оно выглядит как настоящая запись, но содержание выдумано (сюда относятся и дипфейки). Из конца предложения ясно, что слова известных людей выдуманы, поэтому подходит только võltsvideo. Õppe-, reisi-, muusikavideo называют тему или назначение видео, а не подделку."
           },
           "references": [
             {
-              "sonaveeb": "võltsvideo"
+              "sonaveeb": "võltsima"
+            },
+            {
+              "sonaveeb": "video"
             }
           ]
         }
