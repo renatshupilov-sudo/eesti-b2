@@ -1,0 +1,209 @@
+{
+  "id": "b2-dialoog-keelekursus",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kuidas oma eesti keelt parandada?",
+    "ru": "Как улучшить свой эстонский?"
+  },
+  "instruction": {
+    "et": "Kuula kahe tuttava vestlust. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте разговор двух знакомых. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "haridus",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-keelekursus.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Svetlana",
+      "B": "Marko"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Marko, kas sa saaksid mulle nõu anda? Tahan oma eesti keelt parandada, aga ei oska valida, millisele kursusele minna."
+      },
+      {
+        "speaker": "B",
+        "text": "Muidugi. Mis tase sul praegu on?"
+      },
+      {
+        "speaker": "A",
+        "text": "Bee-ühe taseme eksam on mul tehtud, aga rääkides tunnen end ikka ebakindlalt. Tööl saan aru peaaegu kõigest, aga koosolekul ei julge suud lahti teha, sest kardan vigu teha."
+      },
+      {
+        "speaker": "B",
+        "text": "Siis tasub ehk otsida kursust, kus rõhk on rääkimisel, mitte grammatikal. Kas oled tasuta kursusi vaadanud? Riik pakub neid tööealistele, aga kohad saavad kiiresti täis."
+      },
+      {
+        "speaker": "A",
+        "text": "Vaatasin, aga järgmine registreerimine on alles märtsis. Ma ei tahaks nii kaua oodata. Ühes erakoolis algab kursus juba kahe nädala pärast, aga see maksab peaaegu kolmsada eurot."
+      },
+      {
+        "speaker": "B",
+        "text": "See pole väike raha. Kas tööandja ei võiks seda kinni maksta? Meie firmas maksti mu kolleegi kursus kinni, kui ta näitas, et vajab keelt tööks."
+      },
+      {
+        "speaker": "A",
+        "text": "Ma pole selle peale mõelnudki! Mu ülemus on ju öelnud, et ma võiksin koosolekutel rohkem kaasa rääkida."
+      },
+      {
+        "speaker": "B",
+        "text": "Noh, siis on sul hea argument olemas. Aga kursus üksi ei aita. Mina õppisin kõige rohkem siis, kui hakkasin vabatahtlikuna loomade varjupaigas käima. Seal ei rääkinud keegi minuga vene ega inglise keeles, nii et pidin ise hakkama saama."
+      },
+      {
+        "speaker": "A",
+        "text": "See on hea mõte. Mulle meeldib laulda. Võib-olla võiksin minna mõnda koori?"
+      },
+      {
+        "speaker": "B",
+        "text": "Suurepärane! Koorides on tavaliselt sõbralik õhkkond ja proovide vahel juuakse koos teed ja räägitakse. Laulusõnad aitavad ka hääldust harjutada."
+      },
+      {
+        "speaker": "A",
+        "text": "Hästi, siis teen nii: homme räägin ülemusega kursuse eest maksmisest ja otsin endale koori. Aitäh, Marko!"
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "58751b50763476ea64b5e4774172e87b1d97198e3ecc662a98eb0792d6c35bd2",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "5bd188a88fa2dacd9a7b72539b4b989677cc0abd4d74c37c2c598a46b73df37a",
+    "configSha256": "56c31903fa832bca9f70da198fda73c405270bba4698d6fd909ad3a18bd6fb78"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis on Svetlana suurim mure?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta ei saa tööl teistest aru."
+        },
+        {
+          "id": "b",
+          "text": "Tal napib julgust rääkida."
+        },
+        {
+          "id": "c",
+          "text": "Ta ei ole eksamit sooritanud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ta kardab koosolekul vigu teha ega julge rääkida.",
+        "ru": "Она боится ошибиться на совещании и не решается говорить."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks ei sobi talle tasuta kursus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta peaks liiga kaua ootama."
+        },
+        {
+          "id": "b",
+          "text": "See on mõeldud algajatele."
+        },
+        {
+          "id": "c",
+          "text": "Selleks peab olema töötu."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Järgmine registreerimine on alles märtsis ja ta ei taha nii kaua oodata.",
+        "ru": "Следующая запись только в марте."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida soovitab Marko kursuse eest maksmise kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Võtta väike laen."
+        },
+        {
+          "id": "b",
+          "text": "Valida odavam kool."
+        },
+        {
+          "id": "c",
+          "text": "Küsida raha tööandjalt."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Tööandja võib kursuse kinni maksta, kui keelt on tööks vaja.",
+        "ru": "Работодатель может оплатить курс, если язык нужен для работы."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mis aitas Markot keeleõppes kõige rohkem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vabatahtlikku tööd tehes."
+        },
+        {
+          "id": "b",
+          "text": "Tasulisel kursusel."
+        },
+        {
+          "id": "c",
+          "text": "Kooris lauldes."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Loomade varjupaigas pidi ta rääkima ainult eesti keelt.",
+        "ru": "В приюте для животных ему приходилось говорить только по-эстонски."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida Svetlana otsustab teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oodata märtsini ja minna tasuta kursusele."
+        },
+        {
+          "id": "b",
+          "text": "Pöörduda ülemuse poole ja otsida endale koor."
+        },
+        {
+          "id": "c",
+          "text": "Hakata käima varjupaigas ja otsida odavam kool."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ta räägib ülemusega kursuse eest maksmisest ja otsib koori.",
+        "ru": "Она поговорит с начальником об оплате курса и найдёт хор."
+      }
+    }
+  ]
+}
