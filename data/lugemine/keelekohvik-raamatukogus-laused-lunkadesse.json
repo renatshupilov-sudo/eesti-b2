@@ -32,13 +32,13 @@
     {
       "id": "t1",
       "paragraphs": [
-        "Ühe Ida-Virumaa väikelinna raamatukogus alustas eelmisel sügisel keelekohvik, kus eesti keelt õppivad täiskasvanud saavad kord nädalas vestelda emakeelsete kõnelejatega. {{g1}} Raamatukoguhoidja Anu sõnul puudus neil just võimalus kasutada keelt igapäevases ja pingevabas olukorras.",
-        "Esimesele kohtumisele tuli kaksteist õppijat, kuid ainult kaks eesti keelt emakeelena kõnelevat vabatahtlikku. {{g2}} Anu kirjutas üleskutse kohalikku lehte ja rääkis ideest ka gümnaasiumi õpetajatega, kelle kaudu leiti veel kuus vabatahtlikku.",
+        "Ühe Ida-Virumaa väikelinna raamatukogus alustas eelmisel sügisel keelekohvik, kus eesti keelt õppivad täiskasvanud saavad regulaarselt vestelda emakeelsete kõnelejatega. {{g1}} Raamatukoguhoidja Anu sõnul puudus neil just võimalus kasutada keelt igapäevases ja pingevabas olukorras. Tema sõnul oli kursustel rõhk grammatikal ja kirjutamisel ning rääkimiseks jäi tundides vähe aega.",
+        "Esimesele kohtumisele tuli kaksteist õppijat, kuid ainult kaks eesti keelt emakeelena kõnelevat vabatahtlikku. {{g2}} Anu kirjutas üleskutse kohalikku lehte ja rääkis ideest ka gümnaasiumi õpetajatega, kelle kaudu leiti veel kuus vabatahtlikku. Nende seas oli nii pensionäre kui ka abituriente.",
         "{{g3}} Mõned parandasid iga viga, teised ei julgenud üldse sekkuda. Seepärast lepiti kokku lihtsad reeglid: vestlus peab jätkuma ka siis, kui keegi eksib, ja parandada võib alles siis, kui mõte on lõpuni öeldud.",
-        "Iga kohtumise jaoks valitakse teema, näiteks perearsti juures käimine või korteri üürimine. {{g4}} Nii jõuavad osalejad sõnavarani, mida nad päriselus kõige rohkem vajavad.",
-        "Kohvikus ei panda hindeid ega tehta teste. {{g5}} Vabatahtlikud on aga märganud, et mitu püsiosalejat räägib nüüd palju vabamalt kui esimesel sügisel.",
-        "Kohvikust on kasu ka vabatahtlikele. {{g6}} Üks gümnaasiumiõpilane tunnistas, et sai alles kohvikus aru, kui keerulised võivad eesti keele käänded olla.",
-        "Kevadel tekkis aga uus mure: ruum hakkas jääma kitsaks. {{g7}} Raamatukogu otsustas seepärast korraldada kaks kohtumist nädalas, et rühmad oleksid väiksemad.",
+        "Iga kohtumise jaoks valitakse teema, näiteks perearsti juures käimine või korteri üürimine. {{g4}} Nii jõuavad osalejad sõnavarani, mida nad päriselus kõige rohkem vajavad. Laudadel on kaardid mõne abistava küsimusega, et vestlus kergemini käima läheks.",
+        "Kohvikus ei panda hindeid ega tehta teste. {{g5}} Vabatahtlikud on aga märganud, et mitu püsiosalejat räägib nüüd palju vabamalt kui esimesel sügisel. Mõni on julgenud esimest korda ka arsti juures eesti keeles rääkida.",
+        "Kohvikust on kasu ka vabatahtlikele. {{g6}} Üks gümnaasiumiõpilane tunnistas, et sai alles kohvikus aru, kui keerulised võivad eesti keele käänded olla. Üks pensionärist vabatahtlik ütles, et on õppinud rääkima aeglasemalt ja lihtsamate lausetega.",
+        "Kevadel tekkis aga uus mure: ruum hakkas jääma kitsaks. {{g7}} Raamatukogu otsustas seepärast korraldada kaks kohtumist nädalas, et rühmad oleksid väiksemad. Teine kohtumine toimub laupäeva hommikul, mis sobib paremini neile, kes töötavad õhtuti.",
         "Linnavalitsus on näidanud üles huvi laiendada ideed ka teistesse raamatukogudesse. {{g8}} Tema hinnangul ei saa keelekohvik asendada keelekursust, kuid aitab õpitut julgemalt kasutama hakata."
       ],
       "sentences": [
@@ -52,7 +52,7 @@
         },
         {
           "id": "x3",
-          "text": "Anu suhtub sellesse rõõmuga, kuid hoiatab liigsete ootuste eest."
+          "text": "Anul on selle üle hea meel, kuid ta hoiatab liigsete ootuste eest."
         },
         {
           "id": "x4",
@@ -64,7 +64,7 @@
         },
         {
           "id": "x6",
-          "text": "Kursuse lõpus sooritasid kõik osalejad edukalt B1-taseme eksami."
+          "text": "Kohvikus pakutakse teed ja küpsiseid, mida annetab kohalik pagariäri."
         },
         {
           "id": "x7",
@@ -72,7 +72,7 @@
         },
         {
           "id": "x8",
-          "text": "Peagi selgus, et vabatahtlikud ei teadnud, kuidas vigadesse suhtuda."
+          "text": "Peagi selgus, et vabatahtlikud ei teadnud, kuidas õppijate vigadele reageerida."
         },
         {
           "id": "x9",
@@ -132,7 +132,7 @@
           "id": "g7",
           "answer": "x4",
           "explanation": {
-            "et": "Lause täpsustab, mida tähendab, et ruum jäi kitsaks; kaks kohtumist nädalas lahendab just selle mure.",
+            "et": "Lause täpsustab, mida tähendab, et ruum jäi kitsaks; kahe kohtumise korraldamine nädalas lahendab just selle mure.",
             "ru": "Предложение уточняет, что значит «стало тесно»; две встречи в неделю решают именно эту проблему."
           }
         },

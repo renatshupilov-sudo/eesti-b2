@@ -18,14 +18,14 @@
     {
       "id": "t1",
       "paragraphs": [
-        "Ühe gümnaasiumi õpilasesindus tegi ettepaneku kaasata koolisöökla menüü koostamisse ka õpilasi. {{g1}} Direktor oli õpilaste ideega nõus, kuid seadis tingimuseks, et toit peab vastama tervisliku toitumise nõuetele ja mahtuma eelarvesse.",
-        "Esimese sammuna korraldati küsitlus. {{g2}} Selgus, et kõige rohkem kurdeti mitte maitse, vaid toidu jahtumise üle: pikas järjekorras seistes jäi supp külmaks. Paljud vastajad leidsid ka, et sööma jääb liiga vähe aega.",
-        "{{g3}} Seetõttu otsustati söögivahetunnid klasside kaupa hajutada, et järjekord jääks lühemaks.",
-        "Menüü muutmiseks moodustati töörühm, kuhu kuulusid kaks kokka, toitumisnõustaja ja neli õpilast. Töörühm kogunes iga kahe nädala tagant. {{g4}} Nii said õpilased aru, miks mõnda soovitud rooga ei saa iga päev pakkuda.",
-        "Õpilaste pakutud roogadest katsetati igal nädalal ühte. {{g5}} Kui vähemalt kaks kolmandikku hindajatest andis roale hea hinde, jäeti see püsivalt menüüsse. Nii lisandus poole aasta jooksul kuus uut rooga.",
+        "Ühe gümnaasiumi õpilasesindus tegi ettepaneku kaasata koolisöökla menüü koostamisse ka õpilasi. {{g1}} Direktor oli ideega nõus, sest ka köögi andmed näitasid suuri toidujääke. Ta seadis siiski tingimuseks, et toit peab vastama tervisliku toitumise nõuetele ja mahtuma eelarvesse.",
+        "Esimese sammuna korraldati küsitlus. {{g2}} Küsitlusele vastas üle kolmesaja õpilase ehk ligi kaks kolmandikku kooli õpilastest. Selgus, et kõige rohkem kurdeti mitte maitse, vaid toidu jahtumise üle: pikas järjekorras seistes jäi supp külmaks. Paljud vastajad leidsid ka, et söömiseks jääb liiga vähe aega.",
+        "{{g3}} Seetõttu otsustati söögivahetunnid klasside kaupa hajutada, et järjekord jääks lühemaks. Lisaks paigutati supp leti lõppu, nii et see jõuab kandikule viimasena ja püsib kauem soe. Uus kord hakkas kehtima juba järgmisest kuust.",
+        "Menüü muutmiseks moodustati töörühm, kuhu kuulusid kaks kokka, toitumisnõustaja ja neli õpilast. Töörühm kogunes iga kahe nädala tagant pärast tunde. {{g4}} Nii said õpilased aru, miks mõnda soovitud rooga ei saa iga päev pakkuda. Töörühma õpilasliikmetele tuli ootamatult, kui suur osa söökla eelarvest kulub toorainele.",
+        "Õpilaste pakutud roogadest katsetati igal nädalal ühte. {{g5}} Kui vähemalt kaks kolmandikku hindajatest andis roale hea hinde, jäeti see püsivalt menüüsse. Nii lisandus poole aasta jooksul kuus uut rooga. Populaarseimaks osutus läätsesupp, mida varem oli peetud noortele liiga igavaks.",
         "Kõik muudatused ei läinud siiski libedalt, sest uued road nõudsid ka köögilt teistsugust töökorraldust. {{g6}} Nad kartsid, et uute roogade valmistamine võtab köögis liiga palju aega ja nende töökoormus kasvab.",
-        "{{g7}} Selgus, et õpilased soovisid enamasti lihtsaid ja kiiresti valmivaid roogi, näiteks köögiviljasuppe ja kaussitoite.",
-        "Aasta lõpuks vähenes taldrikutele jäänud toidu kogus ligi kolmandiku võrra. {{g8}} Järgmisel õppeaastal plaanitakse sama mudelit katsetada ka naaberkooli algklassides."
+        "{{g7}} Selgus, et õpilased soovisid enamasti lihtsaid ja kiiresti valmivaid roogi, näiteks köögiviljasuppe ja kaussitoite. Selliseid roogi oli köögil isegi lihtsam valmistada kui mõnda varasemat keerukat praadi.",
+        "Aasta lõpuks vähenes taldrikutele jäänud toidu kogus ligi kolmandiku võrra. {{g8}} Järgmisel õppeaastal plaanitakse sama mudelit katsetada ka naaberkooli algklassides. Töörühm jätkab tööd, kuid juba uute õpilasliikmetega."
       ],
       "sentences": [
         {
@@ -42,7 +42,7 @@
         },
         {
           "id": "x4",
-          "text": "Nende hinnangul jäi liiga palju toitu taldrikutele, sest mitmed road noortele ei maitsenud."
+          "text": "Õpilasesinduse hinnangul jäi liiga palju toitu taldrikutele, sest mitmed road noortele ei maitsenud."
         },
         {
           "id": "x5",
@@ -70,16 +70,16 @@
           "id": "g1",
           "answer": "x4",
           "explanation": {
-            "et": "„Nende“ viitab õpilasesindusele ja lause põhjendab ettepanekut; tekst lõpeb sama näitajaga (taldrikutele jäänud toit).",
-            "ru": "«Nende» — это ученический совет; предложение объясняет причину инициативы. В конце текста возвращаются к этому же показателю."
+            "et": "Lause põhjendab õpilasesinduse ettepanekut. Järgmises lauses viitab direktori põhjendus („ka köögi andmed näitasid suuri toidujääke“) just toidujääkidele; tekst lõpeb sama näitajaga (taldrikutele jäänud toit).",
+            "ru": "Предложение обосновывает инициативу ученического совета. В следующем предложении директор ссылается на то же («данные кухни тоже показывали большие пищевые отходы»); текст заканчивается тем же показателем (еда, оставшаяся на тарелках)."
           }
         },
         {
           "id": "g2",
           "answer": "x7",
           "explanation": {
-            "et": "Lause kirjeldab küsitluse sisu; järgmine lause „Selgus, et …“ annab vastuste tulemuse.",
-            "ru": "Предложение описывает содержание опроса; следующее «Selgus, et…» сообщает результат."
+            "et": "Lause kirjeldab küsitluse sisu; järgmised laused annavad vastajate arvu ja tulemuse („Selgus, et …“).",
+            "ru": "Предложение описывает содержание опроса; следующие предложения сообщают число ответивших и результат («Selgus, et…»)."
           }
         },
         {
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x8",
           "explanation": {
-            "et": "„Sama oluline“ seob lause eelmises lauses kirjeldatud mõõdetava tulemusega (vähem toidujäätmeid). Üle jääb C: See lause jääb üle: lapsevanemaid ega tasulist lisatoitu tekstis mujal ei mainita ning ükski lünk ei jätka seda mõtet.",
-            "ru": "«Sama oluline» связывает предложение с измеримым результатом из предыдущего (меньше отходов). Лишнее — C: Это предложение лишнее: родители и платное дополнительное питание в тексте больше не упоминаются."
+            "et": "„Sama oluline“ seob lause eelmises lauses kirjeldatud mõõdetava tulemusega (vähem toidujäätmeid). Üle jääb C: lapsevanemaid ega tasulist lisatoitu tekstis mujal ei mainita ning ükski lünk ei jätka seda mõtet.",
+            "ru": "«Sama oluline» связывает предложение с измеримым результатом из предыдущего (меньше отходов). Лишнее — C: родители и платное дополнительное питание в тексте больше не упоминаются."
           }
         }
       ]
