@@ -169,7 +169,7 @@ export const et = {
     copied: 'Kopeeritud',
     aiPrompt: 'Kopeeri AI-tagasiside päring',
     aiPromptCopied: 'Päring kopeeritud',
-    aiPromptNote: 'Nupp kopeerib ülesande, harjutuse kontrollnimekirja ja sinu teksti. Rakendus ise midagi ei saada. Enne päringu kleepimist AI-vestlusesse eemalda isikuandmed (nt päris nimed, aadressid ja telefoninumbrid). Välisesse teenusesse saatmise otsustad ise. AI tagasiside võib eksida ega ole eksamihinne; kahtluse korral kontrolli EKI allikatest või küsi õpetajalt.',
+    aiPromptNote: 'Nupp kopeerib ülesande, harjutuse kontrollnimekirja ja sinu teksti. Rakendus ise midagi ei saada. Enne päringu kleepimist AI-vestlusesse eemalda isikuandmed (nt päris nimed, aadressid ja telefoninumbrid). Kas päringu välisesse teenusesse saadad, otsustad ise. AI tagasiside võib eksida ega ole eksamihinne; kahtluse korral kontrolli EKI allikatest või küsi õpetajalt.',
     clear: 'Kustuta mustand',
     clearConfirm: 'Kustuta jäädavalt?',
     notFound: 'Kirjutamisülesannet ei leitud.',
@@ -178,7 +178,7 @@ export const et = {
     sampleTitle: 'Näidistekst (ava pärast oma teksti kirjutamist)',
     sampleNote: 'Autori näidistekst, mitte ametlik vastus ega ainus õige lahendus.',
     sampleCompare: 'Näidistekstis on {words} sõna ja {conn} erinevat sidendit, sinu tekstis {myWords} sõna ja {myConn} sidendit.',
-    sampleConnectors: 'Näidistekstist leitud muud sidendid: {list}. Neid ei pea lisama, kui sinu tekst on juba sidus.',
+    sampleConnectors: 'Näidistekstis on veel neid sidendeid: {list}. Neid ei pea lisama, kui sinu tekst on juba sidus.',
     autoCheck: {
       title: 'Automaatne kontroll (vihjed)',
       lead: 'Programm otsib mustrite järgi võimalikke vormi-, stiili- ja kirjavahemärgivigu ning annab nende kohta vihjeid. Käänete, rektsiooni ja sisu õigsust see ei hinda ning võib märkida ka õige lause. Loe iga märgitud koht üle ja otsusta ise.',
