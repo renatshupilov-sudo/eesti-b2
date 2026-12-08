@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. BLOCKED: script line on water must be corrected to 3 l per person per day (olevalmis.ee/elektrikatkestus), re-recorded on the PC and listened to again before publishing."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Script corrected 2026-12-08 (3 l water per person per day per olevalmis.ee/elektrikatkestus; closing line) and re-recorded on the PC (kuulamine-rerecord-3.zip). Human listening of the new audio pending; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-tormihoiatus.mp3",
@@ -46,7 +46,7 @@
       },
       {
         "speaker": "A",
-        "text": "Kõige tähtsam on, et kodus oleks vähemalt nädala jagu toitu ja joogivett. Valige toiduaineid, mida ei pea külmkapis hoidma ega kuumutama, näiteks konserve, leiba ja pähkleid. Vett arvestage vähemalt kaks liitrit inimese kohta päevas."
+        "text": "Kõige tähtsam on, et kodus oleks vähemalt nädala jagu toitu ja joogivett. Valige toiduaineid, mida ei pea külmkapis hoidma ega kuumutama, näiteks konserve, leiba ja pähkleid. Joogivett varuge vähemalt kolm liitrit inimese kohta ööpäevas."
       },
       {
         "speaker": "A",
@@ -62,14 +62,14 @@
       },
       {
         "speaker": "A",
-        "text": "Ja lõpuks: mõelge oma naabritele. Kui teie kõrval elab eakas või üksi elav inimene, astuge läbi ja küsige, kas tal on kõik vajalik olemas. Kriisis on kõige tähtsam, et inimesed hoolivad üksteisest."
+        "text": "Ja lõpuks: mõelge oma naabritele. Kui teie kõrval elab eakas või üksi elav inimene, astuge läbi ja küsige, kas tal on kõik vajalik olemas. Kriisis on väga oluline, et inimesed hooliksid üksteisest."
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "68ec10679033c3801dacccf1fc9383c93563c0b8ab8f0a1b9bbaf357309b8e3e",
-    "generatedAt": "2026-12-07",
-    "audioSha256": "c184fd5adadd4015d34f570b27ca031eae56b48d923c8610aa71f6a01be6aac5",
-    "configSha256": "3ce7964b01a4867981ae8e6ad3a0cbc208d747cdb517da13d3d71b14d13060a5"
+    "scriptSha256": "a53931d70c4b912c6d1a1916c62b555d3a476f2b035a78a622a3c23d6153a5f0",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "12f4a301b4217f11ec08d5bc952570bbf5674e0c26d823ba5affa8080fe334a0",
+    "configSha256": "2e4034971356462c9d5cca64c63d9c299be886673894f929122c10dec2e0f0ee"
   },
   "items": [
     {
