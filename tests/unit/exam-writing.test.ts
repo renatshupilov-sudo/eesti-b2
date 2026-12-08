@@ -103,4 +103,14 @@ describe('writing storage consistency', () => {
       expect(localStorage.getItem(WRITING_SESSION_KEY)).toBe(raw);
     }
   });
+  it('accepts the exact supported timestamp boundaries on both storage paths', () => {
+    for (const startedAt of [0, 8.64e15 - WRITING_DURATION_MS]) {
+      const s = startWriting(startedAt);
+      saveWriting(s);
+      expect(loadWriting(localStorage, startedAt)).toEqual(s);
+      const preview = prepareImport(serializeBackup(snapshot()));
+      expect(JSON.parse(preview.entries[WRITING_SESSION_KEY]!)).toEqual(s);
+      expect(preview.skipped.some(row => row.key === WRITING_SESSION_KEY)).toBe(false);
+    }
+  });
 });
