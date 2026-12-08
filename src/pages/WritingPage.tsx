@@ -4,7 +4,9 @@ import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt } from '../i18n';
 import { countWords, criteriaFor, getWritingTask, wordBand, type WritingTask } from '../services/content/writingTasks';
 import { buildFeedbackPrompt } from '../services/content/writingFeedbackPrompt';
-import { runTaskChecks, runWritingChecks, type CheckResult, type TaskCheck } from '../services/content/writingCheck';
+import { connectorsIn, runTaskChecks, runWritingChecks, type CheckResult, type TaskCheck } from '../services/content/writingCheck';
+import { PHRASES, usedPhraseKeys } from '../services/content/writingPhrases';
+import { writingSamples } from '../services/exam/writingSamples';
 import { clearDrafts, deleteDraft, loadDrafts, saveDraft } from '../services/storage/writingDrafts';
 import type { StorageSource } from '../services/storage/storage';
 import { Badge, Card, PageTitle, cx } from '../components/ui';
@@ -85,6 +87,10 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
   const band = wordBand(task.targetWords);
   const lengthState = words < band.min ? 'short' : words > band.max ? 'long' : 'ok';
   const crit = criteriaFor(task.kind);
+  const used = useMemo(() => usedPhraseKeys(task.kind, text), [task.kind, text]);
+  const sample = writingSamples[task.id];
+  const sampleConn = sample ? connectorsIn(sample) : [];
+  const myConn = connectorsIn(text);
   const toggle = (cid: string) => setChecked((c) => (c.includes(cid) ? c.filter((x) => x !== cid) : [...c, cid]));
 
   const copy = async () => {
@@ -269,6 +275,45 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
           </div>
         )}
       </Card>
+
+      <Card className="space-y-3" data-testid="writing-phrases">
+        <h2 className="text-lg font-semibold">{t.writing.phrasesTitle}</h2>
+        <p className="text-sm text-slate-600 dark:text-slate-400">{t.writing.phrasesLead}</p>
+        {PHRASES[task.kind].map((g) => (
+          <div key={g.title.et}>
+            <h3 className="font-semibold">{lang === 'ru' ? g.title.ru : g.title.et}</h3>
+            <ul className="mt-1 space-y-1">
+              {g.phrases.map((ph) => (
+                <li key={ph.key} className="flex gap-2" data-testid={`phrase-${ph.key}`} data-used={used.has(ph.key)}>
+                  <span aria-hidden="true" className="w-4 text-green-700 dark:text-green-400">{used.has(ph.key) ? '✓' : ''}</span>
+                  <span>
+                    <span lang="et">{ph.et}</span>
+                    {lang === 'ru' && <span className="text-sm text-slate-600 dark:text-slate-400"> — {ph.ru}</span>}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        ))}
+      </Card>
+
+      {sample && (
+        <Card className="space-y-2">
+          <details data-testid="writing-sample">
+            <summary className="cursor-pointer text-lg font-semibold">{t.writing.sampleTitle}</summary>
+            <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">{t.writing.sampleNote}</p>
+            {text.trim() && (
+              <div className="mt-2 space-y-1" data-testid="writing-sample-compare">
+                <p>{fmt(t.writing.sampleCompare, { words: countWords(sample), conn: sampleConn.length, myWords: words, myConn: myConn.length })}</p>
+                {sampleConn.some((c) => !myConn.includes(c)) && (
+                  <p>{fmt(t.writing.sampleConnectors, { list: sampleConn.filter((c) => !myConn.includes(c)).join(', ') })}</p>
+                )}
+              </div>
+            )}
+            <p lang="et" className="mt-3 whitespace-pre-wrap text-lg leading-relaxed">{sample}</p>
+          </details>
+        </Card>
+      )}
 
       <Card className="space-y-3">
         <h2 className="text-lg font-semibold">{t.writing.selfCheck}</h2>

@@ -173,6 +173,12 @@ export const et = {
     clear: 'Kustuta mustand',
     clearConfirm: 'Kustuta jäädavalt?',
     notFound: 'Kirjutamisülesannet ei leitud.',
+    phrasesTitle: 'Kasulikud väljendid',
+    phrasesLead: 'Linnukesega (✓) on märgitud väljendid, mida oled oma tekstis juba kasutanud. Väljendid on abiks, mitte kohustuslikud.',
+    sampleTitle: 'Näidistekst (ava pärast oma teksti kirjutamist)',
+    sampleNote: 'Autori näidistekst, mitte ametlik vastus ega ainus õige lahendus.',
+    sampleCompare: 'Näidistekstis on {words} sõna ja {conn} erinevat sidendit, sinu tekstis {myWords} sõna ja {myConn} sidendit.',
+    sampleConnectors: 'Näidistekstis kasutatud sidendid, mida sinu tekstis ei ole: {list}.',
     autoCheck: {
       title: 'Automaatne kontroll (vihjed)',
       lead: 'Programm otsib mustrite järgi võimalikke vormi-, stiili- ja kirjavahemärgivigu ning annab nende kohta vihjeid. Käänete, rektsiooni ja sisu õigsust see ei hinda ning võib märkida ka õige lause. Loe iga märgitud koht üle ja otsusta ise.',
