@@ -60,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Kohvikus jäi varem iga päev mitu portsjonit müümata. Nüüd registreeritakse müüdud portsjonite arv, et valmistatavad kogused viia {{g2}} tegeliku nõudlusega.",
+      "text": "Kohvikus jäi varem iga päev mitu portsjonit müümata. Nüüd muudetakse valmistatavate portsjonite arvu müügiandmete põhjal, et viia kogused {{g2}} tegeliku nõudlusega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -107,8 +107,8 @@
             "piirata"
           ],
           "explanation": {
-            "et": "Mitmekesistama tähendab valikut mitmekesisemaks muutma. Ühtlustamine vähendaks erinevusi, kitsendamine ja piiramine vähendaksid võimalusi. Siin lisatakse erinevaid roogi.",
-            "ru": "Mitmekesistama — разнообразить. Ühtlustama — сделать более однообразным, kitsendama и piirama — сузить или ограничить выбор. Здесь добавляют различные блюда."
+            "et": "Mitmekesistama tähendab valikut mitmekesisemaks muutma. Ühtlustamine muudaks valiku ühetaolisemaks, kitsendamine ja piiramine vähendaksid võimalusi. Siin lisatakse erinevaid roogi.",
+            "ru": "Mitmekesistama — разнообразить. Ühtlustama — сделать более единообразным, kitsendama и piirama — сузить или ограничить выбор. Здесь добавляют различные блюда."
           },
           "references": [
             {
@@ -230,7 +230,7 @@
             "järeldusi"
           ],
           "explanation": {
-            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal midagi otsustama või tuletama. Tellimused väljendavad soovi midagi saada, lubadused kohustust midagi teha ja kulutused raha kasutamist. Tagasiside põhjal hinnatakse klientide eelistusi.",
+            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal midagi tuletama. Tellimused väljendavad soovi midagi saada, lubadused kohustust midagi teha ja kulutused raha kasutamist. Tagasiside põhjal hinnatakse klientide eelistusi.",
             "ru": "Järeldusi tegema — делать выводы. Tellimused — заказы, lubadused — обещания, kulutused — расходы. Здесь по отзывам определяют предпочтения клиентов."
           },
           "references": [
@@ -243,7 +243,7 @@
     },
     {
       "id": "i8",
-      "text": "Kooli söökla uuris õpilaste soove enne uue menüü koostamist. Menüü ei põhine ainult koka eelistustel: õpilaste tagasiside võetakse {{g8}}.",
+      "text": "Kooli söökla on õpilaste tagasiside juba kokku kogunud. Uut menüüd koostades võetakse nende soovid {{g8}}: näiteks lisatakse roogi, mida õpilased kõige sagedamini palusid.",
       "grammar": [
         "pusiuhendid"
       ],
