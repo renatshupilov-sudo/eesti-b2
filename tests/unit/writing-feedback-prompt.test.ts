@@ -15,7 +15,8 @@ describe('writing: AI feedback prompt', () => {
     expect(p).toContain(JSON.stringify('Tere! Kirjutan teile seoses kursusega.'));
     expect(p).toContain('mitte Harno ametlik hindamisskaala');
     expect(p).toContain('Ära leiuta vigu ega käsitle lubatud keelevariante vigadena');
-    expect(p).toContain('Ära anna ametlikku punktisummat');
+    expect(p).toContain('Ära anna ametlikku punktisummat ega ennusta, kas eksam õnnestub');
+    expect(p).toContain('Esialgne hinnang koos põhjendusega: kas tekst vastab B2-tasemele?');
     expect(p).not.toContain('vene keeles');
   });
 
