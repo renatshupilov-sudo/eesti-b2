@@ -1,0 +1,392 @@
+{
+  "id": "linn-maa-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: linn ja maa",
+    "ru": "Словосочетания B2: город и деревня"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "linn-ja-maa",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Maal on ühistransport sageli {{g1}} kättesaadav.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "halvasti"
+          ],
+          "options": [
+            "halb",
+            "halvasti",
+            "halvem",
+            "halvaks"
+          ],
+          "explanation": {
+            "et": "Omadussõna „kättesaadav“ ees on viisimäärsõna: halvasti kättesaadav. Halb ja halvem on omadussõnad, halvaks on saav kääne.",
+            "ru": "Перед прилагательным «kättesaadav» нужно наречие: halvasti kättesaadav. Halb, halvem — прилагательные, halvaks — транслатив."
+          },
+          "references": [
+            {
+              "sonaveeb": "halvasti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Talunik {{g2}} lehmi ja lambaid.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "peab"
+          ],
+          "options": [
+            "kannab",
+            "peab",
+            "teeb",
+            "paneb"
+          ],
+          "explanation": {
+            "et": "Loomi pidama = loomi kasvatama ja nende eest hoolitsema. Kandma, tegema ja panema seda tähendust ei anna.",
+            "ru": "Loomi pidama — держать скот. Kandma, tegema, panema такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Sügisel {{g3}} talunikud vilja.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "koristavad"
+          ],
+          "options": [
+            "pühivad",
+            "koristavad",
+            "värvivad",
+            "tühjendavad"
+          ],
+          "explanation": {
+            "et": "Vilja koristama = saaki põllult kokku korjama. Pühkima, värvima ja tühjendama ei sobi vilja kohta.",
+            "ru": "Vilja koristama — убирать урожай зерна. Pühkima, värvima, tühjendama к зерну не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "koristama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Kevadel künnab talunik {{g4}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "põldu"
+          ],
+          "options": [
+            "järve",
+            "põldu",
+            "metsa",
+            "teed"
+          ],
+          "explanation": {
+            "et": "Kündma käib maa kohta (põldu, aeda kündma; osastav). Järve, metsa ja teed ei künta.",
+            "ru": "Kündma — пахать землю (põldu, партитив). Озеро, лес и дорогу не пашут."
+          },
+          "references": [
+            {
+              "sonaveeb": "kündma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Paljudel linlastel on maal {{g5}}, kus nad veedavad suve.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "suvila"
+          ],
+          "options": [
+            "suvitus",
+            "suvila",
+            "suvitaja",
+            "suvilinn"
+          ],
+          "explanation": {
+            "et": "Suvila on suvemaja. Suvitus on suvepuhkus, suvitaja on inimene, suvilinn on linn, kus suvitatakse.",
+            "ru": "Suvila — дача, летний дом. Suvitus — летний отдых, suvitaja — отдыхающий, suvilinn — курортный город."
+          },
+          "references": [
+            {
+              "sonaveeb": "suvila"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Külakool {{g6}} õpilaste vähesuse tõttu.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "suleti"
+          ],
+          "options": [
+            "kustutati",
+            "suleti",
+            "keelati",
+            "peideti"
+          ],
+          "explanation": {
+            "et": "Kooli sulgema = selle tegevust lõpetama. Kustutama, keelama ja peitma selles lauses ei sobi (vrd kool kustutati registrist).",
+            "ru": "Kooli sulgema — закрыть школу. Kustutama, keelama, peitma в этом предложении не подходят (ср. kool kustutati registrist — школу исключили из реестра)."
+          },
+          "references": [
+            {
+              "sonaveeb": "sulgema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Maal on õhk {{g7}} kui linnas.",
+      "grammar": [
+        "vordlusastmed"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "puhtam"
+          ],
+          "options": [
+            "puhtaim",
+            "puhas",
+            "puhtam",
+            "puhtamalt"
+          ],
+          "explanation": {
+            "et": "Võrdluses „kui“-ga on keskvõrre: puhtam kui linnas. Puhtaim on ülivõrre, puhas algvõrre, puhtamalt määrsõna.",
+            "ru": "При сравнении с «kui» нужна сравнительная степень: puhtam kui linnas. Puhtaim — превосходная, puhas — положительная, puhtamalt — наречие."
+          },
+          "references": [
+            {
+              "sonaveeb": "puhas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Külas {{g8}} igal suvel külapäevi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "korraldatakse"
+          ],
+          "options": [
+            "kantakse",
+            "korraldatakse",
+            "hoitakse",
+            "viiakse"
+          ],
+          "explanation": {
+            "et": "Üritust, külapäevi või laata korraldama on tavaline ühend. Kandma, hoidma ja viima seda tähendust ei anna.",
+            "ru": "Külapäevi korraldama — устраивать дни деревни (сельский праздник). Kandma, hoidma, viima такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "korraldama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Endise tehase {{g9}} rajati uus park.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "kohale"
+          ],
+          "options": [
+            "kohta",
+            "kohalt",
+            "kohale",
+            "kohaks"
+          ],
+          "explanation": {
+            "et": "Rajama kuhu? → tehase kohale (alaleütlev). Kohalt = millegi kohalt ära, kohta (osastav) ja kohaks (saav) siia ei sobi.",
+            "ru": "Rajama куда? → tehase kohale (аллатив, на место завода). Kohalt — с места, kohta (партитив) и kohaks (транслатив) не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "koht"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Maapoe sulgemine {{g10}} külaelanikele suuri raskusi.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "põhjustas"
+          ],
+          "options": [
+            "kandis",
+            "põhjustas",
+            "tõstis",
+            "võttis"
+          ],
+          "explanation": {
+            "et": "Raskusi põhjustama on kindel ühend. Kandma, tõstma ja võtma ei sobi raskuste tekitamise kohta.",
+            "ru": "Raskusi põhjustama — вызывать трудности. Kandma, tõstma, võtma в этом значении не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "põhjustama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Vald {{g11}} külateede korrashoiu eest.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "vastutab"
+          ],
+          "options": [
+            "valitseb",
+            "vastutab",
+            "vaatab",
+            "valvab"
+          ],
+          "explanation": {
+            "et": "Millegi eest vastutama on tavaline ühend. Valitsema, vaatama ja valvama „eest“-konstruktsiooniga seda tähendust ei anna.",
+            "ru": "Vastutama (millegi eest) — отвечать за что-то. Valitsema, vaatama, valvama с «eest» такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastutama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Maainimesed on tuntud oma {{g12}} poolest.",
+      "grammar": [
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "abivalmiduse"
+          ],
+          "options": [
+            "abivalmis",
+            "abivalmiduse",
+            "abivalmidust",
+            "abivalmidusega"
+          ],
+          "explanation": {
+            "et": "Tagasõna „poolest“ nõuab omastavat: abivalmiduse poolest.",
+            "ru": "Послелог «poolest» требует генитива: abivalmiduse poolest."
+          },
+          "references": [
+            {
+              "sonaveeb": "poolest"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
