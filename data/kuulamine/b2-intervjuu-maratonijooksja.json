@@ -1,0 +1,216 @@
+{
+  "id": "b2-intervjuu-maratonijooksja",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Esimene maraton pärast neljakümnendat",
+    "ru": "Первый марафон после сорока"
+  },
+  "instruction": {
+    "et": "Kuula intervjuud harrastusjooksjaga. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud kuulamisharjutusega, mitte ametliku Harno eksamisalvestisega. Jaani lugu ei ole meditsiiniline soovitus.",
+    "ru": "Прослушайте интервью с бегуном-любителем. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. История Яана не является медицинской рекомендацией."
+  },
+  "skill": "kuulamine",
+  "topic": "tervis",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice by Claude (PC); GPT question/explanation revision. Independent review and human listening pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-maratonijooksja.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Ajakirjanik",
+      "B": "Jaan"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Jaan, te jooksite eelmisel nädalal oma esimese maratoni, kuigi alustasite jooksmisega alles neljakümne viie aastaselt. Mis teid selleni viis?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ausalt öeldes arst. Iga-aastasel tervisekontrollil selgus, et mu vererõhk on liiga kõrge ja kaalu on ka liiga palju. Arst ütles otse, et kui ma midagi ei muuda, pean varsti iga päev tablette võtma. See oli piisavalt hirmutav."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja te hakkasite kohe jooksma?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ei, esimesed kuud ma ainult kõndisin, iga õhtu pool tundi ümber järve. Jooksma hakkasin alles siis, kui kõndimine muutus liiga kergeks. Alguses suutsin joosta ainult paar minutit järjest, siis pidin jälle kõndima."
+      },
+      {
+        "speaker": "A",
+        "text": "Paljud alustajad loobuvad esimese kuu jooksul. Mis teid motiveeris?"
+      },
+      {
+        "speaker": "B",
+        "text": "Mul oli õnne, et sattusin kohalikku jooksuklubisse. Seal ei vaadatud kedagi viltu, kui ta oli aeglane. Kui sa tead, et neljapäeva õhtul ootavad sind teised, siis sa diivanile ei jää, isegi kui väljas sajab."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas te maratoniks valmistusite?"
+      },
+      {
+        "speaker": "B",
+        "text": "Klubi treener koostas mulle pooleaastase kava. Kõige olulisem oli mitte liiga kiiresti koormust tõsta. Kord ma ei kuulanud teda ja jooksin ühe nädalaga palju rohkem kui tavaliselt. Tulemuseks oli põlvevigastus ja kuu aega pausi."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas võistlus ise läks?"
+      },
+      {
+        "speaker": "B",
+        "text": "Esimesed kolmkümmend kilomeetrit läksid paremini, kui oskasin oodata. Siis algas see, mida jooksjad nimetavad seinaks: jalad olid nagu tinast ja iga samm tegi haiget. Viimastel kilomeetritel kõndisin vahepeal. Aga finišisse jõudsin ja aeg polnudki tähtis."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida te soovitaksite neile, kes mõtlevad jooksmisega alustamisele?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ärge võrrelge end teistega. Sotsiaalmeedias näeb ainult kiireid aegu ja ilusaid pilte. Võrrelge end sellega, kus te olite kuu aega tagasi. Ja kui võimalik, leidke endale seltskond."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "34cf73f627ba4c458cd1b39308c3129a18dcfd69721134da8e6c881bcfef4a92",
+    "generatedAt": "2026-12-07",
+    "audioSha256": "47bb565e60e6bef4d61730c942fc1acb741a68d3f8142a25e582fefaf22eb804",
+    "configSha256": "05905c5904b08e320ae6362a372a3fc50600d39c9438b1f3806326914945c597",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "47bb565e60e6bef4d61730c942fc1acb741a68d3f8142a25e582fefaf22eb804"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks hakkas Jaan rohkem liikuma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Arst juhtis tähelepanu tema terviseprobleemidele."
+        },
+        {
+          "id": "b",
+          "text": "Ta tahtis koos sõpradega võistlusteks valmistuda."
+        },
+        {
+          "id": "c",
+          "text": "Ta soovis täita ammuse unistuse joosta maratoni."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Arst juhtis tähelepanu kõrgele vererõhule ja liigsele kehakaalule ning hoiatas, et muutusteta võib Jaan vajada igapäevaseid ravimeid. Sõprade kutset ega varasemat maratoniunistust ta alustamise põhjusena ei nimeta.",
+        "ru": "Врач обратил внимание на высокое давление и лишний вес и предупредил, что без изменений Яану могут понадобиться ежедневные лекарства. Приглашение друзей или давняя мечта о марафоне не названы причиной начала занятий."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas Jaan esimestel kuudel treenis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta vaheldas algusest peale jooksmist ja kõndimist."
+        },
+        {
+          "id": "b",
+          "text": "Ta käis jooksuklubis treenimas."
+        },
+        {
+          "id": "c",
+          "text": "Ta käis õhtuti pool tundi ümber järve jalutamas."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Jaan alustas õhtustest jalutuskäikudest ümber järve. Jooksmist ja kõndimist hakkas ta vaheldama hiljem; klubitreeninguid sel perioodil ta ei kirjelda.",
+        "ru": "Яан начал с вечерних прогулок вокруг озера. Чередовать бег и ходьбу он начал позже; о тренировках в клубе в этот период не говорится."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks aitas jooksuklubi Jaanil treenimist jätkata?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Treener jälgis tema iseseisvaid treeninguid."
+        },
+        {
+          "id": "b",
+          "text": "Koos teistega oli tal kergem end motiveerida."
+        },
+        {
+          "id": "c",
+          "text": "Klubi pakkus võimalust võistelda."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Klubis ei halvustatud aeglasi jooksjaid ning teadmine, et teised teda ootavad, aitas Jaanil ka halva ilmaga trenni minna. Treeneri pidevat järelevalvet ega võistlustel osalemise võimalust ta siin põhjuseks ei too.",
+        "ru": "В клубе не осуждали медленных бегунов, а знание, что другие его ждут, помогало Яану идти на тренировку даже в плохую погоду. Постоянный контроль тренера и возможность участия в соревнованиях здесь не названы причиной."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mis juhtus, kui Jaan treeneri nõu ei kuulanud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vigastuse tõttu pidi ta treeningutes pausi tegema."
+        },
+        {
+          "id": "b",
+          "text": "Ta pidi treeningukava ajapuuduse tõttu muutma."
+        },
+        {
+          "id": "c",
+          "text": "Ta kaotas huvi jooksuklubis käimise vastu."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Jaan suurendas koormust liiga kiiresti, vigastas põlve ja pidas kuu aega pausi. Ta ei räägi ajapuudusest ega huvi kaotamisest.",
+        "ru": "Яан слишком быстро увеличил нагрузку, травмировал колено и сделал перерыв на месяц. О нехватке времени или потере интереса он не говорит."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida soovitab Jaan alustajatele?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seada endale teiste jooksjate tulemuste põhjal eesmärk."
+        },
+        {
+          "id": "b",
+          "text": "Valida treeninguteks võimalikult suur seltskond."
+        },
+        {
+          "id": "c",
+          "text": "Võrrelda oma praegust jooksutaset varasemaga."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Jaan soovitab jälgida enda arengut võrreldes kuu aja taguse tasemega, mitte teiste jooksjate tulemusi. Seltskonna leidmist ta soovitab, kuid ei soovita tingimata suurt seltskonda.",
+        "ru": "Яан советует следить за собственным прогрессом по сравнению с уровнем месяц назад, а не за результатами других бегунов. Он рекомендует найти компанию, но не советует искать обязательно большую компанию."
+      }
+    }
+  ]
+}
