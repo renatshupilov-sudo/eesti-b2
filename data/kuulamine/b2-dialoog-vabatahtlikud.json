@@ -1,14 +1,14 @@
 {
   "id": "b2-dialoog-vabatahtlikud",
-  "version": 4,
+  "version": 5,
   "type": "true-false",
   "title": {
     "et": "Vabatahtlikud kogukonnaaias",
     "ru": "Волонтёры в общественном саду"
   },
   "instruction": {
-    "et": "Kuula vestlust ja otsusta, kas väited on õiged või valed. Harjutamisel kuula kaks korda.",
-    "ru": "Прослушайте беседу и определите, верны ли утверждения. Для тренировки слушайте дважды."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud õppetekst sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленный учебный текст с синтетическими голосами, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-vabatahtlikud.mp3",
@@ -112,7 +112,7 @@
           "answer": false,
           "explanation": {
             "et": "Kuuldud tekst: „Aed on avatud kõigile piirkonna elanikele, mitte ainult neile, kellel on varasem aianduskogemus.“ Varasem kogemus ei ole osalemise tingimus.",
-            "ru": "Текст записи: «Aed on avatud kõigile piirkonna elanikele, mitte ainult neile, kellel on varasem aianduskogemus.» Предыдущий опыт садоводства не является условием участия."
+            "ru": "Предыдущий опыт садоводства не является условием участия."
           }
         },
         {
@@ -121,7 +121,7 @@
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Krunt kuulub linnale, kuid aia igapäevast tegevust korraldab kohalik mittetulundusühing.“ Maa omanik ja tegevuse korraldaja on eri osapooled.",
-            "ru": "Текст записи: «Krunt kuulub linnale, kuid aia igapäevast tegevust korraldab kohalik mittetulundusühing.» Владелец участка — город, а повседневной работой занимается местная некоммерческая организация."
+            "ru": "Владелец участка — город, а повседневной работой занимается местная некоммерческая организация."
           }
         },
         {
@@ -130,7 +130,7 @@
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Linn lubas maad kasutada kolmeks aastaks.“ Kasutusperiood on kolm aastat.",
-            "ru": "Текст записи: «Linn lubas maad kasutada kolmeks aastaks.» Участком разрешено пользоваться три года."
+            "ru": "Участком разрешено пользоваться три года."
           }
         },
         {
@@ -139,7 +139,7 @@
           "answer": false,
           "explanation": {
             "et": "Kuuldud tekst: „Osa peenraid on ühised, osa jagatakse hooajaks peredele.“ Peredele jagatavad peenrad moodustavad vaid osa aiast.",
-            "ru": "Текст записи: «Osa peenraid on ühised, osa jagatakse hooajaks peredele.» Только часть грядок выделяется семьям, остальные общие."
+            "ru": "Только часть грядок выделяется семьям, остальные общие."
           }
         },
         {
@@ -148,16 +148,16 @@
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Ühiste peenarde juures saab aga kaasa lüüa ka ilma eelneva registreerimiseta.“ Avaldust on vaja isikliku peenra taotlemiseks, mitte ühiste tööde tegemiseks.",
-            "ru": "Текст записи: «Ühiste peenarde juures saab aga kaasa lüüa ka ilma eelneva registreerimiseta.» Заявление требуется для получения личной грядки, а не для участия в общих работах."
+            "ru": "Заявление требуется для получения личной грядки, а не для участия в общих работах."
           }
         },
         {
           "id": "s6",
-          "text": "Osa saagist antakse päevakeskusele.",
-          "answer": true,
+          "text": "Kogu ühiste peenarde saak jagatakse seal töötanud inimeste vahel.",
+          "answer": false,
           "explanation": {
-            "et": "Kuuldud tekst: „Saak jagatakse seal töötanud inimeste vahel ja osa viiakse kohaliku päevakeskuse kööki.“ Saaki jagatakse nii osalejatele kui ka päevakeskusele.",
-            "ru": "Текст записи: «Saak jagatakse seal töötanud inimeste vahel ja osa viiakse kohaliku päevakeskuse kööki.» Урожай распределяют между участниками, а часть передают в дневной центр."
+            "et": "Saak jagatakse osalejate vahel, kuid osa viiakse kohaliku päevakeskuse kööki.",
+            "ru": "Урожай распределяют между участниками, но часть передают на кухню местного дневного центра."
           }
         },
         {
@@ -166,16 +166,16 @@
           "answer": false,
           "explanation": {
             "et": "Kuuldud tekst: „Tööriistad olid kohapeal olemas, nii et ma ei pidanud midagi ostma.“ Vabatahtlik sai kasutada kohapealseid vahendeid.",
-            "ru": "Текст записи: «Tööriistad olid kohapeal olemas, nii et ma ei pidanud midagi ostma.» Волонтёр мог воспользоваться инструментами, имевшимися на месте."
+            "ru": "Волонтёр мог воспользоваться инструментами, имевшимися на месте."
           }
         },
         {
           "id": "s8",
-          "text": "Osalemiseks on kehtestatud ühesugune kohustuslik tööajanorm.",
+          "text": "Kõigilt osalejatelt nõutakse kindlat arvu töötunde.",
           "answer": false,
           "explanation": {
-            "et": "Kuuldud tekst: „Me ei nõua kõigilt kindlat tundide arvu, sest inimestel on erinevad võimalused.“ Töömaht sõltub inimese võimalustest, mitte ühisest tunninormist.",
-            "ru": "Текст записи: «Me ei nõua kõigilt kindlat tundide arvu, sest inimestel on erinevad võimalused.» Объём участия зависит от возможностей человека, а не от единой нормы часов."
+            "et": "Koordinaator ütleb, et kindlat tundide arvu kõigilt ei nõuta, sest osalejate võimalused on erinevad.",
+            "ru": "Координатор объясняет, что фиксированного количества часов от всех не требуют: возможности участников различаются."
           }
         },
         {
@@ -184,16 +184,16 @@
           "answer": true,
           "explanation": {
             "et": "Kuuldud tekst: „Talvel ma aias ei tööta, kuid osalen seemnete vahetamise õhtutel.“ Talvine tegevus toimub ka väljaspool aeda.",
-            "ru": "Текст записи: «Talvel ma aias ei tööta, kuid osalen seemnete vahetamise õhtutel.» Зимой деятельность продолжается и за пределами сада."
+            "ru": "Зимой деятельность продолжается и за пределами сада."
           }
         },
         {
           "id": "s10",
-          "text": "Õhtuseid üritusi lubatakse korraldada ka pärast kella üheksat.",
-          "answer": false,
+          "text": "Naabrite mure tõttu lepiti kokku õhtuste ürituste ajaline piirang.",
+          "answer": true,
           "explanation": {
-            "et": "Kuuldud tekst: „Leppisime kokku, et pärast kella üheksat õhtul üritusi ei korraldata.“ Naabrite müra pärast tekkinud mure tõttu piirati ürituste aega.",
-            "ru": "Текст записи: «Leppisime kokku, et pärast kella üheksat õhtul üritusi ei korraldata.» Из-за опасений соседей по поводу шума время мероприятий ограничили."
+            "et": "Naabrid kartsid õhtust müra, seetõttu lepiti kokku, et pärast kella üheksat õhtul üritusi ei korraldata.",
+            "ru": "Соседи опасались вечернего шума, поэтому договорились не проводить мероприятия после девяти вечера."
           }
         },
         {
@@ -202,16 +202,16 @@
           "answer": false,
           "explanation": {
             "et": "Kuuldud tekst: „Selleks taotleme toetust, kuid rahastamisotsust veel ei ole.“ Toetust alles taotletakse.",
-            "ru": "Текст записи: «Selleks taotleme toetust, kuid rahastamisotsust veel ei ole.» Финансирование ещё только запрашивается."
+            "ru": "Финансирование ещё только запрашивается."
           }
         },
         {
           "id": "s12",
-          "text": "Enne uute tegevuste kavandamist soovitakse külastajate arvamust kuulda.",
+          "text": "Enne uute tegevuste üle otsustamist soovitakse koguda külastajate arvamusi.",
           "answer": true,
           "explanation": {
-            "et": "Kuuldud tekst: „Samuti tahame koguda külastajate arvamusi, enne kui otsustame uute tegevuste üle.“ Külastajate tagasisidet soovitakse enne uute tegevuste valimist.",
-            "ru": "Текст записи: «Samuti tahame koguda külastajate arvamusi, enne kui otsustame uute tegevuste üle.» Отзывы посетителей хотят собрать до принятия решения о новых мероприятиях."
+            "et": "Koordinaator tahab koguda külastajate tagasisidet enne uute tegevuste valimist.",
+            "ru": "Координатор хочет собрать отзывы посетителей до выбора новых мероприятий."
           }
         }
       ]
