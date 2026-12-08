@@ -24,6 +24,8 @@ export const et = {
     writingNoScore: 'Automaatset hinnet ei anta. Pärast esitamist saad oma teksti ise kontrollida.',
     writingSample: 'Autori näidistekst (mitte ametlik vastus)',
     writingHistory: 'Kirjutamise proovieksami katsed',
+    writingRecoverNote: 'Salvestatud kirjutamiskatset ei saa taastada. Ülesanded võivad olla muutunud või andmed vigased. Uut katset alustades säilitatakse vana mustand varukoopiana, mille saad seadetes eksportida.',
+    writingRecoverConfirm: 'Kas säilitada vana mustand varukoopiana ja alustada uut kirjutamiskatset?',
     listeningPlayback: 'B2-eksamil kõlavad lühitekstid üks kord ning ülesanded 2–4 kaks korda. Harjutamisel saad heli ise juhtida.',
     listeningTitle: 'Kuulamise proovieksam',
     listeningIntro: '40 minutit, neli ülesannet, {count} küsimust (HARNO näidises 31). Aeg jätkub ka lehe sulgemisel.',
