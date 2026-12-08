@@ -46,8 +46,8 @@
             "tähelepanu"
           ],
           "options": [
-            "tähelepanu",
             "vastutust",
+            "tähelepanu",
             "tagasisidet",
             "ettepanekut"
           ],
@@ -66,9 +66,9 @@
           ],
           "options": [
             "andmetesse",
-            "andmetest",
             "andmetega",
-            "andmetele"
+            "andmetele",
+            "andmetest"
           ],
           "grammar": [
             "rektsioon"
@@ -84,9 +84,9 @@
             "kehtestada"
           ],
           "options": [
+            "kehtestada",
             "tühistada",
             "edastada",
-            "kehtestada",
             "loobuda"
           ],
           "grammar": [
@@ -111,8 +111,8 @@
           "options": [
             "Selleks et",
             "Niipea kui",
-            "Kuna",
-            "Kuigi"
+            "Kuigi",
+            "Kuna"
           ],
           "grammar": [
             "sidesonad"
@@ -175,8 +175,8 @@
           "options": [
             "Teisisõnu",
             "Vastasel juhul",
-            "Seetõttu",
-            "Näiteks"
+            "Näiteks",
+            "Seetõttu"
           ],
           "grammar": [
             "sidesonad"
@@ -194,8 +194,8 @@
           "options": [
             "tagasi",
             "vastu",
-            "kasutusse",
-            "arvesse"
+            "arvesse",
+            "kasutusse"
           ],
           "grammar": [
             "pusiuhendid"
@@ -211,9 +211,9 @@
             "tellima"
           ],
           "options": [
-            "tellima",
             "tellida",
             "tellinud",
+            "tellima",
             "tellides"
           ],
           "grammar": [
@@ -236,8 +236,8 @@
             "Siiski"
           ],
           "options": [
-            "Seetõttu",
             "Siiski",
+            "Seetõttu",
             "Järelikult",
             "Näiteks"
           ],
@@ -256,8 +256,8 @@
           ],
           "options": [
             "jagama",
-            "jaganud",
             "jagada",
+            "jaganud",
             "jagades"
           ],
           "grammar": [
