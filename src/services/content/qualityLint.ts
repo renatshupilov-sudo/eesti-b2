@@ -20,7 +20,7 @@ const words = (s: string) => lower(s).match(/[\p{L}\p{M}-]+/gu) ?? [];
 const NOT_INFINITIVE = new Set([
   'seda', 'teda', 'mida', 'keda', 'neid', 'sama', 'ema', 'oma', 'tema', 'enda', 'meda', 'midagi',
   'ilma', 'summa', 'teema', 'kooma', 'probleema', 'skeema', 'dilemma', 'kinda', 'aeda', 'kõrda',
-  'pada', 'rida', 'rada', 'sada', 'kolmanda', 'teda', 'nõuda', 'vahenda', 'seista', 'pidada',
+  'pada', 'rida', 'aasta', 'kasta', 'rada', 'sada', 'kolmanda', 'teda', 'nõuda', 'vahenda', 'seista', 'pidada',
 ]);
 
 /** Q1: „tähendab [≤3 words] Xma/Xda/Xta“ where X… is an infinitive, not a noun. */
@@ -33,9 +33,11 @@ export function infinitiveAfterTahendama(text: string): string | null {
       // „tähendab, et …“ is fine.
       const after = sentence.slice(lower(sentence).indexOf(wi) + wi.length).trimStart();
       if (after.startsWith(',')) continue;
-      for (let j = i + 1; j <= Math.min(i + 4, w.length - 1); j++) {
-        const t = w[j] ?? '';
-        if (t.length >= 5 && /(ma|da|[sl]ta)$/.test(t) && !NOT_INFINITIVE.has(t)) return w.slice(i, j + 1).join(' ');
+      // Only the clause right after the verb: stop at , ; : ( so list items are not mixed up.
+      const clause = words(after.split(/[,;:(]/)[0] ?? '');
+      for (let j = 0; j < Math.min(4, clause.length); j++) {
+        const t = clause[j] ?? '';
+        if (t.length >= 5 && /(ma|da|[sl]ta)$/.test(t) && !NOT_INFINITIVE.has(t)) return [wi, ...clause.slice(0, j + 1)].join(' ');
         if (t === 'ja' || t === 'või' || t === 'ning') break;
       }
     }
