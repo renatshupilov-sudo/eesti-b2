@@ -50,9 +50,13 @@ export function ExamWritingPage() {
         if (!window.confirm(t.exam.writingRecoverConfirm)) return;
         preserveUnrestorableWriting(localStorage, BACKUP_KEY);
       }
+      // Commit the new attempt before exposing it in the UI.
+      saveWriting(s);
+      current.current = s;
+      setSession(s);
       setUnrestorable(false);
       setNow(s.startedAt);
-      persist(s);
+      setFailed(false);
     } catch { setFailed(true); }
   };
   const done = session !== null && session.submittedAt !== null;
