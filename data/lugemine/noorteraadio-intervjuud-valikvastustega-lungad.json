@@ -242,7 +242,7 @@
     },
     {
       "id": "p4",
-      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad lähtusid järgmise saate kavandamisel kuulajate {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte muuta saadete tegemist osalejate omavaheliseks {{g12}}.",
+      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad lähtusid järgmise saate kavandamisel kuulajate {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte muuta saadete tegemist osalejate omavaheliseks {{g12}} suurima kuulajaskonna pärast.",
       "gaps": [
         {
           "id": "g10",
