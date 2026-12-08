@@ -49,7 +49,7 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Nõudlust rahuldama tähendab pakkuda piisavalt kaupa või teenust, et ostjate vajadused saaksid täidetud. Hilinenud tarned näitavad puudujääki.",
+        "et": "Nõudlust rahuldama – pakkuma piisavalt kaupa või teenust, et ostjate vajadused saaksid täidetud. Hilinenud tarned näitavad puudujääki.",
         "ru": "Удовлетворять спрос — nõudlust rahuldama. Задержки поставок показывают, что производитель не справился со спросом."
       },
       "references": [
@@ -81,7 +81,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Eelarvest kinni pidama tähendab mitte kulutada rohkem, kui eelarves on ette nähtud.",
+        "et": "Eelarvest kinni pidama tähendab, et ei kulutata rohkem, kui eelarves on ette nähtud.",
         "ru": "Придерживаться утверждённого бюджета — eelarvest kinni pidama, то есть соблюдать предусмотренные расходы."
       },
       "references": [
@@ -113,7 +113,7 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Hinnatõusu pidurdama tähendab aeglustada hindade kasvamist. Konkurents võib hinnasurvet vähendada, ehkki hindu ei pruugi langetada.",
+        "et": "Hinnatõusu pidurdama – hindade kasvu aeglustama. Konkurents võib hinnasurvet vähendada, ehkki hindu ei pruugi langetada.",
         "ru": "Сдерживать рост цен — hinnatõusu pidurdama. Конкуренция может замедлить рост, не обязательно снижая цены."
       },
       "references": [
@@ -145,7 +145,7 @@
       ],
       "correct": "d",
       "explanation": {
-        "et": "Turuosa suurendama tähendab saavutada senisest suurema osa kogu turu müügist.",
+        "et": "Turuosa suurendama – saavutama senisest suurema osa kogu turu müügist.",
         "ru": "Увеличивать долю рынка — turuosa suurendama. Компания стремится привлечь больше клиентов конкурентов."
       },
       "references": [
@@ -209,7 +209,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Enda kanda võtma tähendab kohustuda ise millegi eest tasuma või vastutama. Siin jäävad lisakulud tellija maksta.",
+        "et": "Enda kanda võtma – kohustuma ise millegi eest tasuma või vastutama. Siin jäävad lisakulud tellija maksta.",
         "ru": "Взять на себя дополнительные расходы — lisakulud enda kanda võtma. Их должен оплатить заказчик."
       },
       "references": [
@@ -241,7 +241,7 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Võlga tasuma tähendab võlgnetavat summat tagasi maksma. Tähtajaks maksmata jätmisel lisandub viivis.",
+        "et": "Võlga tasuma – võlgnetavat summat tagasi maksma. Tähtajaks maksmata jätmisel lisandub viivis.",
         "ru": "Погасить долг — võlga tasuma. При просрочке начисляется пеня."
       },
       "references": [
@@ -273,7 +273,7 @@
       ],
       "correct": "d",
       "explanation": {
-        "et": "Riske hajutama tähendab jaotada tegevuse või investeeringud mitme võimaluse vahel, et ühe ebaõnnestumise mõju vähendada.",
+        "et": "Riske hajutama – jaotama tegevuse või investeeringud mitme võimaluse vahel, et ühe ebaõnnestumise mõju vähendada.",
         "ru": "Диверсифицировать риски — riske hajutama, распределяя вложения между разными направлениями."
       },
       "references": [

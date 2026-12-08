@@ -81,7 +81,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Survet avaldama tähendab püüda kedagi mõjutada, et ta oma käitumist või otsust muudaks. Siin valiti esialgu rahulikum läbirääkimiste tee.",
+        "et": "Survet avaldama – püüdma kedagi mõjutada, et ta oma käitumist või otsust muudaks. Siin valiti esialgu rahulikum läbirääkimiste tee.",
         "ru": "Оказывать давление — survet avaldama. В ситуации сначала выбрали переговоры вместо давления."
       },
       "references": [
@@ -177,7 +177,7 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Vastuväiteid kaaluma tähendab nende põhjendatust hindama, mitte neid automaatselt heaks kiitma või kõrvale jätma.",
+        "et": "Vastuväiteid kaaluma – nende põhjendatust hindama, mitte neid automaatselt heaks kiitma või kõrvale jätma.",
         "ru": "Тщательно рассмотреть возражения — vastuväiteid kaaluma; это не означает автоматически согласиться с ними."
       },
       "references": [
@@ -209,7 +209,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Vastutusala kindlaks määrama tähendab selgelt otsustada, mille eest iga osakond vastutab.",
+        "et": "Vastutusala kindlaks määrama – selgelt otsustama, mille eest iga osakond vastutab.",
         "ru": "Чётко определить зоны ответственности — vastutusala kindlaks määrama, чтобы избежать дублирования работы."
       },
       "references": [

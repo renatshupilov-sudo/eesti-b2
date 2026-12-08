@@ -231,7 +231,7 @@
             "liikumisviise"
           ],
           "explanation": {
-            "et": "Liikumisviise kombineerima tähendab kasutada ühel teekonnal eri liiki transporti; sõiduradade kombineerimine ei kirjelda auto ja trammi kasutamist.",
+            "et": "Liikumisviise kombineerima – kasutama ühel teekonnal eri liiki transporti; sõiduradade kombineerimine ei kirjelda auto ja trammi kasutamist.",
             "ru": "Liikumisviise kombineerima — сочетать разные способы передвижения в одной поездке; сочетание полос движения не описывает пересадку с автомобиля на трамвай."
           },
           "references": [
@@ -426,7 +426,7 @@
             "järgnema"
           ],
           "explanation": {
-            "et": "Teed andma tähendab lasta eesõigusega liiklejal takistamatult liikuda; järgnemine tähendab liikuda tema järel, mitte oodata tema möödumist.",
+            "et": "Teed andma – laskma eesõigusega liiklejal takistamatult liikuda; järgnemine tähendab tema järel liikumist, mitte tema möödumise ootamist.",
             "ru": "Teed andma — уступать дорогу, не препятствуя движению имеющего преимущество; järgnema означает следовать за ним, а не ждать, пока он проедет."
           },
           "references": [

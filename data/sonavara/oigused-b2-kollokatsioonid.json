@@ -47,7 +47,7 @@
             "pageda"
           ],
           "explanation": {
-            "et": "Lepingust taganema tähendab sõlmitud lepingust ühepoolselt loobuma (siin e-poe tingimustes ette nähtud korras). Hoiduma ja keelduma ei seostu lepinguga sel viisil, pagema tähendab ära jooksma.",
+            "et": "Lepingust taganema – sõlmitud lepingust ühepoolselt loobuma (siin e-poe tingimustes ette nähtud korras). Hoiduma ja keelduma ei seostu lepinguga sel viisil, pagema tähendab ärajooksmist.",
             "ru": "Lepingust taganema — отступиться от заключённого договора (здесь в порядке, предусмотренном условиями интернет-магазина). Hoiduma (воздерживаться), keelduma (отказываться от чего-то предложенного), pagema (бежать) здесь не подходят."
           },
           "references": [
@@ -164,7 +164,7 @@
             "kanda"
           ],
           "explanation": {
-            "et": "Trahvi määrama tähendab konkreetsele inimesele karistust otsustama. Kehtestama sobib reegli või maksu kohta, seadma ja kandma trahviga ei ühildu.",
+            "et": "Trahvi määrama – konkreetsele inimesele karistust otsustama. Kehtestama sobib reegli või maksu kohta, seadma ja kandma trahviga ei ühildu.",
             "ru": "Trahvi määrama — назначить штраф. Kehtestama (устанавливать правило), seadma, kandma здесь не подходят."
           },
           "references": [
@@ -281,7 +281,7 @@
             "otsustab"
           ],
           "explanation": {
-            "et": "Allkirjaga kinnitama tähendab ametlikult tõendama. Väitma ei ole allkirja kohta tavapärane, kahtlema ja otsustama on lause mõttega vastuolus.",
+            "et": "Allkirjaga kinnitama – ametlikult tõendama. Väitma ei ole allkirja kohta tavapärane, kahtlema ja otsustama on lause mõttega vastuolus.",
             "ru": "Allkirjaga kinnitama — подтвердить подписью. Väitma с подписью обычно не употребляется, а kahtlema (сомневаться) и otsustama противоречат смыслу предложения."
           },
           "references": [
@@ -320,7 +320,7 @@
             "käib"
           ],
           "explanation": {
-            "et": "Kasuks tulema tähendab kellelegi kasulik olema. Saama, jääma ja käima seda ühendit ei moodusta.",
+            "et": "Kasuks tulema – kellelegi kasulik olema. Saama, jääma ja käima seda ühendit ei moodusta.",
             "ru": "Kasuks tulema — идти на пользу. С saama, jääma, käima такого сочетания нет."
           },
           "references": [
@@ -398,7 +398,7 @@
             "pidama"
           ],
           "explanation": {
-            "et": "Juurdepääsu tagama tähendab seda kindlustama. Kandma, hoidma ja pidama juurdepääsuga ei ühildu.",
+            "et": "Juurdepääsu tagama – seda kindlustama. Kandma, hoidma ja pidama juurdepääsuga ei ühildu.",
             "ru": "Обеспечить доступ — juurdepääsu tagama. Kandma, hoidma, pidama здесь не подходят."
           },
           "references": [
@@ -437,7 +437,7 @@
             "katkestab"
           ],
           "explanation": {
-            "et": "Lepingutingimusi rikkuma tähendab neid mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist; katkestama sobib lepingu, mitte tingimuste kohta.",
+            "et": "Lepingutingimusi rikkuma – neid mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist; katkestama sobib lepingu, mitte tingimuste kohta.",
             "ru": "Tingimusi rikkuma — нарушать условия. Vigastama и lõhkuma — прежде всего физически повреждать, ломать; katkestama — прервать (договор), не условия."
           },
           "references": [

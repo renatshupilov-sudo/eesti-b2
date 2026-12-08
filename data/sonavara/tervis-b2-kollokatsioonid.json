@@ -36,7 +36,7 @@
             "sooritada"
           ],
           "explanation": {
-            "et": "Ravi määrama tähendab otsustama, millist ravi patsient vajab. Siin on konkreetse ravi määramine terviklik tulemus: sobiva ravi (täissihitis).",
+            "et": "Ravi määrama – otsustama, millist ravi patsient vajab. Siin on konkreetse ravi määramine terviklik tulemus: sobiva ravi (täissihitis).",
             "ru": "Ravi määrama — назначать лечение. Здесь речь о конкретном назначении как завершённом результате: sobiva ravi — полный объект."
           },
           "references": [
@@ -96,7 +96,7 @@
             "vahetama"
           ],
           "explanation": {
-            "et": "Retsepti välja kirjutama tähendab ravimi väljastamiseks retsepti koostama. Siin on retsepti täissihitis (omastav), sest jutt käib ühe retsepti valmimisest. Selle sõna omastava ja osastava vorm langevad kokku.",
+            "et": "Retsepti välja kirjutama – ravimi väljastamiseks retsepti koostama. Siin on retsepti täissihitis (omastav), sest jutt käib ühe retsepti valmimisest. Selle sõna omastava ja osastava vorm langevad kokku.",
             "ru": "Retsepti välja kirjutama — выписывать рецепт. Здесь retsepti — полный объект в генитиве: имеется в виду оформление одного рецепта. Формы генитива и партитива этого слова совпадают."
           },
           "references": [
@@ -126,7 +126,7 @@
             "anda"
           ],
           "explanation": {
-            "et": "Saatekirja andma tähendab patsiendi suunamiseks dokumenti väljastama. Konkreetse dokumendi väljastamisel sobib täissihitis saatekirja.",
+            "et": "Saatekirja andma – patsiendi suunamiseks dokumenti väljastama. Konkreetse dokumendi väljastamisel sobib täissihitis saatekirja.",
             "ru": "Saatekirja andma — выдавать направление. При выдаче конкретного документа уместен полный объект saatekirja."
           },
           "references": [
@@ -156,7 +156,7 @@
             "avaldama"
           ],
           "explanation": {
-            "et": "Tervisekontrolli läbima tähendab ettenähtud terviseuuringutel osalema ja need lõpule viima. Tervisekontrolli on siin täissihitis.",
+            "et": "Tervisekontrolli läbima – ettenähtud terviseuuringutel osalema ja need lõpule viima. Tervisekontrolli on siin täissihitis.",
             "ru": "Tervisekontrolli läbima — проходить медицинский осмотр. Здесь требуется пройти конкретный осмотр полностью, поэтому употреблён полный объект."
           },
           "references": [
@@ -186,7 +186,7 @@
             "registreerida"
           ],
           "explanation": {
-            "et": "Haigusi ennetama tähendab nende tekkimise ohtu vähendama. Üldise, kestva tegevuse korral on haigusi mitmuse osastavas.",
+            "et": "Haigusi ennetama – nende tekkimise ohtu vähendama. Üldise, kestva tegevuse korral on haigusi mitmuse osastavas.",
             "ru": "Haigusi ennetama — предотвращать заболевания. При общем, продолжительном действии haigusi стоит во множественном партитиве."
           },
           "references": [
@@ -216,7 +216,7 @@
             "loendada"
           ],
           "explanation": {
-            "et": "Sümptomeid leevendama tähendab haigusnähtude tugevust vähendama. Sümptomeid on mitmuse osastavas: eesmärk on vaevuste vähendamine, mitte nende täielik kõrvaldamine.",
+            "et": "Sümptomeid leevendama – haigusnähtude tugevust vähendama. Sümptomeid on mitmuse osastavas: eesmärk on vaevuste vähendamine, mitte nende täielik kõrvaldamine.",
             "ru": "Sümptomeid leevendama — облегчать симптомы. Множественный партитив обозначает уменьшение выраженности, а не обязательное полное устранение."
           },
           "references": [
@@ -306,7 +306,7 @@
             "registreerida"
           ],
           "explanation": {
-            "et": "Immuunsust tugevdama tähendab organismi kaitsevõimet parandama. Siin on jutt üldisest protsessist, mistõttu sobib osasihitis immuunsust.",
+            "et": "Immuunsust tugevdama – organismi kaitsevõimet parandama. Siin on jutt üldisest protsessist, mistõttu sobib osasihitis immuunsust.",
             "ru": "Immuunsust tugevdama — укреплять иммунитет. Речь об общем процессе, поэтому используется частичный объект immuunsust."
           },
           "references": [
@@ -336,7 +336,7 @@
             "sõlmida"
           ],
           "explanation": {
-            "et": "Vererõhku mõõtma tähendab vererõhu väärtust kindlaks tegema. Korduvalt tehtava mõõtmise puhul sobib osasihitis vererõhku.",
+            "et": "Vererõhku mõõtma – vererõhu väärtust kindlaks tegema. Korduvalt tehtava mõõtmise puhul sobib osasihitis vererõhku.",
             "ru": "Vererõhku mõõtma — измерять артериальное давление. При повторяющихся измерениях уместен партитив vererõhku."
           },
           "references": [
@@ -366,7 +366,7 @@
             "kontrollida"
           ],
           "explanation": {
-            "et": "Ravi tulemuslikkust kontrollima tähendab välja selgitama, kas ravi annab soovitud tulemuse. Siin on osasihitis tulemuslikkust, sest rõhk on kontrollimisel.",
+            "et": "Ravi tulemuslikkust kontrollima – välja selgitama, kas ravi annab soovitud tulemuse. Siin on osasihitis tulemuslikkust, sest rõhk on kontrollimisel.",
             "ru": "Ravi tulemuslikkust kontrollima — проверять эффективность лечения. Здесь акцент на процессе проверки, поэтому tulemuslikkust стоит в партитиве."
           },
           "references": [
