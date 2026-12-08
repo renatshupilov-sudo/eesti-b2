@@ -126,7 +126,7 @@
     },
     {
       "id": "i4",
-      "text": "Meie väljamõeldud reisikindlustuse tingimuste järgi ei pea reisija teatud ootamatuid ravikulusid ise tasuma: need {{g4}} kindlustusandja.",
+      "text": "Selle harjutuse näites ei pea reisija kindlustuslepingu järgi teatud ootamatuid ravikulusid ise tasuma: need {{g4}} kindlustusandja.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -189,7 +189,7 @@
     },
     {
       "id": "i6",
-      "text": "Meie rong hilineb sageli. Jätame järgmise rongi peale ümberistumiseks sõiduplaani vähemalt pooletunnise {{g6}}, et väike hilinemine kogu reisi ei rikuks.",
+      "text": "Meie rong hilineb sageli. Jätame seetõttu reisiplaanis järgmisele rongile ümberistumiseks vähemalt pooletunnise {{g6}}, et väike hilinemine kogu reisi ei rikuks.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -282,7 +282,7 @@
     },
     {
       "id": "i9",
-      "text": "Kuna matkarada oli üleujutuse tõttu suletud, tuli esialgsest marsruudist {{g9}} ja otsida sihtkohta jõudmiseks teine tee.",
+      "text": "Üleujutuse tõttu ei olnud esialgset marsruuti enam võimalik kasutada. Tuli sellest {{g9}} ja kavandada täiesti uus teekond.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -299,8 +299,8 @@
             "aru saada"
           ],
           "explanation": {
-            "et": "Loobuma millestki tähendab, et otsustatakse millestki ära öelda või seda enam mitte kasutada. Siin jäetakse algne plaan kõrvale. Lähtuma tähendab võtta midagi aluseks, kinni pidama järgima ja aru saama mõistma. Suletud rada ja vajadus leida teine tee viitavad algsest marsruudist loobumisele.",
-            "ru": "Loobuma millestki — отказаться от чего-либо, здесь от первоначального маршрута. Lähtuma — исходить из чего-либо, kinni pidama — придерживаться, aru saama — понимать. Закрытая тропа и необходимость искать другой путь указывают на отказ от исходного маршрута."
+            "et": "Loobuma millestki tähendab, et otsustatakse millestki ära öelda või seda enam mitte kasutada. Lähtuma tähendab võtta midagi aluseks, kinni pidama järgima ja aru saama mõistma. Kuna algset marsruuti enam kasutada ei saa ja kavandatakse täiesti uus teekond, tuleb sellest loobuda.",
+            "ru": "Loobuma millestki — отказаться от чего-либо. Lähtuma — исходить из чего-либо, kinni pidama — придерживаться, aru saama — понимать. Первоначальный маршрут больше нельзя использовать, поэтому от него отказываются и составляют совершенно новый."
           },
           "references": [
             {
@@ -378,7 +378,7 @@
     },
     {
       "id": "i12",
-      "text": "Mõni reisirühma liige ei suuda pikalt jalgsi käia. Seetõttu tuleb päevakava nende vajadustega {{g12}}: näiteks lühendada jalutuskäike ja lisada puhkepause.",
+      "text": "Osa reisirühma liikmeid ei saa pikalt jalgsi käia. Seetõttu tuleb päevakava nende vajadustega {{g12}}: näiteks lühendada jalutuskäike ja lisada puhkepause.",
       "grammar": [
         "pusiuhendid"
       ],
