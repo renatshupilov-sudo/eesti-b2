@@ -1,5 +1,6 @@
 import { SynthListening } from '../components/SynthListening';
-import { duration, type ExamMode } from '../services/exam/session';
+import { BACKUP_KEY } from '../services/storage/storage';
+import { duration, sessionKey, preserveUnrestorableSession, type ExamMode } from '../services/exam/session';
 import { useEffect, useRef, useState, type ComponentType } from 'react';
 import { useAppState } from '../hooks/useAppState';
 import { assemble } from '../services/exam/session';
@@ -19,6 +20,9 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
   const current = useRef(session);
   const [now, setNow] = useState(Date.now);
   const [failed, setFailed] = useState(false);
+  const [unrestorable, setUnrestorable] = useState(() => {
+    try { return session === null && localStorage.getItem(sessionKey(mode)) !== null; } catch { return false; }
+  });
   function persist(next: ExamSession) {
     current.current = next;
     setSession(next);
@@ -51,6 +55,11 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
       const history = examHistory(mode).flatMap(r => r.taskIds ? [{ startedAt: r.startedAt, taskIds: r.taskIds }] : []);
       const previous = current.current?.tasks.map(e => e.id) ?? [];
       const s = start(exercises, Date.now(), previous, mode, history);
+      if (current.current === null && localStorage.getItem(sessionKey(mode)) !== null) {
+        if (!window.confirm(t.exam.recoverConfirm)) return;
+        preserveUnrestorableSession(localStorage, mode, BACKUP_KEY);
+      }
+      setUnrestorable(false);
       setNow(s.startedAt);
       persist(s);
     } catch {
@@ -67,6 +76,7 @@ export function ExamPage({ mode = 'lugemine' }: { mode?: ExamMode }) {
     <p>{t.exam.note}</p>
     {mode === 'kuulamine' && <p>{t.exam.listeningPlayback}</p>}
     {failed && <p role="alert">{t.exam.error}</p>}
+    {unrestorable && !session && <p role="alert">{t.exam.recoverNote}</p>}
     {!session ? <Button onClick={begin}>{t.exam.start}</Button> : <>
       <div className="sticky top-14 z-20 rounded-lg bg-white p-3 shadow dark:bg-slate-900">
         <span>{t.exam.time}: </span><span data-testid="exam-timer">{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</span>
