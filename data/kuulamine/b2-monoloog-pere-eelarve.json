@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-pere-eelarve.mp3",
@@ -65,7 +65,10 @@
     "scriptSha256": "32f50608d77d0e258cba8188c47060c4d3a529192a03949208cca8d4dfb47acc",
     "generatedAt": "2026-12-08",
     "audioSha256": "6b71914b5ace3f3f12f9d2bcc069bddcd3908d05a7445fce7d6591ef6dded0cf",
-    "configSha256": "7f89848f31bc0ee906483d27c5425edcbd8d7f4216bc76b7af37e09fd01c18b9"
+    "configSha256": "7f89848f31bc0ee906483d27c5425edcbd8d7f4216bc76b7af37e09fd01c18b9",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "6b71914b5ace3f3f12f9d2bcc069bddcd3908d05a7445fce7d6591ef6dded0cf"
   },
   "items": [
     {

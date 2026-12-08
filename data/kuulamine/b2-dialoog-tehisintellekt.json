@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-tehisintellekt.mp3",
@@ -87,7 +87,10 @@
     "scriptSha256": "25d84aa04228bd924b265da697b23e1e9f95e3547107b7f228ff565125707d0f",
     "generatedAt": "2026-12-08",
     "audioSha256": "33f2f44c8188a132db9afdadac2bc0ad9df32a88a91eb3293ded6d3542ba7e0c",
-    "configSha256": "e6ee20bb0efed653ba27b02a53ca8a432f64df9ee3d9edbc856962cf37e0b91a"
+    "configSha256": "e6ee20bb0efed653ba27b02a53ca8a432f64df9ee3d9edbc856962cf37e0b91a",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "33f2f44c8188a132db9afdadac2bc0ad9df32a88a91eb3293ded6d3542ba7e0c"
   },
   "items": [
     {
