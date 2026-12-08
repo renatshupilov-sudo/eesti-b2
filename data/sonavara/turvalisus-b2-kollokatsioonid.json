@@ -186,7 +186,7 @@
     },
     {
       "id": "i6",
-      "text": "Pangatöötajaks esinevad telefonipetturid püüavad inimestelt pangaandmeid välja {{g6}}.",
+      "text": "Pangatöötajatena esinevad telefonipetturid püüavad inimestelt pangaandmeid välja {{g6}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -203,7 +203,7 @@
             "panna"
           ],
           "explanation": {
-            "et": "Välja meelitama = kavalusega kelleltki midagi kätte saama; petturid esinevad pangatöötajana. Välja kutsuma, välja saatma ja välja panema ei tähenda kavalusega kättesaamist.",
+            "et": "Välja meelitama = kavalusega kelleltki midagi kätte saama; petturid esinevad pangatöötajatena. Välja kutsuma, välja saatma ja välja panema ei tähenda kavalusega kättesaamist.",
             "ru": "Välja meelitama — выманить хитростью; мошенники выдают себя за сотрудников банка. Välja kutsuma, välja saatma, välja panema не означают «получить хитростью»."
           },
           "references": [

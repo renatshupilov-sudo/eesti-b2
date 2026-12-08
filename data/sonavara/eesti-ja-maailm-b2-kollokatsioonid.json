@@ -123,7 +123,7 @@
     },
     {
       "id": "i4",
-      "text": "Välismaal elavad Eesti kodanikud saavad Riigikogu valimistel hääletada välisesinduses, {{g4}} teel või elektrooniliselt.",
+      "text": "Kuna sugulane elab välismaal, saatis ta meile allkirjastatud volikirja {{g4}} teel.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -170,8 +170,8 @@
             "astusid"
           ],
           "explanation": {
-            "et": "Jõusse astuma = kehtima hakkama (ka jõustuma). Võtma, pidama ja viima ei moodusta sõnaga „jõusse“ püsiühendit.",
-            "ru": "Jõusse astuma — вступить в силу (также jõustuma). Võtma, pidama и viima не образуют со словом «jõusse» устойчивого сочетания."
+            "et": "Jõusse astuma = kehtima hakkama (ka jõustuma). Lauses hakkavad sanktsioonid ise kehtima. Ühendid „jõusse võtma“, „jõusse pidama“ ja „jõusse viima“ ei ole tavakeeles kasutusel. Kui keegi paneb midagi kehtima, öeldakse jõustama: valitsus jõustas sanktsioonid.",
+            "ru": "Jõusse astuma — вступить в силу (также jõustuma). В предложении санкции сами начинают действовать. Сочетания «jõusse võtma», «jõusse pidama» и «jõusse viima» в обычном языке не используются. Если кто-то вводит что-то в действие, говорят jõustama: valitsus jõustas sanktsioonid."
           },
           "references": [
             {

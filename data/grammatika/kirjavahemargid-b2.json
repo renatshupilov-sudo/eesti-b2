@@ -230,7 +230,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta lubas, et helistab, ja et saadab dokumendid."
+          "text": "Ta lubas, et helistab, ja saadab dokumendid."
         },
         {
           "id": "b",
@@ -243,8 +243,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kontekstis öeldakse, et lubadus käis mõlema tegevuse kohta. „Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda. Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“ Ka samaliigilisi et-lauseid ühendava „ja“ ette koma ei panda (…, et helistab ja et saadab …).",
-        "ru": "В контексте сказано, что обещание касалось обоих действий. Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна. Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.» Перед «ja», соединяющим однородные придаточные с et, запятая тоже не ставится (…, et helistab ja et saadab …)."
+        "et": "Kontekstis öeldakse, et lubadus käis mõlema tegevuse kohta. „Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda (a on vale). Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“ Et-lause ette käib koma (b on vale).",
+        "ru": "В контексте сказано, что обещание касалось обоих действий. Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна (вариант a неверен). Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.» Перед придаточным с et запятая ставится (вариант b неверен)."
       },
       "references": [
         {
