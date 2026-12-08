@@ -2,7 +2,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import { cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { AppStateProvider } from '../../src/hooks/useAppState';
 import { App } from '../../src/App';
-import { findMissingCommas, runWritingChecks } from '../../src/services/content/writingCheck';
+import { findMissingCommas, runTaskChecks, runWritingChecks } from '../../src/services/content/writingCheck';
 import { writingSamples } from '../../src/services/exam/writingSamples';
 import { writingTasks } from '../../src/services/content/writingTasks';
 
@@ -64,5 +64,37 @@ describe('writing auto-check (pattern hints)', () => {
     expect(screen.getByTestId('writing-autocheck-summary').textContent).toMatch(/Vihjeid: \d+/);
     expect(screen.getByTestId('autocheck-register-formal').getAttribute('data-ok')).toBe('false');
     expect(screen.getByTestId('autocheck-greeting').getAttribute('data-ok')).toBe('true');
+    expect(screen.getByTestId('autocheck-point-1').getAttribute('data-ok')).toBe('true');
+    expect(screen.getByTestId('autocheck-point-4').getAttribute('data-ok')).toBe('false');
+  });
+});
+
+describe('writing auto-check: task points and table figures (stage 2)', () => {
+  it('every task has point keywords and every author sample covers all points and the period', () => {
+    for (const t of writingTasks) {
+      expect(t.pointKeys?.length, t.id).toBe(t.points.length);
+      const sample = writingSamples[t.id];
+      if (!sample) continue;
+      const r = runTaskChecks(t, sample);
+      expect(r.points.every(Boolean), t.id).toBe(true);
+      if (t.data) {
+        expect(r.figures?.ok, t.id).toBe(true);
+        expect(r.missingSeries, t.id).toEqual([]);
+      }
+    }
+  });
+
+  it('flags uncovered points, few figures and a missing period in a thin summary', () => {
+    const t = writingTasks.find((w) => w.id === 'kokkuvote-toole-liikumine')!;
+    const r = runTaskChecks(t, 'Inimesed käivad tööl. Mõned sõidavad autoga ja mõned rattaga 2016.');
+    expect(r.points.filter((x) => !x).length).toBeGreaterThanOrEqual(3);
+    expect(r.figures?.ok).toBe(false);
+    expect(r.missingSeries).toEqual(['2026']);
+  });
+
+  it('counts figures written as words ("kaheksa protsendipunkti")', () => {
+    const t = writingTasks.find((w) => w.id === 'kokkuvote-toole-liikumine')!;
+    const r = runTaskChecks(t, 'Autoga sõitjaid oli 54 ja hiljem 46 protsenti, vahe on kaheksa protsendipunkti. Rattaga sõitis viis ja siis kümme protsenti.');
+    expect(r.figures?.mentioned).toBeGreaterThanOrEqual(4);
   });
 });

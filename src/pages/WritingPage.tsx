@@ -4,7 +4,7 @@ import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt } from '../i18n';
 import { countWords, criteriaFor, getWritingTask, wordBand, type WritingTask } from '../services/content/writingTasks';
 import { buildFeedbackPrompt } from '../services/content/writingFeedbackPrompt';
-import { runWritingChecks, type CheckResult } from '../services/content/writingCheck';
+import { runTaskChecks, runWritingChecks, type CheckResult, type TaskCheck } from '../services/content/writingCheck';
 import { clearDrafts, deleteDraft, loadDrafts, saveDraft } from '../services/storage/writingDrafts';
 import type { StorageSource } from '../services/storage/storage';
 import { Badge, Card, PageTitle, cx } from '../components/ui';
@@ -64,7 +64,12 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
   const [copied, setCopied] = useState(false);
   const [promptCopied, setPromptCopied] = useState(false);
   const [checks, setChecks] = useState<CheckResult[] | null>(null);
-  const runChecks = () => setChecks(runWritingChecks(task.kind, text, [task.title.et, task.situation, ...task.points].join(' ')));
+  const [taskCheck, setTaskCheck] = useState<TaskCheck | null>(null);
+  const runChecks = () => {
+    setChecks(runWritingChecks(task.kind, text, [task.title.et, task.situation, ...task.points].join(' ')));
+    setTaskCheck(runTaskChecks(task, text));
+  };
+  const taskHints = taskCheck ? taskCheck.points.filter((x) => !x).length + (taskCheck.figures && !taskCheck.figures.ok ? 1 : 0) + (taskCheck.missingSeries?.length ? 1 : 0) : 0;
   const first = useRef(true);
 
   useEffect(() => {
@@ -187,7 +192,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
           spellCheck={false}
           rows={14}
           value={text}
-          onChange={(e) => { setText(e.target.value); setChecks(null); }}
+          onChange={(e) => { setText(e.target.value); setChecks(null); setTaskCheck(null); }}
           className="w-full rounded-lg border-2 border-slate-300 bg-white p-3 text-lg leading-relaxed dark:border-slate-600 dark:bg-slate-900"
         />
         <p aria-live="polite" data-testid="writing-count" className={cx('font-medium', lengthState === 'ok' ? 'text-green-700 dark:text-green-400' : 'text-slate-700 dark:text-slate-300')}>
@@ -223,7 +228,29 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
         </button>
         {checks && (
           <div aria-live="polite">
-            <p className="font-semibold" data-testid="writing-autocheck-summary">{fmt(t.writing.autoCheck.summary, { n: checks.filter((c) => !c.ok).length })}</p>
+            <p className="font-semibold" data-testid="writing-autocheck-summary">{fmt(t.writing.autoCheck.summary, { n: checks.filter((c) => !c.ok).length + taskHints })}</p>
+            {taskCheck && (
+              <div className="mt-2" data-testid="autocheck-points">
+                <h3 className="font-semibold">{t.writing.autoCheck.pointsTitle}</h3>
+                <ol className="mt-1 space-y-1">
+                  {task.points.map((p, i) => (
+                    <li key={p} className="flex gap-2" data-testid={`autocheck-point-${i + 1}`} data-ok={taskCheck.points[i]}>
+                      <span aria-hidden="true" className={taskCheck.points[i] ? 'text-green-700 dark:text-green-400' : 'text-amber-700 dark:text-amber-400'}>{taskCheck.points[i] ? '✓' : '!'}</span>
+                      <span><span lang="et">{i + 1}. {p}</span> <span className="text-sm text-slate-600 dark:text-slate-400">({taskCheck.points[i] ? t.writing.autoCheck.pointOk : t.writing.autoCheck.pointMissing})</span></span>
+                    </li>
+                  ))}
+                </ol>
+                {taskCheck.figures && (
+                  <p className="mt-1" data-testid="autocheck-figures" data-ok={taskCheck.figures.ok}>
+                    {taskCheck.figures.ok ? '✓ ' : '! '}
+                    {fmt(taskCheck.figures.ok ? t.writing.autoCheck.figuresOk : t.writing.autoCheck.figuresBad, { mentioned: taskCheck.figures.mentioned })}
+                  </p>
+                )}
+                {taskCheck.missingSeries && taskCheck.missingSeries.length > 0 && (
+                  <p className="mt-1" data-testid="autocheck-series">! {fmt(t.writing.autoCheck.seriesBad, { list: taskCheck.missingSeries.join(', ') })}</p>
+                )}
+              </div>
+            )}
             <ul className="mt-2 space-y-2">
               {[...checks].sort((a, b) => Number(a.ok) - Number(b.ok)).map((c) => (
                 <li key={c.id} data-testid={`autocheck-${c.id}`} data-ok={c.ok} className="flex gap-2">

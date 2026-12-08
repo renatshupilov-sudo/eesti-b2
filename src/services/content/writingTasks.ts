@@ -39,6 +39,8 @@ export const writingTaskSchema = z.object({
   situation: z.string().min(1),
   /** Content points the text must cover (Estonian). */
   points: z.array(z.string().min(1)).min(2),
+  /** For the auto-check: per point, word beginnings (lowercase) of which at least one should appear in the answer. */
+  pointKeys: z.array(z.array(z.string().min(2)).min(1)).optional(),
   data: dataTableSchema.optional(),
   targetWords: z.number().int().positive(),
   minutes: z.number().int().positive(),
@@ -63,6 +65,8 @@ export function validateWritingTasks(input: unknown, topicIds: readonly string[]
     if (w.targetWords !== TARGET_WORDS[w.kind]) errors.push(`${w.id}: ${w.kind} should target about ${TARGET_WORDS[w.kind]} words (harno.ee)`);
     if (w.kind === 'kokkuvote-arvamus' && !w.data) errors.push(`${w.id}: a summary task needs source data`);
     if (w.kind !== 'kokkuvote-arvamus' && w.data) errors.push(`${w.id}: only a summary task has source data`);
+    if (w.pointKeys && w.pointKeys.length !== w.points.length) errors.push(`${w.id}: pointKeys needs one list per point`);
+    if (w.pointKeys) for (const list of w.pointKeys) for (const k of list) if (k !== k.toLowerCase()) errors.push(`${w.id}: pointKeys must be lowercase (${k})`);
     if (w.data) for (const row of w.data.rows) if (row.values.length !== w.data.series.length) errors.push(`${w.id}: row "${row.label}" needs ${w.data.series.length} values`);
   }
   return errors;

@@ -1,4 +1,4 @@
-import type { WritingKind } from './writingTasks';
+import type { WritingKind, WritingTask } from './writingTasks';
 
 /**
  * In-browser hints for a free-writing answer. These are pattern checks, not
@@ -177,4 +177,46 @@ export function runWritingChecks(kind: WritingKind, text: string, taskText = '')
     res.push({ id: 'percent', ok: pq.length === 0, quotes: pq.slice(0, 3) });
   }
   return res;
+}
+
+const NUMBER_WORDS: Record<number, string[]> = {
+  1: ['üks', 'ühe'], 2: ['kaks', 'kahe'], 3: ['kolm'], 4: ['neli', 'nelja'], 5: ['viis', 'viie'], 6: ['kuus', 'kuue'],
+  7: ['seitse', 'seitsme'], 8: ['kaheksa'], 9: ['üheksa'], 10: ['kümme', 'kümne'],
+};
+
+const normalise = (text: string) => ' ' + text.toLowerCase().replace(/[„“"()]/g, ' ').replace(/\s+/g, ' ') + ' ';
+const hasWordStart = (hay: string, stem: string) => new RegExp('(?<![\\p{L}])' + stem.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'u').test(hay);
+
+export interface TaskCheck {
+  /** One entry per task point, in order: does the answer contain any keyword for it? */
+  points: boolean[];
+  /** Summary tasks: how many different figures from the table the answer mentions. */
+  figures?: { mentioned: number; total: number; ok: boolean };
+  /** Summary tasks: table columns (e.g. years) not named in the answer. */
+  missingSeries?: string[];
+}
+
+export function runTaskChecks(task: WritingTask, text: string): TaskCheck {
+  const hay = normalise(text);
+  const points = task.points.map((_, i) => {
+    const keys = task.pointKeys?.[i];
+    return keys ? keys.some((k) => hasWordStart(hay, k)) : true;
+  });
+  const out: TaskCheck = { points };
+  if (task.data) {
+    const values = [...new Set(task.data.rows.flatMap((r) => r.values))];
+    const mentioned = values.filter((v) => {
+      const digits = String(v).replace('.', ',');
+      if (new RegExp(`(?<![\\d,])${digits.replace(',', '[,.]')}(?![\\d])`).test(text)) return true;
+      return (NUMBER_WORDS[v] ?? []).some((w) => hasWordStart(hay, w));
+    }).length;
+    const need = Math.min(4, values.length);
+    out.figures = { mentioned, total: values.length, ok: mentioned >= need };
+    // when the columns are years, the first and last year of the period should be named
+    // (other columns, e.g. age groups, are often paraphrased: "noorim vanuserühm")
+    const ser = task.data.series;
+    const ends = ser.every((x) => /^\d{4}$/.test(x)) ? [...new Set([ser[0]!, ser[ser.length - 1]!])] : [];
+    out.missingSeries = ends.filter((y) => !text.includes(y));
+  }
+  return out;
 }

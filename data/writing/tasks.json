@@ -15,6 +15,42 @@
       "Tee kaks ettepanekut olukorra parandamiseks.",
       "Palu juhatusel vastata ja nimeta, millal ootad vastust."
     ],
+    "pointKeys": [
+      [
+        "kirjutan",
+        "pöördun",
+        "olen ",
+        "elan ",
+        "elanik",
+        "seoses",
+        "asjus",
+        "soovin teile"
+      ],
+      [
+        "parki",
+        "auto",
+        "koht",
+        "hoov"
+      ],
+      [
+        "ettepanek",
+        "soovitan",
+        "võiks",
+        "pakun",
+        "lahendus",
+        "oleks hea",
+        "palun kaalu",
+        "saaks"
+      ],
+      [
+        "vasta",
+        "vastust",
+        "teada",
+        "hiljemalt",
+        "jooksul",
+        "ootan"
+      ]
+    ],
     "targetWords": 140,
     "minutes": 35,
     "status": "prototype",
@@ -36,6 +72,34 @@
       "Kirjelda, kuidas oled uues linnas sisse elanud.",
       "Kutsu sõber endale külla ja paku sobivat aega."
     ],
+    "pointKeys": [
+      [
+        "vahet",
+        "otsusta",
+        "vana",
+        "uue töö",
+        "uus töö",
+        "tahtsin"
+      ],
+      [
+        "meeldi",
+        "raske",
+        "keeruli",
+        "kolleeg"
+      ],
+      [
+        "linn",
+        "korter",
+        "elan",
+        "harju",
+        "sisse"
+      ],
+      [
+        "tule",
+        "külla",
+        "kutsu"
+      ]
+    ],
     "targetWords": 140,
     "minutes": 35,
     "status": "prototype",
@@ -56,6 +120,49 @@
       "Võrdle vähemalt kahte liikumisviisi.",
       "Paku välja, mis võis neid muutusi põhjustada.",
       "Avalda oma arvamust: kas muutused on linna jaoks head? Põhjenda."
+    ],
+    "pointKeys": [
+      [
+        "kasv",
+        "suurene",
+        "vähene",
+        "langes",
+        "langus",
+        "tõus",
+        "muut",
+        "kahekord",
+        "kahanes"
+      ],
+      [
+        "võrreldes",
+        "seevastu",
+        "samas",
+        "erinevalt",
+        "rohkem kui",
+        "vähem kui",
+        "protsendipunkt",
+        "kui ka"
+      ],
+      [
+        "põhjus",
+        "tõttu",
+        "seletada",
+        "selgitus",
+        "võib olla",
+        "võis ",
+        "võivad",
+        "oleta"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht"
+      ]
     ],
     "data": {
       "title": "Tööle liikumise viisid ja kodus töötamine (% vastanutest)",
@@ -124,6 +231,65 @@
       "Arutle, milliste ametite puhul võiks neljapäevane töönädal sobida ja milliste puhul mitte.",
       "Esita oma seisukoht ja tee kokkuvõte."
     ],
+    "pointKeys": [
+      [
+        "poolt",
+        "eelis",
+        "pluss",
+        "kasu",
+        "esiteks",
+        "positiiv",
+        "hea külg",
+        "aitab",
+        "võimalda"
+      ],
+      [
+        "vastu",
+        "samas",
+        "kulu",
+        "stress",
+        "keeruli",
+        "puudus",
+        "miinus",
+        "risk",
+        "oht",
+        "teisalt",
+        "probleem",
+        "kahju",
+        "negatiiv",
+        "raske"
+      ],
+      [
+        "amet",
+        "töö puhul",
+        "töökoh",
+        "valdkon",
+        "eriala",
+        "sobi",
+        "spetsialist",
+        "haigla",
+        "kauplus",
+        "tehas",
+        "õpeta",
+        "arst"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "kokkuvõt",
+        "kokku võttes",
+        "seega",
+        "seetõttu arvan",
+        "lõpetuseks",
+        "minu arvates"
+      ]
+    ],
     "targetWords": 180,
     "minutes": 45,
     "status": "prototype",
@@ -144,6 +310,44 @@
       "Too välja, miks sinu arvates ei ole selline muudatus nädal enne algust õiglane, kuigi lepingus on aja muutmine lubatud.",
       "Paku vähemalt kaks võimalikku lahendust ja ütle, milline neist sulle kõige paremini sobiks.",
       "Palu vastust kindlaks kuupäevaks ja ütle viisakalt, mida teed, kui sobivat lahendust ei leita."
+    ],
+    "pointKeys": [
+      [
+        "kursus",
+        "registreeru",
+        "muudatus",
+        "laupäev",
+        "kolmapäev"
+      ],
+      [
+        "õiglane",
+        "ebaõiglane",
+        "hilja",
+        "hiline",
+        "leping"
+      ],
+      [
+        "ettepanek",
+        "soovitan",
+        "võiks",
+        "pakun",
+        "lahendus",
+        "oleks hea",
+        "palun kaalu",
+        "saaks",
+        "eelista"
+      ],
+      [
+        "vasta",
+        "vastust",
+        "teada",
+        "hiljemalt",
+        "jooksul",
+        "ootan",
+        "kui ",
+        "loobu",
+        "tagasta"
+      ]
     ],
     "targetWords": 140,
     "minutes": 35,
@@ -166,6 +370,38 @@
       "Anna konkreetset nõu, kuidas abikaasa saaks esimestel kuudel keelt õppida ja inimestega tutvuda.",
       "Kas soovitad sõbral Eestisse kolida? Põhjenda oma vastust."
     ],
+    "pointKeys": [
+      [
+        "lihtne",
+        "lihtsam",
+        "raske",
+        "raskem",
+        "kerge",
+        "keeruli"
+      ],
+      [
+        "abikaasa",
+        "mure",
+        "kart",
+        "põhjenda"
+      ],
+      [
+        "soovitan",
+        "võiks",
+        "kursus",
+        "keel",
+        "tutvu",
+        "huviring",
+        "vestlus"
+      ],
+      [
+        "soovitan",
+        "kolida",
+        "kolimist",
+        "tulge",
+        "tule"
+      ]
+    ],
     "targetWords": 140,
     "minutes": 35,
     "status": "prototype",
@@ -186,6 +422,51 @@
       "Võrdle vähemalt kahte uudisteallikat, kasutades täpseid arve (protsente ja protsendipunkte).",
       "Paku välja vähemalt kaks võimalikku põhjust ja märgi, et tabel ise põhjusi ei näita.",
       "Avalda oma arvamust: kas need muutused on ühiskonnale pigem ohuks või võimaluseks? Põhjenda."
+    ],
+    "pointKeys": [
+      [
+        "kasv",
+        "suurene",
+        "vähene",
+        "langes",
+        "langus",
+        "tõus",
+        "muut",
+        "kahekord",
+        "kahanes",
+        "ühtlane"
+      ],
+      [
+        "võrreldes",
+        "seevastu",
+        "samas",
+        "erinevalt",
+        "rohkem kui",
+        "vähem kui",
+        "protsendipunkt",
+        "kui ka",
+        "protsen"
+      ],
+      [
+        "põhjus",
+        "tõttu",
+        "seletada",
+        "selgitus",
+        "võib olla",
+        "võis ",
+        "võivad",
+        "oleta"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht"
+      ]
     ],
     "data": {
       "title": "Noorte peamine uudisteallikas (% vastanutest)",
@@ -260,6 +541,58 @@
       "Vali üks vastuargument ja näita, kas ja kuidas saaks seda probleemi vältida.",
       "Esita oma seisukoht, arvesta ka vastaspoole argumentidega ning tee kokkuvõte."
     ],
+    "pointKeys": [
+      [
+        "poolt",
+        "eelis",
+        "pluss",
+        "kasu",
+        "esiteks",
+        "positiiv",
+        "hea külg",
+        "aitab",
+        "võimalda"
+      ],
+      [
+        "vastu",
+        "samas",
+        "kulu",
+        "stress",
+        "keeruli",
+        "puudus",
+        "miinus",
+        "risk",
+        "oht",
+        "teisalt",
+        "probleem",
+        "kahju",
+        "negatiiv",
+        "raske"
+      ],
+      [
+        "vältida",
+        "vältimiseks",
+        "lahendus",
+        "saaks",
+        "aitab"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "kokkuvõt",
+        "kokku võttes",
+        "seega",
+        "seetõttu arvan",
+        "lõpetuseks",
+        "minu arvates"
+      ]
+    ],
     "targetWords": 180,
     "minutes": 45,
     "status": "prototype",
@@ -279,6 +612,45 @@
       "Kirjelda, kuidas müra mõjutab sinu ja teiste elanike igapäevaelu.",
       "Paku kaks realistlikku lahendust, arvestades remondi vajalikkust.",
       "Palu vastust kindlaks ajaks ja täpsusta, millist teavet ootad."
+    ],
+    "pointKeys": [
+      [
+        "müra",
+        "remont",
+        "hommik",
+        "tänav",
+        "kell"
+      ],
+      [
+        "mõju",
+        "uni",
+        "magada",
+        "häiri",
+        "laps",
+        "elanik",
+        "igapäev"
+      ],
+      [
+        "ettepanek",
+        "soovitan",
+        "võiks",
+        "pakun",
+        "lahendus",
+        "oleks hea",
+        "palun kaalu",
+        "saaks"
+      ],
+      [
+        "vasta",
+        "vastust",
+        "teada",
+        "hiljemalt",
+        "jooksul",
+        "ootan",
+        "teave",
+        "info",
+        "ajakava"
+      ]
     ],
     "level": "B2",
     "targetWords": 140,
@@ -301,6 +673,35 @@
       "Selgita, kuidas tagad oma tööülesannete täitmise ja koostöö kolleegidega.",
       "Palu juhil ettepanekut arutada ning paku võimalust kokkulepet hiljem hinnata."
     ],
+    "pointKeys": [
+      [
+        "koolitus",
+        "eesmärk",
+        "kasu",
+        "õppi"
+      ],
+      [
+        "ajakava",
+        "graafik",
+        "tunnid",
+        "konflikt",
+        "töögraafik"
+      ],
+      [
+        "tagan",
+        "kolleeg",
+        "ülesand",
+        "asend",
+        "kokku lepp"
+      ],
+      [
+        "arutada",
+        "arutelu",
+        "hinnata",
+        "kokkulepe",
+        "ettepanek"
+      ]
+    ],
     "level": "B2",
     "targetWords": 140,
     "minutes": 35,
@@ -321,6 +722,47 @@
       "Võrdle vähemalt kaht näitajat, kasutades protsente ja protsendipunkte.",
       "Paku võimalikke põhjusi, eristades oletusi tabeli andmetest.",
       "Avalda põhjendatud arvamust, kuidas lugemishuvi toetada."
+    ],
+    "pointKeys": [
+      [
+        "vanuserühm",
+        "noore",
+        "vane",
+        "erinev",
+        "rühm"
+      ],
+      [
+        "võrreldes",
+        "seevastu",
+        "samas",
+        "erinevalt",
+        "rohkem kui",
+        "vähem kui",
+        "protsendipunkt",
+        "kui ka",
+        "protsen"
+      ],
+      [
+        "põhjus",
+        "tõttu",
+        "seletada",
+        "selgitus",
+        "võib olla",
+        "võis ",
+        "võivad",
+        "oleta"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "toeta"
+      ]
     ],
     "data": {
       "title": "Viimase 12 kuu jooksul loetud raamatud (% vanuserühma vastanutest)",
@@ -386,6 +828,49 @@
       "Võrdle vähemalt kaht näitajat protsentides ja protsendipunktides.",
       "Paku võimalikke selgitusi, kuid ära esita neid tõendatud põhjustena.",
       "Avalda arvamust, milliseid meetmeid võiks linn kultuuri kättesaadavuse parandamiseks rakendada."
+    ],
+    "pointKeys": [
+      [
+        "takistus",
+        "sagedasem",
+        "levinum",
+        "enim",
+        "kõige"
+      ],
+      [
+        "võrreldes",
+        "seevastu",
+        "samas",
+        "erinevalt",
+        "rohkem kui",
+        "vähem kui",
+        "protsendipunkt",
+        "kui ka",
+        "protsen"
+      ],
+      [
+        "põhjus",
+        "tõttu",
+        "seletada",
+        "selgitus",
+        "võib olla",
+        "võis ",
+        "võivad",
+        "oleta"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "meede",
+        "meetme",
+        "linn"
+      ]
     ],
     "data": {
       "title": "Peamine takistus kultuuriürituste külastamisel (% vastanutest)",
@@ -454,6 +939,39 @@
       "Paku välja vähemalt üks konkreetne lahendus ja põhjenda, miks see oleks kasulik ka teistele laenutajatele.",
       "Küsi, kas ja kuidas saaksid ise teenuse arendamisele kaasa aidata."
     ],
+    "pointKeys": [
+      [
+        "kasuta",
+        "laenuta",
+        "meeldi",
+        "rahul"
+      ],
+      [
+        "probleem",
+        "laenutusaeg",
+        "järjekor",
+        "ootama",
+        "lühike"
+      ],
+      [
+        "ettepanek",
+        "soovitan",
+        "võiks",
+        "pakun",
+        "lahendus",
+        "oleks hea",
+        "palun kaalu",
+        "saaks"
+      ],
+      [
+        "kaasa aidata",
+        "aidata",
+        "saaksin",
+        "panust",
+        "osaleda",
+        "vabatahtlik"
+      ]
+    ],
     "level": "B2",
     "targetWords": 140,
     "minutes": 35,
@@ -476,6 +994,59 @@
       "Kaalu, kas mõni vahelahendus (näiteks soodustus ainult teatud rühmadele) võiks olla parem.",
       "Esita oma seisukoht, arvesta vastaspoole argumentidega ning tee kokkuvõte."
     ],
+    "pointKeys": [
+      [
+        "poolt",
+        "eelis",
+        "pluss",
+        "kasu",
+        "esiteks",
+        "positiiv",
+        "hea külg",
+        "aitab",
+        "võimalda"
+      ],
+      [
+        "vastu",
+        "samas",
+        "kulu",
+        "stress",
+        "keeruli",
+        "puudus",
+        "miinus",
+        "risk",
+        "oht",
+        "teisalt",
+        "probleem",
+        "kahju",
+        "negatiiv",
+        "raske"
+      ],
+      [
+        "vahelahendus",
+        "soodustus",
+        "rühma",
+        "pensionär",
+        "õpila",
+        "osaliselt"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "kokkuvõt",
+        "kokku võttes",
+        "seega",
+        "seetõttu arvan",
+        "lõpetuseks",
+        "minu arvates"
+      ]
+    ],
     "targetWords": 180,
     "minutes": 45,
     "status": "prototype",
@@ -495,6 +1066,39 @@
       "Selgita, miks hinnatõus sind muretsema paneb.",
       "Paku välja vähemalt üks lahendus, mis muudaks hinnatõusu klientidele vastuvõetavamaks.",
       "Küsi, kuidas keskus kavatseb klientide tagasisidet arvestada."
+    ],
+    "pointKeys": [
+      [
+        "käin",
+        "kasuta",
+        "nädalas",
+        "korda",
+        "ujum",
+        "jõusaal"
+      ],
+      [
+        "hinnatõus",
+        "hind",
+        "kallim",
+        "muret",
+        "tõus"
+      ],
+      [
+        "ettepanek",
+        "soovitan",
+        "võiks",
+        "pakun",
+        "lahendus",
+        "oleks hea",
+        "palun kaalu",
+        "saaks"
+      ],
+      [
+        "tagasiside",
+        "arvesta",
+        "küsi",
+        "kuidas"
+      ]
     ],
     "level": "B2",
     "targetWords": 140,
@@ -516,6 +1120,45 @@
       "Võrdle vähemalt kaht näitajat protsentides ja protsendipunktides.",
       "Paku võimalikke selgitusi muutustele, kuid ära esita neid tõendatud põhjustena.",
       "Avalda arvamust, milline õppimisviis või nende kombinatsioon aitab sinu meelest kõige paremini keelt kasutama hakata."
+    ],
+    "pointKeys": [
+      [
+        "levinum",
+        "kõige",
+        "enim",
+        "populaars"
+      ],
+      [
+        "võrreldes",
+        "seevastu",
+        "samas",
+        "erinevalt",
+        "rohkem kui",
+        "vähem kui",
+        "protsendipunkt",
+        "kui ka",
+        "protsen"
+      ],
+      [
+        "põhjus",
+        "tõttu",
+        "seletada",
+        "selgitus",
+        "võib olla",
+        "võis ",
+        "võivad",
+        "oleta"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht"
+      ]
     ],
     "data": {
       "title": "Peamine eesti keele õppimise viis (% vastanutest)",
@@ -584,6 +1227,37 @@
       "Küsi giidiga ekskursiooni korralduse ja hinna kohta.",
       "Paku välja, millist teavet võiks muuseum oma veebilehel edaspidi avaldada."
     ],
+    "pointKeys": [
+      [
+        "külasta",
+        "näitus",
+        "koos",
+        "sugula",
+        "vanem"
+      ],
+      [
+        "trepp",
+        "lift",
+        "ratastool",
+        "istu",
+        "kuul",
+        "nägemi",
+        "keeruli",
+        "ligipääs"
+      ],
+      [
+        "giid",
+        "ekskursioon",
+        "hind",
+        "maksab"
+      ],
+      [
+        "veebilehe",
+        "teave",
+        "info",
+        "avaldada"
+      ]
+    ],
     "level": "B2",
     "targetWords": 140,
     "minutes": 35,
@@ -604,6 +1278,44 @@
       "Too välja vähemalt kaks vana seadme parandamise eelist.",
       "Kirjelda vähemalt kaht olukorda, kus parandamine ei pruugi olla mõistlik.",
       "Esita oma seisukoht ja põhjenda, mille alusel tuleks otsustada."
+    ],
+    "pointKeys": [
+      [
+        "eelista",
+        "uue ",
+        "uus seade",
+        "odavam",
+        "kiirem",
+        "mugav"
+      ],
+      [
+        "paranda",
+        "eelis",
+        "odavam",
+        "keskkon",
+        "jäätme",
+        "raha"
+      ],
+      [
+        "ei pruugi",
+        "kallim",
+        "mõistlik",
+        "varuos",
+        "vana",
+        "ohtlik"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "otsusta",
+        "alusel"
+      ]
     ],
     "level": "B2",
     "targetWords": 180,
