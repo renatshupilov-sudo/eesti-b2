@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Et uutel töötajatel oleks lihtsam uude töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib sobiva töövõtte leidmiseks juhendajalt {{g3}}.",
+      "text": "Et töötajatel oleks lihtsam uude töökeskkonda {{g1}}, koostas ühe ettevõtte personalijuht toetusprogrammi. Varem anti uuele kolleegile kaust juhenditega ja eeldati, et ta saab ise hakkama. Nüüd määratakse igale uuele töötajale kogenud kolleeg {{g2}}, kelle ülesanne on tutvustada töökorraldust ja vastata küsimustele. Esimesel nädalal ei pea uustulnuk kõiki ülesandeid iseseisvalt täitma, vaid võib sobiva töövõtte leidmiseks juhendajalt {{g3}}.",
       "gaps": [
         {
           "id": "g1",
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Programmi käigus selgus, et ka juhendajad vajavad tuge. Kuna uus kolleeg ei jõua kõigega kohe kaasa tulla, kulub juhendamisele oodatust rohkem aega. Et juhendamine ei toimuks puhkeaja {{g7}}, vähendati ajutiselt juhendajate muude tööülesannete mahtu. Korraldati ka koolitus, kus nad õppisid selgitama keerulisi töövõtteid nii, et õppija saaks neist {{g8}}. Juhendaja peab oskama ka ise abi {{g9}}, kui tal mõne küsimuse kohta teadmisi napib.",
+      "text": "Programmi käigus selgus, et ka juhendajad vajavad tuge. Kuna uus kolleeg ei saa kõiki ülesandeid kohe iseseisvalt täita, kulub juhendamisele oodatust rohkem aega. Et juhendamine ei toimuks puhkeaja {{g7}}, vähendati ajutiselt juhendajate muude tööülesannete mahtu. Korraldati ka koolitus, kus nad õppisid selgitama keerulisi töövõtteid nii, et õppija saaks neist {{g8}}. Juhendaja peab oskama ka ise abi {{g9}}, kui tal mõne küsimuse kohta teadmisi napib.",
       "gaps": [
         {
           "id": "g7",
