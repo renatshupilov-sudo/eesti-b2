@@ -1,6 +1,6 @@
 {
   "id": "b2-luhitekstid-toopaev",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Lühiteated tööelust",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Human listening recorded (Renat, 2026-12-07); independent linguistic review pending."
+    "note": "Human listening recorded (Renat, 2026-12-07); independent linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -139,7 +139,7 @@
         },
         {
           "id": "c",
-          "text": "Töötada neljapäeval, kui juhataja nõustub."
+          "text": "Töötada neljapäeva õhtul juhataja nõusolekul."
         }
       ],
       "correct": "c",
@@ -150,7 +150,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Millal võib taksosõidu kulud hüvitada?",
+      "prompt": "Mis tingimustel hüvitatakse teates kirjeldatud taksosõit?",
       "options": [
         {
           "id": "a",
@@ -167,17 +167,17 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Taksosõidu kulud hüvitatakse ainult siis, kui ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumendi alusel hüvitatakse rongipiletit.",
-        "ru": "Расходы на такси возмещают, только если общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. По документу о расходах возмещают билет на поезд."
+        "et": "Teates nimetatakse kahte tingimust: ühistransport sihtkohta ei jõua ja juhiga on eelnevalt kokku lepitud. Kuludokumenti mainitakse rongipileti puhul, kadunud piletit ei nimetata.",
+        "ru": "В сообщении названы два условия: общественный транспорт не доезжает до места и поездка заранее согласована с руководителем. Документ о расходах упоминается применительно к билету на поезд; о потерянном билете не говорится."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mis järjekorras vaadatakse mentorprogrammi avaldusi?",
+      "prompt": "Mille alusel määratakse mentorprogrammi avalduste läbivaatamise järjekord?",
       "options": [
         {
           "id": "a",
-          "text": "Saabumise järjekorras."
+          "text": "Avalduse saabumise aja järgi."
         },
         {
           "id": "b",
