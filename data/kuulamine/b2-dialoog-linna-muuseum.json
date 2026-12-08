@@ -1,14 +1,14 @@
 {
   "id": "b2-dialoog-linna-muuseum",
-  "version": 1,
+  "version": 2,
   "type": "true-false",
   "title": {
     "et": "Vestlus linnamuuseumi näitusest",
     "ru": "Беседа о выставке городского музея"
   },
   "instruction": {
-    "et": "Kuula vestlust ja otsusta, kas väited on õiged või valed. Harjutamisel kuula kaks korda.",
-    "ru": "Прослушайте беседу и определите, верны ли утверждения. Для тренировки слушайте дважды."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. Tegemist on väljamõeldud õppetekstiga ja sünteeshäälega, mitte ametliku eksamisalvestisega.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленный учебный текст с синтетическими голосами, а не официальная экзаменационная аудиозапись."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -22,8 +22,8 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "validated",
-    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
+    "status": "draft",
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Proposed question/instruction-only revision by GPT; audio script/config/hashes and owner listening record unchanged. New independent review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-linna-muuseum.mp3",
@@ -134,11 +134,11 @@
         },
         {
           "id": "s3",
-          "text": "Paljud näituse esemed tuleb omanikele tagasi anda.",
+          "text": "Paljud omanikud soovivad oma esemed pärast näitust tagasi saada.",
           "answer": true,
           "explanation": {
-            "et": "Omanikud soovivad esemed pärast näitust tagasi saada.",
-            "ru": "Многие владельцы хотят вернуть предметы после выставки."
+            "et": "Kuraator selgitab, et esemed pärinevad eri kodudest ja paljud omanikud soovivad need pärast tagasi saada.",
+            "ru": "Куратор объясняет, что экспонаты предоставлены разными семьями и многие владельцы хотят получить свои вещи обратно после выставки."
           }
         },
         {
@@ -215,11 +215,11 @@
         },
         {
           "id": "s12",
-          "text": "Uue näituse kavandamisel arvestatakse külastajate arvamust.",
+          "text": "Külastajate tagasisidet arvestatakse, kui otsustatakse järgmise väljapaneku üle.",
           "answer": true,
           "explanation": {
-            "et": "Uue näituse otsustamisel arvestatakse tagasisidet.",
-            "ru": "При планировании новой выставки учтут отзывы."
+            "et": "Pärast näitust arutatakse, kas teha uus väljapanek teisest linnaosast; otsustamisel arvestatakse külastajate tagasisidet ja inimeste valmisolekut oma mälestusi jagada.",
+            "ru": "После выставки обсудят, стоит ли готовить новую экспозицию о другом районе. При решении учтут отзывы посетителей и готовность жителей делиться воспоминаниями."
           }
         }
       ]
