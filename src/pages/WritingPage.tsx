@@ -3,6 +3,7 @@ import { useAppState } from '../hooks/useAppState';
 import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt } from '../i18n';
 import { countWords, criteriaFor, getWritingTask, wordBand, type WritingTask } from '../services/content/writingTasks';
+import { buildFeedbackPrompt } from '../services/content/writingFeedbackPrompt';
 import { clearDrafts, deleteDraft, loadDrafts, saveDraft } from '../services/storage/writingDrafts';
 import type { StorageSource } from '../services/storage/storage';
 import { Badge, Card, PageTitle, cx } from '../components/ui';
@@ -60,6 +61,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
   const [saveOk, setSaveOk] = useState<boolean | null>(null);
   const [confirmClear, setConfirmClear] = useState(false);
   const [copied, setCopied] = useState(false);
+  const [promptCopied, setPromptCopied] = useState(false);
   const first = useRef(true);
 
   useEffect(() => {
@@ -84,6 +86,15 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
       setTimeout(() => setCopied(false), 2000);
     } catch {
       /* clipboard not available: the text stays selectable in the editor */
+    }
+  };
+  const copyPrompt = async () => {
+    try {
+      await navigator.clipboard.writeText(buildFeedbackPrompt(task, text, lang));
+      setPromptCopied(true);
+      setTimeout(() => setPromptCopied(false), 2000);
+    } catch {
+      /* clipboard not available */
     }
   };
   const clear = () => {
@@ -191,10 +202,14 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
           <button type="button" onClick={copy} disabled={!text} className="min-h-11 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50">
             {copied ? t.writing.copied : t.writing.copy}
           </button>
+          <button type="button" onClick={copyPrompt} disabled={!text.trim()} data-testid="writing-ai-prompt" className="min-h-11 rounded-lg border-2 border-brand-600 px-4 text-sm font-semibold text-brand-700 disabled:opacity-50 dark:text-sky-300">
+            {promptCopied ? t.writing.aiPromptCopied : t.writing.aiPrompt}
+          </button>
           <button type="button" onClick={clear} disabled={!text && checked.length === 0} className="min-h-11 rounded-lg border-2 border-slate-300 px-4 text-sm font-semibold disabled:opacity-50 dark:border-slate-600">
             {confirmClear ? t.writing.clearConfirm : t.writing.clear}
           </button>
         </div>
+        <p className="text-sm text-slate-600 dark:text-slate-400">{t.writing.aiPromptNote}</p>
       </Card>
 
       <Card className="space-y-3">
