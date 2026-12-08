@@ -20,7 +20,6 @@ const envelope = z.object({
 });
 export type Backup = z.infer<typeof envelope>;
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
-const count = z.number().int().nonnegative();
 const timestamp = z.number().finite().nonnegative().max(8.64e15);
 const draft = z.object({text:z.string(),checked:z.array(z.string()),updatedAt:z.string()});
 const diagnosticContainer = z.object({version:z.literal(1),history:z.array(z.unknown())});
