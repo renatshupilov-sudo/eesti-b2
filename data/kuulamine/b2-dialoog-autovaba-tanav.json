@@ -115,20 +115,20 @@
         },
         {
           "id": "s2",
-          "text": "Elanikud toetasid esialgset plaani üksmeelselt.",
-          "answer": false,
+          "text": "Elanike arvamused kavandatud liikluspiirangu kohta lahknesid.",
+          "answer": true,
           "explanation": {
-            "et": "Osa elanikke kartis ligipääsu halvenemist.",
-            "ru": "Часть жителей опасалась ухудшения доступа."
+            "et": "Osa elanikke pooldas vaiksemat elukeskkonda, osa aga kartis, et kodudele pääseb raskemini ligi. Üksmeelt ei olnud.",
+            "ru": "Одни жители приветствовали более тихую обстановку, другие опасались затруднённого доступа к дому. Единого мнения не было."
           }
         },
         {
           "id": "s3",
-          "text": "Katse toimub neljal järjestikusel nädalavahetusel.",
-          "answer": true,
+          "text": "Uut liikluskorraldust katsetatakse nelja nädala jooksul ka tööpäevadel.",
+          "answer": false,
           "explanation": {
-            "et": "Vastaja täpsustab, et katse kestab neli järjestikust nädalavahetust; tööpäevadel jääb liikluskorraldus endiseks.",
-            "ru": "Собеседник уточняет, что эксперимент проводится четыре выходных подряд; в рабочие дни схема движения не меняется."
+            "et": "Katse toimub neljal järjestikusel nädalavahetusel. Tööpäevadel jääb liikluskorraldus endiseks.",
+            "ru": "Эксперимент проводится четыре выходных подряд. В рабочие дни схема движения не меняется."
           }
         },
         {
@@ -178,20 +178,20 @@
         },
         {
           "id": "s9",
-          "text": "Tagasisidet saab anda ainult internetis.",
-          "answer": false,
+          "text": "Raamatukogus saab küsitlusele vastata ka paberil.",
+          "answer": true,
           "explanation": {
-            "et": "Vastata saab ka paberil.",
-            "ru": "Ответить можно и на бумаге."
+            "et": "Lisaks internetiküsitlusele on raamatukogus saadaval paberankeet.",
+            "ru": "Помимо онлайн-опроса, в библиотеке доступна бумажная анкета."
           }
         },
         {
           "id": "s10",
-          "text": "Otsuse tegemisel arvestatakse kõrvaltänavate liiklusega.",
-          "answer": true,
+          "text": "Liikluse muutusi jälgitakse katse käigus vaid suletaval tänaval.",
+          "answer": false,
           "explanation": {
-            "et": "Jälgitakse liikluse muutust ka kõrvaltänavatel.",
-            "ru": "Отслеживают движение и на соседних улицах."
+            "et": "Korraldajad jälgivad liiklust ka kõrvaltänavatel ning arvestavad seal tekkiva müra ja ummikutega.",
+            "ru": "Организаторы следят за движением и на соседних улицах, учитывая возникающие там шум и пробки."
           }
         },
         {
