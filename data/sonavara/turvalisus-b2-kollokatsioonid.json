@@ -1,14 +1,14 @@
 {
   "id": "turvalisus-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: turvalisus",
     "ru": "Словосочетания B2: безопасность"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad on harjutuseks välja mõeldud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации вымышлены для упражнения."
   },
   "skill": "sonavara",
   "topic": "turvalisus",
@@ -25,12 +25,12 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending. GPT context revision; independent linguistic and human review pending."
   },
   "items": [
     {
       "id": "i1",
-      "text": "Varas murdis akna kaudu korterisse {{g1}}.",
+      "text": "Korteriühistu oli ohutuse parandamiseks uued meetmed juba välja töötanud, kuid need eksisteerisid seni vaid paberil. Koosolekul otsustati meetmed ka tegelikult {{g1}} võtta.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -38,24 +38,21 @@
         {
           "id": "g1",
           "answers": [
-            "sisse"
+            "kasutusele"
           ],
           "options": [
-            "sisse",
-            "läbi",
-            "vastu",
-            "üle"
+            "teadmiseks",
+            "arvele",
+            "kasutusele",
+            "käsile"
           ],
           "explanation": {
-            "et": "Sisse murdma = vägivaldselt (nt lukku või akent lõhkudes) ruumi tungima. Läbi murdma tähendab takistusest läbi pääsemist (läbimurre), vastu ja üle siin ühendverbi ei moodusta.",
-            "ru": "Sisse murdma — вломиться. Läbi murdma — прорваться сквозь препятствие; vastu и üle здесь составного глагола не образуют."
+            "et": "Meetmeid kasutusele võtma tähendab neid rakendama hakkama. Arvele võtma tähendab registreerima, teadmiseks võtma teavet vastu võtma ning käsile võtma mingi töö või probleemiga tegelema hakkama. Siin räägitakse konkreetsete meetmete rakendamisest.",
+            "ru": "Meetmeid kasutusele võtma — начать применять меры. Arvele võtma — зарегистрировать, teadmiseks võtma — принять к сведению, käsile võtma — взяться за работу или проблему. Здесь речь о введении конкретных мер."
           },
           "references": [
             {
-              "sonaveeb": "sisse murdma"
-            },
-            {
-              "sonaveeb": "läbi murdma"
+              "sonaveeb": "kasutusele võtma"
             }
           ]
         }
@@ -63,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Politsei {{g2}} juhtunu kohta kriminaalmenetlust.",
+      "text": "Pärast ruumide ümberehitamist tuleb vanas ohutusjuhendis muuta ruumide kirjeldusi ja lisada puuduvaid juhiseid, et dokument vastaks praegusele olukorrale. Juhend tuleb seega {{g2}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -71,24 +68,21 @@
         {
           "id": "g2",
           "answers": [
-            "alustas"
+            "ajakohastada"
           ],
           "options": [
-            "hakkas",
-            "tõstis",
-            "alustas",
-            "astus"
+            "ajakohastada",
+            "tühistada",
+            "salastada",
+            "lühendada"
           ],
           "explanation": {
-            "et": "Menetlust alustama on kindel ühend; uudistes on levinud ka täissihitis (alustas kriminaalmenetluse). Hakkama nõuaks ma-tegevusnime (hakkas uurima), tõstma ja astuma menetlusega ei sobi.",
-            "ru": "Kriminaalmenetlust alustama — возбудить уголовное дело (начать уголовное производство); в новостях часто и с полным объектом (alustas kriminaalmenetluse). Hakkama требует ma-инфинитива, tõstma и astuma не подходят."
+            "et": "Ajakohastama tähendab midagi praegustele oludele vastavaks muutma. Tühistamine lõpetaks juhiste kehtivuse, salastamine piiraks juurdepääsu ja lühendamine muudaks teksti lühemaks. Uute ruumide tõttu tuleb juhiste sisu üle vaadata ja ajakohastada.",
+            "ru": "Ajakohastama — обновить, привести в соответствие с нынешними условиями. Tühistama — отменить, salastama — засекретить, lühendama — сократить. После перестройки нужно привести содержание инструкций в соответствие с новой обстановкой."
           },
           "references": [
             {
-              "sonaveeb": "menetlus"
-            },
-            {
-              "sonaveeb": "alustama"
+              "sonaveeb": "ajakohastama"
             }
           ]
         }
@@ -96,7 +90,7 @@
     },
     {
       "id": "i3",
-      "text": "Elanikke {{g3}} eelseisvast tormist SMS-iga.",
+      "text": "Kohalik asutus saatis elanikele tormi eel teate, et juhtida nende tähelepanu võimalikule ohule. Teatega sooviti elanikke tormi eest {{g3}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -104,17 +98,17 @@
         {
           "id": "g3",
           "answers": [
-            "hoiatati"
+            "hoiatada"
           ],
           "options": [
-            "keelati",
-            "hoiatati",
-            "soovitati",
-            "ähvardati"
+            "vabastada",
+            "tänada",
+            "süüdistada",
+            "hoiatada"
           ],
           "explanation": {
-            "et": "Hoiatama (kedagi millestki) = ohust ette teatama. Keelama vajab mast-vormi (keelati välja minemast), soovitama alaleütlevat (elanikele soovitati); kumbki ei seostu seestütlevaga „tormist“. Ähvardama tähendab hirmutamist.",
-            "ru": "Hoiatama (kedagi millestki) — предупреждать об опасности. Keelama требует формы на -mast, soovitama — аллатива (elanikele soovitati); ни один не сочетается с элативом «tormist». Ähvardama — угрожать."
+            "et": "Kedagi millegi eest hoiatama tähendab võimalikust ohust ette teada andma. Tänama tähendab väljendada tänu, süüdistama seostada kedagi süüteo või veaga ja vabastama kedagi kohustusest või piirangust vabaks laskma. Teate eesmärk oli hoiatada ohu eest.",
+            "ru": "Hoiatama kedagi millegi eest — предупредить кого-либо об опасности. Tänama — благодарить, süüdistama — обвинять, vabastama — освобождать. Цель сообщения — заранее обратить внимание на опасность."
           },
           "references": [
             {
@@ -126,7 +120,7 @@
     },
     {
       "id": "i4",
-      "text": "Liiklusõnnetuses {{g4}} kaks inimest raskelt viga.",
+      "text": "Pärast tööõnnetust koguti asjaolude kohta teavet, et selgitada välja, miks see juhtus. Uurimise eesmärk oli kindlaks teha õnnetuse {{g4}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -134,21 +128,21 @@
         {
           "id": "g4",
           "answers": [
-            "said"
+            "põhjus"
           ],
           "options": [
-            "võtsid",
-            "said",
-            "tegid",
-            "andsid"
+            "tagajärg",
+            "põhjus",
+            "ulatus",
+            "kestus"
           ],
           "explanation": {
-            "et": "Viga saama = vigastada saama. Võtma, tegema ja andma sõnaga „viga“ seda tähendust ei anna.",
-            "ru": "Viga saama — получить травму. Võtma, tegema, andma с viga такого значения не дают."
+            "et": "Põhjus selgitab, miks midagi juhtus. Tagajärg on see, mis juhtunu tõttu tekkis; ulatus näitab, kui laialdane oli mõju, ning kestus näitab, kui kaua miski kestis. Küsimus „miks?“ suunab põhjuse juurde.",
+            "ru": "Põhjus — причина, ответ на вопрос «почему?». Tagajärg — последствие, ulatus — масштаб, kestus — продолжительность. Здесь выясняют, почему произошло происшествие."
           },
           "references": [
             {
-              "sonaveeb": "viga"
+              "sonaveeb": "põhjus"
             }
           ]
         }
@@ -156,7 +150,7 @@
     },
     {
       "id": "i5",
-      "text": "Turvalisuse huvides {{g5}} lennujaamas kõigi reisijate pagasit.",
+      "text": "Õppuse käigus märgati väljapääsu ees takistust. Vastutav töötaja lasi selle eemaldada, et hoida evakuatsioonitee {{g5}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -164,21 +158,21 @@
         {
           "id": "g5",
           "answers": [
-            "kontrollitakse"
+            "vabana"
           ],
           "options": [
-            "laaditakse",
-            "kontrollitakse",
-            "juhitakse",
-            "korraldatakse"
+            "vabana",
+            "varjatuna",
+            "suletuna",
+            "hõivatuna"
           ],
           "explanation": {
-            "et": "Pagasit kontrollima on turvakontrolli kohta kindel ühend. Pagasit laaditakse lennukisse, kuid see ei ole turvameede; juhtima ja korraldama ei sobi pagasi kohta.",
-            "ru": "Pagasit kontrollima — досматривать багаж. Багаж загружают (laaditakse) в самолёт, но это не мера безопасности; juhtima и korraldama со словом pagas не сочетаются."
+            "et": "Teed vabana hoidma tähendab tagama, et seal pole liikumist takistavaid esemeid. Suletuna, varjatuna ja hõivatuna hoidmine kirjeldaks teistsugust olukorda. Takistus eemaldati just selleks, et liikumistee jääks vabaks.",
+            "ru": "Teed vabana hoidma — держать проход свободным. Suletuna — закрытым, varjatuna — скрытым, hõivatuna — занятым. Препятствие убрали, чтобы проход оставался свободным."
           },
           "references": [
             {
-              "sonaveeb": "kontrollima"
+              "sonaveeb": "vaba"
             }
           ]
         }
@@ -186,7 +180,7 @@
     },
     {
       "id": "i6",
-      "text": "Pangatöötajatena esinevad telefonipetturid püüavad inimestelt pangaandmeid välja {{g6}}.",
+      "text": "Väljamõeldud juhtumis esinesid telefonipetturid pangatöötajatena. Nende eesmärk oli inimese usaldust kuritarvitades temalt isikuandmeid välja {{g6}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -197,18 +191,21 @@
             "meelitada"
           ],
           "options": [
-            "kutsuda",
-            "saata",
+            "kuulutada",
+            "sorteerida",
             "meelitada",
-            "panna"
+            "jagada"
           ],
           "explanation": {
-            "et": "Välja meelitama = kavalusega kelleltki midagi kätte saama; petturid esinevad pangatöötajatena. Välja kutsuma, välja saatma ja välja panema ei tähenda kavalusega kättesaamist.",
-            "ru": "Välja meelitama — выманить хитростью; мошенники выдают себя за сотрудников банка. Välja kutsuma, välja saatma, välja panema не означают «получить хитростью»."
+            "et": "Välja meelitama tähendab kelleltki kavaluse või pettusega midagi kätte saama. Välja kuulutama tähendab avalikult teatama, välja sorteerima valiku tegemist ning välja jagama teistele andmist. Siin püütakse andmeid pettusega saada.",
+            "ru": "Välja meelitama — выманить обманом. Välja kuulutama — объявить, välja sorteerima — отобрать при сортировке, välja jagama — раздать. В данном случае данные пытаются получить обманным путём."
           },
           "references": [
             {
               "sonaveeb": "välja meelitama"
+            },
+            {
+              "sonaveeb": "kuritarvitama"
             }
           ]
         }
@@ -216,7 +213,7 @@
     },
     {
       "id": "i7",
-      "text": "Naabrivalve eesmärk on vargusi {{g7}}.",
+      "text": "Koosolekul arutati, kuidas vältida sarnaseid juhtumeid tulevikus. Osalejad soovisid võimalikke probleeme {{g7}}, mitte alles pärast juhtunut nende tagajärgedega tegeleda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -227,14 +224,14 @@
             "ennetada"
           ],
           "options": [
-            "eelistada",
+            "fikseerida",
             "ennetada",
-            "edendada",
-            "edastada"
+            "kirjeldada",
+            "hinnata"
           ],
           "explanation": {
-            "et": "Ennetama = takistama, et midagi halba juhtuks. Eelistama, edendama ja edastama on kõlalt sarnased, aga tähendavad muud.",
-            "ru": "Ennetama — предотвращать. Eelistama (предпочитать), edendama (развивать), edastama (передавать) похожи по звучанию, но значат другое."
+            "et": "Ennetama tähendab tegutsema selleks, et soovimatut sündmust ära hoida. Fikseerimine tähendab kirja panemist, kirjeldamine tunnuste esitamist ning hindamine olukorra kohta hinnangu andmist. Need tegevused ei väljenda iseenesest juhtumi ärahoidmist.",
+            "ru": "Ennetama — предотвращать. Fikseerima — фиксировать, kirjeldama — описывать, hindama — оценивать. Сами по себе эти действия не означают предотвращения происшествия."
           },
           "references": [
             {
@@ -246,7 +243,7 @@
     },
     {
       "id": "i8",
-      "text": "Pimedal ajal teel liikudes peab jalakäija kandma {{g8}}.",
+      "text": "Elanik nägi trepikojas lõhutud ust. Ta ei olnud selle eest vastutav, kuid soovis, et korteriühistu juhatus juhtunust teada saaks. Ta otsustas lõhutud uksest juhatusele {{g8}} anda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -254,21 +251,21 @@
         {
           "id": "g8",
           "answers": [
-            "helkurit"
+            "teada"
           ],
           "options": [
-            "helkurit",
-            "helki",
-            "peeglit",
-            "märki"
+            "aru",
+            "alla",
+            "järele",
+            "teada"
           ],
           "explanation": {
-            "et": "Helkur on valgust peegeldav ohutusvahend, mida jalakäija pimedas kannab. Helk on läige, peegel ja märk ei ole selle ohutusvahendi nimetused.",
-            "ru": "Helkur — светоотражатель для пешехода. Helk — отблеск; peegel (зеркало) и märk (знак) — не названия этого средства."
+            "et": "Millestki kellelegi teada andma tähendab sellest teatama. Aru andma tähendab oma tegevuse või vastutuse kohta selgitusi esitama; järele andma tähendab näiteks loobuma vastupanust ja alla andma tähendab alistuma. Elanik annab juhatusele teavet nähtu kohta.",
+            "ru": "Teada andma millestki kellelegi — сообщить кому-либо о чём-либо. Aru andma — отчитываться, järele andma — уступать, alla andma — сдаваться. Житель сообщает правлению о том, что увидел."
           },
           "references": [
             {
-              "sonaveeb": "helkur"
+              "sonaveeb": "teada andma"
             }
           ]
         }
@@ -276,7 +273,7 @@
     },
     {
       "id": "i9",
-      "text": "Õnnetuspaigal {{g9}} möödakäija kannatanule esmaabi.",
+      "text": "Töötajad märkasid, et üks vana seade oli rikkis. Enne selle asendamist pandi probleem kirja, et seadme seisukord oleks dokumentides {{g9}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -284,21 +281,21 @@
         {
           "id": "g9",
           "answers": [
-            "andis"
+            "kajastatud"
           ],
           "options": [
-            "pidas",
-            "andis",
-            "võttis",
-            "viis"
+            "varjatud",
+            "kustutatud",
+            "kajastatud",
+            "ümber lükatud"
           ],
           "explanation": {
-            "et": "Esmaabi andma on kindel ühend. Pidama, võtma ja viima esmaabiga ei sobi.",
-            "ru": "Esmaabi andma — оказать первую помощь. Pidama, võtma, viima с esmaabi не сочетаются."
+            "et": "Kajastama tähendab siin olukorda dokumentides kirjeldama. Kustutamine eemaldaks teabe, varjamine peidaks selle ning ümberlükkamine näitaks, et mingi väide ei pea paika. Töötajad panid tähelepaneku kirja, et see oleks dokumentides näha.",
+            "ru": "Kajastatud — отражённый в документах. Kustutatud — удалённый, varjatud — скрытый, ümber lükatud — опровергнутый. Сведения о неисправности внесли в документы."
           },
           "references": [
             {
-              "sonaveeb": "esmaabi"
+              "sonaveeb": "kajastama"
             }
           ]
         }
@@ -306,7 +303,7 @@
     },
     {
       "id": "i10",
-      "text": "Igas kodus peab olema {{g10}} suitsuandur.",
+      "text": "Ürituse korraldajad vaatasid enne avamist üle võimalikud ohud ja leidsid koha, kus inimesed võisid komistada. Nad muutsid ruumipaigutust, et õnnetuse riski {{g10}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -314,21 +311,24 @@
         {
           "id": "g10",
           "answers": [
-            "paigaldatud"
+            "vähendada"
           ],
           "options": [
-            "ehitatud",
-            "istutatud",
-            "paigaldatud",
-            "kirjutatud"
+            "suurendada",
+            "vähendada",
+            "säilitada",
+            "põhjendada"
           ],
           "explanation": {
-            "et": "Seadet paigaldama = kohale panema ja kinnitama. Ehitama käib hoonete, rajatiste jms kohta, mitte seadme paigaldamise kohta; istutama käib taimede, kirjutama teksti kohta.",
-            "ru": "Paigaldama — устанавливать (прибор). Ehitama — строить, istutama — сажать, kirjutama — писать."
+            "et": "Riski vähendama tähendab siin õnnetuse tõenäosust väiksemaks muutma. Suurendama on vastupidine tegevus, säilitama jätaks riski samaks ja põhjendama selgitaks selle olemasolu. Paigutust muudeti ohutuse parandamiseks.",
+            "ru": "Riski vähendama — снизить риск, здесь уменьшить вероятность происшествия. Suurendama — увеличить, säilitama — сохранить, põhjendama — обосновать. Планировку изменили ради безопасности."
           },
           "references": [
             {
-              "sonaveeb": "paigaldama"
+              "sonaveeb": "risk"
+            },
+            {
+              "sonaveeb": "vähendama"
             }
           ]
         }
@@ -336,7 +336,7 @@
     },
     {
       "id": "i11",
-      "text": "Varas jäi vahele: turvakaamera {{g11}} kõik üles.",
+      "text": "Pärast õppust ei piirdunud korraldaja osalejate arvamuste kogumisega. Ta kasutas neid järgmise õppuse kavandamisel ehk võttis saadud tagasisidet {{g11}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -344,21 +344,21 @@
         {
           "id": "g11",
           "answers": [
-            "võttis"
+            "arvesse"
           ],
           "options": [
-            "pani",
-            "tõstis",
-            "võttis",
-            "kirjutas"
+            "vastu",
+            "ette",
+            "kaasa",
+            "arvesse"
           ],
           "explanation": {
-            "et": "Üles võtma = salvestama (pilti, heli). Üles panema, üles tõstma ja üles kirjutama tähendavad muud; kaamera ei kirjuta.",
-            "ru": "Üles võtma — записать, снять (на камеру). Üles panema, üles tõstma, üles kirjutama значат другое."
+            "et": "Arvesse võtma tähendab saadud teavet otsustamisel kasutama. Vastu võtma võib tähendada teabe vastuvõtmist, ette võtma millegi tegemise alustamist ja kaasa võtma millegi endaga viimist. Siin on arvamused juba kogutud ja nende põhjal tehakse järgmine plaan.",
+            "ru": "Arvesse võtma — учитывать при принятии решений. Vastu võtma — принять, ette võtma — предпринять, kaasa võtma — взять с собой. Отзывы уже собраны; на их основе составляют следующий план."
           },
           "references": [
             {
-              "sonaveeb": "üles võtma"
+              "sonaveeb": "arvesse võtma"
             }
           ]
         }
@@ -366,7 +366,7 @@
     },
     {
       "id": "i12",
-      "text": "Tormi tõttu {{g12}} mitu tuhat majapidamist elektrita.",
+      "text": "Tormi ajal katkes küla elektrivarustus. Kui parandustööd lõpetati, õnnestus elektriühendus uuesti {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -374,21 +374,21 @@
         {
           "id": "g12",
           "answers": [
-            "jäi"
+            "taastada"
           ],
           "options": [
-            "sai",
-            "tuli",
-            "jäi",
-            "läks"
+            "taastada",
+            "katkestada",
+            "piirata",
+            "takistada"
           ],
           "explanation": {
-            "et": "Elektrita jääma = elektrist ilma jääma. Saama, tulema ja minema ilmaütleva käändega (-ta) sellist ühendit ei moodusta. Hulgasõna („mitu tuhat“) järel on öeldis tavaliselt ainsuses.",
-            "ru": "Elektrita jääma — остаться без электричества. Saama, tulema, minema с абессивом (-ta) такого сочетания не образуют. После «mitu tuhat» сказуемое обычно в единственном числе."
+            "et": "Ühendust taastama tähendab selle uuesti toimima panema pärast katkestust. Katkestama tähendaks ühendust lõpetama, piirama selle ulatust vähendama ja takistama selle toimimist segama. Parandustööde järel sai küla taas elektrit.",
+            "ru": "Ühendust taastama — восстановить соединение или снабжение. Katkestama — прервать, piirama — ограничить, takistama — препятствовать. После ремонта электроснабжение возобновилось."
           },
           "references": [
             {
-              "sonaveeb": "jääma"
+              "sonaveeb": "taastama"
             }
           ]
         }
