@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Script corrected 2026-12-08 (3 l water per person per day per olevalmis.ee/elektrikatkestus; closing line) and re-recorded on the PC (kuulamine-rerecord-3.zip). Human listening of the new audio pending; independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Script corrected 2026-12-08 (3 l water per person per day per olevalmis.ee/elektrikatkestus; closing line) and re-recorded on the PC (kuulamine-rerecord-3.zip). Human listening of the new audio pending; independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-tormihoiatus.mp3",
@@ -69,7 +69,10 @@
     "scriptSha256": "a53931d70c4b912c6d1a1916c62b555d3a476f2b035a78a622a3c23d6153a5f0",
     "generatedAt": "2026-12-08",
     "audioSha256": "12f4a301b4217f11ec08d5bc952570bbf5674e0c26d823ba5affa8080fe334a0",
-    "configSha256": "2e4034971356462c9d5cca64c63d9c299be886673894f929122c10dec2e0f0ee"
+    "configSha256": "2e4034971356462c9d5cca64c63d9c299be886673894f929122c10dec2e0f0ee",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "12f4a301b4217f11ec08d5bc952570bbf5674e0c26d823ba5affa8080fe334a0"
   },
   "items": [
     {

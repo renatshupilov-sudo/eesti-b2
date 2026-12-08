@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending; independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC); questions/explanations revised after GPT audit 2026-12-07. Human listening pending; independent re-review pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-kolimine.mp3",
@@ -99,7 +99,10 @@
     "scriptSha256": "c681b3a90a22b192d547b99229f9dde3d7d9eaa1a90592d8367b8ff2a0ebf564",
     "generatedAt": "2026-12-07",
     "audioSha256": "e6eb2bc54e6367a92f83a33d90918501c6b5d085b4efd630ffab8bbd5f97e738",
-    "configSha256": "e52161d2a0817708eb8a1b59bc33a8ae686f01c961093cac604ff8d3304fa023"
+    "configSha256": "e52161d2a0817708eb8a1b59bc33a8ae686f01c961093cac604ff8d3304fa023",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "e6eb2bc54e6367a92f83a33d90918501c6b5d085b4efd630ffab8bbd5f97e738"
   },
   "items": [
     {
