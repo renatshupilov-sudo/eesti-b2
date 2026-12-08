@@ -9,6 +9,24 @@ export type ExamMode = 'lugemine' | 'kuulamine';
 export const LISTENING_DURATION_MS = 40 * 60 * 1000;
 export const duration = (mode: ExamMode) => mode === 'lugemine' ? DURATION_MS : LISTENING_DURATION_MS;
 export const SESSION_KEY = 'eesti-b2:exam-reading:v1';
+export const sessionKey = (mode: ExamMode = 'lugemine') => mode === 'kuulamine' ? 'eesti-b2:exam-listening:v1' : SESSION_KEY;
+
+// A deterministic non-cryptographic change detector, not an integrity/security check.
+// Sort object keys so formatting or property ordering alone does not invalidate a session.
+function canonical(value: unknown): string {
+  if (Array.isArray(value)) return '[' + value.map(canonical).join(',') + ']';
+  if (value !== null && typeof value === 'object') {
+    const o = value as Record<string, unknown>;
+    return '{' + Object.keys(o).filter(k => o[k] !== undefined).sort().map(k => JSON.stringify(k) + ':' + canonical(o[k])).join(',') + '}';
+  }
+  return JSON.stringify(value) ?? 'null';
+}
+function taskRevision(e: Exercise): string {
+  const text = canonical(e);
+  let hash = 2166136261;
+  for (let i = 0; i < text.length; i++) hash = Math.imul(hash ^ text.charCodeAt(i), 16777619);
+  return `${e.version}:${text.length}:${(hash >>> 0).toString(16)}`;
+}
 export const FORMATS = ['multiple-choice', 'paragraph-match', 'dropdown', 'sentence-bank'] as const;
 export const LISTENING_FORMATS = ['multiple-choice', 'multiple-choice', 'fill-gaps', 'true-false'] as const;
 export type ExamSession = {
@@ -16,6 +34,8 @@ export type ExamSession = {
   startedAt: number;
   deadline: number;
   tasks: Exercise[];
+  /** Optional for legacy sessions; present on newly saved attempts. */
+  taskRevisions?: string[];
   answers: Record<string, string>;
   submittedAt: number | null;
 };
@@ -59,10 +79,10 @@ export function answer(s: ExamSession, key: string, value: string, now = Date.no
   return { ...s, answers: { ...s.answers, [key]: value } };
 }
 export function save(s: ExamSession, storage: Storage = localStorage): void {
-  storage.setItem(s.mode === 'kuulamine' ? 'eesti-b2:exam-listening:v1' : SESSION_KEY, JSON.stringify({ ...s, tasks: s.tasks.map(e => e.id) }));
+  storage.setItem(sessionKey(s.mode), JSON.stringify({ ...s, tasks: s.tasks.map(e => e.id), taskRevisions: s.tasks.map(taskRevision) }));
 }
-export function load(storage: Storage = localStorage, now = Date.now(), mode: ExamMode = 'lugemine'): ExamSession | null {
-  const raw = storage.getItem(mode === 'kuulamine' ? 'eesti-b2:exam-listening:v1' : SESSION_KEY);
+export function load(storage: Storage = localStorage, now = Date.now(), mode: ExamMode = 'lugemine', pool: Exercise[] = exercises): ExamSession | null {
+  const raw = storage.getItem(sessionKey(mode));
   if (!raw) return null;
   try {
     const stored = JSON.parse(raw) as Omit<ExamSession, 'tasks'> & { tasks: (string | Exercise)[] };
@@ -75,11 +95,26 @@ export function load(storage: Storage = localStorage, now = Date.now(), mode: Ex
         Object.values(stored.answers).some(value => typeof value !== 'string') ||
         !(stored.submittedAt === null || (Number.isFinite(stored.submittedAt) &&
           stored.submittedAt >= stored.startedAt && stored.submittedAt <= stored.deadline))) return null;
-    const tasks = stored.tasks.map(t => exercises.find(e => e.id === (typeof t === 'string' ? t : t.id) && e.skill === mode && e.level === 'B2' && !['draft', 'rejected'].includes(e.review.status)));
+    const tasks = stored.tasks.map(t => pool.find(e => e.id === (typeof t === 'string' ? t : t.id) && e.skill === mode && e.level === 'B2' && !['draft', 'rejected'].includes(e.review.status)));
     if (tasks.some(t => !t)) return null;
+    if (stored.taskRevisions !== undefined && (!Array.isArray(stored.taskRevisions) || stored.taskRevisions.length !== tasks.length ||
+        tasks.some((task, i) => stored.taskRevisions![i] !== taskRevision(task!)))) return null;
     const s: ExamSession = { ...stored, mode, tasks: tasks as Exercise[] };
     if (mode === 'lugemine' && s.tasks.some((e,i) => !eligibleReading(e,i))) return null;
     if (s.tasks.some((e, i) => e.type !== (mode === 'lugemine' ? FORMATS : LISTENING_FORMATS)[i] || (mode === 'kuulamine' && (!e.synthAudio || (i === 0 && !e.id.startsWith('b2-luhitekstid-')) || (i === 1 && !e.id.startsWith('b2-intervjuu-')))))) return null;
     return isExpired(s, now) ? submit(s, now) : s;
   } catch { return null; }
+}
+
+/** Before replacing an unreadable or outdated attempt, keep its exact raw bytes in
+ * the existing recovery namespace. If storage is full, throw before overwriting. */
+export function preserveUnrestorableSession(storage: Storage, mode: ExamMode, recoveryPrefix: string): void {
+  const key = sessionKey(mode);
+  const raw = storage.getItem(key);
+  if (raw === null) return;
+  const prefix = recoveryPrefix + ':exam-' + mode;
+  let dest = prefix;
+  let n = 1;
+  while (storage.getItem(dest) !== null && storage.getItem(dest) !== raw) dest = prefix + ':' + n++;
+  if (storage.getItem(dest) !== raw) storage.setItem(dest, raw);
 }
