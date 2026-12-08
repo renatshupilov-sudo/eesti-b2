@@ -1,0 +1,191 @@
+{
+  "id": "b2-monoloog-vabaohumuuseum",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Ringkäik vabaõhumuuseumis",
+    "ru": "Экскурсия по музею под открытым небом"
+  },
+  "instruction": {
+    "et": "Kuula giidi juttu ringkäigu alguses. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте рассказ гида в начале экскурсии. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "kultuur",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-vabaohumuuseum.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta"
+    },
+    "speakerNames": {
+      "A": "Giid"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tere tulemast vabaõhumuuseumi! Olen teie giid ja meie ringkäik kestab umbes poolteist tundi. Näeme talusid, mis on siia toodud eri Eesti paikadest ja mis on üle saja aasta vanad."
+      },
+      {
+        "speaker": "A",
+        "text": "Esimene hoone, mille ees seisame, on rehielamu. See oli Eesti talupoja kodu, kus ühe katuse all elasid inimesed, kuivatati vilja ja talvel peeti mõnikord ka loomi. Rehetoas ei olnud korstnat, suits läks välja ukse ja väikeste akende kaudu."
+      },
+      {
+        "speaker": "A",
+        "text": "Võib tunduda, et selline elu oli väga ebamugav. Aga suits kaitses puitu putukate eest ja aitas vilja kuivatada. Talupojad olid väga praktilised inimesed: igal asjal oli mitu otstarvet."
+      },
+      {
+        "speaker": "A",
+        "text": "Edasi läheme külapoodi, mis oli kahekümnenda sajandi alguses üks küla tähtsamaid kohtumispaiku. Siin ei ostetud ainult soola ja suhkrut, vaid kuulati ka uudiseid ja loeti ajalehti, sest kõigil ei olnud raha neid tellida."
+      },
+      {
+        "speaker": "A",
+        "text": "Pärast poodi võite proovida, kuidas leiba küpsetati. Muuseumi pagar näitab, kuidas taignast tehakse päts ja kuidas see ahju lükatakse. Leiba saab pärast ka maitsta, aga arvestage, et see on valmis alles umbes tunni pärast."
+      },
+      {
+        "speaker": "A",
+        "text": "Palun ärge minge hoonetesse, mille uks on köiega suletud. Seal käivad restaureerimistööd ja põrandad ei pruugi olla ohutud. Pildistada võite kõikjal, aga välku palun mitte kasutada, sest see kahjustab vanu tekstiile."
+      },
+      {
+        "speaker": "A",
+        "text": "Ringkäigu lõpus jõuame tuuleveskini, kust avaneb ilus vaade kogu muuseumile. Kui teil on küsimusi, küsige julgelt kohe, mitte alles lõpus."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "1539d45f059eb6e6d8d738e976e7624c6d3b8676c6cf3fce4bf5424da3d6dc3c",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "1f05bd838bc56539904ecb41144719467f95540ee50f49c94a70794e1005940b",
+    "configSha256": "0aef534bb7c7791cb438f92c0f1092ccf057bfa5b76b51642d5513ae3cfac0d2"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis oli rehielamu eripära?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seal elasid ainult loomad."
+        },
+        {
+          "id": "b",
+          "text": "Seal olid elu ja töö ühe katuse all."
+        },
+        {
+          "id": "c",
+          "text": "Sellel oli küla esimene korsten."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Ühe katuse all elati, kuivatati vilja ja talvel peeti mõnikord ka loomi.",
+        "ru": "Под одной крышей жили, сушили зерно, а зимой иногда держали и скот."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks ei olnud suits talupoegade jaoks ainult halb?",
+      "options": [
+        {
+          "id": "a",
+          "text": "See kaitses puitu putukate eest."
+        },
+        {
+          "id": "b",
+          "text": "See tegi toa valgemaks."
+        },
+        {
+          "id": "c",
+          "text": "See peletas metsloomi eemale."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Suits kaitses puitu putukate eest ja aitas vilja kuivatada.",
+        "ru": "Дым защищал дерево от насекомых и помогал сушить зерно."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Miks käidi külapoes ka siis, kui midagi osta polnud vaja?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Seal oli talvel soe."
+        },
+        {
+          "id": "b",
+          "text": "Seal pakuti tasuta toitu."
+        },
+        {
+          "id": "c",
+          "text": "Seal sai teada värskeid uudiseid."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Poes kuulati uudiseid ja loeti ajalehti.",
+        "ru": "В лавке слушали новости и читали газеты."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Millega tuleb leiva maitsmisel arvestada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Selle eest tuleb eraldi maksta."
+        },
+        {
+          "id": "b",
+          "text": "Leib saab valmis alles hiljem."
+        },
+        {
+          "id": "c",
+          "text": "Leiba antakse ainult lastele."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Leib on valmis umbes tunni pärast.",
+        "ru": "Хлеб будет готов примерно через час."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida ei tohi muuseumis teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Pildistada välguga."
+        },
+        {
+          "id": "b",
+          "text": "Pildistada hoonete sees."
+        },
+        {
+          "id": "c",
+          "text": "Esitada küsimusi ringkäigu ajal."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Välguga pildistada ei tohi, sest välk kahjustab vanu tekstiile.",
+        "ru": "Снимать со вспышкой нельзя: вспышка портит старые ткани."
+      }
+    }
+  ]
+}
