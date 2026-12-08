@@ -1,14 +1,14 @@
 {
   "id": "b2-monoloog-energia",
-  "version": 1,
+  "version": 2,
   "type": "fill-gaps",
   "title": {
     "et": "Kortermaja energiakasutuse jälgimine",
     "ru": "Контроль энергопотребления дома"
   },
   "instruction": {
-    "et": "Kuula ettekannet ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. Harjutamisel kuula kaks korda.",
-    "ru": "Прослушайте выступление и заполните десять пропусков одним или двумя словами. Впишите ответ, подходящий по смыслу и грамматической форме. Для тренировки слушайте дважды."
+    "et": "Kuula ettekannet kaks korda ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. See on väljamõeldud õppetekst sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте выступление дважды и заполните десять пропусков одним или двумя словами в подходящей грамматической форме. Это вымышленный учебный текст с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "tervis",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-energia.mp3",
@@ -89,8 +89,8 @@
             "töörühm"
           ],
           "explanation": {
-            "et": "Tekstis: töörühm.",
-            "ru": "В записи: töörühm."
+            "et": "Elanike küsimustele vastamiseks moodustati väike töörühm.",
+            "ru": "Для изучения вопросов жителей создали небольшую рабочую группу (töörühm)."
           }
         }
       ]
@@ -102,11 +102,12 @@
         {
           "id": "g2",
           "answers": [
-            "kolme aasta"
+            "kolme aasta",
+            "3 aasta"
           ],
           "explanation": {
-            "et": "Tekstis: kolme aasta.",
-            "ru": "В записи: kolme aasta."
+            "et": "Esimese sammuna koguti kolme aasta arved. Arvu võib kirjutada ka numbriga: 3 aasta.",
+            "ru": "Сначала собрали счета за три года: kolme aasta. Допустимо записать число цифрой: 3 aasta."
           }
         }
       ]
@@ -121,15 +122,15 @@
             "temperatuur"
           ],
           "explanation": {
-            "et": "Tekstis: temperatuur.",
-            "ru": "В записи: temperatuur."
+            "et": "Tabelisse märgiti välisõhu keskmine temperatuur, et arvestada külma ilma mõju.",
+            "ru": "В таблицу внесли среднюю температуру наружного воздуха, чтобы учесть влияние холода."
           }
         }
       ]
     },
     {
       "id": "q4",
-      "text": "Korteritesse paigaldati ajutised {{g4}}.",
+      "text": "Mitmesse korterisse paigaldati ajutised {{g4}}.",
       "gaps": [
         {
           "id": "g4",
@@ -137,8 +138,8 @@
             "temperatuuriandurid"
           ],
           "explanation": {
-            "et": "Tekstis: temperatuuriandurid.",
-            "ru": "В записи: temperatuuriandurid."
+            "et": "Ajutised temperatuuriandurid paigaldati mitmesse korterisse; osalemine oli vabatahtlik.",
+            "ru": "В нескольких квартирах установили временные датчики температуры; участие было добровольным."
           }
         }
       ]
@@ -153,25 +154,24 @@
             "tasakaalu"
           ],
           "explanation": {
-            "et": "Tekstis: tasakaalu.",
-            "ru": "В записи: tasakaalu."
+            "et": "Spetsialist soovitas kontrollida küttesüsteemi tasakaalu enne suuremaid investeeringuid.",
+            "ru": "Специалист предложил до крупных инвестиций проверить баланс системы отопления."
           }
         }
       ]
     },
     {
       "id": "q6",
-      "text": "Elanikelt küsiti {{g6}}.",
+      "text": "Pärast süsteemi seadistamist küsiti elanikelt kirjalikku {{g6}}.",
       "gaps": [
         {
           "id": "g6",
           "answers": [
-            "kirjalikku tagasisidet",
             "tagasisidet"
           ],
           "explanation": {
-            "et": "Tekstis: kirjalikku tagasisidet.",
-            "ru": "В записи: kirjalikku tagasisidet."
+            "et": "Pärast seadistamist paluti elanikelt kirjalikku tagasisidet, et täiendada mõõtmisi inimeste kogemustega.",
+            "ru": "После настройки у жителей попросили письменную обратную связь, чтобы дополнить измерения их опытом."
           }
         }
       ]
@@ -186,41 +186,41 @@
             "liikumisandureid"
           ],
           "explanation": {
-            "et": "Tekstis: liikumisandureid.",
-            "ru": "В записи: liikumisandureid."
+            "et": "Ühes trepikojas katsetati liikumisandureid, et uurida elektritarbimist ja rahulolu.",
+            "ru": "В одном подъезде испытали датчики движения, чтобы оценить расход электричества и удовлетворённость жителей."
           }
         }
       ]
     },
     {
       "id": "q8",
-      "text": "Katse kestis {{g8}}.",
+      "text": "Trepikoja valgustuse katse kestis {{g8}}.",
       "gaps": [
         {
           "id": "g8",
           "answers": [
-            "kaks kuud"
+            "kaks kuud",
+            "2 kuud"
           ],
           "explanation": {
-            "et": "Tekstis: kaks kuud.",
-            "ru": "В записи: kaks kuud."
+            "et": "Valgustuse katse kestis kaks kuud. Arvu võib kirjutada ka numbriga: 2 kuud.",
+            "ru": "Испытание освещения длилось два месяца: kaks kuud. Допустимо также 2 kuud."
           }
         }
       ]
     },
     {
       "id": "q9",
-      "text": "Projekti lõpus koostati {{g9}}.",
+      "text": "Projekti lõpus koostati lühike {{g9}}.",
       "gaps": [
         {
           "id": "g9",
           "answers": [
-            "lühike aruanne",
             "aruanne"
           ],
           "explanation": {
-            "et": "Tekstis: lühike aruanne.",
-            "ru": "В записи: lühike aruanne."
+            "et": "Projekti lõpus koostati lühike aruanne, milles eristati tulemusi ja tulevikuhinnanguid.",
+            "ru": "В конце проекта составили краткий отчёт, отделив результаты измерений от прогнозов."
           }
         }
       ]
@@ -235,8 +235,8 @@
             "energiaauditit"
           ],
           "explanation": {
-            "et": "Tekstis: energiaauditit.",
-            "ru": "В записи: energiaauditit."
+            "et": "Järgmiseks kavandatakse põhjalikumat energiaauditit, mis aitab otsustada tööde järjekorra.",
+            "ru": "Далее планируется более подробный энергоаудит, который поможет определить порядок работ."
           }
         }
       ]
