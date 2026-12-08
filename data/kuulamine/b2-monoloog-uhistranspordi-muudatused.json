@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-08; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-08; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-uhistranspordi-muudatused.mp3",
@@ -65,7 +65,10 @@
     "scriptSha256": "9a60fa2c489999915d96c2509d1b11a4b5ce473b2ace50987414e07144600ac8",
     "generatedAt": "2026-12-08",
     "audioSha256": "546ea9e5938584a30aa7f1811625185050a0d06932f954c5f518c281299a7985",
-    "configSha256": "c3297a7067fe057c093cf4240968ed8454dd6b207edc78cbe083be77009db539"
+    "configSha256": "c3297a7067fe057c093cf4240968ed8454dd6b207edc78cbe083be77009db539",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "546ea9e5938584a30aa7f1811625185050a0d06932f954c5f518c281299a7985"
   },
   "items": [
     {

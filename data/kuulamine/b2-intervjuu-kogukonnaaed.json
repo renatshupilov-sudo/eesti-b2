@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-08; native check, human listening and independent audit pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-08; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-kogukonnaaed.mp3",
@@ -91,7 +91,10 @@
     "scriptSha256": "ea6974c40ddb58b02a59ff624f0fdedf63a4f0a94f2b63bd2f2bb2ecd4d8d1bf",
     "generatedAt": "2026-12-08",
     "audioSha256": "6e73c14cbe09cd4afde72f84664d130edfa5c1aadcdfc0e3b44ebbf706d0641c",
-    "configSha256": "41f2874ae53208eb6b95753c2688e2819e5e579fb8a4a91ae0b6d7e92470f7e3"
+    "configSha256": "41f2874ae53208eb6b95753c2688e2819e5e579fb8a4a91ae0b6d7e92470f7e3",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "6e73c14cbe09cd4afde72f84664d130edfa5c1aadcdfc0e3b44ebbf706d0641c"
   },
   "items": [
     {
