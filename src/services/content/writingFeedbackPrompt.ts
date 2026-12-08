@@ -44,7 +44,7 @@ export function buildFeedbackPrompt(task: WritingTask, text: string, lang: 'et' 
     '2. Vigade tabel: | Oli (täpne tsitaat) | Õige | Põhjus (käändevorm, rektsioon, sõnajärg, õigekiri, kirjavahemärk, sõnavalik, stiil) |. Kõigepealt kõige raskemad vead.',
     '3. Parandatud tekst, milles on muudetud ainult kindlad vead. Stiilisoovitused esita eraldi ja säilita õppija mõte, faktid ning sobiv sõnastus.',
     '4. Kolm kõige olulisemat soovitust järgmiseks korraks.',
-    '5. Põhjendatud esialgne hinnang teksti B2-tasemele vastavuse kohta. Kui tõendeid napib, ütle seda. Ära anna ametlikku punktisummat ega luba eksami sooritamist: see ei ole eksamihinne.',
+    '5. Esialgne hinnang koos põhjendusega: kas tekst vastab B2-tasemele? Kui tõendeid napib, ütle seda. Ära anna ametlikku punktisummat ega ennusta, kas eksam õnnestub: see ei ole eksamihinne.',
   );
   if (lang === 'ru') lines.push('', 'Selgitused (punktid 1, 4, 5 ja tabeli veerg „Põhjus“) kirjuta vene keeles; tsitaadid ja parandused jäävad eesti keelde.');
   return lines.join('\n');
