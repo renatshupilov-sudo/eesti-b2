@@ -1,14 +1,14 @@
 {
   "id": "toitumine-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: toit ja toitumine",
     "ru": "Словосочетания B2: еда и питание"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad ja arvud on harjutuseks välja mõeldud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации и числа вымышлены для упражнения."
   },
   "skill": "sonavara",
   "topic": "toitumine",
@@ -25,12 +25,12 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending. GPT B2 context revision; independent linguistic and human review pending."
   },
   "items": [
     {
       "id": "i1",
-      "text": "Arst soovitas tal vähendada soola {{g1}}.",
+      "text": "Uuringus paluti osalejatel märkida, kui palju suhkrut nad iga päev toidu ja jookidega saavad. Eesmärk oli hinnata suhkru {{g1}}, mitte inimeste teadmisi toitumisest.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -44,11 +44,11 @@
             "tootmist",
             "tarbimist",
             "varumist",
-            "kulutamist"
+            "müümist"
           ],
           "explanation": {
-            "et": "Soola, suhkru või alkoholi tarbimist vähendama on kindel ühend. Tootmine ja varumine käivad tootja või hoidja kohta, soola kulutamine tähendab köögis kuluvat kogust, mitte toitumist.",
-            "ru": "Tarbimist vähendama — сократить потребление (соли, сахара). Tootmine, varumine — о производстве и запасах, kulutama — о деньгах и силах."
+            "et": "Suhkru tarbimine tähendab siin toiduga saadavat suhkrukogust. Tootmine, varumine ja müümine kirjeldavad suhkru valmistamist, tagavaraks kogumist või müüki. Küsimustik puudutab söödud ja joodud koguseid.",
+            "ru": "Tarbimine здесь — потребление сахара с едой и напитками. Tootmine — производство, varumine — создание запасов, müümine — продажа. В опросе речь о потреблённом количестве."
           },
           "references": [
             {
@@ -60,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Paljud inimesed {{g2}} dieeti, et kaalu langetada.",
+      "text": "Kohvikus jäi varem iga päev mitu portsjonit müümata. Nüüd registreeritakse müüdud portsjonite arv, et valmistatavad kogused viia {{g2}} tegeliku nõudlusega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -68,24 +68,21 @@
         {
           "id": "g2",
           "answers": [
-            "peavad"
+            "vastavusse"
           ],
           "options": [
-            "hoiavad",
-            "kannavad",
-            "peavad",
-            "seavad"
+            "vastuollu",
+            "võrdlusse",
+            "vastavusse",
+            "vastasseisu"
           ],
           "explanation": {
-            "et": "Dieeti pidama on kindel ühend (nagu ka paastu pidama). „Dieeti hoidma“ on venepärane viga; õige on „dieedist kinni hoidma“. Kandma ja seadma dieediga ei sobi.",
-            "ru": "Dieeti pidama — сидеть на диете. «Dieeti hoidma» — калька с русского «держать диету»; правильно «dieedist kinni hoidma». Kandma и seadma здесь не подходят."
+            "et": "Millegagi vastavusse viima tähendab midagi nii muutma, et see vastaks teisele asjaolule. Vastuollu või vastasseisu viimine tekitaks lahknevuse või konflikti; võrdlemine ei muuda koguseid. Siin kohandatakse valmistatavaid koguseid tegeliku nõudluse järgi.",
+            "ru": "Vastavusse viima — привести в соответствие. Vastuollu и vastasseisu viima означали бы создать противоречие или конфликт; сравнение само по себе не меняет объём. Здесь количество приготовленной еды приводят в соответствие со спросом."
           },
           "references": [
             {
-              "sonaveeb": "dieet"
-            },
-            {
-              "sonaveeb": "pidama"
+              "sonaveeb": "vastavus"
             }
           ]
         }
@@ -93,7 +90,7 @@
     },
     {
       "id": "i3",
-      "text": "Ta võttis kolme kuuga kümme kilo {{g3}}.",
+      "text": "Uus menüü ei pea olema kallim kui vana. Kokk tahab kasutada sama eelarvet, kuid lisada seniste kolme supi kõrvale veel erinevaid roogi, et toiduvalikut {{g3}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -101,21 +98,21 @@
         {
           "id": "g3",
           "answers": [
-            "alla"
+            "mitmekesistada"
           ],
           "options": [
-            "alla",
-            "ära",
-            "välja",
-            "üle"
+            "mitmekesistada",
+            "ühtlustada",
+            "kitsendada",
+            "piirata"
           ],
           "explanation": {
-            "et": "Kaalust alla võtma (ka kilosid alla võtma) = kaalu vähendama. Ära, välja ja üle seda tähendust ei anna.",
-            "ru": "Alla võtma (kilo) — похудеть, сбросить вес. Ära, välja, üle такого значения не дают."
+            "et": "Mitmekesistama tähendab valikut mitmekesisemaks muutma. Ühtlustamine vähendaks erinevusi, kitsendamine ja piiramine vähendaksid võimalusi. Siin lisatakse erinevaid roogi.",
+            "ru": "Mitmekesistama — разнообразить. Ühtlustama — сделать более однообразным, kitsendama и piirama — сузить или ограничить выбор. Здесь добавляют различные блюда."
           },
           "references": [
             {
-              "sonaveeb": "alla võtma"
+              "sonaveeb": "mitmekesistama"
             }
           ]
         }
@@ -123,7 +120,7 @@
     },
     {
       "id": "i4",
-      "text": "Ma pole täna veel midagi söönud, mul on kõht {{g4}}.",
+      "text": "Kohviku omanik soovib, et klient näeks juba enne tellimist, millest roog koosneb. Seepärast otsustas ta iga roa koostisosad menüüs selgelt välja {{g4}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -131,24 +128,21 @@
         {
           "id": "g4",
           "answers": [
-            "tühi"
+            "tuua"
           ],
           "options": [
-            "vaba",
-            "tühi",
-            "lahti",
-            "täis"
+            "mõelda",
+            "jätta",
+            "vahetada",
+            "tuua"
           ],
           "explanation": {
-            "et": "Kõht on tühi = on nälg. „Kõht on lahti“ tähendab kõhulahtisust, „kõht on täis“ on vastupidine olukord, „vaba“ kõhu kohta ei sobi.",
-            "ru": "Kõht on tühi — хочется есть. «Kõht on lahti» — понос, «kõht on täis» — наоборот, сыт; vaba о животе не говорят."
+            "et": "Välja tooma tähendab siin midagi esile tõstma või selgelt esitama. Välja mõtlema tähendab midagi uut leiutama, välja vahetama midagi asendama ning välja jätma midagi nimetamata jätma. Klient peab saama lugeda tegelikke koostisosi.",
+            "ru": "Välja tooma — выделить, явно указать. Välja mõtlema — придумать, välja vahetama — заменить, välja jätma — опустить. Клиенту нужно увидеть фактический состав блюда."
           },
           "references": [
             {
-              "sonaveeb": "kõht"
-            },
-            {
-              "sonaveeb": "tühi"
+              "sonaveeb": "välja tooma"
             }
           ]
         }
@@ -156,7 +150,7 @@
     },
     {
       "id": "i5",
-      "text": "Ettekandja võttis meilt {{g5}} vastu ja tõi peagi joogid.",
+      "text": "Ettekandja kirjutas klientide soovid üles, kuid kokk ei olnud neid veel saanud. Nüüd peab ettekandja tellimuse kööki {{g5}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -164,24 +158,21 @@
         {
           "id": "g5",
           "answers": [
-            "tellimuse"
+            "edastama"
           ],
           "options": [
-            "retsepti",
-            "söögiisu",
-            "tellimuse",
-            "maitse"
+            "tühistama",
+            "tagastama",
+            "edastama",
+            "säilitama"
           ],
           "explanation": {
-            "et": "Tellimust vastu võtma on kindel ühend. Retsept, söögiisu ja maitse ei sobi siin kontekstis „vastu võtma“ juurde.",
-            "ru": "Tellimust vastu võtma — принять заказ. Retsept, söögiisu, maitse в этом контексте с vastu võtma не сочетаются."
+            "et": "Tellimust edastama tähendab selle teisele isikule või üksusele edasi andma. Tühistamine lõpetaks tellimuse kehtivuse, tagastamine annaks selle tagasi ja säilitamine jätaks selle alles. Kokk peab tellimuse kätte saama.",
+            "ru": "Edastama — передать заказ дальше. Tühistama — отменить, tagastama — вернуть, säilitama — сохранить. Заказ должен поступить на кухню."
           },
           "references": [
             {
-              "sonaveeb": "tellimus"
-            },
-            {
-              "sonaveeb": "vastu võtma"
+              "sonaveeb": "edastama"
             }
           ]
         }
@@ -189,7 +180,7 @@
     },
     {
       "id": "i6",
-      "text": "Söögi {{g6}} tuleb käed korralikult puhtaks pesta.",
+      "text": "Enne uut nädalat uurib söökla, mitu inimest on lõuna tellinud. Toidu valmistamisel lähtutakse registreeritud {{g6}}, mitte sellest, kui palju toitu eelmisel nädalal valmistati.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -197,21 +188,24 @@
         {
           "id": "g6",
           "answers": [
-            "eel"
+            "tellimustest"
           ],
           "options": [
-            "eel",
-            "taga",
-            "vastu",
-            "peal"
+            "tellimustest",
+            "kaebustest",
+            "retseptidest",
+            "allahindlustest"
           ],
           "explanation": {
-            "et": "Söögi eel = enne sööki. „Vastu“ võib küll aega väljendada (hommiku vastu), kuid „söögi vastu“ ei tähenda „enne sööki“; taga ja peal väljendavad kohta.",
-            "ru": "Söögi eel — перед едой. Vastu может выражать время (hommiku vastu — под утро), но «söögi vastu» не значит «перед едой»; taga и peal выражают место."
+            "et": "Millestki lähtuma tähendab midagi oma tegevuse aluseks võtma. Siin määravad valmistatava koguse registreeritud tellimused. Kaebused väljendavad rahulolematust, retseptid kirjeldavad valmistamisviisi ja allahindlused puudutavad hinda.",
+            "ru": "Lähtuma millestki — исходить из чего-либо. Здесь количество еды зависит от зарегистрированных заказов. Kaebused — жалобы, retseptid — рецепты, allahindlused — скидки."
           },
           "references": [
             {
-              "sonaveeb": "eel"
+              "sonaveeb": "lähtuma"
+            },
+            {
+              "sonaveeb": "tellimus"
             }
           ]
         }
@@ -219,7 +213,7 @@
     },
     {
       "id": "i7",
-      "text": "Supp on liiga {{g7}}, lisa natuke vett.",
+      "text": "Restoranis ei muudeta retsepte ühe külalise arvamuse põhjal. Kogutakse mitme nädala tagasisidet, et teha selle põhjal põhjendatud {{g7}} selle kohta, millised road klientidele meeldivad.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -227,21 +221,21 @@
         {
           "id": "g7",
           "answers": [
-            "soolane"
+            "järeldusi"
           ],
           "options": [
-            "soolane",
-            "lahja",
-            "vedel",
-            "maitsetu"
+            "tellimusi",
+            "lubadusi",
+            "kulutusi",
+            "järeldusi"
           ],
           "explanation": {
-            "et": "Vett lisatakse siis, kui supp on liiga soolane. Lahja, vedela või maitsetu supi puhul vesi ei aita, vaid teeb asja hullemaks.",
-            "ru": "Воду добавляют, когда суп слишком солёный. Lahja, vedel, maitsetu — вода только ухудшит."
+            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal midagi otsustama või tuletama. Tellimused väljendavad soovi midagi saada, lubadused kohustust midagi teha ja kulutused raha kasutamist. Tagasiside põhjal hinnatakse klientide eelistusi.",
+            "ru": "Järeldusi tegema — делать выводы. Tellimused — заказы, lubadused — обещания, kulutused — расходы. Здесь по отзывам определяют предпочтения клиентов."
           },
           "references": [
             {
-              "sonaveeb": "soolane"
+              "sonaveeb": "järeldus"
             }
           ]
         }
@@ -249,7 +243,7 @@
     },
     {
       "id": "i8",
-      "text": "Lapsed peaksid iga päev {{g8}} piisavalt puu- ja köögivilju.",
+      "text": "Kooli söökla uuris õpilaste soove enne uue menüü koostamist. Menüü ei põhine ainult koka eelistustel: õpilaste tagasiside võetakse {{g8}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -257,21 +251,24 @@
         {
           "id": "g8",
           "answers": [
-            "saama"
+            "arvesse"
           ],
           "options": [
-            "andma",
-            "saama",
-            "pakkuma",
-            "tooma"
+            "ette",
+            "arvesse",
+            "vastu",
+            "kaasa"
           ],
           "explanation": {
-            "et": "Saama = (toiduga) kätte saama, sööma. Andma, pakkuma ja tooma eeldavad, et tegija on keegi teine (vanemad annavad lastele).",
-            "ru": "Saama — получать (с едой). Andma, pakkuma, tooma предполагают другого исполнителя (родители дают детям)."
+            "et": "Arvesse võtma tähendab teatud asjaoluga otsustamisel arvestama. Ette võtma tähendab midagi tegema asuma, vastu võtma tähendab midagi vastu saama või heaks kiitma ja kaasa võtma tähendab midagi endaga viima. Tagasiside kogumine on juba toimunud; nüüd kasutatakse seda menüü koostamisel.",
+            "ru": "Arvesse võtma — учитывать при принятии решения. Ette võtma — предпринять, vastu võtma — принять, kaasa võtma — взять с собой. Отзывы уже собраны; теперь их учитывают в меню."
           },
           "references": [
             {
-              "sonaveeb": "saama"
+              "sonaveeb": "arvesse võtma"
+            },
+            {
+              "sonaveeb": "arvestama"
             }
           ]
         }
@@ -279,29 +276,29 @@
     },
     {
       "id": "i9",
-      "text": "Tal on pähklite vastu {{g9}}.",
+      "text": "Klient küsis kastme täpset koostist. Ettekandja ei teadnud seda ja läks kokalt küsima, et anda kliendi küsimusele faktidel põhinev {{g9}}.",
       "grammar": [
-        "kaanded"
+        "pusiuhendid"
       ],
       "gaps": [
         {
           "id": "g9",
           "answers": [
-            "allergia"
+            "vastus"
           ],
           "options": [
-            "allergiline",
-            "allergia",
-            "allergiat",
-            "allergiaga"
+            "vastus",
+            "luba",
+            "soovitus",
+            "etteheide"
           ],
           "explanation": {
-            "et": "Jaatavas omamislauses on loendatav alus nimetavas: tal on allergia. Eitavas lauses oleks osastav (tal ei ole allergiat). Allergiline on omadussõna: ta on allergiline.",
-            "ru": "В утвердительной конструкции обладания исчисляемое подлежащее в номинативе: tal on allergia. В отрицании — партитив (tal ei ole allergiat). Allergiline — прилагательное: ta on allergiline."
+            "et": "Küsimusele vastust andma tähendab küsitud teavet edastama. Luba võimaldab midagi teha, soovitus annab nõu ja etteheide väljendab rahulolematust. Klient küsis koostise kohta, mitte nõu ega luba.",
+            "ru": "Küsimusele vastust andma — дать ответ на вопрос. Luba — разрешение, soovitus — рекомендация, etteheide — упрёк. Клиент спрашивает состав, а не просит совета или разрешения."
           },
           "references": [
             {
-              "sonaveeb": "allergia"
+              "sonaveeb": "vastus"
             }
           ]
         }
@@ -309,7 +306,7 @@
     },
     {
       "id": "i10",
-      "text": "Liiga rasvane toit {{g10}} tervisele halvasti.",
+      "text": "Kohvik valmistas lõunaks 60 portsjonit, kuid müüs 48. Päeva lõpuks jäi kaksteist portsjonit {{g10}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -317,21 +314,21 @@
         {
           "id": "g10",
           "answers": [
-            "mõjub"
+            "üle"
           ],
           "options": [
-            "teeb",
-            "mõjub",
-            "annab",
-            "käib"
+            "puudu",
+            "vahele",
+            "maha",
+            "üle"
           ],
           "explanation": {
-            "et": "Millelegi halvasti mõjuma on kindel ühend. Tegema nõuaks nimisõna (teeb tervisele kahju), andma ei sobi; „närvidele käima“ on olemas, aga „tervisele halvasti käima“ ei ole.",
-            "ru": "Mõjuma halvasti — плохо влиять. Tegema требует существительного (teeb kahju), andma не подходит; «närvidele käima» существует, но «tervisele halvasti käima» — нет."
+            "et": "Üle jääma tähendab, et mingi osa jääb pärast kasutamist alles. Puudu jääma tähendab, et kogusest ei piisa. Maha jääma võib tähendada näiteks teistest aeglasemaks jäämist; vahele jääma võib tähendada vahelt ära jäämist või millegi vahele sattumist. Müümata jäi 12 portsjonit.",
+            "ru": "Üle jääma — остаться в избытке. Puudu jääma — не хватить, maha jääma — отстать или не успеть, vahele jääma — оказаться между чем-либо или попасться. Здесь осталось 12 непроданных порций."
           },
           "references": [
             {
-              "sonaveeb": "mõjuma"
+              "sonaveeb": "üle jääma"
             }
           ]
         }
@@ -339,7 +336,7 @@
     },
     {
       "id": "i11",
-      "text": "Lõunaks pakub kohvik soodsat {{g11}}.",
+      "text": "Tootja muutis retsepti ja kasutas varem lisatud piima asemel kaerajooki. Ta {{g11}} seega ühe koostisosa teisega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -347,21 +344,21 @@
         {
           "id": "g11",
           "answers": [
-            "päevapraadi"
+            "asendas"
           ],
           "options": [
-            "päevakava",
-            "päevapraadi",
-            "päevakorda",
-            "päevaraha"
+            "segas",
+            "võrdles",
+            "asendas",
+            "ühendas"
           ],
           "explanation": {
-            "et": "Päevapraad on päeva soodne põhiroog. Päevakava, päevakord ja päevaraha ei ole toidud.",
-            "ru": "Päevapraad — блюдо дня. Päevakava, päevakord, päevaraha — не еда."
+            "et": "Midagi millegagi asendama tähendab ühe asja asemel teist kasutama. Võrdlemine toob välja sarnasusi ja erinevusi, segamine ning ühendamine paneksid asjad kokku. Uues retseptis kasutati kaerajooki piima asemel, mitte koos piimaga.",
+            "ru": "Asendama midagi millegagi — заменять одно другим. Võrdlema — сравнивать, segama — смешивать, ühendama — соединять. В новом рецепте овсяный напиток используется вместо молока."
           },
           "references": [
             {
-              "sonaveeb": "päevapraad"
+              "sonaveeb": "asendama"
             }
           ]
         }
@@ -369,7 +366,7 @@
     },
     {
       "id": "i12",
-      "text": "Pärast pühi otsustasin magusast mõneks ajaks {{g12}}.",
+      "text": "Pere kavandas nädala toidud ette ja ostis ainult vajaliku koguse. Varem tuli osa ostetud toidust ära visata, nüüd aitab planeerimine toidu {{g12}} vähendada.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -377,21 +374,21 @@
         {
           "id": "g12",
           "answers": [
-            "loobuda"
+            "raiskamist"
           ],
           "options": [
-            "lahkuda",
-            "pageda",
-            "loobuda",
-            "minna"
+            "säilitamist",
+            "raiskamist",
+            "serveerimist",
+            "valmistamist"
           ],
           "explanation": {
-            "et": "Millestki loobuma = sellest edaspidi keelduma. Lahkuma, pagema ja minema tähendavad siin liikumist, mitte keeldumist.",
-            "ru": "Loobuma (millestki) — отказаться от чего-то. Lahkuma, pagema, minema здесь означают перемещение, а не отказ."
+            "et": "Toidu raiskamine tähendab siin kasutuskõlbliku toidu tarbetut äraviskamist. Säilitamine hoiab toitu alles, valmistamine teeb selle söömiseks valmis ning serveerimine tähendab selle lauale andmist. Planeerimise eesmärk on ära visatava toidu koguse vähendamine.",
+            "ru": "Toidu raiskamine — напрасная трата еды, в данном случае выбрасывание пригодных продуктов. Säilitamine — хранение, valmistamine — приготовление, serveerimine — подача. Планирование помогает уменьшить количество выбрасываемых продуктов."
           },
           "references": [
             {
-              "sonaveeb": "loobuma"
+              "sonaveeb": "raiskama"
             }
           ]
         }
