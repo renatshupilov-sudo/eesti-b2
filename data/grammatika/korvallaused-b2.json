@@ -1,0 +1,395 @@
+{
+  "id": "korvallaused-b2",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Siirdelaused: kes, mis, kus, kust, kuhu",
+    "ru": "Относительные придаточные: kes, mis, kus, kust, kuhu"
+  },
+  "instruction": {
+    "et": "Vali sobiv asesõna. Selle kuju oleneb rollist kõrvallauses: alus, sihitis, omaja, koht, suund või lähtekoht, verbi või kaassõna nõue. Põhjasõna kääne asesõna vormi ei mõjuta.",
+    "ru": "Выберите подходящее местоимение. Его форма зависит от роли в придаточном: подлежащее, дополнение, обладатель, место, направление или исходная точка, управление глагола или послелога. Падеж определяемого слова не важен."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "korvallaused"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Kolleeg, {{g1}} ma projekti ajal kõige rohkem lootsin, lahkus ootamatult firmast.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "kellele"
+          ],
+          "options": [
+            "kellest",
+            "kellelt",
+            "kellele",
+            "kellel"
+          ],
+          "explanation": {
+            "et": "Lootma kellele/millele (siin: toetuma). Siirdelause asesõna kääne ei sõltu põhjasõna käändest, vaid kõrvallause verbist: ma lootsin kolleegile → kolleeg, kellele ma lootsin.",
+            "ru": "Lootma kellele — полагаться на кого-то. Относительное местоимение ставится в том падеже, которого требует глагол придаточного: lootsin kolleegile → kellele."
+          },
+          "references": [
+            {
+              "sonaveeb": "lootma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Seadus, {{g2}} üle parlamendis mitu kuud vaieldi, jõustub järgmisel aastal.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "mille"
+          ],
+          "options": [
+            "mida",
+            "mille",
+            "milles",
+            "millele"
+          ],
+          "explanation": {
+            "et": "Kaassõna üle nõuab omastavat: vaieldi seaduse üle → mille üle.",
+            "ru": "Послелог üle требует генитива: vaieldi seaduse üle → mille üle."
+          },
+          "references": [
+            {
+              "sonaveeb": "üle"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Küla, {{g3}} ta pärit on, asub Peipsi järve ääres.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "kust"
+          ],
+          "options": [
+            "kus",
+            "kust",
+            "kuhu",
+            "milles"
+          ],
+          "explanation": {
+            "et": "Pärit olema kust: ta on pärit sellest külast → küla, kust ta pärit on. Kus näitab asukohta, kuhu suunda. Kirjakeeles on õige „kust“, „kus … pärit“ on kõnekeelne.",
+            "ru": "Pärit olema kust — быть родом откуда. Kus — где, kuhu — куда. В литературном языке — kust, «kus … pärit» разговорное."
+          },
+          "references": [
+            {
+              "sonaveeb": "pärit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Elanikud, {{g4}} pole oma autot, sõltuvad täielikult bussiliiklusest.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "kellel"
+          ],
+          "options": [
+            "kes",
+            "kellel",
+            "kelle",
+            "kellelt"
+          ],
+          "explanation": {
+            "et": "Omamist väljendab alalütlev: neil pole autot → elanikud, kellel pole autot. Vorm „kellel“ sobib nii ainsuse kui ka mitmuse põhjasõnaga.",
+            "ru": "Обладание выражается адессивом: neil pole autot → kellel pole autot. Форма kellel годится и при единственном, и при множественном числе."
+          },
+          "references": [
+            {
+              "sonaveeb": "olema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Uuring, {{g5}} tulemused eile avaldati, näitab, et noored loevad üha vähem raamatuid.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "mille"
+          ],
+          "options": [
+            "mis",
+            "millel",
+            "mille",
+            "millele"
+          ],
+          "explanation": {
+            "et": "Omastav näitab kuuluvust: uuringu tulemused → uuring, mille tulemused.",
+            "ru": "Генитив показывает принадлежность: uuringu tulemused → mille tulemused."
+          },
+          "references": [
+            {
+              "sonaveeb": "uuring"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Arst, {{g6}} ma pärast operatsiooni palju kasulikku nõu sain, on praegu puhkusel.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "kellelt"
+          ],
+          "options": [
+            "kellele",
+            "kellelt",
+            "kellest",
+            "kelle"
+          ],
+          "explanation": {
+            "et": "Nõu saama kellelt: alaltütlev näitab, kellelt midagi saadakse. Sain arstilt nõu → arst, kellelt ma nõu sain.",
+            "ru": "Nõu saama kellelt — получить совет от кого (аблатив): sain arstilt nõu → kellelt."
+          },
+          "references": [
+            {
+              "sonaveeb": "nõu"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Probleem, {{g7}} me koosolekul rääkisime, vajab kiiret lahendust.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "millest"
+          ],
+          "options": [
+            "mida",
+            "millest",
+            "millele",
+            "milles"
+          ],
+          "explanation": {
+            "et": "Rääkima millest (teemast): rääkisime probleemist → probleem, millest me rääkisime.",
+            "ru": "Rääkima millest — говорить о чём: rääkisime probleemist → millest."
+          },
+          "references": [
+            {
+              "sonaveeb": "rääkima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Firma, {{g8}} ta kandideeris, nõudis head inglise keele oskust.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "kuhu"
+          ],
+          "options": [
+            "kuhu",
+            "kus",
+            "kust",
+            "millel"
+          ],
+          "explanation": {
+            "et": "Kandideerima kuhu/millele: ta kandideeris sellesse firmasse → firma, kuhu ta kandideeris. „Millele“ käib ametikoha kohta (kandideeris ametikohale), „kuhu“ asutuse kohta.",
+            "ru": "Kandideerima kuhu/millele — претендовать на место, подавать заявление (в фирму, на должность)."
+          },
+          "references": [
+            {
+              "sonaveeb": "kandideerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Õpetaja, {{g9}} kõik õpilased austasid, jäi pärast neljakümmet tööaastat pensionile.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "keda"
+          ],
+          "options": [
+            "kes",
+            "kelle",
+            "keda",
+            "kellele"
+          ],
+          "explanation": {
+            "et": "Austama nõuab osastavat sihitist: õpilased austasid õpetajat → õpetaja, keda õpilased austasid. Kes oleks alus, aga alus on siin „õpilased“.",
+            "ru": "Austama требует партитива: austasid õpetajat → keda. Kes был бы подлежащим, но подлежащее — õpilased."
+          },
+          "references": [
+            {
+              "sonaveeb": "austama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Rong jäi tund aega hiljaks, {{g10}} keegi rahul ei olnud.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "millega"
+          ],
+          "options": [
+            "mis",
+            "millega",
+            "millest",
+            "millele"
+          ],
+          "explanation": {
+            "et": "Rahul olema millega: keegi ei olnud hilinemisega rahul. Siin viitab „millega“ kogu eelnevale lausele. Kogu lausele viidates kasutatakse mis-asesõna vorme, mitte kes-vorme.",
+            "ru": "Rahul olema millega — быть довольным чем. Здесь millega относится ко всему предыдущему предложению. При отсылке ко всему предложению используются формы mis, а не kes."
+          },
+          "references": [
+            {
+              "sonaveeb": "rahul"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Naaber, {{g11}} ma eile trepikojas tülli läksin, saatis mulle vabandava sõnumi.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "kellega"
+          ],
+          "options": [
+            "kellele",
+            "kellega",
+            "kellelt",
+            "kellest"
+          ],
+          "explanation": {
+            "et": "Tülli minema kellega: läksin naabriga tülli → naaber, kellega ma tülli läksin.",
+            "ru": "Tülli minema kellega — поссориться с кем."
+          },
+          "references": [
+            {
+              "sonaveeb": "tüli"
+            },
+            {
+              "sonaveeb": "minema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Need, {{g12}} kursus huvitab, peavad registreeruma reedeks.",
+      "grammar": [
+        "korvallaused"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "keda"
+          ],
+          "options": [
+            "kes",
+            "keda",
+            "kellele",
+            "kellel"
+          ],
+          "explanation": {
+            "et": "Huvitama nõuab osastavat: kursus huvitab neid → need, keda kursus huvitab. Alus on siin „kursus“, mitte asesõna.",
+            "ru": "Huvitama требует партитива: kursus huvitab neid → keda. Подлежащее здесь kursus, а не местоимение."
+          },
+          "references": [
+            {
+              "sonaveeb": "huvitama"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
