@@ -33,7 +33,7 @@
     "paragraphs": [
       "Veel viis aastat tagasi oli Vesioja linnas talvel jalgratast näha harva. Talvel sõitsid rattaga peamiselt need, kellel muud valikut polnud. Kui lumi maha tuli, jäid rattateed sageli nädalateks lumest puhastamata ja paljudes kohtades kuhjati sõiduteedelt lükatud lumi just neile. Linnavalitsuse liikluskorraldaja Kristjan Mägi meenutab, et kaebusi ei tulnud peaaegu üldse. „Me tõlgendasime seda nii, et talvel ei vaja keegi rattateid. Hiljem saime aru, et inimesed olid lihtsalt lootuse kaotanud,“ ütleb ta.",
       "Muutus algas ühest küsitlusest, millele vastas ligi kaks tuhat inimest. Linn uuris elanikelt, miks nad talvel sõidavad autoga või bussiga, kuigi suvel liiguvad rattaga. Kõige sagedamini nimetati mitte külma, vaid libedust ja lumevalle ristmikel. Paljud vastajad kirjutasid, et oleksid valmis sõitma ka miinuskraadidega, kui teekate oleks ohutu. Selle põhjal otsustati katsetada uut korda: kolme peamise rattatee puhastamine muudeti sama tähtsaks kui sõiduteede puhastamine.",
-      "Katseaasta reeglid olid lihtsad. Rattateid hakkas puhastama sama firma, mis hoolitses ka sõiduteede eest. Peamised rattateed pidid olema lumest puhastatud hommikul kella seitsmeks, enne kui inimesed tööle ja kooli lähevad. Libeduse vastu kasutati soola asemel peent killustikku, sest linna hinnangul kahjustab sool jalgrattaid ja haljastust. Lisaks pandi rattateede äärde sildid telefoninumbriga, millel sai puhastamata lõigust teatada. Hiljem loodi ka veebikaart, kus oli näha, millised lõigud on juba puhastatud. Esimesel talvel tuli üle kahesaja teate ja enamik neist puudutas ristmikke.",
+      "Katseaasta reeglid olid lihtsad. Rattateid hakkas puhastama sama firma, mis hoolitses ka sõiduteede eest. Peamised rattateed pidid olema lumest puhastatud hommikul kella seitsmeks, enne kui inimesed tööle ja kooli lähevad. Libeduse vastu kasutati soola asemel peent killustikku, sest linna hinnangul kahjustab sool jalgrattaid ja haljastust. Lisaks pandi rattateede äärde sildid telefoninumbriga, millele helistades sai puhastamata lõigust teatada. Hiljem loodi ka veebikaart, kus oli näha, millised lõigud on juba puhastatud. Esimesel talvel tuli üle kahesaja teate ja enamik neist puudutas ristmikke.",
       "Tulemused üllatasid ka korraldajaid. Loendurite andmetel oli peamistel rattateedel jaanuarikuiste rattasõitude arv umbes kolmandik suvisest tasemest, kuigi varem oli see olnud vaid mõni protsent. Samal ajal lühenesid hommikused ummikud kesklinna sissesõiduteedel, kuid Mägi ei julge väita, et põhjus oli just rattasõit. Ta rõhutab, et talvise rattasõidu viimine suvisele tasemele ei olnudki eesmärk. „Me ei taha kedagi sundida. Tahame, et rattaga sõitmine oleks talvel üks võimalus, mitte julgustükk,“ selgitab ta.",
       "Kõigile ei ole uus kord meeldinud. Osa autojuhte leiab, et linn kulutab raha väheste ratturite peale, samal ajal kui kõrvaltänavad jäävad pärast tuisku sageli pooleks päevaks lumme. Linnavalitsuse andmetel moodustab rattateede hooldus talvise teehoolduse eelarvest siiski alla kümnendiku. Mõni autojuht on kurtnud ka selle üle, et killustik lendab rattateelt sõiduteele ja kriimustab autosid. Mägi tunnistab, et kõrvaltänavate olukord on tõepoolest probleem: „See on õigustatud kriitika ja sellega tuleb tegeleda eraldi, mitte ratturite arvelt.“",
       "Üks talvistest ratturitest on 58-aastane raamatupidaja Ülle Saar, kelle kodust tööle on neli kilomeetrit. Esimesel talvel ostis ta naastrehvid alles pärast seda, kui oli kaks korda kukkunud. „Nüüd ei kujuta ma ettegi, et peaksin hommikul bussipeatuses külmetama. Rattaga jõuan kiiremini kohale ja tuju on parem,“ räägib ta. Kõige raskemad on tema sõnul hommikud pärast jäätuvat vihma, kui ka hooldatud tee on libe nagu klaas. Algajatel soovitab Saar valida lühemad ja hästi hooldatud teed ning jäise teekatte korral sõit pigem edasi lükata.",
@@ -101,13 +101,13 @@
         },
         {
           "id": "c",
-          "text": "Sest sool kahjustab linna hinnangul rattaid ja haljastust."
+          "text": "Sest sool tekitab linna arvates kahju ratastele ja taimedele."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: killustikku kasutati, „sest linna hinnangul kahjustab sool jalgrattaid ja haljastust“. Hinda ega pakast tekst põhjusena ei nimeta.",
-        "ru": "Абзац 3: щебень использовали, потому что, по оценке города, соль портит велосипеды и зелёные насаждения. Цена и мороз как причина не названы."
+        "et": "Lõik 3: killustikku kasutati, „sest linna hinnangul kahjustab sool jalgrattaid ja haljastust“. Variant c ütleb sama teiste sõnadega. Hinda ega pakast tekst põhjusena ei nimeta.",
+        "ru": "Абзац 3: щебень использовали, потому что, по оценке города, соль портит велосипеды и зелёные насаждения. Вариант c передаёт ту же мысль другими словами. Цена и мороз как причина не названы."
       }
     },
     {
@@ -162,7 +162,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta ostis naastrehvid pärast kaht kukkumist."
+          "text": "Naastrehvid soetas ta alles pärast kahte kukkumist."
         },
         {
           "id": "b",

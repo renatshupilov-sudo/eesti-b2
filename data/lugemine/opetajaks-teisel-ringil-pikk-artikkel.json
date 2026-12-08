@@ -4,7 +4,7 @@
   "type": "multiple-choice",
   "title": {
     "et": "Õpetajaks teisel ringil",
-    "ru": "Путь в учителя после другой профессии"
+    "ru": "Учитель — на втором круге"
   },
   "instruction": {
     "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
@@ -129,8 +129,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 4: tund hakkas huvi pakkuma, kui õpetaja näitas pilte tehasest ja selgitas, milleks valemeid päriselt vaja on. Klassi tehasekülastusest ega sellest, et õpetaja oleks hakanud aeglasemalt rääkima, tekstis juttu ei ole.",
-        "ru": "Абзац 4: урок стал интересным, когда учитель показал фотографии завода и объяснил, зачем на самом деле нужны формулы. О посещении завода классом и о том, что учитель стал говорить медленнее, в тексте не сказано."
+        "et": "Lõik 4: tund hakkas huvi pakkuma, kui õpetaja näitas pilte tehasest ja selgitas, milleks valemeid päriselt vaja on. Klassi tehasekülastusest ega teooriaülesannete vähendamisest tekstis juttu ei ole.",
+        "ru": "Абзац 4: урок стал интересным, когда учитель показал фотографии завода и объяснил, зачем на самом деле нужны формулы. Ни о посещении завода классом, ни о сокращении теоретических заданий в тексте не говорится."
       }
     },
     {
@@ -162,7 +162,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Et ajutisest lahendusest võib saada viis õpetajapuuduse varjamiseks."
+          "text": "Et sellise lahendusega võidakse õpetajapuudust vaid näiliselt leevendada."
         },
         {
           "id": "b",
@@ -175,8 +175,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 6: probleem tekib, „kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata“. Ülikooli võimekusest ta ei räägi ning paar tundi nädalas õpetamine võib tema sõnul hästi toimida, kui kõrval on kogenud mentor.",
-        "ru": "Абзац 6: проблема возникает, если временное решение используют для сокрытия нехватки учителей. О возможностях университета она не говорит; преподавание несколько часов в неделю с наставником может работать."
+        "et": "Lõik 6: probleem tekib, „kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata“. Ülikooli võimekusest ta ei räägi ning kaks tundi nädalas õpetamine võib tema sõnul hästi toimida, kui kõrval on kogenud mentor.",
+        "ru": "Абзац 6: проблема возникает, если такое решение начнут использовать, чтобы дёшево скрыть нехватку учителей. О возможностях университета она не говорит; преподавание два часа в неделю с наставником может работать."
       }
     },
     {

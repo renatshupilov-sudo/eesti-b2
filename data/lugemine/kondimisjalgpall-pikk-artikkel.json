@@ -78,7 +78,7 @@
         },
         {
           "id": "c",
-          "text": "Pärast jooksukeeldu otsis ta võimalust taas jalgpalli mängida."
+          "text": "Kuigi ta ei tohtinud enam joosta, tahtis ta jalgpalli juurde tagasi tulla."
         }
       ],
       "correct": "c",
@@ -124,13 +124,13 @@
         },
         {
           "id": "c",
-          "text": "Enne kõndimisjalgpalli alustamist tuleb harjutada tavalist jalgpalli."
+          "text": "Tavalises jalgpallis on põlvede koormus väiksem kui kõndimisjalgpallis."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 4: südamehaiguse või tasakaaluhäirega inimene peaks enne alustamist arstiga nõu pidama. Kõigile sobivust ei väideta, sest ka selles mängus võib vigastusi juhtuda. Tavalise jalgpalli eelnevat harjutamist ei soovitata.",
-        "ru": "Абзац 4: при заболевании сердца или нарушении равновесия перед началом занятий рекомендуется посоветоваться с врачом. Не утверждается, что игра подходит всем: травмы возможны. Предварительно заниматься обычным футболом не предлагают."
+        "et": "Lõik 4: südamehaiguse või tasakaaluhäirega inimene peaks enne alustamist arstiga nõu pidama. Kõigile sobivust ei väideta, sest ka selles mängus võib vigastusi juhtuda. Põlvede koormus võib füsioterapeudi sõnul olla just kõndimisjalgpallis väiksem.",
+        "ru": "Абзац 4: при заболевании сердца или нарушении равновесия перед началом занятий рекомендуется посоветоваться с врачом. Не утверждается, что игра подходит всем: травмы возможны. Нагрузка на колени, по словам физиотерапевта, может быть меньше как раз в футболе шагом."
       }
     },
     {
@@ -153,7 +153,7 @@
       "correct": "a",
       "explanation": {
         "et": "Lõik 5: pärast abikaasa surma ei tahtnud ta kodust välja minna, nüüd ootavad teda rühmas inimesed ja see on talle „tähtsam kui ükski värav“. Tasuta lõunast tekst ei räägi; mõni mängija toob kohvikusse kaasa omaküpsetatud kooki.",
-        "ru": "Абзац 5: после потери близкого человека он не хотел выходить из дома, а теперь в группе его ждут люди, и это для него важнее любого гола. О бесплатном обеде в тексте ничего нет; некоторые игроки приносят в кафе домашнюю выпечку."
+        "ru": "Абзац 5: после смерти жены он не хотел выходить из дома, а теперь в группе его ждут люди, и это для него важнее любого гола. О бесплатном обеде в тексте ничего нет; некоторые игроки приносят в кафе домашнюю выпечку."
       }
     },
     {

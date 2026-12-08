@@ -198,7 +198,7 @@ Kati Lepik`,
 
 Tehisintellekt on kiiresti jõudnud ka koolidesse. Õpetajad ja lapsevanemad vaidlevad selle üle, kas õpilastel tuleks lubada kodutöödes vestlusroboteid kasutada.
 
-Kasutamise poolt räägib esiteks see, et tehisintellekt võib olla hea abiline. Õpilane saab küsida selgitust teema kohta, millest ta tunnis aru ei saanud, ja lahendada harjutusi omas tempos. Nii saab ka rohkem tuge vajav õpilane vajaduse korral kohe abi. Teiseks läheb noortel tulevikus tööl tõenäoliselt selliseid tööriistu vaja, seega oleks mõistlik neid juba koolis kasutama õppida.
+Kasutamise poolt räägib esiteks see, et tehisintellekt võib olla hea abiline. Õpilane saab küsida selgitust teema kohta, millest ta tunnis aru ei saanud, ja lahendada harjutusi omas tempos. Nii saab ka rohkem tuge vajav õpilane kohe abi. Teiseks läheb noortel tulevikus tööl tõenäoliselt selliseid tööriistu vaja, seega oleks mõistlik neid juba koolis kasutama õppida.
 
 Samas on kasutamisel ka tõsiseid ohte. Kui õpilane laseb vestlusrobotil kogu töö ära teha, ei õpi ta ise mõtlema ega kirjutama. Lisaks võivad vestlusrobotid esitada valeandmeid, mida noor ei oska alati kontrollida. Samuti ei ole kõigil peredel võimalik maksta tasuliste tööriistade eest. See võib suurendada ebavõrdsust.
 
