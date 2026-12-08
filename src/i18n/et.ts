@@ -37,6 +37,8 @@ export const et = {
     done: 'Eksami tulemus',
     again: 'Uus katse',
     error: 'Eksami salvestamine ebaõnnestus või ülesanded puuduvad.',
+    recoverNote: 'Salvestatud katset ei saa taastada: ülesanded võivad olla muutunud või andmed vigased. Uue katse alustamisel säilitatakse vana salvestis varukoopiana, mille saad seadetes eksportida.',
+    recoverConfirm: 'Kas säilitada vana salvestis varukoopiana ja alustada uut katset?',
     history: 'Lugemise proovieksami katsed',
     time: 'Allesjäänud aeg',
   },
