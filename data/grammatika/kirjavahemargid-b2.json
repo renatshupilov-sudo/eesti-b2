@@ -1,14 +1,14 @@
 {
   "id": "kirjavahemargid-b2",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Koma: kõrvallaused ja sidesõnad",
     "ru": "Запятая: придаточные и союзы"
   },
   "instruction": {
-    "et": "Vali lause, milles komad on õigesti. Laused erinevad ainult komade poolest.",
-    "ru": "Выберите предложение с правильными запятыми. Предложения отличаются только запятыми."
+    "et": "Vali lause, milles komad on õigesti. Laused erinevad ainult komade poolest. See on kirjavahemärkide treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите предложение с правильными запятыми. Предложения отличаются только запятыми. Это тренировка пунктуации, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -62,21 +62,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Vihma sadas terve päeva ja matk jäi ära."
+          "text": "Vihma sadas terve päeva ja tuul puhus tugevalt."
         },
         {
           "id": "b",
-          "text": "Vihma sadas terve päeva, ja matk jäi ära."
+          "text": "Vihma sadas terve päeva, ja tuul puhus tugevalt."
         },
         {
           "id": "c",
-          "text": "Vihma sadas, terve päeva ja matk jäi ära."
+          "text": "Vihma sadas, terve päeva ja tuul puhus tugevalt."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kaht osalauset ühendava „ja“ ette tavaliselt koma ei panda. Koma võib „ja“ ette sattuda näiteks siis, kui see lõpetab vahele jääva kõrvallause või lisandi (vrd esimene ülesanne). Selles lauses seda ei ole.",
-        "ru": "Перед «ja», соединяющим две части сложносочинённого предложения, запятая обычно не ставится. Она может оказаться перед «ja», например, если закрывает стоящее перед ним придаточное или приложение (ср. первое задание). В этом предложении такого нет."
+        "et": "Ja ühendab siin kaks samal tasandil osalauset. Koma ei ole vaja, sest kumbki osalause ei sisalda lõpetamist vajavat kõrvallauset ega muud eraldatavat tarindit.",
+        "ru": "Ja соединяет здесь две равноправные части. Запятая не требуется: нет придаточного или другого оборота, который необходимо закрыть запятой."
       },
       "references": [
         {
@@ -103,8 +103,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kui võrdluses on „kui“ järel öeldis (arvasin), on see kõrvallause ja selle ette käib koma.",
-        "ru": "Если в сравнении после «kui» есть сказуемое (arvasin), это придаточное, и перед ним ставится запятая."
+        "et": "Võrdluses järgneb sõnale kui pöördeline öeldis arvasin. See moodustab kõrvallause, mille ette käib koma. Ilma öeldiseta võrdluse puhul on reegel teine (raskem kui eelmine eksam).",
+        "ru": "После kui стоит личная форма сказуемого arvasin, образующая придаточное, поэтому нужна запятая. При сравнении без сказуемого правило другое: raskem kui eelmine eksam."
       },
       "references": [
         {
@@ -117,12 +117,12 @@
       "prompt": "Millises lauses on komad õigesti?",
       "options": [
         {
-          "id": "a",
-          "text": "Tänavune talv oli palju soojem, kui mullune."
-        },
-        {
           "id": "b",
           "text": "Tänavune talv oli palju soojem kui mullune."
+        },
+        {
+          "id": "a",
+          "text": "Tänavune talv oli palju soojem, kui mullune."
         },
         {
           "id": "c",
@@ -173,16 +173,16 @@
       "prompt": "Millises lauses on komad õigesti?",
       "options": [
         {
-          "id": "a",
-          "text": "Ta ei tulnud mitte bussiga, vaid rongiga."
+          "id": "b",
+          "text": "Ta ei tulnud bussiga vaid rongiga."
         },
         {
-          "id": "b",
-          "text": "Ta ei tulnud mitte bussiga vaid rongiga."
+          "id": "a",
+          "text": "Ta ei tulnud bussiga, vaid rongiga."
         },
         {
           "id": "c",
-          "text": "Ta ei tulnud mitte, bussiga vaid rongiga."
+          "text": "Ta ei tulnud, bussiga vaid rongiga."
         }
       ],
       "correct": "a",
@@ -243,8 +243,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kontekstis öeldakse, et lubadus käis mõlema tegevuse kohta. „Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda (a on vale). Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“ Et-lause ette käib koma (b on vale).",
-        "ru": "В контексте сказано, что обещание касалось обоих действий. Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна (вариант a неверен). Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.» Перед придаточным с et запятая ставится (вариант b неверен)."
+        "et": "Kontekstis öeldakse, et lubadus käis mõlema tegevuse kohta. „Ja“ ühendab siin sama et-lause kaht öeldist (helistab ja saadab), seega koma selle ette ei panda. Koma oleks „ja“ ees õige siis, kui „ja“ jätkaks pealauset: „Ta lubas, et helistab, ja saatis dokumendid.“ Et-lause ette käib koma.",
+        "ru": "В контексте сказано, что обещание касалось обоих действий. Здесь «ja» соединяет два сказуемых одного придаточного с et (helistab ja saadab), поэтому запятая не нужна. Запятая перед «ja» была бы нужна, если бы «ja» продолжало главное предложение: «Ta lubas, et helistab, ja saatis dokumendid.» Перед придаточным с et запятая ставится."
       },
       "references": [
         {
@@ -289,18 +289,18 @@
           "text": "Ta läks varakult magama et hommikul puhanuna tööle minna."
         },
         {
-          "id": "b",
-          "text": "Ta läks varakult magama, et hommikul puhanuna tööle minna."
-        },
-        {
           "id": "c",
           "text": "Ta läks varakult, magama et hommikul puhanuna tööle minna."
+        },
+        {
+          "id": "b",
+          "text": "Ta läks varakult magama, et hommikul puhanuna tööle minna."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "„Et“ ette pannakse koma ka siis, kui sellele järgneb da-tegevusnimi (et … minna).",
-        "ru": "Перед «et» ставится запятая и тогда, когда за ним следует da-инфинитив (et … minna)."
+        "et": "Eesmärki väljendav et-tarind eraldatakse siin komaga, kuigi selle tegusõna on da-tegevusnimes (minna).",
+        "ru": "Оборот цели с et здесь отделяется запятой, хотя глагол стоит в da-инфинитиве (minna)."
       },
       "references": [
         {
@@ -317,12 +317,12 @@
           "text": "Kursus sobib nii algajatele, kui ka edasijõudnutele."
         },
         {
-          "id": "b",
-          "text": "Kursus sobib, nii algajatele kui ka edasijõudnutele."
-        },
-        {
           "id": "c",
           "text": "Kursus sobib nii algajatele kui ka edasijõudnutele."
+        },
+        {
+          "id": "b",
+          "text": "Kursus sobib, nii algajatele kui ka edasijõudnutele."
         }
       ],
       "correct": "c",
