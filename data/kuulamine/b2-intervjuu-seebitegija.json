@@ -1,0 +1,213 @@
+{
+  "id": "b2-intervjuu-seebitegija",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Koduköögis sündinud ettevõte",
+    "ru": "Бизнес, родившийся на кухне"
+  },
+  "instruction": {
+    "et": "Kuula raadiointervjuud väikeettevõtjaga. Iga küsimuse kohta vali üks õige vastus.",
+    "ru": "Прослушайте радиоинтервью с предпринимательницей. Выберите один ответ на каждый вопрос."
+  },
+  "skill": "kuulamine",
+  "topic": "too-ja-karjaar",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-seebitegija.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Albert",
+      "B": "Mari"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Liis"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tänases saates on külas Liis, kes alustas kaks aastat tagasi oma köögis seebi valmistamist ja müüb nüüd oma tooteid juba kolmes riigis. Liis, kuidas see kõik algas?"
+      },
+      {
+        "speaker": "B",
+        "text": "Täiesti juhuslikult. Mu pojal oli tundlik nahk ja poest ostetud seebid tegid selle punaseks. Hakkasin internetist retsepte otsima ja tegin esimese seebi lihtsalt kodus. Pojale see sobis ja sõbrad hakkasid küsima, kas ma neile ka teeksin."
+      },
+      {
+        "speaker": "A",
+        "text": "Millal te mõistsite, et sellest võiks saada äri?"
+      },
+      {
+        "speaker": "B",
+        "text": "Siis, kui tellimusi tuli nii palju, et ma ei jõudnud neid enam õhtuti pärast tööd täita. Pidin otsustama, kas jätan selle hobiks või võtan riski. Mul oli natuke sääste ja abikaasa toetas mind, nii et lahkusin oma raamatupidaja töölt."
+      },
+      {
+        "speaker": "A",
+        "text": "Mis oli alguses kõige raskem?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kindlasti paberimajandus. Kosmeetikatoodetele kehtivad Euroopas ranged nõuded: iga retsepti ohutust peab laskma hinnata ja pakendil peavad olema kirjas kõik koostisosad. Selle peale kulus mul peaaegu pool aastat ja üsna palju raha."
+      },
+      {
+        "speaker": "A",
+        "text": "Kuidas te kliente leiate?"
+      },
+      {
+        "speaker": "B",
+        "text": "Peamiselt sotsiaalmeedia kaudu. Reklaamile ma palju raha ei kuluta, vaid näitan, kuidas seepi tehakse. Inimestele meeldib näha, et toode on päriselt käsitsi tehtud. Lisaks käin laatadel, sest seal saan klientidega otse rääkida ja kuulda, mida nad tahavad."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas teil on ka töötajaid?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alates eelmisest kevadest on mul kaks abilist, kes töötavad osalise tööajaga. Üks pakib tellimusi ja teine aitab tootmises. Ise tegelen rohkem uute toodete väljamõtlemise ja raamatupidamisega, sest raamatupidamist ma oskan."
+      },
+      {
+        "speaker": "A",
+        "text": "Mis on teie järgmine eesmärk?"
+      },
+      {
+        "speaker": "B",
+        "text": "Tahaksin leida väikese tootmisruumi. Praegu töötame ühe maja keldris ja ruumi jääb väheks. Aga ma ei kiirusta. Pigem kasvan aeglaselt ja kindlalt, kui võtan suure laenu ja muretsen iga kuu."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "2c6ca46a6dfda049ae6f7b7c8e53c5847f88b59f8ea902e4e8cb8fdadd27af35",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "c0ce7dedfe49447f2a9a91615313a2026b55e682bebe6bbfaeae2377ca349763",
+    "configSha256": "daf4c159a29be171b0bb41250ebde2bb2eb0ec49070e0fffa9c8e0a2fe16e255"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks hakkas Liis seepi valmistama?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta otsis pojale sobivat seepi."
+        },
+        {
+          "id": "b",
+          "text": "Ta tahtis lisaraha teenida."
+        },
+        {
+          "id": "c",
+          "text": "Sõbrad palusid tal kingitusi teha."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Poest ostetud seebid ärritasid poja nahka.",
+        "ru": "Магазинное мыло раздражало кожу сына."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Millal otsustas Liis oma töölt lahkuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui ta sai pangalaenu."
+        },
+        {
+          "id": "b",
+          "text": "Kui teda koondati."
+        },
+        {
+          "id": "c",
+          "text": "Kui ta ei tulnud tellimustega enam toime."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Ta ei jõudnud enam tellimusi pärast tööd täita.",
+        "ru": "Она больше не успевала выполнять заказы после работы."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis oli alguses kõige keerulisem?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Klientide leidmine."
+        },
+        {
+          "id": "b",
+          "text": "Ametlike nõuete täitmine."
+        },
+        {
+          "id": "c",
+          "text": "Sobiva ruumi leidmine."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kosmeetikale kehtivad ranged nõuded ja nende täitmiseks kulus peaaegu pool aastat.",
+        "ru": "К косметике предъявляются строгие требования, на это ушло полгода."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas leiab Liis peamiselt kliente?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maksab palju reklaami eest."
+        },
+        {
+          "id": "b",
+          "text": "Müüb tooteid poodide kaudu."
+        },
+        {
+          "id": "c",
+          "text": "Näitab internetis oma tööd."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Ta näitab sotsiaalmeedias, kuidas seepi tehakse.",
+        "ru": "Она показывает в соцсетях, как делается мыло."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Miks ei taha Liis suurt laenu võtta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta eelistab rahulikku kasvu."
+        },
+        {
+          "id": "b",
+          "text": "Pank ei annaks talle laenu."
+        },
+        {
+          "id": "c",
+          "text": "Tal pole suuremat ruumi vaja."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ta tahab kasvada aeglaselt ja kindlalt ega taha iga kuu laenu pärast muretseda.",
+        "ru": "Она хочет расти медленно и надёжно."
+      }
+    }
+  ]
+}

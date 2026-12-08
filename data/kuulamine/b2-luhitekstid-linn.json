@@ -1,0 +1,201 @@
+{
+  "id": "b2-luhitekstid-linn",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Lühitekstid linnaelust",
+    "ru": "Короткие тексты о городской жизни"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus.",
+    "ru": "Прослушайте пять коротких фрагментов. Выберите один ответ на каждый."
+  },
+  "skill": "kuulamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-linn.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Kalev",
+      "C": "Mari",
+      "D": "Albert"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Naaber",
+      "C": "Naabrinaine",
+      "D": "Õde"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst. Head elanikud! Teetööde tõttu on Pärna tänaval järgmisel nädalal parkimine keelatud. Autod, mis on esmaspäeva hommikul veel tänaval, veetakse ära omaniku kulul. Ajutiselt saab parkida kooli parklas."
+      },
+      {
+        "speaker": "A",
+        "text": "Teine tekst. Tähelepanu, reisijad! Kesklinna silla remondi tõttu sõidab buss number viis kuu lõpuni muudetud teekonnal ega peatu Raekoja platsil. Lähim peatus on Turu tänaval, kust on platsini mõneminutiline jalutuskäik."
+      },
+      {
+        "speaker": "A",
+        "text": "Kolmas tekst."
+      },
+      {
+        "speaker": "D",
+        "text": "Tere, helistan perearstikeskusest. Teie analüüside tulemused on valmis ja kõik näitajad on korras. Arst soovib siiski kolme kuu pärast teie vererõhku uuesti mõõta. Aja saate broneerida internetis või meile helistades."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Vabandage, kas te elate kolmandal korrusel? Eile õhtul kella üheteistkümne paiku oli teie korterist kuulda väga valju muusikat."
+      },
+      {
+        "speaker": "C",
+        "text": "Oi, vabandust! Mu poeg pidas sünnipäeva, kui ma olin tööl. Ma juba rääkisin temaga ja rohkem seda ei juhtu."
+      },
+      {
+        "speaker": "A",
+        "text": "Viies tekst. Linna ujula on alates esmaspäevast jälle avatud. Remondi ajal uuendati saunad ja riietusruumid. Hommikuti kella kuuest kaheksani on bassein ainult rajaujujatele, lastega peresid oodatakse päeval ja õhtul."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "8df75b659cb7756e5bd9ea01b470d2364f09ea09645f195f618253a8dd1abe4f",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "5f4d9ee97d2352f1f3a40f2e4cdad81e91006fb31c190879d37e60a25f5a1e09",
+    "configSha256": "290198c379951f1626299651bca31a52eea1aeab52e62713b90523e0dcbfbe25"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis juhtub autodega, mis on esmaspäeva hommikul Pärna tänaval?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Omanikud saavad hoiatuse."
+        },
+        {
+          "id": "b",
+          "text": "Need viiakse minema."
+        },
+        {
+          "id": "c",
+          "text": "Need võivad tänavale edasi jääda."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Autod veetakse ära omaniku kulul.",
+        "ru": "Машины эвакуируют за счёт владельца."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida peavad tegema reisijad, kes tahavad Raekoja platsile sõita?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Läbima viimase lõigu jalgsi."
+        },
+        {
+          "id": "b",
+          "text": "Sõitma teise bussiga."
+        },
+        {
+          "id": "c",
+          "text": "Ootama remondi lõppu."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Buss ei peatu platsil, lähimast peatusest tuleb minna jalgsi.",
+        "ru": "Ближайшая остановка на улице Туру, оттуда пешком."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida teatatakse perearstikeskusest?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tulemused pole veel valmis."
+        },
+        {
+          "id": "b",
+          "text": "Vererõhk on liiga kõrge."
+        },
+        {
+          "id": "c",
+          "text": "Mõne kuu pärast tuleb uuesti kontrolli minna."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Arst tahab kolme kuu pärast vererõhku uuesti mõõta.",
+        "ru": "Врач хочет через три месяца снова измерить давление."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks oli eile õhtul majas lärmakas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naaber tegi remonti."
+        },
+        {
+          "id": "b",
+          "text": "Korrus kõrgemal peeti pidu."
+        },
+        {
+          "id": "c",
+          "text": "Keegi harjutas pilli."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Naabrinaise poeg pidas sünnipäeva.",
+        "ru": "Сын соседки праздновал день рождения."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kes tohivad varahommikul basseini kasutada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Need, kes ujuvad rajal."
+        },
+        {
+          "id": "b",
+          "text": "Need, kes tulevad lastega."
+        },
+        {
+          "id": "c",
+          "text": "Need, kes tahavad sauna minna."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kella kuuest kaheksani on bassein ainult rajaujujatele.",
+        "ru": "С шести до восьми бассейн только для плавания по дорожкам."
+      }
+    }
+  ]
+}
