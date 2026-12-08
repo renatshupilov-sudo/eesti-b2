@@ -101,7 +101,7 @@
       "options": [
         {
           "id": "a",
-          "text": "See hoidis puitu terve ja kuivatas vilja."
+          "text": "See kaitses puitu kahjurite eest ja aitas vilja kuivatada."
         },
         {
           "id": "b",
@@ -151,7 +151,7 @@
         },
         {
           "id": "b",
-          "text": "Leib küpseb veel umbes tund."
+          "text": "Leiva valmimiseni kulub veel umbes tund."
         },
         {
           "id": "c",
