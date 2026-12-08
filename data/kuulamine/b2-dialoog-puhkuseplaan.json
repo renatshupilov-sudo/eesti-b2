@@ -60,7 +60,7 @@
       },
       {
         "speaker": "B",
-        "text": "Laagri aega ma muuta ei saa, aga lapsed võivad augustis paar nädalat vanaema juures olla. Ja reisi pole me veel broneerinud. Augusti alguses oleks isegi soodsam, sest puhkuste kõrghooaeg on siis juba läbi. Pean muidugi naisega rääkima."
+        "text": "Laagri aega ma muuta ei saa, aga lapsed võivad augustis paar nädalat vanaema juures olla. Ja reisi pole me veel broneerinud. Augusti alguses oleks isegi soodsam, sest meie reisifirmal on siis sooduspakkumine. Pean muidugi naisega rääkima."
       },
       {
         "speaker": "A",
@@ -88,10 +88,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "03d89a4740d163cfd906428878860831b2609b9abe000b51efd2b5d8883bf62a",
+    "scriptSha256": "055b32db240b6d7ff21253bd70f8be1f6adb306ca70ac76b12dc75e56aa37c85",
     "generatedAt": "2026-12-08",
-    "audioSha256": "e6b81d46fe8cf39e739d6eea442dcb5c4dbaca1ca49e62a9993e4d5c4e2baff4",
-    "configSha256": "7e531b716fb08b499b0f420dbef3bd8e544354322941a7731f066ce0e029080c"
+    "audioSha256": "08e0403e11dcf90f5783ab25c727fe26c9213d99be34437e613ba82b665d80b5",
+    "configSha256": "615bf8657dc2a94828c71c430a4ae9f5796da13e9bfbcf39d88cc38f3e4a0be6"
   },
   "items": [
     {

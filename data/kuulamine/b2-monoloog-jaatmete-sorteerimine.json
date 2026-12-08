@@ -50,7 +50,7 @@
       },
       {
         "speaker": "A",
-        "text": "Paljud küsivad, kas pakendeid peab enne äraviskamist pesema. Ei pea, aga need peaksid olema tühjad. Jogurtitopsi võite lihtsalt lusikaga puhtaks kraapida. Pesemine kulutab vett ja energiat ning see ei ole keskkonnale hea."
+        "text": "Paljud küsivad, kas pakendeid peab enne äraviskamist pesema. Ei pea, aga need peaksid olema tühjad. Jogurtitopsi võite lihtsalt lusikaga puhtaks kraapida. Kuuma veega pesemine kulutab asjatult vett ja energiat."
       },
       {
         "speaker": "A",
@@ -58,7 +58,7 @@
       },
       {
         "speaker": "A",
-        "text": "Mida aga ei tohi kindlasti panna ühtegi tavalisse konteinerisse? Patareisid, ravimeid ja värve. Need viige jäätmejaama või poodides olevatesse kogumiskastidesse."
+        "text": "Mida aga ei tohi kindlasti panna ühtegi tavalisse konteinerisse? Patareisid, ravimeid ja värve. Patareid viige poodides olevatesse kogumiskastidesse, vanad ravimid apteeki ning värvid jäätmejaama."
       },
       {
         "speaker": "A",
@@ -66,10 +66,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "05448cc5b1a945ed1ec7cbbaf9ec944532ba43dd1680cae9ee82e952acf9b090",
+    "scriptSha256": "7bcb57015f4677ed43afa6e9cb42e3b8485b1c6d8b720cdcf97aac0e7d73c8fd",
     "generatedAt": "2026-12-08",
-    "audioSha256": "6306a77c6168d216eb9dc8b65256b36c114ec53d62aa05c9d5ee7912869eb57c",
-    "configSha256": "5e1fd925b35f6821766ece74eb6deb4d47138df0884035da7f1784de6bb938c9"
+    "audioSha256": "d99f1678280c69bbc1782744f57ce0d683fecd4e2279ae7941bc6c564891f23f",
+    "configSha256": "60812cf95e7875b6df73bf6339e37fd30da52f5763b31d5a0bf0b0c81a7d18f1"
   },
   "items": [
     {
