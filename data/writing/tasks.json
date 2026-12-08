@@ -1322,5 +1322,146 @@
     "minutes": 45,
     "status": "prototype",
     "note": "Original fictional AI-authored task (GPT); independent linguistic and human review pending."
+  },
+  {
+    "id": "kiri-perearstikeskusele-registreerimine",
+    "kind": "poolametlik-kiri",
+    "title": {
+      "et": "Kiri perearstikeskusele",
+      "ru": "Письмо в центр семейных врачей"
+    },
+    "topic": "tervis",
+    "level": "B2",
+    "situation": "Sinu perearstikeskus muutis vastuvõtuaja broneerimise korda: vastuvõtuaega saab nüüd broneerida peamiselt veebis ja telefon on avatud ainult kaks tundi päevas. Sinu eakal pereliikmel, kes ei kasuta arvutit, on olnud raske arsti juurde aega saada. Kirjuta perearstikeskuse juhatajale kiri.",
+    "points": [
+      "Tutvusta end lühidalt ja selgita, miks kirjutad.",
+      "Kirjelda, millised raskused on uue korra tõttu tekkinud, ja too näide.",
+      "Paku vähemalt kaks lahendust, mis aitaksid ka neid patsiente, kes veebi ei kasuta.",
+      "Palu vastust kindlaks ajaks ja küsi, kuidas saab vahepeal aega broneerida."
+    ],
+    "pointKeys": [
+      [
+        "kirjutan",
+        "pöördun",
+        "olen ",
+        "elan ",
+        "elanik",
+        "seoses",
+        "asjus",
+        "soovin teile"
+      ],
+      [
+        "eaka",
+        "keeruli",
+        "raske",
+        "arvuti",
+        "nutitelefon",
+        "ema ",
+        "isa ",
+        "naab",
+        "vanem",
+        "kinni"
+      ],
+      [
+        "ettepanek",
+        "soovitan",
+        "võiks",
+        "pakun",
+        "lahendus",
+        "oleks hea",
+        "palun kaalu",
+        "saaks"
+      ],
+      [
+        "vasta",
+        "vastust",
+        "teada",
+        "hiljemalt",
+        "jooksul",
+        "ootan",
+        "kuidas",
+        "seni",
+        "vahepeal"
+      ]
+    ],
+    "targetWords": 140,
+    "minutes": 35,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
+  },
+  {
+    "id": "arutlus-tehisintellekt-kodutoodes",
+    "kind": "arutlev-tekst",
+    "title": {
+      "et": "Kas koolid peaksid lubama kodutööde tegemisel tehisintellekti kasutada?",
+      "ru": "Должны ли школы разрешать использовать искусственный интеллект при выполнении домашних заданий?"
+    },
+    "topic": "tehisintellekt",
+    "level": "B2",
+    "situation": "Paljud õpilased kasutavad kodutööde tegemisel vestlusroboteid. Osa õpetajaid soovib seda keelata, teised peavad selle oskamist kasulikuks. Kirjuta kohalikule ajalehele arutlev tekst teemal „Kas koolid peaksid lubama kodutööde tegemisel tehisintellekti kasutada?“.",
+    "points": [
+      "Too välja vähemalt kaks argumenti tehisintellekti kasutamise poolt.",
+      "Too välja vähemalt kaks argumenti selle vastu.",
+      "Arutle, kuidas saaksid õpetajad kasutamist reeglitega suunata.",
+      "Esita oma seisukoht ja tee kokkuvõte."
+    ],
+    "pointKeys": [
+      [
+        "poolt",
+        "eelis",
+        "pluss",
+        "kasu",
+        "esiteks",
+        "positiiv",
+        "hea külg",
+        "aitab",
+        "võimalda"
+      ],
+      [
+        "vastu",
+        "samas",
+        "kulu",
+        "stress",
+        "keeruli",
+        "puudus",
+        "miinus",
+        "risk",
+        "oht",
+        "teisalt",
+        "probleem",
+        "kahju",
+        "negatiiv",
+        "raske"
+      ],
+      [
+        "reegl",
+        "õpetaja",
+        "lubatud",
+        "märki",
+        "piira",
+        "keela",
+        "juhend"
+      ],
+      [
+        "minu arvates",
+        "arvan",
+        "pean ",
+        "leian",
+        "minu meelest",
+        "usun",
+        "mulle tundub",
+        "seisukoht",
+        "kokkuvõt",
+        "kokku võttes",
+        "seega",
+        "seetõttu arvan",
+        "lõpetuseks",
+        "minu arvates"
+      ]
+    ],
+    "targetWords": 180,
+    "minutes": 45,
+    "status": "prototype",
+    "note": "AI-authored original task; human linguistic review pending."
   }
 ]
