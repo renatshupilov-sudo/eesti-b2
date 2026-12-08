@@ -25,15 +25,12 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending. GPT context revision; independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude). GPT context revision; Claude B2 fixes after audit (rektsioon i9, Külaselts, giveaways in i5/i8/i10, distractors, tags). Independent linguistic and human review pending."
   },
   "items": [
     {
       "id": "i1",
       "text": "Külaelanike küsitlusest selgus, et õhtuse bussi puudumise tõttu on vahetustega töötajatel raske koju pääseda. Uue sõiduplaani eesmärk on parandada ühistranspordi {{g1}} just nende elanike jaoks.",
-      "grammar": [
-        "pusiuhendid"
-      ],
       "gaps": [
         {
           "id": "g1",
@@ -42,13 +39,13 @@
           ],
           "options": [
             "läbilaskevõimet",
-            "omavastutust",
+            "nähtavust",
             "kättesaadavust",
             "tasuvust"
           ],
           "explanation": {
-            "et": "Kättesaadavus näitab, kui hästi on võimalik teenust kasutada. Läbilaskevõime kirjeldab seda, kui palju inimesi või sõidukeid suudab süsteem teenindada, omavastutus on inimese enda kanda jääv osa ning tasuvus seostub kulude ja tuludega. Siin on probleem selles, et vajalikul ajal ei ole bussiga võimalik sõita.",
-            "ru": "Kättesaadavus — доступность услуги. Läbilaskevõime — пропускная способность, omavastutus — доля расходов или ответственности, которую человек несёт сам, tasuvus — окупаемость. Здесь проблема в отсутствии автобуса в нужное время."
+            "et": "Kättesaadavus näitab, kui hästi on võimalik teenust kasutada. Läbilaskevõime kirjeldab, kui palju inimesi või sõidukeid süsteem suudab teenindada, nähtavus seda, kui hästi miski on märgatav, ja tasuvus kulude ja tulude suhet. Siin on probleem selles, et vajalikul ajal ei saa bussiga sõita.",
+            "ru": "Kättesaadavus — доступность услуги. Läbilaskevõime — пропускная способность, nähtavus — заметность, tasuvus — окупаемость. Здесь проблема в том, что в нужное время нельзя уехать на автобусе."
           },
           "references": [
             {
@@ -60,10 +57,7 @@
     },
     {
       "id": "i2",
-      "text": "Üks talu müüs varem ainult toorpiima, kuid hakkas seejärel valmistama ka juustu ja jogurtit. Nii tekkisid talule uued sissetulekuallikad ning vähenes {{g2}} ühest tootest.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Üks talu müüs varem ainult toorpiima, kuid hakkas hiljem valmistama ka juustu ja jogurtit. Nii tekkisid talule uued sissetulekuallikad ning vähenes {{g2}} ühest tootest.",
       "gaps": [
         {
           "id": "g2",
@@ -91,9 +85,6 @@
     {
       "id": "i3",
       "text": "Vallamajas korraldati kohtumine, kus elanikud said enne uue pargi rajamist avaldada oma arvamust. Planeerijate eesmärk oli kohalikke elanikke otsustusprotsessi {{g3}}, mitte teatada neile juba tehtud otsusest.",
-      "grammar": [
-        "pusiuhendid"
-      ],
       "gaps": [
         {
           "id": "g3",
@@ -107,7 +98,7 @@
             "kaasata"
           ],
           "explanation": {
-            "et": "Kedagi millessegi kaasama tähendab andma talle võimaluse selles osaleda. Suunamine juhib tegevust kindlas suunas, koondamine toob inimesed või asjad kokku ning asendamine paneb kellegi teise asemele. Arvamust küsiti enne otsustamist, et inimesed saaksid otsuse kujunemises osaleda.",
+            "et": "Kedagi millessegi kaasama tähendab talle võimaluse andmist selles osaleda. Suunamine juhib tegevust kindlas suunas, koondamine toob inimesed või asjad kokku ning asendamine paneb kellegi teise asemele. Arvamust küsiti enne otsustamist, et inimesed saaksid otsuse kujunemises osaleda.",
             "ru": "Kaasama kedagi millessegi — вовлекать кого-либо во что-либо. Suunama — направлять, koondama — объединять, asendama — заменять. Мнение жителей спрашивают до принятия решения, чтобы они могли участвовать в его выработке."
           },
           "references": [
@@ -120,10 +111,7 @@
     },
     {
       "id": "i4",
-      "text": "Endine tehasehoone seisis kümme aastat tühjana. Pärast ümberehitamist avati seal raamatukogu ja tööruumid kohalikele ettevõtjatele. Hoone sai seega uue {{g4}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Endine tehasehoone seisis kümme aastat tühjana. Nüüd asuvad seal raamatukogu ja kohalike ettevõtjate tööruumid, kuigi hoone välisilme jäi peaaegu samaks. Hoone sai seega uue {{g4}}.",
       "gaps": [
         {
           "id": "g4",
@@ -131,14 +119,14 @@
             "otstarbe"
           ],
           "options": [
-            "omaniku",
             "otstarbe",
-            "nimetuse",
-            "aadressi"
+            "ilme",
+            "kuju",
+            "fassaadi"
           ],
           "explanation": {
-            "et": "Otstarve näitab, milleks midagi kasutatakse. Omanik näitab, kellele hoone kuulub, aadress selle asukohta ning nimetus selle nime. Tekst kirjeldab hoone kasutusviisi muutust, mitte omaniku, aadressi või nime vahetust.",
-            "ru": "Otstarve — назначение. Omanik — владелец, aadress — адрес, nimetus — название. В тексте изменилось назначение здания, а не его владелец, адрес или название."
+            "et": "Otstarve näitab, milleks midagi kasutatakse. Ilme, kuju ja fassaad kirjeldavad hoone välimust, mis lause järgi jäi peaaegu samaks. Muutus hoone kasutusviis.",
+            "ru": "Otstarve — назначение. Ilme — облик, kuju — форма, fassaad — фасад; всё это внешний вид здания, который, по условию, почти не изменился. Изменилось то, как здание используют."
           },
           "references": [
             {
@@ -150,10 +138,7 @@
     },
     {
       "id": "i5",
-      "text": "Linnast maale kolinud pere ei pidanud töökohta vahetama, sest mõlemad vanemad said oma ülesandeid kodust täita. Kolida võimaldas seega asjaolu, et nad said teha {{g5}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Linnast maale kolinud pere vanemad ei pidanud töökohta vahetama, sest tööandja lubas neil teha {{g5}}. Linnas käivad nad nüüd vaid paar korda kuus.",
       "gaps": [
         {
           "id": "g5",
@@ -163,12 +148,12 @@
           "options": [
             "kaugtööd",
             "ületunnitööd",
-            "vahetustega tööd",
+            "renditööd",
             "hooajatööd"
           ],
           "explanation": {
-            "et": "Kaugtöö tähendab tööd väljaspool tööandja tavapärast töökohta, näiteks kodus. Vahetustega töö kirjeldab tööaja korraldust, ületunnitöö kokkulepitud tööaega ületavat tööd ning hooajatöö teatud hooajaga seotud tööd. Siin said vanemad töötada kodust.",
-            "ru": "Kaugtöö — удалённая работа. Vahetustega töö — посменная работа, ületunnitöö — сверхурочная работа, hooajatöö — сезонная работа. Родители могли выполнять рабочие задачи из дома."
+            "et": "Kaugtöö tähendab tööd väljaspool tööandja tavapärast töökohta, näiteks kodus; seepärast ei pea vanemad iga päev linna sõitma. Ületunnitöö on kokkulepitud tööaega ületav töö, renditöö tähendab, et töötaja on renditud teisele ettevõttele, ja hooajatöö on teatud hooajaga seotud töö. Ükski neist ei selgita, miks linnas käiakse vaid paar korda kuus.",
+            "ru": "Kaugtöö — удалённая работа, поэтому родителям не нужно каждый день ездить в город. Ületunnitöö — сверхурочная работа, renditöö — заёмный труд (работник предоставлен другой фирме), hooajatöö — сезонная работа. Ни одна из них не объясняет, почему в город ездят лишь пару раз в месяц."
           },
           "references": [
             {
@@ -181,9 +166,6 @@
     {
       "id": "i6",
       "text": "Külapoe sulgemise järel ei olnud elanikel enam võimalik kodu lähedal toitu osta. Vald uuris, kas selle puuduse võiks {{g6}} liikuv kauplus, mis käiks külas kaks korda nädalas.",
-      "grammar": [
-        "pusiuhendid"
-      ],
       "gaps": [
         {
           "id": "g6",
@@ -197,7 +179,7 @@
             "varjata"
           ],
           "explanation": {
-            "et": "Puudust korvama tähendab millegi puudumist teise võimalusega hüvitama. Süvendamine muudaks puuduse suuremaks, põhjendamine selgitaks selle põhjust ning varjamine peidaks selle. Liikuv kauplus pakuks suletud poe asemel ostuvõimalust.",
+            "et": "Puudust korvama tähendab millegi puudumise hüvitamist teise võimalusega. Süvendamine muudaks puuduse suuremaks, põhjendamine selgitaks selle põhjust ning varjamine peidaks selle. Liikuv kauplus pakuks suletud poe asemel ostuvõimalust.",
             "ru": "Korvama — компенсировать, восполнять недостаток. Süvendama — усугублять, põhjendama — обосновывать, varjama — скрывать. Передвижной магазин заменил бы отсутствующую возможность покупать продукты поблизости."
           },
           "references": [
@@ -210,10 +192,7 @@
     },
     {
       "id": "i7",
-      "text": "Vanas elurajoonis elasid noored ja eakad pikka aega üksteist tundmata. Kui avati ühine kogukonnaruum, hakkasid naabrid seal omavahel suhtlema. Projekti eesmärk oli tugevdada elanike {{g7}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Vanas elurajoonis elasid noored ja eakad pikka aega üksteist tundmata. Kui avati ühine kogukonnaruum, hakkasid naabrid seal omavahel suhtlema. Ruumi avamise eesmärk oli tugevdada elanike {{g7}}.",
       "gaps": [
         {
           "id": "g7",
@@ -221,14 +200,14 @@
             "kokkukuuluvustunnet"
           ],
           "options": [
-            "omanditunnet",
+            "ilumeelt",
             "kokkukuuluvustunnet",
             "ajataju",
             "kohusetunnet"
           ],
           "explanation": {
-            "et": "Kokkukuuluvustunne on tunne, et ollakse ühe rühma või kogukonna osa. Omanditunne seostub millegi omaks pidamisega, ajataju aja tajumisega ja kohusetunne oma kohustuste täitmisega. Kohtumised aitavad siin naabritel end kogukonna osana tunda.",
-            "ru": "Kokkukuuluvustunne — чувство принадлежности к общности. Omanditunne — ощущение собственности, ajataju — восприятие времени, kohusetunne — чувство долга. Встречи помогают соседям ощущать себя частью сообщества."
+            "et": "Kokkukuuluvustunne on tunne, et ollakse ühe rühma või kogukonna osa. Ilumeel on ilu tajumise võime, ajataju aja tajumine ja kohusetunne kohustuste täitmise tahe. Kogukonnaruum aitab naabritel end ühe kogukonna osana tunda.",
+            "ru": "Kokkukuuluvustunne — чувство общности, принадлежности к группе. Ilumeel — чувство прекрасного, ajataju — восприятие времени, kohusetunne — чувство долга. Общая комната помогает соседям почувствовать себя одним сообществом."
           },
           "references": [
             {
@@ -240,7 +219,7 @@
     },
     {
       "id": "i8",
-      "text": "Bussipeatus asus algul küla servas, kuigi enamik reisijaid elas keskuses. Pärast küsitlust otsustati olemasolev peatus senisest asukohast küla keskusse ümber {{g8}}.",
+      "text": "Kuna enamik reisijaid elas küla keskuses, otsustati bussipeatus küla servast keskusse ümber {{g8}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -257,7 +236,7 @@
             "paigutada"
           ],
           "explanation": {
-            "et": "Ümber paigutama tähendab viima midagi ühest asukohast teise. Ümber kujundama tähendab muutma kuju või korraldust, ümber nimetama andma uue nime ning ümber hindama muutma hinnangut. Siin muutub peatuse asukoht.",
+            "et": "Ümber paigutama tähendab millegi viimist ühest asukohast teise. Ümber kujundama tähendab kuju või korralduse muutmist, ümber nimetama uue nime andmist ning ümber hindama hinnangu muutmist. Siin muutub peatuse asukoht.",
             "ru": "Ümber paigutama — переместить в другое место. Ümber kujundama — преобразовать, ümber nimetama — переименовать, ümber hindama — переоценить. Здесь меняется местоположение остановки."
           },
           "references": [
@@ -270,25 +249,22 @@
     },
     {
       "id": "i9",
-      "text": "Uue elurajooni kavandamisel sooviti, et inimesed ei peaks iga väikese ostu pärast autoga sõitma. Seetõttu kavandati esmavajalikud teenused elamutest kuni kümneminutilise jalutuskäigu {{g9}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Uue elurajooni planeerimisel sooviti, et inimesed ei peaks iga väikese ostu pärast autoga sõitma. Seetõttu kavandati esmavajalikud teenused elamutest kuni kümneminutilise jalutuskäigu {{g9}}.",
       "gaps": [
         {
           "id": "g9",
           "answers": [
-            "kaugusel"
+            "kaugusele"
           ],
           "options": [
-            "pikkusel",
-            "vahel",
-            "kaugusel",
-            "jooksul"
+            "pikkusele",
+            "vahele",
+            "kaugusele",
+            "ulatusele"
           ],
           "explanation": {
-            "et": "Jalutuskäigu kaugusel tähendab, et sihtkohta saab jalgsi jõuda nimetatud ajaga. Pikkus kirjeldab mõõdetavat ulatust, vahel väljendab asukohta millegi vahel ning jooksul ajavahemikku. Siin määratakse teenuste asukoht elamute suhtes.",
-            "ru": "Jalutuskäigu kaugusel — на расстоянии пешей прогулки. Pikkus — длина, vahel — между, jooksul — в течение. Здесь задают расположение услуг относительно жилых домов."
+            "et": "Ühend on jalutuskäigu kaugusel/kaugusele („jalgsi kergesti jõutav“); verbi kavandama kõrval näitab alaleütlev, kuhu teenused paigutatakse. Pikkus, vahe ja ulatus sellist ühendit ei moodusta. Teenused pidid asuma nii, et sinna saab jalgsi.",
+            "ru": "Сочетание jalutuskäigu kaugusel/kaugusele — «в пешей доступности»; при глаголе kavandama аллатив показывает, куда размещают услуги. Pikkus (длина), vahe (промежуток) и ulatus (охват) такого сочетания не образуют. Услуги должны быть в пешей доступности."
           },
           "references": [
             {
@@ -300,7 +276,7 @@
     },
     {
       "id": "i10",
-      "text": "Korteriühistu liikmed ei olnud uue mänguväljaku asukoha suhtes ühel meelel. Pärast mitut arutelu leiti lahendus, millega mõlemad pooled nõustusid. Lõpuks jõuti {{g10}}.",
+      "text": "Osa korteriühistu liikmeid soovis uut mänguväljakut maja ette, teised hoovi taha. Kumbki pool loobus osast oma nõudmistest ja lõpuks jõuti {{g10}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -317,8 +293,8 @@
             "lahkarvamuseni"
           ],
           "explanation": {
-            "et": "Kompromissile jõudma tähendab leidma lahenduse, mille nimel pooled teevad vajaduse korral järeleandmisi. Vastasseis ja lahkarvamus väljendavad erimeelsusi; ummikusse jõudmine tähendab, et edasiminekut ei leita. Mõlemad pooled nõustusid lahendusega.",
-            "ru": "Kompromissile jõudma — прийти к компромиссу. Vastasseis — противостояние, lahkarvamus — разногласие, ummik — тупик. Обе стороны согласились с найденным решением."
+            "et": "Kompromissile jõudma tähendab lahenduse leidmist, mille puhul kumbki pool teeb järeleandmisi. Vastasseis ja lahkarvamus väljendavad erimeelsusi ning ummikusse jõudmine tähendab, et edasiminekut ei leita. Mõlemad loobusid osast nõudmistest, seega jõuti kokkuleppele.",
+            "ru": "Kompromissile jõudma — прийти к компромиссу, когда каждая сторона идёт на уступки. Vastasseis — противостояние, lahkarvamus — разногласие, ummik — тупик. Обе стороны отказались от части требований, значит, договорились."
           },
           "references": [
             {
@@ -331,9 +307,6 @@
     {
       "id": "i11",
       "text": "Külatee hooldamise lepingus oli täpselt kirjas, milliseid töid ettevõte teeb ja kes nende eest maksab. Sellega määrati kindlaks poolte {{g11}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
       "gaps": [
         {
           "id": "g11",
@@ -342,13 +315,13 @@
           ],
           "options": [
             "eelistused",
-            "võimalused",
+            "volitused",
             "kogemused",
             "kohustused"
           ],
           "explanation": {
-            "et": "Kohustused on tegevused, mida tuleb kokkuleppe või muu aluse järgi teha. Eelistused näitavad, mida keegi rohkem soovib, võimalused seda, mida saab teha, ning kogemused varasemast tegevusest õpitut. Lepingus on määratud, mida pooled peavad tegema.",
-            "ru": "Kohustused — обязанности. Eelistused — предпочтения, võimalused — возможности, kogemused — опыт. В договоре определено, что каждая сторона обязана делать."
+            "et": "Kohustused on tegevused, mida tuleb kokkuleppe järgi teha. Eelistused näitavad, mida keegi rohkem soovib, volitused õigust kellegi nimel tegutseda ja kogemused varem õpitut. Lepingus on kirjas, mida kumbki pool peab tegema.",
+            "ru": "Kohustused — обязанности. Eelistused — предпочтения, volitused — полномочия действовать от чьего-то имени, kogemused — опыт. В договоре записано, что должна делать каждая сторона."
           },
           "references": [
             {
@@ -360,10 +333,7 @@
     },
     {
       "id": "i12",
-      "text": "Küla selts ei soovinud korraldada üksnes ühekordseid talguid, vaid otsis võimalust jätkata ühiseid tegevusi aasta läbi. Selleks kavandati regulaarseid kohtumisi ja jagati ülesanded mitme inimese vahel, et tegevus oleks ka pikemas perspektiivis {{g12}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Külaselts ei soovinud korraldada üksnes ühekordseid talguid. Seepärast kavandati regulaarseid kohtumisi ja jagati ülesanded mitme inimese vahel, et tegevus oleks {{g12}} ka siis, kui esialgne vaimustus raugeb.",
       "gaps": [
         {
           "id": "g12",
@@ -372,13 +342,13 @@
           ],
           "options": [
             "jätkusuutlik",
-            "juhuslik",
-            "ajutine",
-            "ühekordne"
+            "kulutõhus",
+            "nähtav",
+            "kasumlik"
           ],
           "explanation": {
-            "et": "Jätkusuutlik tegevus saab pikema aja jooksul jätkuda. Juhuslikul tegevusel puudub kindel korrapära, ajutine kestab piiratud aja ning ühekordne toimub üks kord. Regulaarsete kohtumiste ja jagatud ülesannete eesmärk on tagada tegevuse jätkumine.",
-            "ru": "Jätkusuutlik — способный устойчиво продолжаться. Juhuslik — случайный, ajutine — временный, ühekordne — одноразовый. Регулярные встречи и распределение обязанностей помогают поддерживать деятельность в течение длительного времени."
+            "et": "Jätkusuutlik tegevus saab pikema aja jooksul jätkuda. Kulutõhus tähendab väikeste kuludega tulemuse saavutamist, nähtav seda, et teised seda märkavad, ja kasumlik tulu toomist. Regulaarsed kohtumised ja jagatud ülesanded aitavad tegevusel jätkuda.",
+            "ru": "Jätkusuutlik — устойчивый, способный продолжаться долго. Kulutõhus — экономичный, nähtav — заметный, kasumlik — прибыльный. Регулярные встречи и распределение обязанностей помогают деятельности продолжаться."
           },
           "references": [
             {
