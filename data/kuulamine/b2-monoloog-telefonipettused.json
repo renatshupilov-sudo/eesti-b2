@@ -7,8 +7,8 @@
     "ru": "Как распознать мошеннический звонок"
   },
   "instruction": {
-    "et": "Kuula panga turvaspetsialisti esinemist. Iga küsimuse kohta vali üks õige vastus.",
-    "ru": "Прослушайте выступление специалиста банка по безопасности. Выберите один правильный ответ на каждый вопрос."
+    "et": "Kuula panga turvaspetsialisti esinemist. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud kuulamisharjutusega, mitte ametliku Harno eksamisalvestisega. Harjutus kontrollib kõneleja mõistmist.",
+    "ru": "Прослушайте выступление специалиста банка по безопасности. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Задание проверяет понимание речи выступающего."
   },
   "skill": "kuulamine",
   "topic": "tehnoloogia",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending."
+    "note": "Original fictional practice by Claude (PC); GPT question/explanation revision. Independent review and human listening pending."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-telefonipettused.mp3",
@@ -74,48 +74,48 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Kuidas petis tavaliselt kõnet alustab?",
+      "prompt": "Kuidas alustab petis spetsialisti sõnul tüüpilist kõnet?",
       "options": [
         {
           "id": "a",
-          "text": "Ta pakub kliendile soodsat laenu."
+          "text": "Ta teatab kliendile uuest laenupakkumisest."
         },
         {
           "id": "b",
-          "text": "Ta väidab, et kontoga on probleem."
+          "text": "Ta pakub abi internetipanga kasutamisega."
         },
         {
           "id": "c",
-          "text": "Ta teatab, et klient on võitnud loosimisel auhinna."
+          "text": "Ta väidab, et kontol on kahtlane tegevus."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Helistaja ütleb, et kontol on märgatud kahtlast tegevust.",
-        "ru": "Звонящий говорит, что на счёте замечена подозрительная активность."
+        "et": "Kõneleja kirjeldab petist, kes esineb panga või politsei töötajana ning väidab, et kontol märgati kahtlast tegevust. Laenupakkumist ega internetipanga kasutamise abi selles näites ei mainita.",
+        "ru": "Выступающий описывает мошенника, который представляется сотрудником банка или полиции и сообщает о подозрительной активности на счёте. Предложение кредита или помощь с интернет-банком в этом примере не упоминаются."
       }
     },
     {
       "id": "q2",
-      "prompt": "Mida pank telefoni teel kunagi ei küsi?",
+      "prompt": "Millist palvet nimetab spetsialist pettuse tunnuseks?",
       "options": [
         {
           "id": "a",
-          "text": "Kliendi nime ja sünnikuupäeva."
+          "text": "Palvet öelda turvakoode või kinnitada makse."
         },
         {
           "id": "b",
-          "text": "Koode ega makse kinnitamist."
+          "text": "Palvet valida pangakontoris kohtumiseks sobiv aeg."
         },
         {
           "id": "c",
-          "text": "Sobivat aega kohtumiseks."
+          "text": "Palvet helistada ise panga ametlikule numbrile."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
-        "et": "Pank ei küsi telefoni teel kunagi koode ega palu makset kinnitada; kui keegi seda palub, on see kindel märk pettusest.",
-        "ru": "Банк никогда не спрашивает по телефону коды и не просит подтвердить платёж; если об этом просят, это верный признак мошенничества."
+        "et": "Spetsialisti sõnul on turvakoodide küsimine või makse kinnitamise palve petukõne tunnus. Kohtumise aja valimisest ta ei räägi; ametlikule numbrile ise helistamist soovitab ta hoopis kõne kontrollimiseks.",
+        "ru": "По словам специалиста, просьба сообщить коды безопасности или подтвердить платёж является признаком мошеннического звонка. О выборе времени встречи не говорится; самостоятельный звонок на официальный номер он, напротив, рекомендует для проверки звонка."
       }
     },
     {
@@ -124,67 +124,67 @@
       "options": [
         {
           "id": "a",
-          "text": "Pangad kasutavad klientidele helistamiseks varjatud numbreid."
+          "text": "Panga töötajad helistavad eri osakondade numbritelt."
         },
         {
           "id": "b",
-          "text": "Ekraanil näidatav number võib olla võlts."
+          "text": "Ekraanil näidatavat numbrit on võimalik võltsida."
         },
         {
           "id": "c",
-          "text": "Petised helistavad välismaalt."
+          "text": "Panga ametlik telefoninumber võib sageli muutuda."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Numbrit saab võltsida, nii et ekraanil võib näha isegi panga õiget numbrit.",
-        "ru": "Номер звонящего можно подделать, поэтому на экране может высветиться даже настоящий номер банка."
+        "et": "Spetsialist selgitab, et petis võib lasta ekraanil kuvada isegi panga õiget numbrit. Osakondade eri numbreid ega ametliku numbri muutumist ta põhjuseks ei too.",
+        "ru": "Специалист объясняет, что мошенник может подделать отображаемый номер так, что на экране будет даже настоящий номер банка. Разные номера отделов и изменение официального номера не названы причиной."
       }
     },
     {
       "id": "q4",
-      "prompt": "Mida soovitatakse teha, kui kõne tundub kahtlane?",
+      "prompt": "Kuidas soovitab spetsialist kahtlase kõne puhul tegutseda?",
       "options": [
         {
           "id": "a",
-          "text": "Vastata küsimustele ettevaatlikult."
+          "text": "Kontrollida oma andmeid helistaja saadetud lingi kaudu."
         },
         {
           "id": "b",
-          "text": "Helistada ise panga ametlikule numbrile."
+          "text": "Paluda helistajal tõendada oma isikut ja jätkata kõnet."
         },
         {
           "id": "c",
-          "text": "Avada saadetud link ja kontrollida seal oma andmeid."
+          "text": "Lõpetada kõne ja helistada ise panga ametlikule numbrile."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Õige number on kaardi tagaküljel või panga kodulehel.",
-        "ru": "Правильный номер есть на обороте карты или на сайте банка."
+        "et": "Soovitus on kõne lõpetada ning kahtluse korral võtta pangaga ise ühendust kaardil või ametlikul veebilehel oleva numbri kaudu. Saadetud linki ei soovitata avada ega kahtlast kõnet jätkata.",
+        "ru": "Рекомендуется завершить разговор и при сомнениях самостоятельно связаться с банком по номеру на карте или официальном сайте. Открывать присланную ссылку или продолжать подозрительный разговор не рекомендуется."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mida teha, kui andmed on juba petisele antud?",
+      "prompt": "Mida soovitab spetsialist teha kohe, kui andmed on juba petisele antud?",
       "options": [
         {
           "id": "a",
-          "text": "Oodata paar päeva ja jälgida, kas kontolt kaob raha."
+          "text": "Jälgida kontot, kuni ilmneb kahtlane tehing."
         },
         {
           "id": "b",
-          "text": "Pangale kiiresti teada anda."
+          "text": "Võtta pangaga ühendust ja teatada politseile."
         },
         {
           "id": "c",
-          "text": "Vahetada telefoninumbrit."
+          "text": "Vahetada telefoninumber enne pangaga suhtlemist."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tuleb kohe pangaga ühendust võtta, kaart sulgeda ja juhtunust politseile teatada.",
-        "ru": "Нужно сразу связаться с банком, заблокировать карту и сообщить о случившемся в полицию."
+        "et": "Kõneleja soovitab kohe pangaga ühendust võtta kaardi ja internetipanga ligipääsu sulgemiseks ning juhtunust politseile teatada. Ootamist ega telefoninumbri vahetamist ei soovitata; raha tagasisaamine pole tagatud.",
+        "ru": "Выступающий рекомендует немедленно связаться с банком для блокировки карты и доступа к интернет-банку и сообщить о случившемся полиции. Он не советует ждать или менять номер телефона; возврат денег не гарантирован."
       }
     }
   ]
