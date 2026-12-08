@@ -103,18 +103,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Köögijäätmete ja taldrikujäätmete eraldi kaalumisest."
+          "text": "Kahe portsjonisuuruse pakkumisest."
         },
         {
           "id": "b",
-          "text": "Kahe portsjonisuuruse pakkumisest."
+          "text": "Köögi- ja taldrikujäätmete eraldi kaalumisest."
         },
         {
           "id": "c",
           "text": "Sööjate arvu täpsemast planeerimisest."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
         "et": "Kõigepealt kaaluti jäätmeid eraldi, et selgitada välja, millises etapis läheb kõige rohkem toitu raisku. Portsjonite valik ja sööjate arvu täpsem planeerimine tulid hiljem.",
         "ru": "Сначала отдельно взвешивали кухонные отходы и остатки с тарелок, чтобы определить, на каком этапе теряется больше всего еды. Выбор порций и уточнение числа посетителей появились позже."
@@ -126,18 +126,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Lähtub hommikul registreeritud sööjate arvust."
+          "text": "Saab õpetajatelt infot puudumiste kohta päev varem."
         },
         {
           "id": "b",
-          "text": "Saab õpetajatelt infot puudumiste kohta päev varem."
+          "text": "Lähtub hommikul registreeritud sööjate arvust."
         },
         {
           "id": "c",
           "text": "Prognoosib puudumisi eelmise päeva menüü ja sööjate arvu järgi."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
         "et": "Õpetajad annavad väljasõitudest ja muudest suurematest puudumistest teada eelmisel päeval. Lisaks võrreldakse sama nädalapäeva varasemaid andmeid, mitte ainult eelmise päeva menüüd. Registreeritud õpilaste arv oli varasem lähtepunkt.",
         "ru": "Учителя накануне сообщают об экскурсиях и других случаях отсутствия многих учеников. Дополнительно сравнивают прежние данные за тот же день недели, а не только вчерашнее меню. Ранее ориентировались на число зарегистрированных учеников."
@@ -153,14 +153,14 @@
         },
         {
           "id": "b",
-          "text": "Tellida suurema portsjoni järgmiseks päevaks."
+          "text": "Paluda lisatoitu ilma selle eest maksmata."
         },
         {
           "id": "c",
-          "text": "Paluda lisatoitu ilma selle eest maksmata."
+          "text": "Tellida suurema portsjoni järgmiseks päevaks."
         }
       ],
-      "correct": "c",
+      "correct": "b",
       "explanation": {
         "et": "Väiksema portsjoni valinud õpilane võib hiljem tasuta juurde küsida. Järgmise päeva lõunasöögi või uue tellimuse kohta sellist tingimust ei nimetata.",
         "ru": "Ученик, выбравший меньшую порцию, может бесплатно попросить добавку позже. Условия о следующем обеде или новом заказе нет."
@@ -172,7 +172,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Kui mõõtmistulemusi oli kogunenud kahe kuu jagu."
+          "text": "Pärast mõnenädalast portsjonikatset."
         },
         {
           "id": "b",
@@ -180,10 +180,10 @@
         },
         {
           "id": "c",
-          "text": "Pärast mõnenädalast portsjonikatset."
+          "text": "Kui mõõtmistulemusi oli kogunenud kahe kuu jagu."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
         "et": "Püsivamat langust näitasid alles kahe kuu andmed. Esimese nädala menüü erines tavalisest ja mõne nädala järel muutus tavaliseks juurde küsimine, mitte mõõdetud jäätmete püsiv vähenemine.",
         "ru": "Более устойчивое снижение показали данные за два месяца. Меню первой недели отличалось от обычного, а через несколько недель привычным стало просить добавку — это не показатель устойчивого снижения отходов."
@@ -195,18 +195,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Toidu hinna alandamiseks."
+          "text": "Uute roogade proovimiseks."
         },
         {
           "id": "b",
-          "text": "Uute roogade proovimiseks."
+          "text": "Toidu hinna alandamiseks."
         },
         {
           "id": "c",
           "text": "Köögi mõõtmisvahendite ostmiseks."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
         "et": "Kokkuhoitud raha kasutatakse menüü mitmekesistamiseks, näiteks hooajaliste köögiviljade ostmiseks ja uute retseptide proovimiseks. Hinna alandamist ega mõõtevahendite ostmist ei nimetata.",
         "ru": "Сэкономленные средства направляют на разнообразие меню, например покупку сезонных овощей и новые рецепты. Снижение цены и покупка измерительных приборов не названы."
