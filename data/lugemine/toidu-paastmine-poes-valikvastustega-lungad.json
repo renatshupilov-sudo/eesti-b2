@@ -1,6 +1,6 @@
 {
   "id": "toidu-paastmine-poes-valikvastustega-lungad",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Toidu säästmine kaupluses",
@@ -101,7 +101,7 @@
     },
     {
       "id": "p2",
-      "text": "{{g4}} kogus kauplus nüüd täpsemat teavet, ei olnud võimalik kogu ülejääki vältida. Näiteks võis vihmase ilmaga klientide arv oodatust väiksemaks jääda. Kauplus sõlmis kohaliku heategevusühinguga lepingu, {{g5}} olid kirjas toidu üleandmise tingimused. Ühingu esindaja käis õhtuti kaubal järel, kuid mõnel päeval polnud vabatahtlikel võimalik õigeks ajaks kohale jõuda. Sellistel juhtudel tuli leida muu lahendus. Töötajatele anti juhised, kuidas hinnata toidu seisukorda ja millal tuleb toode müügilt eemaldada. Anneli rõhutas, et toidu säästmine ei tohi ohustada klientide tervist. Seepärast ei lubatud töötajatel aegunud kaupa omal algatusel {{g6}}. Kõik annetamiseks mõeldud tooted tuli enne üleandmist kontrollida vastavalt kokkulepitud nõuetele.",
+      "text": "{{g4}} kogus kauplus nüüd täpsemat teavet, ei olnud võimalik kogu ülejääki vältida. Näiteks võis vihmase ilmaga klientide arv oodatust väiksemaks jääda. Kauplus sõlmis kohaliku heategevusühinguga lepingu, {{g5}} olid kirjas toidu üleandmise tingimused. Ühingu esindaja käis õhtuti kaubal järel, kuid mõnel päeval polnud vabatahtlikel võimalik õigeks ajaks kohale jõuda. Sellistel juhtudel tuli leida muu lahendus. Töötajatele anti juhised, kuidas hinnata toidu seisukorda ja millal tuleb toode müügilt eemaldada. Anneli rõhutas, et toidu säästmine ei tohi ohustada klientide tervist. Seepärast ei lubatud töötajatel kontrollimata kaupa omal algatusel {{g6}}. Kõik annetamiseks mõeldud tooted tuli enne üleandmist kontrollida toiduohutuse nõuete ja kokkulepitud korra järgi.",
       "gaps": [
         {
           "id": "g4",
@@ -111,15 +111,15 @@
           "options": [
             "Selleks et",
             "Niipea kui",
-            "Juhul kui",
+            "Kuna",
             "Kuigi"
           ],
           "grammar": [
             "sidesonad"
           ],
           "explanation": {
-            "et": "Kuigi väljendab mööndust: täpsemast teabest hoolimata jäi ülejääke. Eesmärgi-, aja- ja tingimuslaused ei väljenda siin vajalikku vastandust.",
-            "ru": "Kuigi — хотя, уступка: несмотря на более точные сведения, остатки сохранялись. Союзы цели, времени и условия не передают нужного противопоставления."
+            "et": "Kuigi väljendab mööndust: täpsem teave ei kõrvaldanud ülejääke. Selleks et väljendab eesmärki, niipea kui aega ja kuna põhjust. Need ei väljenda siin vajalikku vastandust.",
+            "ru": "Kuigi — хотя: более точные сведения не устранили остатки. Selleks et обозначает цель, niipea kui — время, kuna — причину, а не уступку."
           }
         },
         {
@@ -228,7 +228,7 @@
     },
     {
       "id": "p4",
-      "text": "Kolme kuu pärast oli pagaritoodete ülejääk märgatavalt vähenenud. {{g10}} ei pidanud Anneli katset veel lõppenuks: jõulude ajal võis nõudlus taas muutuda. Samuti tuli kontrollida, kas uus töökorraldus sobib teistele kaubagruppidele. Näiteks puuviljade puhul võib kauba seisukord olla olulisem kui pakendile märgitud kuupäev. Juhataja soovitas töötajatel oma tähelepanekuid koosolekutel {{g11}}, et eri osakondade kogemustest oleks võimalik õppida. Ta ei soovinud kehtestada kõigile toodetele täpselt ühesuguseid reegleid. Pigem pidas ta oluliseks, et iga osakond oskaks oma tellimusi põhjendada ja vajaduse korral töökorraldust muuta. Kui katse tulemused püsivad ka järgmistel kuudel, loodab Anneli jagada kogemusi teiste kauplustega. Tema hinnangul ei seisne edu üksnes kulude kokkuhoius, vaid ka vastutustundliku käitumise {{g12}}.",
+      "text": "Kolme kuu pärast oli pagaritoodete ülejääk märgatavalt vähenenud. {{g10}} ei pidanud Anneli katset veel lõppenuks: jõulude ajal võis nõudlus taas muutuda. Samuti tuli kontrollida, kas uus töökorraldus sobib teistele kaubagruppidele. Näiteks lahtiselt müüdavate puuviljade puhul tuleb arvestada kauba seisukorda. Juhataja soovitas töötajatel oma tähelepanekuid koosolekutel {{g11}}, et eri osakondade kogemustest oleks võimalik õppida. Ta ei soovinud kehtestada kõigile toodetele täpselt ühesuguseid reegleid. Pigem pidas ta oluliseks, et iga osakond oskaks oma tellimusi põhjendada ja vajaduse korral töökorraldust muuta. Kui katse tulemused püsivad ka järgmistel kuudel, loodab Anneli jagada kogemusi teiste kauplustega. Tema hinnangul ei seisne edu üksnes kulude kokkuhoius, vaid ka vastutustundliku käitumise {{g12}}.",
       "gaps": [
         {
           "id": "g10",
@@ -245,8 +245,8 @@
             "sidesonad"
           ],
           "explanation": {
-            "et": "Siiski väljendab vastandust: tulemus oli hea, kuid katset ei loetud lõpetatuks. Järgmine lause põhjendab ettevaatust. Näiteks juhataks sisse näite, mitte möönduse.",
-            "ru": "Siiski — всё же: результат был хорошим, но эксперимент не сочли завершённым. Далее объясняется осторожность. Näiteks вводило бы пример, а не уступительное противопоставление."
+            "et": "Siiski väljendab vastandust: tulemus oli hea, kuid katset ei loetud lõpetatuks. Järgmine lause põhjendab ettevaatust. Näiteks juhataks sisse näite, mitte möönduse. Seetõttu ja järelikult väljendaksid järeldust, mitte vastandust.",
+            "ru": "Siiski — всё же: результат был хорошим, но эксперимент не сочли завершённым. Далее объясняется осторожность. Näiteks вводило бы пример, а не уступительное противопоставление. Seetõttu и järelikult выражали бы следствие или вывод, а не противопоставление."
           }
         },
         {
