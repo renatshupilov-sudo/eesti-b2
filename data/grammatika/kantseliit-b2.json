@@ -1,14 +1,14 @@
 {
   "id": "kantseliit-b2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Loomulik sõnastus ja kantseliit",
     "ru": "Естественные формулировки и канцелярит"
   },
   "instruction": {
-    "et": "Vali loomulikum ja selgem variant. See on stiiliharjutus, mitte ametlik eksamiülesanne; olukorrad on väljamõeldud.",
-    "ru": "Выберите более естественный и ясный вариант. Это стилистическое упражнение, а не официальное экзаменационное задание; ситуации вымышлены."
+    "et": "Vali loomulikum ja selgem variant. See on stiiliharjutus, mitte ametlik eksamiülesanne; olukorrad on väljamõeldud. Valik sõltub kontekstist: vähem sobiv variant ei pruugi olla grammatiliselt väär.",
+    "ru": "Выберите более естественный и ясный вариант. Это стилистическое упражнение, а не официальное экзаменационное задание; ситуации вымышлены. Выбор зависит от контекста: менее подходящий вариант не обязательно грамматически ошибочен."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -39,8 +39,8 @@
             "realiseerida kirjandusõhtu korraldamise plaan"
           ],
           "explanation": {
-            "et": "Ürituse puhul on korraldada täpne ja neutraalne verb. Üldverbid läbi viima, teostama ja realiseerima koos lisasõnadega muudavad mõtte raskepäraseks.",
-            "ru": "Для мероприятия korraldada — точный нейтральный глагол. Общие глаголы läbi viima, teostama и realiseerima с дополнительными словами утяжеляют мысль."
+            "et": "Korraldada nimetab tegevuse siin kõige lühemalt ja täpsemalt. Ka läbi viima võib olla sobiv väljend, kuid antud lauses on korraldada elanikele kirjandusõhtu ökonoomsem. Teised variandid sisaldavad tarbetuid nimisõnatarindeid.",
+            "ru": "Korraldada наиболее кратко и точно называет действие. Выражение läbi viima тоже может быть уместным, но здесь выбранный вариант лаконичнее. Остальные варианты содержат лишние именные конструкции."
           },
           "references": [
             {
@@ -99,8 +99,8 @@
             "Tal on olemas piisavas mahus omandatud kogemusi"
           ],
           "explanation": {
-            "et": "Kogemuse olemasolu väljendab neutraalselt tal on. Omama ja käsutuses olema on siin tarbetult ametlikud; olemas omandatud lisab ilma vajaduseta kogemuse olemasolule ja omandamisele osutavaid sõnu.",
-            "ru": "Нейтральное обозначение наличия опыта — tal on. Omama и käsutuses olema здесь излишне официальны; olemas omandatud без необходимости добавляет указание на наличие и приобретение опыта."
+            "et": "Tal on väljendab kogemuse olemasolu kõige lühemalt ja neutraalsemalt. Omama ei ole iseenesest väär, kuid siin ei ole vaja ametlikumat sõnastust ega täiendavaid olemasolu kirjeldavaid sõnu.",
+            "ru": "Tal on — наиболее краткий и нейтральный способ сказать о наличии опыта. Omama само по себе не является ошибкой, но здесь более официальный оборот и дополнительные слова о наличии не нужны."
           },
           "references": [
             {
@@ -249,8 +249,8 @@
             "abil"
           ],
           "explanation": {
-            "et": "Mõõteriista väljendab selgelt anduri abil. Läbi on selles tähenduses tarbetu mall, vahendusel ja kasutamise teel muudavad lihtsa vahendisuhte raskepäraseks.",
-            "ru": "Измерительный инструмент ясно обозначается anduri abil. Läbi в данном значении — излишняя калька, vahendusel и kasutamise teel утяжеляют простое обозначение средства."
+            "et": "Mõõteriista väljendab selgelt anduri abil. Läbi asemel on siin täpsem abil, vahendusel ja kasutamise teel muudavad lihtsa vahendisuhte raskepäraseks.",
+            "ru": "Измерительный инструмент ясно обозначается anduri abil. В этом контексте abil точнее, чем läbi, vahendusel и kasutamise teel утяжеляют простое обозначение средства."
           },
           "references": [
             {
@@ -369,8 +369,8 @@
             "kaudu"
           ],
           "explanation": {
-            "et": "Suhtluskanalit väljendab loomulikult omastav koos kaassõnaga kaudu. Läbi on siin tarbetu mall; vahendusel ja täitmise teel väljendavad lihtsat kanalit raskepärasemalt.",
-            "ru": "Канал связи естественно обозначается родительным падежом с послелогом kaudu. Läbi здесь — ненужная калька; vahendusel и täitmise teel обозначают простой канал более тяжеловесно."
+            "et": "Suhtluskanalit väljendab loomulikult omastav koos kaassõnaga kaudu. Läbi asemel on siin selgem kaudu; vahendusel ja täitmise teel väljendavad lihtsat kanalit raskepärasemalt.",
+            "ru": "Канал связи естественно обозначается родительным падежом с послелогом kaudu. Здесь kaudu яснее, чем läbi; vahendusel и täitmise teel обозначают простой канал более тяжеловесно."
           },
           "references": [
             {
