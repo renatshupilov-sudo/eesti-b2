@@ -93,7 +93,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Sest killustik on soolast tunduvalt odavam."
+          "text": "Sest peen killustik on linna hinnangul soolast märksa odavam."
         },
         {
           "id": "b",
@@ -101,7 +101,7 @@
         },
         {
           "id": "c",
-          "text": "Sest sool tekitab linna arvates kahju ratastele ja taimedele."
+          "text": "Sest sool kahjustab linna hinnangul rattaid ja haljastust."
         }
       ],
       "correct": "c",
@@ -120,7 +120,7 @@
         },
         {
           "id": "b",
-          "text": "Talvel peaks saama rattaga liigelda, ilma et see nõuaks erilist julgust."
+          "text": "Talvel peaks saama rattaga liigelda erilist julgust vajamata."
         },
         {
           "id": "c",
@@ -162,11 +162,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Pärast kukkumisi otsustas ta soetada talveks naastrehvid."
+          "text": "Kukkumiste tõttu otsustas ta osta naastrehvid."
         },
         {
           "id": "b",
-          "text": "Algul sõitis ta ainult lühikesi vahemaid."
+          "text": "Esialgu piirdus ta kodu lähedal lühikeste sõitudega."
         },
         {
           "id": "c",
