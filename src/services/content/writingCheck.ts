@@ -221,7 +221,8 @@ export function runTaskChecks(task: WritingTask, text: string): TaskCheck {
     // (other columns, e.g. age groups, are often paraphrased: "noorim vanuserühm")
     const ser = task.data.series;
     const ends = ser.every((x) => /^\d{4}$/.test(x)) ? [...new Set([ser[0]!, ser[ser.length - 1]!])] : [];
-    out.missingSeries = ends.filter((y) => !new RegExp(`(?<![\\d])${y}(?![\\d])`).test(text));
+    // same numeric tokens as the figures: "2016.–2026. aastal" names both years, "2016.5" names neither
+    out.missingSeries = ends.filter((y) => !nums.has(Number(y)));
   }
   return out;
 }

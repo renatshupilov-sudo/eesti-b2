@@ -120,6 +120,8 @@ describe('writing auto-check: task points and table figures (stage 2)', () => {
     expect(runTaskChecks(t, '54.7 12.5 10.3').figures?.mentioned).toBe(0);
     expect(runTaskChecks(t, 'kolmkümmend viiskümmend seitsekümmend kümme').figures?.mentioned).toBe(1);
     expect(runTaskChecks(t, '12016 12026').missingSeries).toEqual(['2016', '2026']);
+    expect(runTaskChecks(t, '2016.5 2026,1').missingSeries).toEqual(['2016', '2026']);
+    expect(runTaskChecks(t, 'Aastatel 2016.–2026. aastal muutus palju.').missingSeries).toEqual([]);
     expect(runTaskChecks(t, 'Aastal 2016 oli 54%, aastal 2026 aga 46%.').missingSeries).toEqual([]);
   });
 
