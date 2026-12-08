@@ -96,11 +96,11 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Miks tuli Merikesel mõte aed rajada?",
+      "prompt": "Mis andis Merikesele aia rajamise idee?",
       "options": [
         {
           "id": "a",
-          "text": "Hoovi muru oli peaaegu kasutuseta."
+          "text": "Naabri tomatid rõdul kastides."
         },
         {
           "id": "b",
@@ -113,8 +113,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Muruplatsil ei käinud peale koerte keegi.",
-        "ru": "На газоне никто, кроме собак, не бывал."
+        "et": "Merike nägi, kuidas naabrimees rõdul kastides tomateid kasvatas, ja mõtles, miks mitte teha seda hoovis kõigi jaoks. Taustaks oli ka see, et suurel muruplatsil ei käinud peale koerte keegi. Linna tasuta peenardest ega rõdu ruumipuudusest juttu ei ole.",
+        "ru": "Мерике увидела, как сосед выращивает на балконе помидоры в ящиках, и подумала: почему бы не сделать это во дворе для всех. Фоном было и то, что на большом газоне, кроме собак, никто не бывал. О бесплатных грядках от города или нехватке места на балконе речи нет."
       }
     },
     {
@@ -136,8 +136,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Üldkoosolekul lepiti kokku, et aeda peetakse proovi korras üks suvi.",
-        "ru": "На общем собрании договорились попробовать одно лето."
+        "et": "Kuna osa naabreid kartis rotte ja korratust, lepiti üldkoosolekul kokku proovida aeda üks suvi; kui see ei toimi, külvatakse muru tagasi. Rõdudele aeda ei tehtud ja hoovi ei jagatud.",
+        "ru": "Поскольку часть соседей боялась крыс и беспорядка, на общем собрании договорились попробовать сад одно лето; если не получится, газон засеют обратно. Сад не устраивали на балконах и двор не делили."
       }
     },
     {
@@ -150,17 +150,17 @@
         },
         {
           "id": "b",
-          "text": "Osa taimedest, näiteks marjad."
+          "text": "Kasvuhoone ja kartulipõld."
         },
         {
           "id": "c",
-          "text": "Kasvuhoone ja kartulipõld."
+          "text": "Maasikad ja maitsetaimed."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Maasikad ja maitsetaimed on ühised, igaüks võib korjata.",
-        "ru": "Клубника и пряные травы общие, собирать может каждый."
+        "et": "Iga pere hoolitseb oma peenra eest, aga maasikad ja maitsetaimed on ühised. Peenrad ei ole ühised ning kasvuhoonest ja kartulipõllust juttu ei ole.",
+        "ru": "Каждая семья ухаживает за своей грядкой, но клубника и пряные травы общие. Грядки не общие, а о теплице и картофельном поле речи нет."
       }
     },
     {
@@ -169,7 +169,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Pered kastavad kordamööda nädala kaupa."
+          "text": "Peenardele pandi automaatne kastmissüsteem."
         },
         {
           "id": "b",
@@ -177,13 +177,13 @@
         },
         {
           "id": "c",
-          "text": "Peenardele pandi automaatne kastmissüsteem."
+          "text": "Pered kastavad kordamööda nädala kaupa."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
-        "et": "Seinal on graafik ja igal nädalal vastutab kastmise eest üks pere.",
-        "ru": "На стене график, каждую неделю за полив отвечает одна семья."
+        "et": "Trepikoja seinal on graafik: igal nädalal vastutab kastmise eest üks pere ja puhkusele sõites vahetab pere naabriga nädala ära. Palgatud inimesest ega automaatsest süsteemist juttu ei ole.",
+        "ru": "На стене в подъезде график: каждую неделю за полив отвечает одна семья, а уезжая в отпуск, семья меняется неделей с соседом. О нанятом человеке или автоматической системе речи нет."
       }
     },
     {
@@ -205,8 +205,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kõigepealt tuleb rääkida naabritega, mitte linnavalitsusega.",
-        "ru": "Сначала нужно поговорить с соседями, а не с городскими властями."
+        "et": "Merike soovitab alustada väikesest ja rääkida kõigepealt naabritega, mitte linnavalitsusega. Toetuse said nad linnaosalt hiljem kastide ja mulla ostmiseks; see ei ole esimene samm.",
+        "ru": "Мерике советует начинать с малого и сначала поговорить с соседями, а не с городскими властями. Поддержку от района на ящики и землю они получили позже; это не первый шаг."
       }
     }
   ]

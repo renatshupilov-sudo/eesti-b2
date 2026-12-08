@@ -74,7 +74,7 @@
       "options": [
         {
           "id": "a",
-          "text": "See ei käi enam kesklinnas."
+          "text": "See sõidab ainult tööpäeviti."
         },
         {
           "id": "b",
@@ -82,13 +82,13 @@
         },
         {
           "id": "c",
-          "text": "See sõidab ainult tööpäeviti."
+          "text": "See ei käi enam kesklinnas."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
-        "et": "Liin kolm ei sõida enam kesklinna kaudu, vaid otse haiglasse.",
-        "ru": "Третий маршрут больше не идёт через центр, а едет прямо к больнице."
+        "et": "Teate järgi ei sõida liin kolm enam kesklinna kaudu, vaid mööda ümbersõiduteed otse haigla juurde. Haigla juures buss peatub ja tööpäevadest räägitakse viienda liini puhul.",
+        "ru": "По объявлению третий маршрут больше не идёт через центр, а по объездной дороге едет прямо к больнице. У больницы автобус останавливается, а о будних днях говорится в связи с пятым маршрутом."
       }
     },
     {
@@ -110,8 +110,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kes soovib kesklinna, saab Turuplatsil ümber istuda viienda liini bussile.",
-        "ru": "Едущие в центр могут пересесть на пятый маршрут на Торговой площади."
+        "et": "Kesklinna sõitjad saavad Turuplatsil ümber istuda viienda liini bussile. Haiglast tagasi sõitmisest juttu ei ole ja liin seitse suletakse.",
+        "ru": "Едущие в центр могут пересесть на Торговой площади на автобус пятого маршрута. О поездке обратно от больницы речи нет, а седьмой маршрут закрывают."
       }
     },
     {
@@ -124,7 +124,7 @@
         },
         {
           "id": "b",
-          "text": "Argipäeviti hommikul ja õhtul."
+          "text": "Tööpäeviti hommikul ja õhtul tipptunnil."
         },
         {
           "id": "c",
@@ -133,8 +133,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tööpäeviti tipptunnil hommikul ja õhtul tuleb buss iga kümne minuti tagant.",
-        "ru": "По будням в часы пик утром и вечером автобус ходит каждые десять минут."
+        "et": "Viies liin sõidab iga kümne minuti tagant tööpäeviti tipptundidel: kella seitsmest üheksani ja kella neljast kuueni. Nädalavahetusel ja muul ajal käib buss iga kahekümne minuti tagant, nii et see ei kehti iga päev.",
+        "ru": "Пятый маршрут ходит каждые десять минут по будням в часы пик: с семи до девяти и с четырёх до шести. В выходные и в остальное время автобус ходит каждые двадцать минут, так что это не каждый день."
       }
     },
     {
@@ -147,26 +147,26 @@
         },
         {
           "id": "b",
-          "text": "Liiniga number kaks."
+          "text": "Raudteejaamast jalgsi."
         },
         {
           "id": "c",
-          "text": "Raudteejaamast jalgsi."
+          "text": "Liiniga number kaks."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Liini kaks lõpp-peatus viiakse sadama juurde.",
-        "ru": "Конечную второго маршрута переносят к порту."
+        "et": "Sadamasse saab edaspidi liiniga number kaks, sest selle lõpp-peatus viiakse raudteejaamast sadama juurde. Liin seitse, mis seni sadamasse sõitis, suletakse ja jalgsi minekust juttu ei ole.",
+        "ru": "В порт теперь можно доехать на втором маршруте, потому что его конечную переносят от вокзала к порту. Седьмой маршрут, который раньше ходил в порт, закрывают, а о пешем пути речи нет."
       }
     },
     {
       "id": "q5",
-      "prompt": "Millal on ümberistumine tasuta?",
+      "prompt": "Mis ajapiir kehtib tasuta ümberistumisel?",
       "options": [
         {
           "id": "a",
-          "text": "Kui esimese sõidu algusest on möödas alla tunni."
+          "text": "Kui järgmisse bussi minnakse tunni jooksul."
         },
         {
           "id": "b",
@@ -174,13 +174,13 @@
         },
         {
           "id": "c",
-          "text": "Kui pilet on ostetud bussijuhilt."
+          "text": "Kui ümberistumine toimub samal päeval."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ümberistumine on tasuta, kui järgmisse bussi istutakse tunni jooksul pärast esimese sõidu algust.",
-        "ru": "Пересадка бесплатна, если сесть в следующий автобус в течение часа после начала первой поездки."
+        "et": "Ümberistumine on tasuta, kui järgmisse bussi istutakse tunni jooksul pärast esimese sõidu algust; lisaks tuleb kaart ka teises bussis lugeja vastu panna. Tipptundidest ega samast päevast ajapiirina juttu ei ole.",
+        "ru": "Пересадка бесплатна, если сесть в следующий автобус в течение часа после начала первой поездки; кроме того, карту нужно приложить к считывателю и во втором автобусе. О часах пик или том же дне как условии речи нет."
       }
     }
   ]
