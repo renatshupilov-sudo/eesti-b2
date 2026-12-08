@@ -1,0 +1,407 @@
+{
+  "id": "perekond-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: perekond ja suhted",
+    "ru": "Словосочетания B2: семья и отношения"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "perekond-ja-suhted",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Pärast pikka arutelu otsustasid nad abielu {{g1}}, sest kooselu oli muutunud võimatuks.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "lahutada"
+          ],
+          "options": [
+            "katkestada",
+            "lahutada",
+            "murda",
+            "eraldada"
+          ],
+          "explanation": {
+            "et": "Abielu lahutama on kindel sõnaühend (ametlikult ka abielu lõpetama). Katkestama sobib näiteks õpingute või läbirääkimiste kohta; murdma ja eraldama abieluga ühendit ei moodusta.",
+            "ru": "Abielu lahutama — расторгнуть брак (официально также abielu lõpetama). Katkestama говорят об учёбе или переговорах; murdma и eraldama с abielu не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "lahutama"
+            },
+            {
+              "sonaveeb": "katkestama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Vanavanemad aitavad sageli lapsi {{g2}}, kui vanemad on tööl.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "hoida"
+          ],
+          "options": [
+            "pidada",
+            "säilitada",
+            "hoida",
+            "korraldada"
+          ],
+          "explanation": {
+            "et": "Lapsi hoidma tähendab nende järele vaatamist, kui vanemad on ära. Pidama, säilitama ja korraldama ei sobi lastega selles tähenduses.",
+            "ru": "Lapsi hoidma — присматривать за детьми (сидеть с детьми). Pidama, säilitama, korraldama в этом значении не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "hoidma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Õed-vennad {{g3}} omavahel tihti pisiasjade pärast tülli.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "lähevad"
+          ],
+          "options": [
+            "lähevad",
+            "tulevad",
+            "panevad",
+            "saavad"
+          ],
+          "explanation": {
+            "et": "Tülli minema (kellega) = tülitsema hakkama. Tulema, panema ja saama ei moodusta sõnaga „tülli“ püsiühendit.",
+            "ru": "Tülli minema — поссориться. С tulema, panema, saama такого сочетания нет."
+          },
+          "references": [
+            {
+              "sonaveeb": "tüli"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Pärast teise linna kolimist on vanade sõpradega raske {{g4}} hoida.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "sidet"
+          ],
+          "options": [
+            "seost",
+            "sidet",
+            "sõlme",
+            "liitu"
+          ],
+          "explanation": {
+            "et": "Sidet hoidma (kellega) = suhtlust jätkama. Seos, sõlm ja liit sellist ühendit ei moodusta.",
+            "ru": "Sidet hoidma — поддерживать связь. Seos, sõlm, liit такого сочетания не образуют."
+          },
+          "references": [
+            {
+              "sonaveeb": "side"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Noorpaar otsustas pulmad {{g5}} kitsas pereringis.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "pidada"
+          ],
+          "options": [
+            "hoida",
+            "kanda",
+            "pidada",
+            "viia"
+          ],
+          "explanation": {
+            "et": "Pulmi (pulmad) pidama on kindel sõnaühend, nagu ka sünnipäeva või pidu pidama. Hoidma ja kandma pulmadega ühendit ei moodusta, viima ilma „läbi“-ta samuti mitte.",
+            "ru": "Pulmi pidama — играть свадьбу (так же sünnipäeva, peo pidama). Hoidma, kandma, viima не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "pidama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Isa jäi üheks kuuks {{g6}}, et vastsündinu eest hoolitseda.",
+      "grammar": [
+        "pusiuhendid",
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "isapuhkusele"
+          ],
+          "options": [
+            "isapuhkusel",
+            "isapuhkuseks",
+            "isapuhkust",
+            "isapuhkusele"
+          ],
+          "explanation": {
+            "et": "Jääma nõuab siin alaleütlevat (kuhu?): puhkusele jääma. Võrdle: puhkusel olema, aga puhkusele jääma.",
+            "ru": "Jääma требует направления: puhkusele jääma (аллатив). Сравните: puhkusel olema, но puhkusele jääma."
+          },
+          "references": [
+            {
+              "sonaveeb": "isapuhkus"
+            },
+            {
+              "sonaveeb": "jääma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Head vanemad oskavad lastele selgeid piire {{g7}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "seada"
+          ],
+          "options": [
+            "seada",
+            "ehitada",
+            "kanda",
+            "tõsta"
+          ],
+          "explanation": {
+            "et": "Piire seadma = reegleid ja keelde kehtestama. Ehitama sobib tara või maja kohta, kandma ja tõstma piiridega ühendit ei moodusta.",
+            "ru": "Piire seadma — устанавливать рамки. Ehitama говорят о заборе или доме, kandma и tõstma с piirid не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "seadma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Pärast nädalapikkust tüli {{g8}} nad lõpuks ära.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "leppisid"
+          ],
+          "options": [
+            "rääkisid",
+            "leppisid",
+            "andsid",
+            "ajasid"
+          ],
+          "explanation": {
+            "et": "Ära leppima = tüli lõpetama ja uuesti sõbraks saama. Ära rääkima, ära andma ja ära ajama tähendavad hoopis muud.",
+            "ru": "Ära leppima — помириться. Ära rääkima, ära andma, ära ajama означают другое."
+          },
+          "references": [
+            {
+              "sonaveeb": "leppima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Kaugsuhet on keeruline {{g9}}, kui partnerid näevad teineteist harva.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "säilitada"
+          ],
+          "options": [
+            "kinnitada",
+            "säilitada",
+            "taluda",
+            "pakkuda"
+          ],
+          "explanation": {
+            "et": "Suhet säilitama = suhet alles hoidma. Kinnitama, taluma ja pakkuma ei sobi suhtega selles tähenduses.",
+            "ru": "Suhet säilitama — сохранять отношения. Kinnitama, taluma, pakkuma в этом значении не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "säilitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Laps sai {{g10}} oma vanaisa järgi.",
+      "grammar": [
+        "pusiuhendid",
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "nime"
+          ],
+          "options": [
+            "nimetuse",
+            "nimetust",
+            "nime",
+            "nimega"
+          ],
+          "explanation": {
+            "et": "Nime saama (kelle järgi) on kindel ühend. Nimetus käib asjade ja ametite kohta, mitte inimese eesnime kohta.",
+            "ru": "Nime saama — получить имя (в честь кого-то). Nimetus — название предмета или должности, не имя человека."
+          },
+          "references": [
+            {
+              "sonaveeb": "nimi"
+            },
+            {
+              "sonaveeb": "nimetus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Pärast lahutust {{g11}} vanemad lapse kasvatamise kohustused võrdselt.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "jagasid"
+          ],
+          "options": [
+            "vahetasid",
+            "lahutasid",
+            "jagasid",
+            "eraldasid"
+          ],
+          "explanation": {
+            "et": "Kohustusi jagama = igaüks võtab osa kohustustest enda peale. Vahetama, lahutama ja eraldama kohustustega sellist ühendit ei moodusta.",
+            "ru": "Kohustusi jagama — распределить обязанности между собой. Vahetama, lahutama, eraldama такого сочетания с kohustused не образуют."
+          },
+          "references": [
+            {
+              "sonaveeb": "jagama"
+            },
+            {
+              "sonaveeb": "kohustus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Nad on elanud {{g12}} juba kümme aastat, kuid abielluda ei plaani.",
+      "grammar": [
+        "pusiuhendid",
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "vabaabielus"
+          ],
+          "options": [
+            "vabaabielus",
+            "vabaabielule",
+            "vabaabielust",
+            "vabaabieluga"
+          ],
+          "explanation": {
+            "et": "Vabaabielus elama (seesütlev) = koos elama ilma abielu registreerimata.",
+            "ru": "Vabaabielus elama (инессив) — жить в незарегистрированном (фактическом) браке."
+          },
+          "references": [
+            {
+              "sonaveeb": "vabaabielu"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
