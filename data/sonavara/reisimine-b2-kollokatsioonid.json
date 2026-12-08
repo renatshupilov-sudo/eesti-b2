@@ -1,0 +1,393 @@
+{
+  "id": "reisimine-b2-kollokatsioonid",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Kollokatsioonid B2: reisimine",
+    "ru": "Словосочетания B2: путешествия"
+  },
+  "instruction": {
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+  },
+  "skill": "sonavara",
+  "topic": "reisimine",
+  "level": "B2",
+  "grammar": [
+    "pusiuhendid"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "i1",
+      "text": "Esimene lend hilines ja me jäime jätkulennust {{g1}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "maha"
+          ],
+          "options": [
+            "alla",
+            "maha",
+            "üle",
+            "järele"
+          ],
+          "explanation": {
+            "et": "Millestki maha jääma = mitte õigel ajal kohale jõudma (lennust, rongist, bussist). Alla, üle ja järele seda tähendust ei anna.",
+            "ru": "Maha jääma (lennust, rongist) — опоздать на рейс, поезд. Alla, üle, järele такого значения не дают."
+          },
+          "references": [
+            {
+              "sonaveeb": "maha jääma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i2",
+      "text": "Suvel tasub hotellituba aegsasti {{g2}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g2",
+          "answers": [
+            "broneerida"
+          ],
+          "options": [
+            "laenata",
+            "laenutada",
+            "broneerida",
+            "kirjutada"
+          ],
+          "explanation": {
+            "et": "Tuba, lauda või piletit broneerima = ette kinni panema. Laenama, laenutama ja kirjutama ei sobi broneerimise tähenduses.",
+            "ru": "Broneerima — бронировать номер, столик, билет. Laenama, laenutama, kirjutama в значении «бронировать» не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "broneerima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i3",
+      "text": "Kohvri kaal ületas lubatud {{g3}} ja pidin juurde maksma.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "piiri"
+          ],
+          "options": [
+            "piiri",
+            "ääre",
+            "serva",
+            "joone"
+          ],
+          "explanation": {
+            "et": "Lubatud piiri ületama on kindel ühend. Äär ja serv tähistavad eseme või ala välimist osa, joon on kriips; lubatud määra tähenduses neid ei kasutata.",
+            "ru": "Lubatud piiri ületama — превысить допустимый предел. Äär и serv — край предмета или участка, joon — линия; в значении «допустимая норма» они не употребляются."
+          },
+          "references": [
+            {
+              "sonaveeb": "piir"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i4",
+      "text": "Reisikindlustus {{g4}} ka ootamatud ravikulud välismaal.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g4",
+          "answers": [
+            "katab"
+          ],
+          "options": [
+            "kaitseb",
+            "katab",
+            "täidab",
+            "peidab"
+          ],
+          "explanation": {
+            "et": "Kulusid katma = nende eest maksma. Kaitsma nõuab „millegi eest“ (kaitseb kulude eest), täissihitisega „kaitseb ravikulud“ on vale; täitma ja peitma ei sobi.",
+            "ru": "Kulusid katma — покрывать расходы. Kaitsma требует конструкции «millegi eest» (kaitseb kulude eest); täitma, peitma не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "katma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i5",
+      "text": "Me {{g5}} öö Riias ja jätkasime hommikul teekonda Varssavisse.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g5",
+          "answers": [
+            "veetsime"
+          ],
+          "options": [
+            "kasutasime",
+            "tegime",
+            "veetsime",
+            "pidasime"
+          ],
+          "explanation": {
+            "et": "Aega veetma (öö, päeva, puhkuse) on kindel ühend. Kasutama, tegema ja pidama ei sobi öö kohta selles tähenduses.",
+            "ru": "Aega veetma — проводить время (ночь, день, отпуск). Kasutama, tegema, pidama в этом значении с öö не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "veetma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i6",
+      "text": "Rong väljub kolmandalt {{g6}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "perroonilt"
+          ],
+          "options": [
+            "raudteelt",
+            "rööpalt",
+            "ooteplatsilt",
+            "perroonilt"
+          ],
+          "explanation": {
+            "et": "Perroon (ka platvorm) on koht, kust reisijad rongi astuvad. Raudtee on rööbastee, rööbas üks raudteerelss, ooteplats käib bussi või auto kohta.",
+            "ru": "Perroon (также platvorm) — платформа для посадки в поезд. Raudtee — железная дорога, rööbas — рельс, ooteplats — площадка ожидания (для автобуса, машины)."
+          },
+          "references": [
+            {
+              "sonaveeb": "perroon"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i7",
+      "text": "Piiril tuleb {{g7}} kehtiv isikut tõendav dokument.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g7",
+          "answers": [
+            "esitada"
+          ],
+          "options": [
+            "esitada",
+            "tõestada",
+            "pakkuda",
+            "avaldada"
+          ],
+          "explanation": {
+            "et": "Dokumenti esitama = ametnikule ette näitama või üle andma. Tõestama käib väite kohta, pakkuma ja avaldama ei sobi dokumendi ettenäitamise kohta.",
+            "ru": "Dokumenti esitama — предъявить документ. Tõestama относится к утверждению; pakkuma, avaldama не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "esitama"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i8",
+      "text": "Viimasel hetkel {{g8}} lennufirma lennu tormi tõttu ära.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g8",
+          "answers": [
+            "jättis"
+          ],
+          "options": [
+            "võttis",
+            "jättis",
+            "tõi",
+            "pani"
+          ],
+          "explanation": {
+            "et": "Ära jätma = tühistama. Ära võtma tähendab kelleltki midagi võtma või eemaldama; ära tooma ja ära panema on muu tähendusega.",
+            "ru": "Ära jätma — отменить. Ära võtma — отнять или убрать; ära tooma и ära panema означают другое."
+          },
+          "references": [
+            {
+              "sonaveeb": "ära jätma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i9",
+      "text": "Matkajad panid telgi järve kaldale {{g9}}.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "üles"
+          ],
+          "options": [
+            "välja",
+            "sisse",
+            "üles",
+            "ette"
+          ],
+          "explanation": {
+            "et": "Telki üles panema = telki püstitama. Välja panema, sisse panema ja ette panema on olemas, kuid telgi püstitamise kohta neid ei kasutata.",
+            "ru": "Telki üles panema — поставить палатку. Välja panema, sisse panema, ette panema существуют, но о палатке так не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "üles panema"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i10",
+      "text": "Pärast pikka lendu andis {{g10}} veel mitu päeva tunda.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g10",
+          "answers": [
+            "ajavahe"
+          ],
+          "options": [
+            "ajakava",
+            "ajavaru",
+            "ajavahe",
+            "ajalugu"
+          ],
+          "explanation": {
+            "et": "Ajavahe on kellaaegade erinevus eri ajavööndites; „ajavahe andis tunda“ = väsimus ja unehäired pärast lendu. Ajakava, ajavaru ja ajalugu ei sobi.",
+            "ru": "Ajavahe — разница во времени между часовыми поясами; «ajavahe andis tunda» — усталость и проблемы со сном после перелёта. Ajakava, ajavaru, ajalugu не подходят."
+          },
+          "references": [
+            {
+              "sonaveeb": "ajavahe"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i11",
+      "text": "Ostsime kohe {{g11}} pileti, et me ei peaks tagasisõidu eest eraldi maksma.",
+      "grammar": [
+        "pusiuhendid"
+      ],
+      "gaps": [
+        {
+          "id": "g11",
+          "answers": [
+            "edasi-tagasi"
+          ],
+          "options": [
+            "sinna-tänna",
+            "siia-sinna",
+            "edasi-tagasi",
+            "üles-alla"
+          ],
+          "explanation": {
+            "et": "Edasi-tagasi pilet kehtib nii sinna- kui ka tagasisõidul. Ülejäänud paarid piletiga ühendit ei moodusta.",
+            "ru": "Edasi-tagasi pilet — билет туда и обратно. Остальные пары с pilet не сочетаются."
+          },
+          "references": [
+            {
+              "sonaveeb": "edasi-tagasi"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "i12",
+      "text": "Kohalikud elanikud olid turistide vastu väga {{g12}}.",
+      "grammar": [
+        "pusiuhendid",
+        "kaanded"
+      ],
+      "gaps": [
+        {
+          "id": "g12",
+          "answers": [
+            "külalislahked"
+          ],
+          "options": [
+            "külalislahke",
+            "külalislahked",
+            "külalislahkete",
+            "külalislahkust"
+          ],
+          "explanation": {
+            "et": "Öeldistäide ühildub alusega arvus: elanikud olid külalislahked (mitmuse nimetav).",
+            "ru": "Именная часть сказуемого согласуется с подлежащим в числе: elanikud olid külalislahked (номинатив мн. ч.)."
+          },
+          "references": [
+            {
+              "sonaveeb": "külalislahke"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
