@@ -34,7 +34,7 @@
       "Neljapäeva hommikul kell kümme on Kivimäe spordihoones kuulda naeru ja palli tümpsu. Väljakul liigub kaks võistkonda, kuid keegi ei jookse. Siin mängitakse kõndimisjalgpalli. Selle rühma mängureeglite järgi peab mängija kogu aeg ühe jalaga maad puudutama, kehalist kontakti ei lubata ja palli ei tohi tõsta üle puusa kõrguse. Mängu juhib kohtunik, kes vilistab iga kord, kui keegi jooksma hakkab. Mängijate keskmine vanus on üle kuuekümne, vanim osaleja on 81-aastane endine raamatupidaja, kes ütleb, et pole kunagi varem ühtegi meeskonnaspordiala harrastanud.",
       "Rühma algatas kaks aastat tagasi praegu 67-aastane Toomas Ilmet, kes mängis nooruses jalgpalli maakonna võistkonnas. Pärast põlveoperatsiooni keelas arst tal joosta ja ta arvas, et jalgpallil on nüüd lõplikult kriips peal. Kui ta luges ajakirjast, et mõnes riigis mängitakse jalgpalli kõndides, otsustas ta seda ise proovida. Esimesse trenni tuli neli inimest, nüüd on nimekirjas üle kolmekümne mängija ning trennid toimuvad kaks korda nädalas. Neid juhendab vabatahtlikuna pensionile jäänud kehalise kasvatuse õpetaja.",
       "Mitte kõik ei olnud kohe veendunud, et kõndides mängimine on päris sport. Mitmed endised jalgpallurid tulid esimesse trenni pigem uudishimust ja olid kindlad, et see on liiga aeglane. „Arvasin, et jalutan pool tundi palliga ja lähen koju,“ meenutab 72-aastane Rein Kask. „Tegelikult olin esimese trenni lõpuks läbimärg. Kui joosta ei tohi, tuleb rohkem mõelda: kuhu liikuda, kellele palli sööta ja millal vastase teele astuda.“",
-      "Linna perearstikeskuse füsioterapeut Kerli Maasik ütleb, et tema patsientide hulgas on mitu kõndimisjalgpallurit ja nende tervisenäitajad on paranenud. Ta rõhutab siiski, et tegemist ei ole imerohuga. Kahe aasta jooksul on rühmas olnud üks tõsisem vigastus: mängija komistas ja murdis randme. „Kõndimisjalgpall on hea võimalus liikuda, sest koormus on mõõdukas ning põlved saavad vähem koormust kui tavalises jalgpallis. Kuid ka siin juhtub kukkumisi ja venitusi. Inimene, kellel on südamehaigus või tasakaaluhäired, peaks enne alustamist arstiga nõu pidama,“ selgitab ta.",
+      "Linna perearstikeskuse füsioterapeut Kerli Maasik ütleb, et tema patsientide hulgas on mitu kõndimisjalgpallurit ja nende tervisenäitajad on paranenud. Ta rõhutab siiski, et tegemist ei ole imerohuga. Kahe aasta jooksul on rühmas olnud üks tõsisem vigastus: mängija komistas ja murdis randme. „Kõndimisjalgpall on hea võimalus liikuda, sest koormus on mõõdukas ning põlvede koormus väiksem kui tavalises jalgpallis. Kuid ka siin juhtub kukkumisi ja venitusi. Inimene, kellel on südamehaigus või tasakaaluhäired, peaks enne alustamist arstiga nõu pidama,“ selgitab ta.",
       "Mängijate sõnul ei ole aga kõige tähtsam füüsiline koormus, vaid seltskond. Pärast trenni jäädakse sageli spordihoone kohvikusse juttu ajama ja paljud on leidnud rühmast uusi sõpru. Mõni toob kohvikusse kaasa omaküpsetatud kooki. Rein Kask tunnistab, et pärast abikaasa surma ei tahtnud ta aasta otsa kodust välja minna. „Siin ootavad mind inimesed. Kui ma ühel neljapäeval ei tule, helistab keegi ja küsib, mis lahti on. See on mulle tähtsam kui ükski värav,“ ütleb ta.",
       "Rühma kasvuga on tekkinud ka probleeme. Spordihoone saal on hommikuti hõivatud ka koolide kehalise kasvatuse tundidega, nii et kõndimisjalgpallurid saavad kasutada ainult poolt väljakut. Sel talvel küsis rühm linnalt lisaaega, kuid vastus oli eitav. Linnavalitsuse spordinõuniku sõnul tuleb arvestada kõigi vanuserühmadega ja saali hommikune aeg on juba täielikult jaotatud. Ta pakkus rühmale õhtust aega, kuid enamik mängijaid ei taha pimedal ajal kodust väljuda. Mõned on seepärast proovinud laupäeviti pargis mängida, kuid talvel tuleb see libeduse ja külma tõttu sageli ära jätta.",
       "Toomas Ilmet loodab, et saaliaja küsimus lahendatakse järgmiseks talveks. Kevadel saab rühm jälle õues mängida. Ta tahaks rühmaga osaleda ka naaberriigi veteranide turniiril, kuid ütleb, et võistlemine ei ole eesmärk. „Kui keegi tuleb siia selleks, et võita, on ta vales kohas. Siia tullakse selleks, et liikuda, naerda ja tunda end jälle meeskonna osana,“ ütleb ta. Järgmisena kavatseb ta kutsuda trenni ka noori, et vanad ja noored saaksid ühes võistkonnas mängida."
@@ -43,7 +43,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Milliste reeglite järgi mängitakse tekstis kirjeldatud kõndimisjalgpalli?",
+      "prompt": "Milline reegel kehtib tekstis kirjeldatud kõndimisjalgpallis?",
       "options": [
         {
           "id": "a",
@@ -70,7 +70,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Arst soovitas tal pärast operatsiooni seda ala proovida."
+          "text": "Pärast põlveoperatsiooni soovitas arst tal just seda ala proovida."
         },
         {
           "id": "b",
@@ -78,7 +78,7 @@
         },
         {
           "id": "c",
-          "text": "Ta ei tohtinud enam joosta, kuid tahtis jalgpalli juurde naasta."
+          "text": "Pärast jooksukeeldu otsis ta võimalust taas jalgpalli mängida."
         }
       ],
       "correct": "c",
@@ -120,7 +120,7 @@
         },
         {
           "id": "b",
-          "text": "Teatud terviseprobleemidega inimesed peaksid enne alustamist arstiga nõu pidama."
+          "text": "Mõne terviseprobleemi korral tasub enne alustamist arstiga nõu pidada."
         },
         {
           "id": "c",
@@ -185,15 +185,15 @@
       "options": [
         {
           "id": "a",
-          "text": "Võimalust osaleda välisturniiril ja seda võita."
+          "text": "Võimalust minna rühmaga välisturniirile ja seal esikoht saavutada."
         },
         {
           "id": "b",
-          "text": "Seda, et rühma jääksid ainult eakad mängijad."
+          "text": "Seda, et rühma vanuseline koosseis jääks ka edaspidi samaks."
         },
         {
           "id": "c",
-          "text": "Võimalust liikuda, rõõmu tunda ja teistega kokku kuuluda."
+          "text": "Liikumist, head tuju ja tunnet, et kuulud rühma."
         }
       ],
       "correct": "c",
