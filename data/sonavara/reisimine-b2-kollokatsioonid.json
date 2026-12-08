@@ -60,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Lennupiletid maksid sada eurot vähem kui teise firma omad, kuid pagasi lisatasud olid täpselt sada eurot. Need {{g2}} esialgse kokkuhoiu.",
+      "text": "Esimese lennufirma piletid olid kokku sada eurot odavamad kui teise firma omad. Teise firma hind sisaldas pagasivedu, esimese puhul tuli aga pagasi eest veel täpselt sada eurot maksta. Lisatasud {{g2}} esialgse kokkuhoiu.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -252,7 +252,7 @@
     },
     {
       "id": "i8",
-      "text": "Lennufirma teatas, et torm ei võimalda lennukil ohutult startida. Seetõttu {{g8}} ta selle lennu ära ja pakkus reisijatele teist väljumisaega.",
+      "text": "Lennufirma teatas, et torm ei võimalda lennukil ohutult startida. Seetõttu {{g8}} ta selle lennu ära ja pakkus reisijatele kohti teistel lendudel.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -269,8 +269,8 @@
             "pani"
           ],
           "explanation": {
-            "et": "Lendu ära jätma tähendab plaanitud lennu tühistamist. Ära võtma tähendab näiteks eemaldamist, ära tooma kohale toomist ja ära panema millegi paigutamist. Uue väljumisaja pakkumine näitab, et kavandatud lend ei toimu.",
-            "ru": "Lendu ära jätma — отменить запланированный рейс. Ära võtma — забрать или убрать, ära tooma — привезти, ära panema — убрать на место. Предложение другого времени вылета указывает на отмену рейса."
+            "et": "Lendu ära jätma tähendab plaanitud lennu tühistamist. Ära võtma tähendab näiteks eemaldamist, ära tooma kohale toomist ja ära panema millegi paigutamist. Reisijatele pakuti kohti teistel lendudel, sest kavandatud lend ei toimu.",
+            "ru": "Lendu ära jätma — отменить запланированный рейс. Ära võtma — забрать или убрать, ära tooma — привезти, ära panema — убрать на место. Пассажирам предложили места на других рейсах, поскольку запланированный рейс не состоится."
           },
           "references": [
             {
