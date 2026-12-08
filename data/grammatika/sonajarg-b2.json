@@ -1,0 +1,368 @@
+{
+  "id": "sonajarg-b2",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Sõnajärg: kirjakeele tavaline järjekord",
+    "ru": "Порядок слов: обычный порядок в письменном языке"
+  },
+  "instruction": {
+    "et": "Vali lause, mille sõnajärg on kirjakeeles tavaline ja õige. Laused erinevad ainult sõnade järjekorra poolest.",
+    "ru": "Выберите предложение с обычным и правильным для письменного языка порядком слов. Предложения отличаются только порядком слов."
+  },
+  "skill": "grammatika",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [
+    "sonajarg"
+  ],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Eile läks pärast tööd poodi ta."
+        },
+        {
+          "id": "b",
+          "text": "Eile läks ta pärast tööd poodi."
+        },
+        {
+          "id": "c",
+          "text": "Eile ta pärast tööd poodi läks."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kui lause algab aja- või kohamäärusega, on neutraalne pöördsõnajärg: tegusõna teisel kohal, alus selle järel (Eile läks ta …). Asesõnalise alusega on võimalik ka „Eile ta läks …“, eriti kõnes. Rõhutu asesõna „ta“ ei jää aga lause lõppu ja pealause tegusõna ei lähe tavaliselt lause lõppu.",
+        "ru": "Если предложение начинается с обстоятельства времени или места, нейтрален обратный порядок: глагол на втором месте, подлежащее после него (Eile läks ta …). С местоимением-подлежащим возможно и «Eile ta läks …», особенно в речи. Но безударное «ta» не ставится в конец предложения, и глагол главного предложения тоже обычно не ставится в конец."
+      },
+      "references": [
+        {
+          "sonaveeb": "sõnajärg"
+        }
+      ]
+    },
+    {
+      "id": "q2",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "See on raamat, ma millest sulle rääkisin."
+        },
+        {
+          "id": "b",
+          "text": "See on raamat, sulle millest ma rääkisin."
+        },
+        {
+          "id": "c",
+          "text": "See on raamat, millest ma sulle rääkisin."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Siduv asesõna (mis, kes ja nende käändevormid) on kõrvallause alguses, vajaduse korral koos oma kaassõnaga (mille üle, ilma kelleta): …, millest ma sulle rääkisin.",
+        "ru": "Относительное местоимение (mis, kes и их падежные формы) стоит в начале придаточного, при необходимости вместе со своим послелогом или предлогом (mille üle, ilma kelleta): …, millest ma sulle rääkisin."
+      },
+      "references": [
+        {
+          "sonaveeb": "mis"
+        }
+      ]
+    },
+    {
+      "id": "q3",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kass magab laua all."
+        },
+        {
+          "id": "b",
+          "text": "Kass magab all laua."
+        },
+        {
+          "id": "c",
+          "text": "Kass all magab laua."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "„All“ on tagasõna: see tuleb omastavas käändes sõna järele (laua all). Mõned kaassõnad (nt üle, läbi, mööda) võivad olla ka eessõnad, „all“ mitte.",
+        "ru": "«All» — послелог: стоит после слова в генитиве (laua all). Некоторые послелоги (например, üle, läbi, mööda) могут быть и предлогами, «all» — нет."
+      },
+      "references": [
+        {
+          "sonaveeb": "all"
+        }
+      ]
+    },
+    {
+      "id": "q4",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma ole ei seda filmi veel näinud."
+        },
+        {
+          "id": "b",
+          "text": "Ma ei ole seda filmi veel näinud."
+        },
+        {
+          "id": "c",
+          "text": "Ma ei seda filmi ole veel näinud."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Eitussõna „ei“ on otse tegusõna eitusvormi (siin „ole“) ees: ma ei ole … näinud.",
+        "ru": "Отрицание «ei» стоит непосредственно перед глаголом в отрицательной форме (здесь «ole»): ma ei ole … näinud."
+      },
+      "references": [
+        {
+          "sonaveeb": "ei"
+        }
+      ]
+    },
+    {
+      "id": "q5",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta välja lülitas arvuti enne magamaminekut."
+        },
+        {
+          "id": "b",
+          "text": "Ta lülitas arvuti enne magamaminekut välja."
+        },
+        {
+          "id": "c",
+          "text": "Ta arvuti enne magamaminekut välja lülitas."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Pealauses on ühendtegusõna (välja lülitama) pöördeline osa teisel kohal ja määrsõna (välja) tavaliselt lause lõpus. Kõrvallauses on järjekord „välja lülitas“ tavaline (…, et ta arvuti välja lülitas), pealauses aga mitte.",
+        "ru": "В главном предложении спрягаемая часть составного глагола (välja lülitama) стоит на втором месте, а наречие (välja) обычно в конце. В придаточном порядок «välja lülitas» обычен (…, et ta arvuti välja lülitas), в главном — нет."
+      },
+      "references": [
+        {
+          "sonaveeb": "välja lülitama"
+        }
+      ]
+    },
+    {
+      "id": "q6",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Sa kas oled seda raamatut lugenud?"
+        },
+        {
+          "id": "b",
+          "text": "Oled kas sa seda raamatut lugenud?"
+        },
+        {
+          "id": "c",
+          "text": "Kas sa oled seda raamatut lugenud?"
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Küsisõna „kas“ on üldküsimuse alguses: Kas sa oled …? Üldküsimuse võib teha ka ilma „kas“-ita, pöördsõnajärjega: Oled sa seda raamatut lugenud?",
+        "ru": "Вопросительное слово «kas» стоит в начале общего вопроса: Kas sa oled …? Общий вопрос можно задать и без «kas», с обратным порядком: Oled sa seda raamatut lugenud?"
+      },
+      "references": [
+        {
+          "sonaveeb": "kas"
+        }
+      ]
+    },
+    {
+      "id": "q7",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ma ei tea, kas ta tuleb."
+        },
+        {
+          "id": "b",
+          "text": "Ma ei tea, ta kas tuleb."
+        },
+        {
+          "id": "c",
+          "text": "Ma tea ei, kas ta tuleb."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kaudküsimus algab sõnaga „kas“ (…, kas ta tuleb) ja eitussõna on tegusõna ees (ma ei tea).",
+        "ru": "Косвенный вопрос начинается с «kas» (…, kas ta tuleb), а отрицание стоит перед глаголом (ma ei tea)."
+      },
+      "references": [
+        {
+          "sonaveeb": "kas"
+        }
+      ]
+    },
+    {
+      "id": "q8",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tartu on linn Eesti suuruselt teine."
+        },
+        {
+          "id": "b",
+          "text": "Tartu on Eesti linn suuruselt teine."
+        },
+        {
+          "id": "c",
+          "text": "Tartu on suuruselt teine Eesti linn."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Täiendid on nimisõna ees: suuruselt teine + Eesti (omastav) + linn. Võimalik on ka „Eesti suuruselt teine linn“.",
+        "ru": "Определения стоят перед существительным: suuruselt teine + Eesti (генитив) + linn. Возможно и «Eesti suuruselt teine linn»."
+      },
+      "references": [
+        {
+          "sonaveeb": "linn"
+        }
+      ]
+    },
+    {
+      "id": "q9",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Koosolek ei toimu mitte esmaspäeval, vaid teisipäeval."
+        },
+        {
+          "id": "b",
+          "text": "Koosolek mitte ei toimu esmaspäeval, vaid teisipäeval."
+        },
+        {
+          "id": "c",
+          "text": "Koosolek ei mitte toimu esmaspäeval, vaid teisipäeval."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "„Mitte“ on vahetult selle lauseliikme ees, mida eitatakse (mitte esmaspäeval, vaid teisipäeval); „ei“ jääb tegusõna ette. Võimalik on ka ilma „ei“-ta: Koosolek toimub mitte esmaspäeval, vaid teisipäeval.",
+        "ru": "«Mitte» стоит непосредственно перед отрицаемым членом предложения (mitte esmaspäeval, vaid teisipäeval); «ei» остаётся перед глаголом. Возможно и без «ei»: Koosolek toimub mitte esmaspäeval, vaid teisipäeval."
+      },
+      "references": [
+        {
+          "sonaveeb": "mitte"
+        }
+      ]
+    },
+    {
+      "id": "q10",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Hoovis seisis suurt kolm puud."
+        },
+        {
+          "id": "b",
+          "text": "Hoovis seisis kolm suurt puud."
+        },
+        {
+          "id": "c",
+          "text": "Hoovis seisis kolm puud suurt."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Arvsõna on omadussõna ees: kolm suurt puud (mõlemad täiendid nimisõna ees, omadussõna ja nimisõna osastavas). Öeldis võib olla ainsuses või mitmuses (seisis / seisid).",
+        "ru": "Числительное стоит перед прилагательным: kolm suurt puud (оба определения перед существительным, прилагательное и существительное в партитиве). Сказуемое может быть в единственном или множественном числе (seisis / seisid)."
+      },
+      "references": [
+        {
+          "sonaveeb": "kolm"
+        }
+      ]
+    },
+    {
+      "id": "q11",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Homme ei lähe ma tööle, sest mul on arstiaeg."
+        },
+        {
+          "id": "b",
+          "text": "Homme ei ma lähe tööle, sest mul on arstiaeg."
+        },
+        {
+          "id": "c",
+          "text": "Homme lähe ma ei tööle, sest mul on arstiaeg."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Neutraalne on „Homme ei lähe ma tööle“; võimalik on ka „Homme ma ei lähe tööle“. „Ei“ on tegusõna ees ning kirjakeeles ei panda nende vahele alust ega muid lauseliikmeid (mitte: ei ma lähe).",
+        "ru": "Нейтрально «Homme ei lähe ma tööle»; возможно и «Homme ma ei lähe tööle». «Ei» стоит перед глаголом, и в письменной речи между ними не ставят подлежащее или другие члены предложения (не: ei ma lähe)."
+      },
+      "references": [
+        {
+          "sonaveeb": "ei"
+        }
+      ]
+    },
+    {
+      "id": "q12",
+      "prompt": "Millises lauses on sõnajärg õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tallinnas elab üle 400 000 inimese."
+        },
+        {
+          "id": "b",
+          "text": "Tallinnas inimese elab üle 400 000."
+        },
+        {
+          "id": "c",
+          "text": "Üle Tallinnas elab 400 000 inimese."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "See on olemasolulause: alus (üle 400 000 inimese) on tavaliselt tegusõna järel. „Üle“ on siin eessõna ja seisab arvu ees.",
+        "ru": "Это бытийное предложение: подлежащее (üle 400 000 inimese) обычно стоит после глагола. «Üle» здесь предлог и стоит перед числом."
+      },
+      "references": [
+        {
+          "sonaveeb": "üle"
+        }
+      ]
+    }
+  ]
+}
