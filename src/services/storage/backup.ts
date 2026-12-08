@@ -9,6 +9,7 @@ import { DICTIONARY_KEY } from './dictionary';
 import { WRITING_KEY } from './writingDrafts';
 import { WRITING_SESSION_KEY, WRITING_HISTORY_KEY, loadWriting, writingRecordSchema } from '../exam/writingSession';
 import { SESSION_KEY, load } from '../exam/session';
+import { examRecordSchema } from '../exam/history';
 
 const PREFIX = 'eesti-b2:';
 export const ROLLBACK_KEY = PREFIX + 'rollback:v1';
@@ -21,7 +22,6 @@ export type Backup = z.infer<typeof envelope>;
 const id = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/);
 const count = z.number().int().nonnegative();
 const timestamp = z.number().finite().nonnegative().max(8.64e15);
-const examRow = z.object({startedAt:timestamp,submittedAt:timestamp,correct:count,total:count,taskIds:z.array(id).length(4).optional()}).refine(r=>r.submittedAt>=r.startedAt && r.correct<=r.total);
 const draft = z.object({text:z.string(),checked:z.array(z.string()),updatedAt:z.string()});
 const diagnosticContainer = z.object({version:z.literal(1),history:z.array(z.unknown())});
 const session = z.object({startedAt:timestamp,deadline:timestamp,submittedAt:timestamp.nullable(),answers:z.record(z.string(),z.string()),tasks:z.array(z.unknown()).length(4),mode:z.enum(['lugemine','kuulamine']).optional()});
@@ -103,7 +103,7 @@ export function prepareImport(text:string):ImportPreview {
       entries[key]=JSON.stringify({version:1,history:rows(key,r.data.history,diagnosticRunSchema)});continue;
     }
     if(key===WRITING_HISTORY_KEY){entries[key]=JSON.stringify(rows(key,v,writingRecordSchema));continue;}
-    if(key===PREFIX+'exam-reading-history:v1'||key===PREFIX+'exam-listening-history:v1'){entries[key]=JSON.stringify(rows(key,v,examRow));continue;}
+    if(key===PREFIX+'exam-reading-history:v1'||key===PREFIX+'exam-listening-history:v1'){entries[key]=JSON.stringify(rows(key,v,examRecordSchema));continue;}
     if(key===SESSION_KEY||key===PREFIX+'exam-listening:v1'||key===WRITING_SESSION_KEY){
       const r=(key===WRITING_SESSION_KEY?writingSession:session).safeParse(v);
       if(!r.success){report(key,1);continue;}
