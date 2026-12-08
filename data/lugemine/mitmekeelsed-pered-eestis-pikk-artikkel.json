@@ -1,6 +1,6 @@
 {
   "id": "mitmekeelsed-pered-eestis-pikk-artikkel",
-  "version": 5,
+  "version": 6,
   "type": "multiple-choice",
   "title": {
     "et": "Mitmekeelsed pered Eestis (pikk artikkel)",
@@ -17,13 +17,13 @@
   "passage": {
     "title": "Mitu keelt, üks pere: kuidas leida lapsele sobiv tee?",
     "paragraphs": [
-      "Kui tartlane Maarja Kivisild oma seitsmeaastase tütre koolist koju toob, ei küsi ta enam, mitu eestikeelset sõna laps sel päeval õppis. Varem oli selline küsimus nende õhtuse vestluse loomulik osa. Maarja räägib lapsega eesti keeles, tema elukaaslane Pavel vene keeles ning omavahel kasutavad vanemad sageli mõlemat keelt. Esimesse klassi astudes mõistis tütar hästi mõlemat, kuid ei tahtnud koolis oma mõtteid pikemalt väljendada. Vanemad pidasid esialgu vajalikuks tema sõnavara pidevalt kontrollida. Alles õpetajaga vesteldes mõistsid nad, et nende küsimused olid hakanud meenutama järjekordset koolitundi. Laps vajas hoopis võimalust rahulikult rääkida.",
-      "Maarja sõnul muutus olukord siis, kui pere lõpetas õhtused sõnavaratestid ja hakkas koos süüa tegema. Tütar valib retsepti ning seletab vanematele, mida tuleb järgmisena teha. Kui mõni sõna jääb puudu, aitavad täiskasvanud tal sobiva väljendi leida, kuid ei katkesta iga lauset parandamiseks. „Me ei loobunud eesti keele harjutamisest, vaid muutsime selle eesmärki,“ selgitab Maarja. „Oluline on, et laps suudaks oma mõtte edasi anda.“ Vanemad jätkavad ka venekeelsete raamatute lugemist, sest laps tahab vanaemaga tema emakeeles suhelda. Mõnikord jutustab tütar loetud loo järgmisel päeval emale eesti keeles ümber. Selle juures ei nõuta temalt sõnasõnalist tõlget.",
-      "Narvas elav õpilase isa Erik Sild kirjeldab teistsugust kogemust. Tema peres kasutatakse kodus peamiselt vene keelt, sest see on mõlemale vanemale kõige mugavam. Erik oskab eesti keelt, kuid tunneb, et tal on raske selles keeles lapsele keerulisi tundeid selgitada. Pere otsis võimalusi kasutada eesti keelt väljaspool kodu. Alguses valiti huviring üksnes juhendaja keeleoskuse põhjal. Poeg käis seal vastumeelselt ja loobus mõne kuu pärast. Seejärel leidis pere pojale robootikaringi, kus juhendaja räägib eesti keeles. Eriku hinnangul on määrav just lapse huvi tehnika vastu: kaaslastega ülesandeid lahendades tekib tal tegelik vajadus suhelda. Isa ei nõua enam, et poeg iga ringis õpitud väljendi õhtul ette kannaks.",
-      "Ühes Lõuna-Eesti linnas korraldati peredele pooleaastane katseprojekt, mille eesmärk oli toetada kodu ja kooli koostööd. Projektiga liitus 48 peret. Neist 31 osales vähemalt neljal ühisel kohtumisel. Korraldajad ei mõõtnud laste keeleoskust testidega, vaid palusid vanematel kirjeldada muutusi kodustes suhtlemisharjumustes. Paljud vastajad teatasid, et lapsed algatasid rohkem vestlusi ning küsisid sagedamini tundmatute sõnade tähendust. Projektijuht Liina Vaher rõhutab siiski, et osalesid vabatahtlikud pered ja võrdlusrühma ei olnud. Seetõttu ei saa nende kirjelduste põhjal otsustada, kas muutused olid tingitud just projektist või näiteks tavapärasest koolikogemusest.",
-      "Kohtumiste käigus selgus ka praktiline takistus. Korraldajad olid arvanud, et vanematel on eelkõige puudu õppematerjalidest, ning valmistanud ette mitu vihikut. Vanemate tagasiside näitas aga, et suurem probleem oli ühise aja leidmine. Vahetustega töötavatel vanematel oli keeruline käia kindlal nädalapäeval toimuvatel üritustel. Projekti teises pooles pakuti seetõttu sama tegevust kahel eri ajal ning loobuti kohustuslikest kodutöödest. Vihikuid jagati soovijatele edasi, kuid neid ei peetud enam programmi keskseks osaks. Pered võisid kohtumiste vahel ise valida, milliseid ühiseid tegevusi kodus proovida. Korraldajad soovisid, et osalemine ei tekitaks uusi kohustusi, millega vanemad oma töögraafiku tõttu toime ei tule.",
-      "Õpetaja Kaire Rand, kes osales kohtumistel nõustajana, peab tähtsaks ka seda, kuidas kool vanematega suhtleb. Tema arvates võib perele saadetud keeruline ametlik teade tekitada rohkem segadust kui abi. Ühes koolis hakati vanematele saadetavates teadetes eraldi välja tooma, mida tuleb teha ja kelle poole küsimuste korral pöörduda. Teated jäid eestikeelseks, kuid vajaduse korral sai lapsevanem õpetajalt lisaselgitusi. Ranna sõnul ei tähendanud muudatus nõuete vähendamist: eesmärk oli hoopis aidata kõigil vanematel neist ühtemoodi aru saada. Nii ei pidanud laps enam olema kooli ja kodu vahelise suhtluse peamine vahendaja.",
-      "Maarja, Erik ja Liina ei arva, et kõik pered peaksid valima ühesuguse keelekasutuse mudeli. Pere liikmete oskused, tööaeg ja suhted sugulastega on erinevad. Samuti võivad lapse vajadused kooliastme vahetudes muutuda. Seetõttu soovitab Liina peredel aeg-ajalt arutada, millistes olukordades on lapsel raske ennast väljendada ja millist abi ta tegelikult vajab. Kui kokkulepe ei tööta, võib seda muuta ilma, et keegi peaks end läbikukkunuks pidama. Tema sõnul võiks pere hinnata oma valikuid mitte selle järgi, mitu minutit päevas mingis keeles räägitakse, vaid selle järgi, kas laps julgeb erinevates olukordades osaleda ja tunneb, et teda kuulatakse."
+      "Kui tartlane Maarja Kivisild oma seitsmeaastase tütre koolist koju toob, ei küsi ta enam, mitu eestikeelset sõna laps sel päeval õppis. Maarja räägib lapsega eesti keeles, tema elukaaslane Pavel vene keeles ning omavahel kasutavad vanemad mõlemat keelt. Esimesse klassi astudes mõistis tütar mõlemat keelt hästi, kuid ei tahtnud koolis pikemalt rääkida. Vanemad kontrollisid esialgu pidevalt tema sõnavara. Alles õpetajaga vesteldes mõistsid nad, et nende küsimused meenutasid järjekordset koolitundi. Laps vajas hoopis rahulikku suhtlemist.",
+      "Olukord muutus, kui pere lõpetas õhtused sõnavaratestid ja hakkas koos süüa tegema. Tütar valib retsepti ning seletab vanematele, mida järgmisena teha. Kui mõni sõna jääb puudu, aitavad täiskasvanud sobiva väljendi leida, kuid ei katkesta iga lauset parandamiseks. Maarja sõnul ei loobunud nad keele harjutamisest, vaid muutsid selle eesmärki: oluline on oma mõte edasi anda. Pere loeb ka venekeelseid raamatuid, sest laps tahab vanaemaga tema emakeeles suhelda. Mõnikord jutustab tütar loetu emale eesti keeles ümber, kuid sõnasõnalist tõlget ei nõuta.",
+      "Narvas elava Eriku peres räägitakse kodus peamiselt vene keelt, sest see on mõlemale vanemale kõige mugavam. Erik oskab eesti keelt, kuid tal on selles raske lapsele keerulisi tundeid selgitada. Pere otsis võimalusi kasutada eesti keelt väljaspool kodu. Esimene huviring valiti üksnes juhendaja keeleoskuse põhjal. Poeg käis seal vastumeelselt ja loobus mõne kuu pärast. Seejärel leiti eestikeelne robootikaring. Eriku hinnangul on määrav lapse huvi tehnika vastu: kaaslastega ülesandeid lahendades tekib tegelik vajadus suhelda. Isa ei nõua enam õhtuti ringis õpitud väljendite ettekandmist.",
+      "Ühes Lõuna-Eesti linnas korraldati pooleaastane katseprojekt kodu ja kooli koostöö toetamiseks. Liitus 48 peret, neist 31 osales vähemalt neljal kohtumisel. Korraldajad ei mõõtnud keeleoskust testidega, vaid palusid vanematel kirjeldada koduste suhtlemisharjumuste muutusi. Paljud vastajad teatasid, et lapsed algatasid rohkem vestlusi ja küsisid sagedamini tundmatute sõnade tähendust. Projektijuht Liina Vaher rõhutab, et osalemine oli vabatahtlik ning võrdlusrühma ei olnud. Seetõttu ei saa kindlalt otsustada, kas muutused tulenesid projektist või näiteks tavapärasest koolikogemusest.",
+      "Korraldajad olid arvanud, et vanematel napib eelkõige õppematerjale, ja valmistanud ette mitu vihikut. Tagasiside näitas aga, et suurem probleem oli ühise aja leidmine. Vahetustega töötavatel vanematel oli raske käia kindlal nädalapäeval toimuvatel üritustel. Projekti teises pooles pakuti sama tegevust kahel eri ajal ning loobuti kohustuslikest kodutöödest. Vihikuid jagati soovijatele edasi. Pered võisid kohtumiste vahel ise valida, milliseid ühiseid tegevusi kodus proovida. Korraldajad ei soovinud tekitada kohustusi, millega vanemad töögraafiku tõttu toime ei tule.",
+      "Kohtumistel nõustajana osalenud õpetaja Kaire Rand peab tähtsaks ka kooli suhtlust vanematega. Tema arvates võib keeruline ametlik teade tekitada segadust. Ühes koolis hakati teadetes eraldi välja tooma, mida tuleb teha ja kelle poole küsimuste korral pöörduda. Teated jäid eestikeelseks, kuid vajaduse korral sai lapsevanem õpetajalt lisaselgitusi. Ranna sõnul ei tähendanud see nõuete vähendamist: eesmärk oli aidata kõigil vanematel neist ühtemoodi aru saada. Nii ei pidanud laps enam olema kooli ja kodu vahelise suhtluse peamine vahendaja.",
+      "Maarja, Erik ja Liina ei arva, et kõik pered peaksid valima ühesuguse keelekasutuse mudeli. Pereliikmete oskused, tööaeg ja suhted sugulastega on erinevad. Ka lapse vajadused võivad kooliastme vahetudes muutuda. Liina soovitab peredel aeg-ajalt arutada, millistes olukordades on lapsel raske ennast väljendada ja millist abi ta vajab. Kui kokkulepe ei tööta, võib seda muuta ilma, et keegi peaks end läbikukkunuks pidama. Tema sõnul võiks pere hinnata oma valikuid mitte keeles räägitud minutite, vaid lapse suhtlemisjulguse ja selle järgi, kas laps tunneb, et teda kuulatakse."
     ]
   },
   "items": [
@@ -46,8 +46,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: „nende küsimused olid hakanud meenutama järjekordset koolitundi“. Laps vajas rahulikku vestlust; keele arendamisest ei loobutud ja laps mõistis mõlemat keelt.",
-        "ru": "Абзац 1: «их вопросы стали напоминать очередной урок». Ребёнку требовалось спокойное общение; от развития языка не отказались, и оба языка девочка понимала."
+        "et": "Lõik 1: pidev kontroll meenutas lapsele veel üht koolitundi. Õpetaja ei öelnud, et sõnavara on piisav, ning laps mõistis mõlemat keelt.",
+        "ru": "Абзац 1: постоянная проверка напоминала ещё один урок. Учитель не утверждал, что словарного запаса достаточно; ребёнок понимал оба языка."
       }
     },
     {
@@ -69,8 +69,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: „Tütar valib retsepti ning seletab vanematele, mida tuleb järgmisena teha.“ Vanemad ei katkesta iga lauset ja loevad endiselt venekeelseid raamatuid.",
-        "ru": "Абзац 2: «Дочь выбирает рецепт и объясняет родителям, что делать дальше». Родители не прерывают каждую фразу и продолжают читать книги на русском."
+        "et": "Lõik 2: keelt harjutatakse retsepti valides, koos süüa tehes ja oma mõtet edasi andes. Iga lauset ei katkestata ning vene keeles lugemist jätkatakse.",
+        "ru": "Абзац 2: язык практикуют, выбирая рецепт, готовя вместе и передавая свою мысль. Каждую фразу не прерывают, чтение на русском продолжают."
       }
     },
     {
@@ -79,7 +79,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uue ringi valikul lähtuti juhendaja keeleoskusest."
+          "text": "Uues ringis kontrolliti enne vastuvõttu lapse eesti keele oskust."
         },
         {
           "id": "b",
@@ -92,8 +92,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: „määrav just lapse huvi tehnika vastu“ ja „tekib tal tegelik vajadus suhelda“. Varasem ring valiti juhendaja keeleoskuse põhjal, robootikaringis oli oluline poja huvi ja koostöö kaaslastega.",
-        "ru": "Абзац 3: решающим был интерес ребёнка к технике, возникла реальная потребность общаться. Прежний кружок выбрали по языку преподавателя, а в робототехнике важны интерес сына и совместная работа."
+        "et": "Lõik 3: esimese ringi valikul lähtuti üksnes keelest, robootikas tekib suhtlemisvajadus lapse huvist ja koostööst teistega.",
+        "ru": "Абзац 3: первый кружок выбирали исключительно по языку, а в робототехнике потребность в общении возникает благодаря интересу ребёнка и совместной работе."
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 4: „võrdlusrühma ei olnud“ ja „ei saa nende kirjelduste põhjal otsustada, kas muutused olid tingitud just projektist“. 31 peret käis vähemalt neljal kohtumisel ning vanematelt koguti kirjeldusi.",
-        "ru": "Абзац 4: «контрольной группы не было», поэтому «на основании этих описаний нельзя определить, вызваны ли изменения именно проектом». 31 семья посетила минимум четыре встречи, а описания родителей собирали."
+        "et": "Lõik 4: osalemine oli vabatahtlik ja võrdlusrühma polnud. 31 peret käis vähemalt neljal kohtumisel ning vanemate kirjeldusi koguti.",
+        "ru": "Абзац 4: участие было добровольным, группы сравнения не было. 31 семья посетила не менее четырёх встреч, описания родителей собирали."
       }
     },
     {
@@ -138,8 +138,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 5: „pakuti seetõttu sama tegevust kahel eri ajal ning loobuti kohustuslikest kodutöödest“. Vihikuid jagati edasi, ühe kindla aja asemel pakuti kahte.",
-        "ru": "Абзац 5: «одно и то же занятие предложили в два разных времени и отказались от обязательных домашних заданий». Тетради продолжали выдавать, вместо одного времени предложили два."
+        "et": "Lõik 5: tegevust pakuti kahel eri ajal ja kodutööd muutusid vabatahtlikuks. Vihikuid jagati edasi, kohustuslikke veebitunde ei lisatud.",
+        "ru": "Абзац 5: занятия предложили в два разных времени, обязательные домашние задания отменили. Тетради продолжали выдавать; обязательных онлайн-занятий не вводили."
       }
     },
     {
@@ -161,8 +161,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 6: „eraldi välja tooma, mida tuleb teha ja kelle poole küsimuste korral pöörduda“. Teated jäid eestikeelseks ja nõudeid ei vähendatud.",
-        "ru": "Абзац 6: «отдельно указывать, что необходимо сделать и к кому обратиться с вопросами». Сообщения остались на эстонском, требования не смягчали."
+        "et": "Lõik 6: teadetes selgitati vajalikke tegevusi ja küsimuste korral pöördumise võimalusi. Need jäid eestikeelseks ning nõuded ei muutunud leebemaks.",
+        "ru": "Абзац 6: в сообщениях объясняли, что делать и куда обращаться с вопросами. Сообщения остались на эстонском, требования не смягчали."
       }
     },
     {
@@ -184,8 +184,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 7: „Kui kokkulepe ei tööta, võib seda muuta“ ning hinnata tuleks, „kas laps julgeb erinevates olukordades osaleda“. Minutite loendamist ei peeta peamiseks.",
-        "ru": "Абзац 7: «Если договорённость не работает, её можно изменить»; оценивать нужно, «решается ли ребёнок участвовать в разных ситуациях». Подсчёт минут не является главным критерием."
+        "et": "Lõik 7: kokkuleppeid võib lapse vajaduste järgi muuta ja hinnata, kas laps julgeb suhelda. Kindlat mudelit või minutite arvestamist ei nõuta.",
+        "ru": "Абзац 7: договорённости можно менять с учётом потребностей ребёнка и оценивать его уверенность в общении. Единой модели или подсчёта минут не требуют."
       }
     }
   ],
