@@ -180,6 +180,12 @@ export const et = {
       rerun: 'Kontrolli uuesti',
       empty: 'Kirjuta kõigepealt tekst.',
       summary: 'Vihjeid: {n}',
+      pointsTitle: 'Ülesande punktid (märksõnade järgi)',
+      pointOk: 'märksõnad leitud',
+      pointMissing: 'märksõnu ei leitud: kontrolli, kas oled selle punkti käsitlenud',
+      figuresOk: 'Tabeli arve tekstis: {mentioned}.',
+      figuresBad: 'Tabeli arve on tekstis vähe ({mentioned}). Too välja täpsed arvud (protsendid ja protsendipunktid).',
+      seriesBad: 'Nimeta võrreldava perioodi algus ja lõpp: {list}.',
       ok: {
         paragraphs: 'Sisulisi lõike: {n}.',
         greeting: 'Kirjal on pöördumine.',
