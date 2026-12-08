@@ -1,6 +1,6 @@
 {
   "id": "opetajaks-teisel-ringil-pikk-artikkel",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Õpetajaks teisel ringil",
@@ -26,14 +26,14 @@
   },
   "review": {
     "status": "draft",
-    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending."
+    "note": "Fictional AI-authored original learning text (Claude); people, places and results invented. Self-audit only; independent linguistic and human review pending. Targeted GPT language corrections; independent re-review and human review pending."
   },
   "passage": {
     "title": "Õpetajaks teisel ringil",
     "paragraphs": [
       "Kui Järvemäe gümnaasiumi direktor Kaire Lepp eelmisel kevadel füüsikaõpetaja kohale konkursi välja kuulutas, ei tulnud ühtegi avaldust. Sama oli juhtunud ka aasta varem. Lõpuks pöördus ta kohaliku masinaehitusettevõtte poole, kus töötab mitu inseneri, ja küsis, kas keegi neist oleks valmis paar tundi nädalas koolis õpetama. Vastus üllatas teda: huvi tundis viis inimest, kellest kaks olid nõus kohe alustama. Direktori sõnul oli ta juba kaalunud, kas jagada füüsikatunnid matemaatikaõpetajate vahel ära.",
       "Üks kahest kohe alustanust on 46-aastane Margus Tamm, kes on kakskümmend aastat projekteerinud tööstusseadmeid. Tema sõnul ei olnud otsus lihtne. „Olin kaua mõelnud, et tahaksin oma teadmisi edasi anda, aga kartsin, et noored ei kuula mind. Tööl tean täpselt, mida teen, klassi ees pidin aga kõike otsast peale õppima,“ tunnistab ta. Esimestel nädalatel kulus tal ühe tunni ettevalmistamiseks kolm-neli tundi. Ka praegu kardab ta mõnikord, et ei oska vastata õpilaste ootamatutele küsimustele, kuid on õppinud ausalt ütlema, et vaatab asja järele.",
-      "Kool ei jätnud uusi õpetajaid üksi. Igaühele määrati kogenud kolleeg, kes käis esimesel poolaastal tema tundides ja arutas pärast, mis õnnestus ja mis mitte. Lisaks osalevad nad ülikooli täienduskoolitusel, kus õpitakse tunni ülesehitust, hindamist ja klassi juhtimist. Koolitus toimub peamiselt veebis ja õhtuti, et seda saaks töö kõrvalt läbida. Direktori sõnul on just mentorlus kõige olulisem: „Ainet nad oskavad. Puudu on oskus seletada nii, et ka see õpilane, kellel füüsika raskelt läheb, asjast aru saaks.“",
+      "Kool ei jätnud uusi õpetajaid üksi. Igaühele määrati kogenud kolleeg, kes käis esimesel poolaastal tema tundides ja arutas pärast, mis õnnestus ja mis mitte. Lisaks osalevad nad ülikooli täienduskoolitusel, kus õpitakse tunni ülesehitust, hindamist ja klassi juhtimist. Koolitus toimub peamiselt veebis ja õhtuti, et seda saaks töö kõrvalt läbida. Direktori sõnul on just mentorlus kõige olulisem: „Oma ainet nad tunnevad. Puudu on oskus seletada nii, et ka see õpilane, kellel on füüsikaga raskusi, asjast aru saaks.“",
       "Õpilased suhtusid uutesse õpetajatesse algul ettevaatlikult. Üheteistkümnenda klassi õpilane Liisa ütleb, et esimestes tundides oli tunda, et õpetaja on närvis. „Ta rääkis väga kiiresti ja kasutas sõnu, mida keegi ei teadnud. Aga kui ta näitas pilte tehasest, kus ta oli töötanud, ja selgitas, milleks valemeid päriselt vaja on, hakkas tund mulle huvi pakkuma,“ meenutab ta. Tema arvates on suurim muutus see, et füüsika ei tundu enam ainult raamatutarkusena. Mõni klassikaaslane on tema sõnul hakanud isegi inseneriõpinguid kaaluma.",
       "Päris valutult see siiski ei ole läinud. Ettevõttele tähendab inseneri osaline äraolek, et tema tööd peavad tegema teised. Tegevjuht Tiit Saar möönab, et kevadel, kui tellimusi oli palju, tekkis pinge ja teised insenerid pidid tegema ületunde. „Lubasime koolile, et meie inimesed on teisipäeviti ja neljapäeviti tundides, ja sellest lubadusest peame kinni. Seepärast tuli mõne kliendiga tähtajad uuesti kokku leppida,“ selgitab ta. Saar peab seda siiski mõistlikuks hinnaks, sest ettevõte vajab tulevikus ise noori insenere.",
       "Kõik haridusvaldkonna asjatundjad ei ole niisugusest lahendusest vaimustuses. Ülikooli didaktikalektor Anu Kivi hoiatab, et lühike koolitus ei asenda õpetajakoolitust. „Kui inimene õpetab kaks tundi nädalas ja tal on kõrval kogenud mentor, võib see hästi toimida. Probleem tekib siis, kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata,“ ütleb ta. Ta lisab, et õpetaja töö ei piirdu tundidega: vaja on suhelda lastevanematega, koostada hindamisülesandeid ja tegeleda õpilastega, kellel on õpiraskused. Tema hinnangul peaks iga teiselt erialalt tulnud õpetaja mõne aasta jooksul omandama ka pedagoogilise kvalifikatsiooni.",
@@ -61,7 +61,7 @@
       "correct": "a",
       "explanation": {
         "et": "Lõik 1: avaldusi ei tulnud eelmisel kevadel ega „ka aasta varem“. Ettevõte ei pakkunud ise abi, vaid direktor küsis; valda tekst ei maini.",
-        "ru": "Абзац 1: заявлений не было ни прошлой весной, ни годом раньше. Предприятие само помощь не предлагало, директор сама обратилась; о волости в тексте нет."
+        "ru": "Абзац 1: заявлений не было ни прошлой весной, ни годом раньше. Предприятие само помощь не предлагало, директор сама обратилась; о волости в тексте ничего не говорится."
       }
     },
     {
@@ -106,7 +106,7 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 3: direktori sõnul on „just mentorlus kõige olulisem“, ainet nad juba oskavad. Koolitus toimub peamiselt veebis ja õhtuti.",
+        "et": "Lõik 3: direktori sõnul on „just mentorlus kõige olulisem“, oma ainet nad juba tunnevad. Koolitus toimub peamiselt veebis ja õhtuti.",
         "ru": "Абзац 3: по словам директора, важнее всего наставничество; предмет они уже знают. Обучение проходит в основном онлайн и по вечерам."
       }
     },
@@ -120,7 +120,7 @@
         },
         {
           "id": "b",
-          "text": "Õpetaja seostas valemeid sellega, mida ta oli tehases teinud."
+          "text": "Õpetaja näitas, kuidas füüsikavalemeid praktikas kasutatakse."
         },
         {
           "id": "c",
@@ -129,8 +129,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 4: tund hakkas huvi pakkuma, kui õpetaja näitas pilte tehasest ja selgitas, milleks valemeid päriselt vaja on. Tehases klass ei käinud ja tekst ei ütle, et õpetaja oleks hakanud aeglasemalt rääkima.",
-        "ru": "Абзац 4: урок стал интересным, когда учитель показал фотографии завода и объяснил, зачем на самом деле нужны формулы. Класс на завод не ездил, а о том, что учитель стал говорить медленнее, в тексте не сказано."
+        "et": "Lõik 4: tund hakkas huvi pakkuma, kui õpetaja näitas pilte tehasest ja selgitas, milleks valemeid päriselt vaja on. Klassi tehasekülastusest ega sellest, et õpetaja oleks hakanud aeglasemalt rääkima, tekstis juttu ei ole.",
+        "ru": "Абзац 4: урок стал интересным, когда учитель показал фотографии завода и объяснил, зачем на самом деле нужны формулы. О посещении завода классом и о том, что учитель стал говорить медленнее, в тексте не сказано."
       }
     },
     {
