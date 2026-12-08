@@ -4,6 +4,7 @@ import { href, ROUTES } from '../hooks/useHashRoute';
 import { fmt } from '../i18n';
 import { countWords, criteriaFor, getWritingTask, wordBand, type WritingTask } from '../services/content/writingTasks';
 import { buildFeedbackPrompt } from '../services/content/writingFeedbackPrompt';
+import { runWritingChecks, type CheckResult } from '../services/content/writingCheck';
 import { clearDrafts, deleteDraft, loadDrafts, saveDraft } from '../services/storage/writingDrafts';
 import type { StorageSource } from '../services/storage/storage';
 import { Badge, Card, PageTitle, cx } from '../components/ui';
@@ -62,6 +63,8 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
   const [confirmClear, setConfirmClear] = useState(false);
   const [copied, setCopied] = useState(false);
   const [promptCopied, setPromptCopied] = useState(false);
+  const [checks, setChecks] = useState<CheckResult[] | null>(null);
+  const runChecks = () => setChecks(runWritingChecks(task.kind, text, [task.title.et, task.situation, ...task.points].join(' ')));
   const first = useRef(true);
 
   useEffect(() => {
@@ -184,7 +187,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
           spellCheck={false}
           rows={14}
           value={text}
-          onChange={(e) => setText(e.target.value)}
+          onChange={(e) => { setText(e.target.value); setChecks(null); }}
           className="w-full rounded-lg border-2 border-slate-300 bg-white p-3 text-lg leading-relaxed dark:border-slate-600 dark:bg-slate-900"
         />
         <p aria-live="polite" data-testid="writing-count" className={cx('font-medium', lengthState === 'ok' ? 'text-green-700 dark:text-green-400' : 'text-slate-700 dark:text-slate-300')}>
@@ -210,6 +213,34 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
           </button>
         </div>
         <p className="text-sm text-slate-600 dark:text-slate-400">{t.writing.aiPromptNote}</p>
+      </Card>
+
+      <Card className="space-y-3" data-testid="writing-autocheck">
+        <h2 className="text-lg font-semibold">{t.writing.autoCheck.title}</h2>
+        <p className="text-sm text-slate-600 dark:text-slate-400">{t.writing.autoCheck.lead}</p>
+        <button type="button" onClick={runChecks} disabled={!text.trim()} data-testid="writing-autocheck-run" className="min-h-11 rounded-lg bg-brand-600 px-4 text-sm font-semibold text-white hover:bg-brand-700 disabled:opacity-50">
+          {checks ? t.writing.autoCheck.rerun : t.writing.autoCheck.run}
+        </button>
+        {checks && (
+          <div aria-live="polite">
+            <p className="font-semibold" data-testid="writing-autocheck-summary">{fmt(t.writing.autoCheck.summary, { n: checks.filter((c) => !c.ok).length })}</p>
+            <ul className="mt-2 space-y-2">
+              {[...checks].sort((a, b) => Number(a.ok) - Number(b.ok)).map((c) => (
+                <li key={c.id} data-testid={`autocheck-${c.id}`} data-ok={c.ok} className="flex gap-2">
+                  <span aria-hidden="true" className={c.ok ? 'text-green-700 dark:text-green-400' : 'text-amber-700 dark:text-amber-400'}>{c.ok ? '✓' : '!'}</span>
+                  <div>
+                    <p>{fmt(c.ok ? t.writing.autoCheck.ok[c.id] : t.writing.autoCheck.bad[c.id], c.vars ?? {})}</p>
+                    {!c.ok && c.quotes && c.quotes.length > 0 && (
+                      <ul lang="et" className="mt-1 list-disc pl-6 text-sm text-slate-700 dark:text-slate-300">
+                        {c.quotes.map((q, i) => <li key={i}>{q}</li>)}
+                      </ul>
+                    )}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </Card>
 
       <Card className="space-y-3">
