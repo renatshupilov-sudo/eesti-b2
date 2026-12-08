@@ -220,3 +220,9 @@ export function runTaskChecks(task: WritingTask, text: string): TaskCheck {
   }
   return out;
 }
+
+/** Connectors from CONNECTORS that occur in the text (lowercase, punctuation ignored). */
+export function connectorsIn(text: string): string[] {
+  const lower = ' ' + text.toLowerCase().replace(/[.,!?;:()„“"]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  return CONNECTORS.filter((c) => lower.includes(' ' + c + ' '));
+}
