@@ -139,7 +139,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta suhtub vähenemisse ettevaatliku optimismiga."
+          "text": "Ta ei tee vähenemise põhjal veel kindlaid järeldusi."
         },
         {
           "id": "b",
@@ -152,8 +152,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 5: arst nimetab vähenemist, kuid lisab, et „nii lühikese aja põhjal ei saa teha kindlaid järeldusi“. Ta ei omista muutust ainult õele ega kritiseeri andmete kogumist.",
-        "ru": "Абзац 5: врач отмечает снижение, но добавляет, что по такому короткому периоду нельзя делать твёрдых выводов. Он не приписывает перемену только медсестре и не критикует сбор данных."
+        "et": "Lõik 5: arst nimetab vähenemist, kuid lisab, et „nii lühikese aja põhjal ei saa teha kindlaid järeldusi“. Ta ei omista muutust ainult õele ega sea kahtluse alla andmete kogumist.",
+        "ru": "Абзац 5: врач отмечает снижение, но добавляет, что по такому короткому периоду нельзя делать твёрдых выводов. Он не приписывает перемену только медсестре и не ставит под сомнение сбор данных."
       }
     },
     {
