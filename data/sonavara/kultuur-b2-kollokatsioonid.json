@@ -125,8 +125,8 @@
             "sügava"
           ],
           "explanation": {
-            "et": "Tormiline aplaus on püsiühend ja tähendab väga elavat, vaimustunud plaksutamist. Kõrge, raske ja sügav ei moodusta sõnaga aplaus loomulikku ühendit.",
-            "ru": "Tormiline aplaus — бурные, восторженные аплодисменты (устойчивое сочетание). Kõrge, raske, sügav с aplaus не сочетаются."
+            "et": "Tormiline aplaus on kindel sõnaühend (kollokatsioon) ja tähendab väga elavat, vaimustunud plaksutamist. Kõrge, raske ja sügav ei moodusta sõnaga aplaus loomulikku ühendit.",
+            "ru": "Tormiline aplaus — бурные, восторженные аплодисменты (устойчивое сочетание). Kõrge, raske, sügav с aplaus не образуют естественного сочетания."
           },
           "references": [
             {
@@ -321,7 +321,7 @@
     },
     {
       "id": "i9",
-      "text": "Kunstniku hilisemad maalid on praegu linnagaleriis {{g9}}, enne kui need lähevad välismaale.",
+      "text": "Kunstniku hilisemad maalid on praegu linnagalerii näitusel {{g9}}, enne kui need välismaale viiakse.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -339,14 +339,20 @@
           ],
           "explanation": {
             "et": "Väljas olema tähendab siin näitusel eksponeeritud olema. Ees, vastu ja peal võivad olla ka määrsõnad (uks on ees, ta on vastu, kaas on peal), kuid ei tähenda näitusel eksponeeritud olemist.",
-            "ru": "Väljas olema — быть выставленным (на выставке). Ees, vastu, peal тоже могут быть наречиями (ta on vastu — он против), но значения «выставлен» не дают."
+            "ru": "Väljas olema — быть выставленным, экспонироваться. Ees, vastu, peal тоже могут быть наречиями (ta on vastu — он против), но значения «выставлен» не дают."
           },
           "references": [
             {
               "sonaveeb": "väljas"
             },
             {
+              "sonaveeb": "ees"
+            },
+            {
               "sonaveeb": "vastu"
+            },
+            {
+              "sonaveeb": "peal"
             }
           ]
         }
