@@ -1,0 +1,194 @@
+{
+  "id": "b2-monoloog-jaatmete-sorteerimine",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Mis muutub prügiveos?",
+    "ru": "Что меняется в вывозе мусора?"
+  },
+  "instruction": {
+    "et": "Kuula linnavalitsuse töötaja teadet elanikele. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте сообщение сотрудника городской управы для жителей. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-jaatmete-sorteerimine.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Linnavalitsuse töötaja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Head elanikud! Töötan linnavalitsuse keskkonnaosakonnas ja räägin täna, mis muutub prügiveos alates järgmisest aastast."
+      },
+      {
+        "speaker": "A",
+        "text": "Kõige suurem muutus on see, et pakendite ja paberi jaoks tulevad iga kortermaja juurde eraldi konteinerid. Seni tuli pakendid viia avalikesse kogumispunktidesse, mis olid sageli üle ääre täis. Nüüd saab neid sorteerida otse oma maja juures."
+      },
+      {
+        "speaker": "A",
+        "text": "Sorteerimine muutub ka rahaliselt kasulikuks. Segaolmejäätmete vedu läheb kallimaks, pakendite vedu jääb aga tasuta. Mida rohkem te sorteerite, seda väiksem on teie prügiarve."
+      },
+      {
+        "speaker": "A",
+        "text": "Paljud küsivad, kas pakendeid peab enne äraviskamist pesema. Ei pea, aga need peaksid olema tühjad. Jogurtitopsi võite lihtsalt lusikaga puhtaks kraapida. Kuuma veega pesemine kulutab asjatult vett ja energiat."
+      },
+      {
+        "speaker": "A",
+        "text": "Ka toidujäätmed tuleb edaspidi eraldi koguda. Biojäätmete konteinerit tühjendatakse suvel kord nädalas ja talvel iga kahe nädala tagant. Kui teil on eramaja ja aed, võite toidujäätmed ka ise kompostida, aga sellest tuleb linnale teada anda."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida aga ei tohi kindlasti panna ühtegi tavalisse konteinerisse? Patareisid, ravimeid ja värve. Patareid viige poodides olevatesse kogumiskastidesse, vanad ravimid apteeki ning värvid jäätmejaama."
+      },
+      {
+        "speaker": "A",
+        "text": "Täpsema info leiate linna kodulehelt. Kui teil on küsimusi, võtke ühendust oma korteriühistu või meie osakonnaga."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "7bcb57015f4677ed43afa6e9cb42e3b8485b1c6d8b720cdcf97aac0e7d73c8fd",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "d99f1678280c69bbc1782744f57ce0d683fecd4e2279ae7941bc6c564891f23f",
+    "configSha256": "60812cf95e7875b6df73bf6339e37fd30da52f5763b31d5a0bf0b0c81a7d18f1",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "d99f1678280c69bbc1782744f57ce0d683fecd4e2279ae7941bc6c564891f23f"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis on uue korra kõige suurem muutus?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Prügivedu muutub tasuta."
+        },
+        {
+          "id": "b",
+          "text": "Pakendeid saab sorteerida kortermaja juures."
+        },
+        {
+          "id": "c",
+          "text": "Avalikud kogumispunktid suletakse järgmisest aastast."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Selle väljamõeldud teate järgi tulevad iga kortermaja juurde pakendi- ja paberikonteinerid, nii et pakendeid saab sorteerida oma maja juures. Prügivedu tervikuna tasuta ei muutu: pakendite vedu jääb tasuta, segaolmejäätmete vedu aga läheb kallimaks. Avalike kogumispunktide sulgemisest teates juttu ei ole.",
+        "ru": "По этому вымышленному объявлению у каждого многоквартирного дома появятся контейнеры для упаковки и бумаги, так что упаковку можно сортировать у своего дома. Весь вывоз мусора бесплатным не станет: вывоз упаковки остаётся бесплатным, а вывоз смешанных отходов дорожает. О закрытии общественных пунктов сбора в объявлении не говорится."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Kuidas saab elanik oma prügiarvet vähendada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vedades prügi ise jäätmejaama."
+        },
+        {
+          "id": "b",
+          "text": "Pestes pakendid enne äraviskamist."
+        },
+        {
+          "id": "c",
+          "text": "Sorteerides jäätmeid hoolikamalt."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teate järgi läheb segaolmejäätmete vedu kallimaks, pakendite vedu jääb aga tasuta. Seega vähendab arvet hoolikam sorteerimine. Pakendeid pesta ei ole vaja. Jäätmejaama soovitatakse viia ainult värvid; et prügi ise jäätmejaama viimine arvet vähendaks, teates ei öelda.",
+        "ru": "По объявлению вывоз смешанных отходов дорожает, а вывоз упаковки остаётся бесплатным. Поэтому счёт уменьшает более тщательная сортировка. Мыть упаковку не нужно. В пункт приёма отходов (jäätmejaam) советуют отвозить только краски; о том, что это уменьшает счёт, не говорится."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida soovitatakse jogurtitopsiga teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Tühjendada see enne äraviskamist."
+        },
+        {
+          "id": "b",
+          "text": "Pesta see kuuma veega."
+        },
+        {
+          "id": "c",
+          "text": "Visata see segaprügi hulka."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Teate järgi peab pakend olema tühi, aga pesta seda ei ole vaja: topsi võib lusikaga puhtaks kraapida. Kuuma veega pesemine kulutab asjatult vett ja energiat. Tops on pakend, seega segaprügi hulka seda ei soovitata.",
+        "ru": "По объявлению упаковка должна быть пустой, но мыть её не обязательно: стаканчик можно вычистить ложкой. Мытьё горячей водой зря тратит воду и энергию. Стаканчик — упаковка, поэтому выбрасывать его в смешанные отходы не советуют."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kui tihti tühjendatakse biojäätmete konteinerit talvel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kord nädalas."
+        },
+        {
+          "id": "b",
+          "text": "Üle nädala."
+        },
+        {
+          "id": "c",
+          "text": "Kord kuus."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Teate järgi tühjendatakse biojäätmete konteinerit suvel kord nädalas, talvel aga iga kahe nädala tagant ehk üle nädala. Kord nädalas tühjendatakse konteinerit suvel, kord kuus tühjendamisest juttu ei ole.",
+        "ru": "По объявлению контейнер для биоотходов летом опорожняют раз в неделю, а зимой раз в две недели, то есть через неделю. Раз в неделю — это летом, раз в месяц не упоминается."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Kuhu tuleb viia vanad patareid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Maja juures olevasse pakendikonteinerisse."
+        },
+        {
+          "id": "b",
+          "text": "Biojäätmete konteinerisse."
+        },
+        {
+          "id": "c",
+          "text": "Kaupluse kogumiskasti."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teate järgi viiakse patareid poodides olevatesse kogumiskastidesse. Patareisid ei tohi panna ühtegi tavalisse konteinerisse, seega ei sobi pakendi- ega biojäätmete konteiner.",
+        "ru": "По объявлению батарейки сдают в ящики для сбора в магазинах. Их нельзя класть ни в один обычный контейнер, поэтому не подходят ни контейнер для упаковки, ни контейнер для биоотходов."
+      }
+    }
+  ]
+}
