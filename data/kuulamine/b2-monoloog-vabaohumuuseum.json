@@ -78,7 +78,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Seal elasid ainult loomad."
+          "text": "Seal elasid peamiselt loomad."
         },
         {
           "id": "b",
@@ -91,8 +91,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ühe katuse all elati, kuivatati vilja ja talvel peeti mõnikord ka loomi.",
-        "ru": "Под одной крышей жили, сушили зерно, а зимой иногда держали и скот."
+        "et": "Giidi sõnul elasid rehielamus inimesed, seal kuivatati vilja ja talvel peeti mõnikord ka loomi. Loomad ei olnud seal peamised elanikud ja rehetoas ei olnud üldse korstnat.",
+        "ru": "По словам гида, в жилой риге жили люди, сушили зерно, а зимой иногда держали и скот. Животные не были там главными обитателями, а дымохода в риге не было вовсе."
       }
     },
     {
@@ -101,7 +101,7 @@
       "options": [
         {
           "id": "a",
-          "text": "See kaitses puitu kahjurite eest."
+          "text": "See hoidis puitu terve ja kuivatas vilja."
         },
         {
           "id": "b",
@@ -109,13 +109,13 @@
         },
         {
           "id": "c",
-          "text": "See peletas metsloomi eemale."
+          "text": "See peletas metsloomi taludest kaugele eemale."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Suits kaitses puitu putukate eest ja aitas vilja kuivatada.",
-        "ru": "Дым защищал дерево от насекомых и помогал сушить зерно."
+        "et": "Giid ütleb, et suits kaitses puitu putukate eest ja aitas vilja kuivatada. Soojusest ega metsloomadest ta ei räägi.",
+        "ru": "Гид говорит, что дым защищал дерево от насекомых и помогал сушить зерно. О тепле или диких животных он не говорит."
       }
     },
     {
@@ -124,7 +124,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Seal oli talvel soe."
+          "text": "Seal sai talvel sooja."
         },
         {
           "id": "b",
@@ -132,13 +132,13 @@
         },
         {
           "id": "c",
-          "text": "Seal sai kuulda uudiseid."
+          "text": "Seal sai uudiseid kuulda ja lehti lugeda."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Poes kuulati uudiseid ja loeti ajalehti.",
-        "ru": "В лавке слушали новости и читали газеты."
+        "et": "Külapood oli üks küla tähtsamaid kohtumispaiku: seal kuulati uudiseid ja loeti ajalehti, sest kõigil ei olnud raha neid tellida. Tasuta toidust ega soojast giid ei räägi.",
+        "ru": "Деревенская лавка была одним из главных мест встречи: там слушали новости и читали газеты, потому что не у всех были деньги их выписывать. О бесплатной еде или тепле гид не говорит."
       }
     },
     {
@@ -151,40 +151,40 @@
         },
         {
           "id": "b",
-          "text": "Leib saab valmis alles hiljem."
+          "text": "Leib küpseb veel umbes tund."
         },
         {
           "id": "c",
-          "text": "Leiba antakse ainult lastele."
+          "text": "Leiba antakse maitsta ainult lastele."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Leib on valmis umbes tunni pärast.",
-        "ru": "Хлеб будет готов примерно через час."
+        "et": "Giid palub arvestada, et leib on valmis alles umbes tunni pärast. Kohe pärast poodi saab vaadata, kuidas leiba küpsetatakse, mitte seda maitsta, ja lastest giid ei räägi.",
+        "ru": "Гид просит учесть, что хлеб будет готов только примерно через час. Сразу после лавки можно посмотреть, как пекут хлеб, но не попробовать его, а о детях здесь речи нет."
       }
     },
     {
       "id": "q5",
-      "prompt": "Mida ei tohi muuseumis teha?",
+      "prompt": "Kuidas tohib giidi sõnul muuseumis pildistada?",
       "options": [
         {
           "id": "a",
-          "text": "Pildistada välguga."
+          "text": "Kõikjal, kuid ilma välguta."
         },
         {
           "id": "b",
-          "text": "Pildistada hoonete sees."
+          "text": "Hoonetest väljas, mitte sees."
         },
         {
           "id": "c",
-          "text": "Esitada küsimusi ringkäigu ajal."
+          "text": "Siis, kui giid on loa andnud."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Välguga pildistada ei tohi, sest välk kahjustab vanu tekstiile.",
-        "ru": "Снимать со вспышкой нельзя: вспышка портит старые ткани."
+        "et": "Giidi sõnul võib pildistada kõikjal, aga välku ei tohi kasutada, sest see kahjustab vanu tekstiile. Hoonete sees pildistamist ta ei keela ja luba küsida ei ole vaja.",
+        "ru": "По словам гида, фотографировать можно везде, но без вспышки, потому что она повреждает старые ткани. Съёмку внутри зданий он не запрещает, и спрашивать разрешения не нужно."
       }
     }
   ]

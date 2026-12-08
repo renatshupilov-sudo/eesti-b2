@@ -7,8 +7,8 @@
     "ru": "Звонок в автосервис"
   },
   "instruction": {
-    "et": "Kuula telefonikõnet autoteenindusse. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте телефонный звонок в автосервис. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "et": "Kuula telefonikõnet autoteenindusse. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Teenindaja soovitused on harjutuse sisu, mitte autoohutuse nõuanne.",
+    "ru": "Прослушайте телефонный звонок в автосервис. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Советы сотрудника сервиса — содержание упражнения, а не совет по безопасности автомобиля."
   },
   "skill": "kuulamine",
   "topic": "transport",
@@ -56,7 +56,7 @@
       },
       {
         "speaker": "B",
-        "text": "Paar nädalat võib linnas rahulikult sõita, aga pikemale sõidule ma nendega ei läheks. Ja kui hakkate pidurdades kuulma kriiksuvat häält, tulge kohe."
+        "text": "Soovitan piduriklotsid enne pikemat sõitu ära vahetada. Enne kui auto teile üle anname, peab mehaanik hindama, kas sellega on ohutu sõita."
       },
       {
         "speaker": "A",
@@ -72,7 +72,7 @@
       },
       {
         "speaker": "B",
-        "text": "Muidugi. Siis vahetaksime klotsid ülehomme hommikul ja auto oleks valmis kella üheteistkümneks. Kas see sobib?"
+        "text": "Kui mehaanik kinnitab, et autoga on ohutu sõita, siis sobib. Klotsid vahetaksime ülehomme hommikul ja auto oleks valmis kella üheteistkümneks. Kas nii on teile mugav?"
       },
       {
         "speaker": "A",
@@ -88,10 +88,10 @@
       }
     ],
     "speed": 0.95,
-    "scriptSha256": "8c859c7bc47814c6d6a20525c0ee12d789ed3ac956b95c59dcc64012b067ab1a",
+    "scriptSha256": "9da083830a49116b3b3cb9609cbdc35c8efb1a255bc6a084ebbdcff5676b0ea8",
     "generatedAt": "2026-12-08",
-    "audioSha256": "5d16dd666b02e25fc20d150139a9313fea6376ba94bdd148499b5509ee68ce6e",
-    "configSha256": "18b017f7549cf16610cd412724dddc7149954ef44baba7a1796bb7822893ca81"
+    "audioSha256": "3b6d82765724e7ea0ca30a0f640512dea195f90b5aa263cf13bfbd47be542bfc",
+    "configSha256": "c09ba2d95d57c418e20c47e4f21fcc79c152a24b5841cf17f8ecf8b27679b97a"
   },
   "items": [
     {
@@ -113,8 +113,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ta tahab teada, kas auto saab lubatud ajaks valmis.",
-        "ru": "Она хочет узнать, будет ли машина готова к обещанному времени."
+        "et": "Liina helistab, et küsida, kas auto saab lubatud ajaks, kella neljaks, valmis. Hilisemast järeletulekust ega kaebusest ta ei räägi.",
+        "ru": "Лийна звонит спросить, будет ли машина готова к обещанному времени, к четырём часам. О том, что заберёт машину позже, или о жалобе она не говорит."
       }
     },
     {
@@ -131,36 +131,36 @@
         },
         {
           "id": "c",
-          "text": "Pidurid vajavad varsti vahetust."
+          "text": "Esirataste pidurid vajavad peagi hoolt."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Eesmised piduriklotsid on peaaegu läbi kulunud.",
-        "ru": "Передние тормозные колодки почти стёрлись."
+        "et": "Mehaanik märkas, et eesmised piduriklotsid on peaaegu läbi kulunud. Õli ja filtrid vahetati tavalise hoolduse käigus; nende vigadest juttu ei ole.",
+        "ru": "Механик заметил, что передние тормозные колодки почти стёрлись. Масло и фильтры заменили при обычном ТО; о неисправностях в них речи нет."
       }
     },
     {
       "id": "q3",
-      "prompt": "Mida ütleb teenindaja praeguste piduritega sõitmise kohta?",
+      "prompt": "Mida soovitab teenindaja enne pikemat sõitu teha?",
       "options": [
         {
           "id": "a",
-          "text": "Sõita ei tohi üldse."
+          "text": "Lasta rehvirõhku kontrollida."
         },
         {
           "id": "b",
-          "text": "Lühikesi linnasõite võib veel teha."
+          "text": "Vahetada piduriklotsid välja."
         },
         {
           "id": "c",
-          "text": "Pikad sõidud ei ole probleem."
+          "text": "Lasta õli uuesti vahetada."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Paar nädalat võib linnas rahulikult sõita, aga pikemale sõidule ei soovitata minna.",
-        "ru": "Пару недель можно спокойно ездить по городу, но в дальнюю поездку ехать не советуют."
+        "et": "Teenindaja soovitab piduriklotsid enne pikemat sõitu ära vahetada; enne auto üleandmist hindab mehaanik, kas sellega on ohutu sõita. Rehvidest juttu ei ole ja õli on juba vahetatud.",
+        "ru": "Сотрудник советует заменить колодки перед дальней поездкой; перед тем как вернуть машину, механик оценит, безопасно ли на ней ездить. О шинах речи нет, а масло уже заменили."
       }
     },
     {
@@ -182,8 +182,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Homme hommikul on tal autot tööle minekuks vaja.",
-        "ru": "Завтра утром машина нужна ей, чтобы ехать на работу."
+        "et": "Liina vajab autot järgmisel hommikul tööle minekuks. Teeninduse lahtiolekust öösel juttu ei ole ja Pärnusse sõidab ta alles nädalavahetusel.",
+        "ru": "Машина нужна Лийне на следующее утро, чтобы ехать на работу. О работе сервиса ночью речи нет, а в Пярну она поедет только на выходных."
       }
     },
     {
@@ -205,8 +205,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Soodustus kehtib, sest auto oli just selles teeninduses hoolduses.",
-        "ru": "Скидка положена, потому что машина только что проходила ТО в этом же сервисе."
+        "et": "Soodustus antakse, sest auto oli just selles teeninduses hoolduses. Kümme protsenti soodsamalt saab ta klotsid; kas see vähendab ka kogu hinda, ei öelda. Sularahast ega internetibroneeringust juttu ei ole.",
+        "ru": "Скидку дают, потому что машина только что проходила ТО в этом сервисе. На десять процентов дешевле будут колодки; снижается ли общая цена, не сказано. О наличных или онлайн-записи речи нет."
       }
     }
   ]
