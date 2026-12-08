@@ -48,8 +48,8 @@
             "samal ajal kui"
           ],
           "explanation": {
-            "et": "Ilma et väljendab, et midagi jäi tegemata; sellega käib tingiv kõneviis (oleks jätnud).",
-            "ru": "Ilma et — «не сделав чего-то»; употребляется с условным наклонением."
+            "et": "Ilma et näitab, et midagi jäi tegemata. Selle järel on tavaliselt tingiv kõneviis (oleks jätnud). Selleks et, kuna ja samal ajal kui seda tähendust ei anna.",
+            "ru": "Ilma et — «не сделав чего-то». После него обычно стоит условное наклонение (oleks jätnud), так как описывается несостоявшееся действие. Selleks et, kuna и samal ajal kui такого значения не дают."
           },
           "references": [
             {
@@ -78,8 +78,8 @@
             "Seevastu"
           ],
           "explanation": {
-            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Kuigi ja seevastu väljendavad vastandust, ilma et ei sobi tähenduse poolest.",
-            "ru": "Niipea kui — как только."
+            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Ehkki väljendab möönmist, seevastu on vastandav määrsõna ega alusta kõrvallauset; ilma et ei sobi tähenduse poolest.",
+            "ru": "Niipea kui — как только. Ehkki выражает уступку, seevastu — наречие противопоставления и не вводит придаточное; ilma et не подходит по смыслу."
           },
           "references": [
             {
@@ -138,8 +138,8 @@
             "seetõttu"
           ],
           "explanation": {
-            "et": "Vastasel juhul tähendab „kui seda ei tehta“. Seetõttu oleks loogikavastane, pealegi ja seevastu ei sobi.",
-            "ru": "Vastasel juhul — в противном случае."
+            "et": "Vastasel juhul tähendab „kui ankeeti esmaspäevaks ei saadeta“. Seetõttu tähendaks, et registreerimata jätmise põhjus on ankeedi õigeaegne saatmine, mis on ebaloogiline; pealegi lisab infot ja seevastu vastandab.",
+            "ru": "Vastasel juhul — в противном случае (если анкета не будет отправлена к понедельнику). Seetõttu означало бы, что причина отказа — своевременная отправка анкеты, что нелогично; pealegi добавляет информацию, seevastu противопоставляет."
           },
           "references": [
             {
@@ -318,8 +318,8 @@
             "Seega"
           ],
           "explanation": {
-            "et": "Olgugi et väljendab möönvat vastandust (väsimusest hoolimata). Sest ja seega annaksid ebaloogilise põhjuse-tagajärje seose.",
-            "ru": "Olgugi et — хотя (уступка)."
+            "et": "Olgugi et väljendab möönvat vastandust: ta lõpetas aruande väsimusest hoolimata. Sest esitaks väsimuse aruande lõpetamise põhjusena, seega aga tagajärjena; kumbki ei sobi tähenduse poolest. Pealegi ei ole sest-lause tavaliselt pealause ees ja seega on määrsõna, mis kõrvallauset ei alusta. Niipea kui väljendab ajalist järgnevust ega sobi kestva olekuga „oli väsinud“.",
+            "ru": "Olgugi et — хотя (уступка): он закончил отчёт, несмотря на усталость. Sest представил бы усталость причиной, seega — следствием; ни то ни другое не подходит по смыслу. Кроме того, придаточное с sest обычно не ставится перед главным, а seega — наречие и не вводит придаточное. Niipea kui выражает последовательность во времени и не сочетается с длительным состоянием «oli väsinud»."
           },
           "references": [
             {

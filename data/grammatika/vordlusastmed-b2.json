@@ -77,8 +77,8 @@
             "suurema"
           ],
           "explanation": {
-            "et": "Seestütlev „vanast“ näitab kahe asja võrdlust, seega on vaja keskvõrret nimetavas käändes: suurem.",
-            "ru": "Исходный падеж «vanast» указывает на сравнение двух предметов: нужна сравнительная степень в именительном падеже."
+            "et": "Võrdluse alus on seestütlevas käändes („vanast“), seega on vaja keskvõrret: suurem. Nimetav kääne tuleb sellest, et sõna on öeldistäide on-verbi järel (suurema oleks omastav). Sama mõtte saab väljendada ka kui-ga: suurem kui vana.",
+            "ru": "Элатив (seestütlev, -st) «vanast» обозначает то, с чем сравнивают, поэтому нужна сравнительная степень: suurem. Именительный падеж — потому что это именная часть сказуемого после on (suurema — генитив). То же можно выразить и с kui: suurem kui vana."
           },
           "references": [
             {
@@ -137,8 +137,8 @@
             "liiga"
           ],
           "explanation": {
-            "et": "Üha + keskvõrre väljendab järkjärgulist muutust. Väga ja liiga keskvõrdega ei ühildu, kõige teeks ülivõrde.",
-            "ru": "Üha + сравнительная степень — постепенное изменение («всё теплее»). Väga, liiga не сочетаются со сравнительной степенью."
+            "et": "Üha + keskvõrre väljendab järkjärgulist muutust. Väga ja liiga ei laiendu keskvõrdele (keskvõrde ees on näiteks palju, märksa, veel, üha), kõige teeks ülivõrde.",
+            "ru": "Üha + сравнительная степень — постепенное изменение («всё теплее»). Väga и liiga не сочетаются со сравнительной степенью (перед ней бывают palju, märksa, veel, üha), kõige дало бы превосходную степень."
           },
           "references": [
             {
@@ -227,8 +227,8 @@
             "oodatut"
           ],
           "explanation": {
-            "et": "Keskvõrdega võrreldes kasutatakse seestütlevat: oodatust raskem (= raskem, kui oodati).",
-            "ru": "При сравнительной степени используется исходный падеж: oodatust raskem — тяжелее, чем ожидалось."
+            "et": "Selles konstruktsioonis on võrdluse alus seestütlevas käändes: oodatust raskemaks (= raskemaks, kui oodati).",
+            "ru": "В этой конструкции то, с чем сравнивают, стоит в элативе (seestütlev, -st): oodatust raskemaks — тяжелее, чем ожидалось."
           },
           "references": [
             {
@@ -317,8 +317,8 @@
             "varasematele"
           ],
           "explanation": {
-            "et": "Võrdluse alus on keskvõrde juures seestütlevas käändes: varasematest paremad.",
-            "ru": "База сравнения при сравнительной степени — в исходном падеже."
+            "et": "Selles konstruktsioonis on võrdluse alus seestütlevas käändes: varasematest paremad (= paremad kui varasemad).",
+            "ru": "В этой конструкции то, с чем сравнивают, стоит в элативе (seestütlev, -st): varasematest paremad — лучше прежних (= paremad kui varasemad)."
           },
           "references": [
             {
