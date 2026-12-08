@@ -83,7 +83,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Väljumisperroon."
+          "text": "Pileti hind."
         },
         {
           "id": "b",
@@ -91,10 +91,10 @@
         },
         {
           "id": "c",
-          "text": "Pileti hind."
+          "text": "Väljumisperroon."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
         "et": "Rong väljub kolmandalt perroonilt esimese asemel. Väljumisaeg jääb samaks; pileti hinnamuutust ei mainita. Pikema jalakäijate tee tõttu palutakse varem jaama tulla.",
         "ru": "Поезд отправляется с третьей платформы вместо первой. Время отправления прежнее, об изменении цены билета не говорится. Из-за более длинного пешеходного маршрута просят прийти заранее."
@@ -125,11 +125,11 @@
     },
     {
       "id": "q3",
-      "prompt": "Millal saab vestluses kirjeldatud tingimuste järgi valida raha tagastamise või uue väljumise?",
+      "prompt": "Mis juhul saab vestluse järgi pileti eest raha tagasi või valida uue väljumise?",
       "options": [
         {
           "id": "a",
-          "text": "Kui reisija otsustab ise sõidust loobuda."
+          "text": "Kui vedaja reisi tühistab."
         },
         {
           "id": "b",
@@ -137,10 +137,10 @@
         },
         {
           "id": "c",
-          "text": "Kui vedaja reisi tühistab."
+          "text": "Kui reisija otsustab ise sõidust loobuda."
         }
       ],
-      "correct": "c",
+      "correct": "a",
       "explanation": {
         "et": "Vestluses eristatakse vedaja tühistatud reisi ja reisija enda loobumist. Raha tagastamist või uue väljumise valikut pakutakse vedaja tühistatud reisi puhul. Ilmaprognoos üksi ei tähenda tühistamist.",
         "ru": "В разговоре различают отмену рейса перевозчиком и самостоятельный отказ пассажира. Возврат денег или другой рейс предлагаются при отмене перевозчиком. Сам по себе прогноз погоды не означает отмены."
