@@ -1,0 +1,309 @@
+{
+  "id": "keeletandem-valikvastustega-lungad",
+  "version": 1,
+  "type": "dropdown",
+  "title": {
+    "et": "Keeletandemid raamatukogus",
+    "ru": "Языковые тандемы в библиотеке"
+  },
+  "instruction": {
+    "et": "Loe teksti ja vali igasse lünka (1–12) konteksti sobiv variant. Igas lüngas on neli varianti ja üks õige vastus. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga, mitte ametliku eksamiülesandega.",
+    "ru": "Прочитайте текст и выберите для каждого пропуска (1–12) подходящий по контексту вариант. В каждом пропуске четыре варианта и один правильный ответ. Это вымышленный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+  },
+  "skill": "lugemine",
+  "topic": "keeleope",
+  "level": "B2",
+  "grammar": [],
+  "answerPolicy": {
+    "caseSensitive": false
+  },
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaaltekst (fiction; AI-authored)"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional AI-authored learning text (Claude); self-audit only, independent linguistic and human review pending."
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "items": [
+    {
+      "id": "p1",
+      "text": "Tartu linnaraamatukogus käivitus sügisel keeletandemite programm, mille eesmärk on viia kokku inimesi, kes soovivad teineteiselt keelt {{g1}}. Eesti keele õppija kohtub kord nädalas eestlasega, kes omakorda tahab harjutada mõnda võõrkeelt. Pool kohtumisest {{g2}} eesti keeles, teine pool keeles, mida eestlane ise õpib. Osalejate seas on nii üliõpilasi ja välismaalt tööle tulnud spetsialiste kui ka pensionäre, kes tahavad oma vene või saksa keele oskust värskendada.",
+      "gaps": [
+        {
+          "id": "g1",
+          "answers": [
+            "õppida"
+          ],
+          "options": [
+            "õppida",
+            "õpetada",
+            "unustada",
+            "varjata"
+          ],
+          "explanation": {
+            "et": "Lause räägib inimestest, kes tahavad teineteiselt keelt omandada: keelt õppima (kelleltki). Õpetama ei sobi alaltütleva „teineteiselt“ juurde: keelt õpetatakse kellelegi (teineteisele). Unustama ja varjama on programmi eesmärgiga vastuolus.",
+            "ru": "Речь о людях, которые хотят учить язык друг у друга: keelt õppima (kelleltki). Õpetama не сочетается с аблативом «teineteiselt»: õpetama kellelegi (кому-то): teineteisele. Unustama (забыть) и varjama (скрывать) противоречат цели программы."
+          },
+          "references": [
+            {
+              "sonaveeb": "õppima"
+            }
+          ]
+        },
+        {
+          "id": "g2",
+          "answers": [
+            "räägitakse"
+          ],
+          "options": [
+            "vaikitakse",
+            "räägitakse",
+            "õpetatakse",
+            "kirjutatakse"
+          ],
+          "explanation": {
+            "et": "Kohtumisel vesteldakse (hiljem tekstis: vestlus hakkas jooksma), seega räägitakse. Kohtumise põhisisu on vestlus (mõlemad peavad saama rääkida; vestlus hakkas jooksma). Õpetatakse on vastuolus teise lõiguga, eesti keeles ei saa vaikida ja kirjutamisest tekstis juttu ei ole.",
+            "ru": "На встречах разговаривают (дальше в тексте: vestlus hakkas jooksma), поэтому räägitakse. Суть встреч — разговор (оба должны говорить; vestlus hakkas jooksma). Õpetatakse противоречит второму абзацу, молчать «по-эстонски» нельзя, о письме в тексте речи нет."
+          },
+          "references": [
+            {
+              "sonaveeb": "rääkima"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p2",
+      "text": "Programmi algataja, raamatukoguhoidja Kaja Mets {{g3}} idee Soomest, kus sarnased programmid toimivad juba aastaid. Tema sõnul ei meenuta tandem {{g4}} keeletundi: grammatikat ei seletata ja vigu parandatakse ainult siis, kui partner seda ise {{g5}}. Oluline on, et mõlemad saaksid rääkida ja et kumbki ei tunneks end õpetajana. Paari sobivuse üle otsustavad osalejad ise pärast kahte esimest kohtumist.",
+      "gaps": [
+        {
+          "id": "g3",
+          "answers": [
+            "tõi"
+          ],
+          "options": [
+            "pakkus",
+            "tõi",
+            "müüs",
+            "keelas"
+          ],
+          "explanation": {
+            "et": "Idee tooma (kust) = mujalt üle võtma. Seestütlev „Soomest“ näitab, kust idee pärit on, ja sobib verbiga tooma; „pakkus idee Soomest“ ei ole loomulik, müüma ei sobi sisuliselt ja keelama on vastuolus sellega, et ta programmi algatas.",
+            "ru": "Idee tooma (откуда) — привезти, перенять идею. Pakkuma и müüma означали бы, что Кая отдала идею другим; keelama противоречит тому, что она начала программу."
+          },
+          "references": [
+            {
+              "sonaveeb": "tooma"
+            }
+          ]
+        },
+        {
+          "id": "g4",
+          "answers": [
+            "tavalist"
+          ],
+          "options": [
+            "tavaline",
+            "tavalise",
+            "tavalist",
+            "tavalisest"
+          ],
+          "explanation": {
+            "et": "Meenutama (= sarnanema) võtab osastava sihitise, täiend ühildub nimisõnaga: meenutab tavalist keeletundi, ei meenuta tavalist keeletundi.",
+            "ru": "Meenutama (напоминать) требует партитива, определение согласуется: (ei) meenuta tavalist keeletundi."
+          },
+          "references": [
+            {
+              "sonaveeb": "meenutama"
+            }
+          ]
+        },
+        {
+          "id": "g5",
+          "answers": [
+            "palub"
+          ],
+          "options": [
+            "keelab",
+            "eirab",
+            "palub",
+            "kardab"
+          ],
+          "explanation": {
+            "et": "Vigu parandatakse ainult siis, kui partner seda ise palub. Keelama oleks vastuolus („parandatakse ainult siis, kui keelab“), eirama ja kartma ei sobi parandamise tingimuseks.",
+            "ru": "Ошибки исправляют, только когда партнёр сам просит (palub). Keelama противоречит смыслу, eirama (игнорировать) и kartma (бояться) не подходят как условие."
+          },
+          "references": [
+            {
+              "sonaveeb": "paluma"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p3",
+      "text": "Kõik ei läinud kohe libedalt. Esimestel kohtumistel valitses sageli {{g6}} vaikus, sest partnerid ei teadnud, millest rääkida. Seepärast koostas Kaja {{g7}} teemade loendi, millest paarid said endale sobiva teema valida. Hiljem vajati seda loendit üha {{g8}}, sest vestlus hakkas iseenesest jooksma ja jutuainet leidus ka ilma selleta. Mõni paar hakkas kohtuma hoopis kohvikus või jalutuskäigul linnas.",
+      "gaps": [
+        {
+          "id": "g6",
+          "answers": [
+            "kohmetu"
+          ],
+          "options": [
+            "mõnus",
+            "kohmetu",
+            "hubane",
+            "rahulik"
+          ],
+          "explanation": {
+            "et": "Kõik ei läinud libedalt ja partnerid ei teadnud, millest rääkida, seega oli vaikus kohmetu (ebamugav). Mõnus, hubane ja rahulik vaikus oleks selle kontekstiga vastuolus.",
+            "ru": "Всё шло не гладко, партнёры не знали, о чём говорить, поэтому молчание было неловким (kohmetu). Mõnus (приятное), hubane (уютное), rahulik (спокойное) противоречат контексту."
+          },
+          "references": [
+            {
+              "sonaveeb": "kohmetu"
+            }
+          ]
+        },
+        {
+          "id": "g7",
+          "answers": [
+            "abiks"
+          ],
+          "options": [
+            "abis",
+            "abist",
+            "abiks",
+            "abile"
+          ],
+          "explanation": {
+            "et": "Abiks koostama = koostama abivahendina (saav kääne). Abis, abist ja abile ei anna siin tähendust „abivahendina“.",
+            "ru": "Abiks koostama — составить в помощь (транслатив). Abis, abist, abile здесь не дают значения «в помощь»."
+          },
+          "references": [
+            {
+              "sonaveeb": "abi"
+            }
+          ]
+        },
+        {
+          "id": "g8",
+          "answers": [
+            "harvem"
+          ],
+          "options": [
+            "sagedamini",
+            "harvem",
+            "rohkem",
+            "kauem"
+          ],
+          "explanation": {
+            "et": "Vestlus hakkas iseenesest jooksma ja jutuainet leidus ka ilma loendita, seega vajati seda harvem. Sagedamini, rohkem ja kauem oleksid vastuolus põhjusega (vestlus hakkas iseenesest jooksma).",
+            "ru": "Разговор пошёл сам собой, поэтому список нужен был всё реже (harvem). Sagedamini, rohkem и kauem (дольше) противоречат причине (разговор пошёл сам собой)."
+          },
+          "references": [
+            {
+              "sonaveeb": "harva"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p4",
+      "text": "Kevadeks oli programmis juba nelikümmend paari, kuid huvilisi tuli nii palju juurde, et ootejärjekord {{g9}} iga kuuga. Tagasisideküsitlusele {{g10}} kolmveerand osalejatest. Enamik vastanud eesti keele õppijatest {{g11}}, et kõige rohkem on kasvanud julgus: paljud räägivad nüüd eesti keelt ka poes ja tööl, kuigi varem läksid nad esimese raskuse korral üle inglise keelele. Mitme paari vahel on tekkinud ka sõprus, mis jätkub väljaspool programmi. Kaja loodab, et sügisel {{g12}} programmiga ka teised Lõuna-Eesti raamatukogud.",
+      "gaps": [
+        {
+          "id": "g9",
+          "answers": [
+            "pikenes"
+          ],
+          "options": [
+            "kõrgenes",
+            "lühenes",
+            "paksenes",
+            "pikenes"
+          ],
+          "explanation": {
+            "et": "Huvilisi tuli nii palju juurde, et järjekord pikenes. Lühenes oleks vastuolus, kõrgenema ja paksenema järjekorra kohta ei öelda.",
+            "ru": "Желающих прибавлялось так много, что очередь удлинялась (pikenes). Lühenes (укорачивалась) противоречит контексту, kõrgenema (повышаться) и paksenema (утолщаться) об очереди не говорят."
+          },
+          "references": [
+            {
+              "sonaveeb": "pikenema"
+            }
+          ]
+        },
+        {
+          "id": "g10",
+          "answers": [
+            "vastas"
+          ],
+          "options": [
+            "vastutas",
+            "vastas",
+            "vastandas",
+            "vaidles"
+          ],
+          "explanation": {
+            "et": "Küsitlusele vastama (alaleütlev) on õige ühend. Vastutama käib „millegi eest“, vastandama tähendab vastanditena esitamist, vaidlema nõuab „millegi üle“ või „kellega“ (ja „vastu vaidlema“ sõna „vastu“, mida lauses ei ole).",
+            "ru": "Küsitlusele vastama — ответить на опрос. Vastutama — отвечать за что-то, vastandama — противопоставлять, vaidlema — спорить (millegi üle)."
+          },
+          "references": [
+            {
+              "sonaveeb": "vastama"
+            }
+          ]
+        },
+        {
+          "id": "g11",
+          "answers": [
+            "märkis"
+          ],
+          "options": [
+            "märgistas",
+            "märkis",
+            "tähistas",
+            "mõõtis"
+          ],
+          "explanation": {
+            "et": "Märkima, et … = ütlema, nentima. Märgistama ja tähistama tähendavad märgi panemist või pidustamist, mõõtma ei sobi.",
+            "ru": "Märkima, et … — отметить, сказать. Märgistama — маркировать, tähistama — отмечать праздник или обозначать, mõõtma не подходит."
+          },
+          "references": [
+            {
+              "sonaveeb": "märkima"
+            }
+          ]
+        },
+        {
+          "id": "g12",
+          "answers": [
+            "liituvad"
+          ],
+          "options": [
+            "lisanduvad",
+            "seonduvad",
+            "liituvad",
+            "kohtuvad"
+          ],
+          "explanation": {
+            "et": "Programmiga liituma (kaasaütlev) = selles osalema hakkama. Lisanduma nõuaks sisse- või alaleütlevat (lisanduvad programmi / programmile), mitte kaasaütlevat, seonduma millegagi on grammatiliselt võimalik, aga tähendab seotud olemist, mitte osalema hakkamist; programmiga kohtuma ei tähenda liitumist.",
+            "ru": "Liituma (millegagi) — присоединиться. Lisanduma требует иллатива (lisanduvad programmi), seonduma грамматически возможно, но значит «быть связанным», а не «присоединиться»; kohtuma (встречаться) не означает присоединения."
+          },
+          "references": [
+            {
+              "sonaveeb": "liituma"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
