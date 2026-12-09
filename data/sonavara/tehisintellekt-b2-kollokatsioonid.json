@@ -108,7 +108,7 @@
     },
     {
       "id": "i3",
-      "text": "Uues rakenduses on valikuline funktsioon, mille jaoks palutakse kasutajal {{g3}} nõusolek oma asukohaandmete töötlemiseks.",
+      "text": "Uues rakenduses on valikuline funktsioon, mille kasutamiseks peab kasutaja {{g3}} nõusoleku oma asukohaandmete töötlemiseks.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -242,7 +242,7 @@
             "kahtlustada"
           ],
           "explanation": {
-            "et": "Pimesi usaldama – kellegi või millegi õigsuses veenduma, ilma seda kahtluse alla seadmata või kontrollimata. Ehitama ja mõõtma tähistavad teistsuguseid tegevusi; kahtlustamine ei väljenda usaldamist.",
+            "et": "Pimesi usaldama – kedagi või midagi tingimusteta usaldama, ilma väiteid kontrollimata. Ehitama ja mõõtma tähistavad teistsuguseid tegevusi; kahtlustamine ei väljenda usaldamist.",
             "ru": "Pimesi usaldama — слепо доверять, не проверяя и не ставя под сомнение. Ehitama — строить, mõõtma — измерять, kahtlustama — подозревать."
           },
           "references": [
@@ -459,7 +459,7 @@
     },
     {
       "id": "i12",
-      "text": "Tehisintellekti abil muudetud salvestis, milles kõneleja näib ütlevat sõnu, mida ta tegelikult ei öelnud, osutus pärast kontrollimist {{g12}}.",
+      "text": "Tehisintellekti abil muudetud videosalvestis, milles kõneleja näib ütlevat sõnu, mida ta tegelikult ei öelnud, osutus pärast kontrollimist {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
