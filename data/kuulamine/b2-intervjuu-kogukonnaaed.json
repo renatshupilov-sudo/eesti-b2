@@ -103,7 +103,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Naabri tomatid rõdul kastides."
+          "text": "Naaber kasvatas rõdul köögivilja."
         },
         {
           "id": "b",
@@ -126,7 +126,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Aed tehakse ainult nende rõdudele, kes on nõus."
+          "text": "Aia rajamine lükatakse järgmisse aastasse."
         },
         {
           "id": "b",
@@ -139,8 +139,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kuna osa naabreid kartis rotte ja korratust, lepiti üldkoosolekul kokku proovida aeda üks suvi; kui see ei toimi, külvatakse muru tagasi. Rõdudele aeda ei tehtud ja hoovi ei jagatud.",
-        "ru": "Поскольку часть соседей боялась крыс и беспорядка, на общем собрании договорились попробовать сад одно лето; если не получится, газон засеют обратно. Сад не устраивали на балконах и двор не делили."
+        "et": "Kuna osa naabreid kartis rotte ja korratust, lepiti üldkoosolekul kokku proovida aeda üks suvi; kui see ei toimi, külvatakse muru tagasi. Edasilükkamisest juttu ei ole ja hoovi ei jagatud.",
+        "ru": "Поскольку часть соседей боялась крыс и беспорядка, на общем собрании договорились попробовать сад одно лето; если не получится, газон засеют обратно. О переносе на следующий год речи нет, и двор не делили."
       }
     },
     {
@@ -157,7 +157,7 @@
         },
         {
           "id": "c",
-          "text": "Maasikad ja maitsetaimed."
+          "text": "Maasikad ning ürdid."
         }
       ],
       "correct": "c",
@@ -208,8 +208,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Merike soovitab alustada väikesest ja rääkida kõigepealt naabritega, mitte linnavalitsusega. Toetuse said nad linnaosalt hiljem kastide ja mulla ostmiseks; see ei ole esimene samm.",
-        "ru": "Мерике советует начинать с малого и сначала поговорить с соседями, а не с городскими властями. Поддержку от района на ящики и землю они получили позже; это не первый шаг."
+        "et": "Merike soovitab alustada väikesest ja rääkida kõigepealt naabritega, mitte linnavalitsusega. Merikese sõnul leiduvad maa ja raha siis, kui inimesed on asjaga päri, seega ei ole toetuse taotlemine ega kastide ostmine esimene samm.",
+        "ru": "Мерике советует начинать с малого и сначала поговорить с соседями, а не с городскими властями. По словам Мерике, земля и деньги найдутся, когда люди согласны, поэтому ни заявка на поддержку, ни покупка ящиков не является первым шагом."
       }
     }
   ]

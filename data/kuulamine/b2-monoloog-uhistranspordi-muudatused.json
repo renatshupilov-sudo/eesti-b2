@@ -127,7 +127,7 @@
         },
         {
           "id": "b",
-          "text": "Tööpäeviti hommikul ja õhtul tipptunnil."
+          "text": "Tööpäeviti hommikusel ja õhtusel tipptunnil."
         },
         {
           "id": "c",
@@ -165,7 +165,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Mis ajapiir kehtib tasuta ümberistumisel?",
+      "prompt": "Millal on ümberistumine tasuta?",
       "options": [
         {
           "id": "a",
@@ -182,8 +182,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ümberistumine on tasuta, kui järgmisse bussi istutakse tunni jooksul pärast esimese sõidu algust; lisaks tuleb kaart ka teises bussis lugeja vastu panna. Tipptundidest ega samast päevast ajapiirina juttu ei ole.",
-        "ru": "Пересадка бесплатна, если сесть в следующий автобус в течение часа после начала первой поездки; кроме того, карту нужно приложить к считывателю и во втором автобусе. О часах пик или том же дне как условии речи нет."
+        "et": "Ümberistumine on tasuta, kui järgmisse bussi istutakse tunni jooksul pärast esimese sõidu algust; lisaks tuleb kaart ka teises bussis lugeja vastu panna. Tipptundidest ega samast päevast tingimusena juttu ei ole.",
+        "ru": "Пересадка бесплатна, если сесть в следующий автобус в течение часа после начала первой поездки; кроме того, карту нужно приложить к считывателю и во втором автобусе. О часах пик или о том же дне как об условии речи нет."
       }
     }
   ]
