@@ -152,8 +152,8 @@
             "hooajatööd"
           ],
           "explanation": {
-            "et": "Kaugtöö tähendab tööd väljaspool tööandja tavapärast töökohta, näiteks kodus; seepärast ei pea vanemad iga päev linna sõitma. Ületunnitöö on kokkulepitud tööaega ületav töö, renditöö tähendab, et töötaja on renditud teisele ettevõttele, ja hooajatöö on teatud hooajaga seotud töö. Ükski neist ei selgita, miks linnas käiakse vaid paar korda kuus.",
-            "ru": "Kaugtöö — удалённая работа, поэтому родителям не нужно каждый день ездить в город. Ületunnitöö — сверхурочная работа, renditöö — заёмный труд (работник предоставлен другой фирме), hooajatöö — сезонная работа. Ни одна из них не объясняет, почему в город ездят лишь пару раз в месяц."
+            "et": "Kaugtöö tähendab tööd väljaspool tööandja tavapärast töökohta, näiteks kodus; seepärast ei pea vanemad iga päev linna sõitma. Ületunnitöö on kokkulepitud tööaega ületav töö, renditöö puhul teeb töötaja ajutiselt tööd teises, nn kasutajaettevõttes, ja hooajatöö on teatud hooajaga seotud töö. Ükski neist ei selgita, miks linnas käiakse vaid paar korda kuus.",
+            "ru": "Kaugtöö — удалённая работа, поэтому родителям не нужно каждый день ездить в город. Ületunnitöö — сверхурочная работа, renditöö — заёмный труд (работник временно работает в другой фирме-пользователе), hooajatöö — сезонная работа. Ни одна из них не объясняет, почему в город ездят лишь пару раз в месяц."
           },
           "references": [
             {
@@ -249,7 +249,7 @@
     },
     {
       "id": "i9",
-      "text": "Uue elurajooni planeerimisel sooviti, et inimesed ei peaks iga väikese ostu pärast autoga sõitma. Seetõttu kavandati esmavajalikud teenused elamutest kuni kümneminutilise jalutuskäigu {{g9}}.",
+      "text": "Uue elurajooni planeerimisel sooviti, et inimesed ei peaks iga väikese ostu pärast autoga sõitma. Seetõttu kavandati esmavajalikud teenused elamutest kuni kümne minuti jalutuskäigu {{g9}}.",
       "gaps": [
         {
           "id": "g9",
@@ -320,8 +320,8 @@
             "kohustused"
           ],
           "explanation": {
-            "et": "Kohustused on tegevused, mida tuleb kokkuleppe järgi teha. Eelistused näitavad, mida keegi rohkem soovib, volitused õigust kellegi nimel tegutseda ja kogemused varem õpitut. Lepingus on kirjas, mida kumbki pool peab tegema.",
-            "ru": "Kohustused — обязанности. Eelistused — предпочтения, volitused — полномочия действовать от чьего-то имени, kogemused — опыт. В договоре записано, что должна делать каждая сторона."
+            "et": "Kohustused on tegevused, mida tuleb kokkuleppe järgi teha. Volitused annavad õiguse kellegi nimel tegutseda, eelistused näitavad, mida keegi rohkem soovib, ja kogemused on varem õpitu. Lepingus on kirjas, mida kumbki pool peab tegema, mitte see, mida tal on lubatud teha.",
+            "ru": "Kohustused — обязанности (что нужно сделать). Volitused — полномочия (право действовать от чьего-то имени), eelistused — предпочтения, kogemused — опыт. В договоре записано, что каждая сторона обязана делать, а не что ей разрешено."
           },
           "references": [
             {
