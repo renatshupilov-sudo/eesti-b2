@@ -7,8 +7,8 @@
     "ru": "Волонтёры в общественном саду"
   },
   "instruction": {
-    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud õppetekst sünteeshäälega, mitte ametlik eksamisalvestis.",
-    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленный учебный текст с синтетическими голосами, а не официальная экзаменационная запись."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-vabatahtlikud.mp3",
@@ -153,11 +153,11 @@
         },
         {
           "id": "s6",
-          "text": "Kogu ühiste peenarde saak jagatakse seal töötanud inimeste vahel.",
-          "answer": false,
+          "text": "Osa saagist antakse päevakeskusele.",
+          "answer": true,
           "explanation": {
-            "et": "Saak jagatakse osalejate vahel, kuid osa viiakse kohaliku päevakeskuse kööki.",
-            "ru": "Урожай распределяют между участниками, но часть передают на кухню местного дневного центра."
+            "et": "Kuuldud tekst: „Saak jagatakse seal töötanud inimeste vahel ja osa viiakse kohaliku päevakeskuse kööki.“ Saaki jagatakse nii osalejatele kui ka päevakeskusele.",
+            "ru": "Урожай распределяют между участниками, а часть передают в дневной центр."
           }
         },
         {
@@ -171,11 +171,11 @@
         },
         {
           "id": "s8",
-          "text": "Kõigilt osalejatelt nõutakse kindlat arvu töötunde.",
+          "text": "Osalemiseks on kehtestatud ühesugune kohustuslik tööajanorm.",
           "answer": false,
           "explanation": {
-            "et": "Koordinaator ütleb, et kindlat tundide arvu kõigilt ei nõuta, sest osalejate võimalused on erinevad.",
-            "ru": "Координатор объясняет, что фиксированного количества часов от всех не требуют: возможности участников различаются."
+            "et": "Kuuldud tekst: „Me ei nõua kõigilt kindlat tundide arvu, sest inimestel on erinevad võimalused.“ Töömaht sõltub inimese võimalustest, mitte ühisest tunninormist.",
+            "ru": "Объём участия зависит от возможностей человека, а не от единой нормы часов."
           }
         },
         {
@@ -207,11 +207,11 @@
         },
         {
           "id": "s12",
-          "text": "Enne uute tegevuste üle otsustamist soovitakse koguda külastajate arvamusi.",
+          "text": "Enne uute tegevuste kavandamist soovitakse külastajate arvamust kuulda.",
           "answer": true,
           "explanation": {
-            "et": "Koordinaator tahab koguda külastajate tagasisidet enne uute tegevuste valimist.",
-            "ru": "Координатор хочет собрать отзывы посетителей до выбора новых мероприятий."
+            "et": "Kuuldud tekst: „Samuti tahame koguda külastajate arvamusi, enne kui otsustame uute tegevuste üle.“ Külastajate tagasisidet soovitakse enne uute tegevuste valimist.",
+            "ru": "Отзывы посетителей хотят собрать до принятия решения о новых мероприятиях."
           }
         }
       ]

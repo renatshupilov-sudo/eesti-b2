@@ -7,8 +7,8 @@
     "ru": "Как попасть к семейному врачу"
   },
   "instruction": {
-    "et": "Kuula pereõe infotundi kaks korda ja vali iga küsimuse puhul üks õige vastus. See on lühendatud, väljamõeldud harjutus sünteeshäälega. Kirjeldatud kord ei ole tegelik ravijuhis ega kehti kõigi perearstikeskuste kohta.",
-    "ru": "Прослушайте выступление семейной медсестры дважды и выберите один правильный ответ на каждый вопрос. Это сокращённое вымышленное упражнение с синтетическим голосом. Описанный порядок не является медицинской инструкцией и не относится ко всем центрам семейной медицины."
+    "et": "Kuula pereõe infotundi kaks korda ja vali iga küsimuse puhul üks õige vastus. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis. Kirjeldatud kord on väljamõeldud ega kehti kõigi perearstikeskuste kohta.",
+    "ru": "Прослушайте выступление семейной медсестры дважды и выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись. Описанный порядок вымышлен и не относится ко всем центрам семейной медицины."
   },
   "skill": "kuulamine",
   "topic": "tervis",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. GPT question/instruction-only revision; prior audio listening record unchanged; independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-perearstikeskus.mp3",
@@ -81,7 +81,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Kuidas palutakse kirjeldatud keskuses plaanilisi vastuvõtuaegu uuest aastast broneerida?",
+      "prompt": "Kuidas palutakse plaanilisi vastuvõtuaegu uuest aastast broneerida?",
       "options": [
         {
           "id": "a",
@@ -112,7 +112,7 @@
         },
         {
           "id": "b",
-          "text": "Kui teil on ägedad kaebused, mis vajavad kiiret hindamist."
+          "text": "Kui vajate kiiresti abi."
         },
         {
           "id": "c",
@@ -121,8 +121,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Pereõde ütleb, et sõnumeid ei loeta õhtuti ega nädalavahetustel ja tavaliselt vastatakse kahe tööpäeva jooksul. Seetõttu ei sobi see kanal kiire abi saamiseks. Eluohtliku seisundi korral tuleb helistada hädaabinumbril, mitte oodata vastust. Retsepti ja analüüside kohta võib kirjeldatud keskuses kirjutada.",
-        "ru": "Медсестра объясняет, что сообщения не читают вечером и в выходные, а обычно отвечают в течение двух рабочих дней. Поэтому этот канал не подходит для получения срочной помощи. При угрозе жизни нужно звонить в экстренную службу, а не ждать ответа. В описанном центре о рецептах и анализах можно написать."
+        "et": "Digiregistratuuri sõnumitele vastatakse tavaliselt kahe tööpäeva jooksul ja neid ei loeta õhtuti ega nädalavahetustel, seepärast ei sobi see kanal ägedate kaebuste korral. Siis tuleb helistada pereõele, keskuse suletud ajal nõuandeliinile ja eluohtliku seisundi korral hädaabinumbrile. Retsepti ja analüüside kohta võib kirjutada.",
+        "ru": "На сообщения в цифровой регистратуре обычно отвечают в течение двух рабочих дней, вечером и в выходные их не читают, поэтому при острых жалобах этот канал не подходит. Тогда нужно звонить медсестре, когда центр закрыт — на линию консультаций, а при угрозе жизни — по номеру экстренной помощи. О рецептах и анализах писать можно."
       }
     },
     {

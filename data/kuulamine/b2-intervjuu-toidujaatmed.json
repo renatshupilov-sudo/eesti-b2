@@ -7,8 +7,8 @@
     "ru": "Сокращение пищевых отходов"
   },
   "instruction": {
-    "et": "Kuula intervjuud kaks korda ja vali iga küsimuse puhul üks õige vastus. See on väljamõeldud, sünteeshäälega lühendatud harjutus, mitte ametlik eksamisalvestis.",
-    "ru": "Прослушайте интервью дважды и выберите по одному правильному ответу. Это сокращённое вымышленное упражнение с синтетическими голосами, а не официальная экзаменационная запись."
+    "et": "Kuula intervjuud kaks korda ja vali iga küsimuse puhul üks õige vastus. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте интервью дважды и выберите по одному правильному ответу. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "haridus",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-toidujaatmed.mp3",
@@ -107,7 +107,7 @@
         },
         {
           "id": "b",
-          "text": "Köögi- ja taldrikujäätmete eraldi kaalumisest."
+          "text": "Köögi- ja taldrikujäätmete eraldi mõõtmisest."
         },
         {
           "id": "c",
@@ -139,8 +139,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Õpetajad annavad väljasõitudest ja muudest suurematest puudumistest teada eelmisel päeval. Lisaks võrreldakse sama nädalapäeva varasemaid andmeid, mitte ainult eelmise päeva menüüd. Registreeritud õpilaste arv oli varasem lähtepunkt.",
-        "ru": "Учителя накануне сообщают об экскурсиях и других случаях отсутствия многих учеников. Дополнительно сравнивают прежние данные за тот же день недели, а не только вчерашнее меню. Ранее ориентировались на число зарегистрированных учеников."
+        "et": "Õpetajad annavad väljasõitudest ja muudest suurematest puudumistest teada eelmisel päeval. Lisaks võrreldakse sama nädalapäeva varasemaid andmeid. Registreeritud õpilaste arv oli varasem lähtepunkt.",
+        "ru": "Учителя накануне сообщают об экскурсиях и других случаях отсутствия многих учеников. Дополнительно сравнивают прежние данные за тот же день недели. Ранее ориентировались на число зарегистрированных учеников."
       }
     },
     {
@@ -195,7 +195,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uute roogade proovimiseks."
+          "text": "Uute roogade katsetamiseks."
         },
         {
           "id": "b",

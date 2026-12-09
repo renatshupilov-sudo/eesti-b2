@@ -7,8 +7,8 @@
     "ru": "Беседа о выставке городского музея"
   },
   "instruction": {
-    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. Tegemist on väljamõeldud õppetekstiga ja sünteeshäälega, mitte ametliku eksamisalvestisega.",
-    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленный учебный текст с синтетическими голосами, а не официальная экзаменационная аудиозапись."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Proposed question/instruction-only revision by GPT; audio script/config/hashes and owner listening record unchanged. New independent review pending."
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-linna-muuseum.mp3",
@@ -129,16 +129,16 @@
           "answer": false,
           "explanation": {
             "et": "Kuraatori sõnul laenavad enamiku esemetest kohalikud pered. Tegemist ei ole peamiselt muuseumi enda püsikoguga.",
-            "ru": "По словам куратора, большинство экспонатов предоставляют на время местные семьи, а не постоянная коллекция музея."
+            "ru": "По словам куратора, большинство экспонатов на время предоставили местные семьи; это не постоянная коллекция музея."
           }
         },
         {
           "id": "s3",
-          "text": "Paljud omanikud soovivad oma esemed pärast näitust tagasi saada.",
+          "text": "Paljud näituse esemed tuleb omanikele tagasi anda.",
           "answer": true,
           "explanation": {
-            "et": "Kuraator selgitab, et esemed pärinevad eri kodudest ja paljud omanikud soovivad need pärast tagasi saada.",
-            "ru": "Куратор объясняет, что экспонаты предоставлены разными семьями и многие владельцы хотят получить свои вещи обратно после выставки."
+            "et": "Omanikud soovivad esemed pärast näitust tagasi saada.",
+            "ru": "Многие владельцы хотят вернуть предметы после выставки."
           }
         },
         {
@@ -146,7 +146,7 @@
           "text": "Näitus tutvustab eelkõige kohalike elanike igapäevaelu.",
           "answer": true,
           "explanation": {
-            "et": "Kuraator rõhutab, et näituse keskmes on igapäevaelu: töö, vaba aeg ja inimeste suhted, mitte kuulsuste saavutused.",
+            "et": "Kuraator rõhutab, et näituse keskmes on igapäevaelu: töö, vaba aeg ja inimestevaheline suhtlemine, mitte kuulsuste saavutused.",
             "ru": "Куратор подчёркивает, что выставка посвящена повседневной жизни: работе, досугу и общению людей, а не достижениям знаменитостей."
           }
         },

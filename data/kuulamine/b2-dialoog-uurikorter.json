@@ -7,8 +7,8 @@
     "ru": "Арендатор и владелец квартиры"
   },
   "instruction": {
-    "et": "Kuula telefonivestlust kaks korda. Vali iga küsimuse puhul üks õige vastus. See on lühendatud, väljamõeldud harjutus sünteeshäälega, mitte ametlik eksamisalvestis. Vestluses kirjeldatakse konkreetset väljamõeldud lepingut, mitte üldisi üürireegleid.",
-    "ru": "Прослушайте телефонный разговор дважды. Выберите один правильный ответ на каждый вопрос. Это сокращённое вымышленное упражнение с синтетическими голосами, а не официальная экзаменационная запись. В разговоре описан конкретный вымышленный договор, а не общие правила аренды."
+    "et": "Kuula telefonivestlust kaks korda. Vali iga küsimuse puhul üks õige vastus. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis. Vestluses kirjeldatakse konkreetset väljamõeldud lepingut, mitte üldisi üürireegleid.",
+    "ru": "Прослушайте телефонный разговор дважды. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись. В разговоре описан конкретный вымышленный договор, а не общие правила аренды."
   },
   "skill": "kuulamine",
   "topic": "igapaevaelu",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-uurikorter.mp3",
@@ -184,7 +184,7 @@
         },
         {
           "id": "b",
-          "text": "Teavitama üürnikku vähemalt kolm kuud ette."
+          "text": "Teavitama üürnikku mitu kuud varem."
         },
         {
           "id": "c",

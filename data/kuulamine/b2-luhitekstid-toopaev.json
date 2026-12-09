@@ -7,8 +7,8 @@
     "ru": "Короткие сообщения о работе"
   },
   "instruction": {
-    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. Lühendatud harjutus, mitte täielik eksamiosa; olukorrad on väljamõeldud ja hääl on sünteetiline.",
-    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Сокращённое упражнение, а не полная часть экзамена; ситуации вымышлены, голос синтетический."
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "too-ja-karjaar",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Human listening recorded (Renat, 2026-12-07); independent linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
+    "note": "Human listening recorded (Renat, 2026-12-07); independent linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-toopaev.mp3",
@@ -150,7 +150,7 @@
     },
     {
       "id": "q4",
-      "prompt": "Mis tingimustel hüvitatakse teates kirjeldatud taksosõit?",
+      "prompt": "Mis tingimustel hüvitatakse taksosõit?",
       "options": [
         {
           "id": "a",

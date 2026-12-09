@@ -7,8 +7,8 @@
     "ru": "Контроль энергопотребления дома"
   },
   "instruction": {
-    "et": "Kuula ettekannet kaks korda ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. See on väljamõeldud õppetekst sünteeshäälega, mitte ametlik eksamisalvestis.",
-    "ru": "Прослушайте выступление дважды и заполните десять пропусков одним или двумя словами в подходящей грамматической форме. Это вымышленный учебный текст с синтетическим голосом, а не официальная экзаменационная запись."
+    "et": "Kuula ettekannet kaks korda ja täida kümme lünka ühe või kahe sõnaga. Kirjuta lausesse sobiv vastus. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте выступление дважды и заполните десять пропусков одним или двумя словами в подходящей грамматической форме. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "tervis",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. GPT transcript/question revision; prior audio listening record unchanged; independent re-review pending."
+    "note": "Original fictional practice; Claude linguistic audit ACCEPTED; machine voice (Piper) listened by Renat (confirmed in the Claude thread 2026-12-07); human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-energia.mp3",
@@ -89,8 +89,8 @@
             "töörühm"
           ],
           "explanation": {
-            "et": "Elanike küsimustele vastamiseks moodustati väike töörühm.",
-            "ru": "Для изучения вопросов жителей создали небольшую рабочую группу (töörühm)."
+            "et": "Andmete kogumiseks moodustati väike töörühm.",
+            "ru": "Для сбора данных создали небольшую рабочую группу (töörühm)."
           }
         }
       ]

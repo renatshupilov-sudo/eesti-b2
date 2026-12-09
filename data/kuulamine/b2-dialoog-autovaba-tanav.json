@@ -7,8 +7,8 @@
     "ru": "Беседа об эксперименте с улицей без машин"
   },
   "instruction": {
-    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud õppetekst sünteeshäälega; kahe kõnelejaga harjutus ei jäljenda täielikult B2-eksami neljanda kuulamisülesande vormi.",
-    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленный учебный текст с синтетическими голосами; упражнение с двумя говорящими не полностью воспроизводит формат четвёртого задания аудирования B2."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "transport",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Proposed question/instruction-only revision by GPT; audio script/config/hashes and owner listening record unchanged. New independent review pending."
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-autovaba-tanav.mp3",
@@ -109,8 +109,8 @@
           "text": "Esialgu pakuti välja võimalus sulgeda tänav autodele kogu suveks.",
           "answer": true,
           "explanation": {
-            "et": "Esimeses küsimuses räägitakse tänava sulgemisest autodele kogu suveks. Vastaja kinnitab, et selline ettepanek oli, kuid lõpuks valiti lühem periood.",
-            "ru": "В первом вопросе речь о предложении закрыть улицу для машин на всё лето. Собеседник подтверждает, что такое предложение было, но в итоге выбрали более короткий период."
+            "et": "Vastaja kinnitab, et alguses pakuti välja tänava sulgemist autodele kogu suveks, kuid lõpuks valiti lühem periood.",
+            "ru": "Собеседник подтверждает, что сначала предлагали закрыть улицу для машин на всё лето, но в итоге выбрали более короткий период."
           }
         },
         {
@@ -208,8 +208,8 @@
           "text": "Katse tulemuste kokkuvõte avaldatakse enne püsiva liikluskorralduse üle otsustamist.",
           "answer": true,
           "explanation": {
-            "et": "Kõigepealt avaldatakse katse kokkuvõte, seejärel arutatakse lahendusi ja tehakse eraldi otsus püsiva korralduse kohta.",
-            "ru": "Сначала опубликуют итоги эксперимента, затем обсудят варианты и отдельно примут решение о постоянной схеме движения."
+            "et": "Kõigepealt avaldatakse katse kokkuvõte ja alles seejärel arutatakse püsivat lahendust.",
+            "ru": "Сначала опубликуют итоги эксперимента, и только потом будут обсуждать постоянное решение."
           }
         }
       ]
