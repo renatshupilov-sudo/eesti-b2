@@ -44,7 +44,7 @@
         },
         {
           "id": "x5",
-          "text": "Alalist meditsiinitöötajat saarel ei ole, seega tuleb kergemate tervisemurede ja väiksemate vigastustega ise hakkama saada."
+          "text": "Paljudel saartel ei ole alalist meditsiinitöötajat, seega tuleb kergemate tervisemurede ja väiksemate vigastustega ise hakkama saada."
         },
         {
           "id": "x6",
@@ -52,7 +52,7 @@
         },
         {
           "id": "x7",
-          "text": "Seetõttu on osa saarlasi läbinud esmaabikoolituse ja hoiab kodus esmaabivahendeid."
+          "text": "Kuna abi võib hilineda, on osa saarlasi läbinud esmaabikoolituse ja hoiab kodus esmaabivahendeid."
         },
         {
           "id": "x8",
@@ -100,8 +100,8 @@
           "id": "g5",
           "answer": "x7",
           "explanation": {
-            "et": "„Seetõttu“ seostab abi võimalikku viibimist saarlaste esmaabioskuste ja -vahenditega. Järgmine lause jätkab sama teemat: „Mõnes külas on olemas ka defibrillaator“. Esmaabi ei asenda kutselist abi.",
-            "ru": "«Поэтому» связывает возможную задержку помощи с навыками и средствами первой помощи. Следующее предложение продолжает тему: «В некоторых деревнях есть и дефибриллятор». Первая помощь не заменяет профессиональную."
+            "et": "„Kuna abi võib hilineda“ viitab eelnevale lausele (torm võib abi saabumist raskendada) ja seob selle saarlaste esmaabioskuste ja -vahenditega. Järgmine lause jätkab sama teemat: „Mõnes külas on olemas ka defibrillaator“. Esmaabi ei asenda kutselist abi.",
+            "ru": "«Kuna abi võib hilineda» (так как помощь может задержаться) связывает возможную задержку помощи с навыками и средствами первой помощи. Следующее предложение продолжает тему: «В некоторых деревнях есть и дефибриллятор». Первая помощь не заменяет профессиональную."
           }
         },
         {
@@ -142,7 +142,7 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Proposed revision of previously validated AI-authored text; independent linguistic and human review pending."
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending. Revised by GPT (2026-12-08) and Claude after independent audit (2026-12-09); status restored per CONTENT_SCHEMA step 4."
   }
 }

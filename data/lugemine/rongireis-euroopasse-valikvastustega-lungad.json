@@ -40,9 +40,9 @@
           ],
           "options": [
             "veetis",
-            "kavandas",
             "lõpetas",
-            "katkestas"
+            "katkestas",
+            "kavandas"
           ],
           "explanation": {
             "et": "Pere alles kavandas puhkust: isa tegi ettepaneku, kuidas seekord reisida, ja piletid osteti hiljem. Veetma, lõpetama ja katkestama eeldaksid, et puhkus juba käib.",
@@ -61,8 +61,8 @@
           ],
           "options": [
             "koormavam",
-            "kahjustavam",
             "säästvam",
+            "kahjustavam",
             "saastavam"
           ],
           "explanation": {
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Pere valitud rongifirmadel olid erinevad {{g5}}, mistõttu ei õnnestunud neil kogu teekonda ühe ostuga broneerida. Mõne lõigu piletid tulid müügile alles kaks kuud enne sõitu, teised olid saadaval juba pool aastat varem. Viimaks otsis Andrus abi ühest reisifoorumist, kus kogenud rongireisijad {{g6}}, millises järjekorras pileteid broneerida ja millistes jaamades tasub ümberistumiseks rohkem aega jätta.",
+      "text": "Piletite ostmine osutus {{g4}} keerulisemaks, kui pere oli arvanud. Pere valitud rongifirmadel olid erinevad {{g5}}, mistõttu ei õnnestunud perel kogu teekonda ühe ostuga broneerida. Mõne lõigu piletid tulid müügile alles kaks kuud enne sõitu, teised olid saadaval juba pool aastat varem. Viimaks otsis Andrus abi ühest reisifoorumist, kus kogenud rongireisijad {{g6}}, millises järjekorras pileteid broneerida ja millistes jaamades tasub ümberistumiseks rohkem aega jätta.",
       "gaps": [
         {
           "id": "g4",
@@ -110,8 +110,8 @@
           "options": [
             "väga",
             "kõige",
-            "eriti",
-            "märksa"
+            "märksa",
+            "eriti"
           ],
           "explanation": {
             "et": "Märksa rõhutab keskvõrdes väljendatud erinevust: märksa keerulisemaks kui arvati. Kõige keerulisemaks on ülivõrre, väga ja eriti ei ole siin loomulikud võrdluse võimendajad.",
@@ -130,8 +130,8 @@
           ],
           "options": [
             "sõiduplaanid",
-            "piletimüügisüsteemid",
             "rööpmelaiused",
+            "piletimüügisüsteemid",
             "vagunipargid"
           ],
           "explanation": {
@@ -150,9 +150,9 @@
             "selgitasid"
           ],
           "options": [
+            "selgitasid",
             "kurtsid",
             "keelasid",
-            "selgitasid",
             "kahtlesid"
           ],
           "explanation": {
@@ -177,10 +177,10 @@
             "möödus"
           ],
           "options": [
-            "möödus",
             "jooksis",
             "jäi",
-            "peatus"
+            "peatus",
+            "möödus"
           ],
           "explanation": {
             "et": "Päev möödus rahulikult: aeg läks rahulikult. Jooksma, jääma ja peatuma ei kirjelda selles lauses päeva kulgemist.",
@@ -199,9 +199,9 @@
           ],
           "options": [
             "kiirustas",
+            "hilines",
             "väljus",
-            "pidurdas",
-            "hilines"
+            "pidurdas"
           ],
           "explanation": {
             "et": "Järgmine lause ütleb, et pere jäi ümberistumiseks plaanitud rongist maha. Selle põhjuseks on rongi hilinemine: rong hilines rikke tõttu kolm tundi. Kiirustama ja pidurdama ei sobi kestusega „kolm tundi“ ega seleta mahajäämist; väljuma vajaks ajamäärust (nt „kolm tundi hiljem“).",
@@ -219,8 +219,8 @@
             "ühendust"
           ],
           "options": [
-            "peatust",
             "ühendust",
+            "peatust",
             "perrooni",
             "vagunit"
           ],
@@ -247,9 +247,9 @@
           ],
           "options": [
             "Tänu",
-            "Vaatamata",
             "Lisaks",
-            "Vastavalt"
+            "Vastavalt",
+            "Vaatamata"
           ],
           "explanation": {
             "et": "Vaatamata millele väljendab vastandust: viivitusi oli, aga lapsed jäid rahule. Tänu viitab põhjusele (viivitused ei põhjustanud rahulolu), lisaks ja vastavalt ei sobi tähenduselt.",
@@ -289,9 +289,9 @@
           ],
           "options": [
             "väldivad",
+            "kavatsevad",
             "lõpetavad",
-            "kahetsevad",
-            "kavatsevad"
+            "kahetsevad"
           ],
           "explanation": {
             "et": "Kavatsema + da-tegevusnimi tähendab plaanimist: kavatsevad sõita. Selles lauses ei sobi teised verbid da-tegevusnimega: vältima ja kahetsema seostuvad tavaliselt nimisõnalise sihitisega (vältima sõitu, kahetsema otsust), lõpetama mine-tegevusnimega (lõpetama sõitmise).",

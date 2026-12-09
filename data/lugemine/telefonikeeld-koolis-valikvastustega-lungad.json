@@ -40,8 +40,8 @@
           ],
           "options": [
             "soovitada",
-            "lubada",
             "keelata",
+            "lubada",
             "nõuda"
           ],
           "explanation": {
@@ -60,10 +60,10 @@
             "taga"
           ],
           "options": [
-            "taga",
             "all",
             "ees",
-            "peal"
+            "peal",
+            "taga"
           ],
           "explanation": {
             "et": "Otsuse taga on põhjus, mis selle tingis. Teised kaassõnad seda tähendust ei anna.",
@@ -83,8 +83,8 @@
           "options": [
             "sattuda",
             "kuuluda",
-            "alluda",
-            "keskenduda"
+            "keskenduda",
+            "alluda"
           ],
           "explanation": {
             "et": "Ülesandele keskenduma tähendab sellele tähelepanu koondama. Sattuma, kuuluma ja alluma ei sobi tähenduse poolest.",
@@ -108,8 +108,8 @@
             "tagasi"
           ],
           "options": [
-            "edasi",
             "tagasi",
+            "edasi",
             "ümber",
             "läbi"
           ],
@@ -129,8 +129,8 @@
             "erandkorras"
           ],
           "options": [
-            "tavaliselt",
             "erandkorras",
+            "tavaliselt",
             "sageli",
             "vabalt"
           ],
@@ -177,8 +177,8 @@
             "üllatavaid"
           ],
           "options": [
-            "üllatavaid",
             "ootuspäraseid",
+            "üllatavaid",
             "korduvaid",
             "tavapäraseid"
           ],
@@ -221,8 +221,8 @@
           "options": [
             "käest kätte",
             "suust suhu",
-            "sõnumite kaudu",
-            "silmast silma"
+            "silmast silma",
+            "sõnumite kaudu"
           ],
           "explanation": {
             "et": "Silmast silma suhtlema tähendab otse, näost näkku. Käest kätte ja suust suhu kirjeldavad asja või info edasiandmist. Sõnumite kaudu suhtlemine on just ekraaniga suhtlemine, millele lause vastandub („ekraanide asemel“).",
@@ -247,8 +247,8 @@
           ],
           "options": [
             "rahul",
-            "uhked",
             "mures",
+            "uhked",
             "kursis"
           ],
           "explanation": {
@@ -267,8 +267,8 @@
             "arutada"
           ],
           "options": [
-            "vältida",
             "arutada",
+            "vältida",
             "vaielda",
             "unustada"
           ],
@@ -288,10 +288,10 @@
             "ettepanekutega"
           ],
           "options": [
-            "ettepanekutega",
             "ettepanekuteks",
             "ettepanekutest",
-            "ettepanekutele"
+            "ettepanekutele",
+            "ettepanekutega"
           ],
           "explanation": {
             "et": "Arvestama millegagi (kaasaütlev): arvestada vanemate ettepanekutega. Normikohane on ka arvestama mida (arvestada ettepanekuid), kuid seda vormi variantide hulgas pole. Seestütlev, alaleütlev ja saav ei sobi.",

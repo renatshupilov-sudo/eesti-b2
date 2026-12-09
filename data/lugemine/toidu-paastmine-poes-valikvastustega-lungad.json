@@ -101,7 +101,7 @@
     },
     {
       "id": "p2",
-      "text": "{{g4}} kogus kauplus nüüd täpsemat teavet, ei olnud võimalik kogu ülejääki vältida. Kauplus sõlmis heategevusühinguga lepingu, {{g5}} olid kirjas toidu üleandmise tingimused. Töötajatele selgitati, kuidas hinnata toidu seisukorda. Kontrollimata kaupa ei lubatud omal algatusel {{g6}}. Kõik annetamiseks mõeldud tooted tuli kontrollida toiduohutuse nõuete ja kokkulepitud korra järgi.",
+      "text": "{{g4}} kogus kauplus nüüd täpsemat teavet, ei olnud võimalik kogu ülejääki vältida. Kauplus sõlmis heategevusühinguga lepingu, {{g5}} olid kirjas toidu üleandmise tingimused. Töötajatele selgitati, kuidas hinnata toidu seisukorda. Töötajatel ei lubatud kontrollimata kaupa omal algatusel {{g6}}. Kõik annetamiseks mõeldud tooted tuli kontrollida toiduohutuse nõuete ja kokkulepitud korra järgi.",
       "gaps": [
         {
           "id": "g4",

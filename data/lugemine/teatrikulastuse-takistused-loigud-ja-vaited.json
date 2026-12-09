@@ -94,11 +94,11 @@
         },
         {
           "id": "s8",
-          "text": "Noortelt ei nõutud külastuse järel kirjalikku lavastuse analüüsi.",
+          "text": "Pärast etendust ei pidanud noored oma muljeid kirja panema.",
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: pärast külastust ei nõutud õpilastelt kirjalikku analüüsi. C kirjeldab vabatahtlikku küsimuste esitamist, mitte õpilaste kohustuslikku tööd.",
-            "ru": "Абзац E: после посещения от учеников не требовали письменного анализа. В C описано возможность задавать вопросы по желанию, а не обязательная школьная работа."
+            "ru": "Абзац E: после посещения от учеников не требовали письменного анализа. В C описана возможность задавать вопросы по желанию, а не обязательная школьная работа."
           }
         }
       ]

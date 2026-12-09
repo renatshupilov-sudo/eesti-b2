@@ -39,8 +39,8 @@
             "abil"
           ],
           "options": [
-            "asemel",
             "abil",
+            "asemel",
             "juures",
             "pärast"
           ],
@@ -62,8 +62,8 @@
           "options": [
             "takistavad",
             "uurivad",
-            "toetavad",
-            "kritiseerivad"
+            "kritiseerivad",
+            "toetavad"
           ],
           "explanation": {
             "et": "Osalustasu ei ole, sest vald ja ettevõtjad katavad kulud: tegevust toetama. Takistama, uurima ja kritiseerima ei seleta, miks osalemine on tasuta.",
@@ -79,7 +79,7 @@
     },
     {
       "id": "p2",
-      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid kulgeb teekond tihti ringiga ja on seega {{g4}}, kuid seal on lihtsam joosta, mistõttu jõuab jooksja mõnikord kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad mõned lapsed pärast paari pereõhtut vähem vigu kui esimesel korral, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
+      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid on teekond küll {{g4}}, kuid seal on lihtsam joosta, mistõttu jõuab jooksja mõnikord kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad mõned lapsed pärast paari pereõhtut vähem vigu kui esimesel korral, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
       "gaps": [
         {
           "id": "g3",
@@ -109,8 +109,8 @@
           ],
           "options": [
             "lühem",
-            "pikem",
             "tasasem",
+            "pikem",
             "sirgem"
           ],
           "explanation": {
@@ -129,9 +129,9 @@
             "loevad"
           ],
           "options": [
+            "loevad",
             "kannavad",
             "peidavad",
-            "loevad",
             "värvivad"
           ],
           "explanation": {
@@ -178,9 +178,9 @@
           ],
           "options": [
             "vältima",
-            "jagama",
             "keelama",
-            "kartma"
+            "kartma",
+            "jagama"
           ],
           "explanation": {
             "et": "Juhiseid jagama = juhiseid andma. Järgmine lause kirjeldab juhendamist enne starti (kümne minutiga selgitatakse …). Vältima, keelama ja kartma on sellega vastuolus. Hakkama + ma-tegevusnimi: hakkas jagama.",
@@ -199,8 +199,8 @@
           ],
           "options": [
             "vastase",
-            "kohtuniku",
             "saatja",
+            "kohtuniku",
             "pealtvaataja"
           ],
           "explanation": {
@@ -226,9 +226,9 @@
           ],
           "options": [
             "puudub",
-            "osaleb",
             "töötab",
-            "kaebab"
+            "kaebab",
+            "osaleb"
           ],
           "explanation": {
             "et": "Pereõhtutel osalema tähendab neist osa võtma. Arv üle saja näitab osalejate arvu kasvu. Puuduma, töötama ja kaebama ei väljenda üritusest osavõttu.",
@@ -246,9 +246,9 @@
             "kasutada"
           ],
           "options": [
+            "kasutada",
             "kaotada",
             "osta",
-            "kasutada",
             "peita"
           ],
           "explanation": {

@@ -22,7 +22,7 @@
         "Vabatahtlikel võib olla tegutsemiseks mitu põhjust. {{g2}} Noorte puhul lisandub sageli veel üks põhjus: soov saada töökogemust, mida saab hiljem CV-sse kirjutada. Selline kogemus võib tööandjale näidata algatusvõimet ja meeskonnatöö oskust. Mõni tuleb vabatahtlikuks ka selleks, et leida uusi tuttavaid või proovida midagi, millega igapäevatöös kokku ei puutu.",
         "Vabatahtlik töö ei ole siiski ainult ühepoolne andmine. {{g3}} Regulaarne vabatahtlik tegevus võib pakkuda võimalust teistega kohtuda ja üksildust vähendada. {{g4}} Vabatahtlik töö annab neile põhjuse kodust välja minna ja tunda end taas vajalikuna.",
         "Organisatsioonide jaoks ei ole vabatahtlike kaasamine aga sugugi tasuta. {{g5}} Kui uus abiline jäetakse esimestel nädalatel omapäi, võib tal motivatsioon kaduda ning ta ei pruugi enam tagasi tulla. Seetõttu on paljud ühingud määranud vabatahtlike koordinaatori, kelle ülesanne on uusi inimesi juhendada ja nendega ühendust hoida. Hea koordinaator teab, milliseid ülesandeid keegi teha tahab, ja oskab õigel ajal tänada.",
-        "Kõik ei saa siiski pühenduda pikaajaliselt. Neile sobib lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
+        "Kõigil pole võimalik pikaajaliselt pühenduda. Sellistele inimestele sobib lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
         "Vabatahtlikku tööd korraldavate organisatsioonide esindajad loodavad, et riik ja omavalitsused hakkavad seda rohkem väärtustama. {{g8}} Vabatahtlikud saavad avalikke teenuseid täiendada, kuid nende panus ei asenda asutuste vastutust."
       ],
       "sentences": [
@@ -124,8 +124,8 @@
           "id": "g8",
           "answer": "x2",
           "explanation": {
-            "et": "„Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Aastaaruande kohta käiv lause ei selgita tunnustamise võimalusi ega loo vajalikku seost ühegi järgneva lausega.",
-            "ru": "«По их словам» относится к представителям организаций и продолжает тему признания. Предложение о годовом отчёте не объясняет способы признания и не образует необходимой связи ни с одной следующей фразой."
+            "et": "„Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Üle jääb lause kohustusliku praktika kohta: kohustuslik praktika ei ole vabatahtlik töö ja „sellise“ ei viita tekstis millelegi.",
+            "ru": "«По их словам» относится к представителям организаций и продолжает тему признания. Лишнее — предложение об обязательной практике: обязательная практика не является добровольной работой, а «sellise» ни к чему в тексте не отсылает."
           }
         }
       ]
@@ -142,7 +142,7 @@
     "id": "LicenseRef-EestiB2-Original"
   },
   "review": {
-    "status": "draft",
-    "note": "Proposed revision of previously validated AI-authored text; unsupported generalizations qualified. Independent linguistic and human review pending."
+    "status": "validated",
+    "note": "AI-authored original text; human linguistic review pending. Revised by GPT (2026-12-08) and Claude after independent audit (2026-12-09); status restored per CONTENT_SCHEMA step 4."
   }
 }

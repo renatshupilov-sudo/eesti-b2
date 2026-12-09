@@ -45,8 +45,8 @@
           "options": [
             "kokkuleppele",
             "koosolekule",
-            "järeldusele",
-            "vastuvõtule"
+            "vastuvõtule",
+            "järeldusele"
           ],
           "explanation": {
             "et": "Püsiühend „järeldusele jõudma“ väljendab andmete põhjal tekkinud arusaama; siin ei kirjeldata kokkulepet ega üritust.",
@@ -64,9 +64,9 @@
             "pöörduda"
           ],
           "options": [
-            "pöörduda",
             "loobuda",
             "keelduda",
+            "pöörduda",
             "sõltuda"
           ],
           "explanation": {
@@ -85,10 +85,10 @@
             "selgitada"
           ],
           "options": [
+            "selgitada",
             "jätta",
             "jagada",
-            "tõrjuda",
-            "selgitada"
+            "tõrjuda"
           ],
           "explanation": {
             "et": "Välja selgitama tähendab uurides teada saama. Välja jätma tähendab midagi kõrvale jätma, välja jagama midagi saajatele andma ning välja tõrjuma kedagi või midagi eemale suruma. Ükski neist ei väljenda abivajaduse tuvastamist.",
@@ -134,8 +134,8 @@
           ],
           "options": [
             "vastutust",
-            "tähelepanu",
             "kogemust",
+            "tähelepanu",
             "usaldust"
           ],
           "explanation": {
@@ -155,9 +155,9 @@
           ],
           "options": [
             "taotlema",
+            "avaldama",
             "arvutama",
-            "töötlema",
-            "avaldama"
+            "töötlema"
           ],
           "explanation": {
             "et": "Andmeid teistele avaldama tähendab neid teistele teatavaks tegema. Väljamõeldud näited võimaldavad seda vältida.",
@@ -181,10 +181,10 @@
             "toime"
           ],
           "options": [
-            "toime",
             "kaasa",
             "juurde",
-            "vastu"
+            "vastu",
+            "toime"
           ],
           "explanation": {
             "et": "„Millegagi toime tulema“ tähendab millegagi hakkama saama; jutt käib iseseisvast tegutsemisest.",
@@ -202,9 +202,9 @@
             "arendada"
           ],
           "options": [
+            "arendada",
             "kulutada",
             "avaldada",
-            "arendada",
             "hüvitada"
           ],
           "explanation": {
@@ -223,10 +223,10 @@
             "üle"
           ],
           "options": [
+            "üle",
             "mööda",
             "tagasi",
-            "eemale",
-            "üle"
+            "eemale"
           ],
           "explanation": {
             "et": "„Hirmust üle saama“ tähendab hirmu ületama; teised määrsõnad ei moodusta selles kontekstis sobivat ühendit.",
@@ -250,8 +250,8 @@
             "mistõttu"
           ],
           "options": [
-            "mistõttu",
             "otsekui",
+            "mistõttu",
             "kuni",
             "nagu"
           ],
@@ -273,8 +273,8 @@
           "options": [
             "vastu",
             "kaasa",
-            "arvesse",
-            "maha"
+            "maha",
+            "arvesse"
           ],
           "explanation": {
             "et": "„Arvesse võtma“ tähendab otsustamisel millegagi arvestama; sotsiaaltöötajate kogemusi kasutatakse järgmise etapi kavandamisel. „Kaasa võtma“ tähendab kedagi või midagi endaga kaasa viima, mitte otsustamisel arvestama. „Vastu võtma“ tähendab näiteks midagi saadut aktsepteerima, „maha võtma“ aga midagi eemaldama või vähendama; kumbki ei väljenda siin vajalikku tähendust.",
@@ -293,8 +293,8 @@
           ],
           "options": [
             "levimise",
-            "puudumise",
             "kasutamise",
+            "puudumise",
             "jagamise"
           ],
           "explanation": {
