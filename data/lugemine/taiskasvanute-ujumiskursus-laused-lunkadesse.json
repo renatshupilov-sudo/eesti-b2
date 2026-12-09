@@ -1,6 +1,6 @@
 {
   "id": "taiskasvanute-ujumiskursus-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Ujumise õppimine täiskasvanuna",
@@ -21,9 +21,9 @@
         "Ühe Eesti väikelinna spordikeskuses märgati, et täiskasvanutele mõeldud ujumiskursustele registreerub küll palju inimesi, kuid osa neist loobub juba enne esimest tundi. Treener Laura Kask otsustas uurida, miks see nii on. {{g1}} Vastustest selgus, et paljud kartsid sattuda sellisesse rühma, kus teised osalejad oskavad juba hästi ujuda.",
         "Laura muutis seetõttu kursuse korraldust. Varem oli esimene kohtumine alanud basseinis, nüüd aga kutsuti uued õppijad esmalt rahulikule vestlusele. {{g2}} Nende küsimuste põhjal sai treener selgitada, mida esimestes tundides harjutatakse.",
         "Õppetöö alguses keskenduti veega harjumisele. Mõnel osalejal oli raske isegi nägu vette panna, samal ajal kui teised tahtsid juba basseini ühest otsast teise ujuda. {{g3}} Nii said eri tasemega õppijad samas tunnis tegeleda endale sobivate harjutustega.",
-        "Esialgu mõõdeti õppijate edusamme selle järgi, mitu meetrit nad suutsid järjest läbida. Peagi märkas Laura, et selline näitaja ei kajasta kõiki olulisi muutusi. {{g4}} Seepärast hakati arvestama ka seda, kas inimene suudab vees rahulikult hingata ja vajaduse korral iseseisvalt puhata.",
+        "Esialgu mõõdeti õppijate edusamme selle järgi, mitu meetrit nad suutsid järjest läbida. Peagi märkas Laura, et selline näitaja ei kajasta kõiki olulisi muutusi. {{g4}} Seepärast hakati arvestama ka seda, kas inimene suudab vees rahulikult hingata ning vajaduse korral peatuda ja treenerilt abi paluda.",
         "Kursusel osales ka inimesi, kellel oli keeruline töö tõttu kindlal nädalapäeval kohale tulla. Puudutud tunni järel tundsid nad sageli, et on teistest maha jäänud. {{g5}} Selle võimaluse kasutamiseks tuli üksnes eelnevalt teada anda, millal osaleja saab trenni tulla.",
-        "Mõned õppijad soovisid harjutada ka väljaspool tunde. Treener pidas iseseisvat harjutamist kasulikuks, kuid rõhutas, et algajate puhul tuleb arvestada ohutusega. {{g6}} Sellises keskkonnas sai õppija korrata juba tuttavaid võtteid, ilma et ta oleks pidanud üksi oma võimeid proovile panema.",
+        "Mõned õppijad soovisid harjutada ka väljaspool tunde. Treener pidas iseseisvat harjutamist kasulikuks, kuid rõhutas, et algajate puhul tuleb arvestada ohutusega. {{g6}} Sellises keskkonnas sai õppija saatja juuresolekul korrata juba tuttavaid võtteid ja järgida treenerilt saadud juhiseid.",
         "Kursuse lõpus paluti õppijatel kirjeldada oma kogemust. Osa neist tõi esile parema enesetunde ja väiksema hirmu vee ees, teised nimetasid võimalust koos perega ujulas käia. {{g7}} See näitas, et kursuse mõju ei piirdu tingimata sporditulemusega.",
         "Laura sõnul ei saa ühe kursuse põhjal lubada, et sama õppemeetod sobib kõigile. Järgmiseks hooajaks plaanitakse kaasata rohkem erineva taustaga inimesi. {{g8}} Selle teabe abil loodetakse välja selgitada, millised takistused jäävad kursuse korralduse muutmisest hoolimata püsima. Eesmärk on muuta ujumise õppimine täiskasvanutele kättesaadavamaks, mitte seada kõigile ühesugust tulemusnõuet."
       ],
@@ -50,7 +50,7 @@
         },
         {
           "id": "x6",
-          "text": "Seetõttu soovitas ta algajatel kasutada harjutamiseks madalat basseiniosa ajal, mil vetelpäästja on kohal."
+          "text": "Seetõttu soovitas ta algajatel harjutada koos ujumisoskusega saatjaga madalas basseiniosas, kus on kohal vetelpäästja."
         },
         {
           "id": "x7",
@@ -70,56 +70,56 @@
           "id": "g1",
           "answer": "x3",
           "explanation": {
-            "et": "Lause C kirjeldab küsimustiku saatmist just neile, kelle loobumise põhjuseid Laura uurib. Järgmine „Vastustest“ viitab küsimustiku vastustele.",
-            "ru": "Предложение C описывает рассылку анкеты тем, причины отказа которых изучает Лаура. Следующее «из ответов» отсылает к ответам на анкету."
+            "et": "Lause kirjeldab küsimustiku saatmist just neile, kelle loobumise põhjuseid Laura uurib. Järgmine „Vastustest“ viitab küsimustiku vastustele.",
+            "ru": "Предложение описывает рассылку анкеты тем, причины отказа которых изучает Лаура. Следующее «из ответов» отсылает к ответам на анкету."
           }
         },
         {
           "id": "g2",
           "answer": "x2",
           "explanation": {
-            "et": "Lause B nimetab vestlusel esitatud küsimuste teemad. Järgmine „Nende küsimuste põhjal“ viitab riietuse, sügavuse ja harjutuste kohta esitatud küsimustele.",
-            "ru": "Предложение B называет темы вопросов на беседе. Следующее «на основании этих вопросов» отсылает к вопросам об одежде, глубине и упражнениях."
+            "et": "Lause nimetab vestlusel esitatud küsimuste teemad. Järgmine „Nende küsimuste põhjal“ viitab riietuse, sügavuse ja harjutuste kohta esitatud küsimustele.",
+            "ru": "Предложение называет темы вопросов на беседе. Следующее «на основании этих вопросов» отсылает к вопросам об одежде, глубине и упражнениях."
           }
         },
         {
           "id": "g3",
           "answer": "x8",
           "explanation": {
-            "et": "Lause H lahendab erineva tasemega õppijate probleemi harjutusala jagamisega. Järgmine „Nii“ selgitab, miks saavad nad teha erinevaid harjutusi samas tunnis.",
-            "ru": "Предложение H решает проблему разных уровней разделением зоны занятий. Следующее «таким образом» объясняет, почему учащиеся выполняют разные упражнения на одном уроке."
+            "et": "Lause lahendab erineva tasemega õppijate probleemi harjutusala jagamisega. Järgmine „Nii“ selgitab, miks saavad nad teha erinevaid harjutusi samas tunnis.",
+            "ru": "Предложение решает проблему разных уровней разделением зоны занятий. Следующее «таким образом» объясняет, почему учащиеся выполняют разные упражнения на одном уроке."
           }
         },
         {
           "id": "g4",
           "answer": "x1",
           "explanation": {
-            "et": "Lause A toob näite edusammust, mida meetrites mõõtmine ei näita: kindlustunne suureneb, vahemaa ei muutu. Järgnev „Seepärast“ põhjendab täiendavate oskuste hindamist.",
-            "ru": "Предложение A приводит пример прогресса, который не отражается в метрах: уверенность растёт, расстояние не меняется. Следующее «поэтому» обосновывает оценку дополнительных навыков."
+            "et": "Lause toob näite edusammust, mida meetrites mõõtmine ei näita: kindlustunne suureneb, vahemaa ei muutu. Järgnev „Seepärast“ põhjendab täiendavate oskuste hindamist.",
+            "ru": "Предложение приводит пример прогресса, который не отражается в метрах: уверенность растёт, расстояние не меняется. Следующее «поэтому» обосновывает оценку дополнительных навыков."
           }
         },
         {
           "id": "g5",
           "answer": "x4",
           "explanation": {
-            "et": "Lause D pakub puudutud tunni asendamise võimalust. Järgmine „Selle võimaluse kasutamiseks“ viitab teise rühmaga tunnis osalemisele.",
-            "ru": "Предложение D предлагает отработать пропущенное занятие с другой группой. Следующее «для использования этой возможности» отсылает к посещению другой группы."
+            "et": "Lause pakub puudutud tunni asendamise võimalust. Järgmine „Selle võimaluse kasutamiseks“ viitab teise rühmaga tunnis osalemisele.",
+            "ru": "Предложение предлагает отработать пропущенное занятие с другой группой. Следующее «для использования этой возможности» отсылает к посещению другой группы."
           }
         },
         {
           "id": "g6",
           "answer": "x6",
           "explanation": {
-            "et": "Lause F täpsustab iseseisva harjutamise ohutuid tingimusi: madal vesi ja vetelpäästja kohalolek. „Sellises keskkonnas“ viitab nendele tingimustele.",
-            "ru": "Предложение F уточняет безопасные условия самостоятельной практики: мелкая вода и присутствие спасателя. «В такой обстановке» отсылает к этим условиям."
+            "et": "Lause kirjeldab treeneri soovitatud harjutamiskeskkonda: madal vesi, ujumisoskusega saatja ja vetelpääste. Järgnev „Sellises keskkonnas“ viitab neile tingimustele; vetelpäästja olemasolu üksi ei tähenda, et algaja võiks üksi harjutada.",
+            "ru": "Предложение описывает рекомендованные тренером условия: мелкая вода, умеющий плавать сопровождающий и присутствие спасателей. «В такой обстановке» отсылает к этим условиям. Одного присутствия спасателя недостаточно, чтобы новичок мог тренироваться в одиночку."
           }
         },
         {
           "id": "g7",
           "answer": "x7",
           "explanation": {
-            "et": "Lause G lisab tagasisidele konkreetse näite muutusest väljaspool ujulat. Järgnev „See näitas“ üldistab kursuse mõju igapäevaelule.",
-            "ru": "Предложение G добавляет конкретный пример изменения вне бассейна. Следующее «это показало» обобщает влияние курса на повседневную жизнь."
+            "et": "Lause lisab tagasisidele konkreetse näite muutusest väljaspool ujulat. Järgnev „See näitas“ üldistab kursuse mõju igapäevaelule.",
+            "ru": "Предложение добавляет конкретный пример изменения вне бассейна. Следующее «это показало» обобщает влияние курса на повседневную жизнь."
           }
         },
         {

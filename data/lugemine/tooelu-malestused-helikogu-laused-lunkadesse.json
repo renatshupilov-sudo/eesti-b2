@@ -1,6 +1,6 @@
 {
   "id": "tooelu-malestused-helikogu-laused-lunkadesse",
-  "version": 2,
+  "version": 3,
   "type": "sentence-bank",
   "title": {
     "et": "Tööelu mälestused helikogus",
@@ -19,18 +19,18 @@
       "id": "t1",
       "paragraphs": [
         "Ühe väikelinna kultuurikeskus otsustas koguda kohalike elanike mälestusi kunagistest töökohtadest. Korraldaja Helen soovis, et valmiv helikogu ei piirduks ettevõtete juhtide jutustustega. {{g1}} Nii jõudis vestlejate hulka näiteks endine pagar, kes ei olnud varem ühelgi avalikul üritusel oma tööst rääkinud.",
-        "Esimest vestlust salvestati keskuse fuajees. Alles hiljem, kõrvaklappidega materjali kuulates, sai Helen aru, kui sageli oli ukse avanemise heli jutustaja hääle summutanud. {{g2}} Järgmisel kohtumisel oli kõne juba hästi kuuldav, kuigi kasutati täpselt sama tehnikat.",
-        "Vestlejad meenutasid sageli asju, mille tähendus oli noorematele kuulajatele võõras. Üks mees rääkis näiteks tööpäeva alguses kasutatud märguannetest, kuid ei osanud arvata, et neid tuleks selgitada. {{g3}} Saadud vastuste põhjal sai hiljem avaldamiseks lisada lühikesi märkusi, ilma et oleks tulnud jutustaja enda sõnu ümber teha.",
+        "Esimest vestlust salvestati keskuse fuajees. Alles hiljem, kõrvaklappidega materjali kuulates, sai Helen aru, kui sageli oli ukse avanemise heli jutustaja hääle summutanud. {{g2}} Seal oli kõne juba hästi kuuldav, kuigi kasutati täpselt sama tehnikat.",
+        "Vestlejad meenutasid sageli asju, mille tähendus oli noorematele kuulajatele võõras. Üks mees rääkis näiteks tööpäeva alguses kasutatud märguannetest, kuid ei osanud arvata, et neid tuleks selgitada. {{g3}} Saadud vastuste põhjal sai hiljem salvestiste juurde lisada lühikesi selgitusi, ilma et oleks tulnud jutustaja enda sõnu ümber teha.",
         "Üks naine soovis kohtumise katkestada, kui jutt jõudis kunagise tööõnnetuseni. Helen ei hakanud teda veenma, vaid lõpetas selleks päevaks salvestamise. {{g4}} Vahepeal oli naisel olnud võimalik rahulikult otsustada, millest ta soovib siiski rääkida.",
         "Kui materjali hakati avaldamiseks ette valmistama, tuli otsustada, kuidas aidata kuulajal pikki vestlusi kasutada. Tunniajases jutustuses võis ühe teema leidmiseks kuluda palju aega. {{g5}} Nii sai huviline minna otse teda huvitava osa algusesse, ilma et oleks pidanud ülejäänud juttu kuulama.",
         "Projekti tutvustamiseks kutsuti kohalikud elanikud ühisele kuulamisõhtule. Korraldajad olid valinud katkendid, mis kirjeldasid sarnaseid töösituatsioone eri aastakümnetel. {{g6}} Ootamatu erinevus tekitas arutelu selle üle, kuidas oli muutunud töötaja võimalus oma tööpäeva korraldada.",
         "Kuulamisõhtu järel pakkusid mitu inimest, et nad võiksid keskusele saata ka vanu tööriistu. Keskusel ei olnud aga sobivaid hoiutingimusi suuremate esemete jaoks. {{g7}} Sellisel kujul sai esemete välimuse ja kasutusviisi kohta teavet säilitada, ilma et oleks olnud vaja uut hoidlat rajada.",
-        "Esialgu oli kavas panna projektile kindel lõpptähtaeg. Avaliku tutvustuse järel hakkasid aga ühendust võtma inimesed, kes polnud algsest üleskutsest kuulnud. {{g8}} Edaspidi sai helikogu seetõttu täiendada ka pärast esimese kogumisvooru ametlikku lõppu."
+        "Esialgu oli kavas panna projektile kindel lõpptähtaeg. Avaliku tutvustuse järel hakkasid aga ühendust võtma inimesed, kes polnud algsest üleskutsest kuulnud. {{g8}} Nii sai helikogu täiendada ka pärast esimese kogumisvooru ametlikku lõppu."
       ],
       "sentences": [
         {
           "id": "x1",
-          "text": "Materjal jagati teemade kaupa osadeks ning iga osa juurde märgiti vastav minut ja sekund."
+          "text": "Materjal jagati teemade kaupa osadeks ning iga osa algusaeg märgiti minutites ja sekundites."
         },
         {
           "id": "x2",
@@ -54,7 +54,7 @@
         },
         {
           "id": "x7",
-          "text": "Pärast seda viidi järgmine intervjuu üle majas asuvasse väikesesse kõrvalruumi."
+          "text": "Pärast seda korraldati järgmine intervjuu majas asuvas väikeses kõrvalruumis."
         },
         {
           "id": "x8",
@@ -78,7 +78,7 @@
           "id": "g2",
           "answer": "x7",
           "explanation": {
-            "et": "Ukse müra rikkus esimese salvestuse. Ruumi vahetamine seletab järgmise kohtumise paremat heli sama tehnikaga; seos põhineb põhjusel ja tagajärjel.",
+            "et": "Ukse müra häiris esimest salvestust. Vaiksemasse ruumi kolimine selgitab, miks järgmine salvestis oli sama tehnikaga paremini kuuldav.",
             "ru": "Шум двери мешал первой записи. Перенос в другую комнату объясняет улучшение звука при той же технике; связь причинно-следственная."
           }
         },
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x9",
           "explanation": {
-            "et": "Pärast tutvustust ilmuvad uued huvilised, mistõttu loobutakse jäigast tähtajast. Järgnev lause kirjeldab otsuse tulemust. Üle jääb D (x4): suvised väljasõidud sobivad tööelu teemaga, kuid ei selgita ühtegi kirjeldatud otsust, muutust ega järgnevat viidet.",
-            "ru": "После презентации появляются новые участники, поэтому от жёсткого срока отказываются. Далее описан результат решения. Лишнее D (x4): летние поездки подходят к теме трудовой жизни, но не объясняют ни одно из описанных решений, изменений или последующих отсылок."
+            "et": "Pärast tutvustust ilmuvad uued huvilised, mistõttu loobutakse jäigast tähtajast. Järgnev lause kirjeldab otsuse tulemust. Üle jääb lause suviste väljasõitude kohta: suvised väljasõidud sobivad tööelu teemaga, kuid ei selgita ühtegi kirjeldatud otsust, muutust ega järgnevat viidet.",
+            "ru": "После презентации появляются новые участники, поэтому от жёсткого срока отказываются. Далее описан результат решения. Лишнее предложение о летних поездках: летние поездки подходят к теме трудовой жизни, но не объясняют ни одно из описанных решений, изменений или последующих отсылок."
           }
         }
       ]

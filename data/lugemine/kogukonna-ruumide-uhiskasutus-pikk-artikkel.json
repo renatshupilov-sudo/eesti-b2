@@ -1,6 +1,6 @@
 {
   "id": "kogukonna-ruumide-uhiskasutus-pikk-artikkel",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Kuidas jagada kogukonna ruume?",
@@ -19,10 +19,10 @@
     "paragraphs": [
       "Kui ühe väikelinna endine postkontor tühjaks jäi, tekkis kohalikel elanikel mõte muuta hoone ühiskasutatavaks majaks. Esialgu nähti selles võimalust pakkuda ruume huviringidele, nõustajatele ja väikestele ühendustele, kellel polnud oma kooskäimiskohta. Linnavalitsus oli valmis hoonet viieks aastaks kasutusse andma, kuid tingimuseks seati, et igapäevase korralduse eest vastutab kohalik organisatsioon. Projekti eestvedaja Kadi rõhutas, et eesmärk ei ole avada lihtsalt uut kultuurikeskust. Sooviti luua koht, kus eri vanuses ja erinevate huvidega inimesed saaksid ruume kasutada ka siis, kui neil pole võimalik pikaajalist rendilepingut sõlmida.",
       "Enne ruumide remonti küsiti elanike arvamust. Veebiküsitluses nimetati kõige sagedamini vaikset töökohta, laste tegevusi ja võimalust korraldada väiksemaid koosolekuid. Avalikul arutelul selgus aga, et inimesed mõistsid sõna „ühiskasutus“ erinevalt. Mõned soovisid, et iga ühendus saaks endale kindla toa, teised pidasid olulisemaks ruumide paindlikku jagamist. Kadi töörühm otsustas esialgu mitte määrata ruume ühelegi organisatsioonile alaliselt. Selle asemel koostati nädalaplaan, kuhu sai tegevusi lisada ning vajaduse korral ka muuta. Nii loodeti vältida olukorda, kus osa ruume seisab suurema osa ajast kasutamata.",
-      "Esimesed kuud näitasid, et graafiku koostamine ei lahendanud kõiki probleeme. Üks käsitööring vajas suuri laudu, mida tuli pärast kohtumist ruumi tagastamiseks kokku panna. Samal õhtul toimuv keelekursus eelistas aga paigutust, kus osalejad istusid väikestes rühmades. Alguses kulus ümberkorraldustele rohkem aega, kui korraldajad olid arvestanud. Seetõttu hakati iga tegevuse broneeringu juurde lisama infot mööbli paigutuse ja vajaliku ettevalmistuse kohta. Samuti lepiti kokku, et ruum peab olema järgmise rühma alguseks korras. Muudatus ei vähendanud kohtumiste arvu, kuid muutis nende vahetumise sujuvamaks.",
+      "Esimesed kuud näitasid, et graafiku koostamine ei lahendanud kõiki probleeme. Üks käsitööring vajas suuri laudu, mida tuli pärast kohtumist kokku panna, et järgmine rühm saaks ruumi teisiti kasutada. Samal õhtul toimuv keelekursus eelistas aga paigutust, kus osalejad istusid väikestes rühmades. Alguses kulus ümberkorraldustele rohkem aega, kui korraldajad olid arvestanud. Seetõttu hakati iga tegevuse broneeringu juurde lisama infot mööbli paigutuse ja vajaliku ettevalmistuse kohta. Samuti lepiti kokku, et ruum peab olema järgmise rühma alguseks korras. Muudatus ei vähendanud kohtumiste arvu, kuid muutis nende vahetumise sujuvamaks.",
       "Hoone kasutamisel kerkis esile ka küsimus, kes peaks kandma kulud. Linn tasus suurema remondi eest, kuid igapäevased väljaminekud, näiteks koristusvahendid, elekter ja väikesed parandustööd, jäid korraldava organisatsiooni kanda. Esialgu kaaluti kõigilt kasutajatelt võrdse kuutasu küsimist. Väiksemad ühendused juhtisid tähelepanu sellele, et nende tegevus toimub vaid paar korda kuus ning nende eelarve on piiratud. Töörühm otsustas tasu siduda kasutamise sageduse ja ruumi vajadustega. Lisaks lepiti kokku, et mõned avalikud üritused on tasuta ning nende korraldamise kulud kaetakse annetustest ja projektitoetustest. Korraldajad möönsid, et selline süsteem nõuab rohkem arvestamist, kuid hoiab ruumid kättesaadavana ka väiksema eelarvega rühmadele.",
       "Mõne aja pärast selgus, et kõige keerulisem ei ole siiski raha ega mööbli jagamine, vaid vastutuse piiritlemine. Kui ühel õhtul jäi välisuks lukustamata, eeldas järgmine kasutaja, et eelmine rühm pidi selle sulgema. Keegi ei teadnud täpselt, kelle ülesanne oli kontrollida aknaid ja lülitada välja valgustus. Selle lahendamiseks määrati igale broneeringule kontaktisik, kes sai enne lahkumist lühikese kontrollnimekirja. Hoone üldise seisukorra jälgimine jäi siiski koordinaatorile. Kadi sõnul ei tähendanud see, et iga kasutaja peaks vastutama kogu maja eest, vaid et ühise vara hoidmine algab väikestest kokkulepetest.",
-      "Aasta lõpus hinnati projekti mõju. Külastajate arv oli kasvanud, kuid korraldajad ei pidanud seda ainsaks edukuse mõõdupuuks. Oluliseks peeti ka seda, et kaks varem omavahel suhtlemata ühendust olid hakanud ühiseid ettevõtmisi korraldama. Samas näitas tagasiside, et õhtustel aegadel oli ruume raske saada ning osa inimesi ei teadnud, kuidas broneeringut teha. Töörühm ei soovinud seetõttu kohe hoonet laiendada. Esmalt muudeti broneerimisjuhend lihtsamaks ja katsetati kord kuus hilisemat lahtiolekuaega. Alles pärast nende muudatuste mõju hindamist plaaniti otsustada, kas lisaruume on tegelikult vaja.",
+      "Aasta lõpus hinnati projekti mõju. Külastajate arv oli kasvanud, kuid korraldajad ei pidanud seda ainsaks edukuse mõõdupuuks. Oluliseks peeti ka seda, et kaks varem omavahel suhtlemata ühendust olid hakanud ühiseid ettevõtmisi korraldama. Samas näitas tagasiside, et õhtustel aegadel oli ruume raske saada ning osa inimesi ei teadnud, kuidas broneeringut teha. Töörühm ei soovinud seetõttu kohe hoonet laiendada. Esmalt lihtsustati broneerimisjuhendit ja katsetati kord kuus hilisemat lahtiolekuaega. Alles pärast nende muudatuste mõju hindamist plaaniti otsustada, kas lisaruume on tegelikult vaja.",
       "Kogukonnamaja kogemus näitas, et ühise ruumi loomine ei piirdu hoone üleandmise ega remondiga. Kasutajate vajadused muutuvad ning korraldus peab nendega kohanema, kuid reeglid peavad jääma arusaadavaks. Paindlikkus ei tähenda, et vastutus võiks hajuda või kulud jääda kellegi teise kanda. Samuti ei taga suur külastajate arv iseenesest seda, et kõik huvilised pääsevad tegevustes osalema. Kadi hinnangul on kõige olulisem hoida tasakaalu lihtsate kokkulepete, läbipaistva kulude jaotuse ja võimaluse vahel oma vajadustest teada anda. Nii saab ühiskasutatavast majast kujuneda püsiv kohtumispaik, mitte üksnes lühiajaline projekt."
     ]
   },
@@ -69,8 +69,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: nädalaplaani eesmärk oli vältida olukorda, kus ruumid seisavad suurema osa ajast kasutamata. Linnavalitsuse keeldu ega ühenduste suutmatust aegu kokku leppida tekst ei maini.",
-        "ru": "Абзац 2: недельное расписание должно было предотвратить ситуацию, когда помещения большую часть времени пустуют. Запрет города или неспособность объединений договориться в тексте не упоминаются."
+        "et": "Lõik 2: nädalaplaan pidi vältima ruumide tühjalt seismist. Otsuse tegi töörühm, mitte linnavalitsus. Eri soovid tulid avalikul arutelul esile, kuid tekst ei väida, et ühendused ei suutnud tegevusaegu kokku leppida.",
+        "ru": "Абзац 2: недельное расписание должно было уменьшить простои помещений. Решение принимала рабочая группа, а не муниципалитет. На обсуждении выявились разные пожелания, но текст не утверждает, что объединения не могли согласовать время занятий."
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 4: paar korda kuus tegutsevad väiksemad ühendused ei saanud kanda sama suurt tasu kui sagedased kasutajad. Tasu kohandati, et ruumid jääksid neile kättesaadavaks.",
-        "ru": "Абзац 4: небольшие объединения, встречающиеся пару раз в месяц, не могли платить столько же, сколько частые пользователи. Размер платы изменили, чтобы помещение оставалось для них доступным."
+        "et": "Lõik 4: väiksemad ühendused tõid esile harvema kasutuse ja piiratud eelarve. Kohandatud tasu aitas ruume neile kättesaadavana hoida. Eelisbroneerimist ei mainita ning suurema remondi eest tasus linn.",
+        "ru": "Абзац 4: небольшие объединения указали на редкое использование помещений и ограниченный бюджет. Дифференцированная плата позволяла сохранить доступность. Приоритетное бронирование не упоминается, а капитальный ремонт оплатил муниципалитет."
       }
     },
     {
@@ -138,8 +138,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 5: kontaktisikule anti lahkumise kontrollnimekiri, üldise seisukorra jälgimine jäi koordinaatorile. Seega täpsustati vastutuse piire, mitte ei pandud kogu maja iga kasutaja õlule.",
-        "ru": "Абзац 5: контактному лицу дали контрольный список, а общее состояние здания осталось обязанностью координатора. Уточнили границы ответственности, а не возложили всё здание на каждого пользователя."
+        "et": "Lõik 5: kasutajatele polnud selge, kes peab ukse lukustama. Kontaktisik vastutas edaspidi lahkumistoimingute eest ja üldise seisukorra jälgimine jäi koordinaatorile. Tekst ei ütle, et koordinaator kontrollis ruume pärast iga kohtumist või et temalt võeti senine ülesanne ära.",
+        "ru": "Абзац 5: пользователи не знали, кто должен запереть дверь. Контактное лицо стало отвечать за действия при уходе, а координатор сохранил контроль общего состояния здания. Текст не говорит, что координатор проверял помещения после каждой встречи или что его прежнюю обязанность отменили."
       }
     },
     {
@@ -161,8 +161,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 6: esmalt lihtsustati broneerimisjuhendit ja katsetati hilisemat lahtiolekuaega. Lisaruume kaaluti alles pärast nende muudatuste mõju hindamist.",
-        "ru": "Абзац 6: сначала упростили инструкцию бронирования и проверили более поздние часы работы. Дополнительные помещения собирались обсуждать после оценки этих изменений."
+        "et": "Lõik 6: esmalt lihtsustati broneerimist ja katsetati hilisemat lahtiolekuaega. Alles seejärel plaaniti hinnata lisaruumide vajadust. Tagasisides ei soovitud suuremat ruumi ning linnavalitsuse keeldumist ei mainita.",
+        "ru": "Абзац 6: сначала упростили бронирование и испытали более позднее время работы. Только после этого собирались оценить необходимость дополнительных помещений. В отзывах не просили более просторную комнату, и отказ муниципалитета не упоминается."
       }
     },
     {

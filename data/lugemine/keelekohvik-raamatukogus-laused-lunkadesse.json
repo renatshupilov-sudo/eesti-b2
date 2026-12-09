@@ -1,6 +1,6 @@
 {
   "id": "keelekohvik-raamatukogus-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Keelekohvik väikelinna raamatukogus",
@@ -32,7 +32,7 @@
     {
       "id": "t1",
       "paragraphs": [
-        "Ühe Ida-Virumaa väikelinna raamatukogus alustas eelmisel sügisel keelekohvik, kus eesti keelt õppivad täiskasvanud saavad regulaarselt vestelda emakeelsete kõnelejatega. {{g1}} Raamatukoguhoidja Anu sõnul puudus neil just võimalus kasutada keelt igapäevases ja pingevabas olukorras. Tema sõnul oli kursustel rõhk grammatikal ja kirjutamisel ning rääkimiseks jäi tundides vähe aega.",
+        "Ühe Ida-Virumaa väikelinna raamatukogus alustas eelmisel sügisel keelekohvik, kus eesti keelt õppivad täiskasvanud saavad regulaarselt vestelda emakeelsete kõnelejatega. {{g1}} Raamatukoguhoidja Anu sõnul puudus neil just võimalus kasutada keelt igapäevases ja pingevabas olukorras. Kursustel oli tema hinnangul rõhk grammatikal ja kirjutamisel ning rääkimiseks jäi tundides vähe aega.",
         "Esimesele kohtumisele tuli kaksteist õppijat, kuid ainult kaks eesti keelt emakeelena kõnelevat vabatahtlikku. {{g2}} Anu kirjutas üleskutse kohalikku lehte ja rääkis ideest ka gümnaasiumi õpetajatega, kelle kaudu leiti veel kuus vabatahtlikku. Nende seas oli nii pensionäre kui ka abituriente.",
         "{{g3}} Mõned parandasid iga viga, teised ei julgenud üldse sekkuda. Seepärast lepiti kokku lihtsad reeglid: vestlus peab jätkuma ka siis, kui keegi eksib, ja parandada võib alles siis, kui mõte on lõpuni öeldud.",
         "Iga kohtumise jaoks valitakse teema, näiteks perearsti juures käimine või korteri üürimine. {{g4}} Nii jõuavad osalejad sõnavarani, mida nad päriselus kõige rohkem vajavad. Laudadel on kaardid mõne abistava küsimusega, et vestlus kergemini käima läheks.",
@@ -84,8 +84,8 @@
           "id": "g1",
           "answer": "x2",
           "explanation": {
-            "et": "„Neil“ järgmises lauses viitab lugejatele, kes kartsid rääkida; lause selgitab, kust idee tuli.",
-            "ru": "«Neil» в следующем предложении — это читатели, которые боялись говорить; предложение объясняет, откуда пришла идея."
+            "et": "„Neil“ viitab lugejatele, kes olid kursuse lõpetanud, kuid kartsid rääkida. Lause tee ja küpsiste kohta ei selgita nende keelepraktika vajadust.",
+            "ru": "«Neil» относится к читателям, которые окончили курс, но боялись говорить. Предложение о чае и печенье не объясняет их потребность в языковой практике."
           }
         },
         {
@@ -93,7 +93,7 @@
           "answer": "x7",
           "explanation": {
             "et": "Eelnev lause annab arvud (12 õppijat, 2 vabatahtlikku), järgmine kirjeldab, kuidas lisa leiti.",
-            "ru": "Предыдущее предложение даёт цифры (12 учащихся, 2 волонтёра), следующее — как нашли ещё."
+            "ru": "В предыдущем предложении указано число участников: 12 учащихся и 2 волонтёра. Далее объясняется, как нашли дополнительных собеседников."
           }
         },
         {
@@ -133,7 +133,7 @@
           "answer": "x4",
           "explanation": {
             "et": "Lause täpsustab, mida tähendab, et ruum jäi kitsaks; kahe kohtumise korraldamine nädalas lahendab just selle mure.",
-            "ru": "Предложение уточняет, что значит «стало тесно»; две встречи в неделю решают именно эту проблему."
+            "ru": "Предложение поясняет, в чём состояла теснота: не все могли высказаться. Две встречи в неделю позволяют уменьшить размер групп."
           }
         },
         {

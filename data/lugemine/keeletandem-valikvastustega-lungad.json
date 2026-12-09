@@ -1,6 +1,6 @@
 {
   "id": "keeletandem-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Keeletandemid raamatukogus",
@@ -31,7 +31,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühes Tartu raamatukogus käivitus sügisel keeletandemite programm, mille eesmärk on viia kokku inimesi, kes soovivad teineteiselt keelt {{g1}}. Eesti keele õppija kohtub kord nädalas eestlasega, kes omakorda tahab harjutada mõnda võõrkeelt. Kohtumised on vestlused: pool ajast {{g2}} eesti keeles, teine pool keeles, mida eestlane ise õpib. Osalejate seas on nii üliõpilasi ja välismaalt tööle tulnud spetsialiste kui ka pensionäre, kes tahavad oma vene või saksa keele oskust värskendada.",
+      "text": "Ühes Tartu raamatukogus käivitus sügisel keeletandemite programm, mille eesmärk on viia kokku inimesi, kes soovivad teineteiselt keelt {{g1}}. Eesti keele õppija kohtub kord nädalas eesti keelt emakeelena kõneleva inimesega, kes omakorda tahab harjutada mõnda võõrkeelt. Kohtumised on vestlused: pool ajast {{g2}} eesti keeles, teine pool keeles, mida vestluspartner ise õpib. Osalejate seas on nii üliõpilasi ja välismaalt tööle tulnud spetsialiste kui ka pensionäre, kes tahavad oma vene või saksa keele oskust värskendada.",
       "gaps": [
         {
           "id": "g1",
@@ -114,8 +114,8 @@
             "tavalisest"
           ],
           "explanation": {
-            "et": "Meenutama (= sarnanema) võtab osastava sihitise, täiend ühildub nimisõnaga: meenutab tavalist keeletundi, ei meenuta tavalist keeletundi.",
-            "ru": "Meenutama (напоминать) требует партитива, определение согласуется: (ei) meenuta tavalist keeletundi."
+            "et": "Eitavas lauses on sihitis osastavas: ei meenuta keeletundi. Omadussõnaline täiend ühildub nimisõnaga käändes ja arvus, seega tavalist keeletundi. Tavaline on nimetav, tavalise omastav ja tavalisest seestütlev.",
+            "ru": "При отрицании дополнение стоит в партитиве: ei meenuta keeletundi. Прилагательное согласуется с существительным в падеже и числе: tavalist keeletundi. Tavaline — именительный, tavalise — родительный, tavalisest — элатив."
           },
           "references": [
             {
@@ -148,7 +148,7 @@
     },
     {
       "id": "p3",
-      "text": "Kõik ei läinud kohe libedalt. Esimestel kohtumistel valitses sageli {{g6}} vaikus, sest partnerid ei teadnud, millest rääkida, ja tundsid end ebamugavalt. Seepärast koostas Kaja {{g7}} teemade loendi, millest paarid said endale sobiva teema valida. Hiljem vajati seda loendit üha {{g8}}, sest vestlus hakkas iseenesest jooksma ja jutuainet leidus ka ilma selleta. Mõni paar hakkas kohtuma hoopis kohvikus või jalutuskäigul linnas.",
+      "text": "Kõik ei läinud kohe libedalt. Esimestel kohtumistel valitses sageli {{g6}} vaikus, sest partnerid ei teadnud, millest rääkida, ja tundsid end ebamugavalt. Seepärast koostas Kaja paaridele {{g7}} teemade loendi, millest partnerid said endale sobiva teema valida. Hiljem vajati seda loendit üha {{g8}}, sest vestlus hakkas iseenesest jooksma ja jutuainet leidus ka ilma selleta. Mõni paar hakkas kohtuma hoopis kohvikus või jalutuskäigul linnas.",
       "gaps": [
         {
           "id": "g6",
@@ -159,11 +159,11 @@
             "mõnus",
             "kohmetu",
             "hubane",
-            "rahulik"
+            "sundimatu"
           ],
           "explanation": {
-            "et": "Partnerid ei teadnud, millest rääkida, ja tundsid end ebamugavalt, seega oli vaikus kohmetu. Mõnus, hubane ja rahulik vaikus oleks sellega vastuolus.",
-            "ru": "Партнёры не знали, о чём говорить, и чувствовали себя неловко, поэтому молчание было неловким (kohmetu). Mõnus (приятное), hubane (уютное), rahulik (спокойное) этому противоречат."
+            "et": "Kohmetu vaikus sobib olukorda, kus partnerid ei tea, millest rääkida, ja tunnevad end ebamugavalt. Mõnus, hubane ja sundimatu kirjeldavad pingevabamat õhkkonda, mis ei vasta siin öeldule.",
+            "ru": "Kohmetu — неловкое молчание: партнёры не знают, о чём говорить, и чувствуют себя неуютно. Mõnus, hubane и sundimatu описывают непринуждённую атмосферу, не соответствующую этому контексту."
           },
           "references": [
             {
@@ -183,8 +183,8 @@
             "abile"
           ],
           "explanation": {
-            "et": "Abiks koostama = koostama abivahendina (saav kääne). Abis, abist ja abile ei anna siin tähendust „abivahendina“.",
-            "ru": "Abiks koostama — составить в помощь (транслатив). Abis, abist, abile здесь не дают значения «в помощь»."
+            "et": "Abiks on sõna abi saav kääne: loend koostati selleks, et paaridel oleks vestlust lihtsam alustada. Abis, abist ja abile ei väljenda siin eesmärki.",
+            "ru": "Abiks — форма транслатива слова abi: список составили в помощь парам, чтобы легче было начать разговор. Abis, abist и abile не выражают здесь цель."
           },
           "references": [
             {
@@ -288,14 +288,14 @@
             "liituvad"
           ],
           "options": [
-            "lisanduvad",
+            "loobuvad",
             "seonduvad",
             "liituvad",
             "kohtuvad"
           ],
           "explanation": {
-            "et": "Programmiga liituma (kaasaütlev) = selles osalema hakkama. Lisanduma nõuaks sisse- või alaleütlevat (lisanduvad programmi / programmile), mitte kaasaütlevat, seonduma millegagi on grammatiliselt võimalik, aga tähendab seotud olemist, mitte osalema hakkamist; programmiga kohtuma ei tähenda liitumist.",
-            "ru": "Liituma (millegagi) — присоединиться. Lisanduma требует иллатива (lisanduvad programmi), seonduma грамматически возможно, но значит «быть связанным», а не «присоединиться»; kohtuma (встречаться) не означает присоединения."
+            "et": "Programmiga liituma tähendab osalema hakkama. Loobuma tähendab millestki loobumist ja nõuab siin seestütlevat (programmist). Seonduma tähendab millegagi seotud olema, kohtuma aga kokku saama. Need ei väljenda siin programmiga ühinemist.",
+            "ru": "Programmiga liituma — начать участвовать, присоединиться к программе. Loobuma — отказаться от чего-либо, здесь требовалась бы форма элатива programmist. Seonduma — быть связанным, kohtuma — встречаться. Остальные варианты не выражают вступление в программу."
           },
           "references": [
             {

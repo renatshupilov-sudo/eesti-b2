@@ -1,6 +1,6 @@
 {
   "id": "toidu-paastmine-poes-valikvastustega-lungad",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Toidu säästmine kaupluses",
@@ -38,7 +38,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühe väikelinna toidupoe juhataja Anneli Saar märkas, et õhtuti jäi müümata üsna palju värskeid pagaritooteid. Järgmisel hommikul saabusid juba uued kaubad ning eelmise päeva leib ja sai tuli müügilt kõrvaldada. Anneli otsustas pöörata rohkem {{g1}} sellele, kui palju tooteid eri nädalapäevadel tegelikult ostetakse. Selgus, et tellimuste koostamisel lähtuti peamiselt {{g2}}, mis pärinesid eelmisest aastast. Vahepeal oli lähedal avatud teine kauplus ja klientide harjumused olid muutunud. Juhataja palus töötajatel hakata iga õhtu lõpus üles märkima müümata jäänud toodete kogust. Esimeste päevade tulemused ei olnud veel piisavad, et tellimusi kohe muuta. Anneli soovis koguda vähemalt kuu aja andmed, et vähendada juhuslike kõikumiste mõju. Alles seejärel kavatses ta {{g3}} uue tellimiskorra.",
+      "text": "Toidupoe juhataja Anneli Saar märkas, et õhtuti jäi müümata palju pagaritooteid. Ta otsustas pöörata rohkem {{g1}} sellele, kui palju tooteid eri nädalapäevadel ostetakse. Tellimuste koostamisel lähtuti peamiselt {{g2}}, mis pärinesid eelmisest aastast, kuigi klientide harjumused olid muutunud. Töötajad hakkasid iga õhtu lõpus üles märkima müümata toodete kogust. Anneli soovis koguda vähemalt kuu aja andmed, et vähendada juhuslike kõikumiste mõju. Alles seejärel kavatses ta {{g3}} uue tellimiskorra.",
       "gaps": [
         {
           "id": "g1",
@@ -46,8 +46,8 @@
             "tähelepanu"
           ],
           "options": [
-            "tähelepanu",
             "vastutust",
+            "tähelepanu",
             "tagasisidet",
             "ettepanekut"
           ],
@@ -66,9 +66,9 @@
           ],
           "options": [
             "andmetesse",
-            "andmetest",
             "andmetega",
-            "andmetele"
+            "andmetele",
+            "andmetest"
           ],
           "grammar": [
             "rektsioon"
@@ -84,9 +84,9 @@
             "kehtestada"
           ],
           "options": [
+            "kehtestada",
             "tühistada",
             "edastada",
-            "kehtestada",
             "loobuda"
           ],
           "grammar": [
@@ -101,7 +101,7 @@
     },
     {
       "id": "p2",
-      "text": "{{g4}} kogus kauplus nüüd täpsemat teavet, ei olnud võimalik kogu ülejääki vältida. Näiteks võis vihmase ilmaga klientide arv oodatust väiksemaks jääda. Kauplus sõlmis kohaliku heategevusühinguga lepingu, {{g5}} olid kirjas toidu üleandmise tingimused. Ühingu esindaja käis õhtuti kaubal järel, kuid mõnel päeval polnud vabatahtlikel võimalik õigeks ajaks kohale jõuda. Sellistel juhtudel tuli leida muu lahendus. Töötajatele anti juhised, kuidas hinnata toidu seisukorda ja millal tuleb toode müügilt eemaldada. Anneli rõhutas, et toidu säästmine ei tohi ohustada klientide tervist. Seepärast ei lubatud töötajatel aegunud kaupa omal algatusel {{g6}}. Kõik annetamiseks mõeldud tooted tuli enne üleandmist kontrollida vastavalt kokkulepitud nõuetele.",
+      "text": "{{g4}} kogus kauplus nüüd täpsemat teavet, ei olnud võimalik kogu ülejääki vältida. Kauplus sõlmis heategevusühinguga lepingu, {{g5}} olid kirjas toidu üleandmise tingimused. Töötajatele selgitati, kuidas hinnata toidu seisukorda. Töötajatel ei lubatud kontrollimata kaupa omal algatusel {{g6}}. Kõik annetamiseks mõeldud tooted tuli kontrollida toiduohutuse nõuete ja kokkulepitud korra järgi.",
       "gaps": [
         {
           "id": "g4",
@@ -111,15 +111,15 @@
           "options": [
             "Selleks et",
             "Niipea kui",
-            "Juhul kui",
-            "Kuigi"
+            "Kuigi",
+            "Kuna"
           ],
           "grammar": [
             "sidesonad"
           ],
           "explanation": {
-            "et": "Kuigi väljendab mööndust: täpsemast teabest hoolimata jäi ülejääke. Eesmärgi-, aja- ja tingimuslaused ei väljenda siin vajalikku vastandust.",
-            "ru": "Kuigi — хотя, уступка: несмотря на более точные сведения, остатки сохранялись. Союзы цели, времени и условия не передают нужного противопоставления."
+            "et": "Kuigi väljendab mööndust: täpsem teave ei kõrvaldanud ülejääke. Selleks et väljendab eesmärki, niipea kui aega ja kuna põhjust. Need ei väljenda siin vajalikku vastandust.",
+            "ru": "Kuigi — хотя: более точные сведения не устранили остатки. Selleks et обозначает цель, niipea kui — время, kuna — причину, а не уступку."
           }
         },
         {
@@ -165,7 +165,7 @@
     },
     {
       "id": "p3",
-      "text": "Järgmisena katsetati hinnasoodustusi. Varasema korra järgi märgiti odavam hind pakendile alles vahetult enne poe sulgemist. Selleks ajaks oli suurem osa klientidest juba ostud teinud. Just hilise soodustuse tõttu oli pakkumine seni paljudele märkamatuks jäänud. {{g7}} otsustati alustada allahindlust senisest varem. Mõni ostja hakkas aga tulema poodi ainult soodushinnaga toodete pärast. See ei olnud juhataja arvates iseenesest probleem, kuid kampaania mõju hindamisel tuli võtta {{g8}} ka tavahinnaga müüdavate toodete kogus. Anneli ei tahtnud teha järeldusi ainult ühe näitaja põhjal. Töötajatel paluti jälgida, kas varasem allahindlus aitab müümata kauba hulka vähendada, ilma et kauplus peaks selle tõttu rohkem toitu {{g9}}. Tulemusi võrreldi samade nädalapäevade varasemate näitajatega.",
+      "text": "Järgmisena katsetati hinnasoodustusi. Varem alandati hinda alles vahetult enne poe sulgemist, kui enamik kliente oli juba ostud teinud. {{g7}} otsustati alustada allahindlust varem. Kampaania mõju hindamisel tuli võtta {{g8}} ka tavahinnaga müüdavate toodete kogus. Töötajad jälgisid, kas allahindlus aitab ülejääki vähendada, ilma et kauplus peaks selle tõttu rohkem toitu {{g9}}. Tulemusi võrreldi samade nädalapäevade varasemate näitajatega.",
       "gaps": [
         {
           "id": "g7",
@@ -173,17 +173,17 @@
             "Seetõttu"
           ],
           "options": [
-            "Seevastu",
-            "Sellest hoolimata",
-            "Seetõttu",
-            "Vastupidi"
+            "Teisisõnu",
+            "Vastasel juhul",
+            "Näiteks",
+            "Seetõttu"
           ],
           "grammar": [
             "sidesonad"
           ],
           "explanation": {
-            "et": "Seetõttu väljendab põhjuslikku seost: hiline soodustus ei jõudnud paljude ostjateni, mistõttu alustati varem.",
-            "ru": "Seetõttu — поэтому: поздняя скидка не охватывала многих покупателей, вследствие чего её стали вводить раньше."
+            "et": "Seetõttu seob varasema allahindluse otsuse põhjusega: hilise soodustuse ajaks olid paljud ostud juba tehtud. Teisisõnu eeldaks sama mõtte ümbersõnastamist, vastasel juhul viitaks täitmata tingimusele ja näiteks juhataks sisse näite, mitte otsuse põhjuse.",
+            "ru": "Seetõttu — поэтому: к моменту поздней скидки многие покупки уже были сделаны, и скидку решили вводить раньше. Teisisõnu означает переформулировку, vastasel juhul — иначе, при невыполнении условия, näiteks вводит пример, а не причину решения."
           }
         },
         {
@@ -194,8 +194,8 @@
           "options": [
             "tagasi",
             "vastu",
-            "kasutusse",
-            "arvesse"
+            "arvesse",
+            "kasutusse"
           ],
           "grammar": [
             "pusiuhendid"
@@ -211,9 +211,9 @@
             "tellima"
           ],
           "options": [
-            "tellima",
             "tellida",
             "tellinud",
+            "tellima",
             "tellides"
           ],
           "grammar": [
@@ -228,7 +228,7 @@
     },
     {
       "id": "p4",
-      "text": "Kolme kuu pärast oli pagaritoodete ülejääk märgatavalt vähenenud. {{g10}} ei pidanud Anneli katset veel lõppenuks: jõulude ajal võis nõudlus taas muutuda. Samuti tuli kontrollida, kas uus töökorraldus sobib teistele kaubagruppidele. Näiteks puuviljade puhul võib kauba seisukord olla olulisem kui pakendile märgitud kuupäev. Juhataja soovitas töötajatel oma tähelepanekuid koosolekutel {{g11}}, et eri osakondade kogemustest oleks võimalik õppida. Ta ei soovinud kehtestada kõigile toodetele täpselt ühesuguseid reegleid. Pigem pidas ta oluliseks, et iga osakond oskaks oma tellimusi põhjendada ja vajaduse korral töökorraldust muuta. Kui katse tulemused püsivad ka järgmistel kuudel, loodab Anneli jagada kogemusi teiste kauplustega. Tema hinnangul ei seisne edu üksnes kulude kokkuhoius, vaid ka vastutustundliku käitumise {{g12}}.",
+      "text": "Kolme kuu pärast oli pagaritoodete ülejääk märgatavalt vähenenud. {{g10}} ei pidanud Anneli katset lõpetatuks: jõulude ajal võis nõudlus taas muutuda. Samuti tuli uurida, kas uus korraldus sobib teistele kaubagruppidele. Juhataja soovitas töötajatel oma tähelepanekuid koosolekutel {{g11}}, et osakonnad saaksid üksteise kogemustest õppida. Ta ei soovinud kehtestada kõigile toodetele ühesuguseid reegleid, vaid arendada oskust tellimusi põhjendada. Kui katse tulemused püsivad ka järgmistel kuudel, loodab Anneli jagada kogemusi teiste kauplustega. Tema hinnangul ei seisne edu üksnes kulude kokkuhoius, vaid ka vastutustundliku käitumise {{g12}}.",
       "gaps": [
         {
           "id": "g10",
@@ -236,8 +236,8 @@
             "Siiski"
           ],
           "options": [
-            "Seetõttu",
             "Siiski",
+            "Seetõttu",
             "Järelikult",
             "Näiteks"
           ],
@@ -245,8 +245,8 @@
             "sidesonad"
           ],
           "explanation": {
-            "et": "Siiski väljendab vastandust: tulemus oli hea, kuid katset ei loetud lõpetatuks. Järgmine lause põhjendab ettevaatust. Näiteks juhataks sisse näite, mitte möönduse.",
-            "ru": "Siiski — всё же: результат был хорошим, но эксперимент не сочли завершённым. Далее объясняется осторожность. Näiteks вводило бы пример, а не уступительное противопоставление."
+            "et": "Siiski väljendab vastandust: tulemus oli hea, kuid katset ei loetud lõpetatuks. Järgmine lause põhjendab ettevaatust. Näiteks juhataks sisse näite, mitte möönduse. Seetõttu ja järelikult väljendaksid järeldust, mitte vastandust.",
+            "ru": "Siiski — всё же: результат был хорошим, но эксперимент не сочли завершённым. Далее объясняется осторожность. Näiteks вводило бы пример, а не уступительное противопоставление. Seetõttu и järelikult выражали бы следствие или вывод, а не противопоставление."
           }
         },
         {
@@ -256,8 +256,8 @@
           ],
           "options": [
             "jagama",
-            "jaganud",
             "jagada",
+            "jaganud",
             "jagades"
           ],
           "grammar": [

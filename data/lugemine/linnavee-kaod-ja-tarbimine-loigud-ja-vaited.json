@@ -1,6 +1,6 @@
 {
   "id": "linnavee-kaod-ja-tarbimine-loigud-ja-vaited",
-  "version": 2,
+  "version": 3,
   "type": "paragraph-match",
   "title": {
     "et": "Linnavee kaod ja tarbimine",
@@ -17,11 +17,11 @@
   "passage": {
     "title": "Kuhu kaob linna vesi?",
     "paragraphs": [
-      "Ühe väikelinna veevärgi töötajad märkasid, et öisel ajal kulus võrgus tavalisest rohkem vett. Esialgu arvati, et põhjuseks on suvine aedade kastmine. Kui jahedamad ilmad saabusid, jäi tarbimine aga endiselt suureks. Insener Kert Vaher otsustas võrrelda eri linnaosade näite ajal, mil enamik elanikke magas. Ühes piirkonnas püsis vooluhulk peaaegu muutumatuna kogu öö. See andis alust kahtlustada leket, kuigi maapinnal polnud kusagil näha märga kohta. Enne tänava lahtikaevamist tuli välja selgitada, millises torustiku osas tasub riket otsida.",
+      "Ühe väikelinna veevärgi töötajad märkasid, et öisel ajal liikus võrku tavalisest rohkem vett. Esialgu arvati, et põhjuseks on suvine aedade kastmine. Kui jahedamad ilmad saabusid, jäi öine veevool aga endiselt suureks. Insener Kert Vaher otsustas võrrelda eri linnaosade näite ajal, mil enamik elanikke magas. Ühes piirkonnas püsis vooluhulk peaaegu muutumatuna kogu öö. See andis alust kahtlustada leket, kuigi maapinnal polnud kusagil näha märga kohta. Enne tänava lahtikaevamist tuli välja selgitada, millises torustiku osas tasub riket otsida.",
       "Rikke asukoha täpsustamiseks kasutasid töötajad seadmeid, mis registreerisid torudes levivat heli. Vee väljavoolamisel tekkinud võnkumine oli kuuldav ka maapinnast kõrgemal asuvate ühenduskohtade juures. Kesklinnas segas mõõtmist aga tihe autoliiklus, mistõttu korrati katset varahommikul, enne busside liinile asumist. Nii õnnestus kahtlane piirkond piirata ühe lühikese tänavalõiguga. Kert rõhutas, et aparaat ei näita alati kahjustuse täpset asukohta: lõplik otsus tehakse mitme mõõtmise põhjal. Seadme abil saab siiski vältida suurema tänavaosa asjatut lahtikaevamist.",
-      "Veevärk katsetas samal ajal võimalust paigaldada mõnda elamusse kaugloetavad veearvestid. Ühes majas selgus kogutud andmetest, et ka siis, kui kõik elanikud olid tööle läinud, voolas ühes korteris pidevalt väike kogus vett. Omanik leidis pärast teate saamist, et WC-poti loputuskast ei sulgunud korralikult. Varem oli ta märganud üksnes tavalisest suuremat veearvet, kuid ei osanud selle põhjust kindlaks teha. Uus arvesti võimaldas vaadata tarbimist tunni kaupa, mitte alles järgmise kuu arve saabumisel. Seega sai elanik ise väikese rikke avastada enne, kui sellest kujunes suurem kulu.",
+      "Veevärk katsetas samal ajal võimalust paigaldada mõnda elamusse kaugloetavad veearvestid. Ühes majas selgus kogutud andmetest, et ühes korteris voolas pidevalt väike kogus vett ka siis, kui selle elanikud olid tööle läinud. Omanik leidis pärast teate saamist, et WC-poti loputuskast ei sulgunud korralikult. Varem oli ta märganud üksnes tavalisest suuremat veearvet, kuid ei osanud selle põhjust kindlaks teha. Uus arvesti võimaldas vaadata tarbimist tunni kaupa, mitte alles järgmise kuu arve saabumisel. Seega sai elanik ise väikese rikke avastada enne, kui sellest kujunes suurem kulu.",
       "Kaugloetavate arvestite kasutuselevõtuga kaasnes ka küsimus, kes tohib üksikasjalikke näite vaadata. Andmekaitse eest vastutav Liina Kivi selgitas, et korteri veekasutuse põhjal võib vahel aimata, millal inimesed kodus viibivad. Seetõttu otsustati, et üksikasjalik ajalugu on nähtav korteri omanikule, veevärgi töötajatele aga kuvatakse tavapärase arvelduse jaoks vajalikud koondandmed. Täiendavat teavet saab rikke uurimiseks kasutada kindlaks määratud juhtudel. Liina sõnul ei tähenda tehniline võimalus infot koguda veel õigust seda piiramatult kasutada. Elanikele tutvustati enne seadmete paigaldamist ka andmete säilitamise tähtaegu.",
-      "Linna koolides korraldati veekasutuse teemal õppepäev. Õpilaste ülesanne oli esialgu mõõta, kui palju vett kulub kätepesuks. Üks rühm leidis, et kraani sulgemine seebitamise ajaks vähendas nende katses kasutatud veekogust ligi poole võrra. Õpetaja palus seejärel õpilastel proovida eri pesemisviise ja jälgida, kas käed saavad ka korralikult puhtaks. Eesmärk ei olnud võistelda selles, kes kulutab kõige vähem vett, vaid leida mõistlik kasutusviis. Lapsed koostasid katsete põhjal soovitused, mida sai rakendada nii koolis kui ka kodus.",
+      "Linna koolides korraldati veekasutuse teemal õppepäev. Õpilaste ülesanne oli esialgu mõõta, kui palju vett kulub kätepesuks. Üks rühm leidis, et kraani sulgemine seebitamise ajaks vähendas nende katses kasutatud veekogust ligi poole võrra. Õpetaja palus seejärel õpilastel proovida eri pesemisviise ja järgida kätepesu juhiseid ka vett säästes. Eesmärk ei olnud võistelda selles, kes kulutab kõige vähem vett, vaid leida mõistlik kasutusviis. Lapsed koostasid katsete põhjal soovitused, mida sai rakendada nii koolis kui ka kodus.",
       "Veevärk ei hinnanud oma töö edukust ainult selle järgi, kui palju vett oli aasta jooksul säästetud. Jälgiti ka katkestuste kestust ning elanike kaebuste arvu. Mõnel juhul oli vana toru väljavahetamine kulukas, kuid edaspidi võis see vähendada korduvate avariide tõttu tekkivaid häireid. Juhtkond otsustas seetõttu järgmise aasta remondiplaani koostamisel eelistada kohti, kus rike mõjutaks paljusid majapidamisi või olulisi asutusi. Väiksem veekadu oli endiselt tähtis eesmärk, kuid selle kõrval arvestati ka teenuse töökindlust."
     ]
   },
@@ -58,16 +58,16 @@
         },
         {
           "id": "s4",
-          "text": "Tehniline lahendus aitas vähendada pinnase avamise vajadust.",
+          "text": "Mõõteseadme kasutamine võimaldas kaevamist vajavat ala kitsendada.",
           "paragraph": 2,
           "explanation": {
-            "et": "Lõik B: „Seadme abil saab siiski vältida suurema tänavaosa asjatut lahtikaevamist.“ Lõigus A alles kahtlustatakse leket, kuid ei kirjeldata selle asukoha täpsustamise vahendit.",
-            "ru": "Абзац B: «С помощью прибора можно избежать ненужного вскрытия большей части улицы». В A только подозревают утечку, не описывая прибор для уточнения места."
+            "et": "Lõik B: kahtlane piirkond piirati ühe tänavalõiguga, mistõttu ei tulnud suuremat ala asjatult lahti kaevata. A kirjeldab lekke kahtlust, mitte selle täpsustamist.",
+            "ru": "Абзац B: предполагаемое место утечки сузили до короткого участка улицы, поэтому не требовалось вскрывать большую территорию. В A описано подозрение на утечку, а не уточнение её места."
           }
         },
         {
           "id": "s5",
-          "text": "Mõõtmistulemused võivad kaudselt paljastada inimese päevakava.",
+          "text": "Üksikasjalikud tarbimisandmed võivad anda vihjeid elanike kodus viibimise kohta.",
           "paragraph": 4,
           "explanation": {
             "et": "Lõik D: „korteri veekasutuse põhjal võib vahel aimata, millal inimesed kodus viibivad“. Lõigus C kasutati näite koduse rikke leidmiseks.",
@@ -79,17 +79,17 @@
           "text": "Tarbimise vähendamine ei tohtinud toimuda hügieeni arvelt.",
           "paragraph": 5,
           "explanation": {
-            "et": "Lõik E: õpetaja palus jälgida, „kas käed saavad ka korralikult puhtaks“. Lõigus F kaalutakse kokkuhoiu kõrval veevarustuse töökindlust, mitte käte puhtust.",
-            "ru": "Абзац E: учитель попросил следить, «становятся ли руки действительно чистыми». В F наряду с экономией учитывается надёжность водоснабжения, а не чистота рук."
+            "et": "Lõik E: õpetaja palus ka vett säästes järgida kätepesu juhiseid. F käsitleb veevarustuse töökindlust, mitte hügieeni.",
+            "ru": "Абзац E: учитель попросил соблюдать правила мытья рук даже при экономии воды. В F речь о надёжности водоснабжения, а не гигиене."
           }
         },
         {
           "id": "s7",
-          "text": "Arveldaja juurdepääsu piiramiseks eristati üldistatud ja põhjalikumat infot.",
+          "text": "Tavapäraseks arvelduseks ja rikke uurimiseks kehtestati erinev juurdepääs tarbimisandmetele.",
           "paragraph": 4,
           "explanation": {
-            "et": "Lõik D: „üksikasjalik ajalugu on nähtav korteri omanikule, veevärgi töötajatele aga kuvatakse tavapärase arvelduse jaoks vajalikud koondandmed“. Lõigus C ei käsitleta ligipääsuõigusi.",
-            "ru": "Абзац D: «подробная история доступна владельцу квартиры, а сотрудникам водоканала показывают сводные данные, необходимые для обычного расчёта». В C права доступа не обсуждаются."
+            "et": "Lõik D: arvelduseks kuvatakse töötajatele vajalikud koondandmed, rikke uurimiseks on täiendavad andmed kättesaadavad kindlaks määratud juhtudel. C käsitleb rikke avastamist, mitte juurdepääsuõigusi.",
+            "ru": "Абзац D: для расчётов сотрудникам доступны необходимые сводные данные, а при расследовании неисправности дополнительная информация доступна в оговорённых случаях. C описывает обнаружение неисправности, а не права доступа."
           }
         },
         {

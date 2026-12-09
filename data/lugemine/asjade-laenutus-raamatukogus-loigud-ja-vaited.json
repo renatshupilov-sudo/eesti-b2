@@ -1,6 +1,6 @@
 {
   "id": "asjade-laenutus-raamatukogus-loigud-ja-vaited",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-match",
   "title": {
     "et": "Raamatukogust saab laenata ka trelli",
@@ -40,11 +40,11 @@
         },
         {
           "id": "s2",
-          "text": "Teenus oli mõeldud eelkõige inimestele, kellel puuduvad vahendid või koht seadmete soetamiseks.",
+          "text": "Laenutus pidi aitama eeskätt neid, kes ei saa asju endale lubada või kellel pole kodus nende jaoks kohta.",
           "paragraph": 1,
           "explanation": {
             "et": "Lõik A: „Teenus pidi olema abiks eelkõige neile, kellel napib ostmiseks raha või kodus ruumi.“",
-            "ru": "Абзац A: Услуга предназначалась прежде всего тем, у кого не хватает денег или места дома для покупки инструментов."
+            "ru": "Абзац A: услуга предназначалась прежде всего тем, кому не хватает денег на покупку устройств или места для их хранения. В B речь идёт уже об отборе пожертвованных вещей."
           }
         },
         {
@@ -58,11 +58,11 @@
         },
         {
           "id": "s4",
-          "text": "Teenuse laiendamise rahastaja soovib enne otsust näha, kui aktiivselt esemeid kasutatakse.",
+          "text": "Teenuse laiendamise võimalik rahastaja soovib enne otsust teada, kui sageli esemeid laenutatakse.",
           "paragraph": 6,
           "explanation": {
-            "et": "Lõik F: „Linnavalitsus on valmis katma osa kuludest, kuid soovib enne teada, mitu korda aastas iga eset keskmiselt laenutatakse.“",
-            "ru": "Абзац F: Город готов покрыть часть расходов, но сначала хочет знать, как часто в среднем выдаётся каждый предмет."
+            "et": "Lõik F: linnavalitsus soovib teada keskmist laenutussagedust enne osa kulude katmist. C räägib laenutusaja piirangust, mitte rahastamise tingimusest.",
+            "ru": "Абзац F: муниципалитет хочет знать среднюю частоту выдачи предметов, прежде чем покрыть часть затрат. В C речь об ограничении срока выдачи, а не об условии финансирования."
           }
         },
         {
@@ -85,20 +85,20 @@
         },
         {
           "id": "s7",
-          "text": "Esimest korda laenutaval inimesel tuli enne kasutamist saada väljaõpe.",
+          "text": "Esmakordsele laenajale selgitati, kuidas seadet ohutult kasutada.",
           "paragraph": 3,
           "explanation": {
             "et": "Lõik C: „… laenaja pidi esimesel korral läbima lühikese juhendamise, kus töötaja selgitas seadme ohutut kasutamist.“ Lõigus D lisatakse juhendkaardid kõigile komplektidele, mitte ainult esmakordsetele laenajatele.",
-            "ru": "Абзац C: Первый раз берущий инструмент должен был пройти инструктаж (абзац C). Карточки в абзаце D прилагаются ко всем комплектам."
+            "ru": "Абзац C: при первой выдаче инструмента требовался краткий инструктаж. Карточки в абзаце D прилагались ко всем комплектам."
           }
         },
         {
           "id": "s8",
-          "text": "Praktilised õpiõhtud on osutunud populaarsemaks kui mõni traditsiooniline raamatukoguüritus.",
+          "text": "Mõni praktiline õpiõhtu toob kohale rohkem inimesi kui tavapärased raamatuüritused.",
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: „Neile õhtutele tuleb sageli rohkem inimesi kui raamatuesitlustele. Mõni kunagine osaleja juhendab nüüd ise teisi.“",
-            "ru": "Абзац E: На вечера ремонта приходит больше людей, чем на презентации книг."
+            "ru": "Абзац E: на ремонтные вечера часто приходит больше людей, чем на презентации книг. F обсуждает расширение услуги, а не посещаемость мероприятий."
           }
         }
       ]

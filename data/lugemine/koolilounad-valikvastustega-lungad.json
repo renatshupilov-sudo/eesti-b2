@@ -1,6 +1,6 @@
 {
   "id": "koolilounad-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Koolilõuna muutub",
@@ -31,12 +31,12 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original text; ChatGPT linguistic audit pending; human linguistic review pending."
+    "note": "AI-authored original text; human linguistic review pending. Revised by GPT (2026-12-08) and Claude after independent audit (2026-12-09); status restored per CONTENT_SCHEMA step 4."
   },
   "items": [
     {
       "id": "p1",
-      "text": "Tänavu sügisel muutus ühe Tartu kooli sööklas menüü. Kool on üks esimesi oma linnas, kus sellist korraldust proovitakse. Kaks päeva nädalas pakutakse nüüd ainult taimetoitu, ülejäänud päevadel saavad õpilased {{g1}} liha- ja taimse roa vahel. Muudatuse algatas õpilasesindus, kes oli varem korraldanud küsitluse ja {{g2}} välja, et ligi kolmandik õpilastest sööb liha harva või üldse mitte.",
+      "text": "Tänavu sügisel muutus ühe Tartu kooli sööklas menüü. Kool on üks esimesi oma linnas, kus sellist korraldust proovitakse. Kaks päeva nädalas pakutakse nüüd ainult taimetoitu, ülejäänud päevadel saavad õpilased {{g1}} liharoa ja taimse roa vahel. Muudatuse algatas õpilasesindus, kes oli varem korraldanud küsitluse ja {{g2}} välja, et ligi kolmandik õpilastest sööb liha harva või üldse mitte.",
       "gaps": [
         {
           "id": "g1",
@@ -74,7 +74,7 @@
     },
     {
       "id": "p2",
-      "text": "Kõik ei võtnud uudist vastu {{g3}}. Mõned lapsevanemad kartsid, et taimetoidust ei saa kasvav laps piisavalt valku ja rauda. Osa vanemaid aga leidis, et muutus on ammu oodatud. Kooli toitlustusjuht {{g4}} need mured tõsiselt ja koostas menüü koos toitumisnõustajaga. Valguallikana kasutatakse näiteks läätsi, ube ja kikerherneid, mida enne muudatust {{g5}} koolimenüüs harva.",
+      "text": "Kõik ei võtnud uudist vastu {{g3}}. Mõned lapsevanemad kahtlesid, kas uutes koolilõunates on kasvavale lapsele piisavalt valku ja rauda. Osa vanemaid aga leidis, et muutus on ammu oodatud. Kooli toitlustusjuht {{g4}} need mured tõsiselt ja koostas menüü koos toitumisnõustajaga. Valguallikana kasutatakse näiteks läätsi, ube ja kikerherneid, mida enne muudatust {{g5}} koolimenüüs harva.",
       "gaps": [
         {
           "id": "g3",
@@ -88,8 +88,8 @@
             "rõõmule"
           ],
           "explanation": {
-            "et": "„Vastu võtma kuidas?“ – kaasaütlev: rõõmuga.",
-            "ru": "«Принять как?» — комитатив: rõõmuga (с радостью)."
+            "et": "Rõõmuga väljendab siin viisi: kuidas uudis vastu võeti? Rõõmust väljendaks põhjust, rõõmus on omadussõna nimetavas ja rõõmule alaleütlev.",
+            "ru": "Rõõmuga — с радостью, обозначает образ действия. Rõõmust — от радости, rõõmus — радостный, rõõmule — аллатив. Они не передают нужный здесь смысл."
           }
         },
         {
@@ -104,8 +104,8 @@
             "andis"
           ],
           "explanation": {
-            "et": "Püsiühend „tõsiselt võtma“ = pidama tähtsaks.",
-            "ru": "Устойчивое сочетание «tõsiselt võtma» = отнестись серьёзно."
+            "et": "Tõsiselt võtma on püsiühend tähenduses pidama oluliseks. Pidas vajaks teistsugust ühendit (pidas neid muresid tõsiseks), tegi ja andis siin ei sobi.",
+            "ru": "Tõsiselt võtma — отнестись серьёзно. С pidas потребовалась бы другая конструкция: pidas neid muresid tõsiseks. Tegi и andis не образуют нужного сочетания."
           }
         },
         {
@@ -182,7 +182,7 @@
     },
     {
       "id": "p4",
-      "text": "Õpilasesinduse esimees on tulemusega rahul, kuid ta {{g9}}, et katse ei ole veel lõppenud. Tema sõnul on oluline, et otsuseid ei tehtaks õpilaste {{g10}}. Kevadel korraldatakse uus küsitlus ja selle põhjal otsustatakse, kas taimetoidupäevi jääb kaks või {{g11}} neid veelgi. Tema hinnangul on kõige suurem saavutus see, et õpilased on hakanud toidu teemal julgemalt kaasa rääkima. Igal juhul arutatakse koolisööklas toidu üle sagedamini {{g12}} kunagi varem.",
+      "text": "Õpilasesinduse esimees on tulemusega rahul, kuid ta {{g9}}, et katse ei ole veel lõppenud. Tema sõnul on oluline, et õpilaste arvamust ei jäetaks {{g10}}. Kevadel korraldatakse uus küsitlus ja selle põhjal otsustatakse, kas taimetoidupäevi jääb kaks või {{g11}} neid veelgi. Tema hinnangul on kõige suurem saavutus see, et õpilased on hakanud toidu teemal julgemalt kaasa rääkima. Igal juhul arutatakse koolisööklas toidu üle sagedamini {{g12}} kunagi varem.",
       "gaps": [
         {
           "id": "g9",
@@ -190,30 +190,30 @@
             "rõhutab"
           ],
           "options": [
-            "rõhub",
+            "kaalub",
             "rõhutatakse",
             "rõhutab",
             "rõhutav"
           ],
           "explanation": {
-            "et": "Alus on „ta“, seega isikuline vorm: ta rõhutab, et … (= toob eriti esile). „Rõhuma“ = suruma; umbisikuline „rõhutatakse“ ei sobi alusega „ta“; „rõhutav“ on kesksõna.",
-            "ru": "Подлежащее «ta», нужна личная форма: ta rõhutab, et … (подчёркивает). «Rõhuma» = давить; безличное «rõhutatakse» не сочетается с «ta»; «rõhutav» — причастие."
+            "et": "Rõhutab, et ... tähendab asjaolu eriti esile tooma. Kaalub tähendab võimalusi läbi mõtlema; rõhutatakse on umbisikuline vorm ja rõhutav kesksõna.",
+            "ru": "Rõhutab, et ... — подчёркивает обстоятельство. Kaalub — обдумывает варианты; rõhutatakse — безличная форма, rõhutav — причастие."
           }
         },
         {
           "id": "g10",
           "answers": [
-            "peade üle"
+            "tähelepanuta"
           ],
           "options": [
-            "pea peal",
-            "peast läbi",
-            "peaga koos",
-            "peade üle"
+            "tähelepanule",
+            "tähelepanuga",
+            "tähelepanuks",
+            "tähelepanuta"
           ],
           "explanation": {
-            "et": "Püsiühend „kellegi peade üle otsustama“ = otsustama ilma neid kaasamata.",
-            "ru": "Устойчивое выражение «otsustama kellegi peade üle» = принимать решения через голову учащихся, не привлекая их."
+            "et": "Tähelepanuta jätma tähendab mitte arvestama või mitte märkama. Ilmaütleva käände lõpp on -ta; teised käändevormid ei moodusta seda ühendit.",
+            "ru": "Tähelepanuta jätma — оставить без внимания, не учесть. Абессив имеет окончание -ta; остальные падежные формы не образуют этого сочетания."
           }
         },
         {

@@ -1,6 +1,6 @@
 {
   "id": "noorteraadio-intervjuud-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Noored õpivad raadiosaateid tegema",
@@ -35,7 +35,7 @@
   "items": [
     {
       "id": "p1",
-      "text": "Ühes väikelinnas otsustas noortekeskus rajada helisalvestusruumi, kus huvilised saaksid õppida raadiosaadete tegemist. Keskuse töötajatel oli varem kogemusi kontsertide korraldamisega, kuid raadiosaadete puhul tuli neil arvestada teistsuguste vajadustega. Enne seadmete ostmist korraldati küsitlus, et saada {{g1}} sellest, milliseid oskusi noored soovivad omandada. Selgus, et paljud olid huvitatud intervjuude tegemisest, ent ei teadnud, kuidas vestlust ette valmistada. Seetõttu otsustati tehnika kasutamise kõrval panna rõhku ka küsimuste koostamisele. Koolitaja soovitas osalejatel vältida küsimusi, mis sisaldavad juba soovitud vastust, sest need võivad vestluspartneri arvamust soovitud suunas {{g2}}. Esimeses tunnis võrreldi eri küsimusi ja arutati, kuidas küsimuse sõnastus võib muuta intervjueeritava vastust. Seejärel valiti harjutamiseks küsimused, mis annavad vastajale võimaluse oma seisukohta {{g3}}.",
+      "text": "Ühes väikelinnas otsustas noortekeskus rajada helisalvestusruumi, kus huvilised saaksid õppida raadiosaadete tegemist. Keskuse töötajatel oli varem kogemusi kontsertide korraldamisega, kuid raadiosaadete puhul tuli neil arvestada teistsuguste vajadustega. Enne seadmete ostmist korraldati küsitlus, et saada {{g1}} sellest, milliseid oskusi noored soovivad omandada. Selgus, et paljud olid huvitatud intervjuude tegemisest, ent ei teadnud, kuidas vestlust ette valmistada. Seetõttu otsustati tehnika kasutamise kõrval panna rõhku ka küsimuste koostamisele. Koolitaja soovitas osalejatel vältida küsimusi, mis vihjavad oodatavale vastusele, sest need võivad vestluspartneri vastust {{g2}}. Esimeses tunnis võrreldi eri küsimusi ja arutati, kuidas küsimuse sõnastus võib muuta intervjueeritava vastust. Seejärel valiti harjutamiseks küsimused, mis annavad vastajale võimaluse oma seisukohta {{g3}}.",
       "gaps": [
         {
           "id": "g1",
@@ -70,8 +70,8 @@
             "tsiteerida"
           ],
           "explanation": {
-            "et": "Suunav küsimus võib muuta vastaja arvamust või vastust; see on mõjutamine.",
-            "ru": "Наводящий вопрос может изменить мнение или ответ собеседника: это влияние."
+            "et": "Suunav küsimus võib mõjutada vastust. Salvestama tähendab talletama, edastama edasi andma, tsiteerima kellegi sõnu kordama.",
+            "ru": "Наводящий вопрос может повлиять на ответ. Salvestama — записывать, edastama — передавать, tsiteerima — цитировать."
           },
           "references": [
             {
@@ -118,8 +118,8 @@
             "et"
           ],
           "explanation": {
-            "et": "Kuigi väljendab mööndust: hoolikas ettevalmistus ei välistanud arusaamatust.",
-            "ru": "Kuigi — хотя: тщательная подготовка не исключила недопонимания."
+            "et": "Kuigi väljendab mööndust: hoolikas ettevalmistus ei välistanud arusaamatust. Sest annaks vastupidise põhjusliku seose, kuni tähistaks ajalist piiri ja et ei väljenda siin mööndust.",
+            "ru": "Kuigi — хотя: тщательная подготовка не исключила недопонимания. Sest обозначало бы причину, kuni — временную границу, et не передаёт уступительного значения."
           },
           "references": [
             {
@@ -173,7 +173,7 @@
     },
     {
       "id": "p3",
-      "text": "Järgmiseks etapiks valmistati ette saade kohalikest vaba aja veetmise võimalustest. Osalejad jagasid ülesanded nii, et igaüks kannaks {{g7}} konkreetse tööosa eest. Üks tegeles külaliste kutsumisega, teine kontrollis fakte ja kolmas töötles salvestusi. Kui ilmnes, et üks külaline ei saa kokkulepitud ajal tulla, tuli leida asendaja. Saate ilmumist ei soovitud edasi lükata, {{g8}} rühm otsustas valida teise sama valdkonna asjatundja. Mõned õppijad tahtsid vestluses käsitleda võimalikult palju teemasid, kuid saate kestus oli piiratud. Seepärast tuli teemade hulgast teha põhjendatud {{g9}} ja jätta vähem olulised küsimused järgmiseks korraks.",
+      "text": "Järgmiseks etapiks valmistati ette saade kohalikest vaba aja veetmise võimalustest. Osalejad jagasid ülesanded nii, et igaüks kannaks {{g7}} konkreetse tööosa eest. Üks tegeles külaliste kutsumisega, teine kontrollis fakte ja kolmas töötles salvestusi. Kui ilmnes, et üks külaline ei saa kokkulepitud ajal tulla, tuli leida asendaja. Saate avaldamist ei soovitud edasi lükata, {{g8}} rühm otsustas valida teise sama valdkonna asjatundja. Mõned õppijad tahtsid vestluses käsitleda võimalikult palju teemasid, kuid saate kestus oli piiratud. Seepärast tuli teemade hulgast teha põhjendatud {{g9}} ja jätta vähem olulised küsimused järgmiseks korraks.",
       "gaps": [
         {
           "id": "g7",
@@ -208,8 +208,8 @@
             "kuni"
           ],
           "explanation": {
-            "et": "Mistõttu väljendab tagajärge: tähtaja säilitamiseks valiti asendaja.",
-            "ru": "Mistõttu — вследствие чего: ради соблюдения срока выбрали замену."
+            "et": "Mistõttu väljendab tagajärge: tähtaja säilitamiseks valiti asendaja. Niipea kui ja kuni väljendavad aega, otsekui võrdlust; need ei näita siin põhjusest tulenevat otsust.",
+            "ru": "Mistõttu — вследствие чего: ради соблюдения срока выбрали замену. Niipea kui и kuni выражают время, otsekui — сравнение; здесь нужен результат предшествующего решения."
           },
           "references": [
             {
@@ -223,14 +223,14 @@
             "valik"
           ],
           "options": [
-            "võrdlus",
+            "järeldus",
             "kokkuvõte",
             "kirjeldus",
             "valik"
           ],
           "explanation": {
-            "et": "Valikut tegema tähendab otsustama, millised teemad alles jätta.",
-            "ru": "Valikut tegema — выбирать, какие темы оставить."
+            "et": "Põhjendatud valik tähendab otsust, millised teemad saatesse võtta; järgmine osa („jätta vähem olulised küsimused järgmiseks korraks“) näitab, et teemasid valiti välja. Järeldus, kokkuvõte ja kirjeldus ei väljenda teemade väljavalimist.",
+            "ru": "Põhjendatud valik — обоснованный выбор тем для передачи; продолжение («оставить менее важные вопросы на следующий раз») показывает, что темы отбирали. Järeldus (вывод), kokkuvõte (резюме) и kirjeldus (описание) не обозначают отбор тем."
           },
           "references": [
             {
@@ -242,7 +242,7 @@
     },
     {
       "id": "p4",
-      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad lähtusid järgmise saate kavandamisel kuulajate {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele kriitiliselt {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte tekitada osalejate vahel {{g12}} selle üle, kelle saadet kuulatakse rohkem.",
+      "text": "Kui esimene saade avaldati, kogus keskus kuulajate arvamusi. Selgus, et lühikesed ja selgelt piiritletud vestlused olid arusaadavamad kui saated, kus teemad vaheldusid kiiresti. Korraldajad lähtusid järgmise saate kavandamisel kuulajate {{g10}} ning jätsid pikemate selgituste jaoks rohkem aega. Samas ei soovinud nad hinnata õppijate arengut pelgalt kuulamiste arvu põhjal. Mõni kitsale sihtrühmale mõeldud saade võis saada vähe kuulamisi, kuid selle koostamisel oli tehtud sisuliselt head tööd. Seetõttu paluti õppijatel oma tööprotsessi tagantjärele {{g11}}: kirjeldada, millised otsused õnnestusid ja mida tuleks muuta. Keskuse eesmärk oli kujundada oskus oma tegevust kriitiliselt hinnata, mitte muuta saadete tegemist osalejate omavaheliseks {{g12}} suurima kuulajaskonna pärast.",
       "gaps": [
         {
           "id": "g10",
@@ -292,17 +292,17 @@
         {
           "id": "g12",
           "answers": [
-            "võistlust"
+            "võistluseks"
           ],
           "options": [
-            "koostööd",
-            "võistlust",
-            "usaldust",
-            "vastutust"
+            "koostööks",
+            "võistluseks",
+            "usalduseks",
+            "vastutuseks"
           ],
           "explanation": {
-            "et": "Võistlus selle üle, kelle tulemus on parem, tähendab omavahelist konkureerimist.",
-            "ru": "Võistlus selle üle — соревнование за лучший результат."
+            "et": "Milleks muutma? Saav kääne: võistluseks. Tekst vastandab oskuste arendamise kuulamiste arvu pärast võistlemisele. Koostöö, usaldus ega vastutus ei tähenda konkureerimist.",
+            "ru": "Milleks muutma? — превратить во что? Транслатив võistluseks. Развитие навыков противопоставляется соревнованию за число прослушиваний. Сотрудничество, доверие и ответственность не обозначают конкуренцию."
           },
           "references": [
             {

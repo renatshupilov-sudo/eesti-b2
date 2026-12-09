@@ -1,6 +1,6 @@
 {
   "id": "jahutuskohad-kuumalaine-loigud-ja-vaited",
-  "version": 1,
+  "version": 2,
   "type": "paragraph-match",
   "title": {
     "et": "Kuhu minna, kui väljas on liiga palav?",
@@ -33,7 +33,7 @@
     "paragraphs": [
       "Möödunud suvel kestis ühes Eesti maakonnalinnas kuumalaine peaaegu kaks nädalat ja õhutemperatuur tõusis mitmel päeval üle kolmekümne kraadi. Linna sotsiaalosakonna juhataja Helen rääkis, et kõige raskem oli üksi elavatel eakatel, kelle korterid asusid vanade majade ülemistel korrustel. Mõni neist ei julgenud kuumuse tõttu nädal aega õue minna ja poest toidu toomiseks tuli paluda naabrite abi. Linna andmetel kutsuti neil päevil kiirabi tavalisest sagedamini just eakate juurde.",
       "Selle kogemuse põhjal otsustas linn tänavu esimest korda avada nn jahutuskohad. Need on konditsioneeriga ruumid raamatukogus, päevakeskuses ja ühes kaubanduskeskuses, kuhu igaüks võib kuumal päeval tasuta tulla, et puhata, vett juua ja jahedas olla. Jahutuskohad avatakse siis, kui ilmateenistus annab välja kuumahoiatuse, ning neid hoitakse lahti õhtul kella üheksani.",
-      "Esimesel nädalal oli külastajaid oodatust vähem. Helen arvab, et paljud ei teadnud teenusest, sest infot jagati peamiselt linna kodulehel ja sotsiaalmeedias, mida eakad kasutavad harva. Seetõttu hakati kuulutusi riputama ka trepikodadesse ja apteekidesse ning perearstid lubasid oma patsientidele jahutuskohtadest rääkida.",
+      "Esimesel nädalal oli külastajaid oodatust vähem. Helen arvab, et paljud ei teadnud teenusest, sest infot jagati peamiselt linna kodulehel ja sotsiaalmeedias, mida osa eakatest kasutab harva. Seetõttu hakati kuulutusi riputama ka trepikodadesse ja apteekidesse ning perearstid lubasid oma patsientidele jahutuskohtadest rääkida.",
       "Teise kuumalaine ajal oli pilt juba hoopis teine. Raamatukogu jahutatud lugemissaalis istus pärastlõunal korraga kuni nelikümmend inimest. Raamatukoguhoidja sõnul tulid paljud esialgu vaid kuuma eest varju, kuid hakkasid seejärel ajalehti ja raamatuid lugema ning omavahel vestlema. Mõni külastaja tunnistas, et oli suve jooksul esimest korda kodust kaugemale liikunud.",
       "Kõik ei olnud siiski lahendusega rahul. Mitu liikumisraskustega elanikku märkis, et kuumaga on neil raske isegi lähimasse jahutuskohta jõuda. Linn kaalub seetõttu järgmiseks suveks transporditeenust, mis tooks soovijad kodust kohale ja viiks õhtul tagasi. Lisaks tehti ettepanek, et vabatahtlikud võiksid kuumadel päevadel helistada üksi elavatele eakatele ja küsida, kas neil on kõik korras.",
       "Kliimaeksperdi hinnangul muutuvad kuumalained Eestis tulevikus sagedasemaks ja pikemaks, nii et jahutuskohad ei ole pelgalt ajutine abinõu. Ta rõhutab aga, et need ei lahenda põhiprobleemi. Pikemas plaanis tuleks tema sõnul istutada linna rohkem puid, rajada varjulisi puhkealasid ning vanade majade renoveerimisel mõelda ka sellele, kuidas korterid suvel liigselt ei kuumeneks."
@@ -48,8 +48,8 @@
           "text": "Infot uue teenuse kohta levitati alguses kanalites, mida osa sihtrühmast kasutab harva.",
           "paragraph": 3,
           "explanation": {
-            "et": "Lõik C: „…infot jagati peamiselt linna kodulehel ja sotsiaalmeedias, mida eakad kasutavad harva.“",
-            "ru": "Абзац C: информацию сначала распространяли в каналах, которыми пожилые пользуются редко."
+            "et": "Lõik C: „…infot jagati peamiselt linna kodulehel ja sotsiaalmeedias, mida osa eakatest kasutab harva.“",
+            "ru": "Абзац C: по мнению Хелен, информацию сначала распространяли по каналам, которыми часть пожилых людей пользуется редко. В B описаны условия работы пунктов охлаждения, а не способы информирования."
           }
         },
         {
@@ -99,7 +99,7 @@
         },
         {
           "id": "s7",
-          "text": "Inimestele helistamine võiks aidata märgata, kui keegi vajab abi.",
+          "text": "Telefonikõned üksi elavatele eakatele võiksid aidata märgata võimalikku abivajadust.",
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: „…vabatahtlikud võiksid kuumadel päevadel helistada üksi elavatele eakatele ja küsida, kas neil on kõik korras.“",
@@ -108,10 +108,10 @@
         },
         {
           "id": "s8",
-          "text": "Ühel hilisemal kuumaperioodil viibis ühes jahutuskohas korraga kümneid inimesi.",
+          "text": "Hilisemal kuumaperioodil viibis jahutuskohas korraga mitukümmend inimest.",
           "paragraph": 4,
           "explanation": {
-            "et": "Lõik D: „Teise kuumalaine ajal oli pilt juba hoopis teine. … istus pärastlõunal korraga kuni nelikümmend inimest.“",
+            "et": "Lõik D: teise kuumalaine ajal viibis lugemissaalis korraga kuni nelikümmend inimest. A käsitleb varasemat kuumalainet, mitte jahutuskoha külastatavust.",
             "ru": "Абзац D: во вторую волну жары в читальном зале одновременно сидели до сорока человек."
           }
         }

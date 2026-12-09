@@ -1,6 +1,6 @@
 {
   "id": "digiteenuste-noustamine-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kuidas toetada digiteenuste kasutajaid?",
@@ -45,8 +45,8 @@
           "options": [
             "kokkuleppele",
             "koosolekule",
-            "järeldusele",
-            "vastuvõtule"
+            "vastuvõtule",
+            "järeldusele"
           ],
           "explanation": {
             "et": "Püsiühend „järeldusele jõudma“ väljendab andmete põhjal tekkinud arusaama; siin ei kirjeldata kokkulepet ega üritust.",
@@ -64,9 +64,9 @@
             "pöörduda"
           ],
           "options": [
-            "pöörduda",
             "loobuda",
             "keelduda",
+            "pöörduda",
             "sõltuda"
           ],
           "explanation": {
@@ -85,14 +85,14 @@
             "selgitada"
           ],
           "options": [
+            "selgitada",
             "jätta",
             "jagada",
-            "kuulutada",
-            "selgitada"
+            "tõrjuda"
           ],
           "explanation": {
-            "et": "Välja selgitama tähendab uurimisega teada saama. Seniste pöördumiste põhjal tuvastati abivajadus; välja jätma, jagama ega kuulutama ei väljenda seda uurimistegevust.",
-            "ru": "Välja selgitama — выяснить посредством исследования. По прежним обращениям определяют потребность в помощи; välja jätma, jagama и kuulutama такого исследования не обозначают."
+            "et": "Välja selgitama tähendab uurides teada saama. Välja jätma tähendab midagi kõrvale jätma, välja jagama midagi saajatele andma ning välja tõrjuma kedagi või midagi eemale suruma. Ükski neist ei väljenda abivajaduse tuvastamist.",
+            "ru": "Välja selgitama — выяснить посредством исследования. Välja jätma — исключать, välja jagama — раздавать, välja tõrjuma — вытеснять. Только первый оборот обозначает выявление потребности в помощи."
           },
           "references": [
             {
@@ -118,8 +118,8 @@
             "kuni"
           ],
           "explanation": {
-            "et": "Kuigi väljendab mööndust: osaleja jäi oma eksliku arvamuse juurde hoolimata nõustaja selgitusest. Põhjuslikku ega ajalist seost siin ei väljendata.",
-            "ru": "Kuigi — хотя, уступительный союз: участник сохранил ошибочное мнение вопреки объяснению консультанта. Здесь не причинная и не временная связь."
+            "et": "Kuigi väljendab mööndust: selgitus oli antud, kuid ekslik arvamus püsis. Sest tähendaks, et selgitus põhjustas selle arvamuse, kuni väljendaks ajalist piiri ning et ei loo siin sobivat seost.",
+            "ru": "Kuigi — хотя: ошибочное мнение сохранялось, несмотря на объяснение. Sest означало бы, что объяснение стало причиной ошибки, kuni обозначало бы временную границу, а et не создаёт нужной смысловой связи."
           },
           "references": [
             {
@@ -134,13 +134,13 @@
           ],
           "options": [
             "vastutust",
-            "tähelepanu",
             "kogemust",
+            "tähelepanu",
             "usaldust"
           ],
           "explanation": {
-            "et": "Ühend „tähelepanu pöörama millelegi“ tähendab midagi teadlikult jälgima või käsitlema.",
-            "ru": "Tähelepanu pöörama millelegi — уделять внимание чему-либо. Другие существительные в этом сочетании не подходят."
+            "et": "Millelegi tähelepanu pöörama – seda teadlikult jälgima või käsitlema. Vastutust võetakse, kogemusi omandatakse ja usaldust võidetakse; need sõnad ei moodusta siin vajalikku ühendit.",
+            "ru": "Tähelepanu pöörama millelegi — уделять внимание чему-либо. Ответственность берут, опыт приобретают, доверие завоёвывают; остальные существительные не образуют нужного сочетания."
           },
           "references": [
             {
@@ -155,9 +155,9 @@
           ],
           "options": [
             "taotlema",
+            "avaldama",
             "arvutama",
-            "töötlema",
-            "avaldama"
+            "töötlema"
           ],
           "explanation": {
             "et": "Andmeid teistele avaldama tähendab neid teistele teatavaks tegema. Väljamõeldud näited võimaldavad seda vältida.",
@@ -181,10 +181,10 @@
             "toime"
           ],
           "options": [
-            "toime",
             "kaasa",
             "juurde",
-            "vastu"
+            "vastu",
+            "toime"
           ],
           "explanation": {
             "et": "„Millegagi toime tulema“ tähendab millegagi hakkama saama; jutt käib iseseisvast tegutsemisest.",
@@ -202,9 +202,9 @@
             "arendada"
           ],
           "options": [
+            "arendada",
             "kulutada",
             "avaldada",
-            "arendada",
             "hüvitada"
           ],
           "explanation": {
@@ -223,10 +223,10 @@
             "üle"
           ],
           "options": [
-            "mööda",
+            "üle",
+            "läbi",
             "tagasi",
-            "eemale",
-            "üle"
+            "eemale"
           ],
           "explanation": {
             "et": "„Hirmust üle saama“ tähendab hirmu ületama; teised määrsõnad ei moodusta selles kontekstis sobivat ühendit.",
@@ -242,7 +242,7 @@
     },
     {
       "id": "p4",
-      "text": "Projekti lõpus küsiti osalejatelt, kas nad on hakanud digiteenuseid sagedamini kasutama. Vastused olid üldiselt julgustavad, ent nende põhjal ei saanud teha kindlaid järeldusi kogu linna elanike kohta. Nõustamispäevadel osalesid vabatahtlikud, {{g10}} nad ei pruukinud esindada neid inimesi, kes abi kõige rohkem vajavad. Korraldajad otsustasid järgmise etapi kavandamisel võtta {{g11}} ka sotsiaaltöötajate kogemusi. Nende kaudu loodetakse jõuda inimesteni, kes ise koolitusele ei registreeru. Projekti eesmärk ei ole sundida kõiki elanikke internetti kasutama. Pigem soovitakse, et inimene saaks teha teadliku valiku ega peaks vajalikust teenusest loobuma pelgalt oskuste {{g12}} tõttu.",
+      "text": "Projekti lõpus küsiti osalejatelt, kas nad on hakanud digiteenuseid sagedamini kasutama. Vastused olid üldiselt julgustavad, ent nende põhjal ei saanud teha kindlaid järeldusi kogu linna elanike kohta. Nõustamispäevadel osalemine oli vabatahtlik, {{g10}} osalejad ei pruukinud esindada neid inimesi, kes abi kõige rohkem vajavad. Korraldajad otsustasid järgmise etapi kavandamisel võtta {{g11}} ka sotsiaaltöötajate kogemusi. Nende kaudu loodetakse jõuda inimesteni, kes ise koolitusele ei registreeru. Projekti eesmärk ei ole sundida kõiki elanikke internetti kasutama. Pigem soovitakse, et inimene saaks teha teadliku valiku ega peaks vajalikust teenusest loobuma pelgalt oskuste {{g12}} tõttu.",
       "gaps": [
         {
           "id": "g10",
@@ -250,8 +250,8 @@
             "mistõttu"
           ],
           "options": [
-            "mistõttu",
             "otsekui",
+            "mistõttu",
             "kuni",
             "nagu"
           ],
@@ -273,8 +273,8 @@
           "options": [
             "vastu",
             "kaasa",
-            "arvesse",
-            "maha"
+            "maha",
+            "arvesse"
           ],
           "explanation": {
             "et": "„Arvesse võtma“ tähendab otsustamisel millegagi arvestama; sotsiaaltöötajate kogemusi kasutatakse järgmise etapi kavandamisel. „Kaasa võtma“ tähendab kedagi või midagi endaga kaasa viima, mitte otsustamisel arvestama. „Vastu võtma“ tähendab näiteks midagi saadut aktsepteerima, „maha võtma“ aga midagi eemaldama või vähendama; kumbki ei väljenda siin vajalikku tähendust.",
@@ -293,8 +293,8 @@
           ],
           "options": [
             "levimise",
-            "puudumise",
             "kasutamise",
+            "puudumise",
             "jagamise"
           ],
           "explanation": {

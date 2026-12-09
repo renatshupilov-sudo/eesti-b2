@@ -1,6 +1,6 @@
 {
   "id": "vaiketootjate-kaubaringid-loigud-ja-vaited",
-  "version": 2,
+  "version": 3,
   "type": "paragraph-match",
   "title": {
     "et": "Kuidas viia kaup kaugematesse küladesse?",
@@ -19,9 +19,9 @@
     "paragraphs": [
       "Ühe piirkonna väiketootjad otsustasid hakata korraldama ühiseid kaubaringe, et viia oma tooted kaugemal elavate klientideni. Esialgu kavandati sõidud selle järgi, kus oli kõige rohkem elanikke. Tellimuste andmeid uurides selgus aga, et rahvarohketes kohtades oli inimestel juba üsna hea valik ostuvõimalusi. Väiksemates külades seevastu leidus inimesi, kes pidid värske toidu saamiseks sõitma kümneid kilomeetreid. Seetõttu valiti peatuskohad selle põhjal, kui keeruline oli kohalikel inimestel seni vajalikku kaupa hankida.",
       "Esimestel nädalatel võtsid tootjad autosse kaasa enam-vähem sama koguse kaupa nagu tavaliselt turule minnes. Õhtuks jäi aga osa kiiresti riknevaid tooteid müümata. Korraldajad võtsid kasutusele süsteemi, mille kaudu sai ostja soovitud kauba juba eelmisel päeval kirja panna. Nii oli enne väljasõitu teada, kui palju oli vaja kaasa võtta näiteks piimatooteid ja leiba. Autosse jäeti siiski veidi lisaruumi kaubale nende jaoks, kes eelistasid valiku teha kohapeal.",
-      "Mõned talunikud kahtlesid, kas ühise sõiduki kasutamine on neile rahaliselt kasulik. Ühel tootjal oli vaja kaasa panna mitu suurt kasti, teisel mahtus kogu kaup väikesesse jahutuskotti. Esialgu jagati sõiduga seotud väljaminekud võrdselt, kuid selline kord tekitas rahulolematust. Edaspidi sõltus iga tootja makstav summa sellest, kui suure osa sõiduki kaubaruumist tema tooted enda alla võtsid. Uue korra järgi ei pidanud väiksema kaubakogusega osalejad teiste vedu samal määral rahastama.",
+      "Mõned talunikud kahtlesid, kas ühise sõiduki kasutamine on neile rahaliselt kasulik. Ühel tootjal oli vaja kaasa panna mitu suurt kasti, teisel mahtus kogu kaup väikesesse jahutuskotti. Esialgu jagati sõiduga seotud väljaminekud võrdselt, kuid selline kord tekitas rahulolematust. Edaspidi sõltus iga tootja makstav summa sellest, kui suure osa sõiduki kaubaruumist tema tooted enda alla võtsid. Uue korra järgi ei pidanud vähem kaubaruumi kasutavad osalejad teiste vedu samal määral rahastama.",
       "Ühes peatuspaigas märgati, et müügi ajal kogunes auto juurde inimesi, kes ei ostnudki midagi. Nad kasutasid võimalust tuttavatega kokku saada ja uudiseid vahetada. Sellest tähelepanekust lähtudes pani külaselts lähedusse mõned pingid ning leppis kokku, et halva ilmaga võib kasutada rahvamaja eesruumi. Külaseltsi hinnangul oli kaubaringist saanud muu hulgas põhjus kodust välja tulla. Seda väärtust ei saanud aga hinnata müüdud kauba koguse järgi.",
-      "Suvel tuli ette olukordi, kus auto hilines tehnilise rikke või teetööde tõttu. Korraldajad avaldasid muudatused oma veebilehel, ent kõigil klientidel polnud võimalik neid teateid õigel ajal lugeda. Külaseltside abiga koostati nimekiri inimestest, kes soovisid viivituse korral telefonikõnet. Kedagi ei kohustatud uut teavitamisviisi kasutama. Igaüks sai valida endale sobiva kanali ning inimestel polnud enam vaja määramata ajaks tee äärde ootama jääda.",
+      "Suvel tuli ette olukordi, kus auto hilines tehnilise rikke või teetööde tõttu. Korraldajad avaldasid muudatused oma veebilehel, ent kõigil klientidel polnud võimalik neid teateid õigel ajal lugeda. Külaseltside abiga koostati nimekiri inimestest, kes soovisid viivituse korral telefonikõnet. Kedagi ei kohustatud uut teavitamisviisi kasutama. Igaüks sai valida endale sobiva kanali ning viivituse kohta teate saanud inimesed ei pidanud enam määramata ajaks tee äärde ootama jääma.",
       "Hooaja lõpus arutasid tootjad, kas oleks mõistlik sõita edaspidi suurema autoga ja lisada marsruudile uusi kohti. Nad leidsid siiski, et enne laienemist tuleb välja selgitada, kas praegust teenust suudetakse ka talvel korrapäraselt pakkuda. Kogemusi oli seni saadud peamiselt soojal aastaajal, mil teedel liikumine oli lihtsam. Otsus uute piirkondade lisamise kohta lükati kevadesse, et see põhineks ka keerulisemates oludes kogutud andmetel."
     ]
   },
@@ -35,7 +35,7 @@
           "paragraph": 3,
           "explanation": {
             "et": "Lõik C: „Edaspidi sõltus iga tootja makstav summa sellest, kui suure osa sõiduki kaubaruumist tema tooted enda alla võtsid.“ Tasu määrati koorma ruumivajaduse järgi.",
-            "ru": "Абзац C: «Edaspidi sõltus iga tootja makstav summa sellest, kui suure osa sõiduki kaubaruumist tema tooted enda alla võtsid.» Размер взноса определялся объёмом места, занятого грузом."
+            "ru": "Абзац C: размер взноса зависел от доли грузового пространства, которую занимали товары производителя."
           }
         },
         {
@@ -44,7 +44,7 @@
           "paragraph": 1,
           "explanation": {
             "et": "Lõik A: „Seetõttu valiti peatuskohad selle põhjal, kui keeruline oli kohalikel inimestel seni vajalikku kaupa hankida.“ Eelistati piirkondi, kus inimestel oli raske igapäevaseid oste teha.",
-            "ru": "Абзац A: «Seetõttu valiti peatuskohad selle põhjal, kui keeruline oli kohalikel inimestel seni vajalikku kaupa hankida.» Предпочтение отдавали местам, где было трудно совершать повседневные покупки."
+            "ru": "Абзац A: Предпочтение отдавали местам, где было трудно совершать повседневные покупки."
           }
         },
         {
@@ -53,16 +53,16 @@
           "paragraph": 5,
           "explanation": {
             "et": "Lõik E: „Külaseltside abiga koostati nimekiri inimestest, kes soovisid viivituse korral telefonikõnet.“ Telefonitsi teatamine oli veebist sõltumatu lahendus.",
-            "ru": "Абзац E: «Külaseltside abiga koostati nimekiri inimestest, kes soovisid viivituse korral telefonikõnet.» Телефонное оповещение не зависело от интернета."
+            "ru": "Абзац E: Телефонное оповещение не зависело от интернета."
           }
         },
         {
           "id": "s4",
-          "text": "Nõudluse varasem kindlakstegemine aitas vältida ülejääke.",
+          "text": "Varasem teave ostusoovide kohta võimaldas paremini planeerida rikneva kauba kogust.",
           "paragraph": 2,
           "explanation": {
-            "et": "Lõik B: „Nii oli enne väljasõitu teada, kui palju oli vaja kaasa võtta näiteks piimatooteid ja leiba.“ Eelnevalt esitatud soovid võimaldasid koguseid paremini planeerida.",
-            "ru": "Абзац B: «Nii oli enne väljasõitu teada, kui palju oli vaja kaasa võtta näiteks piimatooteid ja leiba.» Предварительные заявки позволяли точнее планировать количество товара."
+            "et": "Lõik B: ostjate eeltellimused võimaldasid enne väljasõitu vajalikku kogust hinnata. Tekst ei anna veel andmeid selle kohta, kui palju ülejäägid vähenesid.",
+            "ru": "Абзац B: предварительные заказы позволяли оценить нужное количество перед выездом. Текст ещё не приводит данных о том, насколько сократились остатки."
           }
         },
         {
@@ -71,7 +71,7 @@
           "paragraph": 6,
           "explanation": {
             "et": "Lõik F: „Nad leidsid siiski, et enne laienemist tuleb välja selgitada, kas praegust teenust suudetakse ka talvel korrapäraselt pakkuda.“ Enne uute sihtkohtade lisamist taheti saada kogemusi ka külmal aastaajal.",
-            "ru": "Абзац F: «Nad leidsid siiski, et enne laienemist tuleb välja selgitada, kas praegust teenust suudetakse ka talvel korrapäraselt pakkuda.» Перед расширением хотели получить опыт работы в холодное время года."
+            "ru": "Абзац F: Перед расширением хотели получить опыт работы в холодное время года."
           }
         },
         {
@@ -80,7 +80,7 @@
           "paragraph": 4,
           "explanation": {
             "et": "Lõik D: „Nad kasutasid võimalust tuttavatega kokku saada ja uudiseid vahetada.“ Kohaletulek võimaldas inimestel omavahel suhelda ka ilma ostuta.",
-            "ru": "Абзац D: «Nad kasutasid võimalust tuttavatega kokku saada ja uudiseid vahetada.» Люди могли общаться друг с другом даже без покупок."
+            "ru": "Абзац D: Люди могли общаться друг с другом даже без покупок."
           }
         },
         {
@@ -89,16 +89,16 @@
           "paragraph": 2,
           "explanation": {
             "et": "Lõik B: „Autosse jäeti siiski veidi lisaruumi kaubale nende jaoks, kes eelistasid valiku teha kohapeal.“ Osa tooteid võeti kaasa ilma varasema tellimuseta.",
-            "ru": "Абзац B: «Autosse jäeti siiski veidi lisaruumi kaubale nende jaoks, kes eelistasid valiku teha kohapeal.» Часть товаров брали без предварительного заказа."
+            "ru": "Абзац B: Часть товаров брали без предварительного заказа."
           }
         },
         {
           "id": "s8",
-          "text": "Kohtumiseks loodi sobivamad tingimused ka sademete korral.",
+          "text": "Kohtumiseks loodi sobivamad tingimused ka halva ilma korral.",
           "paragraph": 4,
           "explanation": {
             "et": "Lõik D: „Sellest tähelepanekust lähtudes pani külaselts lähedusse mõned pingid ning leppis kokku, et halva ilmaga võib kasutada rahvamaja eesruumi.“ Vihmase ilmaga sai seltskond viibida siseruumis.",
-            "ru": "Абзац D: «Sellest tähelepanekust lähtudes pani külaselts lähedusse mõned pingid ning leppis kokku, et halva ilmaga võib kasutada rahvamaja eesruumi.» В дождливую погоду люди могли находиться в помещении."
+            "ru": "Абзац D: В дождливую погоду люди могли находиться в помещении."
           }
         }
       ]

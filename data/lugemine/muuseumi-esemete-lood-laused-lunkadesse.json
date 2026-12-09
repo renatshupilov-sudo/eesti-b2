@@ -1,6 +1,6 @@
 {
   "id": "muuseumi-esemete-lood-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Esemed ja nende lood muuseumis",
@@ -21,7 +21,7 @@
         "Ühe väikelinna muuseumis valmistati ette näitust sellest, kuidas kohalikud elanikud olid aastakümnete jooksul oma kodusid sisustanud. Muuseumi kogudes leidus küll vanu mööbliesemeid ja fotosid, kuid nende kasutamise kohta oli vähe teada. Kuraator Mari Lepp otsustas pöörduda elanike poole. {{g1}} Nende meenutuste põhjal loodeti mõista, miks mõni ese oli perele oluline ka siis, kui selle rahaline väärtus oli väike.",
         "Ühe kapi kohta saatis omanik muuseumile kaks fotot, mis olid tehtud eri aastakümnetel. {{g2}} Selline muutus näitas, et vana mööbliese võis jääda kasutusse ka pärast pere elutingimuste muutumist.",
         "Raskusi tekkis ka siis, kui ühe foto juurde saadeti kaks erinevat mälestust. Õde väitis, et pilt oli tehtud vanavanemate kodus, vend aga mäletas hoopis naabrite korterit. {{g3}} Mõlemad versioonid lisati foto juurde koos märkusega, et pildistamiskohta ei ole õnnestunud kindlaks teha.",
-        "Paljud annetajad olid nõus oma esemeid näitusel eksponeerima, kuid ei soovinud neist lõplikult loobuda. Muuseumi töötajad pakkusid välja ajutise laenamise võimaluse. {{g4}} Selle kuupäeva saabudes pidi muuseum eseme omanikule tagastama, kui pooled ei olnud kokku leppinud laenu pikendamises.",
+        "Paljud esemete omanikud olid nõus neid näitusel eksponeerima, kuid ei soovinud neist lõplikult loobuda. Muuseumi töötajad pakkusid välja ajutise laenamise võimaluse. {{g4}} Selle kuupäeva saabudes pidi muuseum eseme omanikule tagastama, kui pooled ei olnud kokku leppinud laenu pikendamises.",
         "Näituse kujundamisel pöörati tähelepanu ka sellele, et osa külastajaid ei jaksa pikki selgitusi püsti seistes lugeda. Esialgu plaaniti paigaldada iga vitriini kõrvale põhjalik tekst. {{g5}} Lühem variant jäi esemete juurde, pikemat sai lugeda kõrvalruumis istudes.",
         "Muuseum kutsus näitust vaatama ka kohaliku kooli õpilased. Õpetajad palusid neil enne külastust kodus uurida, milliseid asju nende peres põlvest põlve edasi antakse. {{g6}} Neid võrdlusi kasutati hiljem tunnis, et arutada, miks eri peredes omistatakse sarnastele esemetele erinevat tähendust.",
         "Näituse esimesel kuul jälgisid töötajad, milliste väljapanekute juures inimesed kauem peatuvad. Ühe tagasihoidliku köögiriista kõrval tekkis sageli elav vestlus. {{g7}} Just niisugused omavahelised jutud osutasid, et eseme tähendus ei sõltunud tingimata selle haruldusest.",
@@ -34,7 +34,7 @@
         },
         {
           "id": "x2",
-          "text": "Ühel fotol oli kapp riiete hoidmiseks, teisel oli sama mööbliese kohandatud laste mänguasjade jaoks."
+          "text": "Ühel fotol hoiti kapis riideid, teisel oli sama mööbliese kohandatud laste mänguasjade hoidmiseks."
         },
         {
           "id": "x3",
@@ -95,7 +95,7 @@
           "answer": "x6",
           "explanation": {
             "et": "Laenamise võimalusele järgneb tagastamistähtaja määramine. „Selle kuupäeva saabudes“ vajab just eelnevalt nimetatud tähtaega.",
-            "ru": "После предложения временного займа устанавливается срок возврата. Selle kuupäeva saabudes («с наступлением этой даты») отсылает именно к этому сроку."
+            "ru": "После предложения временно передать предмет музею устанавливают срок возврата. Selle kuupäeva saabudes («с наступлением этой даты») отсылает именно к этому сроку."
           }
         },
         {
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x1",
           "explanation": {
-            "et": "Veebikogu jaoks tuleb küsida eraldi nõusolekut; „sellist luba“ viitab internetis avaldamise loale. Üle jääb lause E (x5): hinnakirjad ja mööbli maksumus sobivad näituse teemaga, kuid ei anna ühegi lünga järel olevale viitele vajalikku sisu (meenutused, otstarbe muutus, kaks versiooni, tagastamiskuupäev, kaks tekstipikkust, koduste näidete võrdlused, külastajate vestlused või avaldamisluba).",
-            "ru": "Для онлайн-коллекции требуется отдельное согласие; sellist luba отсылает к разрешению на интернет-публикацию. Лишнее предложение E (x5): прейскуранты и стоимость мебели соответствуют теме выставки, но не дают необходимого смыслового основания ни одной последующей отсылке (воспоминания, изменение назначения, две версии, срок возврата, две длины текста, сравнения домашних примеров, разговоры посетителей или разрешение на публикацию)."
+            "et": "Veebikogu jaoks tuleb küsida eraldi nõusolekut; „sellist luba“ viitab internetis avaldamise loale. Üle jääb hinnakirju käsitlev lause: hinnakirjad ja mööbli maksumus sobivad näituse teemaga, kuid ei anna ühegi lünga järel olevale viitele vajalikku sisu (meenutused, otstarbe muutus, kaks versiooni, tagastamiskuupäev, kaks tekstipikkust, koduste näidete võrdlused, külastajate vestlused või avaldamisluba).",
+            "ru": "Для онлайн-коллекции требуется отдельное согласие; sellist luba отсылает к разрешению на интернет-публикацию. Лишнее предложение о прейскурантах: прейскуранты и стоимость мебели соответствуют теме выставки, но не дают необходимого смыслового основания ни одной последующей отсылке (воспоминания, изменение назначения, две версии, срок возврата, две длины текста, сравнения домашних примеров, разговоры посетителей или разрешение на публикацию)."
           }
         }
       ]

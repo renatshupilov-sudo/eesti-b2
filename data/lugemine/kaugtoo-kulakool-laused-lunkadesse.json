@@ -1,6 +1,6 @@
 {
   "id": "kaugtoo-kulakool-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Kaugtöö tõi külakooli uued õpilased",
@@ -64,7 +64,7 @@
         },
         {
           "id": "x6",
-          "text": "Põliselanike ja uute tulijate ootused külaelule ei kattunud alati."
+          "text": "Kauem külas elanud inimeste ja uute tulijate ootused külaelule ei kattunud alati."
         },
         {
           "id": "x7",
@@ -84,8 +84,8 @@
           "id": "g1",
           "answer": "x3",
           "explanation": {
-            "et": "Lause annab põhjuse, miks volikogu sulgemist arutas; „siiski“ järgmises lauses vastandab direktori seisukoha.",
-            "ru": "Предложение объясняет, почему совет обсуждал закрытие; «siiski» далее противопоставляет позицию директора."
+            "et": "Lause toob välja sulgemisarutelu põhjuse: suured ülalpidamiskulud. Järgmise lause „siiski“ vastandab sellele direktori ettepaneku. Lause volikogu üksmeelsest toetusest kooli säilitamisele on tekstiga vastuolus: volikogu arutas sulgemist.",
+            "ru": "Предложение объясняет обсуждение закрытия высокими расходами. Далее «siiski» противопоставляет этому предложение директора. Предложение о единодушной поддержке школы советом противоречит тексту: совет обсуждал закрытие."
           }
         },
         {
@@ -101,7 +101,7 @@
           "answer": "x1",
           "explanation": {
             "et": "„Seetõttu“ järgmises lauses vajab põhjust: direktori teadmine, et kohanemine on otsustav.",
-            "ru": "«Seetõttu» требует причины: директор знал, что всё решает адаптация детей."
+            "ru": "«Seetõttu» требует причины: директор считал, что выбор школы зависит от адаптации детей."
           }
         },
         {

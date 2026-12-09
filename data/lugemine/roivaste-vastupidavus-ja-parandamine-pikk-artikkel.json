@@ -1,6 +1,6 @@
 {
   "id": "roivaste-vastupidavus-ja-parandamine-pikk-artikkel",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Rõivaste vastupidavus ja parandamine (pikk artikkel)",
@@ -17,13 +17,13 @@
   "passage": {
     "title": "Mis määrab rõiva tegeliku kasutusea?",
     "paragraphs": [
-      "Kui vanast rõivast loobutakse, ei mõelda tavaliselt sellele, kui palju tööd ja loodusvarasid kulus selle valmistamiseks. Kauplustes pööratakse tähelepanu rõivaste hinnale ja välimusele, kuid ostuhetkel on raske hinnata, kui kaua uus ese kasutuskõlblikuna püsib. Ühes Eesti rakenduskõrgkoolis alustas materjaliõpetuse õppejõud Merle Saar koos üliõpilastega katset, mille keskmes oli igapäevaste rõivaste vastupidavus. Töörühm ei soovinud koostada paremate ja halvemate kaubamärkide nimekirja. Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada. Esimeseks katseks koguti eri hinnaklassidesse kuuluvaid särke ja pükse. Valikut tehes jälgiti, et esindatud oleksid nii uued kui ka varem kantud esemed. Õppejõu sõnul pidi uurimus aitama inimestel teha põhjendatud ostuotsuseid, mitte soovitama konkreetseid tootjaid.",
-      "Esialgu uuriti kangaste kulumist laboris. Ühes katses hõõruti kangaproove kindla survega vastu teist materjali ning jälgiti, millal hakkavad nähtavale ilmuma esimesed kahjustused. Selline katse võimaldas võrrelda erinevaid kangaid samades tingimustes, kuid ei jäljendanud kuigi täpselt inimese igapäevaseid liigutusi. Seepärast paluti vabatahtlikel kanda osa uuritavatest rõivastest tavapäraste tegevuste ajal ning kirjeldada, millistes kohtades ilmnesid kulumisjäljed. Näiteks ühe särgi puhul püsis kangas heas seisukorras, kuid varruka ühenduskoht hakkas lahti tulema. Laboris oli uuritud sellest kohast eemal asuvat kangaproovi, mistõttu õmbluse nõrkus jäi märkamata. Merle hinnangul ei muutnud see laborikatseid kasutuks. Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud. Nii täiendati esialgset katsekava.",
-      "Järgmises etapis uuriti, kui hõlpsasti saab kahjustatud rõivaid parandada. Õmblustöökoja töötaja näitas üliõpilastele kahte sarnase välimusega jakki. Esimesel sai katkise tõmbluku eemaldada ilma voodrit lahti võtmata, teisel tuli sama töö tegemiseks avada mitu õmblust. Mõlema jaki jaoks leidus sobiv uus tõmblukk, kuid teise parandamiseks kulus märgatavalt rohkem aega. See erinevus kajastus ka parandustöö hinnas. Kui töö muutub uue rõiva ostmisega võrreldes liiga kalliks, võib inimene loobuda parandamisest isegi juhul, kui kangas on veel heas seisukorras. Seetõttu hakkas töörühm vastupidavuse kõrval hindama ka rõivaste ehitust. Üliõpilased leidsid, et toote tegelikku kasutusiga võib mõjutada juba see, kuidas tootja on otsustanud väikese detaili kinnitada. Ostjale ei pruugi selline erinevus esmapilgul silma paista.",
-      "Katses osalenud inimestelt küsiti ka nende pesemisharjumuste kohta. Mõni pesi särke pärast iga kandmiskorda, teine lähtus pigem sellest, kas ese vajas puhastamist. Hooldussildid andsid teavet lubatud pesemistemperatuuri ja kuivatamisviisi kohta, ent mitmed osalejad tunnistasid, et valivad pesumasina programmi harjumusest. Töörühm koostas neile lühikese juhendi, mis selgitas eri hooldusvõtete mõju kangale. Esialgu kavandati juhend ühise tabelina, kus oleks kõigile uuritavatele esemetele soovitatud sama pesemisviisi. Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks. Selle asemel õpetati osalejaid tõlgendama konkreetse rõiva hooldusmärgistust. Juhendi koostajad rõhutasid, et sobiva hoolduse eesmärk ei ole pikendada rõiva eluiga puhtuse arvelt. Tööriiete ja harva kantavate pidulike rõivaste hooldamisel võivad olla erinevad põhjendatud vajadused.",
-      "Projekti käigus otsustati korraldada ka parandamisõhtu, kus inimesed said spetsialisti juhendamisel lihtsamaid töid ise teha. Korraldajad eeldasid, et osalejate peamine huvi on raha säästmine. Vestluste käigus ilmnes aga teinegi põhjus: mõne eseme asendamine uuega ei olnud omaniku jaoks samaväärne lahendus. Üks osaleja tõi kaasa mantli, mille oli saanud kingituseks oma vanaemalt. Ta oli nõus kulutama selle parandamisele rohkem, kui maksis sarnane kasutatud mantel. Teine osaleja soovis säilitada tööpükse, mis sobisid talle hästi ning millele ta ei olnud leidnud mugavat asendust. Korraldajad ei pidanud nende kogemuste põhjal vajalikuks arvutada üht rahalist piiri, millest alates parandamine end ära tasub. Selline piir jätaks tähelepanuta põhjused, mis võivad eri inimeste jaoks olla väga olulised.",
-      "Tulemuste avaldamiseks koostasid üliõpilased näidislehe, millel kirjeldati rõiva vastupidavust, parandamise keerukust ja hooldusvajadust eraldi. Üks kaubandusettevõtte esindaja pakkus välja, et need omadused võiks koondada üheks hindeks, mida oleks lihtne hinnasildi kõrvale paigutada. Merle leidis, et ühe arvu kasutamine nõuaks kokkulepet selles, kui suurt tähtsust iga omadus hinnangus omab. Näiteks võib üks ostja eelistada kergesti parandatavat jakki, teine aga vajada töörõivast, mis talub sagedast pesemist. Ühine hinne varjaks selliseid erinevusi. Töörühm otsustas jätta näidislehele eraldi kirjeldused ja lisada näiteid sellest, millistes olukordades võiks üks või teine omadus ostjale tähtis olla. Samuti märgiti, et väikese katse põhjal ei saa veel teha järeldusi kogu turul müüdavate rõivaste kohta.",
-      "Rõivaste pikem kasutamine ei tähenda, et inimene peaks ostma kõige kallima eseme või loobuma uutest ostudest isegi siis, kui vana rõivas ei vasta enam tema vajadustele. Ka suurema hinna taga võivad olla omadused, millel pole vastupidavusega otsest seost. Samuti ei saa tarbijale panna vastutust puuduste eest, mis on tekkinud juba toote kavandamisel. Tootjatel on võimalik muuta rõivaste parandamine lihtsamaks, näiteks arvestades kuluvate detailide vahetamise vajadusega. Kauplused saavad omalt poolt aidata, kui pakuvad ostjale arusaadavat teavet materjalide ja hoolduse kohta. Tarbija otsus sõltub aga sellest, millises olukorras ta rõivast kasutab. Seega ei seisne lahendus ühes kindlas ostureeglis, vaid tootjate, müüjate ja kasutajate paremas koostöös. Selline lähenemine aitaks vähendada olukordi, kus veel kasutuskõlblik ese jääb tarbetult seisma või jõuab jäätmete hulka."
+      "Rõivast ostes pööratakse tavaliselt tähelepanu hinnale ja välimusele, kuid raske on hinnata, kui kaua ese kasutuskõlblikuna püsib. Ühes Eesti rakenduskõrgkoolis alustas materjaliõpetuse õppejõud Merle Saar koos üliõpilastega katset, mille keskmes oli igapäevaste rõivaste vastupidavus. Töörühm ei soovinud koostada paremate ja halvemate kaubamärkide nimekirja. Uuriti hoopis tunnuseid, mille põhjal võiks ostja otsustada, kas rõivast saab kaua kanda ja vajaduse korral parandada. Katseks koguti eri hinnaklassidesse kuuluvaid uusi ja varem kantud särke ning pükse.",
+      "Esialgu uuriti kangaste kulumist laboris. Kangaproove hõõruti kindla survega vastu teist materjali ning jälgiti esimeste kahjustuste tekkimist. Nii sai kangaid võrrelda samades tingimustes, kuid katse ei jäljendanud inimese igapäevaseid liigutusi. Seepärast paluti vabatahtlikel kanda osa rõivaid tavapäraste tegevuste ajal ja kirjeldada kulumisjälgi. Ühe särgi kangas püsis heas seisukorras, kuid varruka õmblus hakkas hargnema. Laboris oli uuritud õmblusest eemal asuvat kangaproovi. Merle hinnangul ei muutnud see laborikatseid kasutuks, vaid näitas, et materjali kõrval tuleb uurida rõivaosade ühendusviisi.",
+      "Järgmisena uuriti parandamise keerukust. Õmblustöökoja töötaja näitas üliõpilastele kahte sarnase välimusega jakki. Esimesel sai katkise tõmbluku eemaldada voodrit lahti võtmata, teisel tuli avada mitu õmblust. Mõlemale jakile leidus sobiv uus tõmblukk, kuid teise parandamiseks kulus rohkem aega. Erinevus kajastus ka parandustöö hinnas. Kui remont muutub uue rõiva ostmisega võrreldes liiga kalliks, võib omanik sellest loobuda, kuigi kangas on veel heas seisukorras. Seetõttu hakati hindama ka rõivaste ehitust. Väikese detaili kinnitusviis võib mõjutada kogu eseme kasutusiga.",
+      "Osalejatelt küsiti ka pesemisharjumuste kohta. Mõni pesi särke pärast iga kandmiskorda, teine lähtus sellest, kas ese vajas puhastamist. Hooldussildid andsid teavet lubatud pesemistemperatuuri ja kuivatamisviisi kohta, ent mitu osalejat valisid pesuprogrammi harjumusest. Töörühm koostas neile hooldusjuhendi. Esialgu plaaniti ühist tabelit, mis soovitaks kõigile esemetele sama pesemisviisi. Sellest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks. Selle asemel õpetati tõlgendama konkreetse rõiva hooldusmärgistust. Juhendajate sõnul ei tohiks rõiva eluiga pikendada puhtuse arvelt.",
+      "Projekti käigus korraldati ka parandamisõhtu, kus inimesed said spetsialisti juhendamisel lihtsamaid töid ise teha. Korraldajad eeldasid, et peamine huvi on raha säästmine. Vestlustest ilmnes aga, et uue eseme ostmine ei olnud alati omaniku jaoks samaväärne lahendus. Üks osaleja tõi vanaemalt kingituseks saadud mantli ja oli valmis kulutama selle parandamisele rohkem, kui maksis sarnane kasutatud mantel. Teine soovis säilitada hästi istuvaid tööpükse, millele ta polnud leidnud asendust. Üks kindel rahaline tasuvuspiir jätaks sellised isiklikud põhjused tähelepanuta.",
+      "Üliõpilased koostasid tulemuste avaldamiseks näidislehe, millel kirjeldati vastupidavust, parandamise keerukust ja hooldusvajadust eraldi. Kaubandusettevõtte esindaja pakkus välja ühe koondhinde, mida saaks hinnasildi kõrvale paigutada. Merle leidis, et selleks tuleks kokku leppida iga omaduse tähtsuses. Üks ostja võib eelistada kergesti parandatavat jakki, teine vajada sagedast pesemist taluvaid töörõivaid. Ühine hinne varjaks neid erinevusi. Näidislehele jäeti eraldi kirjeldused koos näidetega eri kasutusolukordadest. Väikese katse põhjal ei saa siiski teha järeldusi kogu rõivaturu kohta.",
+      "Rõivaste pikem kasutamine ei tähenda, et inimene peaks ostma kõige kallima eseme. Kõrge hind võib tuleneda omadustest, millel pole vastupidavusega otsest seost. Samuti ei saa tarbijat pidada vastutavaks toote kavandamisel tekkinud puuduste eest. Tootjatel on võimalik muuta rõivaste parandamine lihtsamaks, näiteks arvestades kuluvate detailide vahetamise vajadusega. Kauplused saavad pakkuda arusaadavat teavet materjalide ja hoolduse kohta. Tarbija otsus sõltub aga sellest, millises olukorras ta rõivast kasutab. Lahendus ei seisne ühes kindlas ostureeglis, vaid tootjate, müüjate ja kasutajate paremas koostöös."
     ]
   },
   "items": [
@@ -46,8 +46,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: „Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada.“ Eesmärk oli anda ostjale hindamisaluseid, mitte järjestada tootjaid ega võrrelda müügihindu.",
-        "ru": "Абзац 1: «Selle asemel uuriti, milliste tunnuste põhjal võiks tarbija juba kaupluses otsustada, kas rõivast on võimalik kaua kanda ja vajaduse korral parandada.» Цель — дать покупателю критерии выбора долговечной и ремонтопригодной одежды, а не ранжировать производителей или сравнивать продажные цены."
+        "et": "Lõik 1: uuriti tunnuseid, mille põhjal ostja saaks hinnata rõiva kestvust ja parandatavust. Eesmärk polnud tootjate järjestamine ega hindade võrdlemine.",
+        "ru": "Абзац 1: изучали признаки, по которым покупатель может оценить долговечность и ремонтопригодность одежды. Целью не были рейтинг производителей или сравнение цен."
       }
     },
     {
@@ -69,8 +69,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 2: „Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud.“ Nõrk koht oli õmbluses, mitte katses uuritud kangas; laborikatse ei tekitanud seda kahjustust ja vabatahtlike katse täiendas uuringut. Hõõrumiskatses kasutatud kangaproov paiknes varruka õmblusest eemal, seega ei saanud selle katse käigus õmblus kahjustada.",
-        "ru": "Абзац 2: «Pigem näitas juhtum, et materjali tugevuse kõrval tuleb uurida ka seda, kuidas rõiva eri osad on omavahel ühendatud.» Слабым местом оказался шов, а не исследуемая ткань. Лабораторный опыт не вызвал это повреждение, а испытание при носке дополнило исследование. В лаборатории испытывали образец ткани, взятый вдали от шва рукава, поэтому это испытание не могло повредить сам шов."
+        "et": "Lõik 2: kangas jäi terveks, kuid õmblus hargnes. Seetõttu tuleb uurida nii materjali kui ka ühendusviisi. Laboris ei uuritud õmblust ja vabatahtlike katse täiendas laborikatset.",
+        "ru": "Абзац 2: ткань осталась целой, но шов начал распускаться. Поэтому надо исследовать и материал, и способ соединения деталей. В лаборатории шов не испытывали; опыт при носке дополнил лабораторный."
       }
     },
     {
@@ -87,13 +87,13 @@
         },
         {
           "id": "c",
-          "text": "Detailide kinnitusviis võib muuta rõiva remondi majanduslikult ebaotstarbekaks."
+          "text": "Detailide kinnitusviis võib muuta rõiva parandamise liiga kalliks."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 3: „Kui töö muutub uue rõiva ostmisega võrreldes liiga kalliks, võib inimene loobuda parandamisest isegi juhul, kui kangas on veel heas seisukorras.“ Mõlemale jakile leidus varuosa, kuid töömaht erines konstruktsiooni tõttu. Ostuhinda remondikulu ennustajana ei käsitleta.",
-        "ru": "Абзац 3: «Kui töö muutub uue rõiva ostmisega võrreldes liiga kalliks, võib inimene loobuda parandamisest isegi juhul, kui kangas on veel heas seisukorras.» Для обеих курток нашлась запчасть, но конструкция влияла на трудоёмкость и цену ремонта. Цена покупки не рассматривается как показатель стоимости ремонта."
+        "et": "Lõik 3: mõlemale jakile leidus tõmblukk, kuid erinev kinnitusviis suurendas teise töömahtu ja hinda. Ostuhinda remondikulu ennustajana ei käsitleta.",
+        "ru": "Абзац 3: молнии нашлись для обеих курток, но способ крепления увеличил трудоёмкость и стоимость второго ремонта. Цена покупки как показатель цены ремонта не рассматривается."
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 4: „Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks.“ Ühise pesemisviisi asemel õpetati lugema konkreetse rõiva märgistust; pesemisharjumuste aluseks võtmine ega tabeli eelistamine polnud muutuse põhjus.",
-        "ru": "Абзац 4: «Sellest mõttest loobuti, sest eri materjalide vajadused osutusid liiga erinevaks.» Вместо общего режима стирки участников учили понимать маркировку конкретного изделия. Причиной не были использование привычек участников как основы рекомендаций или предпочтение общей таблицы."
+        "et": "Lõik 4: eri materjalide hooldusvajadused olid erinevad. Seetõttu õpetati lugema konkreetse rõiva hooldusmärgistust, mitte lähtuma harjumusest või ühest pesemisviisist.",
+        "ru": "Абзац 4: материалы требуют разного ухода. Поэтому учили читать маркировку конкретного изделия, а не полагаться на привычки или единый режим стирки."
       }
     },
     {
@@ -138,8 +138,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Lõik 5: „Selline piir jätaks tähelepanuta põhjused, mis võivad eri inimeste jaoks olla väga olulised.“ Mantli emotsionaalne väärtus ja pükste mugavus näitasid, et rahaline võrdlus ei ole piisav. Spetsialisti hinna mõju osalemisele ei tuvastatud.",
-        "ru": "Абзац 5: «Selline piir jätaks tähelepanuta põhjused, mis võivad eri inimeste jaoks olla väga olulised.» Эмоциональная ценность пальто и удобство брюк показали, что денежного сравнения недостаточно. Влияние цены услуг специалиста на участие не установлено."
+        "et": "Lõik 5: mantli emotsionaalne väärtus ja tööpükste sobivus näitasid, et rahaline võrdlus üksi ei piisa. Spetsialisti hinna mõju osalemisele ei tuvastatud.",
+        "ru": "Абзац 5: памятное пальто и хорошо сидящие рабочие брюки показали, что одного денежного сравнения недостаточно. Влияние цены услуг специалиста на участие не установлено."
       }
     },
     {
@@ -161,8 +161,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 6: „Ühine hinne varjaks selliseid erinevusi.“ Ostjate vajadused erinevad; seetõttu ei sobi omaduste kaalumine üheks hindeks. Lühem hinnasildi kõrval olev hinnang oli hoopis kaubandusettevõtte esindaja ettepanek, millest loobuti; katse laiendamist ei nimetatud valiku põhjusena.",
-        "ru": "Абзац 6: «Ühine hinne varjaks selliseid erinevusi.» Потребности покупателей различаются, поэтому единый балл скрывал бы важные различия. Краткая оценка рядом с ценником была предложением представителя торговли, от которого отказались; расширение эксперимента не названо причиной выбора."
+        "et": "Lõik 6: ostjad tähtsustavad erinevaid omadusi, mida üks hinne varjaks. Hinnasildi kõrval olev koondhinne oli ettepanek, millest loobuti; katse laiendamine polnud valiku põhjus.",
+        "ru": "Абзац 6: покупателям важны разные свойства, которые единая оценка скрыла бы. От предложения разместить общий балл рядом с ценником отказались; расширение исследования не было причиной выбора."
       }
     },
     {
@@ -184,8 +184,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Lõik 7: „Seega ei seisne lahendus ühes kindlas ostureeglis, vaid tootjate, müüjate ja kasutajate paremas koostöös.“ Autor nimetab tootja, müüja ja kasutaja rolli. Ta ei võrdsusta kõrgemat hinda vastupidavusega ega jäta vastutust tarbijale.",
-        "ru": "Абзац 7: «Seega ei seisne lahendus ühes kindlas ostureeglis, vaid tootjate, müüjate ja kasutajate paremas koostöös.» Автор выделяет роли производителя, продавца и пользователя. Он не приравнивает высокую цену к долговечности и не возлагает ответственность на покупателя."
+        "et": "Lõik 7: autor nimetab tootja, müüja ja kasutaja rolli. Ta ei võrdsusta kõrget hinda vastupidavusega ega jäta vastutust tarbijale.",
+        "ru": "Абзац 7: автор выделяет роли производителя, продавца и пользователя. Высокую цену не приравнивают к долговечности и не возлагают всю ответственность на покупателя."
       }
     }
   ],

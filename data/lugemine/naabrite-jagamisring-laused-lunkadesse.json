@@ -1,6 +1,6 @@
 {
   "id": "naabrite-jagamisring-laused-lunkadesse",
-  "version": 1,
+  "version": 2,
   "type": "sentence-bank",
   "title": {
     "et": "Naabrite jagamisring: tööriistade ja oskuste laenutamine",
@@ -22,7 +22,7 @@
         "Ühist nimekirja hakati pidama lihtsas veebikeskkonnas. Iga liige sai sinna lisada eseme nimetuse ja aja, millal seda laenata tohib. Kadi ei soovinud aga liikmete aadresse kõigile nähtavaks teha. {{g2}} Nii jäi täpne üleandmiskoht ainult omaniku ja laenaja teada.",
         "Peagi ilmnes, et ainult töövahendite nimekirjast ei piisa. Näiteks soovis üks elanik laenata plaadilõikurit, kuid polnud sellise seadmega varem töötanud. {{g3}} Pärast lühikest õpetust oskas laenaja hinnata, millise tööga ta ise hakkama saab. Sellest kogemusest tekkis mõte lisada nimekirja ka oskused, näiteks jalgratta parandamine või kardinate õmblemine.",
         "Oskuste jagamisel tekkis küsimus, kuidas vältida olukorda, kus mõned annavad pidevalt abi, kuid ei saa ise midagi vastu. Arutelul kaaluti iga abistamise minuti täpset arvestamist. {{g4}} Selle asemel lepiti kokku, et igaüks määrab ise, kui sageli ja millistel tingimustel ta teisi aitab.",
-        "Omanikud tahtsid olla kindlad, et saavad oma töövahendid tagasi samas seisukorras. {{g5}} Kui tagastamisel ilmnes uus kahjustus, oli võimalik nende piltide põhjal otsustada, kas see oli olemas juba enne laenamist.",
+        "Omanikud tahtsid olla kindlad, et saavad oma töövahendid tagasi samas seisukorras. {{g5}} Kui tagastamisel märgati kahjustust, sai nende piltide abil hinnata, kas see oli olemas juba enne laenamist.",
         "Üks eakas elanik tahtis oma aiatööriistu pakkuda, kuid ei soovinud veebikeskkonnas kontot luua. {{g6}} Kord nädalas kandis vabatahtlik paberil tehtud muudatused veebinimekirja.",
         "Kolme kuu pärast palus Kadi liikmetel kirja panna, millist kasu nad jagamisringist saanud olid. Vastustes nimetati kokkuhoidu ja uusi praktilisi teadmisi. {{g7}} Seepärast otsustasid korraldajad edaspidi uurida ka seda, kuidas muutub elanike omavaheline suhtlus.",
         "Teistele linnaosadele soovitab Kadi alustada väikese rühmaga, kus inimesed saavad ise sobivad reeglid kokku leppida. Ta ei pea vajalikuks kehtestada igal pool samasugust süsteemi. {{g8}} Ühiseks põhimõtteks võiks tema hinnangul jääda hoopis see, et jagamine vastab tegelikele vajadustele ega muutu uueks koormaks."
@@ -70,56 +70,56 @@
           "id": "g1",
           "answer": "x3",
           "explanation": {
-            "et": "Lause C toob konkreetse näite tarbetust ostust: samasugune puur oli naabruses juba olemas. Järgnev „just selliseid tarbetuid väljaminekuid“ üldistab seda näidet.",
-            "ru": "Предложение C приводит конкретный пример лишней покупки: такая же дрель уже была у соседей. Следующая фраза обобщает этот пример, говоря именно о таких ненужных расходах."
+            "et": "Lause toob konkreetse näite tarbetust ostust: samasugune puur oli naabruses juba olemas. Järgnev „just selliseid tarbetuid väljaminekuid“ üldistab seda näidet.",
+            "ru": "Предложение приводит конкретный пример лишней покупки: такая же дрель уже была у соседей. Следующая фраза обобщает этот пример, говоря именно о таких ненужных расходах."
           }
         },
         {
           "id": "g2",
           "answer": "x9",
           "explanation": {
-            "et": "Lause I selgitab privaatsusprobleemi lahendust: omanikuga saab ühendust võtta aadressi avaldamata. Järgnev lause täpsustab, kes üleandmiskohta teab.",
-            "ru": "Предложение I объясняет решение проблемы конфиденциальности: связаться с владельцем можно без публикации адреса. Следующая фраза уточняет, кому известно место передачи."
+            "et": "Lause selgitab privaatsusprobleemi lahendust: omanikuga saab ühendust võtta aadressi avaldamata. Järgnev lause täpsustab, kes üleandmiskohta teab.",
+            "ru": "Предложение объясняет решение проблемы конфиденциальности: связаться с владельцем можно без публикации адреса. Следующая фраза уточняет, кому известно место передачи."
           }
         },
         {
           "id": "g3",
           "answer": "x6",
           "explanation": {
-            "et": "Lause F kirjeldab praktilist juhendamist, mida kogenematu plaadilõikuri kasutaja vajas. Järgnev „Pärast lühikest õpetust“ viitab just sellele juhendamisele.",
-            "ru": "Предложение F описывает инструктаж, необходимый неопытному пользователю плиткореза. Следующая фраза «после короткого обучения» отсылает именно к этому инструктажу."
+            "et": "Lause kirjeldab praktilist juhendamist, mida kogenematu plaadilõikuri kasutaja vajas. Järgnev „Pärast lühikest õpetust“ viitab just sellele juhendamisele.",
+            "ru": "Предложение описывает инструктаж, необходимый неопытному пользователю плиткореза. Следующая фраза «после короткого обучения» отсылает именно к этому инструктажу."
           }
         },
         {
           "id": "g4",
           "answer": "x7",
           "explanation": {
-            "et": "Lause G lükkab tagasi eelnevalt kaalutud ajapõhise arvestuse ning põhjendab loobumist. Järgnev „Selle asemel“ tutvustab vabatahtlikku alternatiivi.",
-            "ru": "Предложение G отвергает обсуждавшийся учёт времени и объясняет причину. Следующее «вместо этого» вводит добровольную альтернативу."
+            "et": "Lause lükkab tagasi eelnevalt kaalutud ajapõhise arvestuse ning põhjendab loobumist. Järgnev „Selle asemel“ tutvustab vabatahtlikku alternatiivi.",
+            "ru": "Предложение отвергает обсуждавшийся учёт времени и объясняет причину. Следующее «вместо этого» вводит добровольную альтернативу."
           }
         },
         {
           "id": "g5",
           "answer": "x1",
           "explanation": {
-            "et": "Lause A pakub lahenduse omanike murele eseme seisukorra pärast. Järgnev „nende piltide põhjal“ eeldab enne üleandmist tehtud fotosid.",
-            "ru": "Предложение A предлагает решение проблемы сохранности вещей. Следующая фраза «на основании этих фотографий» предполагает снимки, сделанные до передачи."
+            "et": "Lause pakub lahenduse omanike murele eseme seisukorra pärast. Järgnev viide piltidele eeldab enne üleandmist tehtud fotosid.",
+            "ru": "Предложение предлагает решение проблемы сохранности вещей. Следующая фраза «на основании этих фотографий» предполагает снимки, сделанные до передачи."
           }
         },
         {
           "id": "g6",
           "answer": "x4",
           "explanation": {
-            "et": "Lause D annab veebikontota osalejale võimaluse kasutada pabertabelit. Järgmises lauses selgitatakse, kuidas paberil olev teave veebinimekirja jõuab.",
-            "ru": "Предложение D даёт участнику без учётной записи возможность пользоваться бумажной таблицей. Далее объясняется, как сведения с бумаги переносятся в онлайн-список."
+            "et": "Lause annab veebikontota osalejale võimaluse kasutada pabertabelit. Järgmises lauses selgitatakse, kuidas paberil olev teave veebinimekirja jõuab.",
+            "ru": "Предложение даёт участнику без учётной записи возможность пользоваться бумажной таблицей. Далее объясняется, как сведения с бумаги переносятся в онлайн-список."
           }
         },
         {
           "id": "g7",
           "answer": "x8",
           "explanation": {
-            "et": "Lause H lisab rahalisele ja praktilisele kasule sotsiaalse tulemuse. Just sõprussuhete tekkimine põhjendab järgnevat otsust uurida edaspidi ka elanike omavahelist suhtlust.",
-            "ru": "Предложение H добавляет к экономической и практической пользе социальный результат. Именно возникновение дружеских отношений объясняет решение изучать в дальнейшем и общение между жителями."
+            "et": "Lause lisab rahalisele ja praktilisele kasule sotsiaalse tulemuse. Just sõprussuhete tekkimine põhjendab järgnevat otsust uurida edaspidi ka elanike omavahelist suhtlust.",
+            "ru": "Предложение добавляет к экономической и практической пользе социальный результат. Именно возникновение дружеских отношений объясняет решение изучать в дальнейшем и общение между жителями."
           }
         },
         {

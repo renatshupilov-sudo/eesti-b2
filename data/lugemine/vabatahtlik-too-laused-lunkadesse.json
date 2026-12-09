@@ -1,14 +1,14 @@
 {
   "id": "vabatahtlik-too-laused-lunkadesse",
-  "version": 2,
+  "version": 3,
   "type": "sentence-bank",
   "title": {
     "et": "Miks inimesed teevad tasuta tööd?",
     "ru": "Почему люди работают бесплатно?"
   },
   "instruction": {
-    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle.",
-    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее."
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
   },
   "skill": "lugemine",
   "topic": "riik-ja-uhiskond",
@@ -18,12 +18,12 @@
     {
       "id": "t1",
       "paragraphs": [
-        "Eestis tegeleb vabatahtliku tööga märkimisväärne osa täiskasvanutest, kuigi paljud neist ei nimeta seda nii. {{g1}} Vabatahtlikuks tööks peetakse aga üldjuhul tegevust, mida tehakse omal vabal tahtel ja tasu saamata teiste inimeste, looduse või ühiskonna heaks. Nii võib vabatahtlik olla nii loomade varjupaigas abiline kui ka spordivõistlusel kohtunik.",
-        "Uurijad on vabatahtlike motiive aastaid kaardistanud. {{g2}} Noorte puhul lisandub sageli veel üks põhjus: soov saada töökogemust, mida saab hiljem CV-sse kirjutada. Tööandjad hindavad sellist kogemust üha enam, sest see näitab algatusvõimet ja oskust meeskonnas töötada. Mõni tuleb vabatahtlikuks ka selleks, et leida uusi tuttavaid või proovida midagi, millega igapäevatöös kokku ei puutu.",
-        "Vabatahtlik töö ei ole siiski ainult ühepoolne andmine. {{g3}} Mitmed uuringud on näidanud, et regulaarselt vabatahtlikuna tegutsevad inimesed tunnevad end vähem üksikuna ja hindavad oma elukvaliteeti kõrgemaks. {{g4}} Vabatahtlik töö annab neile põhjuse kodust välja minna ja tunda end taas vajalikuna.",
-        "Organisatsioonide jaoks ei ole vabatahtlike kaasamine aga sugugi tasuta. {{g5}} Kui uus abiline jäetakse esimestel nädalatel omapäi, kaob tal kiiresti motivatsioon ning ta ei tule enam tagasi. Seetõttu on paljud ühingud määranud vabatahtlike koordinaatori, kelle ülesanne on uusi inimesi juhendada ja nendega ühendust hoida. Hea koordinaator teab, milliseid ülesandeid keegi teha tahab, ja oskab õigel ajal tänada.",
-        "Viimastel aastatel on levinud uus vorm – lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
-        "Vabatahtlikku tööd korraldavate organisatsioonide esindajad loodavad, et riik ja omavalitsused hakkavad seda rohkem väärtustama. {{g8}} Lõppude lõpuks on just vabatahtlikud need, kes sageli täidavad lüngad, mida avalik sektor ei jõua katta."
+        "Mõnikord teevad inimesed vabatahtlikku tööd, ilma et nad seda ise nii nimetaksid. {{g1}} Vabatahtlikuks tööks peetakse aga üldjuhul tegevust, mida tehakse omal vabal tahtel ja tasu saamata teiste inimeste, looduse või ühiskonna heaks. Nii võib vabatahtlik olla nii loomade varjupaigas abiline kui ka spordivõistlusel kohtunik.",
+        "Vabatahtlikel võib olla tegutsemiseks mitu põhjust. {{g2}} Noorte puhul lisandub sageli veel üks põhjus: soov saada töökogemust, mida saab hiljem CV-sse kirjutada. Selline kogemus võib tööandjale näidata algatusvõimet ja meeskonnatöö oskust. Mõni tuleb vabatahtlikuks ka selleks, et leida uusi tuttavaid või proovida midagi, millega ta igapäevatöös kokku ei puutu.",
+        "Vabatahtlik töö ei ole siiski ainult ühepoolne andmine. {{g3}} Regulaarne vabatahtlik tegevus võib pakkuda võimalust teistega kohtuda ja üksildust vähendada. {{g4}} Vabatahtlik töö annab neile põhjuse kodust välja minna ja tunda end taas vajalikuna.",
+        "Organisatsioonide jaoks ei ole vabatahtlike kaasamine aga sugugi tasuta. {{g5}} Kui uus abiline jäetakse esimestel nädalatel omapäi, võib tal motivatsioon kaduda ning ta ei pruugi enam tagasi tulla. Seetõttu on paljud ühingud määranud vabatahtlike koordinaatori, kelle ülesanne on uusi inimesi juhendada ja nendega ühendust hoida. Hea koordinaator teab, milliseid ülesandeid keegi teha tahab, ja oskab õigel ajal tänada.",
+        "Kõigil pole võimalik pikaajaliselt pühenduda. Sellistele inimestele sobib lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
+        "Vabatahtlikku tööd korraldavate organisatsioonide esindajad loodavad, et riik ja omavalitsused hakkavad seda rohkem väärtustama. {{g8}} Vabatahtlikud saavad avalikke teenuseid täiendada, kuid nende panus ei asenda asutuste vastutust."
       ],
       "sentences": [
         {
@@ -44,7 +44,7 @@
         },
         {
           "id": "x5",
-          "text": "Kõige sagedamini nimetatakse soovi olla kasulik ning tunda, et oma tegevusega saab midagi muuta."
+          "text": "Üks levinud motiiv on soov olla kasulik ning tunda, et oma tegevusega saab midagi muuta."
         },
         {
           "id": "x6",
@@ -56,7 +56,7 @@
         },
         {
           "id": "x8",
-          "text": "Eriti suur on see mõju eakatele, kelle suhtlusringkond on pärast pensionile jäämist ahenenud."
+          "text": "Selline võimalus võib olla eriti tähtis eakatele, kelle suhtlusringkond on pärast pensionile jäämist ahenenud."
         },
         {
           "id": "x9",
@@ -68,64 +68,64 @@
           "id": "g1",
           "answer": "x3",
           "explanation": {
-            "et": "Lause C toob näited tegevustest, mida inimesed ei pea tööks; järgmine lause algab vastandava „aga“-ga.",
-            "ru": "Предложение C приводит примеры занятий, которые люди не считают работой; следующее предложение начинается с противительного «aga»."
+            "et": "Lause toob näited tegevustest, mida inimesed ei pea tööks; järgmine lause algab vastandava „aga“-ga.",
+            "ru": "Предложение приводит примеры занятий, которые люди не считают работой; следующее предложение начинается с противительного «aga»."
           }
         },
         {
           "id": "g2",
           "answer": "x5",
           "explanation": {
-            "et": "Lause E nimetab motiivi; järgmine lause räägib „veel ühest põhjusest“.",
-            "ru": "Предложение E называет мотив; следующее говорит «ещё об одной причине»."
+            "et": "Lause nimetab motiivi; järgmine lause räägib „veel ühest põhjusest“.",
+            "ru": "Предложение называет мотив; следующее говорит «ещё об одной причине»."
           }
         },
         {
           "id": "g3",
           "answer": "x1",
           "explanation": {
-            "et": "Lause A jätkab mõtet, et vabatahtlik töö ei ole ühepoolne andmine.",
-            "ru": "Предложение A продолжает мысль, что волонтёрство — это не помощь другим без какой-либо отдачи для себя."
+            "et": "Lause jätkab mõtet, et vabatahtlik töö ei ole ühepoolne andmine.",
+            "ru": "Предложение продолжает мысль, что волонтёрство — это не помощь другим без какой-либо отдачи для себя."
           }
         },
         {
           "id": "g4",
           "answer": "x8",
           "explanation": {
-            "et": "Lause H „see mõju“ viitab eelmises lauses kirjeldatud uuringute tulemustele.",
-            "ru": "«Это влияние» в предложении H отсылает к результатам исследований из предыдущего предложения."
+            "et": "Võimalus teistega kohtuda on eriti tähtis neile, kelle suhtlusringkond on vähenenud. Järgnev „neile“ viitab nimetatud eakatele.",
+            "ru": "Возможность встречаться с другими особенно важна тем, чей круг общения сократился. Следующее «neile» относится к упомянутым пожилым людям."
           }
         },
         {
           "id": "g5",
           "answer": "x7",
           "explanation": {
-            "et": "Lause G selgitab, miks vabatahtlike kaasamine „ei ole tasuta“: see nõuab aega ja raha.",
-            "ru": "Предложение G объясняет, почему привлечение волонтёров «не бесплатно»: нужны время и деньги."
+            "et": "Lause selgitab, miks vabatahtlike kaasamine „ei ole tasuta“: see nõuab aega ja raha.",
+            "ru": "Предложение объясняет, почему привлечение волонтёров «не бесплатно»: нужны время и деньги."
           }
         },
         {
           "id": "g6",
           "answer": "x9",
           "explanation": {
-            "et": "Lause I kirjeldab episoodilist vabatahtlikku tööd; järgmine lause nimetab seda „paindlikkuseks“.",
-            "ru": "Предложение I описывает эпизодическое волонтёрство; следующее называет это «гибкостью»."
+            "et": "Lause kirjeldab episoodilist vabatahtlikku tööd; järgmine lause nimetab seda „paindlikkuseks“.",
+            "ru": "Предложение описывает эпизодическое волонтёрство; следующее называет это «гибкостью»."
           }
         },
         {
           "id": "g7",
           "answer": "x4",
           "explanation": {
-            "et": "Lause D vastandab: inimestele sobib, organisatsioonidele tähendab „aga“ lisatööd.",
-            "ru": "Предложение D противопоставляет: людям удобно, а для организаций это дополнительная работа."
+            "et": "Lause vastandab: inimestele sobib, organisatsioonidele tähendab „aga“ lisatööd.",
+            "ru": "Предложение противопоставляет: людям удобно, а для организаций это дополнительная работа."
           }
         },
         {
           "id": "g8",
           "answer": "x2",
           "explanation": {
-            "et": "Lause B „Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Lause F jääb üle: „kohustuslik praktika“ ei sobi vabatahtliku töö kirjeldusega ja „sellise“ ei viita ühelegi tekstis nimetatud praktikale.",
-            "ru": "«По их словам» в B отсылает к представителям организаций и продолжает тему признания. Предложение F лишнее: «обязательная практика» не сочетается с добровольностью, а «такой» не отсылает ни к какой практике в тексте."
+            "et": "„Nende sõnul“ viitab organisatsioonide esindajatele ja jätkab tunnustuse teemat. Üle jääb lause kohustusliku praktika kohta: kohustuslik praktika ei ole vabatahtlik töö ja „sellise“ ei viita tekstis millelegi.",
+            "ru": "«По их словам» относится к представителям организаций и продолжает тему признания. Лишнее — предложение об обязательной практике: обязательная практика не является добровольной работой, а «sellise» ни к чему в тексте не отсылает."
           }
         }
       ]
@@ -143,6 +143,6 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original text; human linguistic review pending."
+    "note": "AI-authored original text; human linguistic review pending. Revised by GPT (2026-12-08) and Claude after independent audit (2026-12-09); status restored per CONTENT_SCHEMA step 4."
   }
 }

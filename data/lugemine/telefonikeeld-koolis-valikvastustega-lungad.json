@@ -1,6 +1,6 @@
 {
   "id": "telefonikeeld-koolis-valikvastustega-lungad",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kool ilma nutitelefonideta",
@@ -60,10 +60,10 @@
             "taga"
           ],
           "options": [
-            "taga",
             "all",
             "ees",
-            "peal"
+            "peal",
+            "taga"
           ],
           "explanation": {
             "et": "Otsuse taga on põhjus, mis selle tingis. Teised kaassõnad seda tähendust ei anna.",
@@ -83,8 +83,8 @@
           "options": [
             "sattuda",
             "kuuluda",
-            "alluda",
-            "keskenduda"
+            "keskenduda",
+            "alluda"
           ],
           "explanation": {
             "et": "Ülesandele keskenduma tähendab sellele tähelepanu koondama. Sattuma, kuuluma ja alluma ei sobi tähenduse poolest.",
@@ -100,7 +100,7 @@
     },
     {
       "id": "p2",
-      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need {{g4}} alles pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt. Isegi mõni õpetaja kartis, et keeld tekitab rohkem pahameelt kui kasu ja õpilased hakkavad reeglit salaja rikkuma.",
+      "text": "Reegli järgi panevad õpilased hommikul telefonid spetsiaalsesse kappi ja saavad need tavaliselt {{g4}} pärast viimast tundi. Vahetundides on telefoni kasutada lubatud ainult {{g5}}, näiteks kui on vaja vanematega ühendust võtta. Esimestel nädalatel {{g6}} paljud õpilased, et tunnevad end ilma telefonita ärevalt. Isegi mõni õpetaja kartis, et keeld tekitab rohkem pahameelt kui kasu ja õpilased hakkavad reeglit salaja rikkuma.",
       "gaps": [
         {
           "id": "g4",
@@ -108,9 +108,9 @@
             "tagasi"
           ],
           "options": [
+            "tagasi",
             "edasi",
             "ümber",
-            "tagasi",
             "läbi"
           ],
           "explanation": {
@@ -129,8 +129,8 @@
             "erandkorras"
           ],
           "options": [
-            "tavaliselt",
             "erandkorras",
+            "tavaliselt",
             "sageli",
             "vabalt"
           ],
@@ -150,14 +150,14 @@
             "kurtsid"
           ],
           "options": [
-            "kurtsid",
             "kiitsid",
             "nõudsid",
-            "otsustasid"
+            "otsustasid",
+            "kurtsid"
           ],
           "explanation": {
-            "et": "Ärevus on ebameeldiv tunne, mille üle kurdetakse. Kiitma oleks vastuolus, nõudma ja otsustama ei sobi kõrvallausega „et tunnevad end…“.",
-            "ru": "На тревогу жалуются (kurtma). Kiitma противоречит смыслу, nõudma и otsustama не подходят к придаточному."
+            "et": "Kurtma tähendab rääkima sellest, mis häirib. Kiitma tähendaks heakskiitu, nõudma millegi taotlemist ja otsustama otsusele jõudmist; ärevuse kirjeldamiseks sobib siin kurtma.",
+            "ru": "Kurtma — жаловаться на то, что беспокоит. Kiitma — хвалить, nõudma — требовать, otsustama — решать; здесь сообщают о тревоге."
           },
           "references": [
             {
@@ -177,14 +177,14 @@
             "üllatavaid"
           ],
           "options": [
-            "oodatud",
-            "kardetud",
-            "halvemaid",
-            "üllatavaid"
+            "ootuspäraseid",
+            "üllatavaid",
+            "korduvaid",
+            "tavapäraseid"
           ],
           "explanation": {
-            "et": "Tulemused erinesid isegi reegli pooldajate ootustest ning küsitluse järgi oli keskendumine paranenud. Seetõttu sobib üllatavaid. Oodatud tähendaks ootustele vastavaid tulemusi; kardetud ja halvemaid ei sobi siin kirjeldatud positiivse muutusega.",
-            "ru": "Результаты отличались даже от ожиданий сторонников правила, а по данным опроса способность сосредоточиться улучшилась. Поэтому подходит üllatavaid (неожиданные, удивительные). Oodatud означало бы соответствующие ожиданиям результаты; kardetud (те, которых опасались) и halvemaid (худшие) не подходят к описанному положительному изменению."
+            "et": "Tulemused erinesid ootustest, mistõttu sobib üllatavaid. Ootuspärased ja tavapärased tulemused vastaksid ootustele või tavapärasele olukorrale; korduvad tulemused eeldaksid korduvat mõõtmist.",
+            "ru": "Результаты отличались от ожиданий, поэтому подходит üllatavaid — неожиданные. Ootuspärased и tavapärased означают ожидаемые и обычные результаты, korduvad — повторяющиеся."
           },
           "references": [
             {
@@ -220,8 +220,8 @@
           ],
           "options": [
             "käest kätte",
-            "silmast silma",
             "suust suhu",
+            "silmast silma",
             "sõnumite kaudu"
           ],
           "explanation": {
@@ -246,8 +246,8 @@
             "mures"
           ],
           "options": [
-            "mures",
             "rahul",
+            "mures",
             "uhked",
             "kursis"
           ],
@@ -267,10 +267,10 @@
             "arutada"
           ],
           "options": [
+            "arutada",
             "vältida",
             "vaielda",
-            "unustada",
-            "arutada"
+            "unustada"
           ],
           "explanation": {
             "et": "Reeglit uuesti arutada tähendab selle üle taas nõu pidada. Vaidlema ei võta selles lauses sihitist: öeldakse „vaielda reegli üle“, mitte „vaielda reeglit“. Unustama ja vältima ei sobi tähenduselt, sest kool lubab reegli juurde tagasi tulla.",
@@ -290,8 +290,8 @@
           "options": [
             "ettepanekuteks",
             "ettepanekutest",
-            "ettepanekutega",
-            "ettepanekutele"
+            "ettepanekutele",
+            "ettepanekutega"
           ],
           "explanation": {
             "et": "Arvestama millegagi (kaasaütlev): arvestada vanemate ettepanekutega. Normikohane on ka arvestama mida (arvestada ettepanekuid), kuid seda vormi variantide hulgas pole. Seestütlev, alaleütlev ja saav ei sobi.",
