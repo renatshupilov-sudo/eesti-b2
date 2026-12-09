@@ -370,7 +370,7 @@
     },
     {
       "id": "i10",
-      "text": "Ettevõte kasutab teenust, mis võimaldab lepingu {{g10}}: mõlemad pooled saavad lisada dokumendile nõutava digiallkirja ilma paberit kasutamata.",
+      "text": "Ettevõte kasutab teenust, mis võimaldab lepingu {{g10}}: mõlemad pooled saavad lisada dokumendile oma allkirja elektrooniliselt, ilma paberit kasutamata.",
       "grammar": [
         "pusiuhendid"
       ],
