@@ -342,7 +342,7 @@
     },
     {
       "id": "i11",
-      "text": "Põhiaeg lõppes viigiga, nii et {{g11}} mäng lisaajale.",
+      "text": "Põhiaeg lõppes viigiga, nii et mäng {{g11}} lisaajale.",
       "grammar": [
         "pusiuhendid"
       ],
