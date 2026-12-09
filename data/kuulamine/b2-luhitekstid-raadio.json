@@ -1,0 +1,208 @@
+{
+  "id": "b2-luhitekstid-raadio",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Lühitekstid raadiost",
+    "ru": "Короткие тексты из радиоэфира"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте пять коротких фрагментов. Для каждого фрагмента выберите один правильный ответ. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "igapaevaelu",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-raadio.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Albert",
+      "B": "Mari"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Diktor"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Liiklusinfo. Tartu maanteel on Mäo ristmiku lähedal juhtunud liiklusõnnetus. Inimesed viga ei saanud, kuid üks sõidurada on suletud ja autod liiguvad aeglaselt. Politsei soovitab võimalusel valida teise tee."
+      },
+      {
+        "speaker": "A",
+        "text": "Teine tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Ilmateade. Täna on päikeseline ja sooja kuni viis kraadi, kuid õhtul jõuab Lääne-Eestisse vihm. Öösel langeb temperatuur alla nulli, nii et homme hommikul võivad teed olla libedad. Autojuhtidel tasub varuda sõiduks rohkem aega."
+      },
+      {
+        "speaker": "A",
+        "text": "Kolmas tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Head kuulajad! Meie hommikuprogrammis algab uus rubriik „Küsi arstilt“. Igal neljapäeval vastab perearst kuulajate terviseküsimustele. Küsimusi võite saata juba nüüd meie kodulehe kaudu, eetrisse saab ka helistada."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Tarbijakaitse hoiatab: viimasel ajal on inimestele helistatud ja väidetud, et nende elektrileping lõpeb ja uus tuleb kohe sõlmida. Tegemist on petuskeemiga. Elektrimüüja ei küsi kunagi telefoni teel pangaandmeid. Kahtluse korral lõpetage kõne ja helistage ise oma elektrimüüjale."
+      },
+      {
+        "speaker": "A",
+        "text": "Viies tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Laupäeval toimub kesklinna pargis heategevuslik jooksupäev. Osavõtutasu ei ole, kuid igaüks võib annetada loomade varjupaigale. Lastele on ühekilomeetrine rada, täiskasvanutele viiekilomeetrine. Jooks toimub ka vihmaga."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "595c8ba3dc848807d6eaec339daa4029dcf984a47973bd956a402d8338e39273",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "efaaccee4a68711472df58afc952dd599ef1cf4aa4795d239cfa03dabdc4f3fd",
+    "configSha256": "96a8177644651dce5076017719e57fc7d565fca76b421c3d7f6bbbaaf0dbe1bc",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "efaaccee4a68711472df58afc952dd599ef1cf4aa4795d239cfa03dabdc4f3fd"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mida soovitab politsei autojuhtidele?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oodata, kuni tee avatakse."
+        },
+        {
+          "id": "b",
+          "text": "Sõita võimaluse korral mööda teist teed."
+        },
+        {
+          "id": "c",
+          "text": "Sõita ristmikul eriti aeglaselt."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Liiklusinfo järgi soovitab politsei võimalusel valida teise tee. Tee ei ole suletud, suletud on üks sõidurada; ootamisest ega aeglasest sõidust politsei ei räägi.",
+        "ru": "По сводке движения полиция советует по возможности выбрать другую дорогу. Дорога не закрыта, закрыта одна полоса; об ожидании или медленной езде полиция не говорит."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Miks peaksid autojuhid homme hommikul rohkem aega varuma?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Teed võivad olla jäised."
+        },
+        {
+          "id": "b",
+          "text": "Hommikuks on oodata tugevat vihma."
+        },
+        {
+          "id": "c",
+          "text": "Teedel on tihe udu."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ilmateate järgi langeb temperatuur öösel alla nulli ja homme hommikul võivad teed olla libedad. Vihm jõuab õhtul, mitte hommikul, ja udust juttu ei ole.",
+        "ru": "По прогнозу ночью температура опустится ниже нуля, и завтра утром дороги могут быть скользкими. Дождь придёт вечером, а не утром, а о тумане речи нет."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuidas saab rubriigis „Küsi arstilt“ osaleda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kirjutades perearstile otse."
+        },
+        {
+          "id": "b",
+          "text": "Tulles neljapäeval stuudiosse."
+        },
+        {
+          "id": "c",
+          "text": "Interneti teel või eetrisse helistades."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teate järgi võib küsimusi saata raadio kodulehe kaudu ja eetrisse saab ka helistada. Perearstile otse kirjutamisest ega stuudiosse tulemisest juttu ei ole.",
+        "ru": "По объявлению вопросы можно присылать через сайт радио, а также звонить в эфир. О письме врачу напрямую или о приходе в студию речи нет."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida tuleks teha, kui keegi küsib telefoni teel elektrilepingu sõlmimiseks pangaandmeid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Anda andmed, kui helistaja tundub usaldusväärne."
+        },
+        {
+          "id": "b",
+          "text": "Katkestada kõne ja võtta ise müüjaga ühendust."
+        },
+        {
+          "id": "c",
+          "text": "Paluda helistajal hiljem tagasi helistada."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Tarbijakaitse hoiatuse järgi tuleb kahtluse korral kõne lõpetada ja ise oma elektrimüüjale helistada. Elektrimüüja ei küsi telefoni teel pangaandmeid, seega ei tohi neid anda ka siis, kui helistaja tundub usaldusväärne. Hilisemast tagasihelistamisest hoiatuses juttu ei ole.",
+        "ru": "По предупреждению защиты прав потребителей при сомнении нужно прервать звонок и самому позвонить своему продавцу электроэнергии. Продавец не спрашивает банковские данные по телефону, поэтому давать их нельзя, даже если звонящий кажется надёжным. О том, чтобы попросить звонящего перезвонить позже, в предупреждении речи нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mis on jooksupäeva kohta õige?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Osaleda saab tasuta."
+        },
+        {
+          "id": "b",
+          "text": "Vihma korral jääb jooks ära."
+        },
+        {
+          "id": "c",
+          "text": "Lapsed jooksevad viis kilomeetrit."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Teate järgi ei ole osavõtutasu, annetamine varjupaigale on vabatahtlik. Jooks toimub ka vihmaga ja lastele on ühekilomeetrine rada; viis kilomeetrit on täiskasvanutele.",
+        "ru": "По объявлению платы за участие нет, пожертвование приюту добровольное. Забег состоится и в дождь, для детей трасса в один километр, а пять километров — для взрослых."
+      }
+    }
+  ]
+}
