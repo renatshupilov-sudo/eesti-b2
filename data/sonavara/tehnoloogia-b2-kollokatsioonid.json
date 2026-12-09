@@ -36,7 +36,7 @@
             "tihendama"
           ],
           "explanation": {
-            "et": "Turvaauku paikama tähendab tarkvaras avastatud nõrkust parandama. Arhiveerimine säilitab materjali, sünkroonimine ühtlustab andmeid ning tihendamine vähendab näiteks faili mahtu; need ei kõrvalda turvaauku.",
+            "et": "Turvaauku paikama – tarkvaras avastatud nõrkust parandama. Arhiveerimine säilitab materjali, sünkroonimine ühtlustab andmeid ning tihendamine vähendab näiteks faili mahtu; need ei kõrvalda turvaauku.",
             "ru": "Turvaauku paikama — устранять уязвимость программного обеспечения. Архивация сохраняет материалы, синхронизация согласует данные, сжатие уменьшает размер файла; эти действия не устраняют уязвимость."
           },
           "references": [
@@ -75,7 +75,7 @@
             "vormindama"
           ],
           "explanation": {
-            "et": "Tarkvara uuendama tähendab paigaldama selle uuema versiooni või parandused. Krüpteerimine kaitseb sisu lugemise eest, varundamine säilitab koopia ja vormindamine valmistab ette andmekandja või muudab esituskuju.",
+            "et": "Tarkvara uuendama – paigaldama selle uuema versiooni või parandused. Krüpteerimine kaitseb sisu lugemise eest, varundamine säilitab koopia ja vormindamine valmistab ette andmekandja või muudab esituskuju.",
             "ru": "Tarkvara uuendama — обновлять ПО, устанавливать новую версию или исправления. Шифрование защищает содержимое от чтения, резервное копирование сохраняет копию, форматирование подготавливает носитель или меняет оформление."
           },
           "references": [
@@ -114,7 +114,7 @@
             "krüpteerida"
           ],
           "explanation": {
-            "et": "Dokumente krüpteerima tähendab nende sisu krüptograafiliselt kaitsema. Skaneerimine loob digitaalse kujutise, printimine paberkoopia ja sortimine muudab järjestust; need ei tekita võtmega kaitstud sisu.",
+            "et": "Dokumente krüpteerima – nende sisu krüptograafiliselt kaitsema. Skaneerimine loob digitaalse kujutise, printimine paberkoopia ja sortimine muudab järjestust; need ei tekita võtmega kaitstud sisu.",
             "ru": "Dokumente krüpteerima — шифровать документы. Сканирование создаёт цифровое изображение, печать — бумажную копию, сортировка меняет порядок; эти операции не создают зашифрованное содержимое."
           },
           "references": [
@@ -153,7 +153,7 @@
             "redigeerida"
           ],
           "explanation": {
-            "et": "Faile varundama tähendab looma andmetest taastamiseks sobiva koopia. Avalikustamine teeb sisu kättesaadavaks, indekseerimine hõlbustab otsingut ja redigeerimine muudab sisu; ükski neist ei tähenda varukoopia loomist.",
+            "et": "Faile varundama – looma andmetest taastamiseks sobiva koopia. Avalikustamine teeb sisu kättesaadavaks, indekseerimine hõlbustab otsingut ja redigeerimine muudab sisu; ükski neist ei tähenda varukoopia loomist.",
             "ru": "Faile varundama — создавать резервные копии файлов для восстановления. Публикация открывает доступ, индексирование облегчает поиск, редактирование меняет содержимое; это не создание резервной копии."
           },
           "references": [
@@ -192,7 +192,7 @@
             "krüpteerida"
           ],
           "explanation": {
-            "et": "Kalendreid sünkroonima tähendab hoidma eri seadmetes olevad kalendriandmed omavahel kooskõlas. Vormistamine, kustutamine ja krüpteerimine ei taga muudatuste ülekandumist.",
+            "et": "Kalendreid sünkroonima – hoidma eri seadmetes olevad kalendriandmed omavahel kooskõlas. Vormistamine, kustutamine ja krüpteerimine ei taga muudatuste ülekandumist.",
             "ru": "Kalendreid sünkroonima — синхронизировать календари, поддерживать согласованность данных на устройствах. Оформление, удаление и шифрование не обеспечивают перенос изменений."
           },
           "references": [
@@ -231,7 +231,7 @@
             "autentima"
           ],
           "explanation": {
-            "et": "End autentima tähendab tõendama oma identiteeti süsteemile. Profileerimine kirjeldab kasutaja tunnuseid, registreerimine loob kirje ja blokeerimine tõkestab ligipääsu; need ei tähenda isikusamasuse tõendamist.",
+            "et": "End autentima – tõendama oma identiteeti süsteemile. Profileerimine kirjeldab kasutaja tunnuseid, registreerimine loob kirje ja blokeerimine tõkestab ligipääsu; need ei tähenda isikusamasuse tõendamist.",
             "ru": "End autentima — подтверждать свою личность в системе. Профилирование описывает характеристики пользователя, регистрация создаёт запись, блокировка ограничивает доступ; это не подтверждение личности."
           },
           "references": [
@@ -270,7 +270,7 @@
             "dubleerida"
           ],
           "explanation": {
-            "et": "Tehase algseadetele lähtestama tähendab taastama seadme algse konfiguratsiooni. Monteerimine, skannimine ja dubleerimine ei taasta algseadeid.",
+            "et": "Tehase algseadetele lähtestama – taastama seadme algse konfiguratsiooni. Monteerimine, skannimine ja dubleerimine ei taasta algseadeid.",
             "ru": "Tehase algseadetele lähtestama — сбрасывать до заводских настроек. Монтаж, сканирование и дублирование не восстанавливают первоначальную конфигурацию."
           },
           "references": [
@@ -348,7 +348,7 @@
             "tõrjuda"
           ],
           "explanation": {
-            "et": "Küberrünnakuid tõrjuma tähendab ründeid tagasi hoidma või peatama. Käivitamine alustab rünnet, registreerimine dokumenteerib seda ja simuleerimine jäljendab rünnet; siin on eesmärk kaitse.",
+            "et": "Küberrünnakuid tõrjuma – ründeid tagasi hoidma või peatama. Käivitamine alustab rünnet, registreerimine dokumenteerib seda ja simuleerimine jäljendab rünnet; siin on eesmärk kaitse.",
             "ru": "Küberrünnakuid tõrjuma — отражать кибератаки. Запуск начинает атаку, регистрация фиксирует её, симуляция имитирует; здесь цель — защита."
           },
           "references": [
@@ -387,7 +387,7 @@
             "kodeerida"
           ],
           "explanation": {
-            "et": "Lepingut digiallkirjastama tähendab varustama dokumendi digiallkirjaga. Digitaliseerimine viib materjali digikujule, salvestamine säilitab faili ja kodeerimine teisendab esitusviisi; need ei anna dokumendile allkirja.",
+            "et": "Lepingut digiallkirjastama – varustama dokumendi digiallkirjaga. Digitaliseerimine viib materjali digikujule, salvestamine säilitab faili ja kodeerimine teisendab esitusviisi; need ei anna dokumendile allkirja.",
             "ru": "Lepingut digiallkirjastama — подписывать договор цифровой подписью. Оцифровка переводит материал в цифровой вид, сохранение записывает файл, кодирование меняет представление; это не подписание."
           },
           "references": [

@@ -47,7 +47,7 @@
             "loobuma"
           ],
           "explanation": {
-            "et": "Kedagi millestki teavitama tähendab kellelegi teavet edastama. Veenduma seostub seesütlevaga (milles), lähtuma ja loobuma seestütlevaga (millest); need verbid ei väljenda kliendile teabe andmist.",
+            "et": "Kedagi millestki teavitama – kellelegi teavet edastama. Veenduma seostub seesütlevaga (milles), lähtuma ja loobuma seestütlevaga (millest); need verbid ei väljenda kliendile teabe andmist.",
             "ru": "Teavitama kedagi millestki — уведомлять кого-либо о чём-либо. Veenduma требует инессива (milles), lähtuma и loobuma — элатива (millest); эти глаголы не обозначают информирование клиента."
           },
           "references": [
@@ -77,7 +77,7 @@
             "maksta"
           ],
           "explanation": {
-            "et": "Põhjust välja selgitama tähendab kindlaks tegema, miks midagi juhtus. Välja vahetama tähendab asendama, välja kuulutama avalikult teatama ning välja maksma raha üle kandma või kätte andma.",
+            "et": "Põhjust välja selgitama – kindlaks tegema, miks midagi juhtus. Välja vahetama – asendama; välja kuulutama – avalikult teatama; välja maksma – raha üle kandma või kätte andma.",
             "ru": "Põhjust välja selgitama — выяснить причину. Välja vahetama — заменить, välja kuulutama — объявить, välja maksma — выплатить."
           },
           "references": [
@@ -137,7 +137,7 @@
             "pikendada"
           ],
           "explanation": {
-            "et": "Tähtaega pikendama tähendab andma töö lõpetamiseks rohkem aega. Tähtaega järgima tähendab sellest kinni pidama, taastama tähendab varasemat olukorda tagasi tooma ja kehtestama uut tähtaega määrama; siin soovitakse olemasolevat tähtaega nädala võrra edasi nihutada.",
+            "et": "Tähtaega pikendama – andma töö lõpetamiseks rohkem aega. Tähtaega järgima – sellest kinni pidama; taastama – varasemat olukorda tagasi tooma; kehtestama – uut tähtaega määrama. Siin soovitakse olemasolevat tähtaega nädala võrra edasi nihutada.",
             "ru": "Tähtaega pikendama — продлить срок. Järgima — соблюдать, taastama — восстанавливать, kehtestama — устанавливать; здесь хотят перенести уже согласованный срок на неделю вперёд."
           },
           "references": [
@@ -227,7 +227,7 @@
             "varjata"
           ],
           "explanation": {
-            "et": "Andmeid uuendama tähendab vanad andmed ajakohastega asendama. Uuele aadressile teadete saatmiseks ei piisa andmete säilitamisest; kustutamine või varjamine ei anna süsteemile uut aadressi.",
+            "et": "Andmeid uuendama – vanad andmed ajakohastega asendama. Uuele aadressile teadete saatmiseks ei piisa andmete säilitamisest; kustutamine või varjamine ei anna süsteemile uut aadressi.",
             "ru": "Andmeid uuendama — обновить данные, заменив старые актуальными. Для отправки на новый адрес недостаточно сохранить, удалить или скрыть прежние данные."
           },
           "references": [
@@ -287,7 +287,7 @@
             "loetleda"
           ],
           "explanation": {
-            "et": "Puudusi kõrvaldama tähendab need parandama või nende põhjuse eemaldama. Fikseerimine, kirjeldamine ja loetlemine annavad puudustest ülevaate, kuid ei tee tööd nõuetekohaseks.",
+            "et": "Puudusi kõrvaldama – need parandama või nende põhjuse eemaldama. Fikseerimine, kirjeldamine ja loetlemine annavad puudustest ülevaate, kuid ei tee tööd nõuetekohaseks.",
             "ru": "Puudusi kõrvaldama — устранить недостатки. Фиксация, описание и перечисление помогают их выявить, но не делают результат соответствующим требованиям."
           },
           "references": [
@@ -347,7 +347,7 @@
             "seada"
           ],
           "explanation": {
-            "et": "Lepingut üles ütlema tähendab lepingulist suhet lõpetama vastava tahteavaldusega. Üles võtma, panema ja seadma ei väljenda lepingu lõpetamist. Tegemist on väljamõeldud olukorraga, mitte üldise õigusreegliga.",
+            "et": "Lepingut üles ütlema – lepingulist suhet lõpetama vastava tahteavaldusega. Üles võtma, panema ja seadma ei väljenda lepingu lõpetamist. Tegemist on väljamõeldud olukorraga, mitte üldise õigusreegliga.",
             "ru": "Lepingut üles ütlema — расторгнуть договор путём соответствующего уведомления. Üles võtma, panema и seadma не означают прекращение договора. Ситуация вымышленная, не универсальная правовая норма."
           },
           "references": [
@@ -377,7 +377,7 @@
             "maksta"
           ],
           "explanation": {
-            "et": "Raha või tasu tagasi maksma tähendab saadud summa maksjale tagastama. Tagasi nõudma tähendab summa tagastamist nõudma; tagasi lükkama keeldumist ning tagasi võtma millegi endale tagasi võtmist.",
+            "et": "Raha või tasu tagasi maksma – saadud summa maksjale tagastama. Tagasi nõudma – summa tagastamist nõudma; tagasi lükkama – keelduma; tagasi võtma – midagi endale tagasi võtma.",
             "ru": "Tasu tagasi maksma — вернуть уплаченную сумму. Tagasi nõudma — потребовать возврата, tagasi lükkama — отклонить, tagasi võtma — забрать обратно."
           },
           "references": [

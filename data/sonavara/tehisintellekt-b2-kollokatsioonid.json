@@ -164,7 +164,7 @@
             "hoidma"
           ],
           "explanation": {
-            "et": "Vastutust kandma tähendab vastutav olema. Pidama, viima ja hoidma vastutusega ei ühildu.",
+            "et": "Vastutust kandma – vastutav olema. Pidama, viima ja hoidma vastutusega ei ühildu.",
             "ru": "Vastutust kandma — нести ответственность."
           },
           "references": [
@@ -203,7 +203,7 @@
             "salvestada"
           ],
           "explanation": {
-            "et": "Eelarvamusi taastootma tähendab neid uuesti esile tooma ja kinnistama. Taastama tähendab kadunud või hävinud asja tagasi toomist. Tootma tähendab millegi uue valmistamist, aga asesõna „neid“ viitab andmetes juba olevatele eelarvamustele. Salvestama tähendab andmete talletamist: eelarvamusi ei salvestata otsustesse, otsused hoopis peegeldavad neid.",
+            "et": "Eelarvamusi taastootma – neid uuesti esile tooma ja kinnistama. Taastama tähendab kadunud või hävinud asja tagasi toomist. Tootma tähendab millegi uue valmistamist, aga asesõna „neid“ viitab andmetes juba olevatele eelarvamustele. Salvestama tähendab andmete talletamist: eelarvamusi ei salvestata otsustesse, otsused hoopis peegeldavad neid.",
             "ru": "Taastootma (eelarvamusi) — воспроизводить предубеждения. Taastama — восстанавливать утраченное; tootma — производить новое, а «neid» указывает на уже существующие предубеждения; salvestama — сохранять данные, по смыслу не подходит."
           },
           "references": [
@@ -242,7 +242,7 @@
             "kahtlustada"
           ],
           "explanation": {
-            "et": "Pimesi usaldama tähendab kontrollimata uskuma. Ehitama ja mõõtma ei sobi, pimesi kahtlustama ei ole loomulik ühend.",
+            "et": "Pimesi usaldama – kontrollimata uskuma. Ehitama ja mõõtma ei sobi, pimesi kahtlustama ei ole loomulik ühend.",
             "ru": "Pimesi usaldama — слепо доверять."
           },
           "references": [
@@ -281,7 +281,7 @@
             "tegi"
           ],
           "explanation": {
-            "et": "Kasutusele võtma tähendab kasutama hakkama. Panema, pidama ja tegema seda ühendit ei moodusta.",
+            "et": "Kasutusele võtma – kasutama hakkama. Panema, pidama ja tegema seda ühendit ei moodusta.",
             "ru": "Kasutusele võtma — внедрить, начать использовать. Panema, pidama, tegema такого сочетания не образуют."
           },
           "references": [
@@ -359,7 +359,7 @@
             "kaotasid"
           ],
           "explanation": {
-            "et": "Autoriõigust rikkuma tähendab seda mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist, kaotama annab teise tähenduse.",
+            "et": "Autoriõigust rikkuma – seda mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist, kaotama annab teise tähenduse.",
             "ru": "Autoriõigust rikkuma — нарушать авторское право. Vigastama и lõhkuma — прежде всего физически повреждать, ломать; kaotama даёт другое значение (терять)."
           },
           "references": [
@@ -398,7 +398,7 @@
             "sõlminud"
           ],
           "explanation": {
-            "et": "Reegleid kehtestama tähendab neid ametlikult kehtima panema. Kehtima ei võta sihitist (reeglid kehtivad). Järgima nõuaks osastavat sihitist (järginud rangeid reegleid) ega seo laiendit „kasutamisele“. Sõlmima käib lepingu või kokkuleppe, mitte reeglite kohta.",
+            "et": "Reegleid kehtestama – neid ametlikult kehtima panema. Kehtima ei võta sihitist (reeglid kehtivad). Järgima nõuaks osastavat sihitist (järginud rangeid reegleid) ega seo laiendit „kasutamisele“. Sõlmima käib lepingu või kokkuleppe, mitte reeglite kohta.",
             "ru": "Reegleid kehtestama — устанавливать правила. Kehtima не принимает дополнения (правила действуют); järgima требует партитива и не сочетается с «kasutamisele»; sõlmima говорят о договоре или соглашении, а не о правилах."
           },
           "references": [

@@ -36,7 +36,7 @@
             "üles öelda"
           ],
           "explanation": {
-            "et": "Üürilepingut sõlmima tähendab uut lepingulist suhet looma; pikendamiseks peaks leping juba kehtima.",
+            "et": "Üürilepingut sõlmima – uut lepingulist suhet looma; pikendamiseks peaks leping juba kehtima.",
             "ru": "Üürilepingut sõlmima — заключать договор найма; продлить можно уже действующий договор."
           },
           "references": [
@@ -114,7 +114,7 @@
             "kandma"
           ],
           "explanation": {
-            "et": "Küttekulusid kandma tähendab nende eest ise maksma; kulude arvutamine näitab nende suurust, kuid ei tähenda arvete tasumist. Investeeritakse või laenatakse raha, mitte küttekulusid.",
+            "et": "Küttekulusid kandma – nende eest ise maksma; kulude arvutamine näitab nende suurust, kuid ei tähenda arvete tasumist. Investeeritakse või laenatakse raha, mitte küttekulusid.",
             "ru": "Küttekulusid kandma — нести расходы на отопление, оплачивать их самостоятельно; расчёт расходов определяет их размер, но не означает оплату счетов. Инвестируют или одалживают деньги, а не расходы на отопление."
           },
           "references": [
@@ -153,7 +153,7 @@
             "tagasi lükata"
           ],
           "explanation": {
-            "et": "Remonti ette võtma tähendab remonditöödega alustama; pooleli jätmiseks peaksid tööd juba käima.",
+            "et": "Remonti ette võtma – remonditöödega alustama; pooleli jätmiseks peaksid tööd juba käima.",
             "ru": "Remonti ette võtma — взяться за ремонт; оставить его незавершённым можно после начала работ."
           },
           "references": [
@@ -192,7 +192,7 @@
             "maha"
           ],
           "explanation": {
-            "et": "Omavahel hästi läbi saama tähendab häid suhteid hoidma; kokku saama kirjeldab kohtumist, mitte suhete kvaliteeti.",
+            "et": "Omavahel hästi läbi saama – häid suhteid hoidma; kokku saama kirjeldab kohtumist, mitte suhete kvaliteeti.",
             "ru": "Omavahel hästi läbi saama — ладить друг с другом; kokku saama описывает встречу, а не качество отношений."
           },
           "references": [
@@ -231,7 +231,7 @@
             "üürile"
           ],
           "explanation": {
-            "et": "Korterit üürile andma tähendab lubada teisel seda tasu eest kasutada; müügile andmine tähendaks omandi võõrandamise kavatsust.",
+            "et": "Korterit üürile andma – lubama teisel seda tasu eest kasutada; müügile andmine tähendaks omandi võõrandamise kavatsust.",
             "ru": "Korterit üürile andma — сдавать квартиру за плату; müügile andma означает выставлять на продажу."
           },
           "references": [
@@ -309,7 +309,7 @@
             "puhastada"
           ],
           "explanation": {
-            "et": "Seinu soojustama tähendab vähendada nende kaudu toimuvat soojuskadu; krohvimine on pinnatöötlus ega kirjelda mineraalvilla paigaldamist.",
+            "et": "Seinu soojustama – nende kaudu toimuvat soojuskadu vähendama; krohvimine on pinnatöötlus ega kirjelda mineraalvilla paigaldamist.",
             "ru": "Seinu soojustama — утеплять стены; оштукатуривание является отделкой, а не укладкой минеральной ваты."
           },
           "references": [
@@ -348,8 +348,8 @@
             "tagastama"
           ],
           "explanation": {
-            "et": "Tagatisraha tagastama tähendab varem saadud summa tagasi maksma; kinni pidama tähendaks selle endale jätmist.",
-            "ru": "Tagatisraha tagastama — возвращать ранее полученный залог; kinni pidama означает удерживать его."
+            "et": "Tagatisraha tagastama – varem saadud summat tagasi maksma. Selles olukorras ei olnud korteril kahjustusi ega elanikul võlgu, seega ei olnud omanikul põhjust tagatisraha kinni pidada ehk endale jätta.",
+            "ru": "Tagatisraha tagastama — возвращать ранее полученный залог. В этой ситуации у квартиры не было повреждений, а у жильца — долгов, поэтому у владельца не было причины удерживать (kinni pidama) залог."
           },
           "references": [
             {
@@ -387,8 +387,8 @@
             "lammutada"
           ],
           "explanation": {
-            "et": "Katust parandama tähendab selle kahjustuse kõrvaldama; värvimine muudab pinda, kuid ei taasta katkise koha veepidavust.",
-            "ru": "Katust parandama — ремонтировать крышу; покраска меняет поверхность, но не восстанавливает герметичность повреждённого участка."
+            "et": "Kahjustatud kohta parandama – katuse augu korda tegema, nii et vesi sealt enam läbi ei pääse. Värvimine muudab pinda, kuid ei taasta katkise koha veepidavust; mõõtmine ja lammutamine auku ei sulge.",
+            "ru": "Parandama — чинить повреждённое место, чтобы вода больше не проникала. Покраска (värvima) меняет поверхность, но не восстанавливает герметичность; измерение (mõõtma) и снос (lammutama) дыру не закрывают."
           },
           "references": [
             {
@@ -426,7 +426,7 @@
             "niisutada"
           ],
           "explanation": {
-            "et": "Ruume tuulutama tähendab seal õhku vahetama; jahutamine muudab temperatuuri ega tähenda tingimata õhuvahetust.",
+            "et": "Ruume tuulutama – seal õhku vahetama; jahutamine muudab temperatuuri ega tähenda tingimata õhuvahetust.",
             "ru": "Ruume tuulutama — проветривать помещения; охлаждение меняет температуру, но не обязательно обеспечивает воздухообмен."
           },
           "references": [
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Korteri ostja soovis enne tehingut veenduda, et müüjal on õigus vara võõrandada, ning kontrollis kinnistusraamatust, kellele kuulub korteri {{g12}}.",
+      "text": "Korteri ostja soovis enne tehingut veenduda, et müüjal on õigus vara võõrandada, ning kontrollis kinnistusraamatust, kellel on korteri {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -465,8 +465,8 @@
             "ehituskeeld"
           ],
           "explanation": {
-            "et": "Omandiõigus kuulub vara omanikule; kasutusluba puudutab ehitise kasutamise lubatavust ega tõenda omanikuks olemist.",
-            "ru": "Omandiõigus — право собственности; разрешение на эксплуатацию касается допустимости использования здания, а не подтверждения собственности."
+            "et": "Kinnistusraamatust näeb, kellel on vara omandiõigus ehk kes on omanik. Kasutusluba näitab, et ehitist tohib kasutada, ehitusluba lubab ehitada ja ehituskeeld keelab ehitamise; ükski neist ei tõenda omanikuks olemist.",
+            "ru": "Из поземельной книги видно, у кого право собственности (omandiõigus), то есть кто владелец. Kasutusluba — разрешение на эксплуатацию, ehitusluba — разрешение на строительство, ehituskeeld — запрет на строительство; ни одно из них не подтверждает собственность."
           },
           "references": [
             {

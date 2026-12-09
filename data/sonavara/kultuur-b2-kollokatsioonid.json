@@ -47,7 +47,7 @@
             "esitas"
           ],
           "explanation": {
-            "et": "Auhinda pälvima tähendab seda tunnustusena saama. Omandama sobib teadmiste või vara kohta, avaldama ja esitama ei tähenda auhinna saamist.",
+            "et": "Auhinda pälvima – seda tunnustusena saama. Omandama sobib teadmiste või vara kohta, avaldama ja esitama ei tähenda auhinna saamist.",
             "ru": "Auhinda pälvima — удостоиться награды. Omandama — приобретать (знания, имущество); avaldama и esitama не означают получение награды."
           },
           "references": [
@@ -86,7 +86,7 @@
             "rahastada"
           ],
           "explanation": {
-            "et": "Pärimust säilitama tähendab hoolitseda, et see ei kaoks. Hoiustama kasutatakse raha või esemete hoiule andmise kohta; laenama ja rahastama ei sobi kokku sihitisega pärimus ja tulevaste põlvedega.",
+            "et": "Pärimust säilitama – hoolitsema selle eest, et see ei kaoks. Hoiustama kasutatakse raha või esemete hoiule andmise kohta; laenama ja rahastama ei sobi kokku sihitisega pärimus ja tulevaste põlvedega.",
             "ru": "Pärimust säilitama — сохранять наследие. Hoiustama — сдавать на хранение (деньги, вещи); laenama и rahastama здесь по смыслу не подходят."
           },
           "references": [
@@ -158,7 +158,7 @@
             "kätte"
           ],
           "explanation": {
-            "et": "Raamatut välja andma tähendab seda kirjastada. Üle andma ja kätte andma tähendavad üleandmist kellelegi, alla andma loobumist.",
+            "et": "Raamatut välja andma – seda kirjastama. Üle andma ja kätte andma tähendavad millegi andmist kellelegi teisele, alla andma tähendab loobumist.",
             "ru": "Välja andma — издавать (книгу). Üle andma, kätte andma — передать кому-то, alla andma — сдаться."
           },
           "references": [
@@ -197,8 +197,8 @@
             "laenasid"
           ],
           "explanation": {
-            "et": "Toetust taotlema tähendab esitada toetuse saamiseks avaldus; otsuse ootamine näitab, et toetust alles küsitakse. Määrama ja pakkuma teeb toetuse andja, laenama ei sobi toetuse kohta.",
-            "ru": "Toetust taotlema — подавать заявку на грант; решение ещё ожидается. Määrama и pakkuma — действия того, кто выделяет поддержку; laenama — брать в долг."
+            "et": "Toetust taotlema – toetuse saamiseks avaldust esitama; otsuse ootamine näitab, et toetust alles küsitakse. Toetust määrab ja pakub toetuse andja, mitte festivali korraldaja. Laenatud raha tuleb tagasi maksta, toetust mitte.",
+            "ru": "Toetust taotlema — подавать заявку на грант; решение ещё ожидается. Määrama (назначать) и pakkuma (предлагать) — действия того, кто выделяет поддержку, а не организатора фестиваля. Laenama — брать в долг: заём возвращают, грант — нет."
           },
           "references": [
             {
@@ -233,11 +233,11 @@
             "jõudis",
             "tõusis",
             "kasvas",
-            "ulatus"
+            "langes"
           ],
           "explanation": {
-            "et": "Lugejateni jõudma tähendab muutuda lugejatele kättesaadavaks. Tõusma ja kasvama ei moodusta väljendiga lugejateni ühendit; ulatuma näitab eelkõige piiri või ulatust (vesi ulatus põlvini, hinnad ulatuvad 100 euroni), teose levimise kohta seda ei kasutata.",
-            "ru": "Jõudma lugejateni — дойти до читателя. Tõusma и kasvama с lugejateni не сочетаются; ulatuma — достигать какого-то предела (вода доходила до колен); о распространении книги так не говорят."
+            "et": "Lugejateni jõudma – lugejatele kättesaadavaks muutuma. Tõusma, kasvama ja langema kirjeldavad hulga või taseme muutumist; lauses on aga jutt sellest, et tõlke kaudu sai romaan uued lugejad.",
+            "ru": "Jõudma lugejateni — дойти до читателя. Tõusma (подниматься), kasvama (расти) и langema (падать) описывают изменение количества или уровня, а здесь речь о том, что благодаря переводу роман получил новых читателей."
           },
           "references": [
             {
@@ -247,7 +247,7 @@
               "sonaveeb": "tõusma"
             },
             {
-              "sonaveeb": "ulatuma"
+              "sonaveeb": "langema"
             }
           ]
         }
@@ -272,7 +272,7 @@
             "olla"
           ],
           "explanation": {
-            "et": "Elus hoidma tähendab tagada, et midagi jätkub. Elus pidama, elus jätma ja elus olema ei moodusta sihitisega traditsioon loomulikku ühendit.",
+            "et": "Elus hoidma – tagama, et midagi jätkub. Elus pidama, elus jätma ja elus olema ei moodusta sihitisega traditsioon loomulikku ühendit.",
             "ru": "Elus hoidma — поддерживать (традицию). Pidama, jätma и olema здесь не образуют естественного сочетания."
           },
           "references": [
@@ -305,7 +305,7 @@
             "alguse"
           ],
           "explanation": {
-            "et": "Debüüti tegema tähendab esimest korda avalikult esineda. Alguse tegema ei kasutata isikliku esmaesinemise kohta, kõnet peetakse, lõpp tehakse millelegi.",
+            "et": "Debüüti tegema – esimest korda avalikult esinema. Alguse tegema ei kasutata isikliku esmaesinemise kohta, kõnet peetakse, lõpp tehakse millelegi.",
             "ru": "Debüüti tegema — дебютировать. Alguse tegema не говорят о первом выступлении; kõne (речь) произносят — pidama; lõpu tegema — положить конец чему-то."
           },
           "references": [
@@ -338,7 +338,7 @@
             "peal"
           ],
           "explanation": {
-            "et": "Väljas olema tähendab siin näitusel eksponeeritud olema. Ees, vastu ja peal võivad olla ka määrsõnad (uks on ees, ta on vastu, kaas on peal), kuid ei tähenda näitusel eksponeeritud olemist.",
+            "et": "Väljas olema tähendab siin, et teos on näitusel eksponeeritud. Ees, vastu ja peal võivad olla ka määrsõnad (uks on ees, ta on vastu, kaas on peal), kuid ei tähenda näitusel eksponeeritud olemist.",
             "ru": "Väljas olema — быть выставленным, экспонироваться. Ees, vastu, peal тоже могут быть наречиями (ta on vastu — он против), но значения «выставлен» не дают."
           },
           "references": [
@@ -377,7 +377,7 @@
             "vastutust"
           ],
           "explanation": {
-            "et": "Vastukaja leidma tähendab tekitada arvamusi ja reaktsioone. Vastust leidma tähendab küsimusele lahenduse leidmist, vastuolu ja vastutus ei sobi siia.",
+            "et": "Vastukaja leidma – arvamusi ja reaktsioone tekitama. Vastust leidma tähendab küsimusele lahenduse leidmist, vastuolu ja vastutus ei sobi siia.",
             "ru": "Vastukaja leidma — получить отклик, резонанс. Vastust leidma — найти ответ на вопрос; vastuolu (противоречие) и vastutus (ответственность) не подходят."
           },
           "references": [
@@ -440,8 +440,8 @@
             "toimub"
           ],
           "explanation": {
-            "et": "Etendus või üritus toimub kindlal ajal ja kohas. Juhtuma ja tekkima kasutatakse ootamatute sündmuste või nähtuste kohta, sündima tähendab ilmale tulemist.",
-            "ru": "Мероприятие toimub — проходит, состоится. Juhtuma — случаться, tekkima — возникать, sündima — рождаться."
+            "et": "Etendus või üritus toimub kindlal ajal ja kohas. Juhtuma ja tekkima kasutatakse ootamatute sündmuste või nähtuste kohta. Sündima tähendab eelkõige ilmale tulemist; ülekantult võib sündida idee või teos, kuid esietenduse aja ja koha kohta öeldakse toimub.",
+            "ru": "Мероприятие toimub — проходит, состоится. Juhtuma — случаться, tekkima — возникать (о неожиданных событиях и явлениях). Sündima — прежде всего рождаться; в переносном смысле может «родиться» идея или произведение, но о времени и месте премьеры говорят toimub."
           },
           "references": [
             {

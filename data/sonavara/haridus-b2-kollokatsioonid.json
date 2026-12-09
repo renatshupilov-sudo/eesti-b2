@@ -36,7 +36,7 @@
             "korraldada"
           ],
           "explanation": {
-            "et": "Haridust omandama tähendab õppides haridust saama.",
+            "et": "Haridust omandama – õppides haridust saama.",
             "ru": "Получать образование — haridust omandama."
           },
           "references": [
@@ -66,7 +66,7 @@
             "sooritada"
           ],
           "explanation": {
-            "et": "Ülikooli astuma tähendab asuma sinna õppima.",
+            "et": "Ülikooli astuma – asuma sinna õppima.",
             "ru": "Поступать в университет — ülikooli astuma."
           },
           "references": [
@@ -96,8 +96,8 @@
             "tõestama"
           ],
           "explanation": {
-            "et": "Eksamit sooritama tähendab eksamiülesandeid täitma; edukalt sooritama tähendab eksamit läbima.",
-            "ru": "Сдавать экзамен — eksamit sooritama; edukalt означает успешно."
+            "et": "Eksamit sooritama – eksamit tegema; eksamit edukalt sooritama – saama eksamil positiivse tulemuse. Omandada saab teadmisi, sõnastada mõtet ja tõestada väidet.",
+            "ru": "Eksamit sooritama — сдавать экзамен; edukalt sooritama — сдать успешно, с положительным результатом. Omandama — усваивать знания, sõnastama — формулировать мысль, tõestama — доказывать утверждение."
           },
           "references": [
             {
@@ -126,7 +126,7 @@
             "tõsta"
           ],
           "explanation": {
-            "et": "Kvalifikatsiooni tõstma tähendab oma erialast ettevalmistust parandama.",
+            "et": "Kvalifikatsiooni tõstma – oma erialast ettevalmistust parandama.",
             "ru": "Повышать квалификацию — kvalifikatsiooni tõstma."
           },
           "references": [
@@ -156,7 +156,7 @@
             "sõnastada"
           ],
           "explanation": {
-            "et": "Stipendiumi määrama tähendab otsustama, kellele stipendium antakse.",
+            "et": "Stipendiumi määrama – otsustama, kellele stipendium antakse.",
             "ru": "Назначать стипендию — stipendiumi määrama."
           },
           "references": [
@@ -186,7 +186,7 @@
             "kasvatada"
           ],
           "explanation": {
-            "et": "Tähtaega pikendama tähendab andma ülesande täitmiseks rohkem aega.",
+            "et": "Tähtaega pikendama – andma ülesande täitmiseks rohkem aega.",
             "ru": "Продлевать срок — tähtaega pikendama."
           },
           "references": [
@@ -216,8 +216,8 @@
             "lahendama"
           ],
           "explanation": {
-            "et": "Otsust tegema tähendab otsustama, valikut tegema. Siin on lõpliku otsuse täissihitis.",
-            "ru": "Принимать решение — otsust tegema; здесь форма otsuse обозначает полное дополнение."
+            "et": "Otsust tegema – otsustama. Sõnad „lõpliku otsuse“ on siin omastavas käändes täissihitis.",
+            "ru": "Otsust tegema — принимать решение. Lõpliku otsuse здесь — полное дополнение в генитиве."
           },
           "references": [
             {
@@ -246,8 +246,8 @@
             "avaldada"
           ],
           "explanation": {
-            "et": "Arvamust avaldama tähendab oma seisukohta teistele teatavaks tegema.",
-            "ru": "Высказывать мнение — arvamust avaldama."
+            "et": "Arvamust avaldama – oma seisukohta teistele teada andma. Rakendada saab meetodit, arvutada summat ja sooritada eksamit.",
+            "ru": "Arvamust avaldama — высказывать мнение. Rakendama — применять (метод), arvutama — вычислять, sooritama — сдавать (экзамен)."
           },
           "references": [
             {
@@ -276,7 +276,7 @@
             "püsib"
           ],
           "explanation": {
-            "et": "Jõusse astuma tähendab kehtima hakkama.",
+            "et": "Jõusse astuma – kehtima hakkama.",
             "ru": "Вступать в силу — jõusse astuma."
           },
           "references": [
@@ -336,7 +336,7 @@
             "mõõta"
           ],
           "explanation": {
-            "et": "Võimalusi pakkuma tähendab looma tingimused, milles saab midagi teha.",
+            "et": "Võimalusi pakkuma – looma tingimused, milles saab midagi teha.",
             "ru": "Предоставлять возможности — võimalusi pakkuma."
           },
           "references": [
@@ -366,7 +366,7 @@
             "täitma"
           ],
           "explanation": {
-            "et": "Kohustusi täitma tähendab tegema seda, mida kohustused ette näevad.",
+            "et": "Kohustusi täitma – tegema seda, mida kohustused ette näevad.",
             "ru": "Выполнять обязанности — kohustusi täitma."
           },
           "references": [

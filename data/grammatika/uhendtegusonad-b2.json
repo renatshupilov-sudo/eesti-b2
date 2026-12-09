@@ -36,7 +36,7 @@
             "üles"
           ],
           "explanation": {
-            "et": "Välja selgitama tähendab uurimisega teada saama. Küsimus „miks“ osutab teadmata põhjuse tuvastamisele, mitte selgituse kordamisele või füüsilisele tegevusele.",
+            "et": "Välja selgitama – uurimise teel teada saama. Küsimus „miks“ osutab teadmata põhjuse tuvastamisele, mitte selgituse kordamisele või füüsilisele tegevusele.",
             "ru": "Välja selgitama — выяснять посредством исследования. Вопрос miks указывает на установление неизвестной причины, а не на повторение объяснения или физическое действие."
           },
           "references": [
@@ -66,7 +66,7 @@
             "vastu"
           ],
           "explanation": {
-            "et": "Eksamil läbi kukkuma tähendab eksamit mitte sooritama. Tunnistuse saamata jäämine kinnitab seda tähendust.",
+            "et": "Eksamil läbi kukkuma – eksamit mitte sooritama. Tunnistuse saamata jäämine kinnitab seda tähendust.",
             "ru": "Eksamil läbi kukkuma — провалить экзамен. Отсутствие свидетельства подтверждает это значение."
           },
           "references": [
@@ -96,7 +96,7 @@
             "ära"
           ],
           "explanation": {
-            "et": "Kellegi usaldust ära kasutama tähendab sellest omakasu saama teise inimese arvel. Ülekandele veenmine näitab kuritarvitamist.",
+            "et": "Kellegi usaldust ära kasutama – sellest omakasu saama teise inimese arvel. Kannatanu veenmine raha üle kandma näitab, et usaldust kuritarvitati.",
             "ru": "Kellegi usaldust ära kasutama — злоупотреблять чьим-либо доверием ради собственной выгоды. Уговоры перевести сбережения показывают злоупотребление."
           },
           "references": [
@@ -126,7 +126,7 @@
             "välja"
           ],
           "explanation": {
-            "et": "Kokku leppima tähendab ühisele otsusele jõudma. Et-lause täpsustab kokkuleppe sisu.",
+            "et": "Kokku leppima – ühisele otsusele jõudma. Et-lause täpsustab kokkuleppe sisu.",
             "ru": "Kokku leppima — договориться. Придаточное с et раскрывает содержание соглашения."
           },
           "references": [
@@ -186,7 +186,7 @@
             "üles"
           ],
           "explanation": {
-            "et": "Lepingut üles ütlema tähendab lepingulist suhet lõpetama vastava avaldusega. Etteteatamistähtaeg on selle toimingu tunnus.",
+            "et": "Lepingut üles ütlema – lepingulist suhet lõpetama vastava avaldusega. Etteteatamistähtaeg on selle toimingu tunnus.",
             "ru": "Lepingut üles ütlema — расторгать договор посредством уведомления. Срок предварительного уведомления указывает на эту процедуру."
           },
           "references": [
@@ -216,8 +216,8 @@
             "eemale"
           ],
           "explanation": {
-            "et": "Õigusakt näeb ette ehk sätestab nõude. Siin ei kirjeldata nägemist, vaid kohustust.",
-            "ru": "Õigusakt näeb ette — нормативный акт предусматривает требование. Речь об обязанности, а не о зрении."
+            "et": "Õigusakt näeb ette ehk sätestab nõude. Lause järgi on määruses kirjas kohustus otsust põhjendada, nägemisest juttu ei ole.",
+            "ru": "Õigusakt näeb ette — нормативный акт предусматривает требование. В этом предложении в постановлении записана обязанность обосновать решение; о зрении речи нет."
           },
           "references": [
             {
@@ -246,7 +246,7 @@
             "edasi"
           ],
           "explanation": {
-            "et": "Survele järele andma tähendab vastupanust loobuma. Kärpest loobumine näitab, et juht muutis oma seisukohta.",
+            "et": "Survele järele andma – vastupanust loobuma. Kärpest loobumine näitab, et juht muutis oma seisukohta.",
             "ru": "Survele järele andma — уступить давлению. Отказ от сокращения показывает изменение позиции."
           },
           "references": [
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Kuigi alguses olid õppijate tulemused sarnased, jäi pikalt haigena puudunud õpilane teistest {{g9}}.",
+      "text": "Kuigi semestri alguses olid õppijate tulemused sarnased, jäi pikalt haigena puudunud õpilane õpitempos teistest {{g9}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -271,23 +271,23 @@
           ],
           "options": [
             "kokku",
-            "kõrvale",
+            "lahti",
             "mööda",
             "maha"
           ],
           "explanation": {
-            "et": "Teistest maha jääma tähendab edeneda aeglasemalt kui teised. Pikk puudumine selgitab õppetöös tekkinud vahet. Alla jääma tähendab kellelegi millegi poolest halvemaks osutumist, maha jääma aga siinses kontekstis teistest aeglasemalt edenemist. Kõrvale jääma tähendab millestki eemale või osaluseta jäämist ega väljenda siin õppetöö edenemise vahet.",
-            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет разницу в учебном прогрессе. Alla jääma означает уступать кому-либо по определённому показателю, тогда как maha jääma здесь означает отставать в учебном прогрессе. Kõrvale jääma — оставаться в стороне или не участвовать, а не отставать в продвижении по учебной программе."
+            "et": "Teistest maha jääma – edenema aeglasemalt kui teised. Pikk puudumine selgitab õpitempos tekkinud vahet. Kokku, lahti ja mööda ei moodusta verbiga jääma ühendit, mis väljendaks teistest aeglasemat edenemist.",
+            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет отставание в темпе учёбы. С kokku, lahti и mööda глагол jääma не образует сочетания со значением «отставать»."
           },
           "references": [
             {
               "sonaveeb": "maha jääma"
             },
             {
-              "sonaveeb": "alla jääma"
+              "sonaveeb": "kokku jääma"
             },
             {
-              "sonaveeb": "kõrvale jääma"
+              "sonaveeb": "lahti jääma"
             }
           ]
         }
@@ -312,7 +312,7 @@
             "paika"
           ],
           "explanation": {
-            "et": "Tehase kinni panema tähendab tehase tegevust lõpetama. Võlgade tasumise võimatus ja koondamine näitavad sulgemist, mitte käivitamist või korraldamist.",
+            "et": "Tehase kinni panema – tehase tegevust lõpetama. Võlgade tasumise võimatus ja koondamine näitavad sulgemist, mitte käivitamist või korraldamist.",
             "ru": "Tehase kinni panema — закрыть завод. Неплатёжеспособность и увольнение сотрудников указывают на закрытие, а не запуск или организацию работы."
           },
           "references": [
@@ -342,8 +342,8 @@
             "peale"
           ],
           "explanation": {
-            "et": "Mudelit välja töötama tähendab seda kavandama ja looma. Uus mudel asendab sobimatut varasemat lahendust.",
-            "ru": "Mudelit välja töötama — разрабатывать модель. Новая модель заменяет неподходящее прежнее решение."
+            "et": "Mudelit välja töötama – seda kavandama ja looma. Varasem eelarve osutus ebarealistlikuks, seepärast töötati välja uus rahastamismudel.",
+            "ru": "Mudelit välja töötama — разрабатывать модель. Прежний бюджет оказался нереалистичным, поэтому разработали новую модель финансирования."
           },
           "references": [
             {
@@ -372,7 +372,7 @@
             "otsa"
           ],
           "explanation": {
-            "et": "Põhjendusi läbi mõtlema tähendab neid põhjalikult kaaluma. Küsimus tõendite kohta suunab argumente kontrollima, mitte lihtsalt otsust kordama.",
+            "et": "Põhjendusi läbi mõtlema – neid põhjalikult kaaluma. Küsimus tõendite kohta suunab argumente kontrollima, mitte lihtsalt otsust kordama.",
             "ru": "Põhjendusi läbi mõtlema — тщательно обдумывать аргументы. Вопрос о доказательствах направляет на проверку обоснований."
           },
           "references": [
