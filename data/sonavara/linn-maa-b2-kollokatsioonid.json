@@ -1,14 +1,14 @@
 {
   "id": "linn-maa-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: linn ja maa",
     "ru": "Словосочетания B2: город и деревня"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad on harjutuseks välja mõeldud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации вымышлены для упражнения."
   },
   "skill": "sonavara",
   "topic": "linn-ja-maa",
@@ -25,34 +25,31 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude). GPT context revision; Claude B2 fixes after audit (rektsioon i9, Külaselts, giveaways in i5/i8/i10, distractors, tags). Independent linguistic and human review pending."
   },
   "items": [
     {
       "id": "i1",
-      "text": "Maal on ühistransport sageli {{g1}} kättesaadav.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Külaelanike küsitlusest selgus, et õhtuse bussi puudumise tõttu on vahetustega töötajatel raske koju pääseda. Uue sõiduplaani eesmärk on parandada ühistranspordi {{g1}} just nende elanike jaoks.",
       "gaps": [
         {
           "id": "g1",
           "answers": [
-            "halvasti"
+            "kättesaadavust"
           ],
           "options": [
-            "halb",
-            "halvasti",
-            "halvem",
-            "halvaks"
+            "läbilaskevõimet",
+            "nähtavust",
+            "kättesaadavust",
+            "tasuvust"
           ],
           "explanation": {
-            "et": "Omadussõna „kättesaadav“ ees on viisimäärsõna: halvasti kättesaadav. Halb ja halvem on omadussõnad, halvaks on saav kääne.",
-            "ru": "Перед прилагательным «kättesaadav» нужно наречие: halvasti kättesaadav. Halb, halvem — прилагательные, halvaks — транслатив."
+            "et": "Kättesaadavus näitab, kui hästi on võimalik teenust kasutada. Läbilaskevõime kirjeldab, kui palju inimesi või sõidukeid süsteem suudab teenindada, nähtavus seda, kui hästi miski on märgatav, ja tasuvus kulude ja tulude suhet. Siin on probleem selles, et vajalikul ajal ei saa bussiga sõita.",
+            "ru": "Kättesaadavus — доступность услуги. Läbilaskevõime — пропускная способность, nähtavus — заметность, tasuvus — окупаемость. Здесь проблема в том, что в нужное время нельзя уехать на автобусе."
           },
           "references": [
             {
-              "sonaveeb": "halvasti"
+              "sonaveeb": "kättesaadavus"
             }
           ]
         }
@@ -60,29 +57,26 @@
     },
     {
       "id": "i2",
-      "text": "Talunik {{g2}} lehmi ja lambaid.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Üks talu müüs varem ainult toorpiima, kuid hakkas hiljem valmistama ka juustu ja jogurtit. Nii tekkisid talule uued sissetulekuallikad ning vähenes {{g2}} ühest tootest.",
       "gaps": [
         {
           "id": "g2",
           "answers": [
-            "peab"
+            "sõltuvus"
           ],
           "options": [
-            "kannab",
-            "peab",
-            "teeb",
-            "paneb"
+            "sõltuvus",
+            "nõudlus",
+            "konkurents",
+            "vastutus"
           ],
           "explanation": {
-            "et": "Loomi pidama = loomi kasvatama ja nende eest hoolitsema. Kandma, tegema ja panema seda tähendust ei anna.",
-            "ru": "Loomi pidama — держать скот. Kandma, tegema, panema такого значения не дают."
+            "et": "Sõltuvus millestki tähendab, et olukord oleneb sellest. Nõudlus käib selle kohta, mida ostjad soovivad saada, konkurents tähendab võistlust turul ning vastutus kohustust oma tegevuse eest vastust anda. Mitme toote müümine vähendab siin sõltuvust ühe toote müügitulust.",
+            "ru": "Sõltuvus millestki — зависимость от чего-либо. Nõudlus — спрос, konkurents — конкуренция, vastutus — ответственность. Доход от нескольких продуктов уменьшает зависимость хозяйства от продажи одного продукта."
           },
           "references": [
             {
-              "sonaveeb": "pidama"
+              "sonaveeb": "sõltuvus"
             }
           ]
         }
@@ -90,29 +84,26 @@
     },
     {
       "id": "i3",
-      "text": "Sügisel {{g3}} talunikud vilja.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Vallamajas korraldati kohtumine, kus elanikud said enne uue pargi rajamist avaldada oma arvamust. Planeerijate eesmärk oli kohalikke elanikke otsustusprotsessi {{g3}}, mitte teatada neile juba tehtud otsusest.",
       "gaps": [
         {
           "id": "g3",
           "answers": [
-            "koristavad"
+            "kaasata"
           ],
           "options": [
-            "pühivad",
-            "koristavad",
-            "värvivad",
-            "tühjendavad"
+            "suunata",
+            "koondada",
+            "asendada",
+            "kaasata"
           ],
           "explanation": {
-            "et": "Vilja koristama = saaki põllult kokku korjama. Pühkima, värvima ja tühjendama ei sobi vilja kohta.",
-            "ru": "Vilja koristama — убирать урожай зерна. Pühkima, värvima, tühjendama к зерну не подходят."
+            "et": "Kedagi millessegi kaasama tähendab talle võimaluse andmist selles osaleda. Suunamine juhib tegevust kindlas suunas, koondamine toob inimesed või asjad kokku ning asendamine paneb kellegi teise asemele. Arvamust küsiti enne otsustamist, et inimesed saaksid otsuse kujunemises osaleda.",
+            "ru": "Kaasama kedagi millessegi — вовлекать кого-либо во что-либо. Suunama — направлять, koondama — объединять, asendama — заменять. Мнение жителей спрашивают до принятия решения, чтобы они могли участвовать в его выработке."
           },
           "references": [
             {
-              "sonaveeb": "koristama"
+              "sonaveeb": "kaasama"
             }
           ]
         }
@@ -120,29 +111,26 @@
     },
     {
       "id": "i4",
-      "text": "Kevadel künnab talunik {{g4}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Endine tehasehoone seisis kümme aastat tühjana. Nüüd asuvad seal raamatukogu ja kohalike ettevõtjate tööruumid, kuigi hoone välisilme jäi peaaegu samaks. Hoone sai seega uue {{g4}}.",
       "gaps": [
         {
           "id": "g4",
           "answers": [
-            "põldu"
+            "otstarbe"
           ],
           "options": [
-            "järve",
-            "põldu",
-            "metsa",
-            "teed"
+            "otstarbe",
+            "ilme",
+            "kuju",
+            "fassaadi"
           ],
           "explanation": {
-            "et": "Kündma käib maa kohta (põldu, aeda kündma; osastav). Järve, metsa ja teed ei künta.",
-            "ru": "Kündma — пахать землю (põldu, партитив). Озеро, лес и дорогу не пашут."
+            "et": "Otstarve näitab, milleks midagi kasutatakse. Ilme, kuju ja fassaad kirjeldavad hoone välimust, mis lause järgi jäi peaaegu samaks. Muutus hoone kasutusviis.",
+            "ru": "Otstarve — назначение. Ilme — облик, kuju — форма, fassaad — фасад; всё это внешний вид здания, который, по условию, почти не изменился. Изменилось то, как здание используют."
           },
           "references": [
             {
-              "sonaveeb": "kündma"
+              "sonaveeb": "otstarve"
             }
           ]
         }
@@ -150,29 +138,26 @@
     },
     {
       "id": "i5",
-      "text": "Paljudel linlastel on maal {{g5}}, kus nad veedavad suve.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Linnast maale kolinud pere vanemad ei pidanud töökohta vahetama, sest tööandja lubas neil teha {{g5}}. Linnas käivad nad nüüd vaid paar korda kuus.",
       "gaps": [
         {
           "id": "g5",
           "answers": [
-            "suvila"
+            "kaugtööd"
           ],
           "options": [
-            "suvitus",
-            "suvila",
-            "suvitaja",
-            "suvilinn"
+            "kaugtööd",
+            "ületunnitööd",
+            "renditööd",
+            "hooajatööd"
           ],
           "explanation": {
-            "et": "Suvila on suvemaja. Suvitus on suvepuhkus, suvitaja on inimene, suvilinn on linn, kus suvitatakse.",
-            "ru": "Suvila — дача, летний дом. Suvitus — летний отдых, suvitaja — отдыхающий, suvilinn — курортный город."
+            "et": "Kaugtöö tähendab tööd väljaspool tööandja tavapärast töökohta, näiteks kodus; seepärast ei pea vanemad iga päev linna sõitma. Ületunnitöö on kokkulepitud tööaega ületav töö, renditöö puhul teeb töötaja ajutiselt tööd teises, nn kasutajaettevõttes, ja hooajatöö on teatud hooajaga seotud töö. Ükski neist ei selgita, miks linnas käiakse vaid paar korda kuus.",
+            "ru": "Kaugtöö — удалённая работа, поэтому родителям не нужно каждый день ездить в город. Ületunnitöö — сверхурочная работа, renditöö — заёмный труд (работник временно работает в другой фирме-пользователе), hooajatöö — сезонная работа. Ни одна из них не объясняет, почему в город ездят лишь пару раз в месяц."
           },
           "references": [
             {
-              "sonaveeb": "suvila"
+              "sonaveeb": "kaugtöö"
             }
           ]
         }
@@ -180,29 +165,26 @@
     },
     {
       "id": "i6",
-      "text": "Külakool {{g6}} õpilaste vähesuse tõttu.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Külapoe sulgemise järel ei olnud elanikel enam võimalik kodu lähedal toitu osta. Vald uuris, kas selle puuduse võiks {{g6}} liikuv kauplus, mis käiks külas kaks korda nädalas.",
       "gaps": [
         {
           "id": "g6",
           "answers": [
-            "suleti"
+            "korvata"
           ],
           "options": [
-            "kustutati",
-            "suleti",
-            "keelati",
-            "peideti"
+            "põhjendada",
+            "süvendada",
+            "korvata",
+            "varjata"
           ],
           "explanation": {
-            "et": "Kooli sulgema = selle tegevust lõpetama. Kustutama, keelama ja peitma selles lauses ei sobi (vrd kool kustutati registrist).",
-            "ru": "Kooli sulgema — закрыть школу. Kustutama, keelama, peitma в этом предложении не подходят (ср. kool kustutati registrist — школу исключили из реестра)."
+            "et": "Puudust korvama tähendab millegi puudumise hüvitamist teise võimalusega. Süvendamine muudaks puuduse suuremaks, põhjendamine selgitaks selle põhjust ning varjamine peidaks selle. Liikuv kauplus pakuks suletud poe asemel ostuvõimalust.",
+            "ru": "Korvama — компенсировать, восполнять недостаток. Süvendama — усугублять, põhjendama — обосновывать, varjama — скрывать. Передвижной магазин заменил бы отсутствующую возможность покупать продукты поблизости."
           },
           "references": [
             {
-              "sonaveeb": "sulgema"
+              "sonaveeb": "korvama"
             }
           ]
         }
@@ -210,29 +192,26 @@
     },
     {
       "id": "i7",
-      "text": "Maal on õhk {{g7}} kui linnas.",
-      "grammar": [
-        "vordlusastmed"
-      ],
+      "text": "Vanas elurajoonis elasid noored ja eakad pikka aega üksteist tundmata. Kui avati ühine kogukonnaruum, hakkasid naabrid seal omavahel suhtlema. Ruumi avamise eesmärk oli tugevdada elanike {{g7}}.",
       "gaps": [
         {
           "id": "g7",
           "answers": [
-            "puhtam"
+            "kokkukuuluvustunnet"
           ],
           "options": [
-            "puhtaim",
-            "puhas",
-            "puhtam",
-            "puhtamalt"
+            "ilumeelt",
+            "kokkukuuluvustunnet",
+            "ajataju",
+            "kohusetunnet"
           ],
           "explanation": {
-            "et": "Võrdluses „kui“-ga on keskvõrre: puhtam kui linnas. Puhtaim on ülivõrre, puhas algvõrre, puhtamalt määrsõna.",
-            "ru": "При сравнении с «kui» нужна сравнительная степень: puhtam kui linnas. Puhtaim — превосходная, puhas — положительная, puhtamalt — наречие."
+            "et": "Kokkukuuluvustunne on tunne, et ollakse ühe rühma või kogukonna osa. Ilumeel on ilu tajumise võime, ajataju aja tajumine ja kohusetunne kohustuste täitmise tahe. Kogukonnaruum aitab naabritel end ühe kogukonna osana tunda.",
+            "ru": "Kokkukuuluvustunne — чувство общности, принадлежности к группе. Ilumeel — чувство прекрасного, ajataju — восприятие времени, kohusetunne — чувство долга. Общая комната помогает соседям почувствовать себя одним сообществом."
           },
           "references": [
             {
-              "sonaveeb": "puhas"
+              "sonaveeb": "kokkukuuluvustunne"
             }
           ]
         }
@@ -240,7 +219,7 @@
     },
     {
       "id": "i8",
-      "text": "Külas {{g8}} igal suvel külapäevi.",
+      "text": "Kuna enamik reisijaid elas küla keskuses, otsustati bussipeatus küla servast keskusse ümber {{g8}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -248,21 +227,21 @@
         {
           "id": "g8",
           "answers": [
-            "korraldatakse"
+            "paigutada"
           ],
           "options": [
-            "kantakse",
-            "korraldatakse",
-            "hoitakse",
-            "viiakse"
+            "kujundada",
+            "hinnata",
+            "nimetada",
+            "paigutada"
           ],
           "explanation": {
-            "et": "Üritust, külapäevi või laata korraldama on tavaline ühend. Kandma, hoidma ja viima seda tähendust ei anna.",
-            "ru": "Külapäevi korraldama — устраивать дни деревни (сельский праздник). Kandma, hoidma, viima такого значения не дают."
+            "et": "Ümber paigutama tähendab millegi viimist ühest asukohast teise. Ümber kujundama tähendab kuju või korralduse muutmist, ümber nimetama uue nime andmist ning ümber hindama hinnangu muutmist. Siin muutub peatuse asukoht.",
+            "ru": "Ümber paigutama — переместить в другое место. Ümber kujundama — преобразовать, ümber nimetama — переименовать, ümber hindama — переоценить. Здесь меняется местоположение остановки."
           },
           "references": [
             {
-              "sonaveeb": "korraldama"
+              "sonaveeb": "ümber paigutama"
             }
           ]
         }
@@ -270,29 +249,26 @@
     },
     {
       "id": "i9",
-      "text": "Endise tehase {{g9}} rajati uus park.",
-      "grammar": [
-        "kaanded"
-      ],
+      "text": "Uue elurajooni planeerimisel sooviti, et inimesed ei peaks iga väikese ostu pärast autoga sõitma. Seetõttu kavandati esmavajalikud teenused elamutest kuni kümne minuti jalutuskäigu {{g9}}.",
       "gaps": [
         {
           "id": "g9",
           "answers": [
-            "kohale"
+            "kaugusele"
           ],
           "options": [
-            "kohta",
-            "kohalt",
-            "kohale",
-            "kohaks"
+            "pikkusele",
+            "vahele",
+            "kaugusele",
+            "ulatusele"
           ],
           "explanation": {
-            "et": "Rajama kuhu? → tehase kohale (alaleütlev). Kohalt = millegi kohalt ära, kohta (osastav) ja kohaks (saav) siia ei sobi.",
-            "ru": "Rajama куда? → tehase kohale (аллатив, на место завода). Kohalt — с места, kohta (партитив) и kohaks (транслатив) не подходят."
+            "et": "Ühend on jalutuskäigu kaugusel/kaugusele („jalgsi kergesti jõutav“); verbi kavandama kõrval näitab alaleütlev, kuhu teenused paigutatakse. Pikkus, vahe ja ulatus sellist ühendit ei moodusta. Teenused pidid asuma nii, et sinna saab jalgsi.",
+            "ru": "Сочетание jalutuskäigu kaugusel/kaugusele — «в пешей доступности»; при глаголе kavandama аллатив показывает, куда размещают услуги. Pikkus (длина), vahe (промежуток) и ulatus (охват) такого сочетания не образуют. Услуги должны быть в пешей доступности."
           },
           "references": [
             {
-              "sonaveeb": "koht"
+              "sonaveeb": "kaugus"
             }
           ]
         }
@@ -300,7 +276,7 @@
     },
     {
       "id": "i10",
-      "text": "Maapoe sulgemine {{g10}} külaelanikele suuri raskusi.",
+      "text": "Osa korteriühistu liikmeid soovis uut mänguväljakut maja ette, teised hoovi taha. Kumbki pool loobus osast oma nõudmistest ja lõpuks jõuti {{g10}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -308,21 +284,21 @@
         {
           "id": "g10",
           "answers": [
-            "põhjustas"
+            "kompromissile"
           ],
           "options": [
-            "kandis",
-            "põhjustas",
-            "tõstis",
-            "võttis"
+            "vastasseisu",
+            "kompromissile",
+            "ummikusse",
+            "lahkarvamuseni"
           ],
           "explanation": {
-            "et": "Raskusi põhjustama on kindel ühend. Kandma, tõstma ja võtma ei sobi raskuste tekitamise kohta.",
-            "ru": "Raskusi põhjustama — вызывать трудности. Kandma, tõstma, võtma в этом значении не подходят."
+            "et": "Kompromissile jõudma tähendab lahenduse leidmist, mille puhul kumbki pool teeb järeleandmisi. Vastasseis ja lahkarvamus väljendavad erimeelsusi ning ummikusse jõudmine tähendab, et edasiminekut ei leita. Mõlemad loobusid osast nõudmistest, seega jõuti kokkuleppele.",
+            "ru": "Kompromissile jõudma — прийти к компромиссу, когда каждая сторона идёт на уступки. Vastasseis — противостояние, lahkarvamus — разногласие, ummik — тупик. Обе стороны отказались от части требований, значит, договорились."
           },
           "references": [
             {
-              "sonaveeb": "põhjustama"
+              "sonaveeb": "kompromiss"
             }
           ]
         }
@@ -330,29 +306,26 @@
     },
     {
       "id": "i11",
-      "text": "Vald {{g11}} külateede korrashoiu eest.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Külatee hooldamise lepingus oli täpselt kirjas, milliseid töid ettevõte teeb ja kes nende eest maksab. Sellega määrati kindlaks poolte {{g11}}.",
       "gaps": [
         {
           "id": "g11",
           "answers": [
-            "vastutab"
+            "kohustused"
           ],
           "options": [
-            "valitseb",
-            "vastutab",
-            "vaatab",
-            "valvab"
+            "eelistused",
+            "volitused",
+            "kogemused",
+            "kohustused"
           ],
           "explanation": {
-            "et": "Millegi eest vastutama on tavaline ühend. Valitsema, vaatama ja valvama „eest“-konstruktsiooniga seda tähendust ei anna.",
-            "ru": "Vastutama (millegi eest) — отвечать за что-то. Valitsema, vaatama, valvama с «eest» такого значения не дают."
+            "et": "Kohustused on tegevused, mida tuleb kokkuleppe järgi teha. Volitused annavad õiguse kellegi nimel tegutseda, eelistused näitavad, mida keegi rohkem soovib, ja kogemused on varem õpitu. Lepingus on kirjas, mida kumbki pool peab tegema, mitte see, mida tal on lubatud teha.",
+            "ru": "Kohustused — обязанности (что нужно сделать). Volitused — полномочия (право действовать от чьего-то имени), eelistused — предпочтения, kogemused — опыт. В договоре записано, что каждая сторона обязана делать, а не что ей разрешено."
           },
           "references": [
             {
-              "sonaveeb": "vastutama"
+              "sonaveeb": "kohustus"
             }
           ]
         }
@@ -360,29 +333,26 @@
     },
     {
       "id": "i12",
-      "text": "Maainimesed on tuntud oma {{g12}} poolest.",
-      "grammar": [
-        "kaanded"
-      ],
+      "text": "Külaselts ei soovinud korraldada üksnes ühekordseid talguid. Seepärast kavandati regulaarseid kohtumisi ja jagati ülesanded mitme inimese vahel, et tegevus oleks {{g12}} ka siis, kui esialgne vaimustus raugeb.",
       "gaps": [
         {
           "id": "g12",
           "answers": [
-            "abivalmiduse"
+            "jätkusuutlik"
           ],
           "options": [
-            "abivalmis",
-            "abivalmiduse",
-            "abivalmidust",
-            "abivalmidusega"
+            "jätkusuutlik",
+            "kulutõhus",
+            "nähtav",
+            "kasumlik"
           ],
           "explanation": {
-            "et": "Tagasõna „poolest“ nõuab omastavat: abivalmiduse poolest.",
-            "ru": "Послелог «poolest» требует генитива: abivalmiduse poolest."
+            "et": "Jätkusuutlik tegevus saab pikema aja jooksul jätkuda. Kulutõhus tähendab väikeste kuludega tulemuse saavutamist, nähtav seda, et teised seda märkavad, ja kasumlik tulu toomist. Regulaarsed kohtumised ja jagatud ülesanded aitavad tegevusel jätkuda.",
+            "ru": "Jätkusuutlik — устойчивый, способный продолжаться долго. Kulutõhus — экономичный, nähtav — заметный, kasumlik — прибыльный. Регулярные встречи и распределение обязанностей помогают деятельности продолжаться."
           },
           "references": [
             {
-              "sonaveeb": "poolest"
+              "sonaveeb": "jätkusuutlik"
             }
           ]
         }
