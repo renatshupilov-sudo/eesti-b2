@@ -77,7 +77,7 @@
             "panid"
           ],
           "explanation": {
-            "et": "Lepingut sõlmima = lepingu ametlikult kokku leppima ja allkirjastama. Siduma = nööriga kinni panema (ülekantult ka „end lepinguga siduma“), köitma = raamatut või tähelepanu köitma; lepingut nendega ei sõlmita ja lepingut panema ei öelda.",
+            "et": "Lepingut sõlmima – lepingus ametlikult kokku leppima ja selle allkirjastama. Siduma tähendab nööriga kinni panemist (ülekantult ka „end lepinguga siduma“), köitma raamatu või tähelepanu köitmist; lepingut nendega ei sõlmita ja „lepingut panema“ ei öelda.",
             "ru": "Lepingut sõlmima — заключить договор. Siduma (связывать) и köitma (переплетать) в прямом значении относятся к верёвке или книге; договор ими не заключают, а «lepingut panema» не говорят."
           },
           "references": [
@@ -233,8 +233,8 @@
             "müüb"
           ],
           "explanation": {
-            "et": "Kursusi pakkuma = võimaldama. Tasuta kursusi ei saa müüa ega laenata; maksma vajaks teist ehitust (maksab kursuste eest).",
-            "ru": "Kursusi pakkuma — предлагать курсы. Бесплатные курсы нельзя продать (müüma) или дать взаймы (laenama); maksma требует другой конструкции (maksab kursuste eest)."
+            "et": "Kursusi pakkuma – võimaldama inimestel kursustel osaleda. Vald korraldab kursused osalejatele tasuta; müüma tähendaks, et osaleja maksab, laenata saab asja või raha ning maksma vajaks teist ehitust (maksab kursuste eest).",
+            "ru": "Kursusi pakkuma — предлагать курсы. Волость организует курсы бесплатно для участников; müüma означало бы, что участник платит, laenama — давать взаймы вещь или деньги, а maksma требует другой конструкции (maksab kursuste eest)."
           },
           "references": [
             {
@@ -263,8 +263,8 @@
             "läbi"
           ],
           "explanation": {
-            "et": "Iseseisvust välja kuulutama = ametlikult teatama. Üles kuulutama ei ole selles tähenduses kasutusel, ette kuulutama tulevikku ennustama, läbi kuulutama ei ole kasutusel.",
-            "ru": "Välja kuulutama — провозгласить. Üles kuulutama в этом значении не употребляется, ette kuulutama — предсказывать, läbi kuulutama не употребляется."
+            "et": "Iseseisvust välja kuulutama – seda ametlikult teatavaks tegema. Selles lauses ei sobi üles kuulutama ega läbi kuulutama; ette kuulutama tähendab tuleviku ennustamist.",
+            "ru": "Välja kuulutama — провозгласить. В этом предложении не подходят üles kuulutama и läbi kuulutama; ette kuulutama — предсказывать будущее."
           },
           "references": [
             {
@@ -293,8 +293,8 @@
             "viisavabaduse"
           ],
           "explanation": {
-            "et": "Elamisluba = luba riigis elada; selle saamiseks esitatakse taotlus. Elukoht registreeritakse, kodakondsust saab taotleda alles pärast pikemat seaduslikku elamist ja viisavabadus on riikidevaheline kokkulepe, mitte isiklik luba.",
-            "ru": "Elamisluba — вид на жительство; для его получения подают ходатайство. Место жительства (elukoht) регистрируют, о гражданстве (kodakondsus) ходатайствуют лишь после долгого законного проживания, а безвизовый режим (viisavabadus) — договорённость между государствами, а не личное разрешение."
+            "et": "Elamisluba – luba riigis elada; Thabo tahab Eestisse elama asuda, seepärast taotleb ta elamisluba. Elukoht registreeritakse, kodakondsuse saamiseks kehtivad eraldi tingimused ja viisavabadus on riikidevaheline kokkulepe, mitte isiklik luba.",
+            "ru": "Elamisluba — вид на жительство; Табо хочет переехать в Эстонию, поэтому ходатайствует о нём. Место жительства (elukoht) регистрируют, для гражданства (kodakondsus) действуют отдельные условия, а безвизовый режим (viisavabadus) — договорённость между государствами, а не личное разрешение."
           },
           "references": [
             {
@@ -383,8 +383,8 @@
             "saatuse"
           ],
           "explanation": {
-            "et": "Saatkond = riigi esindus välisriigis (konsulaarabi). Saal, saatja ja saatus ei ole asutused, mille poole kadunud passi puhul pöörduda.",
-            "ru": "Saatkond — посольство. Saal (зал), saatja (отправитель) и saatus (судьба) — не учреждения, куда обращаются при утере паспорта."
+            "et": "Saatkond – riigi esindus välisriigis, kust saab konsulaarabi. Kus Eestil saatkonda ei ole, saab abi näiteks aukonsulilt või teise ELi riigi saatkonnast. Saal, saatja ja saatus ei ole asutused.",
+            "ru": "Saatkond — посольство, где можно получить консульскую помощь. Там, где у Эстонии нет посольства, помогает, например, почётный консул или посольство другой страны ЕС. Saal (зал), saatja (отправитель) и saatus (судьба) — не учреждения."
           },
           "references": [
             {

@@ -96,7 +96,7 @@
             "ära"
           ],
           "explanation": {
-            "et": "Kellegi usaldust ära kasutama – sellest omakasu saama teise inimese arvel. Ülekandele veenmine näitab kuritarvitamist.",
+            "et": "Kellegi usaldust ära kasutama – sellest omakasu saama teise inimese arvel. Kannatanu veenmine raha üle kandma näitab, et usaldust kuritarvitati.",
             "ru": "Kellegi usaldust ära kasutama — злоупотреблять чьим-либо доверием ради собственной выгоды. Уговоры перевести сбережения показывают злоупотребление."
           },
           "references": [
@@ -216,8 +216,8 @@
             "eemale"
           ],
           "explanation": {
-            "et": "Õigusakt näeb ette ehk sätestab nõude. Siin ei kirjeldata nägemist, vaid kohustust.",
-            "ru": "Õigusakt näeb ette — нормативный акт предусматривает требование. Речь об обязанности, а не о зрении."
+            "et": "Õigusakt näeb ette ehk sätestab nõude. Lause järgi on määruses kirjas kohustus otsust põhjendada, nägemisest juttu ei ole.",
+            "ru": "Õigusakt näeb ette — нормативный акт предусматривает требование. В этом предложении в постановлении записана обязанность обосновать решение; о зрении речи нет."
           },
           "references": [
             {
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Kuigi alguses olid õppijate tulemused sarnased, jäi pikalt haigena puudunud õpilane teistest {{g9}}.",
+      "text": "Kuigi semestri alguses olid õppijate tulemused sarnased, jäi pikalt haigena puudunud õpilane õpitempos teistest {{g9}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -271,23 +271,23 @@
           ],
           "options": [
             "kokku",
-            "kõrvale",
+            "lahti",
             "mööda",
             "maha"
           ],
           "explanation": {
-            "et": "Teistest maha jääma – edenema aeglasemalt kui teised. Pikk puudumine selgitab õppetöös tekkinud vahet. Alla jääma tähendab kellelegi millegi poolest halvemaks osutumist, maha jääma aga siinses kontekstis teistest aeglasemalt edenemist. Kõrvale jääma tähendab millestki eemale või osaluseta jäämist ega väljenda siin õppetöö edenemise vahet.",
-            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет разницу в учебном прогрессе. Alla jääma означает уступать кому-либо по определённому показателю, тогда как maha jääma здесь означает отставать в учебном прогрессе. Kõrvale jääma — оставаться в стороне или не участвовать, а не отставать в продвижении по учебной программе."
+            "et": "Teistest maha jääma – edenema aeglasemalt kui teised. Pikk puudumine selgitab õpitempos tekkinud vahet. Kokku, lahti ja mööda ei moodusta verbiga jääma ühendit, mis väljendaks teistest aeglasemat edenemist.",
+            "ru": "Teistest maha jääma — отставать от остальных. Длительное отсутствие объясняет отставание в темпе учёбы. С kokku, lahti и mööda глагол jääma не образует сочетания со значением «отставать»."
           },
           "references": [
             {
               "sonaveeb": "maha jääma"
             },
             {
-              "sonaveeb": "alla jääma"
+              "sonaveeb": "kokku jääma"
             },
             {
-              "sonaveeb": "kõrvale jääma"
+              "sonaveeb": "lahti jääma"
             }
           ]
         }
@@ -342,8 +342,8 @@
             "peale"
           ],
           "explanation": {
-            "et": "Mudelit välja töötama – seda kavandama ja looma. Uus mudel asendab sobimatut varasemat lahendust.",
-            "ru": "Mudelit välja töötama — разрабатывать модель. Новая модель заменяет неподходящее прежнее решение."
+            "et": "Mudelit välja töötama – seda kavandama ja looma. Varasem eelarve osutus ebarealistlikuks, seepärast töötati välja uus rahastamismudel.",
+            "ru": "Mudelit välja töötama — разрабатывать модель. Прежний бюджет оказался нереалистичным, поэтому разработали новую модель финансирования."
           },
           "references": [
             {

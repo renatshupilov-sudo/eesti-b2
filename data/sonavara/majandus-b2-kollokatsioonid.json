@@ -81,8 +81,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Eelarvest kinni pidama tähendab, et ei kulutata rohkem, kui eelarves on ette nähtud.",
-        "ru": "Придерживаться утверждённого бюджета — eelarvest kinni pidama, то есть соблюдать предусмотренные расходы."
+        "et": "Eelarvest kinni pidama – tegutsema kinnitatud eelarve piires, nii kogusumma kui ka selles kavandatud kuluridade järgi. Ühendus püüdis tulude vähenemisest hoolimata mitte kulutada rohkem, kui eelarves oli ette nähtud.",
+        "ru": "Eelarvest kinni pidama — придерживаться утверждённого бюджета: укладываться и в общую сумму, и в запланированные статьи расходов. Несмотря на снижение доходов, объединение старалось не тратить больше предусмотренного."
       },
       "references": [
         {
@@ -145,8 +145,8 @@
       ],
       "correct": "d",
       "explanation": {
-        "et": "Turuosa suurendama – saavutama senisest suurema osa kogu turu müügist.",
-        "ru": "Увеличивать долю рынка — turuosa suurendama. Компания стремится привлечь больше клиентов конкурентов."
+        "et": "Turuosa suurendama – saavutama senisest suurema osa turust (seda võidakse mõõta näiteks müügitulu või müüdud koguse järgi). Ettevõte tahab konkurentidelt rohkem kliente võita, seega soovib ta oma turuosa kasvatada.",
+        "ru": "Turuosa suurendama — увеличивать долю рынка (её измеряют, например, по выручке или объёму продаж). Компания хочет привлечь больше клиентов конкурентов, значит, стремится увеличить свою долю."
       },
       "references": [
         {
@@ -241,8 +241,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Võlga tasuma – võlgnetavat summat tagasi maksma. Tähtajaks maksmata jätmisel lisandub viivis.",
-        "ru": "Погасить долг — võlga tasuma. При просрочке начисляется пеня."
+        "et": "Võlga tasuma – võlgnetavat summat ära maksma. Selle lepingu järgi lisandub viivis, kui ostja ei tasu võlga kuu lõpuks.",
+        "ru": "Võlga tasuma — погасить долг. По этому договору, если покупатель не погасит долг до конца месяца, начисляется пеня."
       },
       "references": [
         {

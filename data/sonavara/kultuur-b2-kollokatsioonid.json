@@ -158,7 +158,7 @@
             "kätte"
           ],
           "explanation": {
-            "et": "Raamatut välja andma – seda kirjastama. Üle andma ja kätte andma tähendavad üleandmist kellelegi, alla andma loobumist.",
+            "et": "Raamatut välja andma – seda kirjastama. Üle andma ja kätte andma tähendavad millegi andmist kellelegi teisele, alla andma tähendab loobumist.",
             "ru": "Välja andma — издавать (книгу). Üle andma, kätte andma — передать кому-то, alla andma — сдаться."
           },
           "references": [
@@ -197,8 +197,8 @@
             "laenasid"
           ],
           "explanation": {
-            "et": "Toetust taotlema – toetuse saamiseks avaldust esitama; otsuse ootamine näitab, et toetust alles küsitakse. Määrama ja pakkuma teeb toetuse andja, laenama ei sobi toetuse kohta.",
-            "ru": "Toetust taotlema — подавать заявку на грант; решение ещё ожидается. Määrama и pakkuma — действия того, кто выделяет поддержку; laenama — брать в долг."
+            "et": "Toetust taotlema – toetuse saamiseks avaldust esitama; otsuse ootamine näitab, et toetust alles küsitakse. Toetust määrab ja pakub toetuse andja, mitte festivali korraldaja. Laenatud raha tuleb tagasi maksta, toetust mitte.",
+            "ru": "Toetust taotlema — подавать заявку на грант; решение ещё ожидается. Määrama (назначать) и pakkuma (предлагать) — действия того, кто выделяет поддержку, а не организатора фестиваля. Laenama — брать в долг: заём возвращают, грант — нет."
           },
           "references": [
             {
@@ -233,11 +233,11 @@
             "jõudis",
             "tõusis",
             "kasvas",
-            "ulatus"
+            "langes"
           ],
           "explanation": {
-            "et": "Lugejateni jõudma – lugejatele kättesaadavaks muutuma. Tõusma ja kasvama ei moodusta väljendiga lugejateni ühendit; ulatuma näitab eelkõige piiri või ulatust (vesi ulatus põlvini, hinnad ulatuvad 100 euroni), teose levimise kohta seda ei kasutata.",
-            "ru": "Jõudma lugejateni — дойти до читателя. Tõusma и kasvama с lugejateni не сочетаются; ulatuma — достигать какого-то предела (вода доходила до колен); о распространении книги так не говорят."
+            "et": "Lugejateni jõudma – lugejatele kättesaadavaks muutuma. Tõusma, kasvama ja langema kirjeldavad hulga või taseme muutumist; lauses on aga jutt sellest, et tõlke kaudu sai romaan uued lugejad.",
+            "ru": "Jõudma lugejateni — дойти до читателя. Tõusma (подниматься), kasvama (расти) и langema (падать) описывают изменение количества или уровня, а здесь речь о том, что благодаря переводу роман получил новых читателей."
           },
           "references": [
             {
@@ -247,7 +247,7 @@
               "sonaveeb": "tõusma"
             },
             {
-              "sonaveeb": "ulatuma"
+              "sonaveeb": "langema"
             }
           ]
         }
@@ -440,8 +440,8 @@
             "toimub"
           ],
           "explanation": {
-            "et": "Etendus või üritus toimub kindlal ajal ja kohas. Juhtuma ja tekkima kasutatakse ootamatute sündmuste või nähtuste kohta, sündima tähendab ilmale tulemist.",
-            "ru": "Мероприятие toimub — проходит, состоится. Juhtuma — случаться, tekkima — возникать, sündima — рождаться."
+            "et": "Etendus või üritus toimub kindlal ajal ja kohas. Juhtuma ja tekkima kasutatakse ootamatute sündmuste või nähtuste kohta. Sündima tähendab eelkõige ilmale tulemist; ülekantult võib sündida idee või teos, kuid esietenduse aja ja koha kohta öeldakse toimub.",
+            "ru": "Мероприятие toimub — проходит, состоится. Juhtuma — случаться, tekkima — возникать (о неожиданных событиях и явлениях). Sündima — прежде всего рождаться; в переносном смысле может «родиться» идея или произведение, но о времени и месте премьеры говорят toimub."
           },
           "references": [
             {
