@@ -1,0 +1,216 @@
+{
+  "id": "b2-intervjuu-kogukonnaaed",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Peenrad kortermaja hoovis",
+    "ru": "Грядки во дворе многоэтажки"
+  },
+  "instruction": {
+    "et": "Kuula raadiointervjuud kogukonnaaia rajajaga. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте радиоинтервью с создательницей общественного сада. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "keskkond",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-08; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-intervjuu-kogukonnaaed.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Kalev",
+      "B": "Mari"
+    },
+    "speakerNames": {
+      "A": "Saatejuht",
+      "B": "Merike"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Tänane külaline on Merike, kes rajas kolm aastat tagasi koos naabritega Mustamäel oma kortermaja hoovi kogukonnaaia. Merike, kuidas see mõte tekkis?"
+      },
+      {
+        "speaker": "B",
+        "text": "Meie hoovis oli suur muruplats, kus peale koerte keegi ei käinud. Ühel kevadel nägin, kuidas naabrimees rõdul kastides tomateid kasvatas, ja mõtlesin: miks mitte teha seda all, kõigi jaoks?"
+      },
+      {
+        "speaker": "A",
+        "text": "Kas kõik naabrid olid nõus?"
+      },
+      {
+        "speaker": "B",
+        "text": "Sugugi mitte. Mõned kartsid, et aed meelitab ligi rotte või et hoov muutub korratuks. Korraldasime korteriühistu üldkoosoleku ja leppisime kokku, et proovime ühe suve. Kui asi ei toimi, külvame muru tagasi."
+      },
+      {
+        "speaker": "A",
+        "text": "Aga see toimis."
+      },
+      {
+        "speaker": "B",
+        "text": "Jah. Esimesel aastal oli meil kaheksa peenart, nüüd on neid kakskümmend. Iga pere hoolitseb oma peenra eest, aga maasikad ja maitsetaimed on ühised. Kes tahab, see korjab."
+      },
+      {
+        "speaker": "A",
+        "text": "Kes aias kõige rohkem käivad?"
+      },
+      {
+        "speaker": "B",
+        "text": "Üllataval kombel pensionärid ja väikeste lastega pered. Vanemad inimesed oskavad palju ja jagavad hea meelega nõu. Lapsed jälle näevad esimest korda, et kartul kasvab maa sees, mitte poeriiulil."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas tuleb ette ka tülisid?"
+      },
+      {
+        "speaker": "B",
+        "text": "Ikka. Kõige rohkem vaieldakse kastmise üle. Nüüd on meil trepikoja seinal graafik: igal nädalal vastutab kastmise eest üks pere. Kui keegi sõidab puhkusele, vahetab ta naabriga nädala ära."
+      },
+      {
+        "speaker": "A",
+        "text": "Mida soovitaksite neile, kes tahaksid oma hoovis sama teha?"
+      },
+      {
+        "speaker": "B",
+        "text": "Alustage väikesest ja rääkige kõigepealt naabritega, mitte linnavalitsusega. Kui inimesed on asjaga päri, leiduvad ka maa ja raha. Meie saime linnaosalt kogukonnaprojektide toetust kastide ja mulla ostmiseks."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "ea6974c40ddb58b02a59ff624f0fdedf63a4f0a94f2b63bd2f2bb2ecd4d8d1bf",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "6e73c14cbe09cd4afde72f84664d130edfa5c1aadcdfc0e3b44ebbf706d0641c",
+    "configSha256": "41f2874ae53208eb6b95753c2688e2819e5e579fb8a4a91ae0b6d7e92470f7e3",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "6e73c14cbe09cd4afde72f84664d130edfa5c1aadcdfc0e3b44ebbf706d0641c"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis andis Merikesele aia rajamise idee?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Naaber kasvatas rõdul köögivilja."
+        },
+        {
+          "id": "b",
+          "text": "Linn pakkus hoovidele tasuta peenraid."
+        },
+        {
+          "id": "c",
+          "text": "Tal endal polnud rõdul ruumi."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Merike nägi, kuidas naabrimees rõdul kastides tomateid kasvatas, ja mõtles, miks mitte teha seda hoovis kõigi jaoks. Taustaks oli ka see, et suurel muruplatsil ei käinud peale koerte keegi. Linna tasuta peenardest ega rõdu ruumipuudusest juttu ei ole.",
+        "ru": "Мерике увидела, как сосед выращивает на балконе помидоры в ящиках, и подумала: почему бы не сделать это во дворе для всех. Фоном было и то, что на большом газоне, кроме собак, никто не бывал. О бесплатных грядках от города или нехватке места на балконе речи нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Milles naabrid lõpuks kokku leppisid?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Aia rajamine lükatakse järgmisse aastasse."
+        },
+        {
+          "id": "b",
+          "text": "Esialgu peetakse aeda proovi korras üks suvi."
+        },
+        {
+          "id": "c",
+          "text": "Aia vastased saavad hoovist teise osa."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kuna osa naabreid kartis rotte ja korratust, lepiti üldkoosolekul kokku proovida aeda üks suvi; kui see ei toimi, külvatakse muru tagasi. Edasilükkamisest juttu ei ole ja hoovi ei jagatud.",
+        "ru": "Поскольку часть соседей боялась крыс и беспорядка, на общем собрании договорились попробовать сад одно лето; если не получится, газон засеют обратно. О переносе на следующий год речи нет, и двор не делили."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis on aias kõigi päralt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kõik peenrad koos tööriistadega."
+        },
+        {
+          "id": "b",
+          "text": "Kasvuhoone ja kartulipõld."
+        },
+        {
+          "id": "c",
+          "text": "Maasikad ning ürdid."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Iga pere hoolitseb oma peenra eest, aga maasikad ja maitsetaimed on ühised. Peenrad ei ole ühised ning kasvuhoonest ja kartulipõllust juttu ei ole.",
+        "ru": "Каждая семья ухаживает за своей грядкой, но клубника и пряные травы общие. Грядки не общие, а о теплице и картофельном поле речи нет."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas lahendati vaidlused kastmise üle?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Peenardele pandi automaatne kastmissüsteem."
+        },
+        {
+          "id": "b",
+          "text": "Ühistu palkas kastmiseks eraldi inimese."
+        },
+        {
+          "id": "c",
+          "text": "Pered kastavad kordamööda nädala kaupa."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Trepikoja seinal on graafik: igal nädalal vastutab kastmise eest üks pere ja puhkusele sõites vahetab pere naabriga nädala ära. Palgatud inimesest ega automaatsest süsteemist juttu ei ole.",
+        "ru": "На стене в подъезде график: каждую неделю за полив отвечает одна семья, а уезжая в отпуск, семья меняется неделей с соседом. О нанятом человеке или автоматической системе речи нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida soovitab Merike kõigepealt teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Taotleda linnaosalt toetust."
+        },
+        {
+          "id": "b",
+          "text": "Küsida naabrite arvamust."
+        },
+        {
+          "id": "c",
+          "text": "Osta kastid ja muld."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Merike soovitab alustada väikesest ja rääkida kõigepealt naabritega, mitte linnavalitsusega. Merikese sõnul leiduvad maa ja raha siis, kui inimesed on asjaga päri, seega ei ole toetuse taotlemine ega kastide ostmine esimene samm.",
+        "ru": "Мерике советует начинать с малого и сначала поговорить с соседями, а не с городскими властями. По словам Мерике, земля и деньги найдутся, когда люди согласны, поэтому ни заявка на поддержку, ни покупка ящиков не является первым шагом."
+      }
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "b2-monoloog-uhistranspordi-muudatused",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Bussiliinid muutuvad",
+    "ru": "Автобусные маршруты меняются"
+  },
+  "instruction": {
+    "et": "Kuula linna teadet ühistranspordi muudatuste kohta. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте городское объявление об изменениях в общественном транспорте. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-08; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-monoloog-uhistranspordi-muudatused.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta"
+    },
+    "speakerNames": {
+      "A": "Teadustaja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Lugupeetud sõitjad! Alates esmaspäevast, esimesest märtsist, muutuvad meie linnas mitme bussiliini sõiduplaanid ja teekonnad. Selgitame lühidalt, mis muutub."
+      },
+      {
+        "speaker": "A",
+        "text": "Liin number kolm ei sõida enam kesklinna kaudu. Buss sõidab nüüd Kaskede peatusest mööda uut ümbersõiduteed otse haigla juurde ja jõuab sinna kümme minutit kiiremini. Kes soovib kesklinna, saab Turuplatsil ümber istuda liini number viis bussile."
+      },
+      {
+        "speaker": "A",
+        "text": "Liin number viis hakkab tööpäeviti sagedamini sõitma. Tipptundidel, hommikul kella seitsmest üheksani ja õhtul kella neljast kuueni, tuleb buss iga kümne minuti tagant. Muul ajal ja nädalavahetustel käib buss endiselt iga kahekümne minuti tagant."
+      },
+      {
+        "speaker": "A",
+        "text": "Liin number seitse, mis on seni sõitnud sadamasse, suletakse. Sadamasse saab edaspidi liiniga number kaks, mille lõpp-peatus viiakse raudteejaamast sadama juurde."
+      },
+      {
+        "speaker": "A",
+        "text": "Muutub ka ümberistumise kord. Ümberistumine on tasuta, kui istute järgmisse bussi tunni aja jooksul pärast esimese sõidu algust. Selleks peate kaardi ka teises bussis lugeja vastu panema."
+      },
+      {
+        "speaker": "A",
+        "text": "Uued sõiduplaanid leiate peatustest ja linna kodulehelt juba sel reedel. Kui teil on küsimusi, helistage ühistranspordi infotelefonile."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "9a60fa2c489999915d96c2509d1b11a4b5ce473b2ace50987414e07144600ac8",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "546ea9e5938584a30aa7f1811625185050a0d06932f954c5f518c281299a7985",
+    "configSha256": "c3297a7067fe057c093cf4240968ed8454dd6b207edc78cbe083be77009db539",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "546ea9e5938584a30aa7f1811625185050a0d06932f954c5f518c281299a7985"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis muutub liini number kolm puhul?",
+      "options": [
+        {
+          "id": "a",
+          "text": "See sõidab ainult tööpäeviti."
+        },
+        {
+          "id": "b",
+          "text": "See ei peatu enam haigla juures."
+        },
+        {
+          "id": "c",
+          "text": "See ei käi enam kesklinnas."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teate järgi ei sõida liin kolm enam kesklinna kaudu, vaid mööda ümbersõiduteed otse haigla juurde. Haigla juures buss peatub ja tööpäevadest räägitakse viienda liini puhul.",
+        "ru": "По объявлению третий маршрут больше не идёт через центр, а по объездной дороге едет прямо к больнице. У больницы автобус останавливается, а о будних днях говорится в связи с пятым маршрутом."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida peaksid kolmanda liini sõitjad tegema, kui nad tahavad kesklinna sõita?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Vahetama Turuplatsil bussi."
+        },
+        {
+          "id": "b",
+          "text": "Sõitma kõigepealt haiglani ja sealt tagasi."
+        },
+        {
+          "id": "c",
+          "text": "Ootama liini number seitse."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kesklinna sõitjad saavad Turuplatsil ümber istuda viienda liini bussile. Haiglast tagasi sõitmisest juttu ei ole ja liin seitse suletakse.",
+        "ru": "Едущие в центр могут пересесть на Торговой площади на автобус пятого маршрута. О поездке обратно от больницы речи нет, а седьмой маршрут закрывают."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Millal sõidab viies liin iga kümne minuti järel?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nädalavahetustel kogu päeva."
+        },
+        {
+          "id": "b",
+          "text": "Tööpäeviti hommikusel ja õhtusel tipptunnil."
+        },
+        {
+          "id": "c",
+          "text": "Iga päev kella seitsmest üheksani."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Viies liin sõidab iga kümne minuti tagant tööpäeviti tipptundidel: kella seitsmest üheksani ja kella neljast kuueni. Nädalavahetusel ja muul ajal käib buss iga kahekümne minuti tagant, nii et see ei kehti iga päev.",
+        "ru": "Пятый маршрут ходит каждые десять минут по будням в часы пик: с семи до девяти и с четырёх до шести. В выходные и в остальное время автобус ходит каждые двадцать минут, так что это не каждый день."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas pääseb edaspidi sadamasse?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Liiniga number seitse."
+        },
+        {
+          "id": "b",
+          "text": "Raudteejaamast jalgsi."
+        },
+        {
+          "id": "c",
+          "text": "Liiniga number kaks."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Sadamasse saab edaspidi liiniga number kaks, sest selle lõpp-peatus viiakse raudteejaamast sadama juurde. Liin seitse, mis seni sadamasse sõitis, suletakse ja jalgsi minekust juttu ei ole.",
+        "ru": "В порт теперь можно доехать на втором маршруте, потому что его конечную переносят от вокзала к порту. Седьмой маршрут, который раньше ходил в порт, закрывают, а о пешем пути речи нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Millal on ümberistumine tasuta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kui järgmisse bussi minnakse tunni jooksul."
+        },
+        {
+          "id": "b",
+          "text": "Kui sõidetakse väljaspool tipptunde."
+        },
+        {
+          "id": "c",
+          "text": "Kui ümberistumine toimub samal päeval."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Ümberistumine on tasuta, kui järgmisse bussi istutakse tunni jooksul pärast esimese sõidu algust; lisaks tuleb kaart ka teises bussis lugeja vastu panna. Tipptundidest ega samast päevast tingimusena juttu ei ole.",
+        "ru": "Пересадка бесплатна, если сесть в следующий автобус в течение часа после начала первой поездки; кроме того, карту нужно приложить к считывателю и во втором автобусе. О часах пик или о том же дне как об условии речи нет."
+      }
+    }
+  ]
+}
