@@ -30,7 +30,7 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original text; ChatGPT linguistic audit pending; human linguistic review pending. Revised by GPT (2026-12-08) and Claude after independent audit (2026-12-09); status restored per CONTENT_SCHEMA step 4."
+    "note": "AI-authored original text; human linguistic review pending. Revised by GPT (2026-12-08) and Claude after independent audit (2026-12-09); status restored per CONTENT_SCHEMA step 4."
   },
   "items": [
     {

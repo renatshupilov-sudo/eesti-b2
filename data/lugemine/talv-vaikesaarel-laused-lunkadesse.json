@@ -52,7 +52,7 @@
         },
         {
           "id": "x7",
-          "text": "Kuna abi võib hilineda, on osa saarlasi läbinud esmaabikoolituse ja hoiab kodus esmaabivahendeid."
+          "text": "Kuna abi võib mandrilt hilineda, on osa saarlasi läbinud esmaabikoolituse ja hoiab kodus esmaabivahendeid."
         },
         {
           "id": "x8",
@@ -100,8 +100,8 @@
           "id": "g5",
           "answer": "x7",
           "explanation": {
-            "et": "„Kuna abi võib hilineda“ viitab eelnevale lausele (torm võib abi saabumist raskendada) ja seob selle saarlaste esmaabioskuste ja -vahenditega. Järgmine lause jätkab sama teemat: „Mõnes külas on olemas ka defibrillaator“. Esmaabi ei asenda kutselist abi.",
-            "ru": "«Kuna abi võib hilineda» (так как помощь может задержаться) связывает возможную задержку помощи с навыками и средствами первой помощи. Следующее предложение продолжает тему: «В некоторых деревнях есть и дефибриллятор». Первая помощь не заменяет профессиональную."
+            "et": "„Kuna abi võib mandrilt hilineda“ viitab eelnevale lausele (torm võib abi saabumist raskendada) ja seob selle saarlaste esmaabioskuste ja -vahenditega. Järgmine lause jätkab sama teemat: „Mõnes külas on olemas ka defibrillaator“. Esmaabi ei asenda kutselist abi.",
+            "ru": "«Kuna abi võib mandrilt hilineda» (так как помощь с материка может задержаться) связывает возможную задержку помощи с навыками и средствами первой помощи. Следующее предложение продолжает тему: «В некоторых деревнях есть и дефибриллятор». Первая помощь не заменяет профессиональную."
           }
         },
         {

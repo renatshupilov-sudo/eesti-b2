@@ -31,7 +31,7 @@
   "passage": {
     "title": "Kogukonnaõde maavallas",
     "paragraphs": [
-      "Kui väikese maavalla ainus perearst kolm aastat tagasi pensionile läks, ei leitud talle mõnda aega asendajat. Lähim tervisekeskus asus kolmekümne kilomeetri kaugusel ja bussiga sinna sõit võttis pool päeva. Vallavanema sõnul hakkasid eakad elanikud arsti poole pöördumist edasi lükkama: osa tervisemuresid ei tundunud neile piisava põhjusena, et terve päev kodust ära olla. Mitu eakat tunnistasid hiljem, et olid kuude kaupa ravimeid võtnud, ilma et keegi oleks nende tervist kontrollinud.",
+      "Kui väikese maavalla ainus perearst kolm aastat tagasi pensionile läks, ei leitud talle mõnda aega asendajat. Lähim tervisekeskus asus kolmekümne kilomeetri kaugusel ja bussiga sinna sõit võttis pool päeva. Vallavanema sõnul hakkasid eakad elanikud arsti poole pöördumist edasi lükkama: osa tervisemuresid ei tundunud neile piisava põhjusena, et terve päev kodust ära olla. Mitu eakat tunnistas hiljem, et olid kuude kaupa ravimeid võtnud, ilma et keegi oleks nende tervist kontrollinud.",
       "Lahenduse pakkus välja üks kohalik õde, kes oli töötanud aastaid haiglas ja soovis kodule lähemal tööd teha. Tema ettepanekul palkas vald kogukonnaõe, kes käib inimestel kodus, mõõdab vererõhku ja veresuhkrut, vaatab üle ravimid ning on vajaduse korral ühenduses tervisekeskuse arstiga. Ametikoht loodi esialgu kaheks aastaks ja seda rahastati osaliselt riiklikust projektist. Õde sai oma töö jaoks valla auto ja kaasaskantava mõõtekomplekti ning tema telefoninumber pandi välja kõikidesse külapoodidesse. Tema tööpäev algab tavaliselt kell kaheksa ja kestab sageli kauem kui kaheksa tundi.",
       "Esimesed kuud olid keerulisemad, kui keegi oli oodanud. Paljud eakad ei tahtnud võõrast inimest koju lasta, sest kartsid, et neid hakatakse veenma hooldekodusse kolima. Õde hakkas seetõttu käima külapäevadel ja raamatukogus, kus ta mõõtis soovijatele vererõhku ja rääkis oma tööst. Usaldus tekkis aeglaselt, kuid kevadeks oli tema nimekirjas juba üle saja inimese. Abiks olid ka külavanemad, kes tutvustasid õde oma küla elanikele ja aitasid esimesi kohtumisi kokku leppida.",
       "Kõige suurem muutus puudutas ravimeid. Selgus, et mitu eakat võttis samal ajal arstilt saadud ravimeid ja apteegist ostetud käsimüügitooteid, mis koos võisid tervist kahjustada. Mõni ei mäletanud, milliseid tablette on juba võetud, ja jättis annuseid vahele. Õde aitas koostöös arstiga raviskeemi täpsustada, koostas selle järgimiseks lihtsa nädalaplaani ja palus vajaduse korral appi ka sugulasi. Mõnel juhul selgus nädalaplaani koostamisel, et sama toimeainet võeti korraga nii arsti välja kirjutatud ravimina kui ka apteegist ostetud käsimüügitootena.",
@@ -60,7 +60,7 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Lõik 1: eakate endi hinnangul ei tundunud osa tervisemuresid piisav põhjus, et terve päev kodust ära olla. Tekst ei maini arstide vastu suunatud umbusku ega bussiliini sulgemist.",
+        "et": "Lõik 1: eakate endi hinnangul ei tundunud osa tervisemuresid piisava põhjusena, et terve päev kodust ära olla. Tekst ei maini arstide vastu suunatud umbusku ega bussiliini sulgemist.",
         "ru": "Абзац 1: сами пожилые считали некоторые проблемы со здоровьем недостаточным поводом, чтобы провести целый день в дороге. О недоверии к врачам или закрытии автобусной линии текст не говорит."
       }
     },
@@ -101,7 +101,7 @@
         },
         {
           "id": "c",
-          "text": "Kardeti, et neid veendakse hooldekodusse kolima."
+          "text": "Eakad pelgasid, et neid hakatakse kodust ära suunama."
         }
       ],
       "correct": "c",
