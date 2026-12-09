@@ -1,14 +1,14 @@
 {
   "id": "sonajarg-b2",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Sõnajärg: kirjakeele tavaline järjekord",
     "ru": "Порядок слов: обычный порядок в письменном языке"
   },
   "instruction": {
-    "et": "Vali lause, mille sõnajärg on kirjakeeles tavaline ja õige. Laused erinevad ainult sõnade järjekorra poolest.",
-    "ru": "Выберите предложение с обычным и правильным для письменного языка порядком слов. Предложения отличаются только порядком слов."
+    "et": "Vali igas ülesandes neutraalse kirjakeele konteksti kõige paremini sobiv sõnajärg. Laused erinevad ainult sõnade järjekorra poolest. Mõni muu sõnajärg võib erilise rõhu või konteksti korral samuti sobida. See on sõnajärje treening.",
+    "ru": "Выберите наиболее подходящий нейтральному письменному контексту порядок слов. Предложения отличаются только порядком слов. Другой порядок может быть допустим при особом ударении или в другом контексте. Это тренировка порядка слов."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -30,7 +30,7 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
           "id": "a",
@@ -47,8 +47,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Kui lause algab aja- või kohamäärusega, on neutraalne pöördsõnajärg: tegusõna teisel kohal, alus selle järel (Eile läks ta …). Asesõnalise alusega on võimalik ka „Eile ta läks …“, eriti kõnes. Rõhutu asesõna „ta“ ei jää aga lause lõppu ja pealause tegusõna ei lähe tavaliselt lause lõppu.",
-        "ru": "Если предложение начинается с обстоятельства времени или места, нейтрален обратный порядок: глагол на втором месте, подлежащее после него (Eile läks ta …). С местоимением-подлежащим возможно и «Eile ta läks …», особенно в речи. Но безударное «ta» не ставится в конец предложения, и глагол главного предложения тоже обычно не ставится в конец."
+        "et": "Neutraalses jutustavas lauses järgneb lause algul olevale ajamäärusele pöördeline verb ja seejärel rõhutu alus: Eile läks ta pärast tööd poodi. Lauses „…läks pärast tööd poodi ta“ on rõhutu asesõna ta lõpus, mis on ebagrammatiline. Lauses „Eile ta pärast tööd poodi läks“ on verb lõpus; selline sõnajärg on kõnekeelne või luulekeelne, mitte neutraalne kirjakeel.",
+        "ru": "В нейтральном повествовательном предложении после обстоятельства времени в начале идёт личная форма глагола, затем безударное подлежащее: Eile läks ta pärast tööd poodi. В «…läks pärast tööd poodi ta» безударное местоимение ta стоит в конце — это неграмматично. В «Eile ta pärast tööd poodi läks» глагол в конце: такой порядок разговорный или поэтический, а не нейтральный письменный."
       },
       "references": [
         {
@@ -58,7 +58,7 @@
     },
     {
       "id": "q2",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
           "id": "a",
@@ -86,25 +86,25 @@
     },
     {
       "id": "q3",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
           "id": "a",
-          "text": "Kass magab laua all."
+          "text": "Varuvõti on ukse ees oleva mati all."
         },
         {
           "id": "b",
-          "text": "Kass magab all laua."
+          "text": "Varuvõti on all ukse ees oleva mati."
         },
         {
           "id": "c",
-          "text": "Kass all magab laua."
+          "text": "Varuvõti all on ukse ees oleva mati."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "„All“ on tagasõna: see tuleb omastavas käändes sõna järele (laua all). Mõned kaassõnad (nt üle, läbi, mööda) võivad olla ka eessõnad, „all“ mitte.",
-        "ru": "«All» — послелог: стоит после слова в генитиве (laua all). Некоторые послелоги (например, üle, läbi, mööda) могут быть и предлогами, «all» — нет."
+        "et": "Kohasuhet väljendab siin omastavas käändes nimisõna koos tagasõnaga all: mati all. All on tagasõna, see paikneb nimisõna järel; eessõnana (all mati) seda neutraalses kirjakeeles ei kasutata.",
+        "ru": "Отношение места выражает существительное в генитиве с послелогом all: mati all. All — послелог, он стоит после существительного; как предлог (all mati) в нейтральном письменном языке не употребляется."
       },
       "references": [
         {
@@ -114,19 +114,19 @@
     },
     {
       "id": "q4",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
           "id": "a",
           "text": "Ma ole ei seda filmi veel näinud."
         },
         {
-          "id": "b",
-          "text": "Ma ei ole seda filmi veel näinud."
-        },
-        {
           "id": "c",
           "text": "Ma ei seda filmi ole veel näinud."
+        },
+        {
+          "id": "b",
+          "text": "Ma ei ole seda filmi veel näinud."
         }
       ],
       "correct": "b",
@@ -142,7 +142,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
           "id": "a",
@@ -159,8 +159,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Pealauses on ühendtegusõna (välja lülitama) pöördeline osa teisel kohal ja määrsõna (välja) tavaliselt lause lõpus. Kõrvallauses on järjekord „välja lülitas“ tavaline (…, et ta arvuti välja lülitas), pealauses aga mitte.",
-        "ru": "В главном предложении спрягаемая часть составного глагола (välja lülitama) стоит на втором месте, а наречие (välja) обычно в конце. В придаточном порядок «välja lülitas» обычен (…, et ta arvuti välja lülitas), в главном — нет."
+        "et": "Neutraalses pealauses paikneb ühendverbi pöördeline osa lülitas siin aluse järel. Partikkel välja võib paikneda eri kohtades, näiteks Ta lülitas arvuti välja enne magamaminekut, kuid seda varianti ei ole valikutes. Kõrvallauses võib esineda ka … et ta arvuti välja lülitas.",
+        "ru": "В нейтральном главном предложении личная часть lülitas здесь стоит после подлежащего. Частица välja может занимать разные позиции, например Ta lülitas arvuti välja enne magamaminekut, но такого варианта нет. В придаточном возможен также порядок … et ta arvuti välja lülitas."
       },
       "references": [
         {
@@ -170,8 +170,12 @@
     },
     {
       "id": "q6",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
+        {
+          "id": "c",
+          "text": "Kas sa oled seda raamatut lugenud?"
+        },
         {
           "id": "a",
           "text": "Sa kas oled seda raamatut lugenud?"
@@ -179,10 +183,6 @@
         {
           "id": "b",
           "text": "Oled kas sa seda raamatut lugenud?"
-        },
-        {
-          "id": "c",
-          "text": "Kas sa oled seda raamatut lugenud?"
         }
       ],
       "correct": "c",
@@ -198,15 +198,15 @@
     },
     {
       "id": "q7",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
-        {
-          "id": "a",
-          "text": "Ma ei tea, kas ta tuleb."
-        },
         {
           "id": "b",
           "text": "Ma ei tea, ta kas tuleb."
+        },
+        {
+          "id": "a",
+          "text": "Ma ei tea, kas ta tuleb."
         },
         {
           "id": "c",
@@ -226,8 +226,12 @@
     },
     {
       "id": "q8",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
+        {
+          "id": "c",
+          "text": "Tartu on suuruselt teine Eesti linn."
+        },
         {
           "id": "a",
           "text": "Tartu on linn Eesti suuruselt teine."
@@ -235,10 +239,6 @@
         {
           "id": "b",
           "text": "Tartu on Eesti linn suuruselt teine."
-        },
-        {
-          "id": "c",
-          "text": "Tartu on suuruselt teine Eesti linn."
         }
       ],
       "correct": "c",
@@ -254,25 +254,25 @@
     },
     {
       "id": "q9",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
-          "id": "a",
-          "text": "Koosolek ei toimu mitte esmaspäeval, vaid teisipäeval."
-        },
-        {
           "id": "b",
-          "text": "Koosolek ei toimu esmaspäeval mitte, vaid teisipäeval."
+          "text": "Koosolek toimub esmaspäeval mitte, vaid teisipäeval."
         },
         {
           "id": "c",
-          "text": "Koosolek ei mitte toimu esmaspäeval, vaid teisipäeval."
+          "text": "Koosolek mitte toimub esmaspäeval, vaid teisipäeval."
+        },
+        {
+          "id": "a",
+          "text": "Koosolek toimub mitte esmaspäeval, vaid teisipäeval."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "„Mitte“ on vahetult selle lauseliikme ees, mida eitatakse (mitte esmaspäeval, vaid teisipäeval); „ei“ jääb tegusõna ette. Võimalik on ka ilma „ei“-ta: Koosolek toimub mitte esmaspäeval, vaid teisipäeval.",
-        "ru": "«Mitte» стоит непосредственно перед отрицаемым членом предложения (mitte esmaspäeval, vaid teisipäeval); «ei» остаётся перед глаголом. Возможно и без «ei»: Koosolek toimub mitte esmaspäeval, vaid teisipäeval."
+        "et": "Mitte paikneb vahetult vastandatava sõna ees: mitte esmaspäeval, vaid teisipäeval. Lauses „…toimub esmaspäeval mitte, vaid…“ on mitte vastandatava sõna järel, mis on ebagrammatiline. Lauses „Koosolek mitte toimub…“ on mitte öeldise ees, kuid öeldist eitatakse sõnaga ei (Koosolek ei toimu esmaspäeval, vaid teisipäeval).",
+        "ru": "Mitte стоит непосредственно перед противопоставляемым словом: mitte esmaspäeval, vaid teisipäeval. В «…toimub esmaspäeval mitte, vaid…» mitte стоит после него — это неграмматично. В «Koosolek mitte toimub…» mitte стоит перед сказуемым, но сказуемое отрицается частицей ei (Koosolek ei toimu esmaspäeval, vaid teisipäeval)."
       },
       "references": [
         {
@@ -282,15 +282,15 @@
     },
     {
       "id": "q10",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
-        {
-          "id": "a",
-          "text": "Hoovis seisis suurt kolm puud."
-        },
         {
           "id": "b",
           "text": "Hoovis seisis kolm suurt puud."
+        },
+        {
+          "id": "a",
+          "text": "Hoovis seisis suurt kolm puud."
         },
         {
           "id": "c",
@@ -310,12 +310,8 @@
     },
     {
       "id": "q11",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
-        {
-          "id": "a",
-          "text": "Homme ei lähe ma tööle, sest mul on arstiaeg."
-        },
         {
           "id": "b",
           "text": "Homme ei ma lähe tööle, sest mul on arstiaeg."
@@ -323,12 +319,16 @@
         {
           "id": "c",
           "text": "Homme lähe ma ei tööle, sest mul on arstiaeg."
+        },
+        {
+          "id": "a",
+          "text": "Homme ei lähe ma tööle, sest mul on arstiaeg."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Neutraalne on „Homme ei lähe ma tööle“; võimalik on ka „Homme ma ei lähe tööle“. „Ei“ on tegusõna ees ning kirjakeeles ei panda nende vahele alust ega muid lauseliikmeid (mitte: ei ma lähe).",
-        "ru": "Нейтрально «Homme ei lähe ma tööle»; возможно и «Homme ma ei lähe tööle». «Ei» стоит перед глаголом, и в письменной речи между ними не ставят подлежащее или другие члены предложения (не: ei ma lähe)."
+        "et": "Eitussõna ei paikneb vahetult verbi ees: ei lähe. Lausetes „Homme ei ma lähe…“ ja „Homme lähe ma ei…“ on ei verbist lahutatud, mis on ebagrammatiline. Neutraalne on ka „Homme ma ei lähe tööle“, kuid seda varianti valikutes ei ole.",
+        "ru": "Отрицание ei стоит непосредственно перед глаголом: ei lähe. В «Homme ei ma lähe…» и «Homme lähe ma ei…» ei отделено от глагола — это неграмматично. Нейтрален и вариант «Homme ma ei lähe tööle», но его среди ответов нет."
       },
       "references": [
         {
@@ -338,15 +338,15 @@
     },
     {
       "id": "q12",
-      "prompt": "Millises lauses on sõnajärg õige?",
+      "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
-        {
-          "id": "a",
-          "text": "Meie külas elab üle 400 inimese."
-        },
         {
           "id": "b",
           "text": "Meie külas inimese elab üle 400."
+        },
+        {
+          "id": "a",
+          "text": "Meie külas elab üle 400 inimese."
         },
         {
           "id": "c",

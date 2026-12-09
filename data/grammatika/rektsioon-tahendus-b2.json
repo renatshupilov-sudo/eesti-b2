@@ -1,14 +1,14 @@
 {
   "id": "rektsioon-tahendus-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Rektsioon B2: sama verb, erinev tähendus",
     "ru": "Управление B2: один глагол — разные значения"
   },
   "instruction": {
-    "et": "Vali lünka sobiv vorm. Pane tähele, et sama verbi järel võib erinev kääne või kaassõna muuta lause tähendust.",
-    "ru": "Выберите подходящую форму. Обратите внимание: после одного и того же глагола другой падеж или послелог меняет смысл."
+    "et": "Vali lünka sobiv vorm. Pane tähele, et sama verbi järel võib erinev kääne või kaassõna muuta lause tähendust. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите подходящую форму. Обратите внимание: после одного и того же глагола другой падеж или послелог меняет смысл. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -42,13 +42,13 @@
           ],
           "options": [
             "uuele juhile",
-            "uuest juhist",
             "uut juhti",
-            "uue juhiga"
+            "uue juhiga",
+            "uuest juhist"
           ],
           "explanation": {
-            "et": "Arvamuse küsimisel kasutatakse seestütlevat: mida sa mõtled kellestki/millestki. Mõtlema kellelegi tähendab kellegi peale mõtlemist (meenutama, igatsema).",
-            "ru": "При вопросе о мнении — elatiiv: mida sa mõtled kellestki. Mõtlema kellelegi — думать о ком-то (вспоминать)."
+            "et": "Arvamuse küsimisel kasutatakse seestütlevat: mida sa mõtled kellestki või millestki? Kellegi peale mõtlemine on teine tähendus, mille puhul sobib ka alaleütlev (mõtlema kellelegi).",
+            "ru": "При вопросе о мнении употребляется элатив: mida sa mõtled kellestki või millestki? Думать о ком-либо в значении направлять на него мысли — другое значение, при котором возможен и аллатив."
           }
         }
       ]
@@ -66,13 +66,13 @@
             "liiga kalliks"
           ],
           "options": [
-            "liiga kalliks",
             "liiga kallist",
+            "liiga kalliks",
             "liiga kallis",
             "liiga kallile"
           ],
           "explanation": {
-            "et": "Pidama kedagi/midagi millekski tähendab hindama, arvama: peab lahendust kalliks (saav kääne).",
+            "et": "Konstruktsioonis pidama kedagi või midagi millekski väljendatakse hinnangut. Hinnangut väljendab saav kääne: peab lahendust liiga kalliks.",
             "ru": "Pidama что-то чем-то — считать: peab lahendust kalliks (транслатив)."
           }
         }
@@ -93,11 +93,11 @@
           "options": [
             "kokkulepitud tähtajale",
             "kokkulepitud tähtaega",
-            "kokkulepitud tähtajaks",
-            "kokkulepitud tähtajast"
+            "kokkulepitud tähtajast",
+            "kokkulepitud tähtajaks"
           ],
           "explanation": {
-            "et": "Kinni pidama millestki tähendab järgima, täitma: tähtajast kinni pidama (seestütlev).",
+            "et": "Kinni pidama millestki väljendab siin kokkuleppe või tähtaja järgimist. Tähtaeg on seestütlevas: tähtajast kinni pidama.",
             "ru": "Kinni pidama millestki — соблюдать (elatiiv): tähtajast kinni pidama."
           }
         }
@@ -116,13 +116,13 @@
             "uuest juhatajast"
           ],
           "options": [
+            "uuest juhatajast",
             "uut juhatajat",
             "uuele juhatajale",
-            "uuest juhatajast",
             "uue juhatajaga"
           ],
           "explanation": {
-            "et": "Lugu pidama kellestki tähendab austama; püsiühend nõuab seestütlevat.",
+            "et": "Lugu pidama kellestki väljendab austust; püsiühendis on austuse objekt seestütlevas: uuest juhatajast.",
             "ru": "Lugu pidama kellestki — уважать (устойчивое сочетание с elatiiv)."
           }
         }
@@ -142,13 +142,13 @@
           ],
           "options": [
             "naabri koeraga",
-            "naabri koera",
             "naabri koerale",
+            "naabri koera",
             "naabri koerast"
           ],
           "explanation": {
-            "et": "Kartma keda/mida (osastav): laps tunneb hirmu koera ees, sest koer haukus tema peale. Alaleütlev, seestütlev ja kaasaütlev kartma juures ei sobi.",
-            "ru": "Kartma keda/mida (партитив): ребёнок боится собаки, потому что она на него лаяла. Аллатив, элатив и комитатив с kartma не употребляются."
+            "et": "Kartma keda/mida (osastav): laps tunneb hirmu naabri koera ees, sest koer haukus teda. Kaasaütlev, alaleütlev ja seestütlev ei väljenda kartma juures hirmu objekti.",
+            "ru": "Kartma keda/mida (партитив): ребёнок боится соседской собаки, потому что она на него лаяла. Комитатив, аллатив и элатив при kartma не выражают объект страха."
           }
         }
       ]
@@ -192,13 +192,13 @@
           ],
           "options": [
             "pojaga",
+            "poja pärast",
             "pojale",
-            "pojast",
-            "poja pärast"
+            "pojast"
           ],
           "explanation": {
-            "et": "Kartma kellegi pärast tähendab muretsema kellegi turvalisuse pärast: poeg sõidab pimedas üksi koju ja ema ei saa magada. (Võrdle: kartma poega tähendaks hirmu poja enda ees.) Pojale, pojast ja pojaga ei sobi kartma juurde.",
-            "ru": "Kartma kellegi pärast — бояться за кого-то: сын едет один в темноте, и мать не может спать. (Сравните: kartma poega — бояться самого сына.) Pojale, pojast и pojaga с kartma не употребляются."
+            "et": "Kellegi pärast kartma väljendab muret tema turvalisuse pärast. Võrdle: kartma poega väljendaks hirmu poja enda ees. Siin kirjeldatakse muret poja pärast.",
+            "ru": "Kartma kellegi pärast — бояться за кого-либо, тревожиться за его безопасность. Kartma poega означало бы страх перед самим сыном. Здесь мать беспокоится за сына."
           }
         }
       ]
@@ -218,11 +218,11 @@
           "options": [
             "nooremaid vendi",
             "nooremate vendadega",
-            "nooremate vendade",
-            "noorematest vendadest"
+            "noorematest vendadest",
+            "nooremate vendade"
           ],
           "explanation": {
-            "et": "Hoolitsema kellegi eest tähendab kellegi vajaduste eest hoolt kandma; kaassõna eest nõuab omastavat (nooremate vendade eest).",
+            "et": "Hoolitsema kellegi eest väljendab kellegi vajaduste eest hoolt kandmist. Kaassõna eest nõuab omastavat: nooremate vendade eest.",
             "ru": "Hoolitsema kellegi eest — заботиться о ком-то (о его нуждах); послелог eest требует генитива (nooremate vendade eest)."
           }
         }
@@ -266,10 +266,10 @@
             "üürnikult"
           ],
           "options": [
-            "üürnikult",
             "üürnikule",
             "üürnikku",
-            "üürnikust"
+            "üürnikust",
+            "üürnikult"
           ],
           "explanation": {
             "et": "Nõudma kelleltki midagi: nõudja pöördub üürniku poole, seega alaltütlev.",
@@ -291,14 +291,14 @@
             "jooksuvõistlusest"
           ],
           "options": [
+            "jooksuvõistlusest",
             "jooksuvõistlusel",
             "jooksuvõistlusele",
-            "jooksuvõistlust",
-            "jooksuvõistlusest"
+            "jooksuvõistlust"
           ],
           "explanation": {
-            "et": "Osa võtma käib seestütlevaga (millestki osa võtma); samatähenduslik osalema käib aga alalütleva või seesütlevaga (osalema võistlusel / võistluses).",
-            "ru": "Osa võtma millestki — участвовать в чём-либо; по-эстонски здесь элатив (seestütlev, -st). Синоним osalema употребляется с адессивом или инессивом (osalema võistlusel / võistluses)."
+            "et": "Osa võtma millest? Selles lauses on seestütlev jooksuvõistlusest. Sama mõtet saab väljendada ka verbiga osalema: osales jooksuvõistlusel.",
+            "ru": "Osa võtma millest? Здесь элатив jooksuvõistlusest. Ту же мысль можно выразить глаголом osalema: osales jooksuvõistlusel."
           }
         }
       ]

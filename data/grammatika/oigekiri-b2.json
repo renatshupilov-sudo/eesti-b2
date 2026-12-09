@@ -1,14 +1,14 @@
 {
   "id": "oigekiri-b2",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Õigekiri: kokku-, lahku- ja sidekriipsuga kirjutamine",
     "ru": "Орфография: слитное, раздельное и дефисное написание"
   },
   "instruction": {
-    "et": "Vali lause, mis on õigesti kirjutatud. Laused erinevad ainult ühe sõna või väljendi kirjapildi poolest.",
-    "ru": "Выберите правильно написанное предложение. Предложения отличаются написанием только одного слова или выражения."
+    "et": "Vali lause, mis on õigesti kirjutatud. Laused erinevad ainult ühe sõna või väljendi kirjapildi poolest. See on õigekirja treening.",
+    "ru": "Выберите правильно написанное предложение. Предложения отличаются написанием только одного слова или выражения. Это тренировка орфографии."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -89,12 +89,12 @@
       "prompt": "Millises lauses on õigekiri õige?",
       "options": [
         {
-          "id": "a",
-          "text": "Me sõidame jaani päeval alati maale."
-        },
-        {
           "id": "b",
           "text": "Me sõidame jaanipäeval alati maale."
+        },
+        {
+          "id": "a",
+          "text": "Me sõidame jaani päeval alati maale."
         },
         {
           "id": "c",
@@ -103,8 +103,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ühesõnalised tähtpäevanimetused on liitsõnad ja kirjutatakse kokku ning väikese tähega: jaanipäev, emadepäev, iseseisvuspäev.",
-        "ru": "Однословные названия праздников — сложные слова, пишутся слитно и со строчной буквы: jaanipäev, emadepäev, iseseisvuspäev."
+        "et": "Tähtpäeva nimetus jaanipäev kirjutatakse kokku ja väikese algustähega. Sama kehtib liitsõnaliste nimetuste emadepäev ja iseseisvuspäev kohta.",
+        "ru": "Название праздника jaanipäev пишется слитно и со строчной буквы, как и сложные слова emadepäev и iseseisvuspäev."
       },
       "references": [
         {
@@ -121,12 +121,12 @@
           "text": "Ma käin igapäev enne tööd jooksmas."
         },
         {
-          "id": "b",
-          "text": "Ma käin iga päev enne tööd jooksmas."
-        },
-        {
           "id": "c",
           "text": "Ma käin iga-päev enne tööd jooksmas."
+        },
+        {
+          "id": "b",
+          "text": "Ma käin iga päev enne tööd jooksmas."
         }
       ],
       "correct": "b",
@@ -149,12 +149,12 @@
           "text": "Ta otsustas peolt varem äraminna."
         },
         {
-          "id": "b",
-          "text": "Ta otsustas peolt varem ära-minna."
-        },
-        {
           "id": "c",
           "text": "Ta otsustas peolt varem ära minna."
+        },
+        {
+          "id": "b",
+          "text": "Ta otsustas peolt varem ära-minna."
         }
       ],
       "correct": "c",
@@ -187,8 +187,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ühendverb „alla kirjutama“ kirjutatakse da-tegevusnimes lahku ja ilma sidekriipsuta; see nõuab alaleütlevat (lepingule alla kirjutada). Mine-tuletist võib kirjutada mõlemat moodi (alla kirjutamine ~ allakirjutamine), nimisõna „allkiri“ on alati kokku.",
-        "ru": "Составной глагол «alla kirjutama» в инфинитиве на -da пишется раздельно и без дефиса; он требует аллатива (lepingule alla kirjutada). Отглагольное существительное на -mine допускается в обоих вариантах (alla kirjutamine ~ allakirjutamine), существительное «allkiri» всегда слитно."
+        "et": "Ühendverbi alla kirjutama da-tegevusnimi kirjutatakse lahku: alla kirjutada. Allkirjastama on teine, samuti võimalik tegusõna, mille rektsioon on erinev (lepingut või lepingu allkirjastama). Alla kirjutama nõuab alaleütlevat: lepingule alla kirjutada.",
+        "ru": "Da-инфинитив составного глагола alla kirjutama пишется раздельно: alla kirjutada. Возможен и другой глагол, allkirjastama, с иным управлением (lepingut или lepingu allkirjastama). Alla kirjutama требует аллатива: lepingule alla kirjutada."
       },
       "references": [
         {
@@ -261,12 +261,12 @@
           "text": "Mulle on üks kõik, millise variandi sa valid."
         },
         {
-          "id": "b",
-          "text": "Mulle on ükskõik, millise variandi sa valid."
-        },
-        {
           "id": "c",
           "text": "Mulle on üks-kõik, millise variandi sa valid."
+        },
+        {
+          "id": "b",
+          "text": "Mulle on ükskõik, millise variandi sa valid."
         }
       ],
       "correct": "b",
@@ -285,16 +285,16 @@
       "prompt": "Millises lauses on õigekiri õige?",
       "options": [
         {
+          "id": "c",
+          "text": "Kolmveerand tundi hiljem saabus lõpuks buss."
+        },
+        {
           "id": "a",
           "text": "Kolm veerand tundi hiljem saabus lõpuks buss."
         },
         {
           "id": "b",
           "text": "Kolm-veerand tundi hiljem saabus lõpuks buss."
-        },
-        {
-          "id": "c",
-          "text": "Kolmveerand tundi hiljem saabus lõpuks buss."
         }
       ],
       "correct": "c",
@@ -314,7 +314,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Tema 5aastane poeg käib lasteaias."
+          "text": "Tema 5–aastane poeg käib lasteaias."
         },
         {
           "id": "b",
@@ -327,8 +327,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Kui liitsõna esiosa on numbriga kirjutatud, pannakse numbri ja sõna vahele sidekriips: 5-aastane, 3-toaline, 10-protsendiline. Sõnaga kirjutades on see üks sõna: viieaastane.",
-        "ru": "Если первая часть сложного слова записана цифрой, между цифрой и словом ставится дефис: 5-aastane, 3-toaline, 10-protsendiline. Словами это одно слово: viieaastane."
+        "et": "Arvu ja ne-liitelise omadussõna võib kirjutada kokku või ühendada sidekriipsuga: 5aastane ~ 5-aastane. Siinsest kolmest variandist on õige sidekriipsuga 5-aastane; mõttekriips ja tühik ei sobi. Sõnaga kirjutades: viieaastane.",
+        "ru": "Число с прилагательным на -ne можно писать слитно или через дефис: 5aastane и 5-aastane. Из предложенных трёх вариантов верен 5-aastane: тире и пробел здесь не подходят. При записи словами — viieaastane."
       },
       "references": [
         {

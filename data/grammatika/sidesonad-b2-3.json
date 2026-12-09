@@ -1,14 +1,14 @@
 {
   "id": "sidesonad-b2-3",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Sidesõnad ja paarissidendid B2 (3)",
     "ru": "Союзы и парные союзы B2 (3)"
   },
   "instruction": {
-    "et": "Vali neljast variandist üks, mis sobib nii osalausete tähendussuhte kui ka lauseehitusega.",
-    "ru": "Выберите один из четырёх вариантов, подходящий и по смысловой связи частей предложения, и по синтаксису."
+    "et": "Vali neljast variandist üks, mis sobib nii osalausete tähendussuhte kui ka lauseehitusega. See on grammatika treening.",
+    "ru": "Выберите один из четырёх вариантов, подходящий и по смысловой связи частей предложения, и по синтаксису. Это тренировка грамматики."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -74,11 +74,11 @@
           "options": [
             "Ilma et",
             "Ehkki",
-            "Niipea kui",
-            "Seevastu"
+            "Seevastu",
+            "Niipea kui"
           ],
           "explanation": {
-            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Ehkki väljendab möönmist, seevastu on vastandav määrsõna ega alusta kõrvallauset; ilma et ei sobi tähenduse poolest.",
+            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Ehkki väljendab mööndust, seevastu on vastandav määrsõna ega alusta kõrvallauset; ilma et ei sobi tähenduse poolest.",
             "ru": "Niipea kui — как только. Ehkki выражает уступку, seevastu — наречие противопоставления и не вводит придаточное; ilma et не подходит по смыслу."
           },
           "references": [
@@ -91,7 +91,7 @@
     },
     {
       "id": "i3",
-      "text": "Palun oota siin, {{g3}} ma dokumendid ära vormistan.",
+      "text": "Palun oota siin, {{g3}} ma dokumendid ära vormistan; seejärel läheme koos edasi.",
       "grammar": [
         "sidesonad"
       ],
@@ -102,14 +102,14 @@
             "kuni"
           ],
           "options": [
-            "kuigi",
             "kuni",
+            "kuigi",
             "nagu",
             "otsekui"
           ],
           "explanation": {
-            "et": "Kuni näitab tegevuse kestust teise tegevuse lõpuni.",
-            "ru": "Kuni — пока (до окончания действия)."
+            "et": "Kuni seob ootamise dokumentide vormistamise lõpuga. Kuigi väljendaks mööndust, nagu ja otsekui võrdlust, mitte ajalist lõpp-punkti.",
+            "ru": "Kuni связывает ожидание с окончанием оформления документов. Kuigi обозначало бы уступку, nagu и otsekui — сравнение, а не временную границу."
           },
           "references": [
             {
@@ -151,7 +151,7 @@
     },
     {
       "id": "i5",
-      "text": "Korter oli kallis ja kesklinnast kaugel, {{g5}} polnud majas lifti.",
+      "text": "Loobusime korterist mitmel põhjusel: see oli kallis ja kesklinnast kaugel, {{g5}} polnud majas lifti.",
       "grammar": [
         "sidesonad"
       ],
@@ -162,14 +162,14 @@
             "pealegi"
           ],
           "options": [
-            "järelikult",
             "pealegi",
+            "järelikult",
             "ometi",
             "kuna"
           ],
           "explanation": {
-            "et": "Pealegi lisab veel ühe samasuunalise (siin negatiivse) argumendi.",
-            "ru": "Pealegi — к тому же (добавляет ещё один довод)."
+            "et": "Pealegi lisab kolmanda põhjuse kahele juba nimetatule. Järelikult viitaks järeldusele, ometi ootusele vastupidisele asjaolule ja kuna põhjusele; puuduv lift ei põhjusta tingimata kõrget hinda ega kaugust kesklinnast.",
+            "ru": "Pealegi добавляет третью причину к двум уже названным. Järelikult обозначало бы вывод, ometi — противопоставление ожиданию, kuna — причину; отсутствие лифта само по себе не объясняет цену или удалённость от центра."
           },
           "references": [
             {
@@ -193,8 +193,8 @@
           ],
           "options": [
             "pealegi",
-            "järelikult",
             "ometi",
+            "järelikult",
             "niisiis"
           ],
           "explanation": {
@@ -223,9 +223,9 @@
           ],
           "options": [
             "kas",
-            "nii",
             "mitte",
-            "küll"
+            "küll",
+            "nii"
           ],
           "explanation": {
             "et": "Paarissidend on „nii … kui ka“.",
@@ -254,8 +254,8 @@
           "options": [
             "nii",
             "kas",
-            "nii et",
-            "mitte ainult"
+            "mitte ainult",
+            "nii et"
           ],
           "explanation": {
             "et": "Paarissidend on „mitte ainult … vaid ka“.",
@@ -282,9 +282,9 @@
             "kas"
           ],
           "options": [
-            "kas",
             "nii",
             "ehkki",
+            "kas",
             "kuni"
           ],
           "explanation": {
@@ -312,14 +312,14 @@
             "Olgugi et"
           ],
           "options": [
-            "Sest",
             "Olgugi et",
+            "Sest",
             "Niipea kui",
             "Seega"
           ],
           "explanation": {
-            "et": "Olgugi et väljendab möönvat vastandust: ta lõpetas aruande väsimusest hoolimata. Sest esitaks väsimuse aruande lõpetamise põhjusena, seega aga tagajärjena; kumbki ei sobi tähenduse poolest. Pealegi ei ole sest-lause tavaliselt pealause ees ja seega on määrsõna, mis kõrvallauset ei alusta. Niipea kui väljendab ajalist järgnevust ega sobi kestva olekuga „oli väsinud“.",
-            "ru": "Olgugi et — хотя (уступка): он закончил отчёт, несмотря на усталость. Sest представил бы усталость причиной, seega — следствием; ни то ни другое не подходит по смыслу. Кроме того, придаточное с sest обычно не ставится перед главным, а seega — наречие и не вводит придаточное. Niipea kui выражает последовательность во времени и не сочетается с длительным состоянием «oli väsinud»."
+            "et": "Olgugi et väljendab möönvat vastandust: ta lõpetas aruande väsimusest hoolimata. Sest esitaks väsimuse aruande lõpetamise põhjusena, seega aga tagajärjena; kumbki ei sobi tähenduse poolest. Pealegi ei ole sest-lause tavaliselt pealause ees ja seega on määrsõna, mis kõrvallauset ei alusta. Niipea kui väljendab ajalist järgnevust ega väljenda mööndust.",
+            "ru": "Olgugi et — хотя (уступка): он закончил отчёт, несмотря на усталость. Sest представил бы усталость причиной, seega — следствием; ни то ни другое не подходит по смыслу. Кроме того, придаточное с sest обычно не ставится перед главным, а seega — наречие и не вводит придаточное. Niipea kui выражает последовательность во времени, а не уступку."
           },
           "references": [
             {
@@ -343,13 +343,13 @@
           ],
           "options": [
             "ometi",
-            "vaatamata sellele",
             "seega",
+            "vaatamata sellele",
             "kuigi"
           ],
           "explanation": {
-            "et": "Seega väljendab järeldust: puudulikest andmetest järeldub, et kindlaid järeldusi teha ei saa.",
-            "ru": "Seega — следовательно."
+            "et": "Seega väljendab järeldust: andmete puudulikkuse tõttu ei saa kindlaid järeldusi teha. Ometi ja vaatamata sellele väljendaksid ootusele vastupidist tulemust, „kuigi“ mööndust.",
+            "ru": "Seega — следовательно: недостаточные данные не позволяют сделать надёжные выводы. Ometi и vaatamata sellele выражали бы результат вопреки ожиданию, kuigi — уступку."
           },
           "references": [
             {
@@ -374,8 +374,8 @@
           "options": [
             "kuni",
             "sest",
-            "nagu",
-            "juhul kui"
+            "juhul kui",
+            "nagu"
           ],
           "explanation": {
             "et": "Nagu koos tingiva kõneviisiga (oleks olnud) väljendab võrdlust ebareaalse olukorraga.",

@@ -1,14 +1,14 @@
 {
   "id": "rektsioon-b2-3",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Tegusõnade rektsioon III: verbid ja käänded",
     "ru": "Управление глаголов III: глаголы и падежи"
   },
   "instruction": {
-    "et": "Vali neljast variandist tegusõna rektsioonile vastav käändevorm. Pane tähele ka kaassõnu.",
-    "ru": "Выберите из четырёх вариантов падежную форму, соответствующую управлению глагола. Обратите внимание также на послелоги."
+    "et": "Vali neljast variandist tegusõna rektsioonile vastav käändevorm. Pane tähele ka kaassõnu. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите из четырёх вариантов падежную форму, соответствующую управлению глагола. Обратите внимание также на послелоги. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "riik-ja-uhiskond",
@@ -30,8 +30,8 @@
             "tellimusest"
           ],
           "options": [
-            "tellimusest",
             "tellimusega",
+            "tellimusest",
             "tellimusele",
             "tellimuses"
           ],
@@ -61,9 +61,9 @@
           ],
           "options": [
             "andmete õigsusest",
-            "andmete õigsuses",
             "andmete õigsusesse",
-            "andmete õigsusega"
+            "andmete õigsusega",
+            "andmete õigsuses"
           ],
           "explanation": {
             "et": "Veenduma milles? Seesütlev: andmete õigsuses. Kontrollimise eesmärk on saada kindlus, et andmed on õiged.",
@@ -90,9 +90,9 @@
             "hädavajalike parandustöödega"
           ],
           "options": [
+            "hädavajalike parandustöödega",
             "hädavajalikest parandustöödest",
             "hädavajalikel parandustöödel",
-            "hädavajalike parandustöödega",
             "hädavajalikesse parandustöödesse"
           ],
           "explanation": {
@@ -122,8 +122,8 @@
           "options": [
             "kontrollitud dokumentidest",
             "kontrollitud dokumentides",
-            "kontrollitud dokumentidega",
-            "kontrollitud dokumentidele"
+            "kontrollitud dokumentidele",
+            "kontrollitud dokumentidega"
           ],
           "explanation": {
             "et": "Tuginema millele? Alaleütlev: kontrollitud dokumentidele. Dokumendid on hinnangu alus.",
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Uue töökorralduse arutamisel viitas juht {{g7}}, mille järgi tuleb töötajaid muudatustest aegsasti teavitada.",
+      "text": "Uue töökorralduse arutamisel viitas juht {{g7}}, mille järgi kavandati muudatustest teavitamise kord.",
       "grammar": [
         "rektsioon"
       ],
@@ -212,12 +212,12 @@
           "options": [
             "kehtivast määrusest",
             "kehtivas määruses",
-            "kehtivale määrusele",
-            "kehtiva määrusega"
+            "kehtiva määrusega",
+            "kehtivale määrusele"
           ],
           "explanation": {
-            "et": "Viitama millele? Alaleütlev: kehtivale määrusele. Juht osutas õigusakti sätetele.",
-            "ru": "Viitama millele? — ссылаться на что-либо. Аллатив kehtivale määrusele: на действующее постановление."
+            "et": "Viitama millele? Alaleütlev: kehtivale määrusele. Juht osutas õigusaktile, mille põhjal kavandati teavitamise kord.",
+            "ru": "Viitama millele? — ссылаться на что-либо. Аллатив kehtivale määrusele: руководитель сослался на постановление, на основе которого планировали порядок уведомления."
           },
           "references": [
             {
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "Pärast kutsetunnistuse saamist otsustas Mari kandideerida {{g8}}, mille puhul nõutakse varasemat juhtimiskogemust.",
+      "text": "Pärast kutsetunnistuse saamist otsustas Mari kandideerida {{g8}}; töökuulutuses nõuti varasemat juhtimiskogemust.",
       "grammar": [
         "rektsioon"
       ],
@@ -242,8 +242,8 @@
           "options": [
             "osakonnajuhataja ametikohast",
             "osakonnajuhataja ametikohasse",
-            "osakonnajuhataja ametikohaga",
-            "osakonnajuhataja ametikohale"
+            "osakonnajuhataja ametikohale",
+            "osakonnajuhataja ametikohaga"
           ],
           "explanation": {
             "et": "Kandideerima millele? Alaleütlev: osakonnajuhataja ametikohale. Mari soovib saada osakonnajuhataja ametikohta.",
@@ -270,9 +270,9 @@
             "liikmete tegelikest vajadustest"
           ],
           "options": [
-            "liikmete tegelikest vajadustest",
             "liikmete tegelikele vajadustele",
             "liikmete tegelike vajadustega",
+            "liikmete tegelikest vajadustest",
             "liikmete tegelikes vajadustes"
           ],
           "explanation": {
@@ -300,8 +300,8 @@
             "kehtivate reeglite"
           ],
           "options": [
-            "kehtivatest reeglitest",
             "kehtivate reeglite",
+            "kehtivatest reeglitest",
             "kehtivatele reeglitele",
             "kehtivate reeglitega"
           ],
@@ -331,8 +331,8 @@
           ],
           "options": [
             "ekspertide hinnangutest",
-            "ekspertide hinnangutele",
             "ekspertide hinnangutega",
+            "ekspertide hinnangutele",
             "ekspertide hinnangutes"
           ],
           "explanation": {

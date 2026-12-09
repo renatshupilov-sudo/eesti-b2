@@ -1,6 +1,6 @@
 {
   "id": "ajavormid-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Ajavormid: olevik ja kolm minevikuaega",
@@ -8,7 +8,7 @@
   },
   "instruction": {
     "et": "Vali sulgudes nimetatud ajavormi õige kuju. Kõik laused on kindlas kõneviisis; jaatus tähendab jaatavat ning eitus eitavat kõneliiki. Mõtle ka sellele, millist ajalist seost vorm väljendab. Mõnes olukorras võiks kasutada ka teist ajavormi, kuid selles harjutuses tuleb valida just etteantud vorm. See on grammatika treening, mitte Harno eksami eraldi ülesanne.",
-    "ru": "Выберите правильную форму указанного в скобках времени. Все предложения в изъявительном наклонении; jaatus означает утверждение, eitus — отрицание. Обратите внимание также на временную связь, которую выражает форма. В некоторых ситуациях допустимо и другое время, но в этом упражнении требуется именно указанное. Это тренировка грамматики, а не отдельное задание экзамена Harno."
+    "ru": "Выберите правильную форму указанного в скобках времени. Все предложения в изъявительном наклонении; jaatus — утвердительная форма, eitus — отрицательная. Обратите внимание также на временную связь, которую выражает форма. В некоторых ситуациях допустимо и другое время, но в этом упражнении требуется именно указанное. Это тренировка грамматики, а не отдельное задание экзамена Harno."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -47,8 +47,8 @@
             "on nõu pidanud"
           ],
           "explanation": {
-            "et": "Täismineviku jaatavas vormis on olema olevikus ja põhiverb nud-kesksõnas. Me nõuab vormi oleme nõu pidanud. Pidasime nõu on lihtminevik, olime nõu pidanud enneminevik; on nõu pidanud ei sobi alusega me.",
-            "ru": "В утвердительном перфекте olema стоит в настоящем времени, основной глагол — в форме -nud. С me требуется oleme nõu pidanud. Pidasime nõu — простое прошедшее, olime nõu pidanud — плюсквамперфект; on nõu pidanud не согласуется с me."
+            "et": "Täismineviku jaatavas vormis on olema olevikus ja põhiverb nud-kesksõnas. Me nõuab vormi oleme nõu pidanud. Pidasime nõu on lihtminevik, olime nõu pidanud enneminevik; on nõu pidanud ei sobi alusega me. Väljend „viimase aasta jooksul“ seob korduvad minevikusündmused siin praeguse ajaga.",
+            "ru": "В утвердительном перфекте olema стоит в настоящем времени, основной глагол — в форме -nud. С me требуется oleme nõu pidanud. Pidasime nõu — простое прошедшее, olime nõu pidanud — плюсквамперфект; on nõu pidanud не согласуется с me. Выражение viimase aasta jooksul связывает повторявшиеся события прошлого с настоящим."
           },
           "references": [
             {
@@ -167,8 +167,8 @@
             "olete tegelenud"
           ],
           "explanation": {
-            "et": "Oled tegelenud on täismineviku jaatav ainsuse teine pööre. Tegelesid on lihtminevik, olid tegelenud enneminevik. Olete tegelenud on mitmuse teine pööre ega ühildu alusega sa.",
-            "ru": "Oled tegelenud — утвердительный перфект, второе лицо единственного числа. Tegelesid — простое прошедшее, olid tegelenud — плюсквамперфект. Olete tegelenud — второе лицо множественного числа, не согласуется с sa."
+            "et": "Oled tegelenud on täismineviku jaatav ainsuse teine pööre. Tegelesid on lihtminevik, olid tegelenud enneminevik. Olete tegelenud on mitmuse teine pööre ega ühildu alusega sa. Küsimus seob varasema kogemuse praeguse hetkega.",
+            "ru": "Oled tegelenud — утвердительный перфект, второе лицо единственного числа. Tegelesid — простое прошедшее, olid tegelenud — плюсквамперфект. Olete tegelenud — второе лицо множественного числа, не согласуется с sa. Вопрос связывает прежний опыт с настоящим моментом."
           },
           "references": [
             {
@@ -180,7 +180,7 @@
     },
     {
       "id": "i6",
-      "text": "(enneminevik, jaatus) Otsuse teatavaks tegemise ajaks selgus, et komisjon {{g6}} kõik avaldused.",
+      "text": "(enneminevik, jaatus) Kui otsus teatavaks tehti, selgus, et komisjon {{g6}} kõik avaldused.",
       "grammar": [
         "ajavormid"
       ],
@@ -257,8 +257,8 @@
             "ei olnud jõudnud"
           ],
           "explanation": {
-            "et": "Lihtmineviku eituses kasutatakse ei + nud-kesksõna: ei jõudnud. Ei jõua on oleviku eitus, ei ole jõudnud täismineviku eitus ja ei olnud jõudnud ennemineviku eitus. Eile toimunud arutelu on lõppenud.",
-            "ru": "В отрицательном простом прошедшем используется ei + форма на -nud: ei jõudnud. Ei jõua — отрицание настоящего, ei ole jõudnud — перфекта, ei olnud jõudnud — плюсквамперфекта. Вчерашнее обсуждение завершилось."
+            "et": "Kindla kõneviisi isikulise tegumoe lihtmineviku eituses kasutatakse ei + nud-kesksõna: ei jõudnud. Ei jõua on oleviku eitus, ei ole jõudnud täismineviku eitus ja ei olnud jõudnud ennemineviku eitus. Eile toimunud arutelu on lõppenud.",
+            "ru": "В отрицательном простом прошедшем личного залога изъявительного наклонения используется ei + форма на -nud: ei jõudnud. Ei jõua — отрицание настоящего, ei ole jõudnud — перфекта, ei olnud jõudnud — плюсквамперфекта. Вчерашнее обсуждение завершилось."
           },
           "references": [
             {

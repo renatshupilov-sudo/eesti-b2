@@ -1,14 +1,14 @@
 {
   "id": "kaassonad-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kaassõnad ja nende käänded",
     "ru": "Послелоги, предлоги и падежи"
   },
   "instruction": {
-    "et": "Vali lause tähenduse ja grammatika põhjal sobiv kaassõnaühend. Harjutuse olukorrad on väljamõeldud.",
-    "ru": "Выберите подходящее сочетание служебного слова и падежной формы с учётом смысла и грамматики. Ситуации в упражнении вымышлены."
+    "et": "Vali lause tähenduse ja grammatika põhjal sobiv kaassõnaühend. Harjutuse olukorrad on väljamõeldud. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите подходящее сочетание предлога или послелога с падежной формой с учётом смысла и грамматики. Ситуации вымышлены. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "riik-ja-uhiskond",
@@ -30,8 +30,8 @@
             "suurenenud töökoormuse tõttu"
           ],
           "options": [
-            "suurenenud töökoormuse tõttu",
             "suurenenud töökoormuse vältel",
+            "suurenenud töökoormuse tõttu",
             "suurenenud töökoormuse asemel"
           ],
           "explanation": {
@@ -88,9 +88,9 @@
             "veebikeskkonna kaudu"
           ],
           "options": [
-            "veebikeskkonna kaudu",
             "veebikeskkonna asemel",
-            "veebikeskkonna tõttu"
+            "veebikeskkonna tõttu",
+            "veebikeskkonna kaudu"
           ],
           "explanation": {
             "et": "Kaudu on tagasõna ehk kaassõna, mille ees olev nimisõna on omastavas käändes: veebikeskkonna kaudu. See väljendab kanalit või vahendit, mille abil taotlus saadeti. Sõnaveeb: „kaudu“.",
@@ -117,8 +117,8 @@
             "vaatamata tugevale tuulele"
           ],
           "options": [
-            "vaatamata tugevale tuulele",
             "tugeva tuule tõttu",
+            "vaatamata tugevale tuulele",
             "tugeva tuule asemel"
           ],
           "explanation": {
@@ -146,9 +146,9 @@
             "hoolimata pikast ooteajast"
           ],
           "options": [
-            "hoolimata pikast ooteajast",
             "hoolimata pikale ooteajale",
-            "hoolimata pika ooteajaga"
+            "hoolimata pika ooteajaga",
+            "hoolimata pikast ooteajast"
           ],
           "explanation": {
             "et": "Hoolimata on kaassõna, mida saab kasutada nii eessõna kui ka tagasõnana; siin eelneb see nimisõnafraasile. Sellele järgneb seestütlev kääne: pikast ooteajast. Sõnaveeb: „hoolimata“.",
@@ -193,7 +193,7 @@
     },
     {
       "id": "i7",
-      "text": "Esialgne kolmapäevane tähtaeg nihutati kahe päeva võrra, nii et dokumente saab esitada {{g7}}.",
+      "text": "Selle nädala kolmapäevaks määratud tähtaeg lükati kahe päeva võrra edasi, nii et dokumente saab esitada {{g7}}.",
       "grammar": [
         "kaanded"
       ],
@@ -201,16 +201,16 @@
         {
           "id": "g7",
           "answers": [
-            "kuni järgmise reedeni"
+            "kuni reedeni"
           ],
           "options": [
-            "kuni järgmise reedeni",
-            "alates järgmisest reedest",
-            "pärast järgmist reedet"
+            "alates reedest",
+            "kuni reedeni",
+            "pärast reedet"
           ],
           "explanation": {
-            "et": "Ajalise piirini ulatumist väljendav kuni nõuab siin rajavat käänet: reedeni. See näitab, millise ajani tähtaeg kehtib. Sõnaveeb: „kuni“.",
-            "ru": "Kuni в значении временной границы требует здесь терминатива: reedeni. Форма указывает, до какого дня действует срок. Sõnaveeb: «kuni»."
+            "et": "Kolmapäevale lisatud kaks päeva viivad sama nädala reedeni. Kuni märgib siin lõpp-punkti ja seostub rajava käändega reedeni. Alates märgiks algust, pärast hilisemat aega.",
+            "ru": "Два дня после среды — пятница той же недели. Kuni обозначает конечный срок и сочетается здесь с терминативом reedeni. Alates обозначало бы начало, pärast — более поздний момент."
           },
           "references": [
             {
@@ -251,7 +251,7 @@
     },
     {
       "id": "i9",
-      "text": "Asutus muutis tööaegu {{g9}} ja teavitas sellest kliente.",
+      "text": "Asutus muutis lahtiolekuaegu {{g9}} ja teavitas sellest kliente.",
       "grammar": [
         "kaanded"
       ],
@@ -262,9 +262,9 @@
             "seoses töökorralduse muutumisega"
           ],
           "options": [
-            "seoses töökorralduse muutumisega",
             "seoses töökorralduse muutumisele",
-            "seoses töökorralduse muutumisest"
+            "seoses töökorralduse muutumisest",
+            "seoses töökorralduse muutumisega"
           ],
           "explanation": {
             "et": "Seoses nõuab kaasaütlevat käänet: muutumisega. Ühend näitab, millise asjaolu või sündmusega muudatus seotud on. Sõnaveeb: „seoses“.",
@@ -291,9 +291,9 @@
             "kogu projekti vältel"
           ],
           "options": [
-            "kogu projekti vältel",
             "kogu projektile vältel",
-            "kogu projektiga vältel"
+            "kogu projektiga vältel",
+            "kogu projekti vältel"
           ],
           "explanation": {
             "et": "Vältel on tagasõna, mille ees olev nimisõna on omastavas käändes: projekti vältel. See väljendab ajavahemikku, mille jooksul tegevus kestab. Sõnaveeb: „vältel“.",
@@ -320,8 +320,8 @@
             "bussi asemel"
           ],
           "options": [
-            "bussi asemel",
             "bussi kõrval",
+            "bussi asemel",
             "bussi järel"
           ],
           "explanation": {

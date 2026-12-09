@@ -1,6 +1,6 @@
 {
   "id": "sihitis-b2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Sihitise kääne: osastav või täissihitis?",
@@ -32,13 +32,13 @@
             "lepingu"
           ],
           "options": [
-            "lepingu",
             "leping",
-            "lepingut"
+            "lepingut",
+            "lepingu"
           ],
           "explanation": {
-            "et": "Läbi vaatama tähistab siin lõpule jõudnud kontrolli; jaatavas isikulises lauses on ainsuse täissihitis omastavas.",
-            "ru": "Läbi vaatama здесь обозначает завершённую проверку; в утвердительном личном предложении полное дополнение в единственном числе стоит в генитиве."
+            "et": "Selles lauses näitavad läbi vaatamine ja lepingu edasisaatmine, et kogu leping vaadati läbi. Lõpetatud tegevuse ainsuse täissihitis on siin omastavas: lepingu. Osastav lepingut rõhutaks kestvat või piiritlemata tegevust.",
+            "ru": "Здесь проверку договора завершили и отправили его дальше. Полное дополнение в единственном числе в этой конструкции стоит в генитиве: lepingu. Партитив lepingut обозначал бы продолжающееся или непредельное действие."
           },
           "references": [
             {
@@ -66,8 +66,8 @@
             "aruande"
           ],
           "options": [
-            "aruanne",
             "aruande",
+            "aruanne",
             "aruannet"
           ],
           "explanation": {
@@ -101,8 +101,8 @@
           ],
           "options": [
             "taotlus",
-            "taotluse",
-            "taotlust"
+            "taotlust",
+            "taotluse"
           ],
           "explanation": {
             "et": "Eitava öeldise sihitis on üldjuhul osastavas; siin ei ole vastandust ega muud erandit.",
@@ -122,7 +122,7 @@
     },
     {
       "id": "i4",
-      "text": "Kokk valas kannust kastmesse veidi {{g4}}, ülejäänu jättis järgmise roa jaoks.",
+      "text": "Kokk valas kannust kastmesse veidi {{g4}}; ülejäänu jättis järgmise roa jaoks.",
       "grammar": [
         "tais-ja-osasihitis",
         "sihitis"
@@ -139,8 +139,8 @@
             "puljongi"
           ],
           "explanation": {
-            "et": "Veidi väljendab piiritlemata kogust ja nõuab osastavat: kasutati osa puljongist.",
-            "ru": "Veidi обозначает неопределённое количество и требует партитива: использована часть бульона."
+            "et": "Veidi väljendab väikest täpsustamata kogust. Selle kvantoriga kasutatakse osastavat: veidi puljongit. Tervet kannutäit ei valatud kastmesse.",
+            "ru": "Veidi обозначает небольшое, точно не указанное количество. С ним используется партитив: veidi puljongit. В соус вылили не весь бульон."
           },
           "references": [
             {
@@ -169,12 +169,12 @@
           ],
           "options": [
             "juhendi",
-            "juhend",
-            "juhendit"
+            "juhendit",
+            "juhend"
           ],
           "explanation": {
-            "et": "Käskiva kõneviisi teise isiku ja lõpetatud tegevuse korral on täissihitis nimetavas.",
-            "ru": "При повелительном наклонении второго лица и завершённом действии полное дополнение стоит в номинативе."
+            "et": "Läbi lugema on piiritletud tegevus (juhend loetakse lõpuni), seepärast on sihitis täissihitis. Käskivas kõneviisis on täissihitis nimetavas: loe juhend läbi. Osastav (loe juhendit) väljendaks protsessi ilma tulemuseta ega sobi ühendiga lõpuni läbi.",
+            "ru": "Läbi lugema — ограниченное, завершённое действие (инструкцию дочитывают до конца), поэтому нужно полное дополнение. В повелительном наклонении полное дополнение стоит в номинативе: loe juhend läbi. Партитив (loe juhendit) означал бы процесс без результата и не сочетается с lõpuni läbi."
           },
           "references": [
             {
@@ -203,8 +203,8 @@
           ],
           "options": [
             "otsuse",
-            "otsust",
-            "otsus"
+            "otsus",
+            "otsust"
           ],
           "explanation": {
             "et": "Umbisikulise öeldise korral on ainsuse täissihitis nimetavas. Lõplikult kinnitamine ja avaldamine näitavad terviklikku tulemust.",
@@ -236,8 +236,8 @@
             "dokument"
           ],
           "options": [
-            "dokument",
             "dokumendi",
+            "dokument",
             "dokumenti"
           ],
           "explanation": {
@@ -271,12 +271,12 @@
           ],
           "options": [
             "avalduse",
-            "avaldus",
-            "avaldust"
+            "avaldust",
+            "avaldus"
           ],
           "explanation": {
-            "et": "On vaja + da-tegevusnimi korral on tervikliku tulemusega tegevuse täissihitis nimetavas.",
-            "ru": "В конструкции on vaja + da-инфинитив полное дополнение при действии с целостным результатом стоит в номинативе."
+            "et": "On vaja + da-tegevusnimi on siin ilma tegijat nimetava aluseta konstruktsioon. Lõpuni täitmine ja esitamine väljendavad terviklikku tulemust; täissihitis on selles lauses nimetavas: avaldus.",
+            "ru": "On vaja + da-инфинитив здесь образует конструкцию без подлежащего, обозначающего исполнителя. Заполнение до конца и подача выражают целостный результат; полное дополнение в этом предложении стоит в номинативе: avaldus."
           },
           "references": [
             {
@@ -304,9 +304,9 @@
             "ametit"
           ],
           "options": [
+            "ametit",
             "amet",
-            "ameti",
-            "ametit"
+            "ameti"
           ],
           "explanation": {
             "et": "Armastama väljendab kestvat tunnet ja nõuab selles tähenduses osasihitist.",
@@ -338,9 +338,9 @@
             "vastust"
           ],
           "options": [
-            "vastust",
             "vastus",
-            "vastuse"
+            "vastuse",
+            "vastust"
           ],
           "explanation": {
             "et": "Ootama väljendab kestvat tegevust; oodatav vastus pole veel saabunud. Sihitis on osastavas.",
@@ -394,7 +394,7 @@
     },
     {
       "id": "i12",
-      "text": "Vabatahtlik aitab {{g12}} igal nädalal igapäevaste toimingutega.",
+      "text": "Vabatahtlik aitab igal nädalal {{g12}} igapäevastes toimingutes.",
       "grammar": [
         "tais-ja-osasihitis",
         "sihitis"
@@ -406,13 +406,13 @@
             "naabrit"
           ],
           "options": [
+            "naabrit",
             "naaber",
-            "naabri",
-            "naabrit"
+            "naabri"
           ],
           "explanation": {
-            "et": "Aitama nõuab selles tähenduses osastavas sihitist. Igal nädalal korduv abi ei väljenda piiritletud tulemust.",
-            "ru": "Aitama в этом значении требует дополнения в партитиве. Еженедельная помощь не обозначает завершённый результат."
+            "et": "Aitama on osastava sihitisega verb: aitab naabrit, aitas sõpra. Selles tähenduses (kedagi toimingutes aitama) nimetav ja omastav ei sobi; täissihitis on võimalik tulemust väljendava määrsõnaga (aitas naabri hädast välja).",
+            "ru": "Aitama — глагол с дополнением в партитиве: aitab naabrit, aitas sõpra. В этом значении номинатив и генитив не подходят; полное дополнение возможно с результативным наречием (aitas naabri hädast välja)."
           },
           "references": [
             {

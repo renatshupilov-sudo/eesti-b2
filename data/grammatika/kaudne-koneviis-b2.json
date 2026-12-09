@@ -1,14 +1,14 @@
 {
   "id": "kaudne-koneviis-b2",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kaudne kõneviis: vahendatud teave",
     "ru": "Косвенное наклонение: передача чужих слов"
   },
   "instruction": {
-    "et": "Loe olukorra kirjeldust ning vali nõutud kõneviisi ja ajavormi sobiv vorm. Kaudse kõneviisiga saab vahendada teise inimese väidet, ilma et kõneleja peaks seda ise kinnitama.",
-    "ru": "Прочитайте описание ситуации и выберите форму нужного наклонения и времени. Косвенное наклонение позволяет передать чужое утверждение, не подтверждая его от своего имени."
+    "et": "Loe olukorra kirjeldust ja vali sobiv vorm. Kui annad edasi teise inimese väidet, mille õigsust sa ise kinnitada ei saa, kasuta kaudset kõneviisi. Kui räägid sellest, mida ise nägid või kontrollisid, kasuta kindlat kõneviisi. Vali ka sobiv aeg ja tegumood. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Прочитайте описание ситуации и выберите подходящую форму. Если вы передаёте чужое утверждение, правильность которого сами подтвердить не можете, используйте косвенное наклонение. Если говорите о том, что видели или проверили сами, — изъявительное. Выберите также нужное время и залог. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Naaber rääkis, et uues raamatukogus on vaikne tööruum. Edasta tema sõnad kaudses kõneviisis: Uues raamatukogus {{g1}} vaikne tööruum.",
+      "text": "Naaber rääkis, et uues raamatukogus on vaikne tööruum. Sa ei ole seal ise käinud ja annad tema sõnad edasi: Uues raamatukogus {{g1}} vaikne tööruum.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -30,9 +30,9 @@
             "olevat"
           ],
           "options": [
-            "olevat",
             "on",
             "oli",
+            "olevat",
             "oleks"
           ],
           "explanation": {
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Korraldaja lubas: „Ekspert tuleb arutelule.“ Edasta lubadus kaudses kõneviisis: Ekspert {{g2}} arutelule.",
+      "text": "Korraldaja lubas: „Ekspert tuleb arutelule.“ Sa ei tea, kas see on kindel, ja annad lubaduse edasi: Ekspert {{g2}} arutelule.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -60,8 +60,8 @@
             "tulevat"
           ],
           "options": [
-            "tuleb",
             "tulevat",
+            "tuleb",
             "tuli",
             "tuleks"
           ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "i3",
-      "text": "Sotsiaaltöötaja sõnul vajab pere nõustamist. Kasuta väite vahendamiseks kaudset kõneviisi: Pere {{g3}} nõustamist.",
+      "text": "Sotsiaaltöötaja sõnul vajab pere nõustamist. Sa ei tunne peret ise ja vahendad tema hinnangut: Pere {{g3}} nõustamist.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -92,8 +92,8 @@
           "options": [
             "vajab",
             "vajas",
-            "vajavat",
-            "vajaks"
+            "vajaks",
+            "vajavat"
           ],
           "explanation": {
             "et": "Vajavat = sotsiaaltöötaja sõnul vajab. -vat näitab, et teave pärineb teiselt inimeselt.",
@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Kolleeg ütles: „Olen aruande lõpetanud.“ Edasta tema väide kaudse kõneviisi minevikus: Kolleeg {{g4}}.",
+      "text": "Kolleeg ütles: „Olen aruande lõpetanud.“ Sa ei ole aruannet näinud ja annad tema sõnad edasi: Kolleeg {{g4}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -121,13 +121,13 @@
           ],
           "options": [
             "lõpetavat aruande",
+            "olevat aruande lõpetanud",
             "on aruande lõpetanud",
-            "oleks aruande lõpetanud",
-            "olevat aruande lõpetanud"
+            "oleks aruande lõpetanud"
           ],
           "explanation": {
-            "et": "Olevat lõpetanud väljendab vahendatud väidet lõpetatud tegevuse kohta: kolleeg ütles, et on aruande lõpetanud.",
-            "ru": "Olevat lõpetanud — передача сообщения о завершённом действии: коллега сказал, что закончил отчёт."
+            "et": "Olevat lõpetanud on kaudse kõneviisi mineviku vorm. Lõpetavat väljendaks vahendatud käimasolevat või tulevast tegevust, on lõpetanud kindlat kõneviisi ning oleks lõpetanud tingivat kõneviisi.",
+            "ru": "Olevat lõpetanud — прошедшее косвенного наклонения. Lõpetavat передавало бы сообщение о текущем или будущем действии, on lõpetanud — изъявительное наклонение, oleks lõpetanud — условное."
           },
           "references": [
             {
@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "Üliõpilane kinnitas: „Olen taotluse esitanud.“ Edasta väide kaudse kõneviisi minevikus: Üliõpilane {{g5}}.",
+      "text": "Üliõpilane kinnitas: „Olen taotluse esitanud.“ Sa ei ole taotlust ise näinud ja vahendad tema sõnu: Üliõpilane {{g5}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -150,8 +150,8 @@
             "olevat taotluse esitanud"
           ],
           "options": [
-            "olevat taotluse esitanud",
             "esitavat taotluse",
+            "olevat taotluse esitanud",
             "on taotluse esitanud",
             "oleks taotluse esitanud"
           ],
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Ühendus teatas: „Oleme saavutanud kokkuleppe.“ Edasta teade kaudse kõneviisi minevikus: Ühendus {{g6}}.",
+      "text": "Ühendus teatas: „Oleme saavutanud kokkuleppe.“ Kokkuleppe teksti sa näinud ei ole ja annad teate edasi: Ühendus {{g6}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -181,9 +181,9 @@
           ],
           "options": [
             "saavutavat kokkuleppe",
-            "olevat kokkuleppe saavutanud",
             "on kokkuleppe saavutanud",
-            "oleks kokkuleppe saavutanud"
+            "oleks kokkuleppe saavutanud",
+            "olevat kokkuleppe saavutanud"
           ],
           "explanation": {
             "et": "Olevat saavutanud vahendab teadet saavutatud tulemuse kohta. -nud näitab, et tegevus on juba toimunud.",
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Elaniku sõnul ehitatakse kvartalisse lasteaeda. Kasuta umbisikulise tegumoe kaudset kõneviisi: Kvartalisse {{g7}} lasteaeda.",
+      "text": "Elaniku sõnul ehitatakse kvartalisse lasteaeda. Ametlikku teadet sa näinud ei ole ja vahendad kuuldut: Kvartalisse {{g7}} lasteaeda.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -210,9 +210,9 @@
             "ehitatavat"
           ],
           "options": [
+            "ehitatavat",
             "ehitatakse",
             "ehitati",
-            "ehitatavat",
             "ehitataks"
           ],
           "explanation": {
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "Ametnik ütles, et komisjonis arutatakse eelnõu. Vahenda teavet umbisikulise tegumoe kaudses kõneviisis: Komisjoni koosolekul {{g8}} eelnõu.",
+      "text": "Ametnik ütles, et komisjonis arutatakse eelnõu. Sa ei ole koosolekul osalenud ja vahendad tema sõnu: Komisjonis {{g8}} eelnõu.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -242,8 +242,8 @@
           "options": [
             "arutatakse",
             "arutati",
-            "arutataks",
-            "arutatavat"
+            "arutatavat",
+            "arutataks"
           ],
           "explanation": {
             "et": "Arutatavat edastab teise inimese väidet arutelu kohta; tegijat ei nimetata.",
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Sekretär teatas: „Protokoll on kinnitatud.“ Edasta väide umbisikulise tegumoe kaudse kõneviisi minevikus: Protokoll {{g9}}.",
+      "text": "Sekretär teatas: „Protokoll on kinnitatud.“ Sa ei ole protokolli ise näinud ja annad tema sõnad edasi: Protokoll {{g9}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -270,10 +270,10 @@
             "olevat kinnitatud"
           ],
           "options": [
-            "olevat kinnitatud",
             "kinnitatavat",
             "on kinnitatud",
-            "oleks kinnitatud"
+            "oleks kinnitatud",
+            "olevat kinnitatud"
           ],
           "explanation": {
             "et": "Olevat kinnitatud = sekretäri sõnul on protokoll kinnitatud. -tud näitab lõpetatud umbisikulist tegevust.",
@@ -289,7 +289,7 @@
     },
     {
       "id": "i10",
-      "text": "Oled ise muuseumi avamisel ja näed, kuidas direktor uksed avab. Kirjelda seda kindlas kõneviisis enda tähelepanekuna: Direktor {{g10}} muuseumi uksed.",
+      "text": "Oled ise muuseumi avamisel ja näed, kuidas direktor uksed avab. Kirjeldad sõbrale telefonis, mis parajasti toimub: Direktor {{g10}} muuseumi uksed.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -301,8 +301,8 @@
           ],
           "options": [
             "avavat",
-            "avab",
             "avas",
+            "avab",
             "avaks"
           ],
           "explanation": {
@@ -319,7 +319,7 @@
     },
     {
       "id": "i11",
-      "text": "Sa ei ole ettevõtte kolimise kohta kinnitust saanud. Tuttav väidab: „Ettevõte kolib teise linna.“ Anna tema väide edasi kaudses kõneviisis: Ettevõte {{g11}} teise linna.",
+      "text": "Sa ei ole ettevõtte kolimise kohta kinnitust saanud. Tuttav väidab: „Ettevõte kolib teise linna.“ Annad tema väite edasi, ilma et vastutaksid selle õigsuse eest: Ettevõte {{g11}} teise linna.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -331,13 +331,13 @@
           ],
           "options": [
             "kolib",
-            "kolis",
             "kolivat",
+            "kolis",
             "koliks"
           ],
           "explanation": {
-            "et": "Kolivat märgib, et vahendad tuttava väidet. Sa ei esita seda enda kinnitatud teadmisena. Ka kindel kõneviis võib esineda vahendatud kõnes, kuid siin palutakse valida kaudne kõneviis.",
-            "ru": "Kolivat показывает, что передаётся утверждение знакомого, а не собственное подтверждённое знание. Изъявительное наклонение тоже возможно в косвенной речи, но здесь требуется именно косвенное наклонение."
+            "et": "Kolivat märgib, et vahendad tuttava väidet ega vastuta selle õigsuse eest. Kindla kõneviisiga (kolib) esitaksid väite enda teadmisena, kuid kinnitust sa saanud ei ole.",
+            "ru": "Kolivat показывает, что вы передаёте утверждение знакомого и не отвечаете за его правильность. Изъявительным наклонением (kolib) вы представили бы это как собственное знание, но подтверждения у вас нет."
           },
           "references": [
             {
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Näed ise allkirjastatud lepingut ja kontrollid allkirju. Esita kinnitatud tulemus kindlas kõneviisis: Pooled {{g12}}.",
+      "text": "Näed ise allkirjastatud lepingut ja oled allkirjad üle kontrollinud. Kinnitad kolleegile oma silmaga nähtut: Pooled {{g12}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -360,10 +360,10 @@
             "on lepingu allkirjastanud"
           ],
           "options": [
+            "on lepingu allkirjastanud",
             "olevat lepingu allkirjastanud",
             "allkirjastavat lepingu",
-            "oleks lepingu allkirjastanud",
-            "on lepingu allkirjastanud"
+            "oleks lepingu allkirjastanud"
           ],
           "explanation": {
             "et": "On allkirjastanud on kindla kõneviisi täisminevik. Esitad enda kontrollitud tulemuse; olevat allkirjastanud sobiks vahendatud väite vormiks.",
@@ -379,7 +379,7 @@
     },
     {
       "id": "i13",
-      "text": "Koolitaja ütles: „Mul ei ole vabu kohti.“ Edasta väide kaudse kõneviisi olevikus: Koolitajal {{g13}} vabu kohti.",
+      "text": "Koolitaja ütles: „Mul ei ole vabu kohti.“ Sa ei ole seda ise kontrollinud ja vahendad tema sõnu: Koolitajal {{g13}} vabu kohti.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -390,14 +390,14 @@
             "ei olevat"
           ],
           "options": [
-            "ei ole",
             "ei olevat",
+            "ei ole",
             "ei olnud",
             "ei oleks"
           ],
           "explanation": {
-            "et": "Ei olevat on kaudse kõneviisi oleviku eitav vorm. Eitus ei muuda tunnust -vat.",
-            "ru": "Ei olevat — отрицательная форма настоящего времени косвенного наклонения. При отрицании показатель -vat сохраняется."
+            "et": "Ei olevat on kaudse kõneviisi oleviku eitav vorm. Sama tunnus -vat jääb alles nii jaatuses kui ka eituses: olevat, ei olevat.",
+            "ru": "Ei olevat — отрицательная форма настоящего времени косвенного наклонения. Показатель -vat сохраняется и при утверждении, и при отрицании: olevat, ei olevat."
           },
           "references": [
             {
@@ -409,7 +409,7 @@
     },
     {
       "id": "i14",
-      "text": "Kolleeg teatas: „Ma ei ole jõudnud aruannet üle vaadata.“ Edasta väide kaudse kõneviisi minevikus: Kolleeg {{g14}} aruannet üle vaadata.",
+      "text": "Kolleeg teatas: „Ma ei ole jõudnud aruannet üle vaadata.“ Sa ei tea, kas see on tõsi, ja vahendad tema sõnu: Kolleeg {{g14}} aruannet üle vaadata.",
       "grammar": [
         "kaudne-koneviis"
       ],

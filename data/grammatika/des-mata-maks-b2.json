@@ -1,14 +1,14 @@
 {
   "id": "des-mata-maks-b2",
-  "version": 3,
+  "version": 4,
   "type": "dropdown",
   "title": {
     "et": "des-vorm, -mata ja -maks",
     "ru": "Формы des, mata и maks"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv tegusõnavorm. Kolmes viimases ülesandes vali lause, milles des-tarindi ja pealause tegija on sama ning pealauses nimetatud.",
-    "ru": "Выберите форму глагола по смыслу. В трёх последних заданиях выберите предложение, в котором исполнитель действия des-оборота совпадает с явно названным исполнителем главного предложения."
+    "et": "Vali tegusõnavorm, mis sobib lause tähendusega (aeg või viis, tegemata tegevus või eesmärk). Kolmes viimases ülesandes vali lause, milles des-tarindi ja pealause tegija on sama ning pealauses nimetatud. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите глагольную форму, подходящую по смыслу предложения (время или способ, невыполненное действие или цель). В трёх последних заданиях выберите предложение, в котором исполнитель действия des-оборота совпадает с явно названным исполнителем главного предложения. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "haridus",
@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi.",
+      "text": "Rühmatööd {{g1}} jagasid üliõpilased omavahel kogemusi ja said samal ajal teineteiselt nõu.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -30,9 +30,9 @@
             "tehes"
           ],
           "options": [
-            "tehes",
             "tegemata",
             "tegemaks",
+            "tehes",
             "tehtud"
           ],
           "explanation": {
@@ -60,8 +60,8 @@
             "võrreldes"
           ],
           "options": [
-            "võrdlemata",
             "võrreldes",
+            "võrdlemata",
             "võrdlemaks",
             "võrreldud"
           ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "i3",
-      "text": "Õpetaja selgitas keerulist mõistet, {{g3}} igapäevaelust pärit näiteid.",
+      "text": "Õpetaja selgitas keerulist mõistet, {{g3}} igapäevaelust pärit näiteid, ja nii said sellest aru ka need, kellele teema oli võõras.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -92,11 +92,11 @@
           "options": [
             "kasutamata",
             "kasutamaks",
-            "kasutades",
-            "kasutatud"
+            "kasutatud",
+            "kasutades"
           ],
           "explanation": {
-            "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid. des-vorm väljendab siin selgitamise viisi.",
+            "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid; just näidete abil said kõik aru. Des-vorm väljendab siin selgitamise viisi.",
             "ru": "Учитель объяснял сложное понятие, используя примеры из жизни; des-форма показывает способ действия."
           },
           "references": [
@@ -121,9 +121,9 @@
           ],
           "options": [
             "kontrollides",
+            "kontrollimata",
             "kontrollimaks",
-            "kontrollitud",
-            "kontrollimata"
+            "kontrollitud"
           ],
           "explanation": {
             "et": "Fakte kontrollimata = ilma et toimetaja oleks fakte kontrollinud. Vajalik tegevus jäi tegemata.",
@@ -150,8 +150,8 @@
             "küsimata"
           ],
           "options": [
-            "küsimata",
             "küsides",
+            "küsimata",
             "küsimaks",
             "küsitud"
           ],
@@ -181,9 +181,9 @@
           ],
           "options": [
             "arvestades",
-            "arvestamata",
             "arvestamaks",
-            "arvestatud"
+            "arvestatud",
+            "arvestamata"
           ],
           "explanation": {
             "et": "Kuludega arvestamata = ilma et komisjon oleks kuludega arvestanud. Puudujääk on selle tagajärg.",
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebi teel.",
+      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebis.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -210,13 +210,13 @@
             "Säästmaks"
           ],
           "options": [
+            "Säästmaks",
             "Säästes",
             "Säästmata",
-            "Säästmaks",
             "Säästetud"
           ],
           "explanation": {
-            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“.",
+            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. Maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“.",
             "ru": "Säästmaks aega = чтобы комиссия сэкономила время. Форма maks выражает цель решения. Форма -maks характерна для книжной речи; в разговоре естественнее «et aega säästa» или «aja säästmiseks» (чтобы сэкономить время)."
           },
           "references": [
@@ -242,8 +242,8 @@
           "options": [
             "Vähendades",
             "Vähendamata",
-            "Vähendatud",
-            "Vähendamaks"
+            "Vähendamaks",
+            "Vähendatud"
           ],
           "explanation": {
             "et": "Vähendamaks liikluskoormust = selleks, et linn vähendaks liikluskoormust. Uus liin on kavandatud vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et liikluskoormust vähendada“ või „liikluskoormuse vähendamiseks“.",
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "{{g9}} kõigile õppematerjalidele võrdset juurdepääsu kavatseb kool avada tasuta digikeskkonna.",
+      "text": "{{g9}} kõigile õpilastele võrdse juurdepääsu õppematerjalidele kavatseb kool avada tasuta digikeskkonna.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -270,14 +270,14 @@
             "Tagamaks"
           ],
           "options": [
-            "Tagamaks",
             "Tagades",
             "Tagamata",
-            "Tagatud"
+            "Tagatud",
+            "Tagamaks"
           ],
           "explanation": {
-            "et": "Tagamaks võrdset juurdepääsu = selleks, et kool tagaks kõigile õppematerjalidele võrdse juurdepääsu. Digikeskkonna avamine on vahend eesmärgi saavutamiseks. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et tagada võrdne juurdepääs“ või „võrdse juurdepääsu tagamiseks“.",
-            "ru": "Tagamaks võrdset juurdepääsu = чтобы школа обеспечила равный доступ ко всем учебным материалам. Открытие цифровой среды — средство достижения цели. Форма -maks характерна для книжной речи; в разговоре естественнее «et tagada võrdne juurdepääs» или «võrdse juurdepääsu tagamiseks» (чтобы обеспечить равный доступ)."
+            "et": "Tagamaks väljendab eesmärki: kool kavatseb avada digikeskkonna selleks, et kõigil õpilastel oleks võrdne juurdepääs õppematerjalidele. Tagades kirjeldaks viisi või samaaegset tegevust, tagamata tegemata tegevust ning tagatud on tud-kesksõna. Vabamas tekstis sobib ka „et tagada võrdne juurdepääs“.",
+            "ru": "Tagamaks выражает цель: школа собирается открыть цифровую среду, чтобы у всех учеников был равный доступ к материалам. Tagades обозначало бы способ или одновременное действие, tagamata — невыполненное действие, tagatud — причастие на -tud. В менее официальном тексте подходит и et tagada võrdne juurdepääs."
           },
           "references": [
             {
@@ -301,13 +301,13 @@
           ],
           "options": [
             "aruannet lugedes ilmnes arvutusviga.",
-            "aruannet lugedes märkas analüütik arvutusviga.",
             "aruannet lugedes osutus arvutus valeks.",
-            "aruannet lugedes tekkis arvutusviga."
+            "aruannet lugedes märkas analüütik arvutusviga.",
+            "aruannet lugedes tundus analüütikule, et arvutus on vale."
           ],
           "explanation": {
-            "et": "Aruannet lugedes märkas analüütik viga = kui analüütik luges aruannet, märkas ta viga. Selles lauses on mõlema tegevuse tegija analüütik; teistes variantides ei nimetata lugejat.",
-            "ru": "Когда аналитик читал отчёт, он заметил ошибку. В этом предложении исполнитель обоих действий — аналитик; в остальных читатель не назван."
+            "et": "Aruannet lugedes märkas analüütik viga = kui analüütik luges aruannet, märkas ta viga. Selles lauses on mõlema tegevuse tegija analüütik; teistes variantides ei nimetata lugejat. Lauses „Aruannet lugedes tundus analüütikule…“ on analüütik alaleütlevas käändes, mitte alus, seepärast ei ole ta pealause tegija.",
+            "ru": "Когда аналитик читал отчёт, он заметил ошибку. В этом предложении исполнитель обоих действий — аналитик; в остальных читатель не назван. В «Aruannet lugedes tundus analüütikule…» аналитик стоит в аллативе, а не является подлежащим, поэтому он не исполнитель главного действия."
           },
           "references": [
             {
@@ -331,13 +331,13 @@
           ],
           "options": [
             "muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
-            "muuseumi külastades avanes uus näitus.",
             "muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
-            "muuseumi külastades jäi näituseuks suletuks."
+            "muuseumi külastades avanes uus näitus.",
+            "muuseumi külastades tekkis õpilastel huvi kohaliku ajaloo vastu."
           ],
           "explanation": {
-            "et": "Kui õpilased külastasid muuseumi, tutvusid nad kohaliku ajalooga. Õpilased on mõlema tegevuse tegijad.",
-            "ru": "Когда ученики посетили музей, они познакомились с местной историей. Ученики выполняют оба действия."
+            "et": "Kui õpilased külastasid muuseumi, tutvusid nad kohaliku ajalooga. Õpilased on mõlema tegevuse tegijad. Lauses „…tekkis õpilastel huvi…“ on õpilased alalütlevas käändes, alus on huvi; des-tarindi tegija ei ole siin pealause alus.",
+            "ru": "Когда ученики посетили музей, они познакомились с местной историей. Ученики выполняют оба действия. В «…tekkis õpilastel huvi…» ученики стоят в адессиве, подлежащее — huvi; исполнитель des-конструкции не совпадает с подлежащим."
           },
           "references": [
             {
@@ -360,14 +360,14 @@
             "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
           ],
           "options": [
+            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada.",
             "eelarvet koostades selgus rahapuudus.",
             "eelarvet koostades kasvasid hinnad.",
-            "eelarvet koostades muutus projekti tähtaeg.",
-            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
+            "eelarvet koostades jäi projektijuhil üks kulurida märkamata."
           ],
           "explanation": {
-            "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit.",
-            "ru": "Когда руководитель проекта составлял бюджет, он нашёл способ сократить расходы. Он выполняет оба действия. В других конструкциях des может иметь собственного или обобщённого субъекта; здесь проверяется конструкция с общим субъектом."
+            "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit. Lauses „…jäi projektijuhil üks kulurida märkamata“ on alus kulurida, projektijuht on alalütlevas käändes.",
+            "ru": "Когда руководитель проекта составлял бюджет, он нашёл способ сократить расходы. Он выполняет оба действия. В других конструкциях des может иметь собственного или обобщённого субъекта; здесь проверяется конструкция с общим субъектом. В «…jäi projektijuhil üks kulurida märkamata» подлежащее — kulurida, руководитель стоит в адессиве."
           },
           "references": [
             {

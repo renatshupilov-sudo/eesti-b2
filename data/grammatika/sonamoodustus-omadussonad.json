@@ -1,14 +1,14 @@
 {
   "id": "sonamoodustus-omadussonad",
-  "version": 1,
+  "version": 2,
   "type": "fill-gaps",
   "title": {
     "et": "Omadussõnade tuletamine",
     "ru": "Образование прилагательных"
   },
   "instruction": {
-    "et": "Moodusta sulgudes antud alussõnast näidatud liitega sobiv sõna. Kasuta lauses vajalikku käändevormi.",
-    "ru": "Образуйте слово от основы в скобках с указанным суффиксом. Используйте падежную форму, необходимую в предложении."
+    "et": "Moodusta sulgudes antud alussõnast näidatud liitega sobiv sõna. Kasuta lauses vajalikku käändevormi. See on sõnamoodustuse ja käänamise treening.",
+    "ru": "Образуйте слово от основы в скобках с указанным суффиксом. Используйте падежную форму, необходимую в предложении. Это тренировка словообразования и склонения."
   },
   "skill": "grammatika",
   "topic": "riik-ja-uhiskond",
@@ -19,17 +19,17 @@
   "items": [
     {
       "id": "i1",
-      "text": "Noorte {{g1}} aktiivsus aitab kaasa kohaliku elu arengule.",
+      "text": "Kohaliku elu areng sõltub muu hulgas noorte {{g1}} aktiivsusest.",
       "gaps": [
         {
           "id": "g1",
           "base": "ühiskond; -lik",
           "answers": [
-            "ühiskondlik"
+            "ühiskondlikust"
           ],
           "explanation": {
-            "et": "Ühiskond → ühiskondlik: ühiskond- + -lik. Sõna kirjeldab ühiskonnaeluga seotud aktiivsust.",
-            "ru": "Ühiskond → ühiskondlik (общественный): ühiskond- + -lik. Здесь описана активность, связанная с жизнью общества."
+            "et": "Ühiskond → ühiskondlik : ühiskondliku : ühiskondlikust. Sõltuma millest? Täiend ühildub sõnaga aktiivsusest seestütlevas käändes.",
+            "ru": "Ühiskond → ühiskondlik : ühiskondliku : ühiskondlikust. Sõltuma millest? — зависеть от чего; определение согласуется с aktiivsusest в элативе."
           },
           "references": [
             {
@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Ta sõlmis tööandjaga {{g4}} töölepingu.",
+      "text": "Ta sõlmis tööandjaga {{g4}} töölepingu, mida saab hiljem pikendada.",
       "gaps": [
         {
           "id": "g4",
@@ -169,17 +169,17 @@
     },
     {
       "id": "i6",
-      "text": "Projekti {{g6}} toetus võimaldab osta vajalikke õppevahendeid.",
+      "text": "Projekti jätkamiseks vajatakse {{g6}} toetust.",
       "gaps": [
         {
           "id": "g6",
           "base": "raha; -line",
           "answers": [
-            "rahaline"
+            "rahalist"
           ],
           "explanation": {
-            "et": "Raha → rahaline: raha- + -line. Täiend näitab, et toetust antakse rahas.",
-            "ru": "Raha → rahaline (денежный): raha- + -line. Прилагательное показывает, что помощь предоставляется деньгами."
+            "et": "Raha → rahaline : rahalise : rahalist. Siin ühildub omadussõna osastavas käändes nimisõnaga toetust.",
+            "ru": "Raha → rahaline : rahalise : rahalist. Здесь прилагательное согласуется с существительным toetust в партитиве."
           },
           "references": [
             {
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Komisjon andis ettepanekule {{g7}} hinnangu, mitte üksnes vormilise.",
+      "text": "Komisjon andis ettepanekule {{g7}} hinnangu ega piirdunud dokumentide vormi kontrollimisega.",
       "gaps": [
         {
           "id": "g7",
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Pärast eksamit selgus, et tema hirm läbikukkumise ees oli {{g9}}.",
+      "text": "Kontrolli käigus selgus, et kahtlus oli {{g9}}.",
       "gaps": [
         {
           "id": "g9",
@@ -268,8 +268,8 @@
             "põhjusetu"
           ],
           "explanation": {
-            "et": "Põhjus : põhjuse → põhjusetu (põhjuse- + -tu). Siin tähendab see, et hirmul polnud tegelikku põhjust. Öeldistäide põhjusetu on nimetavas käändes.",
-            "ru": "Põhjus : põhjuse → põhjusetu (põhjuse- + -tu). Здесь это означает, что у страха не было реальной причины. Именная часть сказуемого põhjusetu стоит в именительном падеже."
+            "et": "Põhjus : põhjuse → põhjusetu. Liide -tu väljendab põhjuse puudumist. Öeldistäide on nimetavas käändes.",
+            "ru": "Põhjus : põhjuse → põhjusetu. Суффикс -tu обозначает отсутствие основания. Именная часть сказуемого стоит в номинативе."
           },
           "references": [
             {

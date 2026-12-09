@@ -1,14 +1,14 @@
 {
   "id": "sonamoodustus-nimisonad",
-  "version": 1,
+  "version": 2,
   "type": "fill-gaps",
   "title": {
     "et": "Nimisõnade tuletamine",
     "ru": "Образование существительных"
   },
   "instruction": {
-    "et": "Moodusta sulgudes antud alussõnast näidatud liitega sobiv sõna. Kasuta lauses vajalikku käändevormi.",
-    "ru": "Образуйте слово от основы в скобках с указанным суффиксом. Используйте падежную форму, необходимую в предложении."
+    "et": "Moodusta sulgudes antud alussõnast näidatud liitega sobiv sõna. Kasuta lauses vajalikku käändevormi. See on sõnamoodustuse ja käänamise treening.",
+    "ru": "Образуйте слово от основы в скобках с указанным суффиксом. Используйте падежную форму, необходимую в предложении. Это тренировка словообразования и склонения."
   },
   "skill": "grammatika",
   "topic": "riik-ja-uhiskond",
@@ -49,17 +49,17 @@
     },
     {
       "id": "i2",
-      "text": "Eelarve {{g2}} jätkub järgmisel koosolekul.",
+      "text": "Eelarve {{g2}} käigus selgus, et osa kulusid tuleb järgmisse aastasse edasi lükata.",
       "gaps": [
         {
           "id": "g2",
           "base": "arutama; -mine",
           "answers": [
-            "arutamine"
+            "arutamise"
           ],
           "explanation": {
-            "et": "Arutama → arutamine: aruta- + -mine. Alus on eelarve arutamine, mitte arutelu tulemus.",
-            "ru": "Arutama → arutamine (обсуждение): aruta- + -mine. Подлежащее обозначает процесс обсуждения бюджета."
+            "et": "Arutama → arutamine : arutamise. Kaassõna käigus nõuab omastavat käänet: arutamise käigus.",
+            "ru": "Arutama → arutamine : arutamise. Послелог käigus (в ходе) требует генитива: arutamise käigus."
           },
           "references": [
             {
@@ -169,17 +169,17 @@
     },
     {
       "id": "i6",
-      "text": "Andmete {{g6}} mõjutab otseselt uuringu tulemuste usaldusväärsust.",
+      "text": "Uurija peab enne järelduste tegemist veenduma andmete {{g6}}.",
       "gaps": [
         {
           "id": "g6",
           "base": "täpne; -us",
           "answers": [
-            "täpsus"
+            "täpsuses"
           ],
           "explanation": {
-            "et": "Täpne : täpse → täpsus. Tüvi täps- koos liitega -us nimetab andmete täpsuse omadust.",
-            "ru": "Täpne : täpse → täpsus (точность). Основа täps- с суффиксом -us обозначает свойство данных."
+            "et": "Täpne → täpsus : täpsuse : täpsuses. Veenduma milles? Seesütlev kääne; liide -us moodustab omadust nimetava sõna.",
+            "ru": "Täpne → täpsus : täpsuse : täpsuses. Veenduma milles? — убедиться в чём-либо; нужен инессив. Суффикс -us образует название свойства."
           },
           "references": [
             {
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "Praktika {{g8}} aitab üliõpilasel seostada õpitud teooriat tegeliku tööga.",
+      "text": "Ettevõttes määratakse igale praktikandile {{g8}}, kes aitab tal seostada õpitud teooriat tegeliku tööga.",
       "gaps": [
         {
           "id": "g8",
@@ -238,8 +238,8 @@
             "juhendaja"
           ],
           "explanation": {
-            "et": "Juhendama → juhendaja: juhenda- + -ja. Tegijanimi tähistab praktikat juhendavat inimest.",
-            "ru": "Juhendama → juhendaja (наставник): juhenda- + -ja. Назван человек, руководящий практикой."
+            "et": "Juhendama → juhendaja: tegijanimi liitega -ja. Umbisikulise tegumoe (määratakse) täissihitis on nimetavas käändes: määratakse juhendaja.",
+            "ru": "Juhendama → juhendaja (руководитель практики): имя деятеля с суффиксом -ja. При безличном залоге (määratakse) полный объект стоит в номинативе: määratakse juhendaja."
           },
           "references": [
             {
@@ -289,17 +289,17 @@
     },
     {
       "id": "i10",
-      "text": "Piiriülene {{g10}} sõltub nii transpordikuludest kui ka tollireeglitest.",
+      "text": "Aruandes käsitletakse piiriülese {{g10}} arengut.",
       "gaps": [
         {
           "id": "g10",
           "base": "kaup; -ndus",
           "answers": [
-            "kaubandus"
+            "kaubanduse"
           ],
           "explanation": {
-            "et": "Kaup : kauba → kaubandus. Liide -ndus liitub siin nimisõna omastava tüvele kauba- ja tähistab tegevusala.",
-            "ru": "Kaup : kauba → kaubandus (торговля). Здесь -ndus присоединяется к основе родительного падежа kauba- и обозначает сферу деятельности."
+            "et": "Kaup : kauba → kaubandus : kaubanduse. Omastav täpsustab, mille arengut käsitletakse.",
+            "ru": "Kaup : kauba → kaubandus : kaubanduse. Генитив уточняет, развитие чего рассматривается."
           },
           "references": [
             {
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Eesti {{g12}} esindas riigi seisukohti rahvusvahelisel kohtumisel.",
+      "text": "Kohtumisel esitas Eesti {{g12}} riigi seisukohad.",
       "gaps": [
         {
           "id": "g12",
@@ -358,8 +358,8 @@
             "saadik"
           ],
           "explanation": {
-            "et": "Saadik on ajalooliselt seotud tegusõnaga saatma (tüvekuju saad- ja liide -ik). Tänapäeval on see iseseisev sõna, mis tähendab siin riigi esindajat; seda seost ei saa kasutada üldise tuletusreeglina.",
-            "ru": "Saadik (посланник, представитель) исторически связан с глаголом saatma (основа saad- и суффикс -ik). В современном языке это самостоятельное слово, здесь — представитель государства; эту связь нельзя считать общим правилом словообразования."
+            "et": "Saatma → saadik: tuletises on tüvekuju saad- ja liide -ik. Eesti keele käsiraamat toob selle isikut nimetava tuletise näiteks. Siin on saadik nimetavas käändes lause alus.",
+            "ru": "Saatma → saadik: основа saad- и суффикс -ik. В справочнике эстонского языка это пример производного, обозначающего лицо. Здесь saadik — подлежащее в номинативе."
           },
           "references": [
             {
