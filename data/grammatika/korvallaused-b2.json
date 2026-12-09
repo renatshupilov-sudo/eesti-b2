@@ -120,7 +120,7 @@
     },
     {
       "id": "i4",
-      "text": "Elanikud, {{g4}} pole oma autot, kasutavad sageli bussiliiklust.",
+      "text": "Elanikud, {{g4}} pole oma autot, sõidavad sageli bussiga.",
       "grammar": [
         "korvallaused"
       ],
@@ -287,8 +287,8 @@
             "kellele"
           ],
           "explanation": {
-            "et": "Austama võtab selles kestvat suhtumist väljendavas lauses osastavas käändes sihitise: õpilased austasid õpetajat → õpetaja, keda õpilased austasid. Alus on õpilased, mitte asesõna kes.",
-            "ru": "В этом предложении austama обозначает длительное отношение и сочетается с дополнением в партитиве: austasid õpetajat → keda. Подлежащее — õpilased, а не kes."
+            "et": "Austama nõuab osastavat sihitist: õpilased austasid õpetajat → õpetaja, keda õpilased austasid. Kes oleks alus, aga alus on siin „õpilased“.",
+            "ru": "Austama требует партитива: austasid õpetajat → keda. Kes был бы подлежащим, но подлежащее — õpilased."
           },
           "references": [
             {
@@ -380,8 +380,8 @@
             "kellel"
           ],
           "explanation": {
-            "et": "Huvitama võtab siin osastavas käändes sihitise: kursus huvitab neid → need, keda kursus huvitab. Alus on kursus; kellele ja kellel ei sobi selle verbi sihitise vormiks.",
-            "ru": "Здесь huvitama сочетается с дополнением в партитиве: kursus huvitab neid → need, keda kursus huvitab. Подлежащее — kursus; kellele и kellel не подходят в роли дополнения этого глагола."
+            "et": "Huvitama nõuab osastavat: kursus huvitab neid → need, keda kursus huvitab. Alus on siin „kursus“, mitte asesõna.",
+            "ru": "Huvitama требует партитива: kursus huvitab neid → keda. Подлежащее здесь kursus, а не местоимение."
           },
           "references": [
             {

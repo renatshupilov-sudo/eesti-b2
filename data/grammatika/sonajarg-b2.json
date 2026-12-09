@@ -47,8 +47,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Neutraalses jutustavas lauses on siin loomulik ajamäärus, pöördeline verb ja rõhutu alus: Eile läks ta … . Ka Eile ta läks … on võimalik, kuid seda järjekorda ei ole valikutes. Lõppu paigutatud ta ja läks muudaksid siin rõhu ebatavaliseks.",
-        "ru": "В нейтральном повествовательном предложении здесь естественны обстоятельство времени, личная форма глагола и безударное подлежащее: Eile läks ta … . Возможен и Eile ta läks …, но такого варианта нет. Ta или läks в конце создавали бы необычное здесь ударение."
+        "et": "Neutraalses jutustavas lauses järgneb lause algul olevale ajamäärusele pöördeline verb ja seejärel rõhutu alus: Eile läks ta pärast tööd poodi. Variandis a on rõhutu asesõna ta lause lõpus, mis on ebagrammatiline. Variandis c on verb lause lõpus; selline sõnajärg on kõnekeelne või luulekeelne, mitte neutraalne kirjakeel.",
+        "ru": "В нейтральном повествовательном предложении после обстоятельства времени в начале идёт личная форма глагола, затем безударное подлежащее: Eile läks ta pärast tööd poodi. В варианте a безударное местоимение ta стоит в конце — это неграмматично. В варианте c глагол в конце: такой порядок разговорный или поэтический, а не нейтральный письменный."
       },
       "references": [
         {
@@ -90,21 +90,21 @@
       "options": [
         {
           "id": "a",
-          "text": "Toimik asub dokumendikausta all."
+          "text": "Varuvõti on ukse ees oleva mati all."
         },
         {
           "id": "b",
-          "text": "Toimik asub all dokumendikausta."
+          "text": "Varuvõti on all ukse ees oleva mati."
         },
         {
           "id": "c",
-          "text": "Toimik all asub dokumendikausta."
+          "text": "Varuvõti all on ukse ees oleva mati."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kohasuhet väljendab siin omastavas käändes nimisõna koos tagasõnaga all: dokumendikausta all. Tagasõna paikneb selles ühendis nimisõna järel.",
-        "ru": "Отношение места здесь выражает существительное в генитиве с послелогом all: dokumendikausta all. Послелог в этом сочетании стоит после существительного."
+        "et": "Kohasuhet väljendab siin omastavas käändes nimisõna koos tagasõnaga all: mati all. All on tagasõna, see paikneb nimisõna järel; eessõnana (all mati) seda neutraalses kirjakeeles ei kasutata.",
+        "ru": "Отношение места выражает существительное в генитиве с послелогом all: mati all. All — послелог, он стоит после существительного; как предлог (all mati) в нейтральном письменном языке не употребляется."
       },
       "references": [
         {
@@ -271,8 +271,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Mitte paikneb siin vahetult vastandatava ajamääruse ees: mitte esmaspäeval, vaid teisipäeval. Öeldis on jaatavas vormis toimub. Teiste variantide rõhuasetus ei sobi neutraalse teatena.",
-        "ru": "Mitte здесь стоит непосредственно перед противопоставляемым обстоятельством: mitte esmaspäeval, vaid teisipäeval. Сказуемое в утвердительной форме toimub. В других вариантах ударение не подходит для нейтрального сообщения."
+        "et": "Mitte paikneb vahetult vastandatava sõna ees: mitte esmaspäeval, vaid teisipäeval. Variandis b on mitte vastandatava sõna järel, mis on ebagrammatiline. Variandis c on mitte öeldise ees, kuid öeldist eitatakse sõnaga ei (Koosolek ei toimu esmaspäeval, vaid teisipäeval).",
+        "ru": "Mitte стоит непосредственно перед противопоставляемым словом: mitte esmaspäeval, vaid teisipäeval. В варианте b mitte стоит после него — это неграмматично. В варианте c mitte стоит перед сказуемым, но сказуемое отрицается частицей ei (Koosolek ei toimu esmaspäeval, vaid teisipäeval)."
       },
       "references": [
         {
@@ -327,8 +327,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Neutraalsed variandid on Homme ei lähe ma tööle ja Homme ma ei lähe tööle. Teist varianti valikutes ei ole. Selles lauses kuulub eitussõna ei kokku verbivormiga lähe.",
-        "ru": "Нейтральны Homme ei lähe ma tööle и Homme ma ei lähe tööle. Второго варианта среди предложенных нет. В данном предложении отрицание ei образует сочетание с формой lähe."
+        "et": "Eitussõna ei paikneb vahetult verbi ees: ei lähe. Variantides b ja c on ei verbist lahutatud, mis on ebagrammatiline. Neutraalne on ka „Homme ma ei lähe tööle“, kuid seda varianti valikutes ei ole.",
+        "ru": "Отрицание ei стоит непосредственно перед глаголом: ei lähe. В вариантах b и c ei отделено от глагола — это неграмматично. Нейтрален и вариант «Homme ma ei lähe tööle», но его среди ответов нет."
       },
       "references": [
         {

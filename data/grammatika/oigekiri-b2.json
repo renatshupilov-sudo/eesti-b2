@@ -187,8 +187,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Ühendverbi alla kirjutama da-tegevusnimi kirjutatakse lahku: alla kirjutada. Allkirjastama on teine, samuti võimalik tegusõna, mille rektsioon on erinev (lepingut või lepingu allkirjastama). Selles lauses sobib lepingule alla kirjutada.",
-        "ru": "Da-инфинитив составного глагола alla kirjutama пишется раздельно: alla kirjutada. Возможен и другой глагол, allkirjastama, с иным управлением (lepingut или lepingu allkirjastama). Здесь употребляется lepingule alla kirjutada."
+        "et": "Ühendverbi alla kirjutama da-tegevusnimi kirjutatakse lahku: alla kirjutada. Allkirjastama on teine, samuti võimalik tegusõna, mille rektsioon on erinev (lepingut või lepingu allkirjastama). Alla kirjutama nõuab alaleütlevat: lepingule alla kirjutada.",
+        "ru": "Da-инфинитив составного глагола alla kirjutama пишется раздельно: alla kirjutada. Возможен и другой глагол, allkirjastama, с иным управлением (lepingut или lepingu allkirjastama). Alla kirjutama требует аллатива: lepingule alla kirjutada."
       },
       "references": [
         {
@@ -327,8 +327,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Arvu ja ne-liitelise omadussõna võib kirjutada kokku või ühendada sidekriipsuga: 5aastane ~ 5-aastane. Siinsest kolmest variandist on õige sidekriipsuga 5-aastane; pikk mõttekriips ja tühik ei sobi. Sõnaga kirjutades: viieaastane.",
-        "ru": "Число с прилагательным на -ne можно писать слитно или через дефис: 5aastane и 5-aastane. Из предложенных трёх вариантов верен 5-aastane: длинное тире и пробел здесь не подходят. При записи словами — viieaastane."
+        "et": "Arvu ja ne-liitelise omadussõna võib kirjutada kokku või ühendada sidekriipsuga: 5aastane ~ 5-aastane. Siinsest kolmest variandist on õige sidekriipsuga 5-aastane; mõttekriips ja tühik ei sobi. Sõnaga kirjutades: viieaastane.",
+        "ru": "Число с прилагательным на -ne можно писать слитно или через дефис: 5aastane и 5-aastane. Из предложенных трёх вариантов верен 5-aastane: тире и пробел здесь не подходят. При записи словами — viieaastane."
       },
       "references": [
         {

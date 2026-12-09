@@ -49,17 +49,17 @@
     },
     {
       "id": "i2",
-      "text": "Järgmisel koosolekul jätkatakse eelarve {{g2}}.",
+      "text": "Eelarve {{g2}} käigus selgus, et osa kulusid tuleb järgmisse aastasse edasi lükata.",
       "gaps": [
         {
           "id": "g2",
           "base": "arutama; -mine",
           "answers": [
-            "arutamist"
+            "arutamise"
           ],
           "explanation": {
-            "et": "Arutama → arutamine : arutamise : arutamist. Jätkama mida? Siin on kestvat tegevust väljendav osasihitis osastavas käändes.",
-            "ru": "Arutama → arutamine : arutamise : arutamist. При jätkama (продолжать) здесь нужен партитив: речь о продолжающемся обсуждении."
+            "et": "Arutama → arutamine : arutamise. Kaassõna käigus nõuab omastavat käänet: arutamise käigus.",
+            "ru": "Arutama → arutamine : arutamise. Послелог käigus (в ходе) требует генитива: arutamise käigus."
           },
           "references": [
             {
@@ -229,17 +229,17 @@
     },
     {
       "id": "i8",
-      "text": "Üliõpilane arutas praktika {{g8}} oma töö käigus tekkinud küsimusi.",
+      "text": "Ettevõttes määratakse igale praktikandile {{g8}}, kes aitab tal seostada õpitud teooriat tegeliku tööga.",
       "gaps": [
         {
           "id": "g8",
           "base": "juhendama; -ja",
           "answers": [
-            "juhendajaga"
+            "juhendaja"
           ],
           "explanation": {
-            "et": "Juhendama → juhendaja : juhendaja : juhendajaga. Kellega küsimusi arutati? Kaasaütlev nimetab vestluspartnerit.",
-            "ru": "Juhendama → juhendaja : juhendaja : juhendajaga. С кем обсуждали вопросы? Комитатив обозначает собеседника."
+            "et": "Juhendama → juhendaja: tegijanimi liitega -ja. Umbisikulise tegumoe (määratakse) täissihitis on nimetavas käändes: määratakse juhendaja.",
+            "ru": "Juhendama → juhendaja (руководитель практики): имя деятеля с суффиксом -ja. При безличном залоге (määratakse) полный объект стоит в номинативе: määratakse juhendaja."
           },
           "references": [
             {

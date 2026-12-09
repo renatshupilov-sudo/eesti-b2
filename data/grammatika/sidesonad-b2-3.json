@@ -78,7 +78,7 @@
             "Niipea kui"
           ],
           "explanation": {
-            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Ehkki väljendab möönmist, seevastu on vastandav määrsõna ega alusta kõrvallauset; ilma et ei sobi tähenduse poolest.",
+            "et": "Niipea kui tähendab „kohe pärast seda, kui“. Ehkki väljendab mööndust, seevastu on vastandav määrsõna ega alusta kõrvallauset; ilma et ei sobi tähenduse poolest.",
             "ru": "Niipea kui — как только. Ehkki выражает уступку, seevastu — наречие противопоставления и не вводит придаточное; ilma et не подходит по смыслу."
           },
           "references": [
@@ -108,7 +108,7 @@
             "otsekui"
           ],
           "explanation": {
-            "et": "Kuni seob ootamise dokumendi vormistamise lõpuga. Kuigi väljendaks mööndust, nagu ja otsekui võrdlust, mitte ajalist lõpp-punkti.",
+            "et": "Kuni seob ootamise dokumentide vormistamise lõpuga. Kuigi väljendaks mööndust, nagu ja otsekui võrdlust, mitte ajalist lõpp-punkti.",
             "ru": "Kuni связывает ожидание с окончанием оформления документов. Kuigi обозначало бы уступку, nagu и otsekui — сравнение, а не временную границу."
           },
           "references": [
@@ -301,7 +301,7 @@
     },
     {
       "id": "i10",
-      "text": "{{g10}} ta oli pärast pikka päeva väsinud, lõpetas ta aruande samal õhtul. (mööndus)",
+      "text": "{{g10}} ta oli pärast pikka päeva väsinud, lõpetas ta aruande samal õhtul.",
       "grammar": [
         "sidesonad"
       ],
@@ -318,8 +318,8 @@
             "Seega"
           ],
           "explanation": {
-            "et": "Olgugi et väljendab möönvat vastandust: ta lõpetas aruande väsimusest hoolimata. Sest esitaks väsimuse aruande lõpetamise põhjusena, seega aga tagajärjena; kumbki ei sobi tähenduse poolest. Pealegi ei ole sest-lause tavaliselt pealause ees ja seega on määrsõna, mis kõrvallauset ei alusta. Niipea kui väljendab ajalist järgnevust ega väljenda siin nõutud mööndust.",
-            "ru": "Olgugi et — хотя (уступка): он закончил отчёт, несмотря на усталость. Sest представил бы усталость причиной, seega — следствием; ни то ни другое не подходит по смыслу. Кроме того, придаточное с sest обычно не ставится перед главным, а seega — наречие и не вводит придаточное. Niipea kui выражает последовательность во времени а не требуемую здесь уступку."
+            "et": "Olgugi et väljendab möönvat vastandust: ta lõpetas aruande väsimusest hoolimata. Sest esitaks väsimuse aruande lõpetamise põhjusena, seega aga tagajärjena; kumbki ei sobi tähenduse poolest. Pealegi ei ole sest-lause tavaliselt pealause ees ja seega on määrsõna, mis kõrvallauset ei alusta. Niipea kui väljendab ajalist järgnevust ega väljenda mööndust.",
+            "ru": "Olgugi et — хотя (уступка): он закончил отчёт, несмотря на усталость. Sest представил бы усталость причиной, seega — следствием; ни то ни другое не подходит по смыслу. Кроме того, придаточное с sest обычно не ставится перед главным, а seega — наречие и не вводит придаточное. Niipea kui выражает последовательность во времени, а не уступку."
           },
           "references": [
             {
@@ -348,7 +348,7 @@
             "kuigi"
           ],
           "explanation": {
-            "et": "Seega väljendab järeldust: andmete puudulikkuse tõttu ei saa kindlaid järeldusi teha. Ometi ja vaatamata sellele väljendaksid ootusele vastupidist tulemust, kuigi mööndust.",
+            "et": "Seega väljendab järeldust: andmete puudulikkuse tõttu ei saa kindlaid järeldusi teha. Ometi ja vaatamata sellele väljendaksid ootusele vastupidist tulemust, „kuigi“ mööndust.",
             "ru": "Seega — следовательно: недостаточные данные не позволяют сделать надёжные выводы. Ometi и vaatamata sellele выражали бы результат вопреки ожиданию, kuigi — уступку."
           },
           "references": [

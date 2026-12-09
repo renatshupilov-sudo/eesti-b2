@@ -90,7 +90,7 @@
     },
     {
       "id": "i3",
-      "text": "Selle võistluse kõige {{g3}} meeskond pääseb finaali.",
+      "text": "Selle hooaja kõige {{g3}} meeskond võitis meistritiitli.",
       "grammar": [
         "vordlusastmed"
       ],
@@ -137,8 +137,8 @@
             "liiga"
           ],
           "explanation": {
-            "et": "Üha koos keskvõrdega väljendab järkjärgulist muutust. Selles lauses ei sobi kõige, väga ega liiga soovitud tähendust väljendama.",
-            "ru": "Üha со сравнительной степенью передаёт постепенное изменение — всё теплее. Kõige, väga и liiga здесь не передают нужного смысла."
+            "et": "Üha + keskvõrre väljendab järkjärgulist muutust. Väga ja liiga ei laiendu keskvõrdele (keskvõrde ees on näiteks palju, märksa, veel, üha), kõige teeks ülivõrde.",
+            "ru": "Üha + сравнительная степень — постепенное изменение («всё теплее»). Väga и liiga не сочетаются со сравнительной степенью (перед ней бывают palju, märksa, veel, üha), kõige дало бы превосходную степень."
           },
           "references": [
             {
@@ -330,7 +330,7 @@
     },
     {
       "id": "i11",
-      "text": "Uuringus kirjeldatud ettevõttes tõusid palgad {{g11}} kiiremini kui hinnad.",
+      "text": "Eelmisel aastal tõusid meie ettevõttes palgad {{g11}} kiiremini kui hinnad.",
       "grammar": [
         "vordlusastmed"
       ],

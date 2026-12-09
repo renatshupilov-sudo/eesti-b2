@@ -20,7 +20,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "{{g1}} rongiliiklus oli tormi tõttu peatatud, pidime koosolekule sõitmiseks bussi valima. (põhjus)",
+      "text": "{{g1}} rongiliiklus oli tormi tõttu peatatud, pidime koosolekule sõitmiseks bussi valima.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -51,7 +51,7 @@
     },
     {
       "id": "i2",
-      "text": "Arhiiv ei olnud pühapäeval avatud; {{g2}} lükkas uurija oma külastuse esmaspäevale. (tagajärg)",
+      "text": "Arhiiv ei olnud pühapäeval avatud; {{g2}} lükkas uurija oma külastuse esmaspäevale.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -69,7 +69,7 @@
             "eeldusel et"
           ],
           "explanation": {
-            "et": "Seetõttu seob kaks iseseisvat osalauset põhjus-tagajärg suhtega. Teised variandid väljendavad põhjust (sest), mööndust (ehkki) või tingimust (eeldusel et), mitte siin nõutud tagajärge.",
+            "et": "Seetõttu seob kaks iseseisvat osalauset põhjuse ja tagajärje suhtega. Teised variandid väljendavad põhjust (sest), mööndust (ehkki) või tingimust (eeldusel et), mitte tagajärge.",
             "ru": "Seetõttu связывает две самостоятельные части причинно-следственной связью. Sest выражает причину, ehkki — уступку, eeldusel et — условие, а не требуемое следствие."
           },
           "references": [
@@ -82,7 +82,7 @@
     },
     {
       "id": "i3",
-      "text": "{{g3}} näituse eelarve oli väga väike, õnnestus korraldajatel siiski kõik kavandatud tööd lõpetada. (mööndus)",
+      "text": "{{g3}} näituse eelarve oli väga väike, õnnestus korraldajatel siiski kõik kavandatud tööd lõpetada.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -113,7 +113,7 @@
     },
     {
       "id": "i4",
-      "text": "Uue tarkvara hind ületas ettevõtte eelarvet; {{g4}} otsustas juht selle kasutusele võtta. (mööndus)",
+      "text": "Uue tarkvara hind ületas ettevõtte eelarvet; {{g4}} otsustas juht selle kasutusele võtta.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -144,7 +144,7 @@
     },
     {
       "id": "i5",
-      "text": "{{g5}} ühistu esitab nõutud dokumendid enne tähtaja lõppu, saab ta osaleda kirjeldatud konkursil. (tingimus)",
+      "text": "{{g5}} ühistu esitab nõutud dokumendid enne tähtaja lõppu, saab ta remonditoetust taotleda.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -162,8 +162,8 @@
             "Seevastu"
           ],
           "explanation": {
-            "et": "Juhul kui alustab tingimuskõrvallauset: konkursil osalemine sõltub kirjeldatud olukorras dokumentide õigeaegsest esitamisest. Vaatamata sellele et väljendab mööndust, mistõttu viitab tagajärjele ning seevastu vastandab.",
-            "ru": "Juhul kui вводит условие: в описанной ситуации участие в конкурсе зависит от своевременной подачи документов. Vaatamata sellele et выражает уступку, mistõttu — следствие, seevastu — противопоставление."
+            "et": "Juhul kui alustab tingimuskõrvallauset: remonditoetuse taotlemine sõltub dokumentide õigeaegsest esitamisest. Vaatamata sellele et väljendab mööndust, mistõttu viitab tagajärjele ning seevastu vastandab.",
+            "ru": "Juhul kui вводит условие: возможность подать заявку на ремонтную субсидию зависит от своевременной подачи документов. Vaatamata sellele et выражает уступку, mistõttu — следствие, seevastu — противопоставление."
           },
           "references": [
             {
@@ -175,7 +175,7 @@
     },
     {
       "id": "i6",
-      "text": "{{g6}} rada on ohutu ja korraldajad on saanud vajaliku loa, võib matk toimuda ka jaheda ilmaga. (tingimus)",
+      "text": "{{g6}} rada on ohutu ja korraldajad on saanud vajaliku loa, võib matk toimuda ka jaheda ilmaga.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -206,7 +206,7 @@
     },
     {
       "id": "i7",
-      "text": "Esimene uurimisrühm keskendus kulude vähendamisele; {{g7}} uuris teine rühm võimalusi teenuse kvaliteedi parandamiseks. (vastandus)",
+      "text": "Esimene uurimisrühm keskendus kulude vähendamisele; {{g7}} uuris teine rühm võimalusi teenuse kvaliteedi parandamiseks.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -237,7 +237,7 @@
     },
     {
       "id": "i8",
-      "text": "Paberajaleht ilmub vaid kord nädalas, {{g8}} veebiväljaanne uueneb iga päev. (vastandus)",
+      "text": "Paberajaleht ilmub vaid kord nädalas, {{g8}} veebiväljaanne uueneb iga päev.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -268,7 +268,7 @@
     },
     {
       "id": "i9",
-      "text": "Raamatukogu pikendas lahtiolekuaega, {{g9}} võimaldada vahetustega töötavatel inimestel samuti raamatuid laenata. (eesmärk)",
+      "text": "Raamatukogu pikendas lahtiolekuaega, {{g9}} võimaldada vahetustega töötavatel inimestel samuti raamatuid laenata.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -299,7 +299,7 @@
     },
     {
       "id": "i10",
-      "text": "{{g10}} kõik osalejad saaksid oma küsimused esitada, jäeti seminari lõppu pool tundi aruteluks. (eesmärk)",
+      "text": "{{g10}} kõik osalejad saaksid oma küsimused esitada, jäeti seminari lõppu pool tundi aruteluks.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -330,7 +330,7 @@
     },
     {
       "id": "i11",
-      "text": "Serveri varukoopia oli rikutud, {{g11}} ei õnnestunud kadunud faile tavapärasel viisil taastada. (tagajärg)",
+      "text": "Serveri varukoopia oli rikutud, {{g11}} ei õnnestunud kadunud faile tavapärasel viisil taastada.",
       "grammar": [
         "sidesonad",
         "korvallaused"
@@ -361,7 +361,7 @@
     },
     {
       "id": "i12",
-      "text": "Korraldaja avas saali lisaukse, {{g12}} pääsesid ka ratastooliga külastajad takistusteta sisse. (tagajärg)",
+      "text": "Korraldaja avas saali lisaukse, {{g12}} pääsesid ka ratastooliga külastajad takistusteta sisse.",
       "grammar": [
         "sidesonad",
         "korvallaused"

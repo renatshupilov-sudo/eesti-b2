@@ -173,8 +173,8 @@
             "juhend"
           ],
           "explanation": {
-            "et": "Käskiva kõneviisi 2. pöörde vorm loe ja lõpuni läbi lugemise eesmärk tingivad siin nimetavas käändes täissihitise: juhend. Kui palutaks lugeda osa juhendist, võiks kasutada osastavat.",
-            "ru": "В данной конструкции с формой повелительного наклонения loe и целью прочитать целиком полное дополнение стоит в номинативе: juhend. Если бы просили читать лишь часть инструкции, был бы возможен партитив."
+            "et": "Läbi lugema on piiritletud tegevus (juhend loetakse lõpuni), seepärast on sihitis täissihitis. Käskivas kõneviisis on täissihitis nimetavas: loe juhend läbi. Osastav (loe juhendit) väljendaks protsessi ilma tulemuseta ega sobi ühendiga lõpuni läbi.",
+            "ru": "Läbi lugema — ограниченное, завершённое действие (инструкцию дочитывают до конца), поэтому нужно полное дополнение. В повелительном наклонении полное дополнение стоит в номинативе: loe juhend läbi. Партитив (loe juhendit) означал бы процесс без результата и не сочетается с lõpuni läbi."
           },
           "references": [
             {
@@ -394,7 +394,7 @@
     },
     {
       "id": "i12",
-      "text": "Vabatahtlik aitab {{g12}} igapäevastes toimingutes igal nädalal.",
+      "text": "Vabatahtlik aitab igal nädalal {{g12}} igapäevastes toimingutes.",
       "grammar": [
         "tais-ja-osasihitis",
         "sihitis"
@@ -411,8 +411,8 @@
             "naabri"
           ],
           "explanation": {
-            "et": "Aitama nõuab selles tähenduses osastavas sihitist. Igal nädalal korduv abi ei väljenda piiritletud tulemust.",
-            "ru": "Aitama в этом значении требует дополнения в партитиве. Еженедельная помощь не обозначает завершённый результат."
+            "et": "Aitama on osastava sihitisega verb: aitab naabrit, aitas sõpra. Nimetav ja omastav selle verbi sihitisena ei sobi.",
+            "ru": "Aitama — глагол с дополнением в партитиве: aitab naabrit, aitas sõpra. Номинатив и генитив в роли его дополнения не подходят."
           },
           "references": [
             {

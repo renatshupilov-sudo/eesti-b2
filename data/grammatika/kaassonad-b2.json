@@ -106,7 +106,7 @@
     },
     {
       "id": "i4",
-      "text": "Meeskond jätkas arutelu {{g4}}, ehkki erimeelsuste tõttu oli kokkuleppele jõudmine raske.",
+      "text": "Meeskond jätkas välitöid {{g4}}, kuigi ilmateade soovitas töö edasi lükata.",
       "grammar": [
         "kaanded"
       ],
@@ -114,16 +114,16 @@
         {
           "id": "g4",
           "answers": [
-            "vaatamata suurtele erimeelsustele"
+            "vaatamata tugevale tuulele"
           ],
           "options": [
-            "ilma suurte erimeelsusteta",
-            "vaatamata suurtele erimeelsustele",
-            "suurte erimeelsuste asemel"
+            "tugeva tuule tõttu",
+            "vaatamata tugevale tuulele",
+            "tugeva tuule asemel"
           ],
           "explanation": {
-            "et": "Vaatamata suurtele erimeelsustele väljendab mööndust: arutelu jätkus, kuigi kokkuleppele jõudmine oli raske. Vaatamata nõuab siin alaleütlevat. Ilma tähendaks erimeelsuste puudumist ning asemel asendust.",
-            "ru": "Vaatamata suurtele erimeelsustele — несмотря на серьёзные разногласия; обсуждение продолжалось. Vaatamata требует здесь аллатива. Ilma означало бы отсутствие разногласий, asemel — замену."
+            "et": "Vaatamata on eessõna, millele järgneb alaleütlev kääne: vaatamata tugevale tuulele. See väljendab takistust, mis ei peata tegevust. Sõnaveeb: „vaatamata“.",
+            "ru": "Vaatamata — предлог, после которого употребляется аллатив: vaatamata tugevale tuulele. Он обозначает препятствие, несмотря на которое действие продолжается. Sõnaveeb: «vaatamata»."
           },
           "references": [
             {
@@ -135,7 +135,7 @@
     },
     {
       "id": "i5",
-      "text": "Meeskond jõudis kokkuleppele {{g5}}, kuigi ootamine oli osalejaid väsitanud.",
+      "text": "Meeskond jõudis kokkuleppele {{g5}} ja jätkas tööd.",
       "grammar": [
         "kaanded"
       ],
@@ -193,7 +193,7 @@
     },
     {
       "id": "i7",
-      "text": "Selle nädala kolmapäevaks määratud tähtaeg nihutati kahe päeva võrra, nii et dokumente saab esitada {{g7}}.",
+      "text": "Selle nädala kolmapäevaks määratud tähtaeg lükati kahe päeva võrra edasi, nii et dokumente saab esitada {{g7}}.",
       "grammar": [
         "kaanded"
       ],

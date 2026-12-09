@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Ta sõlmis tööandjaga {{g4}} töölepingu, mis kehtib järgmise aasta juunini.",
+      "text": "Ta sõlmis tööandjaga {{g4}} töölepingu, mida saab hiljem pikendada.",
       "gaps": [
         {
           "id": "g4",
