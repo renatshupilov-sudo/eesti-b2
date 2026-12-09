@@ -7,8 +7,8 @@
     "ru": "Зима на маленьком острове"
   },
   "instruction": {
-    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on õppimiseks loodud näitliku tekstiga, mitte ametliku reisiohutuse juhendiga.",
-    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это учебный текст, а не официальное руководство по безопасности поездок."
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed. Tekst ei asenda ametlikku reisiohutuse juhendit.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены. Текст не заменяет официальное руководство по безопасности поездок."
   },
   "skill": "lugemine",
   "topic": "linn-ja-maa",
@@ -36,7 +36,7 @@
         },
         {
           "id": "x3",
-          "text": "Suvistel külapäevadel tutvustatakse külastajatele kohalikke käsitöötraditsioone."
+          "text": "Talvel sõidab praam saarele mitu korda päevas, nii et suuri varusid pole vaja hoida."
         },
         {
           "id": "x4",
@@ -44,7 +44,7 @@
         },
         {
           "id": "x5",
-          "text": "Kui saarel ei ole alalist meditsiinitöötajat, võivad naabrite esmaabioskused enne abi saabumist osutuda oluliseks."
+          "text": "Alalist meditsiinitöötajat saarel ei ole, seega tuleb kergemate tervisemurede ja väiksemate vigastustega ise hakkama saada."
         },
         {
           "id": "x6",
@@ -52,7 +52,7 @@
         },
         {
           "id": "x7",
-          "text": "Seetõttu on osa saarlasi läbinud esmaabikoolituse ja hoiavad kodus esmaabivahendeid."
+          "text": "Seetõttu on osa saarlasi läbinud esmaabikoolituse ja hoiab kodus esmaabivahendeid."
         },
         {
           "id": "x8",
@@ -68,8 +68,8 @@
           "id": "g1",
           "answer": "x6",
           "explanation": {
-            "et": "Lause kirjeldab vähese elanike arvu ja mandril asuvate teenuste tõttu tekkivaid raskusi. Järgnev „seetõttu“ viitab neile. Käsitöötraditsioone tutvustav lause ei selgita talvise elu planeerimise vajadust.",
-            "ru": "Предложение описывает трудности из-за малого числа жителей и расположения услуг на материке. Далее «поэтому» отсылает к этим трудностям. Фраза о ремёслах не объясняет необходимость планирования зимней жизни."
+            "et": "Lause kirjeldab vähese elanike arvu ja mandril asuvate teenuste tõttu tekkivaid raskusi. Järgnev „seetõttu“ viitab neile. Lause praamist, mis sõidab talvel mitu korda päevas, on tekstiga vastuolus: praam sõidab talvel harvemini.",
+            "ru": "Предложение описывает трудности из-за малого числа жителей и расположения услуг на материке. Далее «поэтому» отсылает к этим трудностям. Фраза о пароме, который зимой ходит несколько раз в день, противоречит тексту: зимой паром ходит реже."
           }
         },
         {
@@ -92,16 +92,16 @@
           "id": "g4",
           "answer": "x5",
           "explanation": {
-            "et": "Lause täpsustab, miks arstiabi on „murekoht“.",
-            "ru": "Предложение уточняет, почему медицинская помощь — «проблема»."
+            "et": "Lause nimetab, miks arstiabi on murekoht: alalist meditsiinitöötajat ei ole ja kergemate muredega tuleb ise toime tulla. Järgmine lause („Tõsisema haigestumise … korral“) vastandub just kergematele muredele.",
+            "ru": "Предложение объясняет, почему медицинская помощь — проблема: постоянного медработника нет, с лёгкими недомоганиями справляются сами. Следующее предложение («При более серьёзном заболевании…») противопоставлено именно лёгким случаям."
           }
         },
         {
           "id": "g5",
           "answer": "x7",
           "explanation": {
-            "et": "„Seetõttu“ seostab abi võimalikku viibimist saarlaste esmaabioskuste ja -vahenditega. See ei tähenda, et esmaabi asendaks kutselist abi.",
-            "ru": "«Поэтому» связывает возможную задержку помощи с навыками и средствами первой помощи жителей. Это не означает, что первая помощь заменяет профессиональную."
+            "et": "„Seetõttu“ seostab abi võimalikku viibimist saarlaste esmaabioskuste ja -vahenditega. Järgmine lause jätkab sama teemat: „Mõnes külas on olemas ka defibrillaator“. Esmaabi ei asenda kutselist abi.",
+            "ru": "«Поэтому» связывает возможную задержку помощи с навыками и средствами первой помощи. Следующее предложение продолжает тему: «В некоторых деревнях есть и дефибриллятор». Первая помощь не заменяет профессиональную."
           }
         },
         {

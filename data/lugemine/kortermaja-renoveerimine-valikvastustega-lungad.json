@@ -105,17 +105,17 @@
         {
           "id": "g4",
           "answers": [
-            "võtma"
+            "võtta"
           ],
           "options": [
-            "andma",
-            "pikendama",
-            "võtma",
-            "tasuma"
+            "anda",
+            "pikendada",
+            "võtta",
+            "tasuda"
           ],
           "explanation": {
-            "et": "Laenu võtma tähendab raha laenuks saama. Andma tähendaks laenu väljastamist, pikendama juba olemasoleva laenu tähtaja muutmist ning tasuma selle tagasimaksmist. Siin on alles vaja rahastust leida.",
-            "ru": "Laenu võtma — брать кредит. Andma — выдавать кредит, pikendama — продлевать уже существующий кредит, tasuma — погашать его. Здесь финансирование ещё нужно найти."
+            "et": "Laenu võtma – raha laenuks saama; tuleks kellelgi nõuab da-tegevusnime: tuleks ühistul laenu võtta. Laenu andma tähendaks laenu väljastamist, pikendama olemasoleva laenu tähtaja muutmist ning tasuma selle tagasimaksmist. Siin on alles vaja rahastust leida.",
+            "ru": "Laenu võtma — брать кредит; конструкция tuleks kellelgi требует da-инфинитива: tuleks ühistul laenu võtta. Andma — выдавать кредит, pikendama — продлевать существующий кредит, tasuma — погашать его. Здесь финансирование ещё нужно найти."
           },
           "references": [
             {

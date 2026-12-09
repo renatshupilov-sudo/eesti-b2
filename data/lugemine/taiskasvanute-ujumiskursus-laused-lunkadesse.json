@@ -46,7 +46,7 @@
         },
         {
           "id": "x5",
-          "text": "Spordikeskuse garderoobis vahetati hooaja alguses välja vanad riidekapid."
+          "text": "Kursuse läbimise tingimuseks seati kõigile osalejatele sama ujumisdistantsi saavutamine."
         },
         {
           "id": "x6",
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x9",
           "explanation": {
-            "et": "Järgmine lause viitab kursuse katkestajatelt kogutavale tagasisidele. Garderoobikappide vahetamise lause jääb üle, sest see ei selgita püsivaid õppimistakistusi ega loo vajalikku seost teiste lünkadega.",
-            "ru": "Следующая фраза отсылает к отзывам тех, кто прекратил обучение. Предложение о замене шкафчиков лишнее: оно не объясняет препятствия для обучения и не создаёт нужной связи с другими пропусками."
+            "et": "Lause I nimetab uue tagasiside allika: kursuse katkestajad. „Selle teabe abil“ viitab nende tagasisidele, mille põhjal uuritakse püsivaid takistusi. Lause E jääb üle: viimases lauses välistatakse kõigile ühesugune tulemusnõue ning neljandas lõigus loobuti edusammude hindamisest ainult läbitud meetrite järgi.",
+            "ru": "Предложение I называет новый источник обратной связи: прекративших обучение. «С помощью этих сведений» отсылает к их отзывам, по которым изучат сохраняющиеся препятствия. Предложение E лишнее: последнее предложение исключает единое требование к результату, а в четвёртом абзаце отказались оценивать прогресс только по пройденным метрам."
           }
         }
       ]

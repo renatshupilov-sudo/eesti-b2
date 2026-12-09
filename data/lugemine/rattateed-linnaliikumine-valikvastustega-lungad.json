@@ -46,8 +46,8 @@
             "rattatee"
           ],
           "options": [
-            "rattatee",
             "rattateed",
+            "rattatee",
             "rattateel",
             "rattateest"
           ],
@@ -66,9 +66,9 @@
           ],
           "options": [
             "anda",
-            "teha",
             "pidada",
-            "jätta"
+            "jätta",
+            "teha"
           ],
           "grammar": [
             "pusiuhendid"
@@ -84,9 +84,9 @@
             "jalakäijatega"
           ],
           "options": [
+            "jalakäijatega",
             "jalakäijatele",
             "jalakäijatest",
-            "jalakäijatega",
             "jalakäijatel"
           ],
           "grammar": [
@@ -111,8 +111,8 @@
           "options": [
             "selleks et",
             "niipea kui",
-            "juhul kui",
-            "kuigi"
+            "kuigi",
+            "juhul kui"
           ],
           "grammar": [
             "sidesonad"
@@ -128,9 +128,9 @@
             "ettepanekud"
           ],
           "options": [
-            "ettepanekud",
             "tagajärjed",
             "tunnistused",
+            "ettepanekud",
             "tulemused"
           ],
           "grammar": [],
@@ -145,8 +145,8 @@
             "arvesse"
           ],
           "options": [
-            "kinni",
             "arvesse",
+            "kinni",
             "kätte",
             "vastu"
           ],
@@ -171,8 +171,8 @@
           ],
           "options": [
             "kohustusi",
-            "nõudeid",
             "järeldusi",
+            "nõudeid",
             "kokkuleppeid"
           ],
           "grammar": [
@@ -225,7 +225,7 @@
     },
     {
       "id": "p4",
-      "text": "Liisi hinnangul tuleb rattateed hooldada sagedamini kui seni, sest praegu hooldatakse seda liiga {{g10}}. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Praegu tehakse suuremaid hooldustöid üksnes kord aastas suvise suurpuhastuse ajal. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte suruda kõigile {{g12}} ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
+      "text": "Liisi hinnangul hooldatakse rattateed praegu liiga {{g10}}. Sügisel kogunevad teele märjad lehed ja talvel võib libedus muuta sõidu ohtlikuks. Praegu tehakse suuremaid hooldustöid üksnes kord aastas suvise suurpuhastuse ajal. Linn soovib sõlmida hooldajaga lepingu, {{g11}} oleks täpselt kirjas, millal tuleb lumi koristada. Samas ei eeldata, et kõik elanikud loobuksid autost: mõnel inimesel on tervise või töö tõttu autot vaja. Projekti eesmärk on pakkuda senisest rohkem liikumisvõimalusi, mitte suruda kõigile {{g12}} ühesugust liikumisviisi. Kui lühikese teekonna saab läbida mugavalt ja ohutult ka jalgrattaga, on elanikul lihtsam teha oma vajadustele vastav valik.",
       "gaps": [
         {
           "id": "g10",
@@ -234,9 +234,9 @@
           ],
           "options": [
             "korrapäraselt",
-            "harva",
             "põhjalikult",
-            "hoolikalt"
+            "hoolikalt",
+            "harva"
           ],
           "grammar": [],
           "explanation": {
@@ -251,8 +251,8 @@
           ],
           "options": [
             "millest",
-            "millele",
             "milles",
+            "millele",
             "millega"
           ],
           "grammar": [
@@ -272,8 +272,8 @@
           "options": [
             "kokku",
             "välja",
-            "tagasi",
-            "peale"
+            "peale",
+            "tagasi"
           ],
           "grammar": [
             "pusiuhendid"

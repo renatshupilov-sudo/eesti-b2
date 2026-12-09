@@ -46,7 +46,7 @@
         },
         {
           "id": "x5",
-          "text": "Mõned elanikud pakkusid välja ka ühise töövahendite hooldamise päeva."
+          "text": "Kõige suurema nõudlusega seadmete ostmiseks kasutati liikmetelt kogutud kohustuslikku kuutasu."
         },
         {
           "id": "x6",
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x2",
           "explanation": {
-            "et": "Piirkondade vajaduste erinevus põhjendab, miks ei ole vaja igal pool sama süsteemi. Töövahendite hooldamise päeva kohta käiv lause ei selgita seda erinevust ega loo üheski lüngas vajalikku seost järgneva lausega.",
-            "ru": "Различие потребностей районов объясняет, почему не нужна единая система. Предложение о совместном дне обслуживания инструментов не объясняет это различие и ни в одном пропуске не создаёт нужной связи со следующим предложением."
+            "et": "Lause B toob näite, miks üks ja sama korraldus ei pruugi kõikjal sobida: piirkondade vajadused erinevad. Seejärel sõnastatakse kõigile sobiv ühine põhimõte. Lause E jääb üle, sest esimeses lõigus öeldakse, et liikmemaksu ei kehtestatud ja seadmeid ühiselt ei ostetud; kohustusliku kuutasuga seadmete ostmine on sellega vastuolus.",
+            "ru": "Предложение B показывает, почему одинаковая система не подходит всем: потребности районов различаются. Далее формулируется общий принцип. Предложение E лишнее: в первом абзаце сказано, что членские взносы не вводились и оборудование совместно не закупалось; покупка за обязательные ежемесячные взносы этому противоречит."
           }
         }
       ]

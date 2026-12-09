@@ -64,7 +64,7 @@
         },
         {
           "id": "x6",
-          "text": "Raamatukogu koostas samal ajal uue raamatute tellimise korra."
+          "text": "Kohvikus pakutakse teed ja küpsiseid, mida annetab kohalik pagariäri."
         },
         {
           "id": "x7",
@@ -84,8 +84,8 @@
           "id": "g1",
           "answer": "x2",
           "explanation": {
-            "et": "„Neil“ viitab lugejatele, kes olid kursuse lõpetanud, kuid kartsid rääkida. Raamatute tellimise kord ei selgita nende keelepraktika vajadust.",
-            "ru": "«Neil» относится к читателям, которые окончили курс, но боялись говорить. Новый порядок заказа книг не объясняет их потребность в языковой практике."
+            "et": "„Neil“ viitab lugejatele, kes olid kursuse lõpetanud, kuid kartsid rääkida. Lause tee ja küpsiste kohta ei selgita nende keelepraktika vajadust.",
+            "ru": "«Neil» относится к читателям, которые окончили курс, но боялись говорить. Предложение о чае и печенье не объясняет их потребность в языковой практике."
           }
         },
         {

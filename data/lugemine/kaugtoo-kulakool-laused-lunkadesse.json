@@ -72,7 +72,7 @@
         },
         {
           "id": "x8",
-          "text": "Volikogu tellis ülevaate valla kõigi koolide spordivõimalustest."
+          "text": "Volikogu liikmed olid algusest peale üksmeelselt kooli säilitamise poolt."
         },
         {
           "id": "x9",
@@ -84,8 +84,8 @@
           "id": "g1",
           "answer": "x3",
           "explanation": {
-            "et": "Lause toob välja sulgemisarutelu põhjuse: suured ülalpidamiskulud. Järgmise lause „siiski“ vastandab sellele direktori ettepaneku. Spordivõimaluste ülevaade ei selgita sulgemisküsimust ega direktori vastuseisu.",
-            "ru": "Предложение объясняет обсуждение закрытия высокими расходами. Далее «siiski» противопоставляет этому предложение директора. Обзор спортивных возможностей не объясняет ни вопрос закрытия, ни возражение директора."
+            "et": "Lause toob välja sulgemisarutelu põhjuse: suured ülalpidamiskulud. Järgmise lause „siiski“ vastandab sellele direktori ettepaneku. Lause volikogu üksmeelsest toetusest kooli säilitamisele on tekstiga vastuolus: volikogu arutas sulgemist.",
+            "ru": "Предложение объясняет обсуждение закрытия высокими расходами. Далее «siiski» противопоставляет этому предложение директора. Предложение о единодушной поддержке школы советом противоречит тексту: совет обсуждал закрытие."
           }
         },
         {

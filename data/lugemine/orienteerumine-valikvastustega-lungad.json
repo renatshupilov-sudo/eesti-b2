@@ -79,7 +79,7 @@
     },
     {
       "id": "p2",
-      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid kulgeb teekond sageli ringiga ja on seetõttu {{g4}}, kuid seal on lihtsam joosta ja seetõttu jõuab jooksja sageli kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad mõned lapsed pärast paari pereõhtut vähem vigu kui esimesel korral, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
+      "text": "Klubi treener Marju Kask {{g3}}, et orienteerumine arendab peale vastupidavuse ka mõtlemist. Jooksja peab pidevalt otsustama, kas joosta otse läbi metsa või mööda teid. Mööda teid kulgeb teekond tihti ringiga ja on seega {{g4}}, kuid seal on lihtsam joosta, mistõttu jõuab jooksja mõnikord kiiremini kohale. Kuna otsustamine on sama tähtis kui kiirus, sobib see ala ka neile, kes kiiresti joosta ei jaksa. Treeneri sõnul teevad mõned lapsed pärast paari pereõhtut vähem vigu kui esimesel korral, sest nad {{g5}} kaarti hoolikamalt ega kiirusta.",
       "gaps": [
         {
           "id": "g3",

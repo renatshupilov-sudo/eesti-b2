@@ -38,7 +38,7 @@
         },
         {
           "id": "x3",
-          "text": "Kooli spordisaali kasutusgraafik pandi üles ka kooli veebilehele."
+          "text": "Mõned lapsevanemad soovisid, et koolis pakutaks ka tasulist lisatoitu."
         },
         {
           "id": "x4",
@@ -126,8 +126,8 @@
           "id": "g8",
           "answer": "x8",
           "explanation": {
-            "et": "„Sama oluline“ seob õpilaste kaasamise eelmises lauses nimetatud tulemusega. Spordisaali graafiku lause jääb üle, sest tekst käsitleb söökla tööd ja ükski lünk ei seo seda spordisaaliga.",
-            "ru": "«Sama oluline» связывает участие учеников с указанным ранее результатом. Предложение о расписании спортзала лишнее: ни один пропуск не связывает его с работой столовой."
+            "et": "„Sama oluline“ seob lause eelmises lauses kirjeldatud mõõdetava tulemusega (vähem toidujäätmeid). Üle jääb C: lapsevanemaid ega tasulist lisatoitu tekstis mujal ei mainita ning ükski lünk ei jätka seda mõtet.",
+            "ru": "«Sama oluline» связывает предложение с измеримым результатом из предыдущего (меньше отходов). Лишнее — C: родители и платное дополнительное питание в тексте больше не упоминаются."
           }
         }
       ]

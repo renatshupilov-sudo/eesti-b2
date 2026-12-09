@@ -40,8 +40,8 @@
           ],
           "options": [
             "sooritada",
-            "korraldada",
             "läbida",
+            "korraldada",
             "võita"
           ],
           "explanation": {
@@ -109,8 +109,8 @@
           ],
           "options": [
             "kasvas",
-            "tuli",
             "kulus",
+            "tuli",
             "möödus"
           ],
           "explanation": {
@@ -129,8 +129,8 @@
             "jääks"
           ],
           "options": [
-            "seisaks",
             "jääks",
+            "seisaks",
             "pääseks",
             "saaks"
           ],
@@ -150,8 +150,8 @@
             "suletud"
           ],
           "options": [
-            "suletud",
             "ehitatud",
+            "suletud",
             "valgustatud",
             "puhastatud"
           ],
@@ -169,7 +169,7 @@
     },
     {
       "id": "p3",
-      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}. Kõigile abilistele korraldati enne võistlust lühike koolitus, kus selgitati, kuidas kelle poole abi saamiseks pöörduda, kui mõni jooksja peaks end rajal halvasti tundma.",
+      "text": "Suurim probleem oli siiski vabatahtlike {{g7}}. Rajal oli vaja vähemalt sada abilist, kes {{g8}} joogipunktides vett ja juhataksid jooksjaid õigesse suunda. Lõpuks tuli appi kohalik gümnaasium, mille õpilased said vabatahtliku töö eest koolis {{g9}}. Kõigile abilistele korraldati enne võistlust lühike koolitus, kus selgitati, kelle poole abi saamiseks pöörduda, kui mõni jooksja peaks end rajal halvasti tundma.",
       "gaps": [
         {
           "id": "g7",
@@ -179,8 +179,8 @@
           "options": [
             "palkamine",
             "kaotamine",
-            "tasustamine",
-            "leidmine"
+            "leidmine",
+            "tasustamine"
           ],
           "explanation": {
             "et": "Järgmised laused räägivad, kui palju abilisi oli vaja ja kust nad lõpuks leiti (appi tuli gümnaasium): probleem oli abiliste leidmine. Palkamisest, tasust või kaotamisest tekstis juttu ei ole.",
@@ -200,8 +200,8 @@
           "options": [
             "koguksid",
             "kuivataksid",
-            "jagaksid",
-            "peidaksid"
+            "peidaksid",
+            "jagaksid"
           ],
           "explanation": {
             "et": "Joogipunktides jagatakse jooksjatele vett. Koguksid, kuivataksid ja peidaksid ei kirjelda vee andmist jooksjatele.",
@@ -220,9 +220,9 @@
           ],
           "options": [
             "karistust",
-            "tunnustust",
             "hoiatust",
-            "keeldu"
+            "keeldu",
+            "tunnustust"
           ],
           "explanation": {
             "et": "Vabatahtlikku tööd tunnustatakse; karistus, hoiatus ja keeld oleksid hea teo eest loogikavastased.",
@@ -246,9 +246,9 @@
             "kogunes"
           ],
           "options": [
-            "kogunes",
             "lahkus",
             "eraldus",
+            "kogunes",
             "kaotas"
           ],
           "explanation": {
@@ -267,10 +267,10 @@
             "õhkkonda"
           ],
           "options": [
+            "õhkkonda",
             "tõusu",
             "vigastust",
-            "lõppu",
-            "õhkkonda"
+            "lõppu"
           ],
           "explanation": {
             "et": "Sõbralik õhkkond on ürituse meeleolu, mida osalejad kiidavad. Sõbralik tõus, vigastus või lõpp ei ole loomulikud ühendid.",
@@ -289,8 +289,8 @@
           ],
           "options": [
             "kahetsenud",
-            "lõpetanud",
             "kinnitanud",
+            "lõpetanud",
             "keelanud"
           ],
           "explanation": {

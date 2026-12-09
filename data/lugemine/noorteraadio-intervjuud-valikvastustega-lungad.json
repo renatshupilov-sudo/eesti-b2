@@ -223,14 +223,14 @@
             "valik"
           ],
           "options": [
-            "loetelu",
+            "järeldus",
             "kokkuvõte",
             "kirjeldus",
             "valik"
           ],
           "explanation": {
-            "et": "Põhjendatud valik tähendab otsust, millised teemad võtta saatesse. Loetelu, kokkuvõte ja kirjeldus ei väljenda iseenesest teemade väljavalimist.",
-            "ru": "Põhjendatud valik — обоснованный выбор тем для передачи. Перечень, резюме и описание сами по себе не обозначают отбор тем."
+            "et": "Põhjendatud valik tähendab otsust, millised teemad saatesse võtta; järgmine osa („jätta vähem olulised küsimused järgmiseks korraks“) näitab, et teemasid valiti välja. Järeldus, kokkuvõte ja kirjeldus ei väljenda teemade väljavalimist.",
+            "ru": "Põhjendatud valik — обоснованный выбор тем для передачи; продолжение («оставить менее важные вопросы на следующий раз») показывает, что темы отбирали. Järeldus (вывод), kokkuvõte (резюме) и kirjeldus (описание) не обозначают отбор тем."
           },
           "references": [
             {

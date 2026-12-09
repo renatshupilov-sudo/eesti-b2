@@ -7,8 +7,8 @@
     "ru": "Почему люди работают бесплатно?"
   },
   "instruction": {
-    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud näitliku õppetekstiga, mitte ametliku eksamiülesandega.",
-    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это иллюстративный учебный текст, созданный ИИ, а не официальное экзаменационное задание."
+    "et": "Loe teksti. Vali igasse lünka (1–8) sobiv lause (A–I). Üks lause jääb üle. Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga; inimesed, asutused ja sündmused on fiktiivsed.",
+    "ru": "Прочитайте текст. Выберите для каждого пропуска (1–8) подходящее предложение (A–I). Одно предложение лишнее. Это вымышленный учебный текст, созданный ИИ; люди, учреждения и события вымышлены."
   },
   "skill": "lugemine",
   "topic": "riik-ja-uhiskond",
@@ -22,7 +22,7 @@
         "Vabatahtlikel võib olla tegutsemiseks mitu põhjust. {{g2}} Noorte puhul lisandub sageli veel üks põhjus: soov saada töökogemust, mida saab hiljem CV-sse kirjutada. Selline kogemus võib tööandjale näidata algatusvõimet ja meeskonnatöö oskust. Mõni tuleb vabatahtlikuks ka selleks, et leida uusi tuttavaid või proovida midagi, millega igapäevatöös kokku ei puutu.",
         "Vabatahtlik töö ei ole siiski ainult ühepoolne andmine. {{g3}} Regulaarne vabatahtlik tegevus võib pakkuda võimalust teistega kohtuda ja üksildust vähendada. {{g4}} Vabatahtlik töö annab neile põhjuse kodust välja minna ja tunda end taas vajalikuna.",
         "Organisatsioonide jaoks ei ole vabatahtlike kaasamine aga sugugi tasuta. {{g5}} Kui uus abiline jäetakse esimestel nädalatel omapäi, võib tal motivatsioon kaduda ning ta ei pruugi enam tagasi tulla. Seetõttu on paljud ühingud määranud vabatahtlike koordinaatori, kelle ülesanne on uusi inimesi juhendada ja nendega ühendust hoida. Hea koordinaator teab, milliseid ülesandeid keegi teha tahab, ja oskab õigel ajal tänada.",
-        "Üks võimalus on lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
+        "Kõik ei saa siiski pühenduda pikaajaliselt. Neile sobib lühiajaline ehk episoodiline vabatahtlik töö. {{g6}} Selline paindlikkus sobib hästi inimestele, kelle töö- ja pereelu on kiire. {{g7}} Mõned ühingud on seepärast loonud veebikeskkonna, kus vabatahtlikud saavad ise endale sobivaid ülesandeid valida.",
         "Vabatahtlikku tööd korraldavate organisatsioonide esindajad loodavad, et riik ja omavalitsused hakkavad seda rohkem väärtustama. {{g8}} Vabatahtlikud saavad avalikke teenuseid täiendada, kuid nende panus ei asenda asutuste vastutust."
       ],
       "sentences": [
@@ -48,7 +48,7 @@
         },
         {
           "id": "x6",
-          "text": "Ühingu aastaaruandes kirjeldatakse ka juhatuse liikmete tööülesandeid."
+          "text": "Sellise kohustusliku praktika läbimist nõutakse kõigilt sama eriala üliõpilastelt."
         },
         {
           "id": "x7",

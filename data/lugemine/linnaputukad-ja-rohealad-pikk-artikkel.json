@@ -22,7 +22,7 @@
       "Suve alguseks oli kogutud andmeid 28 vaatluskoha kohta. Väikesel haljasalal spordihoone kõrval märgati ühe vaatluskorra jooksul rohkem õisi külastavaid putukaid kui mõnes suuremas pargis. Seal kasvasid eri ajal õitsevad taimed. Helen hoiatas, et sellest ei tohi järeldada, nagu oleks väike roheala alati suurest parem. Tulemusi mõjutavad taimede koosseis, ilm ja ümbruskonnas leiduvad elupaigad. Seetõttu otsustati samu kohti eri nädalatel uuesti jälgida. Kordusvaatlused pidid aitama eristada püsivamaid erinevusi olukordadest, kus putukaid oli rohkem näiteks soodsa ilma tõttu.",
       "Andmete põhjal pakkus haljastusspetsialist Rasmus Põld välja võimaluse muuta mõne muruala hooldust. Esialgu kaalus ta kogu valitud ala niitmise lõpetamist, kuid elanikud juhtisid tähelepanu oma vajadustele. Mõne roheala kaudu kulgesid harjumuspärased liikumisteed ning laste mängimiseks vajati madala muruga kohti. Seepärast jäeti kõrgema taimestikuga osad sinna, kus need igapäevast liikumist ei takista. Nende vahele kavandati niidetud rajad. Nii sai võrrelda hooldusviise, ilma et elanikud pidanuks loobuma olulistest tegevustest. Esialgu ei kavandatud muudatusi kõigil linna rohealadel.",
       "Katse käigus ilmnes, et üksnes putukate külastuste arv ei anna piisavalt teavet taimede kohta. Loodusringi liige Merle Oja märkas, et mõnel alal kogunes suur osa putukatest ühe taimeliigi õitele. Kui õitsemine lõppes, vähenes seal külastuste arv. Teises kohas, kus taimed õitsesid üksteise järel, püsis toiduvalik kauem mitmekesine. Seetõttu täiendati vaatluslehte: edaspidi tuli märkida, millised taimed parajasti õitsevad. Merle hinnangul ei peaks haljastuse edukust hindama ainult ühe suvepäeva õite põhjal, vaid arvestama toidu kättesaadavust kogu aktiivse hooaja vältel.",
-      "Sügisel tutvustas loodusring tulemusi avalikul kohtumisel. Mõned kuulajad soovisid teada, kui palju putukate arv linnas kasvas. Helen selgitas, et kogutud andmed sellist hinnangut ei võimalda. Osalejad registreerisid õite külastusi, mitte üksikuid putukaid: sama kimalane võis jõuda mitmele õiele. Pealegi polnud vaatluskohtade valik juhuslik ega hõlmanud kogu linna. Kasvuprotsendi asemel avaldati tööjuhend ja tulemused koos piirangute kirjeldusega. Nii sai aru, mida projekt tegelikult mõõtis ning milliste küsimuste uurimiseks oleks vaja teistsugust meetodit.",
+      "Sügisel tutvustas loodusring tulemusi avalikul kohtumisel. Mõned kuulajad soovisid teada, kui palju putukate arv linnas kasvas. Helen selgitas, et kogutud andmed sellist hinnangut ei võimalda. Osalejad registreerisid õite külastusi, mitte üksikuid putukaid: sama kimalane võis jõuda mitmele õiele. Pealegi polnud vaatluskohtade valik juhuslik ega hõlmanud kogu linna. Kasvuprotsendi asemel avaldati tööjuhend ja tulemused koos piirangute kirjeldusega. Nii said teised loodushuvilised aru, mida projekt tegelikult mõõtis ning milliste küsimuste uurimiseks oleks vaja teistsugust meetodit.",
       "Järgmisel kevadel soovib loodusring kaasata inimesi, kes pole varem loodust süstemaatiliselt jälginud. Õppekäikudel harjutatakse putukarühmade eristamist ja vaatluslehe täitmist. Heleni arvates on oluline, et elanik õpiks oma ümbrust tähelepanelikumalt vaatama ja oskaks esitada põhjendatud küsimusi. Samal ajal peab linn hooldusviise edasi võrdlema, sest ühe hooaja kogemusest ei piisa pikaajalisteks otsusteks. Projekt võiks teistele linnadele olla eeskujuks eelkõige selles, kuidas väikesi praktilisi muudatusi uurida, mitte selles, et kõik peaksid valima ühesuguse haljastuslahenduse."
     ]
   },
@@ -87,7 +87,7 @@
         },
         {
           "id": "c",
-          "text": "Et eristada püsivamaid erinevusi ajutistest kõikumistest."
+          "text": "Et teha vahet pikemaajalistel ja juhuslikel muutustel."
         }
       ],
       "correct": "c",
@@ -167,7 +167,7 @@
     },
     {
       "id": "q7",
-      "prompt": "Millist eeskuju võiks projekt Heleni hinnangul teistele linnadele pakkuda?",
+      "prompt": "Millist eeskuju võiks projekt teksti järgi teistele linnadele pakkuda?",
       "options": [
         {
           "id": "a",
