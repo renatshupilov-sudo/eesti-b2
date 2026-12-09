@@ -1,0 +1,220 @@
+{
+  "id": "b2-dialoog-katseaeg",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kas katseajal võib lahkuda?",
+    "ru": "Можно ли уйти на испытательном сроке?"
+  },
+  "instruction": {
+    "et": "Kuula kahe sõbra vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Jaani selgitused on harjutuse sisu, mitte juriidiline nõuanne.",
+    "ru": "Прослушайте разговор двух друзей. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Объяснения Яана — содержание упражнения, а не юридическая консультация."
+  },
+  "skill": "kuulamine",
+  "topic": "oigused-ja-kohustused",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-katseaeg.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Olga",
+      "B": "Jaan"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Jaan, sa töötad ju personaliosakonnas. Kas ma võiksin sinult nõu küsida?"
+      },
+      {
+        "speaker": "B",
+        "text": "Muidugi. Mis juhtus?"
+      },
+      {
+        "speaker": "A",
+        "text": "Alustasin kuu aega tagasi uues kohas, aga see töö pole üldse see, mida mulle töövestlusel lubati. Räägiti kontoritööst, aga pool päeva pean laos kaste tõstma. Tahaksin ära minna, aga kardan, et pean siis veel terve kuu seal olema."
+      },
+      {
+        "speaker": "B",
+        "text": "Kas sul on katseaeg?"
+      },
+      {
+        "speaker": "A",
+        "text": "Jah, lepingus on kirjas neli kuud."
+      },
+      {
+        "speaker": "B",
+        "text": "See teeb asja lihtsamaks. Katseajal pead lepingu ülesütlemisest ette teatama vähemalt viisteist kalendripäeva. Pärast katseaega peab töötaja tähtajatu lepingu ülesütlemisest teatama vähemalt kolmkümmend kalendripäeva ette."
+      },
+      {
+        "speaker": "A",
+        "text": "Kas ma pean ka põhjust ütlema?"
+      },
+      {
+        "speaker": "B",
+        "text": "Katseajal ei pea töötaja lepingu ülesütlemist põhjendama. Avalduse peaksid aga esitama kirjalikult või e-kirjaga, et sul jääks tõend alles. Suulisest jutust ei piisa."
+      },
+      {
+        "speaker": "A",
+        "text": "Ja kas mulle makstakse nende viieteistkümne päeva eest palka?"
+      },
+      {
+        "speaker": "B",
+        "text": "Loomulikult, see on tavaline tööaeg. Kasutamata ja aegumata põhipuhkuse peab tööandja aga lepingu lõppemisel rahas hüvitama."
+      },
+      {
+        "speaker": "A",
+        "text": "Hea teada. Aga kas mul ei tasuks enne ülemusega rääkida? Võib-olla ta ei teagi, et mind lattu saadetakse."
+      },
+      {
+        "speaker": "B",
+        "text": "See on hea mõte. Kui ta lubab olukorra parandada, võid jääda. Kui mitte, oled vähemalt proovinud."
+      },
+      {
+        "speaker": "A",
+        "text": "Nii ma teengi. Räägin homme temaga ja siis otsustan."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "acf0c5b66f12adb42b22bcfedf8c43b1b3436e20a1441c6d5c142da6bbba8114",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "dd1784cfac078fab634e61e492c549cc05aa588f9a5715ff4460c0961242cdd9",
+    "configSha256": "3e2a8272df45f619fd0480d3fd304b4becbf8db6b949a472ebfbb2334c35e275",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "dd1784cfac078fab634e61e492c549cc05aa588f9a5715ff4460c0961242cdd9"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks tahab Olga töölt lahkuda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Palk on lubatust väiksem."
+        },
+        {
+          "id": "b",
+          "text": "Tööülesanded erinevad lubatust."
+        },
+        {
+          "id": "c",
+          "text": "Tööpäevad on oodatust palju pikemad."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Olgale lubati kontoritööd, aga pool päeva peab ta laos kaste tõstma. Sellest, et palk oleks lubatust väiksem või tööpäevad pikemad, ta ei räägi.",
+        "ru": "Ольге обещали офисную работу, а полдня ей приходится таскать коробки на складе. О том, что зарплата меньше обещанной или рабочий день длиннее, она не говорит."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mitu päeva ette peab Olga Jaani sõnul katseajal lahkumisest vähemalt teatama?",
+      "options": [
+        {
+          "id": "a",
+          "text": "15 kalendripäeva."
+        },
+        {
+          "id": "b",
+          "text": "30 kalendripäeva."
+        },
+        {
+          "id": "c",
+          "text": "7 kalendripäeva."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Jaani sõnul tuleb katseajal lepingu ülesütlemisest ette teatada vähemalt viisteist kalendripäeva. Kolmkümmend kalendripäeva kehtib pärast katseaega ja seitsmest päevast juttu ei ole.",
+        "ru": "По словам Яана, на испытательном сроке о расторжении договора нужно предупредить минимум за пятнадцать календарных дней. Тридцать календарных дней действуют после испытательного срока, а о семи днях речи нет."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Kuidas soovitab Jaan lahkumisest teatada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kirjalikult, näiteks e-kirjaga."
+        },
+        {
+          "id": "b",
+          "text": "Suuliselt otse oma ülemusele."
+        },
+        {
+          "id": "c",
+          "text": "Põhjendusega personaliosakonnale."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Jaan soovitab esitada avalduse kirjalikult või e-kirjaga, et tõend jääks alles; suulisest jutust ei piisa. Põhjendama ei pea töötaja ülesütlemist katseajal Jaani sõnul üldse.",
+        "ru": "Яан советует подать заявление письменно или по электронной почте, чтобы осталось подтверждение; устного разговора недостаточно. Обосновывать расторжение на испытательном сроке работнику, по словам Яана, не нужно."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Mida ütleb Jaan kasutamata puhkuse kohta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "See läheb lahkumisel lihtsalt kaotsi."
+        },
+        {
+          "id": "b",
+          "text": "Tööandja hüvitab selle rahas."
+        },
+        {
+          "id": "c",
+          "text": "Selle saab uude töökohta kaasa viia."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Jaani sõnul hüvitab tööandja kasutamata ja aegumata põhipuhkuse lepingu lõppemisel rahas. Seega see kaotsi ei lähe; uude töökohta kaasaviimisest juttu ei ole.",
+        "ru": "По словам Яана, неиспользованный и неистёкший основной отпуск работодатель при прекращении договора компенсирует деньгами. Значит, он не пропадает; о переносе на новое место работы речи нет."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida Olga kavatseb teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lahkuda kohe järgmisel päeval."
+        },
+        {
+          "id": "b",
+          "text": "Oodata rahulikult katseaja lõpuni."
+        },
+        {
+          "id": "c",
+          "text": "Rääkida enne otsust ülemusega."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Olga räägib homme ülemusega ja otsustab alles siis. Kohe lahkuda ta ei kavatse ja katseaja lõpuni ootamisest ta ei räägi.",
+        "ru": "Ольга завтра поговорит с начальником и только потом решит. Уходить сразу она не собирается, а об ожидании конца испытательного срока не говорит."
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "id": "b2-luhitekstid-teenused",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Lühitekstid teenustest",
+    "ru": "Короткие тексты об услугах"
+  },
+  "instruction": {
+    "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте пять коротких фрагментов. Для каждого фрагмента выберите один правильный ответ. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "teenused",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-luhitekstid-teenused.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Kalev",
+      "B": "Mari",
+      "C": "Albert",
+      "D": "Vesta"
+    },
+    "speakerNames": {
+      "A": "Teadustaja",
+      "B": "Klient",
+      "C": "Teade",
+      "D": "Teenindaja"
+    },
+    "script": [
+      {
+        "speaker": "A",
+        "text": "Esimene tekst."
+      },
+      {
+        "speaker": "C",
+        "text": "Tere! Teie pakk on jõudnud kaubakeskuse pakiautomaati. Pakk ootab teid seal seitse päeva. Kui te pakki selle aja jooksul ära ei too, saadetakse see tagasi saatjale."
+      },
+      {
+        "speaker": "A",
+        "text": "Teine tekst."
+      },
+      {
+        "speaker": "C",
+        "text": "Hea klient! Kolmapäeva öösel vastu neljapäeva kella ühest viieni teeme võrgus hooldustöid. Sel ajal võivad internet ja teleteenus katkeda. Teil ei ole vaja midagi teha, ühendus taastub ise. Vabandame ebamugavuste pärast."
+      },
+      {
+        "speaker": "A",
+        "text": "Kolmas tekst."
+      },
+      {
+        "speaker": "D",
+        "text": "Tere, siin hambakliinik. Tuletan meelde, et teil on homme kell kümme aeg hambaarsti juures. Kui te ei saa tulla, palun andke meile vähemalt päev ette teada, muidu peame ärajäänud visiidi eest arve esitama."
+      },
+      {
+        "speaker": "A",
+        "text": "Neljas tekst."
+      },
+      {
+        "speaker": "C",
+        "text": "Teie pangakaart aegub järgmise kuu lõpus. Uus kaart saadetakse teile postiga. Vana kaarti võite kasutada seni, kuni olete uue kätte saanud ja selle aktiveerinud. Pärast seda lõigake vana kaart pooleks."
+      },
+      {
+        "speaker": "A",
+        "text": "Viies tekst."
+      },
+      {
+        "speaker": "B",
+        "text": "Tere! Kas ma saaksin homseks juuksuri juurde aja?"
+      },
+      {
+        "speaker": "D",
+        "text": "Homme on kahjuks kõik ajad täis, aga reedel kell kolm on vaba. Kui soovite, võin teid ka homse päeva ootenimekirja panna. Kui keegi oma aja tühistab, helistame teile."
+      },
+      {
+        "speaker": "B",
+        "text": "Pange mind siis ootenimekirja, aga reedese aja võtan igaks juhuks ka."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "0f8b46f3cca5425e0eecd68bd4ae1d1543bd65d52d659d7e8781d33d84b1af62",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "ab962c1525a59b714707454f17e7ce78d6fdcdfb43a36f3d268b7ac3aee735ee",
+    "configSha256": "85d2193401117bfbe530c3810f28db853decfd752bfc893ee64cafba7537a6e9",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "ab962c1525a59b714707454f17e7ce78d6fdcdfb43a36f3d268b7ac3aee735ee"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Mis juhtub, kui pakki nädala jooksul ära ei tooda?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saatja saab paki hiljem tagasi."
+        },
+        {
+          "id": "b",
+          "text": "Paki eest tuleb lisatasu maksta."
+        },
+        {
+          "id": "c",
+          "text": "Pakk viiakse lähimasse postkontorisse."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Teate järgi saadetakse pakk tagasi saatjale, kui seda seitsme päeva jooksul ära ei tooda. Lisatasust ega postkontorist juttu ei ole.",
+        "ru": "По сообщению посылку отправят обратно отправителю, если её не заберут в течение семи дней. О доплате или почтовом отделении речи нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida peavad kliendid hooldustööde tõttu tegema?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Nad peavad ruuteri taaskäivitama."
+        },
+        {
+          "id": "b",
+          "text": "Nad peavad pärast tööde lõppu ise ühenduse taastama."
+        },
+        {
+          "id": "c",
+          "text": "Nad ei pea midagi ette võtma."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Teate järgi ei pea klient midagi tegema, sest ühendus taastub ise. Ruuterit taaskäivitada ega ühendust ise taastada vaja ei ole.",
+        "ru": "По сообщению клиенту ничего делать не нужно, связь восстановится сама. Перезагружать роутер или самому восстанавливать связь не требуется."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis juhtub kliiniku teate järgi, kui patsient jätab tulemata ega teata sellest õigeaegselt?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Visiidi eest tuleb ikkagi maksta."
+        },
+        {
+          "id": "b",
+          "text": "Kliinikusse ei saa enam aega."
+        },
+        {
+          "id": "c",
+          "text": "Uut aega tuleb oodata mitu kuud."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kliinik palub teatada vähemalt päev ette, muidu esitab ta ärajäänud visiidi eest arve. Sellest, et uut aega ei saa või et seda tuleb kaua oodata, juttu ei ole.",
+        "ru": "Клиника просит сообщить минимум за день, иначе выставит счёт за пропущенный визит. О том, что новую запись не дадут или её придётся долго ждать, речи нет."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Millal tuleb vana pangakaart hävitada?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Kohe pärast selle teate saamist."
+        },
+        {
+          "id": "b",
+          "text": "Kui uus kaart on aktiveeritud."
+        },
+        {
+          "id": "c",
+          "text": "Järgmise kuu esimesel päeval."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Teate järgi võib vana kaarti kasutada, kuni uus on kätte saadud ja aktiveeritud. Seejärel tuleb vana kaart pooleks lõigata. Kohe pärast teadet ega järgmise kuu alguses seda teha ei paluta.",
+        "ru": "По сообщению старой картой можно пользоваться, пока новая не получена и не активирована. После этого старую карту нужно разрезать пополам. Делать это сразу после сообщения или в начале следующего месяца не просят."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida klient lõpuks teeb?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Võtab reedese aja ja laseb end ootenimekirja panna."
+        },
+        {
+          "id": "b",
+          "text": "Läheb homme hoopis teise juuksurisse."
+        },
+        {
+          "id": "c",
+          "text": "Loobub reedesest ajast."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Klient palub end panna homse päeva ootenimekirja ja võtab igaks juhuks ka reedese aja. Teisest juuksurist ta ei räägi ja reedesest ajast ei loobu.",
+        "ru": "Клиент просит записать его в лист ожидания на завтра и на всякий случай записывается на пятницу. О другой парикмахерской он не говорит и от пятницы не отказывается."
+      }
+    }
+  ]
+}
