@@ -1,6 +1,6 @@
 {
   "id": "teenused-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: teenused ja asjaajamine",
@@ -42,9 +42,9 @@
           ],
           "options": [
             "veenduma",
-            "teavitama",
             "lähtuma",
-            "loobuma"
+            "loobuma",
+            "teavitama"
           ],
           "explanation": {
             "et": "Kedagi millestki teavitama – kellelegi teavet edastama. Veenduma seostub seesütlevaga (milles), lähtuma ja loobuma seestütlevaga (millest); need verbid ei väljenda kliendile teabe andmist.",
@@ -71,9 +71,9 @@
             "selgitada"
           ],
           "options": [
+            "selgitada",
             "vahetada",
             "kuulutada",
-            "selgitada",
             "maksta"
           ],
           "explanation": {
@@ -101,8 +101,8 @@
             "tasuks"
           ],
           "options": [
-            "tasuks",
             "esitaks",
+            "tasuks",
             "koostaks",
             "väljastaks"
           ],
@@ -133,8 +133,8 @@
           "options": [
             "järgida",
             "taastada",
-            "kehtestada",
-            "pikendada"
+            "pikendada",
+            "kehtestada"
           ],
           "explanation": {
             "et": "Tähtaega pikendama – andma töö lõpetamiseks rohkem aega. Tähtaega järgima – sellest kinni pidama; taastama – varasemat olukorda tagasi tooma; kehtestama – uut tähtaega määrama. Siin soovitakse olemasolevat tähtaega nädala võrra edasi nihutada.",
@@ -150,7 +150,7 @@
     },
     {
       "id": "i5",
-      "text": "Kuna pooled ei jõudnud hinna suhtes kokkuleppele, leppisid nad kokku uue kohtumise, et läbirääkimisi {{g5}} ja leida mõlemale sobiv lahendus.",
+      "text": "Kuna pooled ei jõudnud hinna suhtes kokkuleppele, määrasid nad järgmise kohtumise aja, et läbirääkimisi {{g5}} ja leida mõlemale sobiv lahendus.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -161,14 +161,14 @@
             "jätkata"
           ],
           "options": [
-            "katkestada",
             "jätkata",
+            "katkestada",
             "lõpetada",
             "peatada"
           ],
           "explanation": {
-            "et": "Uuel kohtumisel soovitakse kokkuleppe otsimist jätkata. Katkestama, lõpetama ja peatama tähendavad tegevuse seisma jätmist, mitte selle edasiviimist.",
-            "ru": "Läbirääkimisi jätkama — продолжить переговоры. Katkestama, lõpetama и peatama означают прервать, закончить или приостановить процесс."
+            "et": "Läbirääkimisi jätkama – pooleliolevate läbirääkimistega edasi minema. Katkestamine ja peatamine tähendavad pausi, lõpetamine aga tegevuse lõppu. Uue kohtumise eesmärk on siin lahenduse otsimise jätkamine.",
+            "ru": "Läbirääkimisi jätkama — продолжить переговоры. Katkestama и peatama обозначают перерыв, lõpetama — завершение. Здесь новая встреча нужна для дальнейшего поиска решения."
           },
           "references": [
             {
@@ -193,12 +193,12 @@
           "options": [
             "taotluse",
             "avalduse",
-            "tellimuse",
-            "vastuse"
+            "vastuse",
+            "tellimuse"
           ],
           "explanation": {
-            "et": "Kaebusele antakse vastus: klient saab teada, kuidas ettevõte tema pöördumist käsitleb. Taotlus ja avaldus on pöördumise vormid ning tellimus on ostusoov.",
-            "ru": "На жалобу дают ответ — vastus. Taotlus и avaldus — формы обращения, tellimus — заказ; здесь клиент ожидает реакцию компании."
+            "et": "Teenindaja annab kliendile kirjaliku vastuse tema kaebusele. Taotlus ja avaldus on pöördumise vormid ning tellimus on ostusoov. Vastuse on selles lauses omastavas käändes täissihitis.",
+            "ru": "Сотрудник даёт клиенту письменный ответ на жалобу. Taotlus и avaldus — формы обращения, tellimus — заказ. Vastuse здесь полный объект в генитиве."
           },
           "references": [
             {
@@ -221,10 +221,10 @@
             "uuendada"
           ],
           "options": [
-            "uuendada",
             "säilitada",
             "kustutada",
-            "varjata"
+            "varjata",
+            "uuendada"
           ],
           "explanation": {
             "et": "Andmeid uuendama – vanad andmed ajakohastega asendama. Uuele aadressile teadete saatmiseks ei piisa andmete säilitamisest; kustutamine või varjamine ei anna süsteemile uut aadressi.",
@@ -311,14 +311,14 @@
             "sisse"
           ],
           "options": [
-            "sisse",
             "peale",
+            "sisse",
             "asemele",
             "kõrvale"
           ],
           "explanation": {
-            "et": "Hinna sisse kuuluma tähendab, et teenuse eest ei tule eraldi maksta. Peale, asemele ja kõrvale ei väljenda hinna sees olemist.",
-            "ru": "Hinna sisse kuuluma — входить в стоимость. Peale, asemele и kõrvale не выражают включение в уже согласованную цену."
+            "et": "Hinna sisse kuuluma – olema juba kokkulepitud hinnaga kaetud. Peale viitaks lisale, asemele asendusele ja kõrvale millelegi eraldi seisvale. Siin ei küsita lisatasu.",
+            "ru": "Hinna sisse kuuluma — входить в стоимость. Peale обозначало бы добавление, asemele — замену, kõrvale — отдельное положение. Здесь доплата не взимается."
           },
           "references": [
             {
@@ -341,9 +341,9 @@
             "öelda"
           ],
           "options": [
+            "öelda",
             "võtta",
             "panna",
-            "öelda",
             "seada"
           ],
           "explanation": {
@@ -377,8 +377,8 @@
             "maksta"
           ],
           "explanation": {
-            "et": "Raha või tasu tagasi maksma – saadud summa maksjale tagastama. Tagasi nõudma – summa tagastamist nõudma; tagasi lükkama – keelduma; tagasi võtma – midagi endale tagasi võtma.",
-            "ru": "Tasu tagasi maksma — вернуть уплаченную сумму. Tagasi nõudma — потребовать возврата, tagasi lükkama — отклонить, tagasi võtma — забрать обратно."
+            "et": "Tasu tagasi maksma – saadud summa maksjale tagastama. Tagasi nõudma tähendab tagasimaksmise nõudmist; tagasi lükkama keeldumist; tagasi võtma millegi endale tagasi võtmist või varasema avalduse tühistamist. Ettevõte tagastab siin kliendile raha.",
+            "ru": "Tasu tagasi maksma — вернуть уплаченную сумму. Tagasi nõudma — потребовать возврата, tagasi lükkama — отклонить, tagasi võtma — забрать назад или отозвать. Здесь компания возвращает деньги клиенту."
           },
           "references": [
             {
