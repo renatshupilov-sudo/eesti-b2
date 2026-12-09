@@ -7,8 +7,8 @@
     "ru": "Формы des, mata и maks"
   },
   "instruction": {
-    "et": "Vali tegusõnavorm, mis väljendab sulgudes nimetatud tähendust. Kolmes viimases ülesandes vali lause, milles des-tarindi ja pealause tegija on sama ning pealauses nimetatud. See on grammatika treening, mitte ametlik eksamiülesanne.",
-    "ru": "Выберите глагольную форму, передающую указанное в скобках значение. В трёх последних заданиях выберите предложение, в котором исполнитель действия des-оборота совпадает с явно названным исполнителем главного предложения. Это тренировка грамматики, а не официальное экзаменационное задание."
+    "et": "Vali tegusõnavorm, mis sobib lause tähendusega (aeg või viis, tegemata tegevus või eesmärk). Kolmes viimases ülesandes vali lause, milles des-tarindi ja pealause tegija on sama ning pealauses nimetatud. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Выберите глагольную форму, подходящую по смыслу предложения (время или способ, невыполненное действие или цель). В трёх последних заданиях выберите предложение, в котором исполнитель действия des-оборота совпадает с явно названным исполнителем главного предложения. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "haridus",
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "{{g9}} kõigile õpilastele võrdset juurdepääsu õppematerjalidele kavatseb kool avada tasuta digikeskkonna.",
+      "text": "{{g9}} kõigile õpilastele võrdse juurdepääsu õppematerjalidele kavatseb kool avada tasuta digikeskkonna.",
       "grammar": [
         "des-mata-maks"
       ],

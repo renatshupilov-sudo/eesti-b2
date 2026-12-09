@@ -7,8 +7,8 @@
     "ru": "Косвенное наклонение: передача чужих слов"
   },
   "instruction": {
-    "et": "Loe olukorra kirjeldust ning vali nõutud kõneviisi ja ajavormi sobiv vorm. Kaudse kõneviisiga saab vahendada teise inimese väidet, ilma et kõneleja peaks seda ise kinnitama. See on grammatika treening, mitte ametlik eksamiülesanne.",
-    "ru": "Прочитайте описание ситуации и выберите форму нужного наклонения и времени. Косвенное наклонение позволяет передать чужое утверждение, не подтверждая его от своего имени. Это тренировка грамматики, а не официальное экзаменационное задание."
+    "et": "Loe olukorra kirjeldust ja vali sobiv vorm. Kui annad edasi teise inimese väidet, mille õigsust sa ise kinnitada ei saa, kasuta kaudset kõneviisi. Kui räägid sellest, mida ise nägid või kontrollisid, kasuta kindlat kõneviisi. Vali ka sobiv aeg ja tegumood. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Прочитайте описание ситуации и выберите подходящую форму. Если вы передаёте чужое утверждение, правильность которого сами подтвердить не можете, используйте косвенное наклонение. Если говорите о том, что видели или проверили сами, — изъявительное. Выберите также нужное время и залог. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -109,7 +109,7 @@
     },
     {
       "id": "i4",
-      "text": "Kolleeg ütles: „Olen aruande lõpetanud.“ Edasta tema väide kaudse kõneviisi minevikus: Kolleeg {{g4}}.",
+      "text": "Kolleeg ütles: „Olen aruande lõpetanud.“ Sa ei ole aruannet näinud ja annad tema sõnad edasi: Kolleeg {{g4}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "Üliõpilane kinnitas: „Olen taotluse esitanud.“ Edasta väide kaudse kõneviisi minevikus: Üliõpilane {{g5}}.",
+      "text": "Üliõpilane kinnitas: „Olen taotluse esitanud.“ Sa ei ole taotlust ise näinud ja vahendad tema sõnu: Üliõpilane {{g5}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -169,7 +169,7 @@
     },
     {
       "id": "i6",
-      "text": "Ühendus teatas: „Oleme saavutanud kokkuleppe.“ Edasta teade kaudse kõneviisi minevikus: Ühendus {{g6}}.",
+      "text": "Ühendus teatas: „Oleme saavutanud kokkuleppe.“ Kokkuleppe teksti sa näinud ei ole ja annad teate edasi: Ühendus {{g6}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Sekretär teatas: „Protokoll on kinnitatud.“ Edasta väide umbisikulise tegumoe kaudse kõneviisi minevikus: Protokoll {{g9}}.",
+      "text": "Sekretär teatas: „Protokoll on kinnitatud.“ Sa ei ole kinnitatud protokolli näinud ja annad tema sõnad edasi: Protokoll {{g9}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -289,7 +289,7 @@
     },
     {
       "id": "i10",
-      "text": "Oled ise muuseumi avamisel ja näed, kuidas direktor uksed avab. Kirjelda seda kindla kõneviisi olevikus enda tähelepanekuna: Direktor {{g10}} muuseumi uksed.",
+      "text": "Oled ise muuseumi avamisel ja näed, kuidas direktor uksed avab. Kirjeldad sõbrale telefonis, mis parajasti toimub: Direktor {{g10}} muuseumi uksed.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -336,8 +336,8 @@
             "koliks"
           ],
           "explanation": {
-            "et": "Kolivat märgib, et vahendad tuttava väidet. Sa ei esita seda enda kinnitatud teadmisena. Ka kindel kõneviis võib esineda vahendatud kõnes, kuid siin palutakse valida kaudne kõneviis.",
-            "ru": "Kolivat показывает, что передаётся утверждение знакомого, а не собственное подтверждённое знание. Изъявительное наклонение тоже возможно в косвенной речи, но здесь требуется именно косвенное наклонение."
+            "et": "Kolivat märgib, et vahendad tuttava väidet ega vastuta selle õigsuse eest. Kindla kõneviisiga (kolib) esitaksid väite enda teadmisena, kuid kinnitust sa saanud ei ole.",
+            "ru": "Kolivat показывает, что вы передаёте утверждение знакомого и не отвечаете за его правильность. Изъявительным наклонением (kolib) вы представили бы это как собственное знание, но подтверждения у вас нет."
           },
           "references": [
             {
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Näed ise allkirjastatud lepingut ja kontrollid allkirju. Esita kinnitatud tulemus kindla kõneviisi täisminevikus: Pooled {{g12}}.",
+      "text": "Näed ise allkirjastatud lepingut ja oled allkirjad üle kontrollinud. Kinnitad kolleegile oma silmaga nähtut: Pooled {{g12}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -409,7 +409,7 @@
     },
     {
       "id": "i14",
-      "text": "Kolleeg teatas: „Ma ei ole jõudnud aruannet üle vaadata.“ Edasta väide kaudse kõneviisi minevikus: Kolleeg {{g14}} aruannet üle vaadata.",
+      "text": "Kolleeg teatas: „Ma ei ole jõudnud aruannet üle vaadata.“ Sa ei tea, kas see on tõsi, ja vahendad tema sõnu: Kolleeg {{g14}} aruannet üle vaadata.",
       "grammar": [
         "kaudne-koneviis"
       ],

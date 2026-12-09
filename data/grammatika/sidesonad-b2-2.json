@@ -268,7 +268,7 @@
     },
     {
       "id": "i9",
-      "text": "Raamatukogu pikendas lahtiolekuaega, {{g9}} võimaldada vahetustega töötavatel inimestel ka raamatuid laenata.",
+      "text": "Raamatukogu pikendas lahtiolekuaega, {{g9}} võimaldada ka vahetustega töötavatel inimestel raamatuid laenata.",
       "grammar": [
         "sidesonad",
         "korvallaused"
