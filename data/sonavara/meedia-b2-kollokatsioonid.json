@@ -58,7 +58,7 @@
     },
     {
       "id": "i2",
-      "text": "Enne tundmatult veebilehelt saadud väite avaldamist tuleb teabeallika usaldusväärsust {{g2}}, võrreldes selle andmeid sõltumatute allikatega.",
+      "text": "Enne tundmatult veebilehelt saadud väite avaldamist tuleb teabeallika usaldusväärsust {{g2}}, võrreldes esitatud andmeid teistest sõltumatutest allikatest saadud andmetega.",
       "grammar": [
         "pusiuhendid"
       ],
