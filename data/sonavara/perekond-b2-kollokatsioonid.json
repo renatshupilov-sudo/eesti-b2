@@ -1,14 +1,14 @@
 {
   "id": "perekond-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: perekond ja suhted",
     "ru": "Словосочетания B2: семья и отношения"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "perekond-ja-suhted",
@@ -42,9 +42,9 @@
           ],
           "options": [
             "katkestada",
-            "lahutada",
             "murda",
-            "eraldada"
+            "eraldada",
+            "lahutada"
           ],
           "explanation": {
             "et": "Abielu lahutama on kindel sõnaühend (ametlikult ka abielu lõpetama). Katkestama sobib näiteks õpingute või läbirääkimiste kohta; murdma ja eraldama abieluga ühendit ei moodusta.",
@@ -63,7 +63,7 @@
     },
     {
       "id": "i2",
-      "text": "Vanavanemad aitavad sageli lapsi {{g2}}, kui vanemad on tööl.",
+      "text": "Kui vanemad töötavad vahetustega, lepitakse vanavanematega kokku, kes saab õhtuti lapsi {{g2}} ja nende eest hoolitseda.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -75,13 +75,13 @@
           ],
           "options": [
             "pidada",
-            "säilitada",
             "hoida",
+            "säilitada",
             "korraldada"
           ],
           "explanation": {
-            "et": "Lapsi hoidma tähendab nende järele vaatamist, kui vanemad on ära. Pidama, säilitama ja korraldama ei sobi lastega selles tähenduses.",
-            "ru": "Lapsi hoidma — присматривать за детьми (сидеть с детьми). Pidama, säilitama, korraldama в этом значении не подходят."
+            "et": "Lapsi hoidma – laste järele vaatama. Pidama, säilitama ja korraldama ei väljenda siin laste eest hoolitsemist vanemate äraolekul.",
+            "ru": "Lapsi hoidma — присматривать за детьми. Остальные глаголы в данном контексте не обозначают присмотр за детьми в отсутствие родителей."
           },
           "references": [
             {
@@ -104,9 +104,9 @@
             "lähevad"
           ],
           "options": [
-            "lähevad",
             "tulevad",
             "panevad",
+            "lähevad",
             "saavad"
           ],
           "explanation": {
@@ -134,8 +134,8 @@
             "sidet"
           ],
           "options": [
-            "seost",
             "sidet",
+            "seost",
             "sõlme",
             "liitu"
           ],
@@ -170,8 +170,8 @@
             "viia"
           ],
           "explanation": {
-            "et": "Pulmi (pulmad) pidama on kindel sõnaühend, nagu ka sünnipäeva või pidu pidama. Hoidma ja kandma pulmadega ühendit ei moodusta, viima ilma „läbi“-ta samuti mitte.",
-            "ru": "Pulmi pidama — играть свадьбу (так же sünnipäeva, peo pidama). Hoidma, kandma, viima не подходят."
+            "et": "Pulmi pidama – pulmapidu korraldama või tähistama. Pulmad on siin mitmuse nimetavas täissihitis. Teised pakutud verbid ei väljenda selles lauses pulmapidu.",
+            "ru": "Pulmi pidama — сыграть свадьбу. Здесь pulmad — полный объект в номинативе множественного числа. Остальные глаголы в данном предложении не передают проведение свадьбы."
           },
           "references": [
             {
@@ -195,10 +195,10 @@
             "isapuhkusele"
           ],
           "options": [
+            "isapuhkusele",
             "isapuhkusel",
             "isapuhkuseks",
-            "isapuhkust",
-            "isapuhkusele"
+            "isapuhkust"
           ],
           "explanation": {
             "et": "Jääma nõuab siin alaleütlevat (kuhu?): puhkusele jääma. Võrdle: puhkusel olema, aga puhkusele jääma.",
@@ -217,7 +217,7 @@
     },
     {
       "id": "i7",
-      "text": "Head vanemad oskavad lastele selgeid piire {{g7}}.",
+      "text": "Pereterapeut soovitas vanematel lastele selgeid piire {{g7}}, kuid ka selgitada, miks kokkulepitud reeglid vajalikud on.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -228,8 +228,8 @@
             "seada"
           ],
           "options": [
-            "seada",
             "ehitada",
+            "seada",
             "kanda",
             "tõsta"
           ],
@@ -247,7 +247,7 @@
     },
     {
       "id": "i8",
-      "text": "Pärast nädalapikkust tüli {{g8}} nad lõpuks ära.",
+      "text": "Pärast pikka tüli vabandasid mõlemad oma sõnade pärast ja {{g8}} lõpuks ära.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -258,14 +258,14 @@
             "leppisid"
           ],
           "options": [
-            "rääkisid",
-            "leppisid",
+            "maksid",
             "andsid",
-            "ajasid"
+            "ajasid",
+            "leppisid"
           ],
           "explanation": {
-            "et": "Ära leppima = tüli lõpetama ja uuesti sõbraks saama. Ära rääkima, ära andma ja ära ajama tähendavad hoopis muud.",
-            "ru": "Ära leppima — помириться. Ära rääkima, ära andma, ära ajama означают другое."
+            "et": "Ära leppima – pärast tüli omavahelised suhted taastama. Ära maksma tähendab tasumist, ära andma loovutamist ja ära ajama minema peletamist või asja korraldamist.",
+            "ru": "Ära leppima — помириться. Ära maksma — выплатить, ära andma — отдать, ära ajama — прогнать или уладить дело."
           },
           "references": [
             {
@@ -321,8 +321,8 @@
           "options": [
             "nimetuse",
             "nimetust",
-            "nime",
-            "nimega"
+            "nimega",
+            "nime"
           ],
           "explanation": {
             "et": "Nime saama (kelle järgi) on kindel ühend. Nimetus käib asjade ja ametite kohta, mitte inimese eesnime kohta.",
@@ -341,7 +341,7 @@
     },
     {
       "id": "i11",
-      "text": "Pärast lahutust {{g11}} vanemad lapse kasvatamise kohustused võrdselt.",
+      "text": "Pärast lahutust koostasid vanemad ühise ajakava ja {{g11}} lapse kasvatamisega seotud ülesanded omavahel.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -352,14 +352,14 @@
             "jagasid"
           ],
           "options": [
+            "jagasid",
             "vahetasid",
             "lahutasid",
-            "jagasid",
-            "eraldasid"
+            "tühistasid"
           ],
           "explanation": {
-            "et": "Kohustusi jagama = igaüks võtab osa kohustustest enda peale. Vahetama, lahutama ja eraldama kohustustega sellist ühendit ei moodusta.",
-            "ru": "Kohustusi jagama — распределить обязанности между собой. Vahetama, lahutama, eraldama такого сочетания с kohustused не образуют."
+            "et": "Ülesandeid jagama – määrama, kes millise ülesande eest vastutab. Vahetamine, lahutamine ja tühistamine ei väljenda siin vanemate kokkulepitud tööjaotust.",
+            "ru": "Ülesandeid jagama — распределять задачи, определять ответственность каждого. Обмен, разделение в математическом смысле и отмена не передают здесь согласованное распределение обязанностей."
           },
           "references": [
             {
@@ -386,9 +386,9 @@
             "vabaabielus"
           ],
           "options": [
-            "vabaabielus",
             "vabaabielule",
             "vabaabielust",
+            "vabaabielus",
             "vabaabieluga"
           ],
           "explanation": {
