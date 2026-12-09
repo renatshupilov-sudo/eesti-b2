@@ -297,13 +297,13 @@
         {
           "id": "g10",
           "answers": [
-            "Aruannet lugedes märkas analüütik arvutusviga."
+            "aruannet lugedes märkas analüütik arvutusviga."
           ],
           "options": [
-            "Aruannet lugedes ilmnes arvutusviga.",
-            "Aruannet lugedes osutus arvutus valeks.",
-            "Aruannet lugedes märkas analüütik arvutusviga.",
-            "Aruannet lugedes tundus analüütikule, et arvutus on vale."
+            "aruannet lugedes ilmnes arvutusviga.",
+            "aruannet lugedes osutus arvutus valeks.",
+            "aruannet lugedes märkas analüütik arvutusviga.",
+            "aruannet lugedes tundus analüütikule, et arvutus on vale."
           ],
           "explanation": {
             "et": "Aruannet lugedes märkas analüütik viga = kui analüütik luges aruannet, märkas ta viga. Selles lauses on mõlema tegevuse tegija analüütik; teistes variantides ei nimetata lugejat. Lauses „Aruannet lugedes tundus analüütikule…“ on analüütik alaleütlevas käändes, mitte alus, seepärast ei ole ta pealause tegija.",
@@ -327,13 +327,13 @@
         {
           "id": "g11",
           "answers": [
-            "Muuseumi külastades tutvusid õpilased kohaliku ajalooga."
+            "muuseumi külastades tutvusid õpilased kohaliku ajalooga."
           ],
           "options": [
-            "Muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
-            "Muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
-            "Muuseumi külastades avanes uus näitus.",
-            "Muuseumi külastades tekkis õpilastel huvi kohaliku ajaloo vastu."
+            "muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
+            "muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
+            "muuseumi külastades avanes uus näitus.",
+            "muuseumi külastades tekkis õpilastel huvi kohaliku ajaloo vastu."
           ],
           "explanation": {
             "et": "Kui õpilased külastasid muuseumi, tutvusid nad kohaliku ajalooga. Õpilased on mõlema tegevuse tegijad. Lauses „…tekkis õpilastel huvi…“ on õpilased alalütlevas käändes, alus on huvi; des-tarindi tegija ei ole siin pealause alus.",
@@ -357,13 +357,13 @@
         {
           "id": "g12",
           "answers": [
-            "Eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
+            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
           ],
           "options": [
-            "Eelarvet koostades leidis projektijuht võimaluse kulusid vähendada.",
-            "Eelarvet koostades selgus rahapuudus.",
-            "Eelarvet koostades kasvasid hinnad.",
-            "Eelarvet koostades jäi projektijuhil üks kulurida märkamata."
+            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada.",
+            "eelarvet koostades selgus rahapuudus.",
+            "eelarvet koostades kasvasid hinnad.",
+            "eelarvet koostades jäi projektijuhil üks kulurida märkamata."
           ],
           "explanation": {
             "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit. Lauses „…jäi projektijuhil üks kulurida märkamata“ on alus kulurida, projektijuht on alalütlevas käändes.",
