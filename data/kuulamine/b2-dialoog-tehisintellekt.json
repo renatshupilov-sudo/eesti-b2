@@ -113,7 +113,7 @@
       "correct": "a",
       "explanation": {
         "et": "Kristel andis programmile oma märkmed ja palus neist teksti teha; mustand oli paari minutiga valmis. Kolleegi abist ega eelmise kuu aruandest juttu ei ole.",
-        "ru": "Кристель дала программе свои заметки и попросила сделать из них текст; черновик был готов за пару минут. О помощи коллеги или прошломесячном отчёте речи нет."
+        "ru": "Кристель дала программе свои заметки и попросила сделать из них текст; черновик был готов за пару минут. О помощи коллеги или об отчёте за прошлый месяц речи нет."
       }
     },
     {
@@ -181,8 +181,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kristel ütleb, et räägib nüüd rohkem klientidega ja mõtleb välja lahendusi, igava vormistamise teeb masin. Väiksemast töökoormusest või vabast ajast ta ei räägi ja et ta peamiselt vigu parandaks, ta ei ütle.",
-        "ru": "Кристель говорит, что теперь больше общается с клиентами и придумывает решения, а скучное оформление делает машина. О меньшей нагрузке или свободном времени она не говорит и не утверждает, что в основном исправляет ошибки."
+        "et": "Kristel ütleb, et räägib nüüd rohkem klientidega ja mõtleb välja lahendusi, igava vormistamise teeb masin. Väiksemast töökoormusest või vabast ajast ta ei räägi ega ütle, et ta parandab nüüd peamiselt programmi vigu.",
+        "ru": "Кристель говорит, что теперь больше общается с клиентами и придумывает решения, а скучное оформление делает машина. О меньшей нагрузке или свободном времени она не говорит и не утверждает, что в основном исправляет ошибки программы."
       }
     },
     {
