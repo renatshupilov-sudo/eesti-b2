@@ -259,7 +259,7 @@
     },
     {
       "id": "i9",
-      "text": "Sekretär teatas: „Protokoll on kinnitatud.“ Sa ei ole kinnitatud protokolli näinud ja annad tema sõnad edasi: Protokoll {{g9}}.",
+      "text": "Sekretär teatas: „Protokoll on kinnitatud.“ Sa ei ole protokolli ise näinud ja annad tema sõnad edasi: Protokoll {{g9}}.",
       "grammar": [
         "kaudne-koneviis"
       ],
