@@ -370,7 +370,7 @@
     },
     {
       "id": "i10",
-      "text": "Toimetaja palus kontrollida, kas artiklis on tunnistaja sõnu täpselt {{g10}}: tsitaadis ei tohtinud midagi muuta.",
+      "text": "Toimetaja võrdles artiklit helisalvestisega, et kontrollida, kas tunnistaja sõnu on {{g10}} ilma algset sõnastust muutmata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Kui kasutaja unustab salasõna, võib teenus pakkuda võimalust oma kontole juurdepääs uuesti {{g12}}.",
+      "text": "Kui kasutaja unustab salasõna, võib teenus pakkuda võimalust oma kontole juurdepääs {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
