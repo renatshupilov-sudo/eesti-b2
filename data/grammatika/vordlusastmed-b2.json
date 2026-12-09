@@ -1,14 +1,14 @@
 {
   "id": "vordlusastmed-b2",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Võrdlusastmed B2",
     "ru": "Степени сравнения B2"
   },
   "instruction": {
-    "et": "Vali lausesse sobiv vorm. Pane tähele, kas võrreldakse kahte asja (keskvõrre) või kõiki (ülivõrre), ja millises käändes on võrdluse alus.",
-    "ru": "Выберите подходящую форму. Обратите внимание, сравниваются ли два предмета (сравнительная степень) или все (превосходная), и в каком падеже стоит база сравнения."
+    "et": "Vali lausesse sobiv vorm. Pane tähele võrdluse tähendust, omadus- ja määrsõna erinevust ning käändevorme. See on grammatika treening.",
+    "ru": "Выберите подходящую форму. Учитывайте смысл сравнения, различие прилагательного и наречия, а также падежные формы. Это тренировка грамматики."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -42,8 +42,8 @@
           ],
           "options": [
             "see",
-            "nii",
             "seda",
+            "nii",
             "kui"
           ],
           "explanation": {
@@ -73,8 +73,8 @@
           "options": [
             "suurim",
             "suur",
-            "suurem",
-            "suurema"
+            "suurema",
+            "suurem"
           ],
           "explanation": {
             "et": "Võrdluse alus on seestütlevas käändes („vanast“), seega on vaja keskvõrret: suurem. Nimetav kääne tuleb sellest, et sõna on öeldistäide on-verbi järel (suurema oleks omastav). Sama mõtte saab väljendada ka kui-ga: suurem kui vana.",
@@ -90,7 +90,7 @@
     },
     {
       "id": "i3",
-      "text": "Tallinn on Eesti kõige {{g3}} linn.",
+      "text": "Selle võistluse kõige {{g3}} meeskond pääseb finaali.",
       "grammar": [
         "vordlusastmed"
       ],
@@ -98,17 +98,17 @@
         {
           "id": "g3",
           "answers": [
-            "suurem"
+            "tugevam"
           ],
           "options": [
-            "suurim",
-            "suurem",
-            "suur",
-            "suurema"
+            "tugevam",
+            "tugevaim",
+            "tugev",
+            "tugevama"
           ],
           "explanation": {
-            "et": "„Kõige“ + keskvõrre moodustab ülivõrde: kõige suurem. „Kõige suurim“ on liiane, sest -im juba väljendab ülivõrret.",
-            "ru": "«Kõige» + сравнительная степень = превосходная. «Kõige suurim» — избыточно."
+            "et": "Liitülivõrre koosneb sõnast kõige ja keskvõrdest: kõige tugevam. Lihtülivõrre on tugevaim, ilma sõnata kõige.",
+            "ru": "Составная превосходная степень образуется из kõige и сравнительной степени: kõige tugevam. Простая форма — tugevaim, без kõige."
           },
           "references": [
             {
@@ -132,13 +132,13 @@
           ],
           "options": [
             "kõige",
-            "üha",
             "väga",
+            "üha",
             "liiga"
           ],
           "explanation": {
-            "et": "Üha + keskvõrre väljendab järkjärgulist muutust. Väga ja liiga ei laiendu keskvõrdele (keskvõrde ees on näiteks palju, märksa, veel, üha), kõige teeks ülivõrde.",
-            "ru": "Üha + сравнительная степень — постепенное изменение («всё теплее»). Väga и liiga не сочетаются со сравнительной степенью (перед ней бывают palju, märksa, veel, üha), kõige дало бы превосходную степень."
+            "et": "Üha koos keskvõrdega väljendab järkjärgulist muutust. Selles lauses ei sobi kõige, väga ega liiga soovitud tähendust väljendama.",
+            "ru": "Üha со сравнительной степенью передаёт постепенное изменение — всё теплее. Kõige, väga и liiga здесь не передают нужного смысла."
           },
           "references": [
             {
@@ -161,10 +161,10 @@
             "palju"
           ],
           "options": [
+            "palju",
             "väga",
             "kõige",
-            "ülimalt",
-            "palju"
+            "ülimalt"
           ],
           "explanation": {
             "et": "Keskvõrret (rahvarohkem) võimendatakse siin sõnaga palju: tavalisest palju rahvarohkem. Väga ja ülimalt käivad algvõrde juurde, kõige moodustab ülivõrde.",
@@ -222,9 +222,9 @@
           ],
           "options": [
             "oodatud",
-            "oodatust",
             "oodatule",
-            "oodatut"
+            "oodatut",
+            "oodatust"
           ],
           "explanation": {
             "et": "Selles konstruktsioonis on võrdluse alus seestütlevas käändes: oodatust raskemaks (= raskemaks, kui oodati).",
@@ -270,7 +270,7 @@
     },
     {
       "id": "i9",
-      "text": "Kõige {{g9}} jõuab lennujaamast kesklinna trammiga.",
+      "text": "Meie võistkonna liikmetest lahendas ülesande kõige {{g9}} Mari.",
       "grammar": [
         "vordlusastmed"
       ],
@@ -283,8 +283,8 @@
           "options": [
             "kiirem",
             "kiiresti",
-            "kiireim",
-            "kiiremini"
+            "kiiremini",
+            "kiireim"
           ],
           "explanation": {
             "et": "Määrsõna ülivõrre: kõige + keskvõrre kiiremini. „Kõige kiiresti“ ja „kõige kiireim“ ei ole normikohased.",
@@ -311,9 +311,9 @@
             "varasematest"
           ],
           "options": [
+            "varasematest",
             "varasemad",
             "varasemate",
-            "varasematest",
             "varasematele"
           ],
           "explanation": {
@@ -330,7 +330,7 @@
     },
     {
       "id": "i11",
-      "text": "Viimasel kümnendil tõusid hinnad {{g11}} kiiremini kui palgad.",
+      "text": "Uuringus kirjeldatud ettevõttes tõusid palgad {{g11}} kiiremini kui hinnad.",
       "grammar": [
         "vordlusastmed"
       ],
@@ -342,8 +342,8 @@
           ],
           "options": [
             "oluline",
-            "olulisem",
             "oluliselt",
+            "olulisem",
             "olulisim"
           ],
           "explanation": {
@@ -372,13 +372,13 @@
           ],
           "options": [
             "halvem",
-            "halvim",
             "halvimat",
-            "halvemini"
+            "halvemini",
+            "halvim"
           ],
           "explanation": {
-            "et": "„Mu elu … talv“ ja eelnev lause („ükski teine talv pole olnud nii halb“) nõuavad ülivõrret nimetavas: halvim (= kõige halvem). Halvem vajaks võrdlusalust, halvemini on määrsõna, halvimat on vale kääne.",
-            "ru": "„Mu elu … talv“ и предыдущее предложение требуют превосходной степени в номинативе: halvim (= худшая, самая плохая). Halvem требует базы сравнения, halvemini — наречие, halvimat — неверный падеж."
+            "et": "Halvim on siin nimetavas käändes lihtülivõrre, sama mis kõige halvem. Eelnev lause võrdleb seda talve kõigi teiste meenutatud talvedega. Halvem on keskvõrre, halvimat on osastav ja halvemini määrsõna keskvõrre.",
+            "ru": "Halvim — простая превосходная степень в номинативе, то же, что kõige halvem. Предыдущая фраза сравнивает эту зиму со всеми другими, которые помнит говорящий. Halvem — сравнительная степень, halvimat — партитив, halvemini — сравнительная степень наречия."
           },
           "references": [
             {
