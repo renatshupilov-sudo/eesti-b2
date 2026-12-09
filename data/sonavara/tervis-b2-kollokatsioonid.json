@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "Kirjeldatud ametikohal tuleb töötajal enne töö alustamist {{g5}} ettenähtud tervisekontroll.",
+      "text": "Kirjeldatud ametikohal peab töötaja enne töö alustamist {{g5}} ettenähtud tervisekontrolli.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -156,8 +156,8 @@
             "avaldama"
           ],
           "explanation": {
-            "et": "Tervisekontrolli läbima – ettenähtud terviseuuringutel osalema ja need lõpule viima. Selles tuleb-konstruktsioonis on terviklikku tulemust väljendav täissihitis nimetavas: tervisekontroll.",
-            "ru": "Tervisekontrolli läbima — проходить медосмотр. Здесь в конструкции tuleb полное дополнение, обозначающее завершённый результат, стоит в номинативе: tervisekontroll."
+            "et": "Tervisekontrolli läbima – ettenähtud terviseuuringutel osalema ja need lõpule viima. Selles lauses on ühe tervikliku kontrolli läbimist väljendav täissihitis tervisekontrolli omastavas.",
+            "ru": "Tervisekontrolli läbima — проходить медосмотр. Здесь речь о прохождении одного предусмотренного осмотра целиком; полное дополнение tervisekontrolli стоит в генитиве."
           },
           "references": [
             {
