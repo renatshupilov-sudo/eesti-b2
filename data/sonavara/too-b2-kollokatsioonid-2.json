@@ -156,7 +156,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Juht ei lubanud töötajate vastuväidetega kohe nõustuda ega neid tagasi lükata. Ta lubas neid enne otsustamist ___.",
+      "prompt": "Juht ei võtnud töötajate vastuväidete kohta veel seisukohta. Ta lubas neid enne otsuse tegemist ___.",
       "options": [
         {
           "id": "a",
