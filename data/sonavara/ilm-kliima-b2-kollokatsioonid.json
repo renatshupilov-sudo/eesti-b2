@@ -57,7 +57,7 @@
     },
     {
       "id": "i2",
-      "text": "Mere lähedal on talved pehmemad ja suved jahedamad kui sisemaal, sest suur veekogu {{g2}} temperatuuri erinevusi aastaaegade vahel.",
+      "text": "Vaatlusandmete järgi on rannikulinnas talved pehmemad ja suved jahedamad kui sisemaa linnas, sest lähedal asuv meri {{g2}} temperatuuri erinevusi aastaaegade vahel.",
       "gaps": [
         {
           "id": "g2",
@@ -84,7 +84,7 @@
     },
     {
       "id": "i3",
-      "text": "Kahel kuul oli sademeid peaaegu sama palju, kuid juulis tulid need paari päeva jooksul, augustis aga ühtlaselt kogu kuu vältel. Seega erines kahe kuu sademete {{g3}}.",
+      "text": "Nii juulis kui ka augustis sadas 60 millimeetrit vihma, kuid juulis tuli see paari päeva jooksul, augustis aga ühtlaselt kogu kuu vältel. Seega erines kahe kuu sademete {{g3}}.",
       "gaps": [
         {
           "id": "g3",
@@ -92,14 +92,14 @@
             "jaotus"
           ],
           "options": [
-            "jaotus",
             "hulk",
             "koostis",
-            "mõõtmine"
+            "mõõtmine",
+            "jaotus"
           ],
           "explanation": {
-            "et": "Sademete jaotus näitab, kuidas sademed ajas või ruumis paiknevad. Hulk oli lause järgi peaaegu sama, koostis puudutab aine koostisosi ja mõõtmine on andmete kogumise viis. Erinevus oli selles, millal vihm maha tuli.",
-            "ru": "Sademete jaotus — распределение осадков во времени или пространстве. Hulk (количество) по условию почти одинаково, koostis — состав вещества, mõõtmine — способ сбора данных. Различие в том, когда выпал дождь."
+            "et": "Sademete jaotus näitab, kuidas sademed ajas või ruumis paiknevad. Hulk oli mõlemas kuus sama (60 mm), koostis puudutab aine koostisosi ja mõõtmine on andmete kogumise viis. Erinevus oli selles, millal vihm maha tuli.",
+            "ru": "Sademete jaotus — распределение осадков во времени или пространстве. Hulk (количество) в оба месяца одинаково (60 мм), koostis — состав вещества, mõõtmine — способ сбора данных. Различие в том, когда выпал дождь."
           },
           "references": [
             {
@@ -182,7 +182,7 @@
             "mõõta"
           ],
           "explanation": {
-            "et": "Mõju leevendama tähendab selle ebasoovitavate tagajärgede leevendamist. Võimendamine suurendaks mõju, põhjendamine selgitaks selle põhjust ning mõõtmine annaks selle kohta andmeid. Varjulised kohad on kavandatud mõju vähendamiseks.",
+            "et": "Mõju leevendama tähendab selle kahjulike tagajärgede vähendamist. Võimendamine suurendaks mõju, põhjendamine selgitaks selle põhjust ning mõõtmine annaks selle kohta andmeid. Varjulised kohad on kavandatud kuumuse mõju vähendamiseks.",
             "ru": "Leevendama — смягчать, ослаблять неблагоприятное воздействие. Võimendama — усиливать, põhjendama — обосновывать, mõõtma — измерять. Места в тени запланированы, чтобы уменьшить воздействие жары."
           },
           "references": [
@@ -242,8 +242,8 @@
             "edasi"
           ],
           "explanation": {
-            "et": "Edasi lükkama tähendab tegevuse viimist hilisemale ajale. Tagasi lükkama tähendab ettepanekust või taotlusest keeldumist (inglise „push back“ otsetõlge tähenduses „hilisemaks lükkama“ on vale), kõrvale lükkama millegi kõrvale jätmist ja ümber lükkama ümbertõukamist või väite vääraks näitamist.",
-            "ru": "Edasi lükkama — отложить, перенести на более поздний срок. Tagasi lükkama — отклонить предложение или заявку (калька с английского push back в значении «отложить» ошибочна), kõrvale lükkama — отодвинуть, отбросить, ümber lükkama — опрокинуть или опровергнуть."
+            "et": "Edasi lükkama tähendab tegevuse viimist hilisemale ajale. Tagasi lükkama tähendab ettepanekust või taotlusest keeldumist, kõrvale lükkama millegi kõrvale jätmist ja ümber lükkama ümbertõukamist või väite vääraks näitamist. Selles lauses toimub üritus nädal hiljem, seega lükati see edasi.",
+            "ru": "Edasi lükkama — отложить, перенести на более поздний срок. Tagasi lükkama — отклонить предложение или заявку, kõrvale lükkama — отодвинуть, отбросить, ümber lükkama — опрокинуть или опровергнуть. Здесь мероприятие состоится на неделю позже, поэтому его отложили (edasi)."
           },
           "references": [
             {
@@ -323,8 +323,8 @@
             "tõusnud"
           ],
           "options": [
-            "tõusnud",
             "alanenud",
+            "tõusnud",
             "kuivanud",
             "jäätunud"
           ],
@@ -350,10 +350,10 @@
             "kohaneda"
           ],
           "options": [
-            "kohaneda",
             "vastanduda",
             "võistelda",
-            "nõustuda"
+            "nõustuda",
+            "kohaneda"
           ],
           "explanation": {
             "et": "Millegagi kohanema tähendab oma tegevuse või käitumise muutmist uute oludega sobivaks. Vastanduma tähendab vastuseismist, võistlema püüdu teistest parem olla ning nõustuma millegagi päri olemist. Töökorraldust muudeti uute ilmaolude tõttu.",
