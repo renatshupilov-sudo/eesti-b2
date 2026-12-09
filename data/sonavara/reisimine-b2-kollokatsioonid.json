@@ -1,14 +1,14 @@
 {
   "id": "reisimine-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: reisimine",
     "ru": "Словосочетания B2: путешествия"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "reisimine",
@@ -60,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Odavlennufirma piletihind tundus soodne, kuid pagasi, istekoha valiku ja kaardimakse lisatasud sõid kogu oodatud kokkuhoiu {{g2}}.",
+      "text": "Odavlennufirma piletihind tundus soodne, kuid pagasi ja istekoha valiku lisatasud sõid kogu oodatud kokkuhoiu {{g2}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -71,9 +71,9 @@
             "ära"
           ],
           "options": [
-            "ära",
             "läbi",
             "sisse",
+            "ära",
             "välja"
           ],
           "explanation": {
@@ -98,14 +98,14 @@
             "ülekaalu"
           ],
           "options": [
-            "ülekaalu",
             "ülejäägi",
+            "ülekaalu",
             "ülekulu",
             "ületunni"
           ],
           "explanation": {
-            "et": "Pagasi ülekaal on see osa kaalust, mis ületab piletiga lubatud kaalu; selle eest võtab lennufirma lisatasu. Ülejääk on see, mis jääb pärast kasutamist alles, ülekulu on kavandatust suurem kulu ja ületund on tavalisest tööajast pikem töö.",
-            "ru": "Pagasi ülekaal — перевес багажа, то есть вес сверх разрешённого билетом; за него авиакомпания берёт доплату. Ülejääk — излишек, остаток после использования, ülekulu — перерасход, ületund — сверхурочный час работы."
+            "et": "Pagasi ülekaal on piletiga lubatud kaalu ületav osa. Selles väljamõeldud näites tuleb selle eest lisatasu maksta. Ülejääk on allesjäänud kogus, ülekulu kavandatust suurem kulu ja ületund üle tavapärase tööaja töötatud tund.",
+            "ru": "Pagasi ülekaal — перевес багажа. В вымышленном примере за него берут доплату. Ülejääk — остаток, ülekulu — перерасход, ületund — сверхурочный час."
           },
           "references": [
             {
@@ -218,14 +218,14 @@
             "aegus"
           ],
           "options": [
-            "aegus",
             "vananes",
             "möödus",
-            "hääbus"
+            "hääbus",
+            "aegus"
           ],
           "explanation": {
-            "et": "Dokument aegub, kui selle kehtivusaeg lõpeb; aegunud passiga reisida ei saa. Vananema tähendab ajaga vanaks või ajakohatuks muutumist, möödub aeg või sündmus, mitte dokument, ja hääbuma tähendab vaikset kadumist või nõrgenemist.",
-            "ru": "Dokument aegub — срок действия документа истекает; с просроченным паспортом путешествовать нельзя. Vananema — стареть, устаревать, möödub — проходит (о времени или событии, а не о документе), hääbuma — угасать, постепенно исчезать."
+            "et": "Dokument aegub, kui selle kehtivusaeg lõpeb. Vananema tähendab ajaga vanaks või ajakohatuks muutumist, mööduma käib siin aja kohta ja hääbuma tähendab järkjärgulist kadumist. Reisija vajab näites kehtivat passi.",
+            "ru": "Dokument aegub — срок действия документа истекает. Vananema — стареть, устаревать, mööduma — проходить (о времени), hääbuma — угасать. В примере путешественнику нужен действующий паспорт."
           },
           "references": [
             {
@@ -237,7 +237,7 @@
     },
     {
       "id": "i8",
-      "text": "Torm ei võimaldanud lennukil ohutult startida, mistõttu lennufirma {{g8}} lennu ja pakkus reisijatele kohti järgmise päeva lendudel.",
+      "text": "Lennujaam teatas enne lennu kavandatud algust, et tormi tõttu jääb lend ära. Lennufirma {{g8}} lennu ja pakkus reisijatele kohti järgmise päeva lendudel.",
       "gaps": [
         {
           "id": "g8",
@@ -245,14 +245,14 @@
             "tühistas"
           ],
           "options": [
-            "tühistas",
             "katkestas",
+            "tühistas",
             "lõpetas",
             "kõrvaldas"
           ],
           "explanation": {
-            "et": "Lendu tühistama tähendab, et kavandatud lend jääb ära. Katkestada saab tegevust, mis on juba alanud, lõpetada saab samuti alanud tegevust ja kõrvaldama tähendab millegi eemaldamist. Lennuk ei olnud veel startinud, seega lend tühistati.",
-            "ru": "Lendu tühistama — отменить запланированный рейс. Katkestama — прервать уже начавшееся действие, lõpetama — закончить начавшееся, kõrvaldama — устранить, удалить. Самолёт ещё не взлетел, поэтому рейс отменили."
+            "et": "Lendu tühistama tähendab, et kavandatud lend jääb ära. Siin teatati sellest enne lennu algust. Katkestamine ja lõpetamine eeldaksid juba alanud tegevust ning kõrvaldamine ei väljenda kavandatud lennu ärajäämist.",
+            "ru": "Lendu tühistama — отменить рейс. Здесь об отмене объявили до начала рейса. Katkestama и lõpetama предполагают начатое действие, kõrvaldama не обозначает отмену запланированного рейса."
           },
           "references": [
             {
@@ -272,8 +272,8 @@
             "loobuda"
           ],
           "options": [
-            "loobuda",
             "kinni pidada",
+            "loobuda",
             "lähtuda",
             "aru saada"
           ],
@@ -335,8 +335,8 @@
             "lõplikuks"
           ],
           "explanation": {
-            "et": "Kuupäeva lahtiseks jätma tähendab, et seda ei ole veel otsustatud. Kindlaks jätma ja lõplikuks jätma ei ole kasutatavad ühendid: kuupäev määratakse kindlaks või lepitakse lõplikult kokku. Kehtivaks jätma tähendab olemasoleva otsuse jõusse jätmist. Siin pole tagasisõidu kuupäev veel teada.",
-            "ru": "Kuupäeva lahtiseks jätma — оставить дату открытой, не определять её. Kindlaks jätma и lõplikuks jätma — неупотребительные сочетания: дату «määratakse kindlaks» (назначают) или о ней окончательно договариваются. Kehtivaks jätma — оставить в силе прежнее решение. Здесь дата возвращения ещё неизвестна."
+            "et": "Kuupäeva lahtiseks jätma – kuupäeva veel mitte kindlaks määrama. Kindlaks või lõplikuks jätmine viitaks juba tehtud otsuse säilitamisele, kehtivaks jätmine olemasoleva otsuse jõusse jätmisele. Siin ei ole kuupäev veel teada.",
+            "ru": "Kuupäeva lahtiseks jätma — оставить дату неопределённой. Остальные варианты подразумевали бы сохранение уже определённой или действующей даты; здесь дата пока неизвестна."
           },
           "references": [
             {
@@ -359,8 +359,8 @@
             "kohandada"
           ],
           "options": [
-            "võrrelda",
             "kohandada",
+            "võrrelda",
             "põhjendada",
             "asendada"
           ],
