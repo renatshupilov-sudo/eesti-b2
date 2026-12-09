@@ -2,7 +2,7 @@ import { prepareImport, serializeBackup, snapshot } from '../../src/services/sto
 import { describe, expect, it } from 'vitest';
 import { getWritingTask, writingTasks, countWords, wordBand } from '../../src/services/content/writingTasks';
 import { writingSamples } from '../../src/services/exam/writingSamples';
-import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, submit, remainingMs, WRITING_DURATION_MS, WRITING_SESSION_KEY, WRITING_HISTORY_KEY } from '../../src/services/exam/writingSession';
+import { preserveUnrestorableWriting, startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, submit, remainingMs, WRITING_DURATION_MS, WRITING_SESSION_KEY, WRITING_HISTORY_KEY } from '../../src/services/exam/writingSession';
 
 describe('writing exam', () => {
   it('provides a sample in the advisory word band for every writing task', () => {
@@ -112,5 +112,63 @@ describe('writing storage consistency', () => {
       expect(JSON.parse(preview.entries[WRITING_SESSION_KEY]!)).toEqual(s);
       expect(preview.skipped.some(row => row.key === WRITING_SESSION_KEY)).toBe(false);
     }
+  });
+});
+
+describe('writing task revision guard', () => {
+  it('does not silently attach an old draft to a changed prompt or version', () => {
+    const s = startWriting(1000);
+    const id = s.taskIds[0]!;
+    saveWriting(updateDraft(s, id, 'Minu mustand.', 1500));
+    const raw = localStorage.getItem(WRITING_SESSION_KEY)!;
+    expect(JSON.parse(raw).taskRevisions).toHaveLength(2);
+    for (const patch of [{ situation: 'Uus ülesanne.' }, { version: getWritingTask(id)!.version + 1 }]) {
+      const pool = writingTasks.map(task => task.id === id ? { ...task, ...patch } : task);
+      expect(loadWriting(localStorage, 2000, pool)).toBeNull();
+      expect(localStorage.getItem(WRITING_SESSION_KEY)).toBe(raw);
+    }
+    expect(loadWriting(localStorage, 2000, writingTasks.map(task => task.id === id ? { ...task, note: 'New independent review note.' } : task))?.drafts[id]).toBe('Minu mustand.');
+    expect(loadWriting(localStorage, 2000)?.drafts[id]).toBe('Minu mustand.');
+    const preview = prepareImport(serializeBackup(snapshot()));
+    expect(preview.entries[WRITING_SESSION_KEY]).toBe(raw);
+  });
+  it('accepts a legacy session and guards it on the next save', () => {
+    const s = startWriting(1000);
+    const legacy = { ...s, taskRevisions: undefined, drafts: { [s.taskIds[0]!]: 'Vana mustand.' } };
+    localStorage.setItem(WRITING_SESSION_KEY, JSON.stringify(legacy));
+    const loaded = loadWriting(localStorage, 2000)!;
+    expect(loaded.taskRevisions).toBeUndefined();
+    saveWriting(loaded);
+    expect(loadWriting(localStorage, 2000)?.taskRevisions).toEqual(s.taskRevisions);
+    expect(loadWriting(localStorage, 2000)?.drafts).toEqual(legacy.drafts);
+  });
+  it('rejects malformed or partial revision fields', () => {
+    const s = startWriting(1000);
+    for (const taskRevisions of [null, [], ['not a revision'], [null, null], 'wrong']) {
+      const raw = JSON.stringify({ ...s, taskRevisions });
+      localStorage.setItem(WRITING_SESSION_KEY, raw);
+      expect(loadWriting(localStorage, 2000)).toBeNull();
+      expect(localStorage.getItem(WRITING_SESSION_KEY)).toBe(raw);
+    }
+  });
+  it('archives exact incompatible data once without overwriting earlier copies', () => {
+    const prefix = 'eesti-b2:test-writing-recovery';
+    const raw = 'old draft record';
+    localStorage.setItem(WRITING_SESSION_KEY, raw);
+    localStorage.setItem(prefix + ':exam-kirjutamine', 'previous draft');
+    preserveUnrestorableWriting(localStorage, prefix);
+    preserveUnrestorableWriting(localStorage, prefix);
+    expect(localStorage.getItem(prefix + ':exam-kirjutamine')).toBe('previous draft');
+    expect(localStorage.getItem(prefix + ':exam-kirjutamine:1')).toBe(raw);
+    expect(localStorage.getItem(prefix + ':exam-kirjutamine:2')).toBeNull();
+    expect(localStorage.getItem(WRITING_SESSION_KEY)).toBe(raw);
+    localStorage.removeItem(prefix + ':exam-kirjutamine');
+    localStorage.removeItem(prefix + ':exam-kirjutamine:1');
+  });
+  it('throws on archive quota failure without replacing the old draft', () => {
+    const raw = 'old draft record';
+    const storage = { getItem: (key: string) => key === WRITING_SESSION_KEY ? raw : null, setItem: () => { throw new Error('quota'); } } as unknown as Storage;
+    expect(() => preserveUnrestorableWriting(storage, 'recovery')).toThrow('quota');
+    expect(storage.getItem(WRITING_SESSION_KEY)).toBe(raw);
   });
 });

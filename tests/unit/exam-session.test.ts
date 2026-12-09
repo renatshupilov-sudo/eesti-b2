@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { exercises } from '../../src/services/content';
-import { answer, assemble, eligibleReading, DURATION_MS, LISTENING_DURATION_MS, SESSION_KEY, isExpired, load, remainingMs, save, start, submit } from '../../src/services/exam/session';
+import { examResults } from '../../src/services/exam/history';
+import { preserveUnrestorableSession, answer, assemble, eligibleReading, DURATION_MS, LISTENING_DURATION_MS, SESSION_KEY, isExpired, load, remainingMs, save, start, submit } from '../../src/services/exam/session';
 
 describe('reading exam session', () => {
   it('selects four published formats', () => {
@@ -58,7 +59,7 @@ describe('exam followups and listening', () => {
     expect(assemble(pool, [], 'lugemine',history,99).map(e=>e.id)).toEqual(history[0]!.taskIds);
     expect(assemble([...pool].reverse(), [], 'lugemine',history,99).map(e=>e.id)).toEqual(history[0]!.taskIds);
   });
-  it('stores ids and resolves current content, rejecting missing ids', () => {
+  it('stores ids and revision guards, rejecting missing ids', () => {
     const s = start(exercises, 1000);
     save(s);
     const raw = JSON.parse(localStorage.getItem(SESSION_KEY)!);
@@ -125,5 +126,52 @@ describe('exam session storage validation', () => {
     expect(restoreWith({ mode: 'lugemine' }, 'kuulamine')).toBeNull();
     expect(restoreWith({ answers: { q1: 'b' } }, 'kuulamine')?.answers)
       .toEqual({ q1: 'b' });
+  });
+});
+
+
+describe('exam content revision guard', () => {
+  it('refuses to regrade a saved attempt against changed keys or a changed version', () => {
+    const s = start(exercises, 1000);
+    const task = s.tasks[0]!;
+    if (task.type !== 'multiple-choice') throw new Error('fixture');
+    const item = task.items[0]!;
+    // Match the exact answer-key namespace used by ExamPage and examResults.
+    const key = task.id + '/' + item.id;
+    save(answer(s, key, item.correct, 1500));
+    const raw = localStorage.getItem(SESSION_KEY)!;
+    expect(JSON.parse(raw).taskRevisions).toHaveLength(4);
+    const restored = load(localStorage, 2000)!;
+    expect(restored.answers[key]).toBe(item.correct);
+    expect(examResults(restored).filter(result => result.status === 'correct')).toHaveLength(1);
+    const changed = { ...task, items: task.items.map((q, i) => i === 0 ? { ...q, correct: q.options.find(o => o.id !== q.correct)!.id } : q) };
+    const changedPool = exercises.map(e => e.id === task.id ? changed : e);
+    expect(examResults({ ...restored, tasks: [changed, ...restored.tasks.slice(1)] }).filter(result => result.status === 'correct')).toHaveLength(0);
+    expect(load(localStorage, 2000, 'lugemine', changedPool)).toBeNull();
+    const reviewedPool = exercises.map(e => e.id === task.id ? { ...e, review: { ...e.review, note: 'New independent review note.' } } : e);
+    expect(load(localStorage, 2000, 'lugemine', reviewedPool)?.answers[key]).toBe(item.correct);
+    expect(load(localStorage, 2000, 'lugemine', exercises.map(e => e.id === task.id ? { ...e, version: e.version + 1 } : e))).toBeNull();
+    expect(localStorage.getItem(SESSION_KEY)).toBe(raw);
+    expect(load(localStorage, 2000)?.answers[key]).toBe(item.correct);
+  });
+  it('retains the exact old record in recovery storage before replacement', () => {
+    const raw = 'old incompatible raw attempt';
+    localStorage.setItem(SESSION_KEY, raw);
+    const prefix = 'eesti-b2:test-recovery';
+    localStorage.setItem(prefix + ':exam-lugemine', 'earlier recovery');
+    preserveUnrestorableSession(localStorage, 'lugemine', prefix);
+    expect(localStorage.getItem(prefix + ':exam-lugemine')).toBe('earlier recovery');
+    expect(localStorage.getItem(prefix + ':exam-lugemine:1')).toBe(raw);
+    expect(localStorage.getItem(SESSION_KEY)).toBe(raw);
+    preserveUnrestorableSession(localStorage, 'lugemine', prefix);
+    expect(localStorage.getItem(prefix + ':exam-lugemine:2')).toBeNull();
+    localStorage.removeItem(prefix + ':exam-lugemine');
+    localStorage.removeItem(prefix + ':exam-lugemine:1');
+  });
+  it('does not replace the live record if recovery cannot be written', () => {
+    const raw = 'old record';
+    const storage = { getItem: (key: string) => key === SESSION_KEY ? raw : null, setItem: () => { throw new Error('quota'); } } as unknown as Storage;
+    expect(() => preserveUnrestorableSession(storage, 'lugemine', 'recovery')).toThrow('quota');
+    expect(storage.getItem(SESSION_KEY)).toBe(raw);
   });
 });

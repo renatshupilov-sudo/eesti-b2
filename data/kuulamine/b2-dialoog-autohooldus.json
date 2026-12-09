@@ -1,0 +1,216 @@
+{
+  "id": "b2-dialoog-autohooldus",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kõne autoteenindusse",
+    "ru": "Звонок в автосервис"
+  },
+  "instruction": {
+    "et": "Kuula telefonikõnet autoteenindusse. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega. Teenindaja soovitused on harjutuse sisu, mitte autoohutuse nõuanne.",
+    "ru": "Прослушайте телефонный звонок в автосервис. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno. Советы сотрудника сервиса — содержание упражнения, а не совет по безопасности автомобиля."
+  },
+  "skill": "kuulamine",
+  "topic": "transport",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-autohooldus.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Mari",
+      "B": "Albert"
+    },
+    "speakerNames": {
+      "A": "Liina",
+      "B": "Teenindaja"
+    },
+    "script": [
+      {
+        "speaker": "B",
+        "text": "Autoteenindus, tere! Kuidas saan aidata?"
+      },
+      {
+        "speaker": "A",
+        "text": "Tere! Tõin eile oma auto teile hooldusesse ja mulle öeldi, et see saab täna kella neljaks valmis. Tahtsin küsida, kas kõik läheb plaanipäraselt."
+      },
+      {
+        "speaker": "B",
+        "text": "Hetk, ma vaatan. Teie autol vahetasime õli ja filtrid, see on tehtud. Aga hoolduse ajal märkas mehaanik, et eesmised piduriklotsid on peaaegu läbi kulunud. Need tuleks lähiajal vahetada."
+      },
+      {
+        "speaker": "A",
+        "text": "Kui kiiresti? Kas nendega võib veel sõita?"
+      },
+      {
+        "speaker": "B",
+        "text": "Soovitan piduriklotsid enne pikemat sõitu ära vahetada. Enne kui auto teile üle anname, peab mehaanik hindama, kas sellega on ohutu sõita."
+      },
+      {
+        "speaker": "A",
+        "text": "Mul on just nädalavahetusel plaanis Pärnusse sõita. Kui palju vahetus maksaks ja kas te saaksite selle täna ära teha?"
+      },
+      {
+        "speaker": "B",
+        "text": "Klotsid koos tööga maksavad umbes sada kakskümmend eurot. Klotsid on meil laos olemas, aga täna on mehaanikud kella kuueni kinni. Kui sobib, jätame auto ööseks siia ja homme lõunaks saate selle kätte."
+      },
+      {
+        "speaker": "A",
+        "text": "Homme hommikul on mul autot tööle minekuks vaja. Kas ma saaksin auto täna kätte ja tooksin selle homme õhtul tagasi?"
+      },
+      {
+        "speaker": "B",
+        "text": "Kui mehaanik kinnitab, et autoga on ohutu sõita, siis sobib. Klotsid vahetaksime ülehomme hommikul ja auto oleks valmis kella üheteistkümneks. Kas nii on teile mugav?"
+      },
+      {
+        "speaker": "A",
+        "text": "Sobib, siis jõuan ikka enne nädalavahetust. Kas saaksite mulle ka kirjaliku hinnapakkumise saata?"
+      },
+      {
+        "speaker": "B",
+        "text": "Loomulikult, saadan selle kohe meiliga. Ja muide, kuna teie auto oli just meil hoolduses, saate klotsid kümme protsenti soodsamalt."
+      },
+      {
+        "speaker": "A",
+        "text": "Väga hea, aitäh! Tulen siis täna kella neljaks."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "9da083830a49116b3b3cb9609cbdc35c8efb1a255bc6a084ebbdcff5676b0ea8",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "3b6d82765724e7ea0ca30a0f640512dea195f90b5aa263cf13bfbd47be542bfc",
+    "configSha256": "c09ba2d95d57c418e20c47e4f21fcc79c152a24b5841cf17f8ecf8b27679b97a",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "3b6d82765724e7ea0ca30a0f640512dea195f90b5aa263cf13bfbd47be542bfc"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Miks Liina helistab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Et uurida, kuidas hooldus edeneb."
+        },
+        {
+          "id": "b",
+          "text": "Et teatada, et ta tuleb autole hiljem järele."
+        },
+        {
+          "id": "c",
+          "text": "Et kaevata halva teeninduse üle."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Liina helistab, et küsida, kas auto saab lubatud ajaks, kella neljaks, valmis. Hilisemast järeletulekust ega kaebusest ta ei räägi.",
+        "ru": "Лийна звонит спросить, будет ли машина готова к обещанному времени, к четырём часам. О том, что заберёт машину позже, или о жалобе она не говорит."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida mehaanik hoolduse ajal märkas?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Mootoris oli vale õli."
+        },
+        {
+          "id": "b",
+          "text": "Üks filtritest oli katki ja lekkis."
+        },
+        {
+          "id": "c",
+          "text": "Esirataste pidurid vajavad peagi hoolt."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Mehaanik märkas, et eesmised piduriklotsid on peaaegu läbi kulunud. Õli ja filtrid vahetati tavalise hoolduse käigus; nende vigadest juttu ei ole.",
+        "ru": "Механик заметил, что передние тормозные колодки почти стёрлись. Масло и фильтры заменили при обычном ТО; о неисправностях в них речи нет."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mida soovitab teenindaja enne pikemat sõitu teha?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Lasta rehvirõhku kontrollida."
+        },
+        {
+          "id": "b",
+          "text": "Vahetada piduriklotsid välja."
+        },
+        {
+          "id": "c",
+          "text": "Lasta õli uuesti vahetada."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Teenindaja soovitab piduriklotsid enne pikemat sõitu ära vahetada; enne auto üleandmist hindab mehaanik, kas sellega on ohutu sõita. Rehvidest juttu ei ole ja õli on juba vahetatud.",
+        "ru": "Сотрудник советует заменить колодки перед дальней поездкой; перед тем как вернуть машину, механик оценит, безопасно ли на ней ездить. О шинах речи нет, а масло уже заменили."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Miks ei taha Liina autot ööseks teenindusse jätta?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta vajab autot järgmisel hommikul."
+        },
+        {
+          "id": "b",
+          "text": "Teenindus on öösel suletud."
+        },
+        {
+          "id": "c",
+          "text": "Ta sõidab juba homme hommikul Pärnusse."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Liina vajab autot järgmisel hommikul tööle minekuks. Teeninduse lahtiolekust öösel juttu ei ole ja Pärnusse sõidab ta alles nädalavahetusel.",
+        "ru": "Машина нужна Лийне на следующее утро, чтобы ехать на работу. О работе сервиса ночью речи нет, а в Пярну она поедет только на выходных."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Miks saab Liina soodustust?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta maksab kogu summa kohe sularahas."
+        },
+        {
+          "id": "b",
+          "text": "Ta broneeris aja internetis."
+        },
+        {
+          "id": "c",
+          "text": "Auto oli just seal hoolduses."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Soodustus antakse, sest auto oli just selles teeninduses hoolduses. Kümme protsenti soodsamalt saab ta klotsid; kas see vähendab ka kogu hinda, ei öelda. Sularahast ega internetibroneeringust juttu ei ole.",
+        "ru": "Скидку дают, потому что машина только что проходила ТО в этом сервисе. На десять процентов дешевле будут колодки; снижается ли общая цена, не сказано. О наличных или онлайн-записи речи нет."
+      }
+    }
+  ]
+}

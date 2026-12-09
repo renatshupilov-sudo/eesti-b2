@@ -4,7 +4,8 @@ import { fmt, loc } from '../i18n';
 import { Card, Button, PageTitle } from '../components/ui';
 import { getWritingTask, countWords, criteriaFor } from '../services/content/writingTasks';
 import { writingSamples } from '../services/exam/writingSamples';
-import { startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, isExpired, remainingMs, submit, type WritingSession } from '../services/exam/writingSession';
+import { BACKUP_KEY } from '../services/storage/storage';
+import { WRITING_SESSION_KEY, preserveUnrestorableWriting, startWriting, updateDraft, saveWriting, loadWriting, recordWriting, writingHistory, isExpired, remainingMs, submit, type WritingSession } from '../services/exam/writingSession';
 
 export function ExamWritingPage() {
   const { t, lang } = useAppState();
@@ -12,6 +13,9 @@ export function ExamWritingPage() {
   const current = useRef(session);
   const [now, setNow] = useState(Date.now);
   const [failed, setFailed] = useState(false);
+  const [unrestorable, setUnrestorable] = useState(() => {
+    try { return session === null && localStorage.getItem(WRITING_SESSION_KEY) !== null; } catch { return false; }
+  });
   function persist(next: WritingSession) {
     current.current = next;
     setSession(next);
@@ -42,8 +46,17 @@ export function ExamWritingPage() {
   const begin = () => {
     try {
       const s = startWriting(Date.now(), current.current?.taskIds, writingHistory().map(r => ({ startedAt: r.startedAt, taskIds: r.tasks.map(task => task.id) })));
+      if (current.current === null && localStorage.getItem(WRITING_SESSION_KEY) !== null) {
+        if (!window.confirm(t.exam.writingRecoverConfirm)) return;
+        preserveUnrestorableWriting(localStorage, BACKUP_KEY);
+      }
+      // Commit the new attempt before exposing it in the UI.
+      saveWriting(s);
+      current.current = s;
+      setSession(s);
+      setUnrestorable(false);
       setNow(s.startedAt);
-      persist(s);
+      setFailed(false);
     } catch { setFailed(true); }
   };
   const done = session !== null && session.submittedAt !== null;
@@ -52,6 +65,7 @@ export function ExamWritingPage() {
     <PageTitle lead={t.exam.writingIntro}>{t.exam.writingTitle}</PageTitle>
     <p>{t.exam.note} {t.exam.writingNoScore}</p>
     {failed && <p role="alert">{t.exam.error}</p>}
+    {unrestorable && !session && <p role="alert">{t.exam.writingRecoverNote}</p>}
     {!session ? <Button onClick={begin}>{t.exam.start}</Button> : <>
       <div className="sticky top-14 z-20 rounded-lg bg-white p-3 shadow dark:bg-slate-900">
         {t.exam.time}: <span data-testid="exam-timer">{Math.floor(seconds / 60)}:{String(seconds % 60).padStart(2, '0')}</span>
