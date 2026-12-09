@@ -1332,7 +1332,7 @@
     },
     "topic": "tervis",
     "level": "B2",
-    "situation": "Sinu perearstikeskus muutis vastuvõtuaja broneerimise korda: vastuvõtuaega saab nüüd broneerida peamiselt veebis ja telefon on avatud ainult kaks tundi päevas. Sinu eakal pereliikmel, kes ei kasuta arvutit, on olnud raske arsti juurde aega saada. Kirjuta perearstikeskuse juhatajale kiri.",
+    "situation": "Sinu perearstikeskus muutis vastuvõtuaja broneerimise korda: vastuvõtuaega saab nüüd broneerida peamiselt veebis, telefonitsi aga ainult kahe tunni jooksul päevas. Sinu eakal pereliikmel, kes ei kasuta arvutit, on olnud raske arsti juurde aega saada. Kirjuta perearstikeskuse juhatajale kiri.",
     "points": [
       "Tutvusta end lühidalt ja selgita, miks kirjutad.",
       "Kirjelda, millised raskused on uue korra tõttu tekkinud, ja too näide.",
@@ -1387,7 +1387,8 @@
     "targetWords": 140,
     "minutes": 35,
     "status": "prototype",
-    "note": "AI-authored original task; human linguistic review pending."
+    "note": "AI-authored original task; human linguistic review pending.",
+    "version": 2
   },
   {
     "id": "arutlus-tehisintellekt-kodutoodes",
@@ -1455,13 +1456,13 @@
         "kokku võttes",
         "seega",
         "seetõttu arvan",
-        "lõpetuseks",
-        "minu arvates"
+        "lõpetuseks"
       ]
     ],
     "targetWords": 180,
     "minutes": 45,
     "status": "prototype",
-    "note": "AI-authored original task; human linguistic review pending."
+    "note": "AI-authored original task; human linguistic review pending.",
+    "version": 2
   }
 ]
