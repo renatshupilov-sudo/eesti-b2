@@ -141,26 +141,26 @@
     },
     {
       "id": "i5",
-      "text": "Pärast erakordselt kuiva suve tuli talul osta tavalisest rohkem sööta. Lisakulu ületas selleks aastaks kavandatud summa ja põhjustas talule majanduslikku {{g5}}.",
+      "text": "Erakordselt kuiva suve järel jäi talu viljasaak poole väiksemaks kui tavaliselt. Põud tekitas talule suure {{g5}}.",
       "gaps": [
         {
           "id": "g5",
           "answers": [
-            "kahju"
+            "saagikao"
           ],
           "options": [
-            "kahju",
-            "toetust",
-            "kasvu",
-            "ülejääki"
+            "saagikao",
+            "ülejäägi",
+            "toetuse",
+            "tulu"
           ],
           "explanation": {
-            "et": "Majanduslik kahju tähendab rahalist kaotust. Toetus on abiks saadud raha, kasv ja ülejääk tähendaksid, et raha või tulu jäi rohkem. Kavandatust suurem kulu halvendas talu rahalist olukorda.",
-            "ru": "Majanduslik kahju — экономический ущерб. Toetus — поддержка, kasv — рост, ülejääk — излишек; они означали бы, что денег стало больше. Расходы сверх плана ухудшили финансовое положение хозяйства."
+            "et": "Saagikadu – saagi vähenemine võrreldes tavapärasega, näiteks põua või rahe tõttu. Ülejääk, toetus ja tulu tähendaksid, et talu sai midagi juurde. Siin jäi saak poole väiksemaks.",
+            "ru": "Saagikadu — потеря урожая по сравнению с обычным, например из-за засухи или града. Ülejääk (излишек), toetus (поддержка) и tulu (доход) означали бы, что хозяйство что-то получило. Здесь урожай уменьшился вдвое."
           },
           "references": [
             {
-              "sonaveeb": "kahju"
+              "sonaveeb": "saagikadu"
             }
           ]
         }
@@ -168,7 +168,7 @@
     },
     {
       "id": "i6",
-      "text": "Uues linnaosas kavandati rohkem varjulisi puhkekohti, et elanikud saaksid palava ilmaga varjus puhata. Sel viisil loodeti kuumuse mõju igapäevaelule {{g6}}.",
+      "text": "Uues linnaosas kavandati rohkem varjulisi puhkekohti, et elanikud saaksid palava ilmaga puhata. Sel viisil loodeti kuumuse mõju igapäevaelule {{g6}}.",
       "gaps": [
         {
           "id": "g6",
