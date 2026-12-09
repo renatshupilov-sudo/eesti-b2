@@ -1,14 +1,14 @@
 {
   "id": "tingiv-koneviis-b2",
-  "version": 4,
+  "version": 5,
   "type": "dropdown",
   "title": {
     "et": "Tingiv kõneviis: olevik ja minevik",
     "ru": "Условное наклонение: настоящее и прошедшее время"
   },
   "instruction": {
-    "et": "Loe olukorda ja vali tähenduse, ajavormi ning kõneviisi poolest sobiv tegusõnavorm. Tegemist on väljamõeldud olukordadel põhineva harjutusega.",
-    "ru": "Прочитайте ситуацию и выберите форму глагола, подходящую по смыслу, времени и наклонению. Упражнение основано на вымышленных ситуациях."
+    "et": "Loe olukorda ja vali tähenduse, ajavormi ning kõneviisi poolest sobiv tegusõnavorm. Tegemist on väljamõeldud olukordadel põhineva harjutusega. See on grammatika treening, mitte ametlik eksamiülesanne.",
+    "ru": "Прочитайте ситуацию и выберите форму глагола, подходящую по смыслу, времени и наклонению. Упражнение основано на вымышленных ситуациях. Это тренировка грамматики, а не официальное экзаменационное задание."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -231,7 +231,7 @@
     },
     {
       "id": "i8",
-      "text": "Dokumente vaadates käitus ta nii süüdlaslikult, otsekui ta ise need eelmisel õhtul {{g8}}; salvestisest oli aga näha, et süüdi oli teine inimene.",
+      "text": "Rikutud dokumente vaadates käitus ta nii süüdlaslikult, otsekui ta ise need eelmisel õhtul {{g8}}; salvestisest oli aga näha, et dokumente oli rikkunud teine inimene.",
       "grammar": [
         "tingiv-koneviis"
       ],
@@ -304,9 +304,9 @@
             "oleks"
           ],
           "options": [
-            "oleks",
             "on",
             "oli",
+            "oleks",
             "oleksime"
           ],
           "explanation": {
@@ -335,8 +335,8 @@
           ],
           "options": [
             "ei ole",
-            "ei olnud",
             "ei oleks",
+            "ei olnud",
             "ei oleks olnud"
           ],
           "explanation": {
@@ -353,7 +353,7 @@
     },
     {
       "id": "i12",
-      "text": "Uks oli öösel lukustamata ja võõras inimene pääses sealt sisse. Kui ma oleksin eile õhtul ukse lukustanud, {{g12}} ta sealt sisse pääsenud.",
+      "text": "Uks oli öösel lukustamata ja võõras inimene pääses selle kaudu sisse. Kui ma oleksin eile õhtul ukse lukustanud, {{g12}} ta seda ust lihtsalt avada saanud.",
       "grammar": [
         "tingiv-koneviis"
       ],
@@ -364,14 +364,14 @@
             "ei oleks"
           ],
           "options": [
-            "pole",
             "ei oleks",
+            "pole",
             "oleks",
             "ei olnud"
           ],
           "explanation": {
-            "et": "Ei oleks pääsenud väljendab minevikus tegelikkusele vastupidist eitavat tulemust. Oleks pääsenud väljendaks jaatavat tulemust, mis ei sobi ukse lukustamise mõttega; pole pääsenud ja ei olnud pääsenud kirjeldaksid tegelikku minevikku, kuid inimene pääses sisse.",
-            "ru": "Ei oleks pääsenud выражает отрицательный контрфактический результат в прошлом. Oleks pääsenud обозначало бы утвердительный результат, не соответствующий смыслу запирания двери; pole pääsenud и ei olnud pääsenud описывали бы фактическое прошлое, но человек проник внутрь."
+            "et": "Ei oleks saanud on tingiva kõneviisi mineviku eitav vorm. Kõneleja kujutleb minevikus tegelikust erinevat võimalust. Oleks saanud oleks jaatav; pole saanud ja ei olnud saanud kirjeldaksid tegelikku olukorda.",
+            "ru": "Ei oleks saanud — отрицательная форма прошедшего времени условного наклонения. Говорящий представляет иной, чем в действительности, вариант прошлого. Oleks saanud — утвердительная форма; pole saanud и ei olnud saanud описывали бы действительную ситуацию."
           },
           "references": [
             {
