@@ -1,14 +1,14 @@
 {
   "id": "turvalisus-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: turvalisus",
     "ru": "Словосочетания B2: безопасность"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad on harjutuseks välja mõeldud.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации вымышлены для упражнения."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad on harjutuseks välja mõeldud. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации вымышлены для упражнения. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "turvalisus",
@@ -42,8 +42,8 @@
           ],
           "options": [
             "teadmiseks",
-            "arvele",
             "kasutusele",
+            "arvele",
             "tagasi"
           ],
           "explanation": {
@@ -60,7 +60,7 @@
     },
     {
       "id": "i2",
-      "text": "Pärast ümberehitust ei vasta hoone ohutusjuhend enam tegelikkusele, seega tuleb see {{g2}}.",
+      "text": "Pärast ümberehitust on hoones endisest erinevad väljapääsud. Ohutusjuhend tuleb uue ruumiplaani põhjal {{g2}}, et töötajad oskaksid leida õiged väljapääsud.",
       "gaps": [
         {
           "id": "g2",
@@ -68,14 +68,14 @@
             "ajakohastada"
           ],
           "options": [
-            "ajakohastada",
             "tühistada",
             "salastada",
-            "lühendada"
+            "lühendada",
+            "ajakohastada"
           ],
           "explanation": {
-            "et": "Ajakohastama tähendab millegi praegustele oludele vastavaks muutmist. Tühistamine lõpetaks juhendi kehtivuse, salastamine piiraks juurdepääsu ja lühendamine muudaks teksti lühemaks. Pärast ümberehitust peab juhend kirjeldama hoonet sellisena, nagu see praegu on.",
-            "ru": "Ajakohastama — обновить, привести в соответствие с нынешними условиями. Tühistama — отменить, salastama — засекретить, lühendama — сократить. После перестройки инструкция должна описывать здание таким, какое оно сейчас."
+            "et": "Ajakohastama – muutma millegi praegustele oludele vastavaks. Tühistamine lõpetaks juhendi kehtivuse, salastamine piiraks ligipääsu, lühendamine muudaks teksti lühemaks. Siin tuleb juhendit kohandada hoone uue ruumiplaaniga.",
+            "ru": "Ajakohastama — актуализировать, привести в соответствие с нынешними условиями. Отмена, засекречивание и сокращение не обозначают обновление инструкции с учётом новой планировки."
           },
           "references": [
             {
@@ -95,9 +95,9 @@
             "hajutab"
           ],
           "options": [
-            "hajutab",
             "hindab",
             "kaardistab",
+            "hajutab",
             "eirab"
           ],
           "explanation": {
@@ -158,10 +158,10 @@
             "vabana"
           ],
           "options": [
-            "vabana",
             "varjatuna",
             "suletuna",
-            "hõivatuna"
+            "hõivatuna",
+            "vabana"
           ],
           "explanation": {
             "et": "Teed vabana hoidma tähendab, et seal ei ole liikumist takistavaid esemeid. Suletuna, varjatuna ja hõivatuna hoidmine kirjeldaks teistsugust olukorda. Takistus eemaldati just selleks, et liikumistee jääks vabaks.",
@@ -189,8 +189,8 @@
           ],
           "options": [
             "kuulutada",
-            "sorteerida",
             "meelitada",
+            "sorteerida",
             "jagada"
           ],
           "explanation": {
@@ -218,8 +218,8 @@
             "ennetada"
           ],
           "options": [
-            "fikseerida",
             "ennetada",
+            "fikseerida",
             "kirjeldada",
             "eirata"
           ],
@@ -250,8 +250,8 @@
           "options": [
             "nõu",
             "alla",
-            "järele",
-            "teada"
+            "teada",
+            "järele"
           ],
           "explanation": {
             "et": "Millestki kellelegi teada andma tähendab sellest teatamist. Nõu andma tähendab soovituste jagamist, järele andma näiteks vastupanust loobumist ja alla andma alistumist. Elanik teavitab juhatust lõhutud uksest, mitte ei anna soovitusi.",
@@ -275,9 +275,9 @@
             "kajastuks"
           ],
           "options": [
+            "kajastuks",
             "hajuks",
             "puuduks",
-            "kajastuks",
             "ununeks"
           ],
           "explanation": {
@@ -302,14 +302,14 @@
             "maandada"
           ],
           "options": [
-            "maandada",
             "kaardistada",
             "hinnata",
+            "maandada",
             "jagada"
           ],
           "explanation": {
-            "et": "Riski maandama tähendab ohu tõenäosuse või mõju vähendamist. Riske kaardistatakse ja hinnatakse siis, kui neid alles otsitakse ja võrreldakse; korraldajad olid ohukoha juba leidnud. Riski jagama tähendab selle osalist üleandmist teisele (nt kindlustusele); ruumipaigutuse muutmine riski ei jaga. Ruumipaigutuse muutmine vähendab komistamise ohtu.",
-            "ru": "Riski maandama — снижать риск, смягчать его. Kaardistama и hindama — выявлять и оценивать риски; организаторы уже нашли опасное место. Riski jagama — частично передать риск другому (например, страховщику); перестановка этого не делает. Изменение расстановки снижает опасность споткнуться."
+            "et": "Riski maandama – vähendama ohu realiseerumise tõenäosust või selle võimalikku mõju. Kaardistamine ja hindamine on riskide analüüsimise tegevused; jagamine võib tähendada vastutuse ja kulude jaotamist. Ruumipaigutuse muutmise eesmärk on siin vähendada komistamisohtu.",
+            "ru": "Riski maandama — снижать вероятность риска или его возможные последствия. Kaardistama и hindama обозначают выявление и оценку рисков, jagama может относиться к распределению ответственности и расходов. Здесь изменение планировки призвано снизить опасность споткнуться."
           },
           "references": [
             {
@@ -354,22 +354,22 @@
     },
     {
       "id": "i12",
-      "text": "Et pikk elektrikatkestus ei jätaks hooldekodu ilma soojata, paigaldati sinna generaator, mis {{g12}} katkematu elektrivarustuse.",
+      "text": "Hooldekodu varutoitesüsteemi eesmärk on {{g12}} elektrivarustus ka võrgukatkestuse ajal, et vajalikud seadmed saaksid edasi töötada.",
       "gaps": [
         {
           "id": "g12",
           "answers": [
-            "tagab"
+            "tagada"
           ],
           "options": [
-            "tagab",
-            "tõendab",
-            "kinnitab",
-            "kontrollib"
+            "tõendada",
+            "tagada",
+            "kinnitada",
+            "kontrollida"
           ],
           "explanation": {
-            "et": "Elektrivarustust tagama – hoolitsema selle eest, et elekter ei katkeks. Tõendama tähendab millegi õigsuse näitamist, kinnitama heakskiitmist või õigeks tunnistamist ja kontrollima ülevaatamist. Generaator hoiab elektri olemas ka katkestuse ajal.",
-            "ru": "Elektrivarustust tagama — обеспечивать электроснабжение. Tõendama — доказывать, kinnitama — подтверждать, утверждать, kontrollima — проверять. Генератор сохраняет электричество и во время отключения."
+            "et": "Elektrivarustust tagama – kindlustama elektriga varustatuse. Siin kirjeldatakse varutoitesüsteemi eesmärki, mitte tõendatud katkematust igas olukorras. Tõendamine, kinnitamine ja kontrollimine ei tähenda ise elektri olemasolu kindlustamist.",
+            "ru": "Elektrivarustust tagama — обеспечивать электроснабжение. Здесь описана цель резервной системы, а не гарантия бесперебойной работы при любых условиях. Остальные глаголы сами по себе не обозначают обеспечение электричеством."
           },
           "references": [
             {
