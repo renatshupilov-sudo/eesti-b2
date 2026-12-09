@@ -1,14 +1,14 @@
 {
   "id": "ilm-kliima-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: ilm ja kliima",
     "ru": "Словосочетания B2: погода и климат"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad ja arvud on harjutuseks välja mõeldud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации и числа вымышлены для упражнения."
   },
   "skill": "sonavara",
   "topic": "ilm-ja-kliima",
@@ -25,34 +25,31 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+    "note": "Original fictional AI-authored practice (Claude). GPT context revision; Claude B2 fixes after audit (i2/i3/i10 replaced, definition giveaways removed in i1/i8, distractors, grammar, tags). Independent linguistic and human review pending."
   },
   "items": [
     {
       "id": "i1",
-      "text": "Ilmateade {{g1}} homseks tugevat tuult ja vihma.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Ilmateenistus sai hommikul uued vaatlusandmed, mis erinesid eilsetest. Seepärast tuli järgmise päeva prognoosi {{g1}}.",
       "gaps": [
         {
           "id": "g1",
           "answers": [
-            "lubab"
+            "täpsustada"
           ],
           "options": [
-            "hoiatab",
-            "lubab",
-            "soovib",
-            "kardab"
+            "säilitada",
+            "eirata",
+            "täpsustada",
+            "varjata"
           ],
           "explanation": {
-            "et": "Ilmateade lubab (= ennustab) midagi: siin osastava sihitisega (tugevat tuult). Hoiatama nõuab „millegi eest“; soovima ja kartma ei sobi ilmateate kohta.",
-            "ru": "Ilmateade lubab — прогноз обещает (с партитивом). Hoiatama требует «millegi eest»; soovima и kartma о прогнозе не говорят."
+            "et": "Prognoosi täpsustama tähendab selle korrigeerimist uuema või täpsema teabe põhjal. Säilitamine jätaks prognoosi samaks, eiramine tähendaks sellega mitte arvestamist ja varjamine selle avaldamata jätmist. Uued andmed on põhjus prognoosi parandada.",
+            "ru": "Prognoosi täpsustama — уточнить прогноз. Säilitama — сохранить, eirama — игнорировать, varjama — скрывать. Новые данные — причина поправить прогноз."
           },
           "references": [
             {
-              "sonaveeb": "lubama"
+              "sonaveeb": "täpsustama"
             }
           ]
         }
@@ -60,32 +57,26 @@
     },
     {
       "id": "i2",
-      "text": "Öösel langeb temperatuur alla {{g2}}.",
-      "grammar": [
-        "kaanded"
-      ],
+      "text": "Vaatlusandmete järgi on rannikulinnas talved pehmemad ja suved jahedamad kui sisemaa linnas, sest lähedal asuv meri {{g2}} temperatuuri erinevusi aastaaegade vahel.",
       "gaps": [
         {
           "id": "g2",
           "answers": [
-            "nulli"
+            "tasandab"
           ],
           "options": [
-            "nullist",
-            "nulli",
-            "nullil",
-            "null"
+            "tasandab",
+            "põhjustab",
+            "kiirendab",
+            "mõõdab"
           ],
           "explanation": {
-            "et": "Eessõna „alla“ nõuab omastavat: alla nulli. Nullini langema oleks ilma „alla“-ta (langeb nullini).",
-            "ru": "Предлог «alla» требует генитива: alla nulli. Nullini — без «alla» (langeb nullini)."
+            "et": "Erinevusi tasandama tähendab nende väiksemaks ja ühtlasemaks muutmist: pehmem talv ja jahedam suvi tähendavad väiksemat vahet. Põhjustama tähendaks, et meri tekitab erinevused, kiirendama sobib protsessi, mitte erinevuse kohta, ja mõõta saab mõõteriist, mitte veekogu.",
+            "ru": "Erinevusi tasandama — сглаживать различия: более мягкая зима и более прохладное лето означают меньшую разницу. Põhjustama — вызывать (тогда море создавало бы различия), kiirendama — ускорять (говорят о процессе, а не о различии), mõõtma — измерять (это делает прибор, а не водоём)."
           },
           "references": [
             {
-              "sonaveeb": "null"
-            },
-            {
-              "sonaveeb": "alla"
+              "sonaveeb": "tasandama"
             }
           ]
         }
@@ -93,29 +84,29 @@
     },
     {
       "id": "i3",
-      "text": "Väljas sajab {{g3}}, nii et võta vihmavari kaasa.",
-      "grammar": [
-        "kaanded"
-      ],
+      "text": "Nii juulis kui ka augustis sadas 60 millimeetrit vihma, kuid juulis tuli see paari päeva jooksul, augustis aga ühtlaselt kogu kuu vältel. Seega erines kahe kuu sademete {{g3}}.",
       "gaps": [
         {
           "id": "g3",
           "answers": [
-            "vihma"
+            "jaotus"
           ],
           "options": [
-            "vihmale",
-            "vihma",
-            "vihmast",
-            "vihmaga"
+            "hulk",
+            "koostis",
+            "mõõtmine",
+            "jaotus"
           ],
           "explanation": {
-            "et": "Lauses „Väljas sajab …“ on sademe nimetus osastavas: sajab vihma, lund, rahet. (Kui sade on lause alguses alus, on see nimetavas: vihm sajab.)",
-            "ru": "В предложении «Väljas sajab …» осадки стоят в партитиве: sajab vihma, lund, rahet. (Если осадки — подлежащее в начале, то номинатив: vihm sajab.)"
+            "et": "Sademete jaotus näitab, kuidas sademed ajas või ruumis paiknevad. Hulk oli mõlemas kuus sama (60 mm), koostis puudutab aine koostisosi ja mõõtmine on andmete kogumise viis. Erinevus oli selles, millal vihm maha tuli.",
+            "ru": "Sademete jaotus — распределение осадков во времени или пространстве. Hulk (количество) в оба месяца одинаково (60 мм), koostis — состав вещества, mõõtmine — способ сбора данных. Различие в том, когда выпал дождь."
           },
           "references": [
             {
-              "sonaveeb": "sadama"
+              "sonaveeb": "jaotus"
+            },
+            {
+              "sonaveeb": "sademed"
             }
           ]
         }
@@ -123,29 +114,26 @@
     },
     {
       "id": "i4",
-      "text": "Kliimamuutuste tõttu {{g4}} meretase aasta-aastalt.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Kahe aasta jooksul tehtud mõõtmiste põhjal ei tahtnud uurijad veel otsustada, kas muutus on pikaajaline. Nad pidasid vajalikuks koguda rohkem andmeid, enne kui kliima kohta kindlaid {{g4}} teha.",
       "gaps": [
         {
           "id": "g4",
           "answers": [
-            "tõuseb"
+            "järeldusi"
           ],
           "options": [
-            "kõrgub",
-            "tõuseb",
-            "ärkab",
-            "lendab"
+            "ettepanekuid",
+            "järeldusi",
+            "lubadusi",
+            "kokkuleppeid"
           ],
           "explanation": {
-            "et": "Meretase tõuseb on kindel ühend. Kõrguma tähendab kõrgel olemist (mäed kõrguvad); ärkama ja lendama ei sobi meretaseme kohta.",
-            "ru": "Meretase tõuseb — уровень моря поднимается. Kõrguma — возвышаться (mäed kõrguvad); ärkama и lendama об уровне моря не говорят."
+            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal millegi tuletamist. Ettepanekuid tehakse tegevuse soovitamiseks, lubadus väljendab kohustust ja kokkulepe ühise otsuseni jõudmist. Andmeid oli veel vähe, seepärast ei tahetud kliima kohta kindlaid järeldusi teha.",
+            "ru": "Järeldusi tegema — делать выводы. Ettepanek — предложение, lubadus — обещание, kokkulepe — соглашение. Данных было ещё мало, поэтому твёрдых выводов о климате делать не хотели."
           },
           "references": [
             {
-              "sonaveeb": "tõusma"
+              "sonaveeb": "järeldus"
             }
           ]
         }
@@ -153,29 +141,26 @@
     },
     {
       "id": "i5",
-      "text": "Pikk põud {{g5}} põllumeestele suurt kahju.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Erakordselt kuiva suve järel jäi talu viljasaak poole väiksemaks kui tavaliselt. Põud tekitas talule suure {{g5}}.",
       "gaps": [
         {
           "id": "g5",
           "answers": [
-            "tekitas"
+            "saagikao"
           ],
           "options": [
-            "kandis",
-            "tekitas",
-            "sai",
-            "võttis"
+            "saagikao",
+            "ülejäägi",
+            "toetuse",
+            "tulu"
           ],
           "explanation": {
-            "et": "Kahju tekitama (kellele) = kahjustama. Kahju kandma tähendab ise kahju saamist (põllumehed kandsid kahju), saama ja võtma ei sobi.",
-            "ru": "Kahju tekitama — причинять ущерб. Kahju kandma — самому нести ущерб (põllumehed kandsid kahju); saama, võtma не подходят."
+            "et": "Saagikadu – saagi vähenemine võrreldes tavapärasega, näiteks põua või rahe tõttu. Ülejääk, toetus ja tulu tähendaksid, et talu sai midagi juurde. Siin jäi saak poole väiksemaks.",
+            "ru": "Saagikadu — потеря урожая по сравнению с обычным, например из-за засухи или града. Ülejääk (излишек), toetus (поддержка) и tulu (доход) означали бы, что хозяйство что-то получило. Здесь урожай уменьшился вдвое."
           },
           "references": [
             {
-              "sonaveeb": "kahju"
+              "sonaveeb": "saagikadu"
             }
           ]
         }
@@ -183,29 +168,29 @@
     },
     {
       "id": "i6",
-      "text": "Tugev lumesadu muutis teed raskesti {{g6}}.",
-      "grammar": [
-        "kaanded"
-      ],
+      "text": "Uues linnaosas kavandati rohkem varjulisi puhkekohti, et elanikud saaksid palava ilmaga puhata. Sel viisil loodeti kuumuse mõju igapäevaelule {{g6}}.",
       "gaps": [
         {
           "id": "g6",
           "answers": [
-            "läbitavaks"
+            "leevendada"
           ],
           "options": [
-            "läbitav",
-            "läbitavana",
-            "läbitavaks",
-            "läbitava"
+            "põhjendada",
+            "võimendada",
+            "leevendada",
+            "mõõta"
           ],
           "explanation": {
-            "et": "Muutma (milliseks?) nõuab saavat: muutis teed raskesti läbitavaks.",
-            "ru": "Muutma (каким?) требует транслатива: muutis teed raskesti läbitavaks."
+            "et": "Mõju leevendama tähendab selle kahjulike tagajärgede vähendamist. Võimendamine suurendaks mõju, põhjendamine selgitaks selle põhjust ning mõõtmine annaks selle kohta andmeid. Varjulised kohad on kavandatud kuumuse mõju vähendamiseks.",
+            "ru": "Leevendama — смягчать, ослаблять неблагоприятное воздействие. Võimendama — усиливать, põhjendama — обосновывать, mõõtma — измерять. Места в тени запланированы, чтобы уменьшить воздействие жары."
           },
           "references": [
             {
-              "sonaveeb": "muutma"
+              "sonaveeb": "leevendama"
+            },
+            {
+              "sonaveeb": "mõju"
             }
           ]
         }
@@ -213,25 +198,22 @@
     },
     {
       "id": "i7",
-      "text": "Iga inimene saab oma ökoloogilist {{g7}} vähendada.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Aruandes arvutati, kui palju kasvuhoonegaase ettevõtte tootmine, veod ja kontorite kütmine aasta jooksul tekitasid. Aruande teema oli ettevõtte süsiniku {{g7}}.",
       "gaps": [
         {
           "id": "g7",
           "answers": [
-            "jalajälge"
+            "jalajälg"
           ],
           "options": [
-            "käejälge",
-            "jalajälge",
-            "sõrmejälge",
-            "rada"
+            "varu",
+            "jalajälg",
+            "ringkäik",
+            "sidumine"
           ],
           "explanation": {
-            "et": "Ökoloogiline jalajälg (ka süsinikujalajälg) on inimese tegevuse mõju keskkonnale. Sõrmejälg on muu mõiste; käejälg tähendab keskkonnaalases keeles hoopis positiivset mõju, mida ei vähendata; rada ei sobi.",
-            "ru": "Ökoloogiline jalajälg — экологический след (также süsinikujalajälg — углеродный след). Sõrmejälg — отпечаток пальца; käejälg — положительное влияние, его не сокращают; rada не подходит."
+            "et": "Süsiniku jalajälg on tegevusega seotud kasvuhoonegaaside heite näitaja. Süsiniku varu kirjeldab talletatud süsinikku, ringkäik süsiniku liikumist looduses ja sidumine selle talletamist.",
+            "ru": "Süsiniku jalajälg — углеродный след, показатель выбросов парниковых газов, связанных с деятельностью. Varu — запас углерода, ringkäik — его круговорот в природе, sidumine — связывание."
           },
           "references": [
             {
@@ -243,29 +225,29 @@
     },
     {
       "id": "i8",
-      "text": "Õhtupoole tõmbus taevas {{g8}}.",
+      "text": "Äikesehoiatuse tõttu lükkasid korraldajad välisürituse nädala võrra {{g8}}.",
       "grammar": [
-        "kaanded"
+        "pusiuhendid"
       ],
       "gaps": [
         {
           "id": "g8",
           "answers": [
-            "pilve"
+            "edasi"
           ],
           "options": [
-            "pilvi",
-            "pilve",
-            "pilvel",
-            "pilvest"
+            "tagasi",
+            "ümber",
+            "kõrvale",
+            "edasi"
           ],
           "explanation": {
-            "et": "Taevas tõmbub pilve (lühike sisseütlev) on kindel väljend. Osastav (pilvi), alalütlev (pilvel) ja seestütlev (pilvest) ei vasta küsimusele „kuhu?“.",
-            "ru": "Taevas tõmbus pilve — небо затянуло тучами (краткий иллатив). Партитив, адессив и элатив не отвечают на вопрос «куда?»."
+            "et": "Edasi lükkama tähendab tegevuse viimist hilisemale ajale. Tagasi lükkama tähendab ettepanekust või taotlusest keeldumist, kõrvale lükkama millegi kõrvale jätmist ja ümber lükkama ümbertõukamist või väite vääraks näitamist. Selles lauses toimub üritus nädal hiljem, seega lükati see edasi.",
+            "ru": "Edasi lükkama — отложить, перенести на более поздний срок. Tagasi lükkama — отклонить предложение или заявку, kõrvale lükkama — отодвинуть, отбросить, ümber lükkama — опрокинуть или опровергнуть. Здесь мероприятие состоится на неделю позже, поэтому его отложили (edasi)."
           },
           "references": [
             {
-              "sonaveeb": "pilv"
+              "sonaveeb": "edasi lükkama"
             }
           ]
         }
@@ -273,29 +255,26 @@
     },
     {
       "id": "i9",
-      "text": "Termomeeter {{g9}} hommikul miinus kakskümmend kraadi.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Vaatlusandmetes oli jaanuari temperatuur kord nullist kõrgem, kord sellest madalam. Uurija kirjeldas seda temperatuuri {{g9}}.",
       "gaps": [
         {
           "id": "g9",
           "answers": [
-            "näitas"
+            "kõikumisena"
           ],
           "options": [
-            "ütles",
-            "rääkis",
-            "näitas",
-            "kirjutas"
+            "püsivusena",
+            "nihkena",
+            "kõikumisena",
+            "trendina"
           ],
           "explanation": {
-            "et": "Mõõteriist näitab temperatuuri. Ütlema, rääkima ja kirjutama käivad inimese või teabeallika kohta (raadio ütles, ajaleht kirjutas), mitte mõõteriista kohta.",
-            "ru": "Прибор näitab — показывает. Ütlema, rääkima, kirjutama говорят о человеке или источнике информации (raadio ütles), а не о приборе."
+            "et": "Kõikumine tähendab korduvat muutumist eri suundades. Püsivus tähendaks vähest muutust, nihe ühekordset muutust ühes suunas ja trend pikemaajalist arengusuunda. Siin temperatuur kord tõusis, kord langes.",
+            "ru": "Kõikumine — колебание, повторяющиеся изменения в разных направлениях. Püsivus — стабильность, nihe — однократный сдвиг в одну сторону, trend — долговременная тенденция. Здесь температура то поднималась, то опускалась."
           },
           "references": [
             {
-              "sonaveeb": "näitama"
+              "sonaveeb": "kõikuma"
             }
           ]
         }
@@ -303,29 +282,29 @@
     },
     {
       "id": "i10",
-      "text": "Paksu udu tõttu oli {{g10}} väga halb.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Hommikul ulatus nähtavus maanteel vaid paarikümne meetrini, kuid keskpäevaks udu {{g10}} ja autojuhid nägid taas kaugele.",
       "gaps": [
         {
           "id": "g10",
           "answers": [
-            "nähtavus"
+            "hajus"
           ],
           "options": [
-            "nägemus",
-            "nähtus",
-            "nähtavus",
-            "näitus"
+            "hajus",
+            "lahustus",
+            "kustus",
+            "purunes"
           ],
           "explanation": {
-            "et": "Nähtavus = kui kaugele on näha. Nägemus on ettekujutus või visioon, nähtus on ilming või protsess, näitus on väljapanek.",
-            "ru": "Nähtavus — видимость. Nägemus — видение, представление; nähtus — явление; näitus — выставка."
+            "et": "Udu hajub, kui see muutub hõredamaks ja kaob. Lahustuda saab aine vedelikus, kustuda tuli või valgus ning puruneda klaas või muu tahke ese. Udu kohta kasutatakse verbi hajuma.",
+            "ru": "Udu hajub — туман рассеивается. Lahustuma — растворяться (о веществе в жидкости), kustuma — гаснуть (об огне или свете), purunema — разбиваться (о стекле и других твёрдых предметах). О тумане говорят hajuma."
           },
           "references": [
             {
-              "sonaveeb": "nähtavus"
+              "sonaveeb": "hajuma"
+            },
+            {
+              "sonaveeb": "udu"
             }
           ]
         }
@@ -333,7 +312,7 @@
     },
     {
       "id": "i11",
-      "text": "Kevadise suurvee ajal {{g11}} jõgi üle kallaste.",
+      "text": "Pärast tugevat vihma oli jõeäärne heinamaa vee all. Uudises öeldi, et jõgi oli üle kallaste {{g11}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -341,17 +320,17 @@
         {
           "id": "g11",
           "answers": [
-            "tõusis"
+            "tõusnud"
           ],
           "options": [
-            "tõusis",
-            "hüppas",
-            "ronis",
-            "lendas"
+            "alanenud",
+            "tõusnud",
+            "kuivanud",
+            "jäätunud"
           ],
           "explanation": {
-            "et": "Jõgi tõuseb üle kallaste = veetase ületab kaldad (sama tähendusega ka „jõgi astus üle kallaste“). Hüppama, ronima ja lendama ei sobi veetaseme kohta.",
-            "ru": "Jõgi tõuseb üle kallaste — река выходит из берегов (также «jõgi astus üle kallaste»). Hüppama, ronima, lendama об уровне воды не говорят."
+            "et": "Üle kallaste tõusma tähendab, et veetase kerkib kallastest kõrgemale ja vesi katab ümbritseva maa. Alanema tähendab veetaseme langemist, kuivama vee kadumist ja jäätuma jääkaane tekkimist; ükski neist ei vii vett heinamaale.",
+            "ru": "Üle kallaste tõusma — выйти из берегов. Alanema — понижаться (об уровне воды), kuivama — пересыхать, jäätuma — покрываться льдом; ни одно из них не приводит воду на луг."
           },
           "references": [
             {
@@ -363,29 +342,26 @@
     },
     {
       "id": "i12",
-      "text": "Talvel tuleb riietuda ilma {{g12}}.",
-      "grammar": [
-        "pusiuhendid"
-      ],
+      "text": "Aednikud muutsid oma töökorraldust: väga palavatel päevadel alustasid nad varem ja tegid keskpäeval pikema pausi. Nii püüdsid nad muutunud ilmaoludega {{g12}}.",
       "gaps": [
         {
           "id": "g12",
           "answers": [
-            "järgi"
+            "kohaneda"
           ],
           "options": [
-            "vastu",
-            "järgi",
-            "poolt",
-            "kaudu"
+            "vastanduda",
+            "võistelda",
+            "nõustuda",
+            "kohaneda"
           ],
           "explanation": {
-            "et": "Ilma järgi riietuma = ilmale sobivalt. Ilma vastu, ilma poolt ja ilma kaudu ei anna seda tähendust.",
-            "ru": "Ilma järgi riietuma — одеваться по погоде. Ilma vastu, ilma poolt, ilma kaudu такого значения не дают."
+            "et": "Millegagi kohanema tähendab oma tegevuse või käitumise muutmist uute oludega sobivaks. Vastanduma tähendab vastuseismist, võistlema püüdu teistest parem olla ning nõustuma millegagi päri olemist. Töökorraldust muudeti uute ilmaolude tõttu.",
+            "ru": "Kohanema millegagi — приспосабливаться к чему-либо. Vastanduma — противопоставлять себя, võistlema — соревноваться, nõustuma — соглашаться. Рабочий распорядок изменили с учётом новых погодных условий."
           },
           "references": [
             {
-              "sonaveeb": "järgi"
+              "sonaveeb": "kohanema"
             }
           ]
         }
