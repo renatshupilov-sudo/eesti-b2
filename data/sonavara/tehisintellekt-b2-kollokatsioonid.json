@@ -186,7 +186,7 @@
     },
     {
       "id": "i5",
-      "text": "Kui treeningandmetes on eelarvamusi, võib algoritm neid oma otsustes {{g5}}.",
+      "text": "Kui treeningandmetes esineb eelarvamusi, võivad samad eelarvamused ilmneda ka mudeli otsustes. Nii võib algoritm neid {{g5}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -198,13 +198,13 @@
           ],
           "options": [
             "taastada",
-            "toota",
+            "ümber lükata",
             "taastoota",
             "salvestada"
           ],
           "explanation": {
-            "et": "Eelarvamusi taastootma – neid uuesti esile tooma ja kinnistama. Taastama tähendab kadunud või hävinud asja tagasi toomist. Tootma tähendab millegi uue valmistamist, aga asesõna „neid“ viitab andmetes juba olevatele eelarvamustele. Salvestama tähendab andmete talletamist: eelarvamusi ei salvestata otsustesse, otsused hoopis peegeldavad neid.",
-            "ru": "Taastootma (eelarvamusi) — воспроизводить предубеждения. Taastama — восстанавливать утраченное; tootma — производить новое, а «neid» указывает на уже существующие предубеждения; salvestama — сохранять данные, по смыслу не подходит."
+            "et": "Eelarvamusi taastootma – olemasolevaid eelarvamusi uuesti esile tooma ja kinnistama. Taastamine tähendaks kadunu tagasi toomist, ümberlükkamine nende põhjendamatuse näitamist ja salvestamine talletamist. Siin korduvad varasemad eelarvamused mudeli otsustes.",
+            "ru": "Taastootma — воспроизводить уже существующие предубеждения. Taastama — восстанавливать утраченное, ümber lükkama — опровергать, salvestama — сохранять. Здесь прежние предубеждения воспроизводятся в решениях модели."
           },
           "references": [
             {
