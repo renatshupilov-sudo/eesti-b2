@@ -90,7 +90,7 @@
           ],
           "explanation": {
             "et": "Andmete kogumiseks moodustati väike töörühm.",
-            "ru": "Для сбора данных создали небольшую рабочую группу (töörühm)."
+            "ru": "Для сбора данных создали небольшую рабочую группу."
           }
         }
       ]
@@ -107,7 +107,7 @@
           ],
           "explanation": {
             "et": "Esimese sammuna koguti kolme aasta arved. Arvu võib kirjutada ka numbriga: 3 aasta.",
-            "ru": "Сначала собрали счета за три года: kolme aasta. Допустимо записать число цифрой: 3 aasta."
+            "ru": "Сначала собрали счета за три года. Допустимо записать число цифрой."
           }
         }
       ]
@@ -204,7 +204,7 @@
           ],
           "explanation": {
             "et": "Valgustuse katse kestis kaks kuud. Arvu võib kirjutada ka numbriga: 2 kuud.",
-            "ru": "Испытание освещения длилось два месяца: kaks kuud. Допустимо также 2 kuud."
+            "ru": "Испытание освещения длилось два месяца. Допустимо записать число цифрой."
           }
         }
       ]
@@ -235,8 +235,8 @@
             "energiaauditit"
           ],
           "explanation": {
-            "et": "Järgmiseks kavandatakse põhjalikumat energiaauditit, mis aitab otsustada tööde järjekorra.",
-            "ru": "Далее планируется более подробный энергоаудит, который поможет определить порядок работ."
+            "et": "Samal ajal kavandatakse põhjalikumat energiaauditit, mis aitab otsustada tööde järjekorra üle.",
+            "ru": "Одновременно планируется более подробный энергоаудит, который поможет определить порядок работ."
           }
         }
       ]

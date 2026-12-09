@@ -117,7 +117,7 @@
       "correct": "b",
       "explanation": {
         "et": "Kõigepealt kaaluti jäätmeid eraldi, et selgitada välja, millises etapis läheb kõige rohkem toitu raisku. Portsjonite valik ja sööjate arvu täpsem planeerimine tulid hiljem.",
-        "ru": "Сначала отдельно взвешивали кухонные отходы и остатки с тарелок, чтобы определить, на каком этапе теряется больше всего еды. Выбор порций и уточнение числа посетителей появились позже."
+        "ru": "Сначала отдельно взвешивали кухонные отходы и остатки с тарелок, чтобы определить, на каком этапе теряется больше всего еды. Выбор порций и уточнение числа обедающих появились позже."
       }
     },
     {
@@ -195,7 +195,7 @@
       "options": [
         {
           "id": "a",
-          "text": "Uute roogade katsetamiseks."
+          "text": "Uute toitude proovimiseks."
         },
         {
           "id": "b",
