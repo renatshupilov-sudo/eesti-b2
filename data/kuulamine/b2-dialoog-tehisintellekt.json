@@ -1,0 +1,212 @@
+{
+  "id": "b2-dialoog-tehisintellekt",
+  "version": 1,
+  "type": "multiple-choice",
+  "title": {
+    "et": "Kolleegid ja tehisintellekt",
+    "ru": "Коллеги и искусственный интеллект"
+  },
+  "instruction": {
+    "et": "Kuula kahe kolleegi vestlust. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
+    "ru": "Прослушайте разговор двух коллег. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+  },
+  "skill": "kuulamine",
+  "topic": "tehisintellekt",
+  "level": "B2",
+  "grammar": [],
+  "source": {
+    "kind": "original",
+    "name": "Eesti B2 originaalharjutus (väljamõeldud olukord)"
+  },
+  "license": {
+    "id": "LicenseRef-EestiB2-Original"
+  },
+  "review": {
+    "status": "draft",
+    "note": "Original fictional practice written by Claude (PC), 2026-12-07; native check, human listening and independent audit pending. Machine voice listened by Renat (confirmed in the Claude thread 2026-12-08)."
+  },
+  "synthAudio": {
+    "file": "audio/kuulamine/b2-dialoog-tehisintellekt.mp3",
+    "engine": "piper",
+    "model": "et_EE-news-medium",
+    "voices": {
+      "A": "Vesta",
+      "B": "Kalev"
+    },
+    "speakerNames": {
+      "A": "Kristel",
+      "B": "Andres"
+    },
+    "script": [
+      {
+        "speaker": "B",
+        "text": "Kristel, kuidas sa selle aruandega nii kiiresti valmis said? Mul kulus eelmisel kuul sellele terve päev."
+      },
+      {
+        "speaker": "A",
+        "text": "Ausalt öeldes aitas mind tehisintellekt. Andsin talle oma märkmed ja palusin neist korraliku teksti teha. Mustand oli paari minutiga valmis."
+      },
+      {
+        "speaker": "B",
+        "text": "Ja sa saatsid selle lihtsalt ülemusele edasi?"
+      },
+      {
+        "speaker": "A",
+        "text": "Ei, muidugi mitte. Lugesin kõik hoolega läbi. Kaks arvu olid valed ja üks lõik rääkis asjast, millega meie osakond üldse ei tegele. Masin kirjutab enesekindlalt ka siis, kui ta eksib."
+      },
+      {
+        "speaker": "B",
+        "text": "Seda ma kardangi. Ja kuhu need andmed üldse lähevad? Meie aruannetes on ju klientide nimed."
+      },
+      {
+        "speaker": "A",
+        "text": "Õige küsimus. Meie firmas tohib kasutada ainult seda programmi, mille infotehnoloogia osakond on heaks kiitnud. Sinna sisestatud andmed jäävad ettevõtte serverisse. Nimed võtan igaks juhuks ikkagi enne välja."
+      },
+      {
+        "speaker": "B",
+        "text": "Ma ei tea. Mulle tundub, et kui masin hakkab meie eest kirjutama, siis varsti pole meid enam vaja."
+      },
+      {
+        "speaker": "A",
+        "text": "Alguses mõtlesin ka nii. Aga tegelikult teen ma nüüd rohkem seda, mis mulle meeldib: räägin klientidega ja mõtlen välja lahendusi. Igava vormistamise teeb masin."
+      },
+      {
+        "speaker": "B",
+        "text": "Võib-olla peaksin minagi proovima. Kas sa näitaksid mulle, kuidas sa seda kasutad?"
+      },
+      {
+        "speaker": "A",
+        "text": "Muidugi. Reedel korraldab infotehnoloogia osakond koolituse, lähme koos. Seal räägitakse ka sellest, milliseid andmeid ei tohi programmi sisestada."
+      },
+      {
+        "speaker": "B",
+        "text": "Hea mõte. Panen end kohe kirja."
+      }
+    ],
+    "speed": 0.95,
+    "scriptSha256": "25d84aa04228bd924b265da697b23e1e9f95e3547107b7f228ff565125707d0f",
+    "generatedAt": "2026-12-08",
+    "audioSha256": "33f2f44c8188a132db9afdadac2bc0ad9df32a88a91eb3293ded6d3542ba7e0c",
+    "configSha256": "e6ee20bb0efed653ba27b02a53ca8a432f64df9ee3d9edbc856962cf37e0b91a",
+    "listenedBy": "Renat",
+    "listenedAt": "2026-12-08",
+    "listenedAudioSha256": "33f2f44c8188a132db9afdadac2bc0ad9df32a88a91eb3293ded6d3542ba7e0c"
+  },
+  "items": [
+    {
+      "id": "q1",
+      "prompt": "Kuidas sai Kristeli aruanne nii kiiresti valmis?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Programm tegi märkmetest mustandi."
+        },
+        {
+          "id": "b",
+          "text": "Kolleeg aitas tal teksti kirjutada."
+        },
+        {
+          "id": "c",
+          "text": "Ta kasutas eelmise kuu aruannet."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kristel andis programmile oma märkmed ja palus neist teksti teha; mustand oli paari minutiga valmis. Kolleegi abist ega eelmise kuu aruandest juttu ei ole.",
+        "ru": "Кристель дала программе свои заметки и попросила сделать из них текст; черновик был готов за пару минут. О помощи коллеги или об отчёте за прошлый месяц речи нет."
+      }
+    },
+    {
+      "id": "q2",
+      "prompt": "Mida tegi Kristel mustandiga?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Saatis selle kohe ülemusele."
+        },
+        {
+          "id": "b",
+          "text": "Kontrollis selle hoolikalt üle."
+        },
+        {
+          "id": "c",
+          "text": "Andis selle enne kolleegile lugeda."
+        }
+      ],
+      "correct": "b",
+      "explanation": {
+        "et": "Kristel luges mustandi hoolega läbi ja leidis kaks valet arvu ning lõigu, mis ei puudutanud tema osakonda. Ülemusele ta seda kohe ei saatnud ja kolleegile andmisest juttu ei ole.",
+        "ru": "Кристель внимательно прочитала черновик и нашла две неверные цифры и абзац, не касающийся её отдела. Начальнику сразу она его не отправила, а о том, чтобы дать его коллеге, речи нет."
+      }
+    },
+    {
+      "id": "q3",
+      "prompt": "Mis teeb Andresele andmete puhul muret?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Andmed võivad programmis kaduma minna."
+        },
+        {
+          "id": "b",
+          "text": "Andmete sisestamine võtab liiga palju aega."
+        },
+        {
+          "id": "c",
+          "text": "Klientide nimed võivad sattuda valedesse kätesse."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Andres küsib, kuhu andmed lähevad, sest aruannetes on klientide nimed. Kristeli sõnul jäävad firmas heakskiidetud programmi kasutamisel andmed ettevõtte serverisse, kuid nimed võtab ta igaks juhuks välja. Andmete kadumisest ega sisestamise ajast juttu ei ole.",
+        "ru": "Андрес спрашивает, куда уходят данные, ведь в отчётах имена клиентов. По словам Кристель, при работе с одобренной в их фирме программой данные остаются на сервере компании, но имена она на всякий случай удаляет. О потере данных или времени на их ввод речи нет."
+      }
+    },
+    {
+      "id": "q4",
+      "prompt": "Kuidas on Kristeli töö muutunud?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Ta suhtleb rohkem klientidega ja otsib lahendusi."
+        },
+        {
+          "id": "b",
+          "text": "Tal on nüüd vähem tööd ja rohkem vaba aega."
+        },
+        {
+          "id": "c",
+          "text": "Ta parandab nüüd peamiselt programmi vigu."
+        }
+      ],
+      "correct": "a",
+      "explanation": {
+        "et": "Kristel ütleb, et räägib nüüd rohkem klientidega ja mõtleb välja lahendusi, igava vormistamise teeb masin. Väiksemast töökoormusest või vabast ajast ta ei räägi ega ütle, et ta parandab nüüd peamiselt programmi vigu.",
+        "ru": "Кристель говорит, что теперь больше общается с клиентами и придумывает решения, а скучное оформление делает машина. О меньшей нагрузке или свободном времени она не говорит и не утверждает, что в основном исправляет ошибки программы."
+      }
+    },
+    {
+      "id": "q5",
+      "prompt": "Mida Andres otsustab?",
+      "options": [
+        {
+          "id": "a",
+          "text": "Oodata, kuni teised programmi proovivad."
+        },
+        {
+          "id": "b",
+          "text": "Küsida IT-osakonnalt andmete kohta."
+        },
+        {
+          "id": "c",
+          "text": "Minna koos Kristeliga koolitusele."
+        }
+      ],
+      "correct": "c",
+      "explanation": {
+        "et": "Andres otsustab minna reedel koos Kristeliga koolitusele ja paneb end kohe kirja. Andmetest räägitakse koolitusel; eraldi küsida või teisi oodata ta ei kavatse.",
+        "ru": "Андрес решает пойти в пятницу вместе с Кристель на обучение и сразу записывается. О данных расскажут на обучении; отдельно спрашивать или ждать других он не собирается."
+      }
+    }
+  ]
+}
