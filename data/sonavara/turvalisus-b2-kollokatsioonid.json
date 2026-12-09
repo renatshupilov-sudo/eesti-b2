@@ -267,26 +267,26 @@
     },
     {
       "id": "i9",
-      "text": "Tuletõrjeõppusel selgus, et üks suitsuandur oli rikkis. Enne selle asendamist pandi probleem kirja, et anduri seisukord oleks hoolduspäevikus {{g9}}.",
+      "text": "Tuletõrjeõppusel selgus, et üks suitsuandur oli rikkis. Hooldaja märkis rikke üles, et see {{g9}} ka hoolduspäevikus.",
       "gaps": [
         {
           "id": "g9",
           "answers": [
-            "kajastatud"
+            "kajastuks"
           ],
           "options": [
-            "varjatud",
-            "kustutatud",
-            "kajastatud",
-            "unustatud"
+            "hajuks",
+            "puuduks",
+            "kajastuks",
+            "ununeks"
           ],
           "explanation": {
-            "et": "Kajastama tähendab siin olukorra kirjeldamist dokumendis. Kustutamine eemaldaks teabe, varjamine peidaks selle ja unustamine tähendaks, et see läheb meelest. Rike pandi kirja, et see oleks hoolduspäevikus näha.",
-            "ru": "Kajastatud — отражённый (в документе). Kustutatud — удалённый, varjatud — скрытый, unustatud — забытый. Неисправность записали, чтобы она была видна в журнале обслуживания."
+            "et": "Millegi kohta käiv teave kajastub dokumendis, kui see on sinna kirja pandud. Hajuma sobib näiteks udu või tähelepanu kohta, puuduma tähendaks, et rikke kohta kirjet ei ole, ja ununema, et see läheb meelest. Rike märgiti üles just selleks, et see oleks päevikus kirjas.",
+            "ru": "Kajastuma — отражаться (в документе), то есть быть записанным. Hajuma — рассеиваться (о тумане, внимании), puuduma — отсутствовать, ununema — забываться. Неисправность записали именно для того, чтобы она была отражена в журнале."
           },
           "references": [
             {
-              "sonaveeb": "kajastama"
+              "sonaveeb": "kajastuma"
             }
           ]
         }
@@ -354,7 +354,7 @@
     },
     {
       "id": "i12",
-      "text": "Et pikk elektrikatkestus ei jätaks hooldekodu ilma soojata, paigaldati sinna generaator, mis {{g12}} varustuskindluse.",
+      "text": "Et pikk elektrikatkestus ei jätaks hooldekodu ilma soojata, paigaldati sinna generaator, mis {{g12}} katkematu elektrivarustuse.",
       "gaps": [
         {
           "id": "g12",
@@ -368,8 +368,8 @@
             "kontrollib"
           ],
           "explanation": {
-            "et": "Varustuskindlust tagama tähendab hoolitsemist selle eest, et elektri- või muu vajalik varustus ei katkeks. Tõendama tähendab millegi õigsuse näitamist, kinnitama heakskiitmist või õigeks tunnistamist ja kontrollima ülevaatamist. Generaator hoiab elektri olemas ka katkestuse ajal.",
-            "ru": "Varustuskindlust tagama — обеспечивать надёжность снабжения. Tõendama — доказывать, kinnitama — подтверждать, утверждать, kontrollima — проверять. Генератор сохраняет электричество и во время отключения."
+            "et": "Elektrivarustust tagama – hoolitsema selle eest, et elekter ei katkeks. Tõendama tähendab millegi õigsuse näitamist, kinnitama heakskiitmist või õigeks tunnistamist ja kontrollima ülevaatamist. Generaator hoiab elektri olemas ka katkestuse ajal.",
+            "ru": "Elektrivarustust tagama — обеспечивать электроснабжение. Tõendama — доказывать, kinnitama — подтверждать, утверждать, kontrollima — проверять. Генератор сохраняет электричество и во время отключения."
           },
           "references": [
             {
