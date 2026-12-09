@@ -96,7 +96,7 @@
             "kasutades"
           ],
           "explanation": {
-            "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid; just näidete abil said kõik aru. des-vorm väljendab siin selgitamise viisi.",
+            "et": "Kasutades näiteid = nii, et õpetaja kasutas näiteid; just näidete abil said kõik aru. Des-vorm väljendab siin selgitamise viisi.",
             "ru": "Учитель объяснял сложное понятие, используя примеры из жизни; des-форма показывает способ действия."
           },
           "references": [
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebi teel.",
+      "text": "{{g7}} aega otsustas komisjon pidada koosoleku veebis.",
       "grammar": [
         "des-mata-maks"
       ],
@@ -216,7 +216,7 @@
             "Säästetud"
           ],
           "explanation": {
-            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“.",
+            "et": "Säästmaks aega = selleks, et komisjon säästaks aega. Maks-vorm väljendab otsuse eesmärki. Maks-vorm on kirjakeelele omane. Kõnes ja vabamas tekstis on loomulikum „et aega säästa“ või „aja säästmiseks“.",
             "ru": "Säästmaks aega = чтобы комиссия сэкономила время. Форма maks выражает цель решения. Форма -maks характерна для книжной речи; в разговоре естественнее «et aega säästa» или «aja säästmiseks» (чтобы сэкономить время)."
           },
           "references": [
@@ -297,17 +297,17 @@
         {
           "id": "g10",
           "answers": [
-            "aruannet lugedes märkas analüütik arvutusviga."
+            "Aruannet lugedes märkas analüütik arvutusviga."
           ],
           "options": [
-            "aruannet lugedes ilmnes arvutusviga.",
-            "aruannet lugedes osutus arvutus valeks.",
-            "aruannet lugedes märkas analüütik arvutusviga.",
-            "aruannet lugedes tekkis arvutusviga."
+            "Aruannet lugedes ilmnes arvutusviga.",
+            "Aruannet lugedes osutus arvutus valeks.",
+            "Aruannet lugedes märkas analüütik arvutusviga.",
+            "Aruannet lugedes tundus analüütikule, et arvutus on vale."
           ],
           "explanation": {
-            "et": "Aruannet lugedes märkas analüütik viga = kui analüütik luges aruannet, märkas ta viga. Selles lauses on mõlema tegevuse tegija analüütik; teistes variantides ei nimetata lugejat.",
-            "ru": "Когда аналитик читал отчёт, он заметил ошибку. В этом предложении исполнитель обоих действий — аналитик; в остальных читатель не назван."
+            "et": "Aruannet lugedes märkas analüütik viga = kui analüütik luges aruannet, märkas ta viga. Selles lauses on mõlema tegevuse tegija analüütik; teistes variantides ei nimetata lugejat. Lauses „Aruannet lugedes tundus analüütikule…“ on analüütik alaleütlevas käändes, mitte alus, seepärast ei ole ta pealause tegija.",
+            "ru": "Когда аналитик читал отчёт, он заметил ошибку. В этом предложении исполнитель обоих действий — аналитик; в остальных читатель не назван. В «Aruannet lugedes tundus analüütikule…» аналитик стоит в аллативе, а не является подлежащим, поэтому он не исполнитель главного действия."
           },
           "references": [
             {
@@ -327,17 +327,17 @@
         {
           "id": "g11",
           "answers": [
-            "muuseumi külastades tutvusid õpilased kohaliku ajalooga."
+            "Muuseumi külastades tutvusid õpilased kohaliku ajalooga."
           ],
           "options": [
-            "muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
-            "muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
-            "muuseumi külastades avanes uus näitus.",
-            "muuseumi külastades jäi näituseuks suletuks."
+            "Muuseumi külastades muutus kohalik ajalugu huvitavamaks.",
+            "Muuseumi külastades tutvusid õpilased kohaliku ajalooga.",
+            "Muuseumi külastades avanes uus näitus.",
+            "Muuseumi külastades tekkis õpilastel huvi kohaliku ajaloo vastu."
           ],
           "explanation": {
-            "et": "Kui õpilased külastasid muuseumi, tutvusid nad kohaliku ajalooga. Õpilased on mõlema tegevuse tegijad.",
-            "ru": "Когда ученики посетили музей, они познакомились с местной историей. Ученики выполняют оба действия."
+            "et": "Kui õpilased külastasid muuseumi, tutvusid nad kohaliku ajalooga. Õpilased on mõlema tegevuse tegijad. Lauses „…tekkis õpilastel huvi…“ on õpilased alalütlevas käändes, alus on huvi; des-tarindi tegija ei ole siin pealause alus.",
+            "ru": "Когда ученики посетили музей, они познакомились с местной историей. Ученики выполняют оба действия. В «…tekkis õpilastel huvi…» ученики стоят в адессиве, подлежащее — huvi; исполнитель des-конструкции не совпадает с подлежащим."
           },
           "references": [
             {
@@ -357,17 +357,17 @@
         {
           "id": "g12",
           "answers": [
-            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
+            "Eelarvet koostades leidis projektijuht võimaluse kulusid vähendada."
           ],
           "options": [
-            "eelarvet koostades leidis projektijuht võimaluse kulusid vähendada.",
-            "eelarvet koostades selgus rahapuudus.",
-            "eelarvet koostades kasvasid hinnad.",
-            "eelarvet koostades muutus projekti tähtaeg."
+            "Eelarvet koostades leidis projektijuht võimaluse kulusid vähendada.",
+            "Eelarvet koostades selgus rahapuudus.",
+            "Eelarvet koostades kasvasid hinnad.",
+            "Eelarvet koostades jäi projektijuhil üks kulurida märkamata."
           ],
           "explanation": {
-            "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit.",
-            "ru": "Когда руководитель проекта составлял бюджет, он нашёл способ сократить расходы. Он выполняет оба действия. В других конструкциях des может иметь собственного или обобщённого субъекта; здесь проверяется конструкция с общим субъектом."
+            "et": "Kui projektijuht koostas eelarvet, leidis ta võimaluse kulusid vähendada. Projektijuht on mõlema tegevuse tegija. des-tarindil võib muudes konstruktsioonides olla ka oma tegija või üldisikuline tähendus; siin kontrollitakse ühise tegijaga tarindit. Lauses „…jäi projektijuhil üks kulurida märkamata“ on alus kulurida, projektijuht on alalütlevas käändes.",
+            "ru": "Когда руководитель проекта составлял бюджет, он нашёл способ сократить расходы. Он выполняет оба действия. В других конструкциях des может иметь собственного или обобщённого субъекта; здесь проверяется конструкция с общим субъектом. В «…jäi projektijuhil üks kulurida märkamata» подлежащее — kulurida, руководитель стоит в адессиве."
           },
           "references": [
             {

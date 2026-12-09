@@ -103,8 +103,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Reegel: kui sõnale kui järgneb pöördeline verb, on tegu võrdluskõrvallausega ja selle ette pannakse koma (raskem, kui ma arvasin). Kui öeldist ei ole, koma ei panda (raskem kui eelmine eksam). Variandis c lahutab koma öeldise oli öeldistäitest raskem.",
-        "ru": "Правило: если после kui идёт личная форма глагола, это придаточное сравнения, и перед ним ставится запятая (raskem, kui ma arvasin). Если сказуемого нет, запятая не ставится (raskem kui eelmine eksam). В варианте c запятая отделяет глагол oli от именной части сказуемого raskem."
+        "et": "Reegel: kui kui-osal on oma öeldis (kui ma arvasin), on tegu võrdluskõrvallausega ja selle ette pannakse koma (raskem, kui ma arvasin). Kui öeldist ei ole, koma ei panda (raskem kui eelmine eksam). Lauses „Eksam oli, raskem kui ma arvasin“ lahutab koma öeldise oli öeldistäitest raskem.",
+        "ru": "Правило: если в части с kui есть своё сказуемое (kui ma arvasin), это придаточное сравнения, и перед ним ставится запятая (raskem, kui ma arvasin). Если сказуемого нет, запятая не ставится (raskem kui eelmine eksam). В предложении «Eksam oli, raskem kui ma arvasin» запятая отделяет глагол oli от именной части сказуемого raskem."
       },
       "references": [
         {

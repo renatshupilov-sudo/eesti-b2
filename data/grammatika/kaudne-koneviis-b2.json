@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Naaber rääkis, et uues raamatukogus on vaikne tööruum. Edasta tema sõnad kaudses kõneviisis: Uues raamatukogus {{g1}} vaikne tööruum.",
+      "text": "Naaber rääkis, et uues raamatukogus on vaikne tööruum. Sa ei ole seal ise käinud ja annad tema sõnad edasi: Uues raamatukogus {{g1}} vaikne tööruum.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Korraldaja lubas: „Ekspert tuleb arutelule.“ Edasta lubadus kaudses kõneviisis: Ekspert {{g2}} arutelule.",
+      "text": "Korraldaja lubas: „Ekspert tuleb arutelule.“ Sa ei tea, kas see on kindel, ja annad lubaduse edasi: Ekspert {{g2}} arutelule.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "i3",
-      "text": "Sotsiaaltöötaja sõnul vajab pere nõustamist. Kasuta väite vahendamiseks kaudset kõneviisi: Pere {{g3}} nõustamist.",
+      "text": "Sotsiaaltöötaja sõnul vajab pere nõustamist. Sa ei tunne peret ise ja vahendad tema hinnangut: Pere {{g3}} nõustamist.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Elaniku sõnul ehitatakse kvartalisse lasteaeda. Kasuta umbisikulise tegumoe kaudset kõneviisi: Kvartalisse {{g7}} lasteaeda.",
+      "text": "Elaniku sõnul ehitatakse kvartalisse lasteaeda. Ametlikku teadet sa näinud ei ole ja vahendad kuuldut: Kvartalisse {{g7}} lasteaeda.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -229,7 +229,7 @@
     },
     {
       "id": "i8",
-      "text": "Ametnik ütles, et komisjonis arutatakse eelnõu. Vahenda teavet umbisikulise tegumoe kaudses kõneviisis: Komisjonis {{g8}} eelnõu.",
+      "text": "Ametnik ütles, et komisjonis arutatakse eelnõu. Sa ei ole koosolekul osalenud ja vahendad tema sõnu: Komisjonis {{g8}} eelnõu.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -319,7 +319,7 @@
     },
     {
       "id": "i11",
-      "text": "Sa ei ole ettevõtte kolimise kohta kinnitust saanud. Tuttav väidab: „Ettevõte kolib teise linna.“ Anna tema väide edasi kaudses kõneviisis: Ettevõte {{g11}} teise linna.",
+      "text": "Sa ei ole ettevõtte kolimise kohta kinnitust saanud. Tuttav väidab: „Ettevõte kolib teise linna.“ Annad tema väite edasi, ilma et vastutaksid selle õigsuse eest: Ettevõte {{g11}} teise linna.",
       "grammar": [
         "kaudne-koneviis"
       ],
@@ -379,7 +379,7 @@
     },
     {
       "id": "i13",
-      "text": "Koolitaja ütles: „Mul ei ole vabu kohti.“ Edasta väide kaudse kõneviisi olevikus: Koolitajal {{g13}} vabu kohti.",
+      "text": "Koolitaja ütles: „Mul ei ole vabu kohti.“ Sa ei ole seda ise kontrollinud ja vahendad tema sõnu: Koolitajal {{g13}} vabu kohti.",
       "grammar": [
         "kaudne-koneviis"
       ],
