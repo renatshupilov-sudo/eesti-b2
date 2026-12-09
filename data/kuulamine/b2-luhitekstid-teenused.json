@@ -8,7 +8,7 @@
   },
   "instruction": {
     "et": "Kuula viit lühiteksti. Iga teksti kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте пять коротких фрагментов. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "ru": "Прослушайте пять коротких фрагментов. Для каждого фрагмента выберите один правильный ответ. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
   },
   "skill": "kuulamine",
   "topic": "teenused",
@@ -199,11 +199,11 @@
       "options": [
         {
           "id": "a",
-          "text": "Võtab reedese aja ja jääb ootenimekirja."
+          "text": "Võtab reedese aja ja laseb end ootenimekirja panna."
         },
         {
           "id": "b",
-          "text": "Läheb homme teise juuksurisse."
+          "text": "Läheb homme hoopis teise juuksurisse."
         },
         {
           "id": "c",

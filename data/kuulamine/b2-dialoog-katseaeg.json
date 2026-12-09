@@ -126,7 +126,7 @@
     },
     {
       "id": "q2",
-      "prompt": "Kui palju peab Olga Jaani sõnul katseajal vähemalt ette teatama?",
+      "prompt": "Mitu päeva ette peab Olga Jaani sõnul katseajal lahkumisest vähemalt teatama?",
       "options": [
         {
           "id": "a",
@@ -138,18 +138,18 @@
         },
         {
           "id": "c",
-          "text": "Täpselt üks nädal."
+          "text": "7 kalendripäeva."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Jaani sõnul tuleb katseajal lepingu ülesütlemisest ette teatada vähemalt viisteist kalendripäeva. Kolmkümmend kalendripäeva kehtib pärast katseaega ja nädalast juttu ei ole.",
-        "ru": "По словам Яана, на испытательном сроке о расторжении договора нужно предупредить минимум за пятнадцать календарных дней. Тридцать календарных дней действуют после испытательного срока, а о неделе речи нет."
+        "et": "Jaani sõnul tuleb katseajal lepingu ülesütlemisest ette teatada vähemalt viisteist kalendripäeva. Kolmkümmend kalendripäeva kehtib pärast katseaega ja seitsmest päevast juttu ei ole.",
+        "ru": "По словам Яана, на испытательном сроке о расторжении договора нужно предупредить минимум за пятнадцать календарных дней. Тридцать календарных дней действуют после испытательного срока, а о семи днях речи нет."
       }
     },
     {
       "id": "q3",
-      "prompt": "Kuidas tuleb lahkumisest teatada?",
+      "prompt": "Kuidas soovitab Jaan lahkumisest teatada?",
       "options": [
         {
           "id": "a",
