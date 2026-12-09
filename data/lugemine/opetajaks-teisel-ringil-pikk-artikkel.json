@@ -4,7 +4,7 @@
   "type": "multiple-choice",
   "title": {
     "et": "Õpetajaks teisel ringil",
-    "ru": "Учитель — на втором круге"
+    "ru": "Учитель со второй попытки"
   },
   "instruction": {
     "et": "Loe artiklit ja vali igale küsimusele üks õige vastus (A, B või C). Tegemist on tehisintellekti loodud väljamõeldud õppetekstiga. Inimesed, asutused ja tulemused on fiktiivsed.",
@@ -176,7 +176,7 @@
       "correct": "a",
       "explanation": {
         "et": "Lõik 6: probleem tekib, „kui sellist lahendust hakatakse kasutama selleks, et õpetajapuudust odavalt varjata“. Ülikooli võimekusest ta ei räägi ning kaks tundi nädalas õpetamine võib tema sõnul hästi toimida, kui kõrval on kogenud mentor.",
-        "ru": "Абзац 6: проблема возникает, если такое решение начнут использовать, чтобы дёшево скрыть нехватку учителей. О возможностях университета она не говорит; преподавание два часа в неделю с наставником может работать."
+        "ru": "Абзац 6: проблема возникает, если такое решение начнут использовать, чтобы дёшево скрыть нехватку учителей. О возможностях университета она не говорит; преподавание два часа в неделю с наставником может себя оправдать."
       }
     },
     {
