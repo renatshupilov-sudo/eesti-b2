@@ -1,14 +1,14 @@
 {
   "id": "kaubandus-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: kaubandus ja ostlemine",
     "ru": "Словосочетания B2: торговля и покупки"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad ja arvud on näitlikud, mitte tegelike kaupluste tingimused.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации и числа приведены для примера, а не как действительные условия магазинов."
   },
   "skill": "sonavara",
   "topic": "kaubandus",
@@ -42,9 +42,9 @@
           ],
           "options": [
             "taastada",
-            "tagastada",
             "tagada",
-            "tõestada"
+            "tõestada",
+            "tagastada"
           ],
           "explanation": {
             "et": "Kaupa tagastama = müüjale tagasi andma (siin selle e-poe tingimuste järgi; seaduses on taganemisõigusel ka erandeid). Taastama tähendab endisel kujul tagasi toomist, tagama kindlustamist, tõestama väite kinnitamist.",
@@ -63,7 +63,7 @@
     },
     {
       "id": "i2",
-      "text": "Poes on praegu suur {{g2}}: kõik talveriided on poole hinnaga.",
+      "text": "Hooaja lõpus otsustas kauplus teha talveriietele suure {{g2}}, et vabastada ruumi kevadkollektsioonile.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -71,17 +71,17 @@
         {
           "id": "g2",
           "answers": [
-            "allahindlus"
+            "allahindluse"
           ],
           "options": [
-            "allakäik",
-            "allahindlus",
-            "alandus",
-            "allkiri"
+            "allahindluse",
+            "allakäigu",
+            "allkirja",
+            "ostutellimuse"
           ],
           "explanation": {
-            "et": "Allahindlus = müügikampaania, kus hinnad on alandatud. Alandus võib küll tähendada ka hinna alandamist (hinnaalandus), aga müügikampaania kohta öeldakse allahindlus; allakäik on halvenemine, allkiri on nimi dokumendil.",
-            "ru": "Allahindlus — распродажа, скидки. Alandus тоже может означать снижение (hinnaalandus), но о распродаже говорят allahindlus; allakäik — упадок, allkiri — подпись."
+            "et": "Allahindlus on hinna alandamine. Allahindlust tehakse näiteks kauba müügi soodustamiseks. Allakäik on halvenemine, allkiri kinnitab dokumenti ning ostutellimus väljendab soovi kaupa osta.",
+            "ru": "Allahindlus — снижение цены, скидка. Скидку делают, например, чтобы ускорить продажу товара. Allakäik — упадок, allkiri — подпись, ostutellimus — заказ на покупку."
           },
           "references": [
             {
@@ -93,7 +93,7 @@
     },
     {
       "id": "i3",
-      "text": "Klient {{g3}} ostu eest pangakaardiga.",
+      "text": "Klient {{g3}} ostu eest pangakaardiga kohe, kuid palus kviitungi e-postile saata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -105,8 +105,8 @@
           ],
           "options": [
             "kulutas",
-            "hindas",
             "tasus",
+            "hindas",
             "kandis"
           ],
           "explanation": {
@@ -136,12 +136,12 @@
           "options": [
             "kviitung",
             "pakend",
-            "kassa",
-            "garantii"
+            "garantii",
+            "kassa"
           ],
           "explanation": {
-            "et": "Garantii = müüja või tootja kohustus vigane toode parandada või asendada; sellel on kestus. Kviitung, pakend ja kassa ei ole „kaheaastased“.",
-            "ru": "Garantii — гарантия (с указанием срока). Kviitung (чек), pakend (упаковка), kassa (касса) не бывают «двухлетними»."
+            "et": "Garantii on vabatahtlik lisakohustus, mille tingimused ja kestus võivad erineda. Selles näites on garantiiaeg kaks aastat. Garantiid ei tohi samastada seadusest tulenevate tarbija õigustega. Kviitung tõendab ostu, pakend kaitseb kaupa ja kassa on arveldamiseks.",
+            "ru": "Garantii — дополнительное добровольное обязательство с собственными условиями и сроком. В примере срок составляет два года. Гарантию не следует отождествлять с правами потребителя по закону. Kviitung — чек, pakend — упаковка, kassa — касса."
           },
           "references": [
             {
@@ -153,7 +153,7 @@
     },
     {
       "id": "i5",
-      "text": "Hindade tõusu tõttu on inimeste {{g5}} vähenenud.",
+      "text": "Kui sissetulekud ei muutu, kuid hinnad tõusevad, väheneb inimeste {{g5}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -164,14 +164,14 @@
             "ostujõud"
           ],
           "options": [
-            "ostujõud",
             "ostukeskus",
+            "ostujõud",
             "ostutšekk",
             "ostunimekiri"
           ],
           "explanation": {
-            "et": "Ostujõud = see, kui palju saab oma rahaga osta. Ostukeskus, ostutšekk ja ostunimekiri ei vähene hindade tõusu tõttu.",
-            "ru": "Ostujõud — покупательная способность. Ostukeskus, ostutšekk, ostunimekiri от роста цен не уменьшаются."
+            "et": "Ostujõud näitab, kui palju kaupu ja teenuseid saab kindla rahasummaga osta. Muutumatu sissetuleku korral tähendab hinnatõus väiksemat ostujõudu.",
+            "ru": "Ostujõud — покупательная способность. При неизменном доходе рост цен снижает количество товаров и услуг, которые можно приобрести."
           },
           "references": [
             {
@@ -195,9 +195,9 @@
           ],
           "options": [
             "kojuveos",
-            "kojuvedu",
             "kojuveoga",
-            "kojuveost"
+            "kojuveost",
+            "kojuvedu"
           ],
           "explanation": {
             "et": "Üldist või püsivat teenust esitatakse pakkuma juures tavaliselt osastavaga: pakub tasuta kojuvedu. Kojuveos, kojuveoga ja kojuveost ei sobi sihitiseks.",
@@ -225,13 +225,13 @@
           ],
           "options": [
             "maha",
-            "vastu",
             "välja",
+            "vastu",
             "alla"
           ],
           "explanation": {
-            "et": "Kaebust vastu võtma on kindel ühend. Maha võtma tähendaks kaebuse tagasivõtmist (seda teeb kaebaja, mitte teenindaja); välja ja alla ei anna siin sobivat tähendust.",
-            "ru": "Kaebust vastu võtma — принять жалобу. Maha võtma — отозвать жалобу (это делает заявитель, а не сотрудник); välja и alla здесь не подходят."
+            "et": "Kaebust vastu võtma – kaebuse kättesaamist kinnitama ja seda menetlusse võtma. Kaebaja võib kaebuse tagasi võtta; teised pakutud osakesed ei sobi siin kaebuse vastuvõtmise tähendusse.",
+            "ru": "Kaebust vastu võtma — принять жалобу. Заявитель может отозвать её (tagasi võtma); остальные предложенные частицы не передают значение принятия жалобы."
           },
           "references": [
             {
@@ -254,8 +254,8 @@
             "tühistada"
           ],
           "options": [
-            "tühjendada",
             "tühistada",
+            "tühjendada",
             "loobuda",
             "keelduda"
           ],
@@ -285,13 +285,13 @@
           ],
           "options": [
             "kaubitseda",
-            "kaubelda",
             "kaevata",
+            "kaubelda",
             "kasvatada"
           ],
           "explanation": {
-            "et": "Hinna üle kauplema = hinda alla saada püüdma (ka tingima). Kaubitsema tähendab (pisi)kaupa müümist, tingimise tähendust tal ei ole; kaevama ja kasvatama ei sobi.",
-            "ru": "Kauplema (hinna üle) — торговаться. Kaubitsema — приторговывать, значения «торговаться» у него нет; kaevama и kasvatama не подходят."
+            "et": "Hinna üle kauplema – müüjaga sobiva hinna üle läbi rääkima, ka tingima. Kauplema : kaubelda. Kaubitsema – kaupa müüma, kaevama – maad kaevama, kasvatama – suuremaks saama panema või hooldama.",
+            "ru": "Hinna üle kauplema — торговаться, обсуждать цену с продавцом. Kauplema : kaubelda. Kaubitsema — торговать, kaevama — копать, kasvatama — выращивать."
           },
           "references": [
             {
@@ -315,13 +315,13 @@
           ],
           "options": [
             "avanenud",
-            "avav",
             "avatud",
+            "avav",
             "avama"
           ],
           "explanation": {
-            "et": "Lahtiolekust räägitakse tud-kesksõnaga: pood on avatud. Avanenud tähendab iseeneslikku avanemist, avav on tegev kesksõna, avama on tegevusnimi.",
-            "ru": "О режиме работы говорят с причастием на -tud: pood on avatud. Avanenud — открывшийся сам, avav — действительное причастие, avama — ma-инфинитив."
+            "et": "Avatud on tud-kesksõna, mis kirjeldab siin kaupluse lahtiolekut. Avanenud kirjeldab avanemise tulemust, avav on v-kesksõna ja avama ma-tegevusnimi.",
+            "ru": "Avatud — причастие на -tud, здесь обозначает режим работы магазина. Avanenud — результат открытия, avav — причастие на -v, avama — ma-инфинитив."
           },
           "references": [
             {
@@ -344,8 +344,8 @@
             "hind"
           ],
           "options": [
-            "hinda",
             "hind",
+            "hinda",
             "hinnaga",
             "hinnas"
           ],
@@ -375,13 +375,13 @@
           ],
           "options": [
             "soodustus",
-            "soodustust",
             "soodustusega",
-            "soodustuseks"
+            "soodustuseks",
+            "soodustust"
           ],
           "explanation": {
-            "et": "Hulgaväljendi (kümme protsenti) järel on ainesõna osastavas, nagu kilo suhkrut: kümme protsenti soodustust.",
-            "ru": "После количественного выражения существительное в партитиве: kümme protsenti soodustust."
+            "et": "Arvulise hulga täpsustamisel kasutatakse siin osastavat: kümme protsenti soodustust. Soodustus on nimetav, soodustusega kaasaütlev ning soodustuseks saav.",
+            "ru": "В данном количественном выражении употребляется партитив: kümme protsenti soodustust. Soodustus — номинатив, soodustusega — комитатив, soodustuseks — транслатив."
           },
           "references": [
             {
