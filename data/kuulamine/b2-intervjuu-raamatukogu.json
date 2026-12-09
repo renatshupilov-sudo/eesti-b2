@@ -162,8 +162,8 @@
       ],
       "correct": "c",
       "explanation": {
-        "et": "Teisel korrusel on eraldi vaikne lugemissaal, all aga avatud ruum, kus võib rääkida ja kohvi juua. Rääkida võib mitte ainult õhtuti ja kohvi joomine ei ole keelatud.",
-        "ru": "На втором этаже есть отдельный тихий читальный зал, а внизу открытое пространство, где можно разговаривать и пить кофе. Разговаривать можно не только вечером, а кофе пить не запрещено."
+        "et": "Teisel korrusel on eraldi vaikne lugemissaal, all aga avatud ruum, kus võib rääkida ja kohvi juua. Rääkida võib ka muul ajal kui õhtustel üritustel ja kohvijoomine ei ole keelatud.",
+        "ru": "На втором этаже есть отдельный тихий читальный зал, а внизу открытое пространство, где можно разговаривать и пить кофе. Разговаривать можно не только на вечерних мероприятиях, и пить кофе не запрещено."
       }
     },
     {
@@ -186,7 +186,7 @@
       "correct": "a",
       "explanation": {
         "et": "Kadri sõnul küsitakse lugejatelt sageli, mida nad tahaksid lugeda, ja ostetakse seda, mida tõesti loetakse. Eelarve väheneb, kuid odavamate raamatute ostmisest ega müügiedetabelist ta ei räägi.",
-        "ru": "По словам Кадри, у читателей часто спрашивают, что они хотели бы читать, и покупают то, что действительно читают. Бюджет небольшой, но о покупке более дешёвых книг или о списках бестселлеров она не говорит."
+        "ru": "По словам Кадри, у читателей часто спрашивают, что они хотели бы читать, и покупают то, что действительно читают. Бюджет сокращается, но о покупке более дешёвых книг или о списках бестселлеров она не говорит."
       }
     },
     {
@@ -203,7 +203,7 @@
         },
         {
           "id": "c",
-          "text": "Tervise tõttu kodus olijatele, kellel pole internetti."
+          "text": "Neile, kes ei saa tervise tõttu kohale tulla ja kellel pole internetti."
         }
       ],
       "correct": "c",

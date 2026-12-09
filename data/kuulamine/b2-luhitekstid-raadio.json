@@ -177,8 +177,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Tarbijakaitse hoiatuse järgi tuleb kahtluse korral kõne lõpetada ja ise oma elektrimüüjale helistada. Elektrimüüja ei küsi telefoni teel pangaandmeid, seega ei tohi neid anda ka siis, kui helistaja tundub usaldusväärne. Helistajal tagasi helistada paluda ei ole mõtet: helista ise oma müüjale.",
-        "ru": "По предупреждению защиты прав потребителей при сомнении нужно прервать звонок и самому позвонить своему продавцу электроэнергии. Продавец не спрашивает банковские данные по телефону, поэтому давать их нельзя, даже если звонящий кажется надёжным. Просить звонящего перезвонить нет смысла: позвоните сами своему продавцу."
+        "et": "Tarbijakaitse hoiatuse järgi tuleb kahtluse korral kõne lõpetada ja ise oma elektrimüüjale helistada. Elektrimüüja ei küsi telefoni teel pangaandmeid, seega ei tohi neid anda ka siis, kui helistaja tundub usaldusväärne. Hilisemast tagasihelistamisest hoiatuses juttu ei ole.",
+        "ru": "По предупреждению защиты прав потребителей при сомнении нужно прервать звонок и самому позвонить своему продавцу электроэнергии. Продавец не спрашивает банковские данные по телефону, поэтому давать их нельзя, даже если звонящий кажется надёжным. О том, чтобы попросить звонящего перезвонить позже, в предупреждении речи нет."
       }
     },
     {
