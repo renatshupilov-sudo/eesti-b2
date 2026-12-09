@@ -1,14 +1,14 @@
 {
   "id": "b2-monoloog-rabamatk",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Enne rabamatka",
     "ru": "Перед походом по болоту"
   },
   "instruction": {
-    "et": "Kuula, mida matkajuht enne rabamatka räägib. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте инструктаж гида перед походом по болоту. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "et": "Kuula matkajuhi juhiseid kaks korda ja vali iga küsimuse puhul üks õige vastus. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis. Juhised kirjeldavad väljamõeldud matka.",
+    "ru": "Прослушайте инструктаж гида дважды и выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись. Инструктаж относится к вымышленному походу."
   },
   "skill": "kuulamine",
   "topic": "keskkond",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions/explanations revised after GPT audit 2026-12-07; independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-monoloog-rabamatk.mp3",
@@ -81,18 +81,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Kahekesi kõrvuti."
+          "text": "Üksteise järel."
         },
         {
           "id": "b",
-          "text": "Üksteise järel."
+          "text": "Kahekesi kõrvuti."
         },
         {
           "id": "c",
           "text": "Võimalikult kiiresti."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
         "et": "Laudtee on kitsas, seepärast palub matkajuht liikuda ühes reas. Kõrvuti kõndimine on sellega vastuolus ja kiirustada ta ei palu: ta soovitab hoopis vahel seisma jääda.",
         "ru": "Настил узкий, поэтому гид просит идти друг за другом. Идти рядом вдвоём противоречит этому, а торопиться гид не просит: наоборот, советует иногда останавливаться."
@@ -146,11 +146,11 @@
     },
     {
       "id": "q4",
-      "prompt": "Miks ei ole rahvuspargis prügikaste?",
+      "prompt": "Miks ei ole matkajuhi sõnul selles rahvuspargis prügikaste?",
       "options": [
         {
           "id": "a",
-          "text": "Need toovad kohale loomi ja nende tühjendamine on keeruline."
+          "text": "Need rikuvad rabavaadet ja lagunevad niiskuses kiiresti."
         },
         {
           "id": "b",
@@ -158,10 +158,10 @@
         },
         {
           "id": "c",
-          "text": "Need rikuvad rabavaadet ja lagunevad niiskuses kiiresti."
+          "text": "Need tõmbavad ligi loomi ja nende tühjendamine on keeruline."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
         "et": "Matkajuht nimetab kaks põhjust: prügikastid meelitavad ligi loomi ja neid on raske tühjendada. Külastajate arvust, vaatest ega niiskusest ta ei räägi.",
         "ru": "Гид называет две причины: мусорные баки привлекают животных, а сами баки трудно опорожнять. О числе посетителей, виде на болото или сырости речи нет."
@@ -173,18 +173,18 @@
       "options": [
         {
           "id": "a",
-          "text": "Külastuskeskusele."
+          "text": "Matkajuhile endale."
         },
         {
           "id": "b",
-          "text": "Matkajuhile endale."
+          "text": "Külastuskeskusele."
         },
         {
           "id": "c",
           "text": "Lähimale kaasmatkajale."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
         "et": "Matkajuht palub, et talle endale antaks kohe teada: rajal on telefonilevi kehv, aga temal on raadiosaatja ja esmaabipakk. Külastuskeskusest ega kaasmatkajatest selles seoses juttu ei ole.",
         "ru": "Гид просит сразу сообщить именно ему: связь на тропе плохая, а у гида есть рация и аптечка. О центре для посетителей или других участниках похода в этой связи речи нет."

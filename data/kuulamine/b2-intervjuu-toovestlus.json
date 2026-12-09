@@ -1,14 +1,14 @@
 {
   "id": "b2-intervjuu-toovestlus",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
-    "et": "Tööintervjuu laotöökohale",
-    "ru": "Собеседование на работу на складе"
+    "et": "Töövestlus laotööle kandideerimisel",
+    "ru": "Собеседование при устройстве на работу на складе"
   },
   "instruction": {
-    "et": "Kuula tööintervjuud. Iga küsimuse kohta vali üks õige vastus. Tegemist on väljamõeldud, sünteeshäälega esitatud lühendatud harjutusega, mitte ametliku Harno eksamisalvestisega.",
-    "ru": "Прослушайте собеседование при приёме на работу. Выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтезированной речью, а не официальная запись экзамена Harno."
+    "et": "Kuula töövestlust kaks korda ja vali iga küsimuse puhul üks õige vastus. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте собеседование дважды и выберите один правильный ответ на каждый вопрос. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "too-ja-karjaar",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions/explanations revised after GPT audit 2026-12-07; independent re-review pending."
+    "note": "Original fictional practice written by Claude (PC); Renat listened 2026-12-07 (audio unchanged since). Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-intervjuu-toovestlus.mp3",
@@ -141,7 +141,7 @@
     },
     {
       "id": "q3",
-      "prompt": "Mida teeb Ott kõigepealt, kui töötaja teeb tööd halvasti?",
+      "prompt": "Mida teeb Ott kõigepealt, kui töötaja ei tule oma ülesannetega hästi toime?",
       "options": [
         {
           "id": "a",
@@ -149,7 +149,7 @@
         },
         {
           "id": "b",
-          "text": "Selgitab välja, miks see juhtub."
+          "text": "Püüab raskuste põhjuse välja selgitada."
         },
         {
           "id": "c",
@@ -204,8 +204,8 @@
       ],
       "correct": "b",
       "explanation": {
-        "et": "Ott küsib, kas tal on kahekuulise katseaja jooksul mentor. Tööandja vastab, et kogenud kolleeg juhendab uut töötajat esimesel kuul, mitte kogu katseaja jooksul. Palga ega tööle asumise aja kohta Ott ei küsi.",
-        "ru": "Отт спрашивает, будет ли у него наставник во время двухмесячного испытательного срока. Работодатель отвечает, что опытный коллега наставляет нового работника в первый месяц, а не весь испытательный срок. О зарплате и дате начала работы Отт не спрашивает."
+        "et": "Ott küsib, kas tal on katseajal mentor. Tööandja vastab, et kogenud kolleeg juhendab uut töötajat esimesel kuul. Palga ega tööle asumise aja kohta Ott ei küsi.",
+        "ru": "Отт спрашивает, будет ли у него наставник на испытательном сроке. Работодатель отвечает, что опытный коллега помогает новому работнику первый месяц. О зарплате и дате начала работы Отт не спрашивает."
       }
     }
   ]

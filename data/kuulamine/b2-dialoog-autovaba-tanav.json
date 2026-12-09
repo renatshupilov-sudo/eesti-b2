@@ -1,14 +1,14 @@
 {
   "id": "b2-dialoog-autovaba-tanav",
-  "version": 1,
+  "version": 2,
   "type": "true-false",
   "title": {
     "et": "Vestlus autovaba tänava katsest",
     "ru": "Беседа об эксперименте с улицей без машин"
   },
   "instruction": {
-    "et": "Kuula vestlust ja otsusta, kas väited on teksti põhjal õiged või valed. Eksami formaadi harjutamiseks kuula kaks korda.",
-    "ru": "Прослушайте беседу и определите, верны ли утверждения по содержанию записи. Для тренировки экзаменационного формата слушайте дважды."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "transport",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-autovaba-tanav.mp3",
@@ -106,38 +106,38 @@
       "statements": [
         {
           "id": "s1",
-          "text": "Esialgne ettepanek oli sulgeda tänav kogu suveks.",
+          "text": "Esialgu pakuti välja võimalus sulgeda tänav autodele kogu suveks.",
           "answer": true,
           "explanation": {
-            "et": "Esialgu kavandati sulgemist terveks suveks.",
-            "ru": "Первоначально планировали закрытие на всё лето."
+            "et": "Vastaja kinnitab, et alguses pakuti välja tänava sulgemist autodele kogu suveks, kuid lõpuks valiti lühem periood.",
+            "ru": "Собеседник подтверждает, что сначала предлагали закрыть улицу для машин на всё лето, но в итоге выбрали более короткий период."
           }
         },
         {
           "id": "s2",
-          "text": "Elanikud toetasid esialgset plaani üksmeelselt.",
-          "answer": false,
+          "text": "Elanike arvamused kavandatud liikluspiirangu kohta lahknesid.",
+          "answer": true,
           "explanation": {
-            "et": "Osa elanikke kartis ligipääsu halvenemist.",
-            "ru": "Часть жителей опасалась ухудшения доступа."
+            "et": "Osa elanikke pooldas vaiksemat elukeskkonda, osa aga kartis, et kodudele pääseb raskemini ligi. Üksmeelt ei olnud.",
+            "ru": "Одни жители приветствовали более тихую обстановку, другие опасались затруднённого доступа к дому. Единого мнения не было."
           }
         },
         {
           "id": "s3",
-          "text": "Katseperiood kestab neli nädalavahetust.",
-          "answer": true,
+          "text": "Uut liikluskorraldust katsetatakse nelja nädala jooksul ka tööpäevadel.",
+          "answer": false,
           "explanation": {
-            "et": "Katse toimub neljal nädalavahetusel.",
-            "ru": "Эксперимент длится четыре выходных."
+            "et": "Katse toimub neljal järjestikusel nädalavahetusel. Tööpäevadel jääb liikluskorraldus endiseks.",
+            "ru": "Эксперимент проводится четыре выходных подряд. В рабочие дни схема движения не меняется."
           }
         },
         {
           "id": "s4",
-          "text": "Kaubaautod võivad katse ajal igal kellaajal tänavale sõita.",
+          "text": "Katse nädalavahetustel tohivad kaubaautod tänavale sõita igal kellaajal.",
           "answer": false,
           "explanation": {
-            "et": "Kaubavedu lubatakse hommikul kindlal ajal.",
-            "ru": "Доставка разрешена утром в определённое время."
+            "et": "Nädalavahetustel saavad kaubaautod tänavale sõita ainult hommikul kella seitsmest üheksani. Hiljem tuleb kasutada muud kohaletoimetamise viisi.",
+            "ru": "В выходные грузовые автомобили могут въезжать на улицу только с семи до девяти утра. Позднее доставка осуществляется другим способом."
           }
         },
         {
@@ -178,20 +178,20 @@
         },
         {
           "id": "s9",
-          "text": "Tagasisidet saab anda ainult internetis.",
-          "answer": false,
+          "text": "Raamatukogus saab küsitlusele vastata ka paberil.",
+          "answer": true,
           "explanation": {
-            "et": "Vastata saab ka paberil.",
-            "ru": "Ответить можно и на бумаге."
+            "et": "Lisaks internetiküsitlusele on raamatukogus saadaval paberankeet.",
+            "ru": "Помимо онлайн-опроса, в библиотеке доступна бумажная анкета."
           }
         },
         {
           "id": "s10",
-          "text": "Otsuse tegemisel arvestatakse kõrvaltänavate liiklusega.",
-          "answer": true,
+          "text": "Liikluse muutusi jälgitakse katse käigus vaid suletaval tänaval.",
+          "answer": false,
           "explanation": {
-            "et": "Jälgitakse liikluse muutust ka kõrvaltänavatel.",
-            "ru": "Отслеживают движение и на соседних улицах."
+            "et": "Korraldajad jälgivad liiklust ka kõrvaltänavatel ning arvestavad seal tekkiva müra ja ummikutega.",
+            "ru": "Организаторы следят за движением и на соседних улицах, учитывая возникающие там шум и пробки."
           }
         },
         {
@@ -205,11 +205,11 @@
         },
         {
           "id": "s12",
-          "text": "Katse tulemused avaldatakse enne lõplikku otsust.",
+          "text": "Katse tulemuste kokkuvõte avaldatakse enne püsiva liikluskorralduse üle otsustamist.",
           "answer": true,
           "explanation": {
-            "et": "Kõigepealt avaldatakse kokkuvõte.",
-            "ru": "Сначала публикуют итоги."
+            "et": "Kõigepealt avaldatakse katse kokkuvõte ja alles seejärel arutatakse püsivat lahendust.",
+            "ru": "Сначала опубликуют итоги эксперимента, и только потом будут обсуждать постоянное решение."
           }
         }
       ]

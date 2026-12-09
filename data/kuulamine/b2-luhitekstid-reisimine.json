@@ -1,14 +1,14 @@
 {
   "id": "b2-luhitekstid-reisimine",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Reisijate teated",
     "ru": "Сообщения для путешественников"
   },
   "instruction": {
-    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. Lühendatud harjutus, mitte täielik eksamiosa; olukorrad on väljamõeldud ja hääl on sünteetiline.",
-    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Сокращённое упражнение, а не полная часть экзамена; ситуации вымышлены, голос синтетический."
+    "et": "Kuula viit lühiteksti ja vali iga teksti kohta üks õige vastus. Harjutamisel kuula iga teksti üks kord. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте пять коротких фрагментов и выберите по одному правильному ответу. Для тренировки слушайте каждый фрагмент один раз. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "transport",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original fictional practice. Human listening recorded (Renat, 2026-12-07); independent linguistic review pending."
+    "note": "Original fictional practice. Human listening recorded (Renat, 2026-12-07); independent linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-luhitekstid-reisimine.mp3",
@@ -79,11 +79,11 @@
   "items": [
     {
       "id": "q1",
-      "prompt": "Mis muutub laupäevase rongi puhul?",
+      "prompt": "Milline muudatus puudutab laupäevasele rongile minekut?",
       "options": [
         {
           "id": "a",
-          "text": "Väljumisperroon."
+          "text": "Pileti hind."
         },
         {
           "id": "b",
@@ -91,13 +91,13 @@
         },
         {
           "id": "c",
-          "text": "Pileti hind."
+          "text": "Väljumisperroon."
         }
       ],
-      "correct": "a",
+      "correct": "c",
       "explanation": {
-        "et": "Väljumisaeg jääb samaks ja piletit ei pea vahetama. Muutub ainult perroon: esimese asemel väljub rong kolmandalt perroonilt. Pileti hinnast tekstis juttu ei ole.",
-        "ru": "Время отправления остаётся прежним, билет менять не нужно. Меняется только платформа: поезд отправится с третьей платформы вместо первой. О цене билета в тексте не говорится."
+        "et": "Rong väljub kolmandalt perroonilt esimese asemel. Väljumisaeg jääb samaks; pileti hinnamuutust ei mainita. Pikema jalakäijate tee tõttu palutakse varem jaama tulla.",
+        "ru": "Поезд отправляется с третьей платформы вместо первой. Время отправления прежнее, об изменении цены билета не говорится. Из-за более длинного пешеходного маршрута просят прийти заранее."
       }
     },
     {
@@ -125,11 +125,11 @@
     },
     {
       "id": "q3",
-      "prompt": "Mis juhul pakub vedaja raha tagasi või võimalust valida uus väljumine?",
+      "prompt": "Mis juhul saab vestluse järgi pileti eest raha tagasi või valida uue väljumise?",
       "options": [
         {
           "id": "a",
-          "text": "Kui reisija otsustab ise sõidust loobuda."
+          "text": "Kui sõit jääb vedaja otsusel ära."
         },
         {
           "id": "b",
@@ -137,13 +137,13 @@
         },
         {
           "id": "c",
-          "text": "Kui vedaja reisi tühistab."
+          "text": "Kui reisija otsustab ise sõidust loobuda."
         }
       ],
-      "correct": "c",
+      "correct": "a",
       "explanation": {
-        "et": "Vedaja tühistatud reisi puhul saab raha tagasi või valida uue väljumise. Reisija enda loobumise korral kehtivad tavalised tagastustingimused.",
-        "ru": "При отмене рейса перевозчиком можно вернуть деньги или выбрать другой рейс. При самостоятельном отказе действуют обычные условия возврата."
+        "et": "Vestluses eristatakse vedaja tühistatud reisi ja reisija enda loobumist. Raha tagastamist või uue väljumise valikut pakutakse vedaja tühistatud reisi puhul. Ilmaprognoos üksi ei tähenda tühistamist.",
+        "ru": "В разговоре различают отмену рейса перевозчиком и самостоятельный отказ пассажира. Возврат денег или другой рейс предлагаются при отмене перевозчиком. Сам по себе прогноз погоды не означает отмены."
       }
     },
     {

@@ -1,14 +1,14 @@
 {
   "id": "b2-dialoog-linna-muuseum",
-  "version": 1,
+  "version": 2,
   "type": "true-false",
   "title": {
     "et": "Vestlus linnamuuseumi näitusest",
     "ru": "Беседа о выставке городского музея"
   },
   "instruction": {
-    "et": "Kuula vestlust ja otsusta, kas väited on õiged või valed. Harjutamisel kuula kaks korda.",
-    "ru": "Прослушайте беседу и определите, верны ли утверждения. Для тренировки слушайте дважды."
+    "et": "Kuula vestlust kaks korda ja otsusta, kas väited on kuuldu põhjal õiged või valed. See on väljamõeldud lühendatud harjutus sünteeshäälega, mitte ametlik eksamisalvestis.",
+    "ru": "Прослушайте беседу дважды и определите, верны ли утверждения по содержанию записи. Это вымышленное сокращённое упражнение с синтетическим голосом, а не официальная экзаменационная запись."
   },
   "skill": "kuulamine",
   "topic": "kultuur",
@@ -23,7 +23,7 @@
   },
   "review": {
     "status": "validated",
-    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending."
+    "note": "AI-authored original practice script (fictional), Claude linguistic audit ACCEPTED; machine voice (Piper) checked by Renat 2026-12-06 at increased speed, skimming; human linguistic review pending. Questions, explanations and instructions revised by GPT (2026-12-08) and Claude after audit (2026-12-09); script, synthAudio and listening record unchanged, no re-recording needed."
   },
   "synthAudio": {
     "file": "audio/kuulamine/b2-dialoog-linna-muuseum.mp3",
@@ -125,11 +125,11 @@
         },
         {
           "id": "s2",
-          "text": "Muuseum ostis kõik väljapandavad esemed erakogudest.",
+          "text": "Enamik näitusel olevatest esemetest pärineb muuseumi püsikogust.",
           "answer": false,
           "explanation": {
-            "et": "Enamik esemeid on perede käest laenatud, mitte ostetud.",
-            "ru": "Большинство предметов взято на время у семей, а не куплено."
+            "et": "Kuraatori sõnul laenavad enamiku esemetest kohalikud pered. Tegemist ei ole peamiselt muuseumi enda püsikoguga.",
+            "ru": "По словам куратора, большинство экспонатов на время предоставили местные семьи; это не постоянная коллекция музея."
           }
         },
         {
@@ -143,20 +143,20 @@
         },
         {
           "id": "s4",
-          "text": "Näitus keskendub peamiselt tuntud kunstnike saavutustele.",
-          "answer": false,
+          "text": "Näitus tutvustab eelkõige kohalike elanike igapäevaelu.",
+          "answer": true,
           "explanation": {
-            "et": "Keskmes on kohalike inimeste igapäevaelu.",
-            "ru": "Главная тема — повседневная жизнь местных жителей."
+            "et": "Kuraator rõhutab, et näituse keskmes on igapäevaelu: töö, vaba aeg ja inimestevaheline suhtlemine, mitte kuulsuste saavutused.",
+            "ru": "Куратор подчёркивает, что выставка посвящена повседневной жизни: работе, досугу и общению людей, а не достижениям знаменитостей."
           }
         },
         {
           "id": "s5",
-          "text": "Intervjuukatkendeid kasutatakse inimeste loal.",
-          "answer": true,
+          "text": "Näitusel kasutatakse ka intervjuukatkendeid, mille avaldamiseks pole luba antud.",
+          "answer": false,
           "explanation": {
-            "et": "Kasutatakse ainult neid mälestusi, mille avaldamiseks anti luba.",
-            "ru": "Используются только фрагменты с разрешения участников."
+            "et": "Näitusele valiti ainult need intervjuukatkendid, mille kasutamiseks inimesed loa andsid.",
+            "ru": "Для выставки выбрали только те фрагменты интервью, на использование которых участники дали разрешение."
           }
         },
         {
@@ -215,11 +215,11 @@
         },
         {
           "id": "s12",
-          "text": "Uue näituse kavandamisel arvestatakse külastajate arvamust.",
+          "text": "Külastajate tagasisidet arvestatakse, kui otsustatakse järgmise väljapaneku üle.",
           "answer": true,
           "explanation": {
-            "et": "Uue näituse otsustamisel arvestatakse tagasisidet.",
-            "ru": "При планировании новой выставки учтут отзывы."
+            "et": "Pärast näitust arutatakse, kas teha uus väljapanek teisest linnaosast; otsustamisel arvestatakse külastajate tagasisidet ja inimeste valmisolekut oma mälestusi jagada.",
+            "ru": "После выставки обсудят, стоит ли готовить новую экспозицию о другом районе. При решении учтут отзывы посетителей и готовность жителей делиться воспоминаниями."
           }
         }
       ]
