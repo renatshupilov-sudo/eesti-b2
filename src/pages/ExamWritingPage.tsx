@@ -17,10 +17,22 @@ export function ExamWritingPage() {
     try { return session === null && localStorage.getItem(WRITING_SESSION_KEY) !== null; } catch { return false; }
   });
   function persist(next: WritingSession) {
+    const finishing = next.submittedAt !== null && current.current?.submittedAt === null;
+    try {
+      saveWriting(next);
+    } catch {
+      setFailed(true);
+      // A submit that is not stored must not show results: keep the attempt open so the
+      // learner can press "finish" again (an expired timer retries on every tick).
+      if (finishing) return;
+      // An unsaved answer stays visible (with the alert) so typing is never swallowed.
+      current.current = next;
+      setSession(next);
+      return;
+    }
     current.current = next;
     setSession(next);
     try {
-      saveWriting(next);
       if (next.submittedAt !== null) recordWriting(next);
       setFailed(false);
     } catch { setFailed(true); }
