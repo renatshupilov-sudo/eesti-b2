@@ -26,26 +26,46 @@ function formatTime(sec: number): string {
 
 function Timer({ minutes }: { minutes: number }) {
   const { t } = useAppState();
-  const [left, setLeft] = useState(minutes * 60);
-  const [running, setRunning] = useState(false);
+  // The countdown follows the wall clock (a deadline), not a tick counter: browsers
+  // throttle timers in background tabs, so counting ticks would fall behind real time.
+  const [leftMs, setLeftMs] = useState(minutes * 60_000);
+  const [endsAt, setEndsAt] = useState<number | null>(null);
+  const running = endsAt !== null;
   useEffect(() => {
-    if (!running) return;
-    const timer = setInterval(() => setLeft((l) => (l > 0 ? l - 1 : 0)), 1000);
-    return () => clearInterval(timer);
-  }, [running]);
-  useEffect(() => {
-    if (left === 0) setRunning(false);
-  }, [left]);
+    if (endsAt === null) return;
+    const tick = () => {
+      const rest = Math.max(0, endsAt - Date.now());
+      setLeftMs(rest);
+      if (rest === 0) setEndsAt(null);
+    };
+    tick();
+    const timer = setInterval(tick, 250);
+    document.addEventListener('visibilitychange', tick);
+    window.addEventListener('focus', tick);
+    return () => {
+      clearInterval(timer);
+      document.removeEventListener('visibilitychange', tick);
+      window.removeEventListener('focus', tick);
+    };
+  }, [endsAt]);
+  const left = Math.ceil(leftMs / 1000);
+  const toggle = () => {
+    if (endsAt === null) setEndsAt(Date.now() + leftMs);
+    else {
+      setLeftMs(Math.max(0, endsAt - Date.now()));
+      setEndsAt(null);
+    }
+  };
   const btn = 'min-h-11 rounded-lg border-2 border-slate-300 px-3 text-sm font-semibold dark:border-slate-600';
   return (
     <div className="flex flex-wrap items-center gap-2" aria-label={t.writing.timer}>
       <span className="font-mono text-2xl tabular-nums" data-testid="writing-timer" role="timer" aria-live="off">
         {formatTime(left)}
       </span>
-      <button type="button" className={btn} onClick={() => setRunning((r) => !r)} disabled={left === 0}>
+      <button type="button" className={btn} onClick={toggle} disabled={left === 0}>
         {running ? t.writing.pause : t.writing.start}
       </button>
-      <button type="button" className={btn} onClick={() => { setRunning(false); setLeft(minutes * 60); }}>
+      <button type="button" className={btn} onClick={() => { setEndsAt(null); setLeftMs(minutes * 60_000); }}>
         {t.writing.reset}
       </button>
       {left === 0 && <span role="status" className="font-semibold text-red-700 dark:text-red-400">{t.writing.timeUp}</span>}
@@ -62,6 +82,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
   const [text, setText] = useState(draft?.text ?? '');
   const [checked, setChecked] = useState<string[]>(draft?.checked ?? []);
   const [saveOk, setSaveOk] = useState<boolean | null>(null);
+  const [clearFailed, setClearFailed] = useState(false);
   const [confirmClear, setConfirmClear] = useState(false);
   const [copied, setCopied] = useState(false);
   const [promptCopied, setPromptCopied] = useState(false);
@@ -113,7 +134,15 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
   };
   const clear = () => {
     if (!confirmClear) return setConfirmClear(true);
-    deleteDraft(task.id, source);
+    // Only empty the editor once the stored draft is really gone; otherwise the old
+    // draft would silently come back on the next visit. With unreadable or unavailable
+    // storage nothing of this editor was saved, so there is nothing to delete.
+    if (storeStatus === 'ok' && !deleteDraft(task.id, source)) {
+      setClearFailed(true);
+      setConfirmClear(false);
+      return;
+    }
+    setClearFailed(false);
     first.current = true;
     setText('');
     setChecked([]);
@@ -209,6 +238,7 @@ export function WritingEditor({ task, storage }: { task: WritingTask; storage?: 
         <p className="text-sm text-slate-600 dark:text-slate-400" data-testid="writing-save-status">
           {storeStatus === 'protected' ? t.writing.protected : storeStatus === 'unavailable' || saveOk === false ? t.writing.notSaved : saveOk ? t.writing.saved : ''}
         </p>
+        {clearFailed && <p role="alert" data-testid="writing-clear-failed" className="text-sm font-semibold text-red-700 dark:text-red-400">{t.writing.clearFailed}</p>}
         {storeStatus === 'protected' && (
           <button type="button" className="min-h-11 rounded-lg border-2 border-red-600 px-3 text-sm font-semibold text-red-700 dark:text-red-400" onClick={() => { if (clearDrafts(source)) setStoreStatus('ok'); }}>
             {t.writing.resetProtected}

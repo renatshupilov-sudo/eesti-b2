@@ -176,6 +176,7 @@ export const et = {
     aiPromptNote: 'Nupp kopeerib ülesande, harjutuse kontrollnimekirja ja sinu teksti. Rakendus ise midagi ei saada. Enne päringu kleepimist AI-vestlusesse eemalda isikuandmed (nt päris nimed, aadressid ja telefoninumbrid). Kas päringu välisesse teenusesse saadad, otsustad ise. AI tagasiside võib eksida ega ole eksamihinne; kahtluse korral kontrolli EKI allikatest või küsi õpetajalt.',
     clear: 'Kustuta mustand',
     clearConfirm: 'Kustuta jäädavalt?',
+    clearFailed: 'Mustandit ei õnnestunud kustutada. Tekst jäi alles, proovi uuesti.',
     notFound: 'Kirjutamisülesannet ei leitud.',
     phrasesTitle: 'Kasulikud väljendid',
     phrasesLead: 'Linnuke (✓) näitab, et tekstis leiti väljendile vastav sõna või sõnaosa. See ei kinnita, et väljendit on õigesti kasutatud. Väljendid on abiks, mitte kohustuslikud.',
