@@ -46,6 +46,30 @@ export function saveDiagnostic(run: DiagnosticRun, storage: Storage = localStora
   if (history.some(r => r.startedAt === run.startedAt)) return;
   storage.setItem(DIAGNOSTIC_KEY, JSON.stringify({ version: DIAGNOSTIC_VERSION, history: [...history, diagnosticRunSchema.parse(run)] }));
 }
+// An unfinished run lives under its own key, so a reload or a closed tab does not lose answers.
+export const DIAGNOSTIC_DRAFT_KEY = 'eesti-b2:diagnostic-draft:v1';
+export const diagnosticDraftSchema = z.object({
+  version: z.literal(DIAGNOSTIC_VERSION),
+  startedAt: z.number().finite().nonnegative(),
+  answers: z.record(z.string(), z.record(z.string(), z.string().nullable())),
+});
+export type DiagnosticDraft = { version: typeof DIAGNOSTIC_VERSION; startedAt: number; answers: Record<string, Responses> };
+export function loadDiagnosticDraft(storage: Storage = localStorage): DiagnosticDraft | null {
+  const raw = storage.getItem(DIAGNOSTIC_DRAFT_KEY);
+  if (!raw) return null;
+  let value: unknown;
+  try { value = JSON.parse(raw); } catch { return null; }
+  const r = diagnosticDraftSchema.safeParse(value);
+  if (!r.success) return null;
+  const ids = new Set<string>(BLUEPRINT.map(b => b.id));
+  return { ...r.data, answers: Object.fromEntries(Object.entries(r.data.answers).filter(([id]) => ids.has(id))) };
+}
+export function saveDiagnosticDraft(startedAt: number, answers: Record<string, Responses>, storage: Storage = localStorage) {
+  storage.setItem(DIAGNOSTIC_DRAFT_KEY, JSON.stringify(diagnosticDraftSchema.parse({ version: DIAGNOSTIC_VERSION, startedAt, answers: JSON.parse(JSON.stringify(answers)) })));
+}
+export function clearDiagnosticDraft(storage: Storage = localStorage) {
+  storage.removeItem(DIAGNOSTIC_DRAFT_KEY);
+}
 export function finishDiagnostic(tasks: readonly Exercise[], answers: Record<string, Responses>, startedAt: number, completedAt = Date.now()): DiagnosticRun {
   const date = new Date(completedAt).toISOString();
   const records = tasks.map(e => {

@@ -327,6 +327,7 @@ export const et = {
   diagnostic: {
     "title": "Algdiagnostika",
     "intro": "Umbes 15–20 minutit: seitse olemasolevat harjutust.",
+    "draftNotSaved": "Pooleliolevaid vastuseid ei õnnestunud brauserisse salvestada. Ära laadi lehte enne lõpetamist uuesti.",
     "note": "Diagnostika on õppeplaani orientiir, mitte HARNO eksamihinne. Kordustulemused ei muuda esimese katse näitajat.",
     "coverage": "Arvsõnade teemat kontrollitakse arvsõna järel kasutatava osastava kaudu. Sõnamoodustuse eraldi harjutust veel ei ole; selle asemel hinnatakse sõnavara.",
     "start": "Alusta diagnostikat",

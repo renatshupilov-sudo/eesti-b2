@@ -6,28 +6,41 @@ import { Card, Button, LinkButton, PageTitle } from '../components/ui';
 import { exerciseViews } from '../exercises/registry';
 import type { ExerciseViewProps } from '../exercises/types';
 import type { Responses } from '../engine/evaluate';
-import { diagnosticTasks, diagnosticScores, finishDiagnostic, loadDiagnostics, saveDiagnostic, type DiagnosticRun } from '../services/storage/diagnostic';
+import { clearDiagnosticDraft, diagnosticTasks, diagnosticScores, finishDiagnostic, loadDiagnosticDraft, loadDiagnostics, saveDiagnostic, saveDiagnosticDraft, type DiagnosticRun } from '../services/storage/diagnostic';
 
 export function DiagnosticPage() {
   const { t, lang, state } = useAppState();
   const [history, setHistory] = useState<DiagnosticRun[]>(() => { try { return loadDiagnostics(); } catch { return []; } });
-  const [started, setStarted] = useState<number | null>(null);
-  const [answers, setAnswers] = useState<Record<string, Responses>>({});
+  const [draft] = useState(() => { try { return loadDiagnosticDraft(); } catch { return null; } });
+  const [started, setStarted] = useState<number | null>(draft?.startedAt ?? null);
+  const [answers, setAnswers] = useState<Record<string, Responses>>(draft?.answers ?? {});
   const [error, setError] = useState(false);
+  const [draftFailed, setDraftFailed] = useState(false);
   const [tasks] = useState(() => { try { return diagnosticTasks(); } catch { return []; } });
-  const begin = () => { setAnswers({}); setStarted(Date.now()); setError(false); };
+  const keep = (startedAt: number, next: Record<string, Responses>) => {
+    try { saveDiagnosticDraft(startedAt, next); setDraftFailed(false); } catch { setDraftFailed(true); }
+  };
+  const begin = () => { const now = Date.now(); setAnswers({}); setStarted(now); setError(false); keep(now, {}); };
+  const change = (id: string, key: string, value: string | null) => {
+    if (started === null) return;
+    const next = { ...answers, [id]: { ...answers[id], [key]: value } };
+    setAnswers(next);
+    keep(started, next);
+  };
   const finish = () => {
     if (started === null || !window.confirm(t.exam.confirm)) return;
     try {
       const run = finishDiagnostic(tasks, answers, started);
       saveDiagnostic(run);
-      setHistory(h => [...h, run]); setStarted(null); setError(false);
+      try { clearDiagnosticDraft(); } catch { /* the stored run is final; a stale draft is ignored on its own key */ }
+      setHistory(h => [...h, run]); setStarted(null); setAnswers({}); setError(false); setDraftFailed(false);
     } catch { setError(true); }
   };
   return <article className="space-y-6">
     <PageTitle lead={t.diagnostic.intro}>{t.diagnostic.title}</PageTitle>
     <p className="text-sm text-slate-600 dark:text-slate-400">{t.diagnostic.note}</p><p className="text-sm text-slate-600 dark:text-slate-400">{t.diagnostic.coverage}</p>
     {error && <p role="alert">{t.exam.error}</p>}
+    {draftFailed && started !== null && <p role="alert" data-testid="diagnostic-draft-failed">{t.diagnostic.draftNotSaved}</p>}
     {!tasks.length ? <p role="alert">{t.exam.error}</p> : started === null ? <>
       {history.length > 0 && <Card>
         <h2 className="text-lg font-semibold">{t.diagnostic.result}</h2>
@@ -44,7 +57,7 @@ export function DiagnosticPage() {
           <h2 className="text-lg font-semibold">{index+1}. {loc(exercise.title,lang)}</h2>
           <p>{loc(exercise.instruction,lang)}</p>
           {exercise.passage && <div lang="et" className="space-y-3"><h3>{exercise.passage.title}</h3>{exercise.passage.paragraphs.map((p,i) => <p key={i}>{p}</p>)}</div>}
-          <View exercise={exercise as never} responses={answers[exercise.id] ?? {}} onChange={(key,value) => setAnswers(a => ({...a,[exercise.id]: {...a[exercise.id],[key]:value}}))} checked={false} results={null} seed={started % 2147483647} />
+          <View exercise={exercise as never} responses={answers[exercise.id] ?? {}} onChange={(key,value) => change(exercise.id, key, value)} checked={false} results={null} seed={started % 2147483647} />
         </Card>;
       })}
       <Button onClick={finish}>{t.exam.finish}</Button>
