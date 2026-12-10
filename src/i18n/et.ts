@@ -59,7 +59,7 @@ export const et = {
   },
   home: {
     intro:
-      'Platvorm iseseisvaks valmistumiseks eesti keele B2-taseme eksamiks. Kõigepealt õpid ja harjutad, eksamisimulaator tuleb hiljem.',
+      'Platvorm iseseisvaks valmistumiseks eesti keele B2-taseme eksamiks. Õpi ja harjuta osaoskuste kaupa, seejärel kontrolli oma oskusi ajapiiranguga proovieksamil (lugemine, kuulamine, kirjutamine).',
     pathTitle: 'Kuidas siin õppida',
     path: [
       'Vali osaoskus või grammatikateema.',
