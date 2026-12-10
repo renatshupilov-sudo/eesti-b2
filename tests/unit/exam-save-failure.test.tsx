@@ -38,7 +38,7 @@ describe('exam submit is shown only after it is stored', () => {
     vi.spyOn(window, 'confirm').mockReturnValue(true);
     renderApp('/eksam/kirjutamine');
     fireEvent.click(screen.getByRole('button', { name: 'Alusta eksamit' }));
-    const [first] = screen.getAllByTestId('exam-writing-text') as HTMLTextAreaElement[];
+    const first = screen.getAllByTestId('exam-writing-text')[0] as HTMLTextAreaElement;
     fireEvent.change(first, { target: { value: 'Lugupeetud korraldaja!' } });
     const spy = failWrites();
     fireEvent.click(screen.getByRole('button', { name: 'Esita vastused' }));
