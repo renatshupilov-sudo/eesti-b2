@@ -59,7 +59,7 @@ export const et = {
   },
   home: {
     intro:
-      'Platvorm iseseisvaks valmistumiseks eesti keele B2-taseme eksamiks. Kõigepealt õpid ja harjutad, eksamisimulaator tuleb hiljem.',
+      'Platvorm iseseisvaks valmistumiseks eesti keele B2-taseme eksamiks. Õpi ja harjuta osaoskuste kaupa, seejärel kontrolli oma oskusi ajapiiranguga proovieksamil (lugemine, kuulamine, kirjutamine).',
     pathTitle: 'Kuidas siin õppida',
     path: [
       'Vali osaoskus või grammatikateema.',
@@ -176,6 +176,7 @@ export const et = {
     aiPromptNote: 'Nupp kopeerib ülesande, harjutuse kontrollnimekirja ja sinu teksti. Rakendus ise midagi ei saada. Enne päringu kleepimist AI-vestlusesse eemalda isikuandmed (nt päris nimed, aadressid ja telefoninumbrid). Kas päringu välisesse teenusesse saadad, otsustad ise. AI tagasiside võib eksida ega ole eksamihinne; kahtluse korral kontrolli EKI allikatest või küsi õpetajalt.',
     clear: 'Kustuta mustand',
     clearConfirm: 'Kustuta jäädavalt?',
+    clearFailed: 'Mustandit ei õnnestunud kustutada. Tekst jäi alles, proovi uuesti.',
     notFound: 'Kirjutamisülesannet ei leitud.',
     phrasesTitle: 'Kasulikud väljendid',
     phrasesLead: 'Linnuke (✓) näitab, et tekstis leiti väljendile vastav sõna või sõnaosa. See ei kinnita, et väljendit on õigesti kasutatud. Väljendid on abiks, mitte kohustuslikud.',
@@ -326,6 +327,7 @@ export const et = {
   diagnostic: {
     "title": "Algdiagnostika",
     "intro": "Umbes 15–20 minutit: seitse olemasolevat harjutust.",
+    "draftNotSaved": "Pooleliolevaid vastuseid ei õnnestunud brauserisse salvestada. Ära laadi lehte enne lõpetamist uuesti.",
     "note": "Diagnostika on õppeplaani orientiir, mitte HARNO eksamihinne. Kordustulemused ei muuda esimese katse näitajat.",
     "coverage": "Arvsõnade teemat kontrollitakse arvsõna järel kasutatava osastava kaudu. Sõnamoodustuse eraldi harjutust veel ei ole; selle asemel hinnatakse sõnavara.",
     "start": "Alusta diagnostikat",

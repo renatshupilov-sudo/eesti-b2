@@ -1,5 +1,5 @@
-import { afterEach, describe, expect, it } from 'vitest';
-import { cleanup, fireEvent, render, screen } from '@testing-library/react';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { AppStateProvider } from '../../src/hooks/useAppState';
 import { App } from '../../src/App';
 import { matchRoute } from '../../src/hooks/useHashRoute';
@@ -108,6 +108,38 @@ describe('v0.6 writing: UI', () => {
     fireEvent.click(screen.getByRole('button', { name: 'Kustuta jäädavalt?' }));
     expect((screen.getByTestId('writing-text') as HTMLTextAreaElement).value).toBe('');
     expect(loadDrafts(localStorage).drafts['kiri-sobrale-uus-too']).toBeUndefined();
+  });
+
+  it('keeps the editor text when deleting the stored draft fails', () => {
+    renderApp('/kirjutamine/kiri-sobrale-uus-too');
+    fireEvent.change(screen.getByTestId('writing-text'), { target: { value: 'Tere, Kati!' } });
+    fireEvent.click(screen.getByRole('button', { name: 'Kustuta mustand' }));
+    const spy = vi.spyOn(Storage.prototype, 'setItem').mockImplementation(() => { throw new Error('quota'); });
+    try {
+      fireEvent.click(screen.getByRole('button', { name: 'Kustuta jäädavalt?' }));
+    } finally {
+      spy.mockRestore();
+    }
+    expect((screen.getByTestId('writing-text') as HTMLTextAreaElement).value).toBe('Tere, Kati!');
+    expect(screen.getByTestId('writing-clear-failed')).toBeInTheDocument();
+    expect(loadDrafts(localStorage).drafts['kiri-sobrale-uus-too']?.text).toBe('Tere, Kati!');
+  });
+
+  it('practice timer follows the clock even when interval ticks are skipped (background tab)', () => {
+    vi.useFakeTimers({ toFake: ['setInterval', 'clearInterval', 'Date'] });
+    try {
+      renderApp('/kirjutamine/kokkuvote-toole-liikumine');
+      fireEvent.click(screen.getByRole('button', { name: 'Alusta' }));
+      // Simulate a throttled background tab: ten minutes pass, but no interval fires.
+      act(() => { vi.setSystemTime(Date.now() + 10 * 60_000); });
+      act(() => { document.dispatchEvent(new Event('visibilitychange')); });
+      expect(screen.getByTestId('writing-timer').textContent).toBe('35:00');
+      fireEvent.click(screen.getByRole('button', { name: 'Peata' }));
+      act(() => { vi.setSystemTime(Date.now() + 5 * 60_000); vi.advanceTimersByTime(1000); });
+      expect(screen.getByTestId('writing-timer').textContent).toBe('35:00');
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it('summary task shows the data table with an invented-data note', () => {

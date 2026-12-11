@@ -4,7 +4,7 @@ import { z } from 'zod';
 import { STORAGE_KEY } from './schema';
 import { migrateWithStatus, sanitizeAttempts, sanitizeMistakes, BACKUP_KEY } from './storage';
 import { sanitizeDelayedChecks } from './delayedChecks';
-import { DIAGNOSTIC_KEY, diagnosticRunSchema } from './diagnostic';
+import { DIAGNOSTIC_DRAFT_KEY, DIAGNOSTIC_KEY, diagnosticDraftSchema, diagnosticRunSchema } from './diagnostic';
 import { DICTIONARY_KEY } from './dictionary';
 import { WRITING_KEY } from './writingDrafts';
 import { WRITING_SESSION_KEY, WRITING_HISTORY_KEY, loadWriting, writingRecordSchema } from '../exam/writingSession';
@@ -100,6 +100,11 @@ export function prepareImport(text:string):ImportPreview {
       const r=diagnosticContainer.safeParse(v);
       if(!r.success){report(key,1);continue;}
       entries[key]=JSON.stringify({version:1,history:rows(key,r.data.history,diagnosticRunSchema)});continue;
+    }
+    if(key===DIAGNOSTIC_DRAFT_KEY){
+      const r=diagnosticDraftSchema.safeParse(v);
+      if(!r.success){report(key,1);continue;}
+      entries[key]=JSON.stringify(r.data);continue;
     }
     if(key===WRITING_HISTORY_KEY){entries[key]=JSON.stringify(rows(key,v,writingRecordSchema));continue;}
     if(key===PREFIX+'exam-reading-history:v1'||key===PREFIX+'exam-listening-history:v1'){entries[key]=JSON.stringify(rows(key,v,examRecordSchema));continue;}
