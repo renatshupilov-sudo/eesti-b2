@@ -1,14 +1,14 @@
 {
   "id": "uhiskond-b2-kollokatsioonid",
-  "version": 3,
+  "version": 4,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: ühiskond ja vastutus",
     "ru": "Словосочетания B2: общество и ответственность"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "riik-ja-uhiskond",
@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Riik võib teenuseosutajatele {{g1}} rangemaid nõudeid, et kaitsta tarbijate huve.",
+      "text": "Tarbijakaebuste sagenemise järel otsustas amet nõuda ettevõtetelt selgemat hinnateavet. Kirjeldatud asutusel on õigus teenuseosutajatele {{g1}} täiendavaid nõudeid.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -30,9 +30,9 @@
             "esitada"
           ],
           "options": [
-            "esitada",
             "kohelda",
             "rahulduda",
+            "esitada",
             "jaotada"
           ],
           "explanation": {
@@ -49,7 +49,7 @@
     },
     {
       "id": "i2",
-      "text": "Volikogu saab otsuse vastu {{g2}} üksnes juhul, kui selle poolt hääletab nõutav arv liikmeid.",
+      "text": "Volikogu arutas eelarvemuudatust mitmel koosolekul, kuid otsuse saab vastu {{g2}} alles pärast nõutud häälteenamuse saavutamist.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -60,8 +60,8 @@
             "võtta"
           ],
           "options": [
-            "kanda",
             "võtta",
+            "kanda",
             "anda",
             "hoida"
           ],
@@ -79,7 +79,7 @@
     },
     {
       "id": "i3",
-      "text": "Kui ehitaja lõhub töö käigus naabermaja akna, peab ta omanikule tekitatud kahju {{g3}}.",
+      "text": "Poolte kokkuleppe järgi peab ehitaja naabermaja omanikule akna kahjustamisest tekkinud kahju {{g3}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -91,13 +91,13 @@
           ],
           "options": [
             "ennetama",
-            "jaotama",
             "hüvitama",
+            "jaotama",
             "sätestama"
           ],
           "explanation": {
-            "et": "Kahju hüvitama – kannatanule tekkinud kaotuse korvama.",
-            "ru": "Возмещать ущерб — kahju hüvitama."
+            "et": "Kahju hüvitama – kannatanule tekkinud kaotust korvama. Hüvitamine võib toimuda näiteks rahalise hüvitisena. Ennetamine toimub enne kahju tekkimist, jaotamine tähendab jagamist ning sätestamine reegli kehtestamist.",
+            "ru": "Kahju hüvitama — возмещать ущерб. Например, это может быть денежная компенсация. Ennetama — предотвращать, jaotama — распределять, sätestama — устанавливать норму."
           },
           "references": [
             {
@@ -126,8 +126,8 @@
             "teha"
           ],
           "explanation": {
-            "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal järeldusele jõudma.",
-            "ru": "Делать выводы — järeldusi tegema."
+            "et": "Järeldusi tegema – olemasoleva teabe põhjal tulemusele jõudma. Ühe küsitluse põhjal ei pruugi saada teha usaldusväärseid üldistusi. Pidama, sõlmima ja korvama ei väljenda selles lauses järelduste tegemist.",
+            "ru": "Järeldusi tegema — делать выводы на основе имеющейся информации. Один опрос не обязательно позволяет обобщать результаты на всё население. Остальные глаголы здесь не обозначают вывод."
           },
           "references": [
             {
@@ -150,8 +150,8 @@
             "avaldada"
           ],
           "options": [
-            "avaldada",
             "hüvitada",
+            "avaldada",
             "kehtestada",
             "mõõta"
           ],
@@ -181,9 +181,9 @@
           ],
           "options": [
             "viia",
-            "juhtida",
             "seada",
-            "ulatada"
+            "ulatada",
+            "juhtida"
           ],
           "explanation": {
             "et": "Tähelepanu millelegi juhtima tähendab aidata kellelgi olulist asjaolu märgata.",
@@ -199,7 +199,7 @@
     },
     {
       "id": "i7",
-      "text": "Koostöö aitab ühendusel {{g7}} eesmärgi vähendada noorte tõrjutust.",
+      "text": "Ühendus tegi kohalike noortekeskustega koostööd, et {{g7}} eesmärk, milleks oli vähendada noorte tõrjutust.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -216,8 +216,8 @@
             "registreerida"
           ],
           "explanation": {
-            "et": "Eesmärki saavutama – soovitud tulemuseni jõudma.",
-            "ru": "Достигать цели — eesmärki saavutama."
+            "et": "Eesmärki saavutama – soovitud tulemuseni jõudma. Eesmärgi sõlmimine, omandamine ega registreerimine ei väljenda tulemuseni jõudmist. Selles eesmärki väljendavas et-tarindis on täissihitis nimetavas: eesmärk.",
+            "ru": "Eesmärki saavutama — достигать цели. Остальные варианты не обозначают достижение результата. В данном обороте цели с et полный объект стоит в номинативе: eesmärk."
           },
           "references": [
             {
@@ -240,10 +240,10 @@
             "kaitsta"
           ],
           "options": [
+            "kaitsta",
             "hüvitada",
             "jaotada",
-            "sooritada",
-            "kaitsta"
+            "sooritada"
           ],
           "explanation": {
             "et": "Huve kaitsma – tegutsema selle nimel, et inimese huve arvestataks.",
@@ -270,14 +270,14 @@
             "võtta"
           ],
           "options": [
-            "võtta",
             "anda",
             "viia",
-            "seada"
+            "seada",
+            "võtta"
           ],
           "explanation": {
-            "et": "Vastutusele võtma tähendab õigusrikkumise eest seaduses ette nähtud vastutust kohaldama.",
-            "ru": "Привлекать к ответственности — vastutusele võtma."
+            "et": "Vastutusele võtma – nõudma, et inimene kannaks oma teo eest seaduses ette nähtud vastutust. Teised pakutud verbid ei moodusta selles lauses sama tähendusega ühendit.",
+            "ru": "Vastutusele võtma — привлекать к ответственности в предусмотренном законом порядке. Остальные варианты не образуют здесь сочетание с тем же значением."
           },
           "references": [
             {
@@ -301,13 +301,13 @@
           ],
           "options": [
             "korvata",
-            "kujundada",
             "läbida",
+            "kujundada",
             "kehtestada"
           ],
           "explanation": {
-            "et": "Seisukohta kujundama tähendab asjaolusid kaaludes oma hinnangut välja töötama.",
-            "ru": "Формировать позицию — seisukohta kujundama."
+            "et": "Seisukohta kujundama – asjaolusid kaaludes oma hinnangut välja töötama. Korvama, läbima ja kehtestama väljendavad teisi tegevusi. Siin palutakse ekspertidel küsimuse kohta põhjendatud arvamus välja töötada.",
+            "ru": "Seisukohta kujundama — формировать позицию на основе оценки обстоятельств. Остальные глаголы обозначают другие действия. Здесь экспертам предлагают выработать обоснованное мнение."
           },
           "references": [
             {
@@ -330,9 +330,9 @@
             "piirata"
           ],
           "options": [
+            "piirata",
             "tasuda",
             "sooritada",
-            "piirata",
             "lähtuda"
           ],
           "explanation": {
@@ -361,13 +361,13 @@
           ],
           "options": [
             "kokkuvõttesse",
+            "vastuollu",
             "järjekorda",
-            "arvesse",
-            "vastuollu"
+            "arvesse"
           ],
           "explanation": {
-            "et": "Vastuollu minema tähendab omavahel sobimatuks või vastandlikuks muutuma.",
-            "ru": "Вступать в противоречие — vastuollu minema."
+            "et": "Vastuollu minema – sattuma olukorda, kus kaks asja omavahel ei sobi. Kokkuvõte, järjekord ja arvesse võtmine ei tähista huvide omavahelist konflikti.",
+            "ru": "Vastuollu minema — вступать в противоречие. Остальные варианты не обозначают конфликт интересов."
           },
           "references": [
             {

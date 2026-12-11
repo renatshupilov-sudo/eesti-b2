@@ -1,14 +1,14 @@
 {
   "id": "tehisintellekt-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: tehisintellekt",
     "ru": "Словосочетания B2: искусственный интеллект"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "tehisintellekt",
@@ -69,7 +69,7 @@
     },
     {
       "id": "i2",
-      "text": "Vestlusrobot võib esitada usutavalt kõlavaid, kuid väljamõeldud fakte, seetõttu tuleb tema vastuseid alati {{g2}}.",
+      "text": "Vestlusrobot võib esitada veenvalt sõnastatud, kuid ebaõigeid väiteid. Enne nende kasutamist uurimistöös tuleb vastuseid sõltumatute allikate abil {{g2}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -86,8 +86,8 @@
             "kustutada"
           ],
           "explanation": {
-            "et": "Väljamõeldud faktide oht nõuab vastuste kontrollimist. Kordamine ja kopeerimine levitaksid vigu edasi, kustutamine ei sobi sõnaga „alati“.",
-            "ru": "Риск выдуманных фактов требует проверки ответов (kontrollima)."
+            "et": "Vastuseid kontrollima – nende õigsust kindlaks tegema. Kordamine ja kopeerimine ei näita, kas vastus vastab tõele, kustutamine aga eemaldab selle. Siin võrreldakse väiteid sõltumatute allikatega.",
+            "ru": "Vastuseid kontrollima — проверять правильность ответов. Повторение и копирование не подтверждают достоверность, а удаление убирает ответ. Здесь утверждения сверяют с независимыми источниками."
           },
           "references": [
             {
@@ -108,7 +108,7 @@
     },
     {
       "id": "i3",
-      "text": "Enne rakenduse kasutamist peab kasutaja {{g3}} nõusoleku oma andmete töötlemiseks.",
+      "text": "Uues rakenduses on valikuline funktsioon, mille kasutamiseks peab kasutaja {{g3}} nõusoleku oma asukohaandmete töötlemiseks.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -119,14 +119,14 @@
             "andma"
           ],
           "options": [
-            "tegema",
             "andma",
+            "tegema",
             "võtma",
             "kandma"
           ],
           "explanation": {
-            "et": "Nõusolekut andma on püsiühend. Võtma tähendaks nõusoleku saamist (patsiendilt võetakse nõusolek), mitte andmist; tegema ja kandma ei sobi.",
-            "ru": "Nõusolekut andma — дать согласие. Võtma означало бы получить согласие (у пациента берут согласие), а не дать его; tegema и kandma не подходят."
+            "et": "Nõusolekut andma – lubama mingit tegevust. Siin küsitakse nõusolekut ühe valikulise funktsiooni jaoks. Nõusoleku võtja on teine osapool, mitte nõusoleku andja; tegema ja kandma ei väljenda loa andmist.",
+            "ru": "Nõusolekut andma — дать согласие. Здесь его запрашивают для одной необязательной функции. Получает согласие другая сторона, а tegema и kandma не обозначают его предоставление."
           },
           "references": [
             {
@@ -159,13 +159,13 @@
           ],
           "options": [
             "pidama",
-            "kandma",
             "viima",
-            "hoidma"
+            "hoidma",
+            "kandma"
           ],
           "explanation": {
-            "et": "Vastutust kandma – vastutav olema. Pidama, viima ja hoidma vastutusega ei ühildu.",
-            "ru": "Vastutust kandma — нести ответственность."
+            "et": "Vastutust kandma – millegi eest vastutav olema. Pidama, viima ja hoidma ei väljenda siin vastutavaks olemist.",
+            "ru": "Vastutust kandma — нести ответственность. Остальные глаголы не передают в данном контексте принятие ответственности."
           },
           "references": [
             {
@@ -186,7 +186,7 @@
     },
     {
       "id": "i5",
-      "text": "Kui treeningandmetes on eelarvamusi, võib algoritm neid oma otsustes {{g5}}.",
+      "text": "Kui treeningandmetes esineb eelarvamusi, võivad samad eelarvamused ilmneda ka mudeli otsustes. Nii võib algoritm neid {{g5}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -198,13 +198,13 @@
           ],
           "options": [
             "taastada",
+            "ümber lükata",
             "taastoota",
-            "toota",
             "salvestada"
           ],
           "explanation": {
-            "et": "Eelarvamusi taastootma – neid uuesti esile tooma ja kinnistama. Taastama tähendab kadunud või hävinud asja tagasi toomist. Tootma tähendab millegi uue valmistamist, aga asesõna „neid“ viitab andmetes juba olevatele eelarvamustele. Salvestama tähendab andmete talletamist: eelarvamusi ei salvestata otsustesse, otsused hoopis peegeldavad neid.",
-            "ru": "Taastootma (eelarvamusi) — воспроизводить предубеждения. Taastama — восстанавливать утраченное; tootma — производить новое, а «neid» указывает на уже существующие предубеждения; salvestama — сохранять данные, по смыслу не подходит."
+            "et": "Eelarvamusi taastootma – olemasolevaid eelarvamusi uuesti esile tooma ja kinnistama. Taastamine tähendaks kadunu tagasi toomist, ümberlükkamine nende põhjendamatuse näitamist ja salvestamine talletamist. Siin korduvad varasemad eelarvamused mudeli otsustes.",
+            "ru": "Taastootma — воспроизводить уже существующие предубеждения. Taastama — восстанавливать утраченное, ümber lükkama — опровергать, salvestama — сохранять. Здесь прежние предубеждения воспроизводятся в решениях модели."
           },
           "references": [
             {
@@ -242,8 +242,8 @@
             "kahtlustada"
           ],
           "explanation": {
-            "et": "Pimesi usaldama – kontrollimata uskuma. Ehitama ja mõõtma ei sobi, pimesi kahtlustama ei ole loomulik ühend.",
-            "ru": "Pimesi usaldama — слепо доверять."
+            "et": "Pimesi usaldama – kedagi või midagi tingimusteta usaldama, ilma väiteid kontrollimata. Ehitama ja mõõtma tähistavad teistsuguseid tegevusi; kahtlustamine ei väljenda usaldamist.",
+            "ru": "Pimesi usaldama — слепо доверять, не проверяя и не ставя под сомнение. Ehitama — строить, mõõtma — измерять, kahtlustama — подозревать."
           },
           "references": [
             {
@@ -277,8 +277,8 @@
           "options": [
             "pani",
             "pidas",
-            "võttis",
-            "tegi"
+            "tegi",
+            "võttis"
           ],
           "explanation": {
             "et": "Kasutusele võtma – kasutama hakkama. Panema, pidama ja tegema seda ühendit ei moodusta.",
@@ -303,7 +303,7 @@
     },
     {
       "id": "i8",
-      "text": "Tehisintellekti kiire areng on {{g8}} ka hirme, et paljud ametid kaovad.",
+      "text": "Pärast ettevõtte teadet kavandatud automatiseerimisest hakkasid töötajad kartma töökoha kaotust. Teade oli {{g8}} uusi hirme.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -314,14 +314,14 @@
             "tekitanud"
           ],
           "options": [
-            "valmistanud",
-            "ehitanud",
             "tekitanud",
+            "leevendanud",
+            "ehitanud",
             "kirjutanud"
           ],
           "explanation": {
-            "et": "Hirmu tekitama on püsiühend. Valmistama sobib küll mõne tundesõnaga (nt muret valmistama), kuid mitte sõnaga hirm; ehitama ja kirjutama ei sobi.",
-            "ru": "Hirmu tekitama — вызывать страх. Valmistama сочетается с некоторыми словами чувств (muret valmistama — доставлять беспокойство), но не с hirm; ehitama и kirjutama не подходят."
+            "et": "Hirmu tekitama – hirmu esile kutsuma. Leevendamine vähendaks hirmu, ehitamine ja kirjutamine ei väljenda siin emotsiooni tekkimist.",
+            "ru": "Hirmu tekitama — вызывать страх. Leevendama означало бы ослабить страх, а ehitama и kirjutama не обозначают возникновение эмоции."
           },
           "references": [
             {
@@ -381,7 +381,7 @@
     },
     {
       "id": "i10",
-      "text": "Mitu riiki on {{g10}} tehisintellekti kasutamisele avalikus sektoris ranged reeglid.",
+      "text": "Näitlikus olukorras on asutus {{g10}} tehisintellekti kasutamisele ranged reeglid, mis sätestavad, milliseid andmeid tohib süsteemi sisestada.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -392,14 +392,14 @@
             "kehtestanud"
           ],
           "options": [
+            "kehtestanud",
             "kehtinud",
             "järginud",
-            "kehtestanud",
             "sõlminud"
           ],
           "explanation": {
-            "et": "Reegleid kehtestama – neid ametlikult kehtima panema. Kehtima ei võta sihitist (reeglid kehtivad). Järgima nõuaks osastavat sihitist (järginud rangeid reegleid) ega seo laiendit „kasutamisele“. Sõlmima käib lepingu või kokkuleppe, mitte reeglite kohta.",
-            "ru": "Reegleid kehtestama — устанавливать правила. Kehtima не принимает дополнения (правила действуют); järgima требует партитива и не сочетается с «kasutamisele»; sõlmima говорят о договоре или соглашении, а не о правилах."
+            "et": "Reegleid kehtestama – reeglid ametlikult kehtima panema. Kehtima ei võta sihitist; järgima eeldaks siin juba olemasolevaid reegleid (järginud rangeid reegleid), sõlmima sobib näiteks kokkuleppe kohta. Asutus määrab siin ise reeglid.",
+            "ru": "Reegleid kehtestama — устанавливать правила. Kehtima не принимает дополнения, järgima означает соблюдать уже действующие правила, sõlmima употребляется, например, с соглашением. Здесь учреждение устанавливает правила."
           },
           "references": [
             {
@@ -420,7 +420,7 @@
     },
     {
       "id": "i11",
-      "text": "Tehisintellekt suudab sekunditega {{g11}} andmehulki, mille läbivaatamiseks kuluks inimesel mitu kuud.",
+      "text": "Uurimisrühma programm aitab {{g11}} suuri andmehulki, näiteks leida korduvaid mustreid tuhandetest dokumentidest.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -432,9 +432,9 @@
           ],
           "options": [
             "töötada",
-            "töödelda",
             "taotleda",
-            "tühistada"
+            "tühistada",
+            "töödelda"
           ],
           "explanation": {
             "et": "Andmeid töötlema (osastava sihitisega). Töötama ilma partiklita sihitist ei võta (andmetega töötama); partikliga „läbi töötama“ lauses ei ole. Taotlema tähendab näiteks toetuse või loa saamiseks avalduse esitamist, tühistama näiteks otsuse või broneeringu kehtetuks muutmist.",
@@ -459,7 +459,7 @@
     },
     {
       "id": "i12",
-      "text": "Videot, milles tuntud inimene ütleb tehisintellekti abil asju, mida ta pole kunagi öelnud, ja mis näeb välja nagu ehtne salvestis, nimetatakse {{g12}}.",
+      "text": "Tehisintellekti abil muudetud videosalvestis, milles kõneleja näib ütlevat sõnu, mida ta tegelikult ei öelnud, osutus pärast kontrollimist {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -471,13 +471,13 @@
           ],
           "options": [
             "otseülekandeks",
-            "võltsvideoks",
             "videoblogiks",
+            "võltsvideoks",
             "reklaamklipiks"
           ],
           "explanation": {
-            "et": "Lause on määratlus: video, milles kõne on võltsitud, kuid mis näib ehtne, on võltsvideo. Sellist tehisintellektiga loodud võltsingut nimetatakse ka süvavõltsinguks. Otseülekanne on sündmuse edastamine selle toimumise ajal, videoblogi on isiklik videopäevik ja reklaamklipp lühike reklaamvideo. Ükski neist nimetustest ei tähenda võltsitud sisu.",
-            "ru": "Предложение — определение: видео, в котором речь подделана, но которое выглядит как настоящая запись, называется võltsvideo. Такую подделку, созданную ИИ, называют также süvavõltsing («дипфейк»). Otseülekanne — прямая трансляция, videoblogi — видеоблог, reklaamklipp — рекламный ролик. Ни одно из этих названий не означает поддельное содержание."
+            "et": "Võltsvideo on video, mille sisu on võltsitud. Sellist tehisintellektiga loodud eksitavat salvestist nimetatakse ka süvavõltsinguks. Otseülekanne, videoblogi ja reklaamklipp kirjeldavad vormi või eesmärki, mitte sisu võltsimist.",
+            "ru": "Võltsvideo — поддельная видеозапись. Такую вводящую в заблуждение подделку, созданную с помощью ИИ, называют также süvavõltsing (дипфейк). Остальные варианты описывают формат или цель видео, а не подделку."
           },
           "references": [
             {

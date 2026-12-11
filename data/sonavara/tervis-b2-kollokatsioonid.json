@@ -1,14 +1,14 @@
 {
   "id": "tervis-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: tervis ja tervishoid",
     "ru": "Словосочетания B2: здоровье и здравоохранение"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "tervis",
@@ -19,7 +19,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Pärast uuringutulemuste hindamist otsustas arst {{g1}} patsiendile sobiva ravi.",
+      "text": "Pärast uuringutulemuste hindamist otsustas arst {{g1}} patsiendile tema terviseseisundit arvestava ravi.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -30,14 +30,14 @@
             "määrata"
           ],
           "options": [
-            "määrata",
             "mõõta",
             "avaldada",
-            "sooritada"
+            "sooritada",
+            "määrata"
           ],
           "explanation": {
-            "et": "Ravi määrama – otsustama, millist ravi patsient vajab. Siin on konkreetse ravi määramine terviklik tulemus: sobiva ravi (täissihitis).",
-            "ru": "Ravi määrama — назначать лечение. Здесь речь о конкретном назначении как завершённом результате: sobiva ravi — полный объект."
+            "et": "Ravi määrama – otsustama, millist ravi patsient vajab. Selles lauses on tervikliku tulemusena kavandatud ravi koos täiendiga omastavas käändes.",
+            "ru": "Ravi määrama — назначать лечение. В этой конструкции полное дополнение вместе с определением стоит в генитиве."
           },
           "references": [
             {
@@ -90,14 +90,14 @@
             "kirjutama"
           ],
           "options": [
+            "kirjutama",
             "kuulutama",
             "lülitama",
-            "kirjutama",
             "vahetama"
           ],
           "explanation": {
-            "et": "Retsepti välja kirjutama – ravimi väljastamiseks retsepti koostama. Välja kirjutama väljendab lõpetatud tegevust (retsept saab valmis), seepärast on retsepti täissihitis. Selle sõna omastav ja osastav kääne on samakujulised (retsepti).",
-            "ru": "Retsepti välja kirjutama — выписывать рецепт. Välja kirjutama обозначает завершённое действие (рецепт готов), поэтому retsepti — полное дополнение. У этого слова формы генитива и партитива совпадают (retsepti)."
+            "et": "Retsepti välja kirjutama – koostama ravimi väljastamiseks vajaliku retsepti. Siin peetakse silmas retsepti koostamist tervikliku tulemusena. Sõna retsept omastava ja osastava vorm on sama: retsepti.",
+            "ru": "Retsepti välja kirjutama — выписывать рецепт. Здесь имеется в виду составление готового рецепта как результат. Генитив и партитив слова retsept совпадают: retsepti."
           },
           "references": [
             {
@@ -122,8 +122,8 @@
           "options": [
             "laenata",
             "kaaluda",
-            "tarbida",
-            "anda"
+            "anda",
+            "tarbida"
           ],
           "explanation": {
             "et": "Saatekirja andma – patsiendi suunamiseks dokumenti väljastama. Konkreetse dokumendi väljastamisel sobib täissihitis saatekirja.",
@@ -139,7 +139,7 @@
     },
     {
       "id": "i5",
-      "text": "Enne uuele ametikohale asumist peab töötaja {{g5}} tööandja nõutud tervisekontrolli.",
+      "text": "Kirjeldatud ametikohal peab töötaja enne töö alustamist {{g5}} ettenähtud tervisekontrolli.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -150,14 +150,14 @@
             "läbima"
           ],
           "options": [
-            "läbima",
             "säilitama",
+            "läbima",
             "koostama",
             "avaldama"
           ],
           "explanation": {
-            "et": "Tervisekontrolli läbima – ettenähtud terviseuuringutel osalema ja need lõpule viima. Tervisekontrolli on siin täissihitis.",
-            "ru": "Tervisekontrolli läbima — проходить медицинский осмотр. Здесь требуется пройти конкретный осмотр полностью, поэтому употреблён полный объект."
+            "et": "Tervisekontrolli läbima – ettenähtud terviseuuringutel osalema ja need lõpule viima. Selles lauses on ühe tervikliku kontrolli läbimist väljendav täissihitis tervisekontrolli omastavas.",
+            "ru": "Tervisekontrolli läbima — проходить медосмотр. Здесь речь о прохождении одного предусмотренного осмотра целиком; полное дополнение tervisekontrolli стоит в генитиве."
           },
           "references": [
             {
@@ -181,13 +181,13 @@
           ],
           "options": [
             "tuvastada",
-            "ennetada",
             "kirjeldada",
+            "ennetada",
             "registreerida"
           ],
           "explanation": {
-            "et": "Haigusi ennetama – nende tekkimise ohtu vähendama. Üldise, kestva tegevuse korral on haigusi mitmuse osastavas.",
-            "ru": "Haigusi ennetama — предотвращать заболевания. При общем, продолжительном действии haigusi стоит во множественном партитиве."
+            "et": "Haigusi ennetama – tegutsema nende tekkimise tõenäosuse vähendamiseks. Ennetamine ei tähenda, et haigestumine oleks alati välistatud. Selles lauses on haigusi mitmuse osastavas.",
+            "ru": "Haigusi ennetama — предотвращать заболевания, снижать вероятность их возникновения. Профилактика не гарантирует, что человек не заболеет. Haigusi стоит во множественном партитиве."
           },
           "references": [
             {
@@ -212,8 +212,8 @@
           "options": [
             "süvendada",
             "liigitada",
-            "leevendada",
-            "loendada"
+            "loendada",
+            "leevendada"
           ],
           "explanation": {
             "et": "Sümptomeid leevendama – haigusnähtude tugevust vähendama. Sümptomeid on mitmuse osastavas: eesmärk on vaevuste vähendamine, mitte nende täielik kõrvaldamine.",
@@ -240,10 +240,10 @@
             "arvestama"
           ],
           "options": [
+            "arvestama",
             "mäletama",
             "jälgima",
-            "tuvastama",
-            "arvestama"
+            "tuvastama"
           ],
           "explanation": {
             "et": "Arvestama millega? Vastunäidustustega. See on kaasaütlevas vormis laiend, mitte sihitis.",
@@ -270,9 +270,9 @@
             "hinnata"
           ],
           "options": [
-            "hinnata",
             "pikendada",
             "hüvitada",
+            "hinnata",
             "kehtestada"
           ],
           "explanation": {
@@ -289,7 +289,7 @@
     },
     {
       "id": "i10",
-      "text": "Terviseõpetuse tunnis arutati, kuidas piisav uni aitab organismi loomulikku kaitsevõimet ehk immuunsust {{g10}}.",
+      "text": "Terviseõpetuse tunnis arutati, millised tegurid aitavad organismi kaitsevõimet {{g10}} ja millised võivad seda hoopis nõrgendada.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -300,14 +300,14 @@
             "tugevdada"
           ],
           "options": [
-            "tõlgendada",
             "tugevdada",
+            "tõlgendada",
             "jaotada",
             "registreerida"
           ],
           "explanation": {
-            "et": "Immuunsust tugevdama – organismi kaitsevõimet parandama. Siin on jutt üldisest protsessist, mistõttu sobib osasihitis immuunsust.",
-            "ru": "Immuunsust tugevdama — укреплять иммунитет. Речь об общем процессе, поэтому используется частичный объект immuunsust."
+            "et": "Kaitsevõimet tugevdama – muutma kaitsevõimet tugevamaks. Vastandsõna nõrgendada aitab siin mõtet täpsustada. Tõlgendamine, jaotamine ja registreerimine ei väljenda kaitsevõime muutumist tugevamaks.",
+            "ru": "Kaitsevõimet tugevdama — укреплять защитные способности организма. Антоним nõrgendada уточняет смысл. Остальные глаголы не обозначают укрепление."
           },
           "references": [
             {
@@ -331,8 +331,8 @@
           ],
           "options": [
             "lahjendada",
-            "sõnastada",
             "mõõta",
+            "sõnastada",
             "sõlmida"
           ],
           "explanation": {
@@ -349,7 +349,7 @@
     },
     {
       "id": "i12",
-      "text": "Pärast ravi lõppu palus arst patsiendil broneerida uus vastuvõtuaeg, et {{g12}} ravi tulemuslikkust.",
+      "text": "Pärast ravi lõppu palus arst patsiendil broneerida uus vastuvõtuaeg, et {{g12}} ravi tulemusi ja otsustada, kas on vaja edasisi samme.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -366,8 +366,8 @@
             "kontrollida"
           ],
           "explanation": {
-            "et": "Ravi tulemuslikkust kontrollima – välja selgitama, kas ravi annab soovitud tulemuse. Siin on osasihitis tulemuslikkust, sest rõhk on kontrollimisel.",
-            "ru": "Ravi tulemuslikkust kontrollima — проверять эффективность лечения. Здесь акцент на процессе проверки, поэтому tulemuslikkust стоит в партитиве."
+            "et": "Ravi tulemusi kontrollima – välja selgitama, milline on ravi järel patsiendi seisund. Kehtestamine, väljastamine ja laenamine ei väljenda siin tulemuste kontrollimist. Tulemusi on mitmuse osastavas.",
+            "ru": "Ravi tulemusi kontrollima — проверять результаты лечения, выяснять состояние пациента после него. Остальные глаголы не обозначают такую проверку. Tulemusi — множественный партитив."
           },
           "references": [
             {

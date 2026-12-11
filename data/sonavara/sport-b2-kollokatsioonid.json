@@ -1,14 +1,14 @@
 {
   "id": "sport-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: sport ja võistlused",
     "ru": "Словосочетания B2: спорт и соревнования"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "sport",
@@ -42,8 +42,8 @@
           ],
           "options": [
             "pidama",
-            "andma",
             "kandma",
+            "andma",
             "jätma"
           ],
           "explanation": {
@@ -63,7 +63,7 @@
     },
     {
       "id": "i2",
-      "text": "Noor jooksja {{g2}} maratoni maailmarekordi peaaegu minutiga.",
+      "text": "Võistlusprotokolli järgi {{g2}} noor jooksja oma senise isikliku maratonirekordi peaaegu minutiga.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -75,13 +75,13 @@
           ],
           "options": [
             "lõhkus",
-            "rikkus",
             "purustas",
+            "rikkus",
             "lammutas"
           ],
           "explanation": {
-            "et": "Rekordit purustama = senisest rekordist paremat tulemust saavutama (rekordit ka parandatakse või ületatakse). Lõhkuma, rikkuma ja lammutama ei moodusta rekordiga püsiühendit.",
-            "ru": "Rekordit purustama — побить рекорд. Lõhkuma (ломать), rikkuma (портить, нарушать) и lammutama (сносить) с рекордом устойчивых сочетаний не образуют."
+            "et": "Rekordit purustama – senisest rekordist paremat tulemust saavutama. Rekordit saab ka parandada või ületada. Lõhkuma ja lammutama tähendavad esemete purustamist, rikkuma näiteks reeglite eiramist; need ei väljenda siin parema tulemuse saavutamist.",
+            "ru": "Rekordit purustama — побить рекорд. Можно также сказать parandama или ületama. Остальные глаголы не обозначают здесь улучшение спортивного результата."
           },
           "references": [
             {
@@ -109,8 +109,8 @@
           "options": [
             "läinud",
             "pannud",
-            "andnud",
-            "võtnud"
+            "võtnud",
+            "andnud"
           ],
           "explanation": {
             "et": "Alla andma = loobuma, vastupanu lõpetama. Alla minema, alla panema ja alla võtma tähendavad liikumist, asetamist või kaalu kaotamist, mitte loobumist.",
@@ -126,7 +126,7 @@
     },
     {
       "id": "i4",
-      "text": "Meie linna korvpallimeeskond {{g4}} kodusaalis Läti klubi 85 : 72.",
+      "text": "Võrdse avapoolaja järel {{g4}} meie linna korvpallimeeskond lõpuks Läti klubi tulemusega 85 : 72.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -138,13 +138,13 @@
           ],
           "options": [
             "alistas",
-            "alandas",
+            "loovutas",
             "allutas",
             "alustas"
           ],
           "explanation": {
-            "et": "Vastast alistama = võitma. Alandama – kedagi häbistama, ka madalamaks tegema (hinda alandama); allutama – oma võimu alla panema; alustama – midagi tegema hakkama.",
-            "ru": "Alistama (кого-то) — победить. Alandama — унижать, allutama — подчинять, alustama — начинать."
+            "et": "Vastast alistama – vastast võitma. Loovutama tähendab millestki loobumist või selle üleandmist; allutama kellegi oma võimu alla seadmist ja alustama tegevuse algatamist. Siin kirjeldatakse võistluse tulemust.",
+            "ru": "Vastast alistama — победить соперника. Loovutama — уступать или передавать, allutama — подчинять, alustama — начинать. Здесь речь о результате матча."
           },
           "references": [
             {
@@ -197,10 +197,10 @@
             "lõi"
           ],
           "options": [
+            "lõi",
             "viskas",
             "tõukas",
-            "veeretas",
-            "lõi"
+            "veeretas"
           ],
           "explanation": {
             "et": "Jalgpallis väravat lööma. Väravat viskama öeldakse käsipallis (ka veepallis), tõukama ja veeretama väravaga ühendit ei moodusta.",
@@ -231,13 +231,13 @@
           ],
           "options": [
             "kujus",
-            "vormis",
             "kehas",
+            "vormis",
             "tasemes"
           ],
           "explanation": {
-            "et": "Heas vormis olema = olema hästi treenitud. Heas kujus ja heas tasemes ei ole püsiühendid (öeldakse heal tasemel); heas kehas tähendab hästi toidetud, tüse.",
-            "ru": "Heas vormis olema — быть в хорошей форме. Heas kujus и heas tasemes так не говорят (правильно heal tasemel); heas kehas значит «упитанный»."
+            "et": "Heas vormis olema – olema heas füüsilises seisundis. Heal tasemel on teine loomulik väljend, kuid antud lauses on vormis sobivam. Kujus ja kehas ei kirjelda siin treenitust.",
+            "ru": "Heas vormis olema — быть в хорошей физической форме. Heal tasemel — другое естественное выражение, но здесь подходит vormis. Kujus и kehas в данном контексте не обозначают тренированность."
           },
           "references": [
             {
@@ -261,9 +261,9 @@
           ],
           "options": [
             "läbi",
-            "kaasa",
             "üle",
-            "sisse"
+            "sisse",
+            "kaasa"
           ],
           "explanation": {
             "et": "Kellelegi kaasa elama = kellegi poolt olema ja tema eest pöialt hoidma. Läbi elama – midagi kogema; üle elama – midagi rasket välja kannatama; end millessegi sisse elama – millessegi süvenema, harjuma (nt rolli).",
@@ -290,9 +290,9 @@
             "võttis"
           ],
           "options": [
+            "võttis",
             "andis",
             "tegi",
-            "võttis",
             "pani"
           ],
           "explanation": {
@@ -309,7 +309,7 @@
     },
     {
       "id": "i10",
-      "text": "Enne esimest maratoni tuleks treeningkoormust järk-järgult {{g10}}.",
+      "text": "Treeningplaanis ei kavandatud kohe pikki jooksudistantse, vaid otsustati treeningkoormust järk-järgult {{g10}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -321,9 +321,9 @@
           ],
           "options": [
             "laiendada",
-            "suurendada",
             "venitada",
-            "paisutada"
+            "paisutada",
+            "suurendada"
           ],
           "explanation": {
             "et": "Koormust suurendama = seda kasvatama. Laiendama käib ala või ulatuse kohta, venitama tähendab pikemaks tõmbamist või viivitamist, paisutama mahu suurendamist (nt õhuga), ülekantud tähenduses liialdamist.",
@@ -342,7 +342,7 @@
     },
     {
       "id": "i11",
-      "text": "Põhiaeg lõppes viigiga, nii et {{g11}} mäng lisaajale.",
+      "text": "Põhiaeg lõppes viigiga, nii et mäng {{g11}} lisaajale.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -354,9 +354,9 @@
           ],
           "options": [
             "jäi",
+            "läks",
             "tuli",
-            "sai",
-            "läks"
+            "sai"
           ],
           "explanation": {
             "et": "Mäng läheb lisaajale = jätkub lisaajal. Jääma, tulema ja saama ei moodusta selles tähenduses ühendit sõnaga „lisaajale“.",
@@ -384,13 +384,13 @@
           ],
           "options": [
             "laenas",
-            "palkas",
             "rentis",
+            "palkas",
             "maksis"
           ],
           "explanation": {
-            "et": "Treenerit palkama = tööle võtma. Mängijat võib klubi laenata (laenumängija), aga treenerit ei laenata ega rendita: treener palgatakse. Maksma vajab teist ehitust (maksis treenerile palka).",
-            "ru": "Palkama — нанимать на работу. Игрока клуб может взять в аренду (laenama, laenumängija), но тренера не одалживают и не арендуют: его нанимают. Maksma требует другой конструкции (maksis treenerile palka)."
+            "et": "Treenerit palkama – treeneriga töösuhet alustama. Laenama ja rentima kirjeldavad üldjuhul ajutist kasutusse andmist või võtmist, mitte siin kirjeldatud tööle võtmist. Maksma nõuaks teist konstruktsiooni: maksis treenerile palka.",
+            "ru": "Treenerit palkama — нанять тренера. Laenama и rentima обычно обозначают временную передачу в пользование, а не описанный приём на работу. Maksma требует другой конструкции: maksis treenerile palka."
           },
           "references": [
             {

@@ -1,14 +1,14 @@
 {
   "id": "tehnoloogia-b2-kollokatsioonid",
-  "version": 3,
+  "version": 4,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: tehnoloogia ja digimaailm",
     "ru": "Словосочетания B2: технологии и цифровой мир"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "tehnoloogia",
@@ -69,10 +69,10 @@
             "uuendama"
           ],
           "options": [
-            "uuendama",
             "krüpteerima",
             "varundama",
-            "vormindama"
+            "vormindama",
+            "uuendama"
           ],
           "explanation": {
             "et": "Tarkvara uuendama – paigaldama selle uuema versiooni või parandused. Krüpteerimine kaitseb sisu lugemise eest, varundamine säilitab koopia ja vormindamine valmistab ette andmekandja või muudab esituskuju.",
@@ -109,9 +109,9 @@
           ],
           "options": [
             "skaneerida",
+            "krüpteerida",
             "printida",
-            "sortida",
-            "krüpteerida"
+            "sortida"
           ],
           "explanation": {
             "et": "Dokumente krüpteerima – nende sisu krüptograafiliselt kaitsema. Skaneerimine loob digitaalse kujutise, printimine paberkoopia ja sortimine muudab järjestust; need ei tekita võtmega kaitstud sisu.",
@@ -147,8 +147,8 @@
             "varundada"
           ],
           "options": [
-            "avalikustada",
             "varundada",
+            "avalikustada",
             "indekseerida",
             "redigeerida"
           ],
@@ -187,9 +187,9 @@
           ],
           "options": [
             "vormistada",
-            "sünkroonida",
             "kustutada",
-            "krüpteerida"
+            "krüpteerida",
+            "sünkroonida"
           ],
           "explanation": {
             "et": "Kalendreid sünkroonima – hoidma eri seadmetes olevad kalendriandmed omavahel kooskõlas. Vormistamine, kustutamine ja krüpteerimine ei taga muudatuste ülekandumist.",
@@ -214,7 +214,7 @@
     },
     {
       "id": "i6",
-      "text": "Olemasolevale pangakontole sisenedes peab klient end ID-kaardi abil {{g6}}, et süsteem saaks kontrollida tema isikusamasust.",
+      "text": "Kirjeldatud veebiteenuses peab klient end enne kontole sisenemist ID-kaardi abil {{g6}}, et süsteem saaks kontrollida tema isikusamasust.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -225,10 +225,10 @@
             "autentima"
           ],
           "options": [
+            "autentima",
             "profileerima",
             "registreerima",
-            "blokeerima",
-            "autentima"
+            "blokeerima"
           ],
           "explanation": {
             "et": "End autentima – tõendama oma identiteeti süsteemile. Profileerimine kirjeldab kasutaja tunnuseid, registreerimine loob kirje ja blokeerimine tõkestab ligipääsu; need ei tähenda isikusamasuse tõendamist.",
@@ -264,9 +264,9 @@
             "lähtestada"
           ],
           "options": [
-            "lähtestada",
             "monteerida",
             "skannida",
+            "lähtestada",
             "dubleerida"
           ],
           "explanation": {
@@ -304,8 +304,8 @@
           ],
           "options": [
             "salasõnast",
-            "kasutajanimest",
             "ribalaiusest",
+            "kasutajanimest",
             "failivormingust"
           ],
           "explanation": {
@@ -342,10 +342,10 @@
             "tõrjuda"
           ],
           "options": [
+            "tõrjuda",
             "käivitada",
             "registreerida",
-            "simuleerida",
-            "tõrjuda"
+            "simuleerida"
           ],
           "explanation": {
             "et": "Küberrünnakuid tõrjuma – ründeid tagasi hoidma või peatama. Käivitamine alustab rünnet, registreerimine dokumenteerib seda ja simuleerimine jäljendab rünnet; siin on eesmärk kaitse.",
@@ -370,7 +370,7 @@
     },
     {
       "id": "i10",
-      "text": "Uus rakendus võimaldab lepingu {{g10}} nii, et osapooled saavad oma nõusolekut õiguslikult siduval viisil kinnitada ka eri riikides viibides, ilma paberit kasutamata.",
+      "text": "Ettevõte kasutab teenust, mis võimaldab lepingu {{g10}}: mõlemad pooled saavad lisada dokumendile oma allkirja elektrooniliselt, ilma paberit kasutamata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -381,14 +381,14 @@
             "digiallkirjastada"
           ],
           "options": [
-            "digiallkirjastada",
             "digitaliseerida",
+            "digiallkirjastada",
             "salvestada",
             "kodeerida"
           ],
           "explanation": {
-            "et": "Lepingut digiallkirjastama – varustama dokumendi digiallkirjaga. Digitaliseerimine viib materjali digikujule, salvestamine säilitab faili ja kodeerimine teisendab esitusviisi; need ei anna dokumendile allkirja.",
-            "ru": "Lepingut digiallkirjastama — подписывать договор цифровой подписью. Оцифровка переводит материал в цифровой вид, сохранение записывает файл, кодирование меняет представление; это не подписание."
+            "et": "Lepingut digiallkirjastama – dokumendile digiallkirja andma. Digitaliseerimine viib materjali digikujule, salvestamine säilitab faili ja kodeerimine teisendab esitusviisi. Need tegevused ei anna iseenesest dokumendile digiallkirja.",
+            "ru": "Lepingut digiallkirjastama — подписывать договор цифровой подписью. Оцифровка, сохранение и кодирование сами по себе не добавляют цифровую подпись."
           },
           "references": [
             {
@@ -409,7 +409,7 @@
     },
     {
       "id": "i11",
-      "text": "Kui inimene muutub rahutuks kohe, kui telefon pole käepärast, isegi kui ta seda parasjagu ei kasuta, võib ta olla hakanud {{g11}} sõltuma.",
+      "text": "Kasutaja vähendas teadlikult ekraaniaega, kuid tundis ikkagi vajadust hoida telefoni pidevalt enda lähedal, ka siis, kui võrguühendust ei olnud. Ta kartis, et on hakanud {{g11}} sõltuma.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -423,11 +423,11 @@
             "internetiühendusest",
             "sotsiaalmeediast",
             "nutiseadmest",
-            "teavitustest"
+            "tööajakavast"
           ],
           "explanation": {
-            "et": "Nutiseadmest sõltuma tähendab siin, et juba seadme puudumine tekitab rahutust. Kirjeldus keskendub telefoni kättesaadavusele ka siis, kui inimene seda ei kasuta, mitte internetiühendusele, sotsiaalmeediale ega teavitustele.",
-            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства. Здесь тревогу вызывает отсутствие самого телефона под рукой, даже когда человек им не пользуется, а не отсутствие интернета, социальных сетей или уведомлений."
+            "et": "Nutiseadmest sõltuma väljendab siin inimese enda muret, et tal on raske telefonist eemal olla. Kirjeldus keskendub seadmele, mitte võrguühendusele, sotsiaalmeediale ega tööajakavale. Lause ei ole tervisediagnoos.",
+            "ru": "Nutiseadmest sõltuma — зависеть от умного устройства. Здесь сам человек беспокоится, что ему трудно обходиться без телефона. Речь об устройстве, а не интернете, социальных сетях или рабочем графике. Это не медицинский диагноз."
           },
           "references": [
             {
@@ -460,9 +460,9 @@
           ],
           "options": [
             "kuumenema",
-            "tühjenema",
             "paisuma",
-            "jahtuma"
+            "jahtuma",
+            "tühjenema"
           ],
           "explanation": {
             "et": "Aku tühjenema tähendab, et aku laeng väheneb. Kuumenemine ja jahtumine kirjeldavad temperatuuri muutumist, paisumine aga mõõtmete suurenemist; hoiatus puudutab siin vähest allesjäänud energiat.",

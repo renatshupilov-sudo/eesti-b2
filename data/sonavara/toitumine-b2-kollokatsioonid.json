@@ -1,14 +1,14 @@
 {
   "id": "toitumine-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: toit ja toitumine",
     "ru": "Словосочетания B2: еда и питание"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad ja arvud on harjutuseks välja mõeldud.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации и числа вымышлены для упражнения."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. Olukorrad ja arvud on harjutuseks välja mõeldud. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Ситуации и числа вымышлены для упражнения. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "toitumine",
@@ -44,8 +44,8 @@
             "sisaldust"
           ],
           "explanation": {
-            "et": "Suhkru tarbimine tähendab siin toidu ja jookidega saadavat suhkrukogust. Vajadus näitaks, kui palju suhkrut organism vajab, sisaldus seda, kui palju suhkrut on toote sees, ja varumine tagavara kogumist. Küsimustik uuris, kui palju osalejad tegelikult suhkrut saavad.",
-            "ru": "Suhkru tarbimine — потребление сахара с едой и напитками. Vajadus — потребность (сколько сахара нужно организму), sisaldus — содержание сахара в продукте, varumine — создание запасов. Опрос выяснял, сколько сахара участники на самом деле получают."
+            "et": "Suhkru tarbimine on siin toidu ja jookidega saadud suhkrukogus. Vajadus tähistab vajalikku kogust, sisaldus tootes olevat kogust ning varumine tagavara kogumist. Küsimustikus uuriti tegelikku tarbimist.",
+            "ru": "Suhkru tarbimine — потребление сахара с едой и напитками. Vajadus — потребность, sisaldus — содержание в продукте, varumine — создание запасов. Опрос выясняет фактическое потребление."
           },
           "references": [
             {
@@ -68,9 +68,9 @@
             "vastavusse"
           ],
           "options": [
+            "vastavusse",
             "vastuollu",
             "võrdlusse",
-            "vastavusse",
             "vastasseisu"
           ],
           "explanation": {
@@ -95,10 +95,10 @@
             "mitmekesistada"
           ],
           "options": [
-            "mitmekesistada",
             "ühtlustada",
             "korrastada",
-            "piirata"
+            "piirata",
+            "mitmekesistada"
           ],
           "explanation": {
             "et": "Mitmekesistama tähendab valiku mitmekesisemaks muutmist. Ühtlustamine muudaks valiku ühetaolisemaks, korrastamine tooks sinna korda ja piiramine vähendaks võimalusi. Siin lisatakse menüüsse uut tüüpi roogi.",
@@ -127,8 +127,8 @@
           "options": [
             "mõelda",
             "jätta",
-            "vahetada",
-            "tuua"
+            "tuua",
+            "vahetada"
           ],
           "explanation": {
             "et": "Välja tooma tähendab siin millegi esiletõstmist või selget esitamist. Välja mõtlema tähendab millegi uue leiutamist, välja vahetama millegi asendamist ning välja jätma millegi nimetamata jätmist. Klient peab saama lugeda tegelikke koostisosi.",
@@ -152,10 +152,10 @@
             "valgurikast"
           ],
           "options": [
-            "valgurikast",
             "rasvavaest",
             "kiudainerikast",
-            "suhkruvaba"
+            "suhkruvaba",
+            "valgurikast"
           ],
           "explanation": {
             "et": "Valgurikas toit sisaldab palju valku, mida nõustaja seob lause järgi lihaste taastumisega („ehitusmaterjal“). Rasvavaene toit sisaldab vähe rasva, suhkruvaba toit ei sisalda suhkrut ning kiudainerikas toit palju kiudaineid, kuid ükski neist ei ole lauses põhjendatud lihaste taastumisega. Soovitus on harjutuse sisu, mitte toitumisnõuanne.",
@@ -174,7 +174,7 @@
     },
     {
       "id": "i6",
-      "text": "Nõustaja ei soovitanud kliendile kiirdieeti, vaid {{g6}} toitumist, mille puhul ükski toidugrupp ei ole täielikult keelatud.",
+      "text": "Nõustaja ei soovitanud kliendile kiirdieeti, vaid {{g6}} toitumist, mille puhul pööratakse tähelepanu nii toitainete piisavusele kui ka mitmekesisusele.",
       "gaps": [
         {
           "id": "g6",
@@ -182,14 +182,14 @@
             "tasakaalustatud"
           ],
           "options": [
+            "juhuslikku",
             "tasakaalustatud",
-            "piiratud",
             "ühekülgset",
-            "ranget"
+            "äärmuslikku"
           ],
           "explanation": {
-            "et": "Tasakaalustatud toitumine tähendab, et menüüs on eri toidugruppe mõõdukalt ja midagi ei jäeta täielikult välja. Piiratud ja range toitumine tähendavad keelde või piiranguid ning ühekülgne toitumine seda, et süüakse vähe eri toite. Kõik need on vastuolus lause lõpuga, mille järgi ükski toidugrupp ei ole keelatud.",
-            "ru": "Tasakaalustatud toitumine — сбалансированное питание: в меню умеренно присутствуют разные группы продуктов, ничего не исключается полностью. Piiratud и range toitumine — питание с запретами и ограничениями, ühekülgne — однообразное. Всё это противоречит концу предложения: ни одна группа продуктов не запрещена."
+            "et": "Tasakaalustatud toitumine tähendab piisavalt mitmekesist menüüd, mis arvestab toitainete vajadusega. See ei tähenda, et iga inimene peaks sööma kõiki toidugruppe. Juhuslik, ühekülgne ja äärmuslik toitumine ei väljenda siin toitainete piisavust ja läbimõeldud valikut.",
+            "ru": "Tasakaalustatud toitumine — сбалансированное питание: достаточно разнообразный рацион, учитывающий потребность в питательных веществах. Это не означает, что каждый обязан есть все группы продуктов. Остальные варианты не передают продуманное обеспечение питательными веществами."
           },
           "references": [
             {
@@ -217,8 +217,8 @@
           "options": [
             "tellimusi",
             "lubadusi",
-            "kulutusi",
-            "järeldusi"
+            "järeldusi",
+            "kulutusi"
           ],
           "explanation": {
             "et": "Järeldusi tegema tähendab olemasoleva teabe põhjal millegi tuletamist. Tellimused väljendavad soovi midagi saada, lubadused kohustust midagi teha ja kulutused raha kasutamist. Tagasiside põhjal hinnatakse klientide eelistusi.",
@@ -275,8 +275,8 @@
             "omastab"
           ],
           "options": [
-            "omastab",
             "eritab",
+            "omastab",
             "seedib",
             "lahustab"
           ],
@@ -302,14 +302,14 @@
             "ülitundlikkus"
           ],
           "options": [
-            "ülitundlikkus",
             "vastumeelsus",
             "sallivus",
+            "ülitundlikkus",
             "ükskõiksus"
           ],
           "explanation": {
-            "et": "Ülitundlikkus (nt allergia) millegi suhtes tähendab, et organism reageerib sellele haigusnähtudega; seepärast on hoiatus mõeldud just neile. Vastumeelsus on ebameeldivustunne, sallivus taluvus ja ükskõiksus huvi puudumine – need ei tee pähklijälgi ohtlikuks.",
-            "ru": "Ülitundlikkus — повышенная чувствительность (например, аллергия): организм реагирует на вещество болезненно, поэтому предупреждение адресовано именно таким людям. Vastumeelsus — неприязнь, sallivus — переносимость, ükskõiksus — безразличие; следы орехов для таких людей не опасны."
+            "et": "Ülitundlikkus millegi suhtes – organismi ülemäärane reaktsioon sellele, näiteks allergia. Märge hoiatab võimaliku allergeeni sisalduse eest. Vastumeelsus, sallivus ja ükskõiksus ei tähista siin allergilist või muud ülitundlikkusreaktsiooni.",
+            "ru": "Ülitundlikkus — повышенная чувствительность, например аллергия. Маркировка предупреждает о возможном присутствии аллергена. Vastumeelsus — неприязнь, sallivus — переносимость или терпимость, ükskõiksus — безразличие; это не названия реакции гиперчувствительности."
           },
           "references": [
             {
@@ -321,7 +321,7 @@
     },
     {
       "id": "i11",
-      "text": "Kuna pojal on laktoositalumatus, otsustas pere pannkoogiretseptis piima kaerajoogiga {{g11}}.",
+      "text": "Kuna pojal on laktoositalumatus, otsustas pere selles pannkoogiretseptis tavalise piima täielikult kaerajoogiga {{g11}}.",
       "gaps": [
         {
           "id": "g11",
@@ -335,8 +335,8 @@
             "täiendada"
           ],
           "explanation": {
-            "et": "Midagi millegagi asendama tähendab, et ühe asja asemel kasutatakse teist: piima ei kasutata enam üldse. Segamine ja lahjendamine jätaksid piima retsepti alles, täiendamine lisaks midagi juurde. Lause järgi tahab pere piima retseptist täielikult välja jätta, mitte seda teisega kokku panna.",
-            "ru": "Asendama midagi millegagi — заменять одно другим: молоко больше не используют. При segama (смешать) и lahjendama (разбавить) молоко осталось бы в рецепте, täiendama — дополнить. По смыслу предложения семья хочет полностью убрать молоко из рецепта, а не смешивать его с чем-то."
+            "et": "Midagi millegagi asendama – kasutama ühe asja asemel teist. Selles retseptis jäetakse tavaline piim välja. Segamine ja lahjendamine jätaksid piima retsepti alles, täiendamine lisaks midagi juurde. See on näitlik olukord, mitte individuaalne toitumisjuhis.",
+            "ru": "Asendama midagi millegagi — заменять одно другим. В данном рецепте обычное молоко полностью заменяют. При смешивании и разбавлении молоко осталось бы в составе, täiendama — дополнить. Это учебный пример, а не индивидуальная диетическая рекомендация."
           },
           "references": [
             {
@@ -357,9 +357,9 @@
           ],
           "options": [
             "säilitamist",
-            "raiskamist",
             "serveerimist",
-            "valmistamist"
+            "valmistamist",
+            "raiskamist"
           ],
           "explanation": {
             "et": "Toidu raiskamine tähendab siin kasutuskõlbliku toidu tarbetut äraviskamist. Säilitamine hoiab toitu alles, valmistamine teeb selle söömiseks valmis ning serveerimine tähendab selle lauale andmist. Planeerimise eesmärk on ära visatava toidu koguse vähendamine.",

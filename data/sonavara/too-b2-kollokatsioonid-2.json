@@ -1,14 +1,14 @@
 {
   "id": "too-b2-kollokatsioonid-2",
-  "version": 1,
+  "version": 2,
   "type": "multiple-choice",
   "title": {
     "et": "Tööelu keerukamad sõnaühendid",
     "ru": "Сложные сочетания в профессиональной сфере"
   },
   "instruction": {
-    "et": "Vali igasse lausesse konteksti ja keelekasutusega kõige paremini sobiv väljend.",
-    "ru": "Выберите для каждого предложения выражение, которое лучше всего подходит по смыслу и употреблению."
+    "et": "Vali igasse lausesse konteksti ja keelekasutusega kõige paremini sobiv väljend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите для каждого предложения выражение, которое лучше всего подходит по смыслу и употреблению. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "too-ja-karjaar",
@@ -31,16 +31,16 @@
       "prompt": "Kuigi pooled alustasid läbirääkimisi eri seisukohtadelt, suudeti lõpuks uue töökorralduse suhtes ___, nii et mõlemad pooled olid lahendusega nõus.",
       "options": [
         {
-          "id": "a",
-          "text": "kokkuleppele jõuda"
-        },
-        {
           "id": "b",
           "text": "ettepanekud tagasi võtta"
         },
         {
           "id": "c",
           "text": "vastutust ümber jagada"
+        },
+        {
+          "id": "a",
+          "text": "kokkuleppele jõuda"
         },
         {
           "id": "d",
@@ -63,12 +63,12 @@
       "prompt": "Ametiühing otsustas esialgu tööandjat mitte ähvardada streigiga ega talle muul viisil ___, vaid alustada rahulikke läbirääkimisi.",
       "options": [
         {
-          "id": "a",
-          "text": "nõudmisi täpsustada"
-        },
-        {
           "id": "b",
           "text": "survet avaldada"
+        },
+        {
+          "id": "a",
+          "text": "nõudmisi täpsustada"
         },
         {
           "id": "c",
@@ -92,7 +92,7 @@
     },
     {
       "id": "q3",
-      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___, et kogu kokkulepitud töö jõutaks siiski lõpule viia.",
+      "prompt": "Seadmete hilinemise tõttu palus projektijuht tellijalt luba tööde ___ kahe nädala võrra. Tellija nõustus, kuid töömaht ja hind jäid samaks.",
       "options": [
         {
           "id": "a",
@@ -103,18 +103,18 @@
           "text": "hinda langetada"
         },
         {
-          "id": "c",
-          "text": "tähtaega pikendada"
-        },
-        {
           "id": "d",
           "text": "tulemusi mõõta"
+        },
+        {
+          "id": "c",
+          "text": "tähtaega pikendada"
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Tähtaega pikendama tähendab anda tööde lõpetamiseks rohkem aega. Kontekstis jääb kokkulepitud töömaht samaks, muutub üksnes valmimise aeg.",
-        "ru": "Продлить срок — tähtaega pikendama. Объём работ остаётся прежним, изменяется только срок их завершения."
+        "et": "Tähtaega pikendama – nihutama töö lõpetamise tähtaega hilisemaks. Kahe nädala võrra muutub siin ainult tähtaeg. Töömahtu ega hinda ei muudeta; tulemuste mõõtmine ei nihuta tähtaega.",
+        "ru": "Tähtaega pikendama — продлить срок. Здесь только срок сдвигается на две недели. Объём и цена работ не меняются, а измерение результатов не означает переноса срока."
       },
       "references": [
         {
@@ -131,16 +131,16 @@
           "text": "töökoormust vähendada"
         },
         {
+          "id": "d",
+          "text": "eeskuju näidata"
+        },
+        {
           "id": "b",
           "text": "mõju hinnata"
         },
         {
           "id": "c",
           "text": "konflikti lahendada"
-        },
-        {
-          "id": "d",
-          "text": "eeskuju näidata"
         }
       ],
       "correct": "d",
@@ -156,7 +156,7 @@
     },
     {
       "id": "q5",
-      "prompt": "Juht lubas töötajate vastuväiteid enne otsustamist ___ ega soovinud kohe seisukohta võtta.",
+      "prompt": "Juht ei võtnud töötajate vastuväidete kohta veel seisukohta. Ta lubas neid enne otsuse tegemist ___.",
       "options": [
         {
           "id": "a",
@@ -177,8 +177,8 @@
       ],
       "correct": "a",
       "explanation": {
-        "et": "Vastuväiteid kaaluma – nende põhjendatust hindama, mitte neid automaatselt heaks kiitma või kõrvale jätma.",
-        "ru": "Тщательно рассмотреть возражения — vastuväiteid kaaluma; это не означает автоматически согласиться с ними."
+        "et": "Vastuväiteid kaaluma – nende põhjendatust hindama. Toetamine tähendaks juba heakskiitu, kõrvale jätmine või ümberlükkamine nende tagasilükkamist. Juht soovib enne seisukoha võtmist argumente hinnata.",
+        "ru": "Vastuväiteid kaaluma — взвешивать возражения, оценивать их обоснованность. Поддержка означала бы согласие, отбрасывание или опровержение — отказ. Руководитель сначала хочет оценить аргументы."
       },
       "references": [
         {
@@ -195,12 +195,12 @@
           "text": "tagasi võtta"
         },
         {
-          "id": "b",
-          "text": "kindlaks määrata"
-        },
-        {
           "id": "c",
           "text": "välja vahetada"
+        },
+        {
+          "id": "b",
+          "text": "kindlaks määrata"
         },
         {
           "id": "d",
@@ -220,19 +220,19 @@
     },
     {
       "id": "q7",
-      "prompt": "Uut süsteemi kasutusele võttes tuleb töötajatele muudatuse eesmärk ___, et vältida asjatuid arusaamatusi.",
+      "prompt": "Uue süsteemi kasutuselevõtu ajal tuleb töötajatele muudatuse eesmärk ___, et vältida asjatuid arusaamatusi.",
       "options": [
         {
           "id": "a",
           "text": "edasi lükata"
         },
         {
-          "id": "b",
-          "text": "avalikult vaidlustada"
-        },
-        {
           "id": "c",
           "text": "lahti seletada"
+        },
+        {
+          "id": "b",
+          "text": "avalikult vaidlustada"
         },
         {
           "id": "d",
@@ -252,7 +252,7 @@
     },
     {
       "id": "q8",
-      "prompt": "Kuna sõltumatu eksperdi arvamus polnud veel saabunud, otsustas komisjon lõpliku otsuse ___ ja tulla küsimuse juurde tagasi järgmisel koosolekul.",
+      "prompt": "Kuna sõltumatu eksperdi arvamus polnud veel saabunud, otsustas komisjon lõpliku otsuse tegemise ___ ja tulla küsimuse juurde tagasi järgmisel koosolekul.",
       "options": [
         {
           "id": "a",
@@ -273,8 +273,8 @@
       ],
       "correct": "d",
       "explanation": {
-        "et": "Otsust edasi lükkama tähendab jätta otsuse tegemine hilisemaks. Komisjoni jaoks puudus veel oluline teave.",
-        "ru": "Отложить решение — otsust edasi lükkama. Комиссии ещё не хватало заключения эксперта."
+        "et": "Otsuse tegemist edasi lükkama – jätma otsustamise hilisemaks. Jõustamine ja kehtestamine eeldaksid juba otsustatud sisu ning teatavaks tegemine otsuse avaldamist. Komisjon polnud otsust veel teinud.",
+        "ru": "Otsuse tegemist edasi lükkama — отложить принятие решения. Вступление в силу и установление предполагают уже определённое содержание, обнародование — сообщение решения. Здесь решение ещё не принято."
       },
       "references": [
         {

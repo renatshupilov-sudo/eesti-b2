@@ -1,14 +1,14 @@
 {
   "id": "meedia-b2-kollokatsioonid",
-  "version": 2,
+  "version": 3,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: meedia ja infoühiskond",
     "ru": "Словосочетания B2: СМИ и информационное общество"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "meedia",
@@ -30,9 +30,9 @@
             "edastada"
           ],
           "options": [
-            "edastada",
             "tutvuda",
             "lähtuda",
+            "edastada",
             "viidata"
           ],
           "explanation": {
@@ -58,7 +58,7 @@
     },
     {
       "id": "i2",
-      "text": "Enne tundmatult veebilehelt saadud väite avaldamist tuleb teabeallika usaldusväärsust {{g2}}, võrreldes selle andmeid sõltumatute allikatega.",
+      "text": "Enne tundmatult veebilehelt saadud väite avaldamist tuleb teabeallika usaldusväärsust {{g2}}, võrreldes esitatud andmeid teistest sõltumatutest allikatest saadud andmetega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -69,8 +69,8 @@
             "kontrollida"
           ],
           "options": [
-            "veenduda",
             "kontrollida",
+            "veenduda",
             "kahelda",
             "tugineda"
           ],
@@ -110,8 +110,8 @@
           "options": [
             "reageerida",
             "hoiduda",
-            "levitada",
-            "vastu vaielda"
+            "vastu vaielda",
+            "levitada"
           ],
           "explanation": {
             "et": "Väärinfot levitama tähendab eksitavat või ebaõiget teavet teiste inimesteni viima. Väärinfot on osasihitis, sest info levitamise ulatus pole piiritletud. Reageerida väärinfole, hoiduda väärinfost, vaielda väärinfole vastu — osastav ei sobi.",
@@ -136,7 +136,7 @@
     },
     {
       "id": "i4",
-      "text": "Reklaami kujundaja püüab erksate värvide ja ootamatu pealkirjaga lugejate tähelepanu pidevalt {{g4}}.",
+      "text": "Kampaania plakatil kasutatakse erksaid värve ja ootamatut pealkirja, et möödujate tähelepanu {{g4}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -148,13 +148,13 @@
           ],
           "options": [
             "keskenduda",
+            "köita",
             "süveneda",
-            "orienteeruda",
-            "köita"
+            "orienteeruda"
           ],
           "explanation": {
-            "et": "Tähelepanu köitma – huvi äratama. Pideva tegevuse korral on tähelepanu osasihitis; omastava ja osastava kuju langevad kokku. Keskenduda millele, süveneda millesse, orienteeruda milles — ükski neist ei võta siin osastavat sihitist.",
-            "ru": "Tähelepanu köitma — привлекать внимание. Здесь tähelepanu — частичный объект; форма партитива совпадает с формой генитива. Keskenduda millele, süveneda millesse, orienteeruda milles — ни один не принимает здесь прямой объект в партитиве."
+            "et": "Tähelepanu köitma – huvi äratama. Tähelepanu vorm on omastavas ja osastavas samasugune. Keskenduda millele, süveneda millesse ja orienteeruda milles nõuavad teistsugust laiendit.",
+            "ru": "Tähelepanu köitma — привлекать внимание. Формы генитива и партитива слова tähelepanu совпадают. Keskenduda millele, süveneda millesse и orienteeruda milles требуют другого управления."
           },
           "references": [
             {
@@ -186,8 +186,8 @@
             "kaitsta"
           ],
           "options": [
-            "kaitsta",
             "hoolitseda",
+            "kaitsta",
             "seista",
             "muretseda"
           ],
@@ -226,13 +226,13 @@
           ],
           "options": [
             "vastulause",
-            "nõusolek",
             "keeld",
-            "kaebus"
+            "kaebus",
+            "nõusolek"
           ],
           "explanation": {
-            "et": "Nõusolekut andma – millekski luba andma. Konstruktsioonis palus anda on konkreetse loa andmisel täissihitis nimetavas: kirjalik nõusolek. Vastulause ja kaebus väljendavad vastuseisu või rahulolematust; keeld välistab avaldamise, mitte ei anna selleks luba.",
-            "ru": "Nõusolekut andma — давать согласие. В конструкции palus anda при выдаче конкретного согласия полный объект стоит в номинативе: kirjalik nõusolek. Возражение и жалоба выражают несогласие или недовольство; запрет исключает публикацию, а не разрешает её."
+            "et": "Nõusolekut andma – millekski luba andma. Selles lauses palutakse anda kirjalik luba salvestise avaldamiseks; kõneleja nimetab seda terviklikku tulemust nimetavas käändes: kirjalik nõusolek. Vastulause, kaebus ja keeld ei anna avaldamiseks luba.",
+            "ru": "Nõusolekut andma — давать согласие. Здесь собеседника просят дать письменное разрешение на публикацию записи; полный объект в этой конструкции стоит в номинативе: kirjalik nõusolek. Возражение, жалоба и запрет не дают разрешения."
           },
           "references": [
             {
@@ -264,9 +264,9 @@
             "modereerida"
           ],
           "options": [
+            "modereerida",
             "sekkuda",
             "vastata",
-            "modereerida",
             "juhinduda"
           ],
           "explanation": {
@@ -305,8 +305,8 @@
           "options": [
             "teatama",
             "osalema",
-            "kõnelema",
-            "kajastama"
+            "kajastama",
+            "kõnelema"
           ],
           "explanation": {
             "et": "Sündmusi kajastama – toimunust avalikkusele teavet andma. Sündmusi on mitmuse osastavas, sest jutt käib üldisest ajakirjanduslikust tegevusest. Teatama ja kõnelema sündmustest, osalema sündmustel; kajastama sündmusi.",
@@ -342,10 +342,10 @@
             "töötleb"
           ],
           "options": [
-            "töötleb",
             "pääseb ligi",
             "puutub kokku",
-            "vastutab"
+            "vastutab",
+            "töötleb"
           ],
           "explanation": {
             "et": "Isikuandmeid töötlema – andmetega toiminguid tegema, näiteks neid koguma või korrastama. Siin väljendab töötlemine kestvat, piiritlemata tegevust, seepärast on sihitis osastavas (isikuandmeid). Teised valikud nõuavad teist käänet: isikuandmetele ligi pääsema, isikuandmetega kokku puutuma, isikuandmete eest vastutama.",
@@ -370,7 +370,7 @@
     },
     {
       "id": "i10",
-      "text": "Kui artiklis on esitatud kellegi teise sõnasõnaline ütlus, tuleb seda {{g10}} täpselt, muutmata selle sõnastust.",
+      "text": "Toimetaja võrdles artiklit helisalvestisega, et kontrollida, kas tunnistaja sõnu on {{g10}} ilma algset sõnastust muutmata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -378,17 +378,17 @@
         {
           "id": "g10",
           "answers": [
-            "tsiteerida"
+            "tsiteeritud"
           ],
           "options": [
-            "refereerida",
-            "tsiteerida",
-            "parafraseerida",
-            "lühendada"
+            "refereeritud",
+            "parafraseeritud",
+            "tsiteeritud",
+            "lühendatud"
           ],
           "explanation": {
-            "et": "Ütlust tsiteerima tähendab kellegi sõnu täpselt edasi andma. Siin on asesõna seda osastavas: rõhk on tsiteerimise viisil. Refereerimine annab sisu kokkuvõtlikult edasi, parafraseerimine muudab sõnastust ja lühendamine jätab osa välja; siin tuleb säilitada sõnasõnaline kuju.",
-            "ru": "Ütlust tsiteerima — цитировать высказывание. Местоимение seda стоит в партитиве: акцент на способе цитирования. Реферирование передаёт содержание кратко, парафраз меняет формулировку, сокращение убирает часть текста; здесь необходимо сохранить дословную форму."
+            "et": "Tsiteerimine on kellegi sõnade täpne esitamine. Refereerimisel antakse sisu kokkuvõtlikult edasi, parafraseerimisel muudetakse sõnastust ja lühendamisel jäetakse osa välja. Tsitaadis nõutakse siin algse sõnastuse säilitamist.",
+            "ru": "Цитирование — точное воспроизведение чужих слов. Реферирование передаёт содержание кратко, парафраз меняет формулировку, сокращение убирает часть текста. Здесь требуется сохранить исходные слова."
           },
           "references": [
             {
@@ -421,13 +421,13 @@
           ],
           "options": [
             "vastu astuda",
-            "kaasa minna",
             "ümber lükata",
+            "kaasa minna",
             "kinni pidada"
           ],
           "explanation": {
-            "et": "Väidet ümber lükkama – näitama, et väide ei vasta tõele. Konkreetse väite kummutamisel on eksliku väite täissihitis omastavas. Astuda väitele vastu, minna väitega kaasa, pidada väitest kinni — need ühendid ei võta siin täissihitist.",
-            "ru": "Väidet ümber lükkama — опровергать утверждение. При опровержении конкретного утверждения полный объект eksliku väite стоит в генитиве. Astuda väitele vastu, minna väitega kaasa, pidada väitest kinni — эти конструкции не принимают здесь полный объект."
+            "et": "Väidet ümber lükkama – näitama, et väide ei vasta tõele. Toimetus otsustas ühe eksliku väite kummutada: selles konstruktsioonis on täissihitis eksliku väite omastavas. Teised ühendid: väitele vastu astuma, väitega kaasa minema, väitest kinni pidama.",
+            "ru": "Väidet ümber lükkama — опровергать утверждение. Редакция решила опровергнуть одно утверждение; в этой конструкции полный объект eksliku väite стоит в генитиве. Другие сочетания требуют иного управления."
           },
           "references": [
             {
@@ -448,7 +448,7 @@
     },
     {
       "id": "i12",
-      "text": "Kui kasutaja unustab salasõna, saab ta oma kontole juurdepääsu {{g12}} uue salasõna määramise abil.",
+      "text": "Kui kasutaja unustab salasõna, võib teenus pakkuda võimalust oma kontole juurdepääs {{g12}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -459,14 +459,14 @@
             "taastada"
           ],
           "options": [
+            "taastada",
             "pääseda",
             "loobuda",
-            "keelduda",
-            "taastada"
+            "keelduda"
           ],
           "explanation": {
-            "et": "Juurdepääsu taastama – kaotatud ligipääsu uuesti võimaldama. Konkreetse juurdepääsu taastamine on terviklik tulemus, seega on juurdepääsu täissihitis omastavas. Pääseda kontole, loobuda juurdepääsust, keelduda juurdepääsust. Ükski neist ei väljenda kaotatud ligipääsu taastamist antud sihitisega.",
-            "ru": "Juurdepääsu taastama — восстанавливать доступ. При восстановлении конкретного доступа полный объект juurdepääsu стоит в генитиве, совпадающем по форме с партитивом. Pääseda kontole, loobuda juurdepääsust, keelduda juurdepääsust. Ни один из этих вариантов не выражает восстановление доступа с данным объектом."
+            "et": "Juurdepääsu taastama – kaotatud ligipääsu uuesti võimaldama. Selles lauses on juurdepääs nimetavas käändes täissihitis. Pääseda kontole, loobuda juurdepääsust ja keelduda juurdepääsust ei väljenda sama tegevust.",
+            "ru": "Juurdepääsu taastama — восстанавливать доступ. В данном предложении полный объект juurdepääs стоит в номинативе. Остальные глаголы требуют иного управления и не обозначают восстановление доступа."
           },
           "references": [
             {

@@ -1,14 +1,14 @@
 {
   "id": "oigused-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: õigused ja kohustused",
     "ru": "Словосочетания B2: права и обязанности"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "oigused-ja-kohustused",
@@ -69,7 +69,7 @@
     },
     {
       "id": "i2",
-      "text": "Kui palk jääb mitu kuud maksmata, võib töötaja töövaidluskomisjonile {{g2}} nõude.",
+      "text": "Töötaja otsustas pärast edutuid palgaläbirääkimisi töövaidluskomisjonile nõude {{g2}}, et saamata jäänud töötasu küsimus saaks ametliku lahenduse.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -81,13 +81,13 @@
           ],
           "options": [
             "avaldada",
-            "esitada",
             "osutada",
-            "kanda"
+            "kanda",
+            "esitada"
           ],
           "explanation": {
-            "et": "Nõuet esitama on ametlik püsiühend. Avaldama (arvamust), osutama (abi) ja kandma (kulusid) nõudega ei ühildu.",
-            "ru": "Nõuet esitama — предъявить требование. Avaldama, osutama, kandma с nõue не сочетаются."
+            "et": "Nõuet esitama – nõuet ametlikult teise poole või pädeva asutuse poole pöördudes väljendama. Avaldama, osutama ja kandma ei väljenda siin nõude esitamist.",
+            "ru": "Nõuet esitama — предъявлять требование в официальном порядке. Avaldama, osutama и kandma не обозначают здесь предъявление требования."
           },
           "references": [
             {
@@ -119,9 +119,9 @@
             "jõustub"
           ],
           "options": [
+            "jõustub",
             "käivitub",
             "avaneb",
-            "jõustub",
             "sünnib"
           ],
           "explanation": {
@@ -147,7 +147,7 @@
     },
     {
       "id": "i4",
-      "text": "Kiiruse ületamise eest võib politsei rikkujale {{g4}} trahvi.",
+      "text": "Kirjeldatud juhtumis otsustas politsei kiiruseületajale trahvi {{g4}}, mitte piirduda hoiatusega.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -164,8 +164,8 @@
             "kanda"
           ],
           "explanation": {
-            "et": "Trahvi määrama – rikkujale rahalist karistust panema. Kehtestama sobib reegli või maksu kohta, seadma ja kandma trahviga ei ühildu.",
-            "ru": "Trahvi määrama — назначить штраф. Kehtestama (устанавливать правило), seadma, kandma здесь не подходят."
+            "et": "Trahvi määrama – otsustama, et rikkumise eest tuleb tasuda rahaline karistus. Kehtestada saab näiteks üldise maksu või reegli; seada ja kanda ei väljenda siin karistuse määramist.",
+            "ru": "Trahvi määrama — назначить штраф. Kehtestama может обозначать введение общего налога или правила; seadma и kandma не обозначают назначение наказания."
           },
           "references": [
             {
@@ -197,14 +197,14 @@
             "mõistis"
           ],
           "options": [
+            "mõistis",
             "pidas",
             "nimetas",
-            "mõistis",
             "hindas"
           ],
           "explanation": {
-            "et": "Õigeks mõistma on kohtu otsus, millega inimene tunnistatakse süütuks. Pidama, nimetama ja hindama selles ühendis ei esine.",
-            "ru": "Õigeks mõistma — оправдать (в суде). Pidama, nimetama, hindama в этом сочетании не употребляются."
+            "et": "Õigeks mõistma – tegema kohtuotsuse, millega süüdistatavat ei tunnistata süüdi. Siin ei suudetud süüd tõendada. Pidama, nimetama ja hindama ei tähista seda kohtulikku toimingut.",
+            "ru": "Õigeks mõistma — оправдать подсудимого. В примере вина не доказана. Остальные глаголы не обозначают оправдательного судебного решения."
           },
           "references": [
             {
@@ -275,14 +275,14 @@
             "kinnitab"
           ],
           "options": [
-            "väidab",
+            "eitab",
             "kahtleb",
-            "kinnitab",
-            "otsustab"
+            "otsustab",
+            "kinnitab"
           ],
           "explanation": {
-            "et": "Allkirjaga kinnitama – ametlikult tõendama. Väitma ei ole allkirja kohta tavapärane, kahtlema ja otsustama on lause mõttega vastuolus.",
-            "ru": "Allkirjaga kinnitama — подтвердить подписью. Väitma с подписью обычно не употребляется, а kahtlema (сомневаться) и otsustama противоречат смыслу предложения."
+            "et": "Allkirjaga kinnitama – oma allkirjaga midagi tõendama või nõusolekut väljendama. Eitamine, kahtlemine ja otsustamine ei väljenda siin tingimustega tutvumise ja nõustumise kinnitamist.",
+            "ru": "Allkirjaga kinnitama — подтверждать подписью. Отрицание, сомнение и принятие решения здесь не выражают подтверждение ознакомления и согласия."
           },
           "references": [
             {
@@ -392,9 +392,9 @@
             "tagama"
           ],
           "options": [
+            "tagama",
             "kandma",
             "hoidma",
-            "tagama",
             "pidama"
           ],
           "explanation": {
@@ -420,7 +420,7 @@
     },
     {
       "id": "i11",
-      "text": "Kui üürileandja lepingutingimusi {{g11}}, võib üürnik nõuda tekkinud kahju hüvitamist.",
+      "text": "Kirjeldatud vaidluses leidis üürnik, et üürileandja {{g11}} lepingutingimusi, sest kokkulepitud remont on endiselt tegemata.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -437,8 +437,8 @@
             "katkestab"
           ],
           "explanation": {
-            "et": "Lepingutingimusi rikkuma – neid mitte järgima. Vigastama ja lõhkuma tähendavad eelkõige füüsilist kahjustamist; katkestama sobib lepingu, mitte tingimuste kohta.",
-            "ru": "Tingimusi rikkuma — нарушать условия. Vigastama и lõhkuma — прежде всего физически повреждать, ломать; katkestama — прервать (договор), не условия."
+            "et": "Lepingutingimusi rikkuma – kokkulepitud kohustusi mitte järgima. Vigastama ja lõhkuma tähendavad eeskätt füüsilist kahjustamist; katkestamine ei väljenda siin tingimuste rikkumist.",
+            "ru": "Lepingutingimusi rikkuma — нарушать условия договора. Vigastama и lõhkuma прежде всего обозначают физическое повреждение; katkestama не выражает нарушение условий в данном контексте."
           },
           "references": [
             {
@@ -471,13 +471,13 @@
           ],
           "options": [
             "pidas",
-            "kandis",
             "hoidis",
-            "viis"
+            "viis",
+            "kandis"
           ],
           "explanation": {
-            "et": "Kahju kandma tähendab rahalist või muud kahju saama. Pidama, hoidma ja viima kahjuga ei ühildu.",
-            "ru": "Kahju kandma — понести убыток. Pidama, hoidma, viima не сочетаются с kahju."
+            "et": "Kahju kandma – rahalist või muud kahju saama. Pidama, hoidma ja viima ei väljenda siin kahju tekkimist ettevõttele.",
+            "ru": "Kahju kandma — понести убытки или другой ущерб. Остальные глаголы не передают возникновение ущерба у предприятия."
           },
           "references": [
             {

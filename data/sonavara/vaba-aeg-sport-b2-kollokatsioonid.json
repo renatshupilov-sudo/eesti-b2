@@ -1,14 +1,14 @@
 {
   "id": "vaba-aeg-sport-b2-kollokatsioonid",
-  "version": 1,
+  "version": 2,
   "type": "dropdown",
   "title": {
     "et": "Kollokatsioonid B2: vaba aeg ja sport",
     "ru": "Словосочетания B2: досуг и спорт"
   },
   "instruction": {
-    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend.",
-    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте."
+    "et": "Vali konteksti sobiv sõna või sõnavorm, et moodustuks loomulik sõnaühend. See on sõnavaratreening, mitte ametlik eksamiülesanne. Olukorrad on näitlikud.",
+    "ru": "Выберите слово или форму, образующую естественное словосочетание в данном контексте. Это тренировка словарного запаса, а не официальное экзаменационное задание. Ситуации приведены для примера."
   },
   "skill": "sonavara",
   "topic": "vaba-aeg",
@@ -30,7 +30,7 @@
   "items": [
     {
       "id": "i1",
-      "text": "Minu naaber {{g1}} juba kakskümmend aastat orienteerumist ja käib igal suvel võistlustel.",
+      "text": "Mu naaber hakkas orienteerumisega tegelema juba ülikoolis. Ta {{g1}} seda ala siiani ja osaleb suviti võistlustel.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -41,14 +41,14 @@
             "harrastab"
           ],
           "options": [
-            "mängib",
             "harrastab",
+            "mängib",
             "sooritab",
             "peab"
           ],
           "explanation": {
-            "et": "Spordiala harrastama tähendab sellega vabal ajal regulaarselt tegelema. Orienteerumist ei mängita, sooritama ja pidama sellega ei ühildu.",
-            "ru": "Harrastama — заниматься (спортом, хобби). Mängima — играть (в игры), sooritama и pidama не подходят."
+            "et": "Spordiala harrastama – sellega regulaarselt tegelema, enamasti vabal ajal. Mängima, sooritama ja pidama ei väljenda siin pikaajalist tegelemist spordialaga.",
+            "ru": "Harrastama — регулярно заниматься спортом или другим увлечением. Остальные варианты здесь не обозначают длительное занятие этим видом спорта."
           },
           "references": [
             {
@@ -80,9 +80,9 @@
             "sai"
           ],
           "options": [
-            "sai",
             "jäi",
             "läks",
+            "sai",
             "tegi"
           ],
           "explanation": {
@@ -147,7 +147,7 @@
     },
     {
       "id": "i4",
-      "text": "Kohtunik {{g4}} mängijale ohtliku vea eest punast kaarti.",
+      "text": "Pärast ohtlikku viga {{g4}} kohtunik mängijale punast kaarti, mistõttu pidi mängija väljakult lahkuma.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -159,13 +159,13 @@
           ],
           "options": [
             "viskas",
-            "pani",
             "näitas",
+            "pani",
             "kirjutas"
           ],
           "explanation": {
-            "et": "Kaarti näitama: kohtunik näitab mängijale kollast või punast kaarti. Viskama, panema ja kirjutama kaardiga selles tähenduses ei seostu.",
-            "ru": "Kaarti näitama — показать карточку (о судье)."
+            "et": "Punast kaarti näitama – kohtuniku toiming, mis tähendab selles mängus mängija eemaldamist. Viskama, panema ja kirjutama ei väljenda siin kohtuniku märguannet.",
+            "ru": "Punast kaarti näitama — показать красную карточку. В описанной игре это означает удаление игрока. Остальные глаголы не обозначают такой сигнал судьи."
           },
           "references": [
             {
@@ -198,8 +198,8 @@
           ],
           "options": [
             "panema",
-            "jätma",
             "viskama",
+            "jätma",
             "laskma"
           ],
           "explanation": {
@@ -225,7 +225,7 @@
     },
     {
       "id": "i6",
-      "text": "Pärast pikka tööpäeva aitab mul pingeid {{g6}} tunnine jalutuskäik metsas.",
+      "text": "Pärast pingelist tööpäeva eelistab ta jalutada metsas, sest nii on tal lihtsam töömuredest eemalduda ja pingeid {{g6}}.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -236,14 +236,14 @@
             "maandada"
           ],
           "options": [
-            "maandada",
             "kustutada",
+            "maandada",
             "tõsta",
             "katkestada"
           ],
           "explanation": {
-            "et": "Pingeid maandama – neid vähendama, lõõgastuma. Tõstma tähendaks vastupidist; kustutama ja katkestama pingetega ei seostu.",
-            "ru": "Pingeid maandama — снимать напряжение."
+            "et": "Pingeid maandama – pingeid vähendama. Tõstmine tähendaks vastupidist; kustutamine ja katkestamine ei väljenda siin emotsionaalse pinge vähendamist.",
+            "ru": "Pingeid maandama — снимать напряжение. Tõstma означало бы его повышение; остальные варианты в данном контексте не передают снижение напряжения."
           },
           "references": [
             {
@@ -275,10 +275,10 @@
             "pani"
           ],
           "options": [
+            "pani",
             "viis",
             "kandis",
-            "võttis",
-            "pani"
+            "võttis"
           ],
           "explanation": {
             "et": "Südamele panema – tungivalt soovitama. Südamele võtma – ise millegi pärast muretsema, mitte teistele soovitama.",
@@ -316,8 +316,8 @@
           "options": [
             "mööduvad",
             "hoiavad",
-            "veedavad",
-            "peavad"
+            "peavad",
+            "veedavad"
           ],
           "explanation": {
             "et": "Aega veetma: inimene veedab nädalavahetuse kuskil. Aja kulgemise tähenduses on mööduma sihitu (nädalavahetus möödub), nii et sellel ei saa olla sihitist; hoidma ja pidama ajaga selles tähenduses ei seostu.",
@@ -342,7 +342,7 @@
     },
     {
       "id": "i9",
-      "text": "Maratonijooksja {{g9}} võistluse kolmekümnendal kilomeetril jalavigastuse tõttu.",
+      "text": "Maratonijooksja pidi jalavigastuse tõttu kolmekümnendal kilomeetril rajalt lahkuma. Ta {{g9}} võistluse ega jõudnud finišisse.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -359,8 +359,8 @@
             "lõhkus"
           ],
           "explanation": {
-            "et": "Võistlust katkestama – pooleli jätma. Rikkuma, murdma ja lõhkuma ei sobi võistlusega.",
-            "ru": "Katkestama — сойти с дистанции, прервать."
+            "et": "Võistlust katkestama – pooleliolevat võistlust mitte lõpuni tegema. Rikkuma, murdma ja lõhkuma ei tähenda siin võistluselt lahkumist enne finišit.",
+            "ru": "Võistlust katkestama — прервать участие в соревновании, сойти с дистанции. Остальные варианты не обозначают уход с дистанции до финиша."
           },
           "references": [
             {
@@ -392,10 +392,10 @@
             "viiki"
           ],
           "options": [
-            "viiki",
             "võitu",
             "kaotust",
-            "punkti"
+            "punkti",
+            "viiki"
           ],
           "explanation": {
             "et": "Viiki jääma tähendab, et mäng lõpeb võrdse tulemusega. Teised sõnad selle verbiga sel tähendusel ei ühildu.",
@@ -411,7 +411,7 @@
     },
     {
       "id": "i11",
-      "text": "Linnavalitsus kavatseb järgmisel aastal metsapargi servale {{g11}} uue valgustatud terviseraja.",
+      "text": "Linnavalitsus kavandab metsapargi servale uut liikumisvõimalust. Sinna soovitakse {{g11}} valgustatud terviserada.",
       "grammar": [
         "pusiuhendid"
       ],
@@ -424,12 +424,12 @@
           "options": [
             "paigaldada",
             "valmistada",
-            "toota",
-            "rajada"
+            "rajada",
+            "toota"
           ],
           "explanation": {
-            "et": "Rada rajama – seda ehitama või looma. Paigaldama käib valgustuse, mitte raja kohta; valmistama ja tootma käivad esemete kohta.",
-            "ru": "Rajama — прокладывать, создавать (трассу, дорожку)."
+            "et": "Rada rajama – uut rada looma või ehitama. Paigaldamine sobib näiteks valgustite kohta; valmistamine ja tootmine tähistavad enamasti esemete valmistamist. Siin luuakse uus liikumistee.",
+            "ru": "Rada rajama — прокладывать новую дорожку. Paigaldama подходит, например, для установки светильников, valmistama и tootma обозначают изготовление. Здесь создаётся новый маршрут."
           },
           "references": [
             {
@@ -461,9 +461,9 @@
             "hoiab"
           ],
           "options": [
+            "hoiab",
             "peab",
             "jääb",
-            "hoiab",
             "saab"
           ],
           "explanation": {
