@@ -1,14 +1,14 @@
 {
   "id": "sonajarg-b2",
-  "version": 2,
+  "version": 3,
   "type": "multiple-choice",
   "title": {
     "et": "Sõnajärg: kirjakeele tavaline järjekord",
     "ru": "Порядок слов: обычный порядок в письменном языке"
   },
   "instruction": {
-    "et": "Vali igas ülesandes neutraalse kirjakeele konteksti kõige paremini sobiv sõnajärg. Laused erinevad ainult sõnade järjekorra poolest. Mõni muu sõnajärg võib erilise rõhu või konteksti korral samuti sobida. See on sõnajärje treening.",
-    "ru": "Выберите наиболее подходящий нейтральному письменному контексту порядок слов. Предложения отличаются только порядком слов. Другой порядок может быть допустим при особом ударении или в другом контексте. Это тренировка порядка слов."
+    "et": "Vali igas ülesandes lause, mille sõnajärg sobib neutraalsesse kirjakeelde kõige paremini. Laused erinevad ainult sõnade järjekorra poolest. Mõni muu sõnajärg võib erilise rõhu või konteksti korral samuti sobida. See on sõnajärje harjutus.",
+    "ru": "В каждом задании выберите предложение, порядок слов в котором лучше всего подходит для нейтрального письменного языка. Предложения отличаются только порядком слов. Другой порядок может быть допустим при особом ударении или в другом контексте. Это упражнение на порядок слов."
   },
   "skill": "grammatika",
   "topic": "igapaevaelu",
@@ -25,7 +25,7 @@
   },
   "review": {
     "status": "draft",
-    "note": "Original AI-authored practice (Claude); self-audit only, independent linguistic and human review pending."
+    "note": "Original AI-authored practice (Claude). Items rewritten 2026-12-09 to B2 word-order topics (inversion, participle phrases, particle verbs, postpositions, relative and correlative constructions) after an independent fresh-eyes audit; human review pending."
   },
   "items": [
     {
@@ -34,25 +34,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Eile läks pärast tööd poodi ta."
+          "text": "Kui ma koju jõudsin, olid lapsed juba magama läinud."
         },
         {
           "id": "b",
-          "text": "Eile läks ta pärast tööd poodi."
+          "text": "Kui ma koju jõudsin, lapsed olid juba magama läinud."
         },
         {
           "id": "c",
-          "text": "Eile ta pärast tööd poodi läks."
+          "text": "Kui ma koju jõudsin, lapsed juba magama olid läinud."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
-        "et": "Neutraalses jutustavas lauses järgneb lause algul olevale ajamäärusele pöördeline verb ja seejärel rõhutu alus: Eile läks ta pärast tööd poodi. Lauses „…läks pärast tööd poodi ta“ on rõhutu asesõna ta lõpus, mis on ebagrammatiline. Lauses „Eile ta pärast tööd poodi läks“ on verb lõpus; selline sõnajärg on kõnekeelne või luulekeelne, mitte neutraalne kirjakeel.",
-        "ru": "В нейтральном повествовательном предложении после обстоятельства времени в начале идёт личная форма глагола, затем безударное подлежащее: Eile läks ta pärast tööd poodi. В «…läks pärast tööd poodi ta» безударное местоимение ta стоит в конце — это неграмматично. В «Eile ta pärast tööd poodi läks» глагол в конце: такой порядок разговорный или поэтический, а не нейтральный письменный."
+        "et": "Kui liitlause algab kõrvallausega (Kui ma koju jõudsin), on pealauses pöördsõnajärg: kõigepealt öeldis (olid), siis alus (lapsed). Alus enne öeldist on vene keele mõju; tegusõna lõppu viimine sobib kõrvallausesse, mitte pealausesse.",
+        "ru": "Если сложное предложение начинается с придаточного (Kui ma koju jõudsin), в главном предложении обратный порядок: сначала сказуемое (olid), затем подлежащее (lapsed). Подлежащее перед сказуемым — влияние русского языка; глагол в конце уместен в придаточном, а не в главном предложении."
       },
       "references": [
         {
-          "sonaveeb": "sõnajärg"
+          "sonaveeb": "kui"
         }
       ]
     },
@@ -62,25 +62,25 @@
       "options": [
         {
           "id": "a",
-          "text": "See on raamat, ma millest sulle rääkisin."
+          "text": "Raamatukogus, avatud eelmisel nädalal, käib palju lugejaid."
         },
         {
           "id": "b",
-          "text": "See on raamat, sulle millest ma rääkisin."
+          "text": "Avatud eelmisel nädalal raamatukogus käib palju lugejaid."
         },
         {
           "id": "c",
-          "text": "See on raamat, millest ma sulle rääkisin."
+          "text": "Eelmisel nädalal avatud raamatukogus käib palju lugejaid."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Siduv asesõna (mis, kes ja nende käändevormid) on kõrvallause alguses, vajaduse korral koos oma kaassõnaga (mille üle, ilma kelleta): …, millest ma sulle rääkisin.",
-        "ru": "Относительное местоимение (mis, kes и их падежные формы) стоит в начале придаточного, при необходимости вместе со своим послелогом или предлогом (mille üle, ilma kelleta): …, millest ma sulle rääkisin."
+        "et": "Kesksõna laiendid (eelmisel nädalal) seisavad kesksõna ees ja kogu täiendifraas nimisõna ees: eelmisel nädalal avatud raamatukogus. Kesksõna nimisõna järel komade vahel on tõlkekeele mõju; laiend kesksõna ja nimisõna vahel lõhub täiendi.",
+        "ru": "Зависимые слова причастия (eelmisel nädalal) стоят перед причастием, а весь определительный оборот — перед существительным: eelmisel nädalal avatud raamatukogus. Причастный оборот после существительного в запятых — калька; зависимое слово между причастием и существительным разрывает определение."
       },
       "references": [
         {
-          "sonaveeb": "mis"
+          "sonaveeb": "avatud"
         }
       ]
     },
@@ -98,13 +98,13 @@
         },
         {
           "id": "c",
-          "text": "Varuvõti all on ukse ees oleva mati."
+          "text": "Varuvõti on mati all ukse ees oleva."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kohasuhet väljendab siin omastavas käändes nimisõna koos tagasõnaga all: mati all. All on tagasõna, see paikneb nimisõna järel; eessõnana (all mati) seda neutraalses kirjakeeles ei kasutata.",
-        "ru": "Отношение места выражает существительное в генитиве с послелогом all: mati all. All — послелог, он стоит после существительного; как предлог (all mati) в нейтральном письменном языке не употребляется."
+        "et": "Kohasuhet väljendab omastavas käändes nimisõna koos tagasõnaga all ja täiend (ukse ees oleva) seisab nimisõna ees: ukse ees oleva mati all. All on tagasõna, eessõnana (all mati) seda neutraalses kirjakeeles ei kasutata; täiend nimisõna järel on vene keele mõju.",
+        "ru": "Отношение места выражает существительное в генитиве с послелогом all, а определение (ukse ees oleva) стоит перед существительным: ukse ees oleva mati all. All — послелог, как предлог (all mati) в нейтральном письменном языке не употребляется; определение после существительного — влияние русского языка."
       },
       "references": [
         {
@@ -118,25 +118,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Ma ole ei seda filmi veel näinud."
-        },
-        {
-          "id": "c",
-          "text": "Ma ei seda filmi ole veel näinud."
+          "text": "Sel aastal meie pere on juba kaks korda puhkusel käinud."
         },
         {
           "id": "b",
-          "text": "Ma ei ole seda filmi veel näinud."
+          "text": "Sel aastal on meie pere juba kaks korda puhkusel käinud."
+        },
+        {
+          "id": "c",
+          "text": "Sel aastal meie pere juba kaks korda puhkusel on käinud."
         }
       ],
       "correct": "b",
       "explanation": {
-        "et": "Eitussõna „ei“ on otse tegusõna eitusvormi (siin „ole“) ees: ma ei ole … näinud.",
-        "ru": "Отрицание «ei» стоит непосредственно перед глаголом в отрицательной форме (здесь «ole»): ma ei ole … näinud."
+        "et": "Kui jaatav lause algab määrusega (Sel aastal), on kirjakeeles pöördsõnajärg: öeldise pöördeline osa (on) seisab teisel kohal, enne alust (meie pere). Alus enne öeldist on vene keele mõju ja öeldise viimine lause lõppu sobib kõrvallausesse, mitte pealausesse.",
+        "ru": "Если утвердительное предложение начинается с обстоятельства (Sel aastal), в письменном языке обратный порядок: спрягаемая часть сказуемого (on) стоит на втором месте, перед подлежащим (meie pere). Подлежащее перед сказуемым — влияние русского языка, а перенос сказуемого в конец уместен в придаточном, а не в главном предложении."
       },
       "references": [
         {
-          "sonaveeb": "ei"
+          "sonaveeb": "juba"
         }
       ]
     },
@@ -146,25 +146,25 @@
       "options": [
         {
           "id": "a",
-          "text": "Ta välja lülitas arvuti enne magamaminekut."
+          "text": "Me peame selle küsimuse järgmisel koosolekul läbi arutama."
         },
         {
           "id": "b",
-          "text": "Ta lülitas arvuti enne magamaminekut välja."
+          "text": "Me peame läbi arutama selle küsimuse järgmisel koosolekul."
         },
         {
           "id": "c",
-          "text": "Ta arvuti enne magamaminekut välja lülitas."
+          "text": "Me peame selle küsimuse läbi järgmisel koosolekul arutama."
         }
       ],
-      "correct": "b",
+      "correct": "a",
       "explanation": {
-        "et": "Neutraalses pealauses paikneb ühendverbi pöördeline osa lülitas siin aluse järel. Partikkel välja võib paikneda eri kohtades, näiteks Ta lülitas arvuti välja enne magamaminekut, kuid seda varianti ei ole valikutes. Kõrvallauses võib esineda ka … et ta arvuti välja lülitas.",
-        "ru": "В нейтральном главном предложении личная часть lülitas здесь стоит после подлежащего. Частица välja может занимать разные позиции, например Ta lülitas arvuti välja enne magamaminekut, но такого варианта нет. В придаточном возможен также порядок … et ta arvuti välja lülitas."
+        "et": "Ühendtegusõna (läbi arutama) osad seisavad infinitiiviga lauses tavaliselt lause lõpus ja kõrvuti: … läbi arutama. Muud laiendid (selle küsimuse, järgmisel koosolekul) on nende ees. Määrus ühendtegusõna osade vahel lõhub ühendi.",
+        "ru": "Части составного глагола (läbi arutama) в предложении с инфинитивом обычно стоят в конце и рядом: … läbi arutama. Остальные члены (selle küsimuse, järgmisel koosolekul) стоят перед ними. Обстоятельство между частями составного глагола разрывает его."
       },
       "references": [
         {
-          "sonaveeb": "välja lülitama"
+          "sonaveeb": "läbi arutama"
         }
       ]
     },
@@ -173,26 +173,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
-          "id": "c",
-          "text": "Kas sa oled seda raamatut lugenud?"
-        },
-        {
           "id": "a",
-          "text": "Sa kas oled seda raamatut lugenud?"
+          "text": "Ta jäi hiljaks tõttu tiheda liikluse."
         },
         {
           "id": "b",
-          "text": "Oled kas sa seda raamatut lugenud?"
+          "text": "Tõttu tiheda liikluse jäi ta hiljaks."
+        },
+        {
+          "id": "c",
+          "text": "Ta jäi tiheda liikluse tõttu hiljaks."
         }
       ],
       "correct": "c",
       "explanation": {
-        "et": "Küsisõna „kas“ on üldküsimuse alguses: Kas sa oled …? Üldküsimuse võib teha ka ilma „kas“-ita, pöördsõnajärjega: Oled sa seda raamatut lugenud?",
-        "ru": "Вопросительное слово «kas» стоит в начале общего вопроса: Kas sa oled …? Общий вопрос можно задать и без «kas», с обратным порядком: Oled sa seda raamatut lugenud?"
+        "et": "Tõttu on tagasõna: see tuleb kogu omastavalise fraasi järele (tiheda liikluse tõttu). Eessõnana, nagu vene из-за, seda ei kasutata, ei lause keskel ega alguses.",
+        "ru": "Tõttu — послелог: он стоит после всей группы в генитиве (tiheda liikluse tõttu). Как предлог, по образцу русского из-за, он не употребляется ни в середине, ни в начале предложения."
       },
       "references": [
         {
-          "sonaveeb": "kas"
+          "sonaveeb": "tõttu"
         }
       ]
     },
@@ -201,26 +201,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
-          "id": "b",
-          "text": "Ma ei tea, ta kas tuleb."
+          "id": "a",
+          "text": "Naine, kelle autot sa eile nägid, on meie uus naaber."
         },
         {
-          "id": "a",
-          "text": "Ma ei tea, kas ta tuleb."
+          "id": "b",
+          "text": "Naine, kelle sa autot eile nägid, on meie uus naaber."
         },
         {
           "id": "c",
-          "text": "Ma tea ei, kas ta tuleb."
+          "text": "Naine, sa kelle autot eile nägid, on meie uus naaber."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "Kaudne jah-ei-küsimus algab sõnaga „kas“ (…, kas ta tuleb); muu kaudküsimus algab küsisõnaga (…, millal ta tuleb). Eitussõna on tegusõna ees (ma ei tea).",
-        "ru": "Косвенный общий вопрос (да/нет) начинается с «kas» (…, kas ta tuleb); косвенный вопрос с вопросительным словом начинается с него (…, millal ta tuleb). Отрицание стоит перед глаголом (ma ei tea)."
+        "et": "Siduv asesõna kelle ja sellest sõltuv nimisõna (autot) moodustavad ühe fraasi ja seisavad kõrvallause alguses: kelle autot sa eile nägid. Neid ei lahutata ja alus (sa) ei tule fraasi ette.",
+        "ru": "Относительное местоимение kelle и зависящее от него существительное (autot) образуют одну группу и стоят в начале придаточного: kelle autot sa eile nägid. Их не разделяют, и подлежащее (sa) не ставят перед этой группой."
       },
       "references": [
         {
-          "sonaveeb": "kas"
+          "sonaveeb": "kes"
         }
       ]
     },
@@ -229,26 +229,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
-          "id": "c",
-          "text": "Tartu on suuruselt teine Eesti linn."
-        },
-        {
           "id": "a",
-          "text": "Tartu on linn Eesti suuruselt teine."
+          "text": "See on probleem, üle mille me pikalt arutasime."
         },
         {
           "id": "b",
-          "text": "Tartu on Eesti linn suuruselt teine."
+          "text": "See on probleem, mille üle me pikalt arutasime."
+        },
+        {
+          "id": "c",
+          "text": "See on probleem, mille me üle pikalt arutasime."
         }
       ],
-      "correct": "c",
+      "correct": "b",
       "explanation": {
-        "et": "Täiendid on nimisõna ees: suuruselt teine + Eesti (omastav) + linn. Võimalik on ka „Eesti suuruselt teine linn“.",
-        "ru": "Определения стоят перед существительным: suuruselt teine + Eesti (генитив) + linn. Возможно и «Eesti suuruselt teine linn»."
+        "et": "Üle on siin tagasõna ja seisab siduva asesõna järel; koos moodustavad nad kõrvallause alguses ühe fraasi: mille üle me arutasime. Tagasõna asesõna ette panemine on vene keele mõju (над которой), ning tagasõna ja asesõna vahele ei panda alust.",
+        "ru": "Üle здесь послелог и стоит после относительного местоимения; вместе они образуют одну группу в начале придаточного: mille üle me arutasime. Постановка послелога перед местоимением — влияние русского языка (над которой), и между местоимением и послелогом подлежащее не ставят."
       },
       "references": [
         {
-          "sonaveeb": "linn"
+          "sonaveeb": "üle"
         }
       ]
     },
@@ -257,26 +257,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
+          "id": "a",
+          "text": "Mida ma loen rohkem, seda ma tean rohkem."
+        },
+        {
           "id": "b",
-          "text": "Koosolek toimub esmaspäeval mitte, vaid teisipäeval."
+          "text": "Mida rohkem ma loen, seda rohkem ma tean."
         },
         {
           "id": "c",
-          "text": "Koosolek mitte toimub esmaspäeval, vaid teisipäeval."
-        },
-        {
-          "id": "a",
-          "text": "Koosolek toimub mitte esmaspäeval, vaid teisipäeval."
+          "text": "Mida rohkem loen ma, seda rohkem tean ma."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
-        "et": "Mitte paikneb vahetult vastandatava sõna ees: mitte esmaspäeval, vaid teisipäeval. Lauses „…toimub esmaspäeval mitte, vaid…“ on mitte vastandatava sõna järel, mis on ebagrammatiline. Lauses „Koosolek mitte toimub…“ on mitte öeldise ees, kuid öeldist eitatakse sõnaga ei (Koosolek ei toimu esmaspäeval, vaid teisipäeval).",
-        "ru": "Mitte стоит непосредственно перед противопоставляемым словом: mitte esmaspäeval, vaid teisipäeval. В «…toimub esmaspäeval mitte, vaid…» mitte стоит после него — это неграмматично. В «Koosolek mitte toimub…» mitte стоит перед сказуемым, но сказуемое отрицается частицей ei (Koosolek ei toimu esmaspäeval, vaid teisipäeval)."
+        "et": "Konstruktsioonis mida …, seda … seisab võrdlusaste (rohkem) kohe sõna mida või seda järel: mida rohkem ma loen, seda rohkem ma tean. Võrdlusastme lause lõppu viimine ja aluse panemine tegusõna järele ei ole siin neutraalne.",
+        "ru": "В конструкции mida …, seda … сравнительная степень (rohkem) стоит сразу после союзного слова: mida rohkem ma loen, seda rohkem ma tean. Перенос сравнительной степени в конец и подлежащее после глагола здесь не нейтральны."
       },
       "references": [
         {
-          "sonaveeb": "mitte"
+          "sonaveeb": "mida"
         }
       ]
     },
@@ -285,26 +285,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
-          "id": "b",
-          "text": "Hoovis seisis kolm suurt puud."
+          "id": "a",
+          "text": "Õpetajad nii kui ka õpilased olid otsusega rahul."
         },
         {
-          "id": "a",
-          "text": "Hoovis seisis suurt kolm puud."
+          "id": "b",
+          "text": "Nii õpetajad kui õpilased ka olid otsusega rahul."
         },
         {
           "id": "c",
-          "text": "Hoovis seisis kolm puud suurt."
+          "text": "Nii õpetajad kui ka õpilased olid otsusega rahul."
         }
       ],
-      "correct": "b",
+      "correct": "c",
       "explanation": {
-        "et": "Arvsõna on omadussõna ees: kolm suurt puud (mõlemad täiendid nimisõna ees, omadussõna ja nimisõna osastavas). Öeldis võib olla ainsuses või mitmuses (seisis / seisid).",
-        "ru": "Числительное стоит перед прилагательным: kolm suurt puud (оба определения перед существительным, прилагательное и существительное в партитиве). Сказуемое может быть в единственном или множественном числе (seisis / seisid)."
+        "et": "Paarissidesõna nii … kui ka puhul seisab nii esimese ja kui ka teise liikme ees: nii õpetajad kui ka õpilased. Sõna ka kuulub kui järele, mitte teise liikme järele.",
+        "ru": "Парный союз nii … kui ka располагается так: nii перед первым членом, kui ka перед вторым: nii õpetajad kui ka õpilased. Слово ka идёт после kui, а не после второго члена."
       },
       "references": [
         {
-          "sonaveeb": "kolm"
+          "sonaveeb": "nii"
         }
       ]
     },
@@ -313,26 +313,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
+          "id": "a",
+          "text": "Pärast remonti ei enam ole maja endine."
+        },
+        {
           "id": "b",
-          "text": "Homme ei ma lähe tööle, sest mul on arstiaeg."
+          "text": "Pärast remonti ei ole maja enam endine."
         },
         {
           "id": "c",
-          "text": "Homme lähe ma ei tööle, sest mul on arstiaeg."
-        },
-        {
-          "id": "a",
-          "text": "Homme ei lähe ma tööle, sest mul on arstiaeg."
+          "text": "Pärast remonti ei ole enam maja endine."
         }
       ],
-      "correct": "a",
+      "correct": "b",
       "explanation": {
-        "et": "Eitussõna ei paikneb vahetult verbi ees: ei lähe. Lausetes „Homme ei ma lähe…“ ja „Homme lähe ma ei…“ on ei verbist lahutatud, mis on ebagrammatiline. Neutraalne on ka „Homme ma ei lähe tööle“, kuid seda varianti valikutes ei ole.",
-        "ru": "Отрицание ei стоит непосредственно перед глаголом: ei lähe. В «Homme ei ma lähe…» и «Homme lähe ma ei…» ei отделено от глагола — это неграмматично. Нейтрален и вариант «Homme ma ei lähe tööle», но его среди ответов нет."
+        "et": "Kui lause algab määrusega (Pärast remonti), seisab eitav öeldis (ei ole) enne alust (maja) ning ei ja ole on kõrvuti. Määrsõna enam tuleb aluse järele: ei ole maja enam endine. Eituse ja tegusõna lahutamine (ei enam ole) on vene „уже не“ mõju; enam enne alust kõlab ebaloomulikult.",
+        "ru": "Если предложение начинается с обстоятельства (Pärast remonti), отрицательное сказуемое (ei ole) стоит перед подлежащим (maja), а ei и ole стоят рядом. Наречие enam ставится после подлежащего: ei ole maja enam endine. Разделение отрицания и глагола (ei enam ole) — влияние русского «уже не»; enam перед подлежащим звучит неестественно."
       },
       "references": [
         {
-          "sonaveeb": "ei"
+          "sonaveeb": "enam"
         }
       ]
     },
@@ -341,26 +341,26 @@
       "prompt": "Millise lause sõnajärg sobib neutraalsesse kirjakeelde kõige paremini?",
       "options": [
         {
-          "id": "b",
-          "text": "Meie külas inimese elab üle 400."
+          "id": "a",
+          "text": "Tal ei õnnestunud aruannet tähtajaks valmis kirjutada."
         },
         {
-          "id": "a",
-          "text": "Meie külas elab üle 400 inimese."
+          "id": "b",
+          "text": "Tal ei õnnestunud valmis kirjutada aruannet tähtajaks."
         },
         {
           "id": "c",
-          "text": "Üle meie külas elab 400 inimese."
+          "text": "Tal ei õnnestunud aruannet valmis tähtajaks kirjutada."
         }
       ],
       "correct": "a",
       "explanation": {
-        "et": "See on olemasolulause: alus (üle 400 inimese) on tavaliselt tegusõna järel. „Üle“ on siin eessõna ja seisab arvu ees.",
-        "ru": "Это бытийное предложение: подлежащее (üle 400 inimese) обычно стоит после глагола. «Üle» здесь предлог и стоит перед числом."
+        "et": "Infinitiiviga lauses seisab ühend valmis kirjutama lõpus ja kõrvuti; sihitis (aruannet) ja ajamäärus (tähtajaks) on selle ees. Ajamäärus ühendi osade vahel lõhub ühendi.",
+        "ru": "В предложении с инфинитивом сочетание valmis kirjutama стоит в конце, и его части рядом; дополнение (aruannet) и обстоятельство времени (tähtajaks) — перед ним. Обстоятельство между частями сочетания разрывает его."
       },
       "references": [
         {
-          "sonaveeb": "üle"
+          "sonaveeb": "valmis"
         }
       ]
     }
